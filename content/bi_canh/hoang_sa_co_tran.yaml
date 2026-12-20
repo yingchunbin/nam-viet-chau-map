@@ -122,6 +122,7 @@
   - text: Thu hái {thao} và gom linh thạch quanh hốc đá
     effects:
     - add_item: '{thao}'
+    - add_item: item.nam_viet_ld_thai_co_niet_ban_qua
     - tu_vi: 6.0
     - linh_thach:
         bac: 20.0

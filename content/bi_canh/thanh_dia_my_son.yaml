@@ -223,6 +223,7 @@
   - text: Hành lễ trang nghiêm rồi thỉnh tàn quyển trên đàn tế
     effects:
     - add_item: item.nam_viet_tq_huyet_nguyet_tram_long
+    - add_item: item.toai_bich_dan
     - stat:
         khi_van: 1
     - log: Ngươi thu nhận tàn quyển mật tịch cổ trên thánh đàn.

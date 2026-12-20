@@ -170,7 +170,7 @@
       - 5
       - 8
   text: 'Trên mỏm đá ngầm được kết giới bảo hộ giữa hải ngục, một gốc {thao} vạn năm
-    cùng lò đan cổ còn sót lại viên Hợp Đạo Linh Đan và khối Ngọc Tủy Côn Lôn đang
+    cùng lò đan cổ còn sót lại viên Hợp Thể Linh Đan và khối Ngọc Tủy Côn Lôn đang
     tỏa hương dị thường.
 
     '
@@ -184,7 +184,7 @@
     - tu_vi: 14
     - log: Tiên khí cuồn cuộn tràn vào đan điền khi ngươi thu lấy linh dược và Ngọc
         Tủy Côn Lôn.
-  - text: Vận dụng thần thức phá giải cổ cấm quanh lò đan, đoạt trọn Hợp Đạo Linh
+  - text: Vận dụng thần thức phá giải cổ cấm quanh lò đan, đoạt trọn Hợp Thể Linh
       Đan
     check:
       chi_so: than_thuc
@@ -196,7 +196,7 @@
     - linh_thach:
         bac: 3
     - tu_vi: 15
-    - log: Thần thức sắc bén xuyên phá cổ cấm, ngươi thu trọn {thao}, Hợp Đạo Linh
+    - log: Thần thức sắc bén xuyên phá cổ cấm, ngươi thu trọn {thao}, Hợp Thể Linh
         Đan và Ngọc Tủy Côn Lôn!
     failure:
     - injury: 1
@@ -309,6 +309,8 @@
     - add_item: item.nam_viet_yeu_dan_6
       if: won
     - add_item: item.nam_viet_thai_hu_tu_vi_dan
+      if: won
+    - add_item: item.nam_viet_hop_the_pha_gioi_than_dan
       if: won
     - linh_thach:
         bac: 6

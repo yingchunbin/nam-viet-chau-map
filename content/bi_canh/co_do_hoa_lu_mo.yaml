@@ -245,6 +245,8 @@
       if: won
     - add_item: item.nam_viet_huyen_thap_tinh_thach
       if: won
+    - add_item: item.toai_bich_dan
+      if: won
     - linh_thach:
         bac: 14.0
       if: won

@@ -217,6 +217,7 @@
   - text: Thắp hương hành lễ và kiểm tra bệ đá cổ
     effects:
     - add_item: item.nam_viet_tq_vo_hinh_thien_chu
+    - add_item: item.hoan_nguyen_dan
     - stat:
         khi_van: 1
     - log: Trên bệ đá cổ lộ ra bảo vật tiền nhân để lại.

@@ -182,6 +182,7 @@
     - add_item: '{thao}'
     - add_item: item.nam_viet_ld_hai_van_phong_lan
     - add_item: item.nam_viet_ds_huyen_moc_tra_tay_nguyen
+    - add_item: item.nam_viet_ld_dao_nguyen_phan_dao
     - tu_vi: 14
     - linh_thach:
         bac: 3

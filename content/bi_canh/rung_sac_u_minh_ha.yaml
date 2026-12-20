@@ -238,6 +238,8 @@
       if: won
     - add_item: item.nam_viet_ld_tu_sam_ngan_nam
       if: won
+    - add_item: item.hoa_anh_dan
+      if: won
     - linh_thach:
         bac: 20.0
       if: won

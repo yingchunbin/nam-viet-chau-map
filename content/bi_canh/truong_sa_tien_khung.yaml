@@ -191,6 +191,7 @@
     - add_item: '{thao}'
     - add_item: item.nam_viet_ld_truong_sa_hai_lien
     - add_item: item.nam_viet_ds_long_dien_huong_truong_sa
+    - add_item: item.nam_viet_ld_dao_nguyen_phan_dao
     - tu_vi: 31
     - linh_thach:
         bac: 3.5
@@ -336,6 +337,10 @@
     - add_item: item.nam_viet_yeu_dan_7
       if: won
     - add_item: item.nam_viet_cuu_chuyen_tien_dan
+      if: won
+    - add_item: item.nam_viet_thien_kiep_thanh_tien_dan
+      if: won
+    - add_item: item.nam_viet_ld_thai_co_niet_ban_qua
       if: won
     - tu_vi: 64
       if: won

@@ -219,6 +219,7 @@
   - text: Thắp hương hành lễ và kiểm tra bệ đá cổ
     effects:
     - add_item: item.nam_viet_tq_luc_thuy_vo_ngan
+    - add_item: item.nam_viet_nguyen_anh_tu_tinh_dan
     - stat:
         khi_van: 1
     - log: Trên bệ đá cổ lộ ra bảo vật tiền nhân để lại.
@@ -243,6 +244,8 @@
     - combat: enemy.nam_viet_hai_giao_doat_bao_vuong
       muc: tinh_anh
     - add_item: item.nam_viet_tq_huyet_nguyet_tram_long
+      if: won
+    - add_item: item.thong_huyen_dan
       if: won
     - log: Chinh phục Trung Tầng Cửu Trùng Huyền Tháp, ngươi thu được Huyền Tháp Tinh
         Thạch và Mật Tịch Tàn Quyển quý giá!
