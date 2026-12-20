@@ -134,9 +134,28 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.3.0',
+      version: 'v1.4.1',
       date: '',
       open: true,
+      items: [
+        'Mở thẳng lôi đài Tỉ thí giao hữu theo đúng màn giao chiến thủy mặc của trò chơi gốc (giữ trọn hiệu ứng chiêu thức, lượt đánh và không mất đồ hay thương thế).',
+        'Tự động thu gọn khung truyền âm khi bước vào lôi đài để quan sát trọn vẹn trận đấu.',
+      ],
+    },
+    {
+      version: 'v1.4.0',
+      date: '',
+      open: false,
+      items: [
+        'Nâng cấp Hồ Sơ đạo hữu theo giao diện giấy cổ 2 thẻ (Căn cơ | Kinh mạch) chỉ xem: hiển thị đầy đủ chỉ số, lưới huyệt đạo và thẻ chi tiết bảo vật khi chạm vào mảnh đã khảm.',
+        'Sửa hiển thị phẩm cấp bảo vật (Phàm, Hoàng, Huyền, Địa, Thiên, Tiên, Hư, Đạo, Thượng Tiên phẩm) cho chính xác.',
+        'Mở đường kết nối lôi đài Tỉ thí giao hữu theo chuẩn giao chiến gốc của trò chơi (giữ nguyên độ an toàn không mất đồ hay thương thế).',
+      ],
+    },
+    {
+      version: 'v1.3.0',
+      date: '',
+      open: false,
       items: [
         'Nâng cấp Hồ Sơ đạo hữu: chạm trực tiếp vào từng Mảnh đã khảm trong Kinh mạch để xem nhanh phẩm cấp, hệ, thuộc tính thực tế và mô tả.',
         'Cải tiến Tỉ thí giao hữu bám sát chỉ số thực chiến và bổ sung chế độ Tự động theo nhịp để vừa giao đấu vừa theo dõi trọn vẹn diễn biến.',
@@ -216,7 +235,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.3.0');
+      const MOD_VERSION = String(mod?.version || '1.4.1');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -235,6 +254,18 @@
         hu: 'Hư',
         dao: 'Đạo',
         thuong_tien: 'Thượng Tiên',
+      };
+      const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Hư', 'Đạo', 'Thượng Tiên'];
+      const gradeShortOf = (g) => {
+        if (typeof g === 'number' && Number.isInteger(g) && g >= 1 && g < GRADE_NUM_SHORT.length) {
+          return GRADE_NUM_SHORT[g];
+        }
+        const s = String(g ?? '').trim();
+        if (/^\d+$/.test(s)) {
+          const idx = Number(s);
+          if (idx >= 1 && idx < GRADE_NUM_SHORT.length) return GRADE_NUM_SHORT[idx];
+        }
+        return GRADE_SHORT[s] || s;
       };
 
       const readDuelStats = (rawName) => {
@@ -490,8 +521,7 @@
           const def = content?.items?.get?.(itemId);
           const iName = String(def?.ten || '').trim();
           if (!iName) continue;
-          const gKey = String(def?.pham_cap || '');
-          const gShort = GRADE_SHORT[gKey] || (gKey ? gKey : '');
+          const gShort = gradeShortOf(def?.pham_cap);
           manhLabels.push(gShort ? `${iName} (${gShort})` : iName);
 
           const loai = TYPE_SHORT[String(def?.loai || '')] || String(def?.loai || 'Bảo vật');
@@ -553,7 +583,7 @@
           if (eqPet) {
             const def = content?.items?.get?.(eqPet.id);
             const pName = String(eqPet.ten || eqPet.name || def?.ten || '').trim() || 'Linh thú';
-            const gShort = GRADE_SHORT[String(def?.pham_cap || eqPet.pham_cap || '')] || '';
+            const gShort = gradeShortOf(def?.pham_cap ?? eqPet.pham_cap);
             nguLinh = gShort ? `${pName} (${gShort})` : pName;
           }
         } catch {}
@@ -561,12 +591,37 @@
         const dStats = readDuelStats(rawName);
         const duelRecord = `${dStats.w} thắng · ${dStats.l} thua`;
 
+        const chiSoSrc = nv?.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
+        const remoteNv = {
+          canhGioi: cg,
+          tieuCanhGioi: tieu,
+          fullRealm,
+          tuoi: Number.isFinite(Number(nv?.tuoi)) ? Math.floor(Number(nv.tuoi)) : undefined,
+          thuongThe: Number.isFinite(Number(nv?.thuongThe)) ? Math.floor(Number(nv.thuongThe)) : 0,
+          linhThach: Number.isFinite(Number(nv?.linhThach)) ? Math.floor(Number(nv.linhThach)) : undefined,
+          chiSo: {
+            than_thuc: chiSoSrc.than_thuc ?? nv?.thanThuc,
+            ngo_tinh: chiSoSrc.ngo_tinh ?? nv?.ngoTinh,
+            khi_van: chiSoSrc.khi_van ?? nv?.khiVan,
+            than_phap: chiSoSrc.than_phap ?? nv?.thanPhap,
+            can_cot: chiSoSrc.can_cot ?? nv?.canCot,
+            dao_tam: chiSoSrc.dao_tam ?? nv?.daoTam,
+            tam_ma: chiSoSrc.tam_ma ?? nv?.tamMa,
+          },
+          kmTotal: kmArr.length,
+          kmOpen,
+          kmPieces: kinhMachItemDetails,
+          nguLinh,
+          duelRecord,
+        };
+
         const result = {
           id: getClientId(),
           rawName,
           name,
           realm: shortRealm,
           fullRealm,
+          remoteNv,
           stats: {
             realm: fullRealm,
             khiHuyet,
@@ -1002,6 +1057,49 @@
             gap: 5px;
           }
           .nv-gh-tip-meta { font-size: 11px; color: #7a5c39; font-weight: 600; }
+          .nv-gh-ins-tabs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px;
+            padding: 6px 10px 0;
+            flex: 0 0 auto;
+          }
+          .nv-gh-ins-tab {
+            padding: 5px 6px;
+            border: 1px solid #c2ab86;
+            border-radius: 4px;
+            background: rgba(255, 251, 242, 0.72);
+            color: #5c4630;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+          }
+          .nv-gh-ins-tab.active {
+            background: rgba(235, 224, 202, 0.98);
+            border-color: #7d241c;
+            color: #7d241c;
+          }
+          .nv-gh-km-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 5px;
+            margin-top: 6px;
+          }
+          .nv-gh-km-tile {
+            border: 1px solid #c2ab86;
+            background: rgba(255, 251, 242, 0.92);
+            border-radius: 5px;
+            padding: 6px 5px;
+            text-align: center;
+            cursor: pointer;
+            font-size: 11px;
+            color: #4a3520;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+          }
+          .nv-gh-km-tile b { color: #7d241c; font-size: 11px; line-height: 1.2; }
+          .nv-gh-km-tile span { color: #7a5c39; font-size: 10px; }
           .nv-gh-tip-desc { font-size: 11.5px; color: #54402b; font-style: italic; margin-top: 2px; }
           .nv-gh-auto-btn {
             padding: 2px 7px;
@@ -1573,6 +1671,86 @@
         if (isMyTurn && duelAuto) scheduleDuelAuto();
       };
 
+      let activePvpRoom = null;
+      let pvpMsgHandler = null;
+      let pvpCloseHandler = null;
+
+      const readPvpSessionMod = () => {
+        try {
+          const entry = globalThis.__tuTienPatch?.['hud/screens/pvp/pvpSession'];
+          if (!entry || typeof entry[1] !== 'function') return null;
+          const names = String(entry[0] || '').split(',').map((x) => x.trim());
+          const vals = entry[1]();
+          const out = {};
+          for (let i = 0; i < names.length; i++) out[names[i]] = vals[i];
+          return out;
+        } catch {
+          return null;
+        }
+      };
+
+      const tryOpenNativePvpRoom = (duelId, oppId, isChallenger) => {
+        const st = safeState(tt);
+        if (!st?.run || st.run.ketThuc) return false;
+        if (st.run.tran) {
+          showNote('Hãy kết thúc trận đang giao chiến trước khi tỉ thí.');
+          return true;
+        }
+        const pvpMod = readPvpSessionMod();
+        const game = tt?.game;
+        if (!pvpMod || !game || typeof pvpMod.startHost !== 'function' || typeof pvpMod.startGuest !== 'function') {
+          return false;
+        }
+        try {
+          const transport = {
+            send(raw) {
+              sendJson({ type: 'duel_pvp_msg', duelId, toId: oppId, payload: String(raw || '') });
+            },
+            onMessage(cb) { pvpMsgHandler = cb; },
+            onClose(cb) { pvpCloseHandler = cb; },
+            close() {
+              pvpMsgHandler = null;
+              pvpCloseHandler = null;
+              activePvpRoom = null;
+            },
+          };
+          if (typeof pvpMod.resetPvp === 'function') pvpMod.resetPvp();
+          if (typeof pvpMod.set === 'function') pvpMod.set({ open: true });
+          const session = isChallenger
+            ? pvpMod.startHost(game, transport, 'nam_viet')
+            : pvpMod.startGuest(game, transport, 'nam_viet');
+          activePvpRoom = session;
+          if (session && typeof session.subscribe === 'function') {
+            const unsub = session.subscribe(() => {
+              if (session.status !== 'het' && session.status !== 'huy') return;
+              try { if (typeof unsub === 'function') unsub(); } catch {}
+              if (session.status === 'het') {
+                const res = isChallenger
+                  ? safeState(tt)?.run?.tran?.ketThuc
+                  : session.ketQua;
+                if (res === 'thang' || res === 'ban_thang' || res === 'thua' || res === 'ban_thua') {
+                  const won = res === 'thang' || res === 'ban_thang';
+                  recordDuelResult(readRawPlayerName(safeState(tt)?.run?.nhanVat), won);
+                }
+              }
+              activePvpRoom = null;
+              pvpMsgHandler = null;
+              pvpCloseHandler = null;
+            });
+          }
+          // Thu gọn khung chat để thấy trọn vẹn lôi đài thủy mặc gốc
+          panel.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+          closeMenu();
+          return true;
+        } catch {
+          activePvpRoom = null;
+          pvpMsgHandler = null;
+          pvpCloseHandler = null;
+          return false;
+        }
+      };
+
       const startDuel = (duelId, oppId, mySnap, oppSnap, isChallenger) => {
         const me = {
           name: mySnap.name || 'Đạo Hữu',
@@ -1602,6 +1780,9 @@
           ended: false,
           log: [`Lôi đài khai mở: ${me.name} giao hữu cùng ${opp.name}.`, myFirst ? 'Bạn ra chiêu trước.' : `${opp.name} ra chiêu trước.`],
         };
+        if (tryOpenNativePvpRoom(duelId, oppId, isChallenger)) {
+          return;
+        }
         panel.classList.add('open');
         btn.setAttribute('aria-expanded', 'true');
         positionPanelBelowHud();
@@ -1699,48 +1880,101 @@
         inspectTitle.textContent = 'Hồ Sơ · ';
         appendTaggedName(inspectTitle, name);
         const s = profile?.stats || {};
-        const rows = [
-          ['Cảnh giới', profile?.fullRealm || s.realm || profile?.realm || '—'],
-          ['Khí huyết', s.khiHuyet || '—'],
-          ['Pháp lực', s.phapLuc || '—'],
-          ['Tốc độ', s.tocDo || '—'],
-          ['Hộ thể', s.hoThe || '—'],
-          ['Linh lực', s.linhLuc || '—'],
-          ['Chiêu thức', s.chieuThuc || '—'],
-          ['Kinh mạch', s.kinhMach || '—'],
-          ['Mảnh đã khảm', s.kinhMachItems || '—'],
-          ['Ngự linh', s.nguLinh || '—'],
-          ['Chiến tích Tỉ thí', s.duelRecord || '0 thắng · 0 thua'],
-        ];
-        const detailsArr = Array.isArray(s.kinhMachItemDetails) ? s.kinhMachItemDetails : [];
-        for (const [label, val] of rows) {
+        const rNv = profile?.remoteNv || null;
+        const detailsArr = Array.isArray(rNv?.kmPieces) && rNv.kmPieces.length
+          ? rNv.kmPieces
+          : (Array.isArray(s.kinhMachItemDetails) ? s.kinhMachItemDetails : []);
+
+        const tabs = document.createElement('div');
+        tabs.className = 'nv-gh-ins-tabs';
+        const tabCanCo = document.createElement('button');
+        tabCanCo.type = 'button';
+        tabCanCo.className = 'nv-gh-ins-tab active';
+        tabCanCo.textContent = 'Căn cơ';
+        const tabKm = document.createElement('button');
+        tabKm.type = 'button';
+        tabKm.className = 'nv-gh-ins-tab';
+        tabKm.textContent = 'Kinh mạch';
+        tabs.appendChild(tabCanCo);
+        tabs.appendChild(tabKm);
+
+        const bodyWrap = document.createElement('div');
+        bodyWrap.style.display = 'flex';
+        bodyWrap.style.flexDirection = 'column';
+        bodyWrap.style.gap = '6px';
+
+        const mkRow = (label, val) => {
           const row = document.createElement('div');
           row.className = 'nv-gh-stat-row';
           const lb = document.createElement('span');
           lb.textContent = label;
+          const vl = document.createElement('b');
+          vl.textContent = String(val);
           row.appendChild(lb);
-          if (label === 'Mảnh đã khảm' && detailsArr.length > 0) {
-            const wrap = document.createElement('div');
-            wrap.className = 'nv-gh-chips';
+          row.appendChild(vl);
+          return row;
+        };
+
+        const renderCanCo = () => {
+          tabCanCo.classList.add('active');
+          tabKm.classList.remove('active');
+          bodyWrap.textContent = '';
+          const rows = [
+            ['Cảnh giới', profile?.fullRealm || rNv?.fullRealm || s.realm || profile?.realm || '—'],
+            ['Khí huyết', s.khiHuyet || '—'],
+            ['Pháp lực', s.phapLuc || '—'],
+            ['Tốc độ', s.tocDo || '—'],
+            ['Hộ thể', s.hoThe || '—'],
+            ['Linh lực', s.linhLuc || '—'],
+            ['Chiêu thức', s.chieuThuc || '—'],
+            ['Ngự linh', rNv?.nguLinh || s.nguLinh || '—'],
+            ['Chiến tích Tỉ thí', rNv?.duelRecord || s.duelRecord || '0 thắng · 0 thua'],
+          ];
+          if (rNv?.tuoi !== undefined) rows.splice(1, 0, ['Tuổi', `${rNv.tuoi}`]);
+          if (rNv?.linhThach !== undefined) {
+            let ltStr = String(rNv.linhThach);
+            try { ltStr = Math.floor(rNv.linhThach).toLocaleString('vi-VN'); } catch {}
+            rows.push(['Linh thạch', ltStr]);
+          }
+          for (const [label, val] of rows) bodyWrap.appendChild(mkRow(label, val));
+        };
+
+        const renderKm = () => {
+          tabKm.classList.add('active');
+          tabCanCo.classList.remove('active');
+          bodyWrap.textContent = '';
+          bodyWrap.appendChild(mkRow('Huyệt đạo', s.kinhMach || (rNv?.kmTotal ? `${rNv.kmOpen}/${rNv.kmTotal} huyệt thông` : '—')));
+          if (detailsArr.length > 0) {
+            const grid = document.createElement('div');
+            grid.className = 'nv-gh-km-grid';
             for (const det of detailsArr) {
-              const chip = document.createElement('button');
-              chip.type = 'button';
-              chip.className = 'nv-gh-chip';
-              chip.textContent = String(det.name || 'Bảo vật');
-              chip.addEventListener('click', (e) => {
+              const tile = document.createElement('button');
+              tile.type = 'button';
+              tile.className = 'nv-gh-km-tile';
+              const b = document.createElement('b');
+              b.textContent = String(det.name || 'Bảo vật');
+              const sp = document.createElement('span');
+              sp.textContent = [det.pham, det.he].filter(Boolean).join(' · ') || '—';
+              tile.appendChild(b);
+              tile.appendChild(sp);
+              tile.addEventListener('click', (e) => {
                 e.stopPropagation();
                 openItemTip(det);
               });
-              wrap.appendChild(chip);
+              grid.appendChild(tile);
             }
-            row.appendChild(wrap);
+            bodyWrap.appendChild(grid);
           } else {
-            const vl = document.createElement('b');
-            vl.textContent = String(val);
-            row.appendChild(vl);
+            bodyWrap.appendChild(mkRow('Mảnh đã khảm', s.kinhMachItems || 'Chưa khảm'));
           }
-          inspectBody.appendChild(row);
-        }
+        };
+
+        tabCanCo.addEventListener('click', renderCanCo);
+        tabKm.addEventListener('click', renderKm);
+
+        inspectBody.appendChild(tabs);
+        inspectBody.appendChild(bodyWrap);
+        renderCanCo();
         inspectBackdrop.classList.add('open');
       };
 
@@ -1987,7 +2221,7 @@
                 type: 'inspect_res',
                 reqId: data.reqId,
                 toId: data.fromId,
-                profile: { id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats },
+                profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv, stats: snap.stats },
               });
             } else if (data.type === 'inspect_res' && data.profile) {
               openInspect(data.profile);
@@ -2016,8 +2250,14 @@
             } else if (data.type === 'duel_action' && activeDuel && data.duelId === activeDuel.id) {
               if (myServerId && data.fromId === myServerId) return;
               applyDuelAction(false, data.action);
+            } else if (data.type === 'duel_pvp_msg' && activeDuel && data.duelId === activeDuel.id) {
+              if (myServerId && data.fromId === myServerId) return;
+              if (typeof pvpMsgHandler === 'function' && typeof data.payload === 'string') {
+                try { pvpMsgHandler(data.payload); } catch {}
+              }
             } else if (data.type === 'duel_end' && activeDuel && data.duelId === activeDuel.id && !activeDuel.ended) {
               if (myServerId && data.fromId === myServerId) return;
+              if (typeof pvpCloseHandler === 'function') { try { pvpCloseHandler(); } catch {} }
               finishDuel(true, String(data.reason || 'Đối phương đã rời lôi đài.'), false);
             } else if (data.type === 'error') {
               const code = String(data.code || '');

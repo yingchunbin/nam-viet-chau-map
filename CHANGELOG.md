@@ -11,6 +11,21 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.4.1]
+
+### Thay đổi
+- Mở thẳng lôi đài **Tỉ thí giao hữu** theo đúng màn giao chiến thủy mặc của trò chơi gốc (giữ trọn hiệu ứng chiêu thức, lượt đánh và không mất đồ hay thương thế).
+- Tự động thu gọn khung truyền âm khi bước vào lôi đài để quan sát trọn vẹn trận đấu.
+
+## [1.4.0]
+
+### Thêm mới
+- Nâng cấp **Hồ Sơ** đạo hữu theo giao diện giấy cổ 2 thẻ (**Căn cơ** | **Kinh mạch**) chỉ xem: hiển thị đầy đủ chỉ số, lưới huyệt đạo và thẻ chi tiết bảo vật khi chạm vào mảnh đã khảm.
+- Mở đường kết nối lôi đài **Tỉ thí giao hữu** theo chuẩn giao chiến gốc của trò chơi (giữ nguyên độ an toàn không mất đồ hay thương thế).
+
+### Sửa lỗi
+- Sửa hiển thị phẩm cấp bảo vật (**Phàm**, **Hoàng**, **Huyền**, **Địa**, **Thiên**, **Tiên**, **Hư**, **Đạo**, **Thượng Tiên phẩm**) cho chính xác.
+
 ## [1.3.0]
 
 ### Thêm mới
