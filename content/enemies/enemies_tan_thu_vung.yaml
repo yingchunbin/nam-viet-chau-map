@@ -1,0 +1,523 @@
+- id: enemy.nam_viet_cho_rung_tay_nguyen
+  ten: Chó Rừng Đại Ngàn
+  loai: yeu_thu
+  canh_gioi: 0
+  he:
+  - tho
+  - phong
+  chieu:
+  - chieu.can_xe
+  - chieu.vo
+  than_phap: 13
+  dia_hinh:
+  - rung_ram
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Giống sói đỏ chân cao săn mồi theo bầy dưới tán rừng khộp Tây Nguyên, tiếng
+    hú lanh lảnh báo hiệu cho cả đàn vây ráp.
+  roi:
+  - linh_thach: 6
+  - tu_vi: 0.3
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.8
+  ho_quai: ho_quai.giac_thu
+  he_so_suc:
+    khi_huyet: 0.5
+    sat_thuong: 0.72
+- id: enemy.nam_viet_ret_nui_ngoc_linh
+  ten: Rết Núi Ngọc Linh
+  loai: yeu_thu
+  canh_gioi: 0
+  he:
+  - moc
+  - am
+  chieu:
+  - chieu.doc_phan_phun
+  - chieu.can_xe
+  than_phap: 12
+  dia_hinh:
+  - rung_ram
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Rết đá dài bằng sải tay ẩn dưới lớp lá mục vùng chân núi Ngọc Linh, nọc độc
+    khiến người mới nhập đạo tê liệt nửa thân.
+  roi:
+  - linh_thach: 7
+  - tu_vi: 0.35
+  ho_quai: ho_quai.doc_trung
+  he_so_suc:
+    khi_huyet: 0.55
+    sat_thuong: 0.72
+- id: enemy.nam_viet_heo_rung_rang_nanh_tay_nguyen
+  ten: Lợn Lòi Răng Nanh Tây Nguyên
+  loai: yeu_thu
+  canh_gioi: 1
+  he:
+  - tho
+  chieu:
+  - chieu.can_xe
+  - chieu.gam_thet
+  than_phap: 12
+  dia_hinh:
+  - rung_ram
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Dã thú da dày như thiết giáp, cặp nanh cong vút húc bật cả gốc cây cổ thụ
+    mỗi khi nổi giận.
+  roi:
+  - linh_thach: 20
+  - tu_vi: 0.75
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  ho_quai: ho_quai.giac_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_vooc_tinh_chu_yang_sin
+  ten: Vượn Đá Chư Yang Sin
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 1
+  he:
+  - phong
+  - tho
+  chieu:
+  - chieu.vo
+  - chieu.toai_thach_trao
+  than_phap: 15
+  dia_hinh:
+  - son_mach
+  - rung_ram
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Linh viên lông bạc truyền đời hút sương núi Chư Yang Sin, thân pháp nhanh
+    nhẹn, thường ném đá tảng từ trên cành cao.
+  roi:
+  - linh_thach: 28
+  - tu_vi: 0.9
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.9
+  ho_quai: ho_quai.ho_chu_thu
+  tag:
+  - linh_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_bao_gam_dai_ngan
+  ten: Báo Gấm Đại Ngàn
+  loai: yeu_thu
+  canh_gioi: 2
+  he:
+  - phong
+  - hoa
+  chieu:
+  - chieu.vo
+  - chieu.can_xe
+  - chieu.gam_thet
+  than_phap: 16
+  dia_hinh:
+  - rung_ram
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Mãnh thú ẩn mình trên chạc cây rừng già, vồ mồi trong chớp mắt không một
+    tiếng động, móng vuốt sắc lẹm tựa lưỡi dao.
+  roi:
+  - linh_thach: 58
+  - tu_vi: 1.5
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.9
+  ho_quai: ho_quai.bao
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_tho_co_su_ta_dung
+  ten: Cổ Sư Tà Đùng
+  loai: tu_si
+  canh_gioi: 2
+  he:
+  - moc
+  - am
+  chieu:
+  - chieu.ngu_doc_vu
+  - chieu.doc_nha_giao
+  than_phap: 13
+  dia_hinh:
+  - rung_ram
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Tán tu sa ngã lén lút nuôi cổ trùng bằng oán khí nơi rừng sâu Tà Đùng, chuyên
+    rình rập cướp dược liệu của người đi săn.
+  roi:
+  - linh_thach: 65
+  - tu_vi: 1.6
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_voi_chien_don_ban
+  ten: Tượng Vương Đá Bản Đôn
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 3
+  he:
+  - tho
+  - kim
+  chieu:
+  - chieu.bi_hi_phu_bi
+  - chieu.bi_hi_thach_than
+  - chieu.gam_thet
+  than_phap: 11
+  dia_hinh:
+  - rung_ram
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Thần tượng cổ xưa sống bên sông Sêrêpốk, lớp da hóa thạch cứng như đồng đen,
+    mỗi bước chân làm rung chuyển cả thung lũng.
+  roi:
+  - linh_thach: 240
+  - tu_vi: 2.8
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.95
+  ho_quai: ho_quai.giac_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_ho_mang_chua_mang_den
+  ten: Hổ Mang Chúa Măng Đen
+  loai: yeu_thu
+  canh_gioi: 3
+  he:
+  - moc
+  - am
+  chieu:
+  - chieu.doc_phan_phun
+  - chieu.van_trung_phe_kim
+  - chieu.co_doc_xam_mach
+  than_phap: 15
+  dia_hinh:
+  - rung_ram
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Xà yêu mang mào đỏ rực ẩn trong màn sương lạnh Măng Đen, nọc độc ăn mòn cả
+    hộ thể linh khí của tu sĩ Kết Đan.
+  roi:
+  - linh_thach: 220
+  - tu_vi: 2.6
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.95
+  ho_quai: ho_quai.doc_trung
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_loi_ung_yaly
+  ten: Lôi Ưng Thác Yaly
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 4
+  he:
+  - loi
+  - phong
+  chieu:
+  - chieu.quy_nguu_loi_giac
+  - chieu.phi_liem_quyen_phong
+  - chieu.trao_phong_truong_khieu
+  than_phap: 18
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Hung cầm sải cánh hai trượng làm tổ trên vách đá thác Yaly, mỗi lần vỗ cánh
+    lại kéo theo sấm sét và cuồng phong.
+  roi:
+  - linh_thach: 620
+  - tu_vi: 5.2
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  ho_quai: ho_quai.duc_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_ca_sau_pha_tam_giang
+  ten: Ngạc Ngư Phá Tam Giang
+  loai: yeu_thu
+  canh_gioi: 0
+  he:
+  - thuy
+  - tho
+  chieu:
+  - chieu.can_xe
+  - chieu.u_thuy_trao
+  than_phap: 11
+  dia_hinh:
+  - ho_nuoc
+  - dam_lay
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Sấu đầm nước lợ ẩn dưới lớp bèo tây vùng phá Tam Giang, chuyên phục kích
+    thuyền nan đi ngang lúc chạng vạng.
+  roi:
+  - linh_thach: 6
+  - tu_vi: 0.3
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.8
+  ho_quai: ho_quai.thuy_thu
+  he_so_suc:
+    khi_huyet: 0.54
+    sat_thuong: 0.75
+- id: enemy.nam_viet_hai_tac_cua_tung
+  ten: Thủy Phỉ Cửa Tùng
+  loai: tu_si
+  canh_gioi: 0
+  he:
+  - thuy
+  chieu:
+  - chieu.sat_chieu
+  - chieu.phap_thuat
+  than_phap: 12
+  dia_hinh:
+  - bo_bien
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Đám giặc biển lén tụ tập nơi ghềnh đá Cửa Tùng, cướp hàng thuyền buôn và
+    hành khách qua đường.
+  roi:
+  - linh_thach: 8
+  - tu_vi: 0.35
+  he_so_suc:
+    khi_huyet: 0.54
+    sat_thuong: 0.75
+- id: enemy.nam_viet_vuon_trang_bach_ma
+  ten: Bạch Viên Đỉnh Bạch Mã
+  loai: yeu_thu
+  canh_gioi: 1
+  he:
+  - phong
+  - moc
+  chieu:
+  - chieu.vo
+  - chieu.thanh_dang_kich
+  than_phap: 15
+  dia_hinh:
+  - son_mach
+  - rung_ram
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Vượn trắng hút linh khí đỉnh Bạch Mã, biết nhặt nhánh cây khô múa thành côn
+    pháp đẩy lùi kẻ xâm phạm.
+  roi:
+  - linh_thach: 22
+  - tu_vi: 0.8
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  ho_quai: ho_quai.ho_chu_thu
+  tag:
+  - linh_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_da_nhan_hai_van
+  ten: Dạ Xoa Đèo Hải Vân
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 1
+  he:
+  - am
+  - phong
+  chieu:
+  - chieu.am_phong
+  - chieu.oan_niem_trien_than
+  than_phap: 14
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Oán linh tích tụ từ xương khô lữ khách tử nạn trên đèo Hải Vân mây mù, tiếng
+    hú lạnh lẽo khiến ngựa chiến kinh hãi.
+  roi:
+  - linh_thach: 26
+  - tu_vi: 0.9
+  chung: ma
+  ho_quai: ho_quai.oan_linh
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_hong_linh_kiem_no
+  ten: Phản Đồ Hồng Lĩnh
+  loai: tu_si
+  canh_gioi: 2
+  he:
+  - kim
+  - phong
+  chieu:
+  - chieu.sat_chieu
+  - chieu.ho_the_chan_khi
+  - chieu.lieu_thuong
+  than_phap: 14
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Đệ tử bị trục xuất khỏi Hồng Lĩnh Kiếm Các vì trộm tàn quyển kiếm phổ, ẩn
+    nấp ven đường núi cướp bóc tu sĩ qua lại.
+  roi:
+  - linh_thach: 62
+  - tu_vi: 1.6
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_quy_nham_ngu_hanh_son
+  ten: Thạch Khôi Ngũ Hành Sơn
+  loai: yeu_thu
+  canh_gioi: 2
+  he:
+  - tho
+  - kim
+  chieu:
+  - chieu.bi_hi_thach_than
+  - chieu.toai_thach_trao
+  than_phap: 10
+  dia_hinh:
+  - son_mach
+  - hang_dong
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Khôi lỗi đá cổ còn sót lại trong hang động Ngũ Hành Sơn, tự động thức tỉnh
+    khi cảm nhận linh khí người lạ bước vào trận.
+  roi:
+  - linh_thach: 68
+  - tu_vi: 1.7
+  ho_quai: ho_quai.moc_khoi
+  tag:
+  - khoi_loi
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_huyet_sat_tham_ma
+  ten: Huyết Sát Thích Khách
+  loai: tu_si
+  canh_gioi: 3
+  he:
+  - am
+  - hoa
+  chieu:
+  - chieu.loan_phach_dao
+  - chieu.nhiep_hon
+  - chieu.ho_the_chan_khi
+  than_phap: 16
+  dia_hinh:
+  - son_mach
+  - rung_ram
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Sát thủ áo đen của Huyết Sát Ma Tông chuyên phục kích các đoàn hộ tiêu và
+    đệ tử chính phái dọc đường Trường Lũy.
+  roi:
+  - linh_thach: 250
+  - tu_vi: 2.9
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_hoa_ly_ly_son
+  ten: Hỏa Ly Đảo Lý Sơn
+  loai: yeu_thu
+  canh_gioi: 3
+  he:
+  - hoa
+  - tho
+  chieu:
+  - chieu.liet_diem_trac
+  - chieu.tat_phuong_lieu_nguyen
+  than_phap: 15
+  dia_hinh:
+  - bo_bien
+  - son_mach
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Yêu hồ sinh ra từ miệng núi lửa tắt trên đảo Lý Sơn, đuôi bùng cháy ngọn
+    lửa xanh lam đốt rụi cả thuyền gỗ từ xa.
+  roi:
+  - linh_thach: 260
+  - tu_vi: 3.0
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.95
+  ho_quai: ho_quai.ho_chu_thu
+  tag:
+  - linh_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_loi_long_truong_son
+  ten: Lôi Giao Trường Sơn Đông
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 4
+  he:
+  - loi
+  - thuy
+  chieu:
+  - chieu.quy_nguu_loi_de
+  - chieu.ly_long_vi_tao
+  - chieu.ly_long_uy
+  than_phap: 16
+  dia_hinh:
+  - son_mach
+  - ho_nuoc
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Giao long ẩn mình dưới vực sâu Trường Sơn Đông, quanh năm hấp thụ thiên lôi
+    tại Thung Lũng Đá Nhảy mà hóa thành lôi mạch.
+  roi:
+  - linh_thach: 640
+  - tu_vi: 5.5
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  ho_quai: ho_quai.long_due
+  tag:
+  - than_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82

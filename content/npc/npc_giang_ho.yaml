@@ -1,0 +1,269 @@
+- id: npc.nam_viet_muc_da_lao_nhan
+  ten: Mục Dã Lão Nhân
+  loai: cao_nhan
+  goi: Lão Dã Tẩu Bến Đò
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 0
+  - 1
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 85
+  - 120
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 5
+  nghe: luyen_dan
+  kieu: tan_tu
+  dich: enemy.du_hiep_khach
+  que_id: dd.thang_long
+  tinh: Lão phu bán trà lá vối bên bến đò Nhị Hà, tay chân chai sần nhưng ánh mắt sáng quắc. Lão thuộc lòng cổ sử sông núi và dấu tích thảo dược khắp năm vùng, thường giao việc vặt cho hậu bối để rèn tâm tính.
+  muon: Tìm được người trẻ bền chí nối tiếp việc thu thập Mảnh Tàng Bảo Đồ Lạc Hồng thất lạc.
+  loi_gap: Lão già rót chén trà lá vối bốc khói nghi ngút, nheo mắt nhìn ngươi từ đầu tới chân. "Đường tu tiên dài lắm, trẻ con đừng vội khinh chuyện hái thuốc đưa thư. Chịu khó làm giúp lão vài việc, Dã Tẩu Tín Vật này chẳng bạc đãi ngươi đâu."
+  bi_mat: Dưới gầm chõng tre bán trà của lão giấu một cuộn da dê chép mật chỉ từ thời tiền triều.
+
+- id: npc.nam_viet_lao_an_may_cai_rang
+  ten: Trần Khất Cái
+  loai: cao_nhan
+  goi: Lão Ăn Mày Bến Cái Răng
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 0
+  - 2
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 95
+  - 140
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 2
+  kieu: the_tu
+  dich: enemy.thiet_quyen_khach
+  que_id: dd.phuong_thi_cai_rang
+  tinh: Hành khất áo vá ngồi vắt vẻo trên mũi ghe chợ nổi Cái Răng, miệng lẩm bẩm câu hát đồng dao. Người đời tưởng lão điên dại, kỳ thực một quyền vỗ xuống mặt nước đủ khiến sóng Cửu Long dạt ra ba trượng.
+  muon: Gặp được kẻ tâm địa ngay thẳng giữa chốn phồn hoa để truyền lại một thức chưởng pháp cổ.
+  loi_gap: Lão ăn mày giơ chiếc bát sứt mẻ về phía ngươi, cười hề hề lộ hàm răng sún. "Cậu ấm cô chiêu đi ngang qua đây, bố thí cho lão bát cơm nguội hay vài đồng kẽm đi. Biết đâu đổi lại được mấy chiêu phòng thân dọc đường gió bụi."
+  bi_mat: Lão từng là tổng đà chủ một nhánh Cái Bang phương Nam, tự phế công lực để tu pháp môn Hóa Phàm.
+
+- id: npc.nam_viet_tham_bat_quy
+  ten: Thẩm Bất Quy
+  loai: cao_nhan
+  goi: Kiếm Si Hoài Phố
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 2
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 210
+  - 340
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 3
+    hiem: 3
+  kieu: kiem
+  dich: enemy.thanh_phong_kiem_tu
+  que_id: dd.hoai_pho
+  tinh: Kiếm khách phong trần quanh năm khoác áo vải sờn vai, sau lưng đeo thanh kiếm gỗ bọc vải thô. Hắn say khướt ở tửu phường Hoài Phố từ sáng tới tối, nhưng hễ nhắc tới kiếm đạo thì ánh mắt sắc như sương thu.
+  muon: Uống cạn một vò rượu ngon và tìm được đối thủ đủ sức đỡ ba kiếm gỗ của mình.
+  loi_gap: Gã kiếm khách gục đầu bên vò rượu cạn, ngẩng lên lau mép cười khẩy. "Tiểu hữu tới trả nợ rượu giùm ta hay tới hỏi kiếm? Nói trước nhé, rượu dở thì ta không thèm rút kiếm, còn người nhát gan thì đừng đứng trước mặt ta."
+  bi_mat: Thanh kiếm gỗ bọc vải thô thực chất phong ấn một luồng Kiếm Ý cổ xưa từ đỉnh Hồng Lĩnh.
+
+- id: npc.nam_viet_bach_moc_nuong_tu
+  ten: Bạch Mộc Nương Tử
+  loai: cao_nhan
+  goi: Dược Nương Tầm Trầm
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 2
+  - 5
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 180
+  - 320
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 5
+  nghe: luyen_dan
+  kieu: phap
+  dich: enemy.moc_su_lam_chuong
+  que_id: dd.rung_u_minh_thuong
+  tinh: Nữ đan sư ẩn thế giữa rừng tràm U Minh, thường chèo chiếc xuồng độc mộc đi hái trầm hương và hoa tràm. Nàng dùng địa hỏa dịu nhẹ luyện đan, ghét cay ghét đắng hạng tu sĩ ngụy quân tử.
+  muon: Sưu tầm đủ các vị linh thảo kỳ dị vùng đầm lầy để hoàn thiện bộ đan phương giải bách độc.
+  loi_gap: Giữa làn sương sớm bảng lảng hương trầm, bóng áo trắng trên chiếc xuồng nhỏ khẽ dừng mái chèo. "Rừng U Minh chướng khí nặng, người lạ bước vào mười phần hết chín là lạc lối. Ngươi mang theo linh thảo hay mang theo lòng tham?"
+  bi_mat: Nàng giữ trong tay công thức luyện Ngũ Cổ Giải Chướng Hoàn thất truyền của Nam Dược.
+
+- id: npc.nam_viet_mac_but_tien_sinh
+  ten: Mặc Bút Tiên Sinh
+  loai: cao_nhan
+  goi: Bách Hiểu Sinh Hoài Phố
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 1
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 150
+  - 290
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_loi: 3
+    trong_nghia: 3
+  kieu: nho
+  dich: enemy.dai_nho_truc_khe
+  que_id: dd.hoai_pho
+  tinh: Thư sinh áo chàm ngồi ở góc lầu trà thương cảng Hoài Phố, tay không rời bút lông và xấp thẻ tre. Mọi biến động của Giang Hồ Bảng, giờ mở bí cảnh hay tung tích Boss Hoàng Kim đều được ông ghi chép không sót một chữ.
+  muon: Chép trọn bộ phong thổ ký và anh hùng phổ của cả năm vùng đất Nam Việt.
+  loi_gap: Thư sinh khép cuốn sổ tre, đặt nghiên mực xuống bàn gỗ lim rồi mỉm cười nhã nhặn. "Tin tức trên giang hồ cũng như nước thủy triều, biết sớm một khắc là nắm phần thắng. Đạo hữu muốn hỏi tung tích cao nhân, hay muốn giải mã mảnh tàn đồ trong tay?"
+  bi_mat: Ông là truyền nhân đời thứ bảy của Thiên Cơ Các ẩn danh giữa chợ búa phồn hoa.
+
+- id: npc.nam_viet_xich_thiet_lao_to
+  ten: Xích Thiết Lão Tổ
+  loai: cao_nhan
+  goi: Cổ Lò Khí Sư
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 3
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 380
+  - 560
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 2
+  nghe: luyen_bao
+  kieu: the_tu
+  dich: enemy.khi_ton_van_bao
+  que_id: dd.hong_linh_tien_tong
+  tinh: Lão thợ rèn râu tóc cháy sém sống dưới chân núi Hồng Lĩnh, cả đời chỉ nhận rèn cuốc cày cho dân làng. Nhưng hễ thấy Thiên Ngoại Huyền Thiết hay Đồng Cổ Tàn Phiến, mắt lão lại rực sáng như lửa lò nghìn năm.
+  muon: Khai lò thêm một lần nữa để đúc ra thanh thần binh đủ sức chém đứt xiềng xích thiên kiếp.
+  loi_gap: Tiếng búa nện xuống đe sắt vang rền cả sườn núi, lão thợ rèn quệt mồ hôi trên trán rồi gầm nhẹ. "Sắt thường thì ra chợ mà mua, đừng làm mất công lão già này quạt than! Trừ phi ngươi mang được kỳ kim dị thạch tới đây thử lửa."
+  bi_mat: Ngọn lửa trong cổ lò của lão là tàn hỏa dẫn từ mạch địa hỏa dưới đáy Hồng Lĩnh.
+
+- id: npc.nam_viet_to_cam_nu_tu
+  ten: Tố Cầm Nữ Tử
+  loai: cao_nhan
+  goi: Đàn Đáy Ẩn Sĩ
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 4
+  - 7
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 420
+  - 650
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: phap
+  dich: enemy.nhac_ton_than_chung
+  que_id: dd.ho_tay
+  tinh: Tán tu âm luật thường ngồi gảy đàn đáy bên đình cổ ven hồ những đêm trăng sáng. Tiếng đàn của nàng lúc êm ái xoa dịu Tâm Ma cho người sắp Độ Kiếp, lúc dồn dập như sóng gầm khiến kẻ tà tâm vỡ nát thần hồn.
+  muon: Tìm được tri âm hiểu trọn khúc Thanh Liên Tẩy Trần Khúc giữa thế gian ồn ã.
+  loi_gap: Tiếng tơ đồng khẽ ngân rồi lắng xuống giữa mặt hồ tĩnh lặng, nữ tử áo lam không ngoái đầu lại. "Khí tức của đạo hữu còn vương sát khí quá nặng. Ngồi xuống nghe hết một khúc đàn đáy này đi, biết đâu Tâm Ma trong lòng sẽ tự tan."
+  bi_mat: Cây đàn đáy nàng ôm là gỗ ngô đồng bị thiên lôi đánh trúng, bên trong khắc trọn bộ Tố Nữ Tâm Pháp.
+
+- id: npc.nam_viet_thach_tuong_lao_nhan
+  ten: Thạch Tượng Lão Nhân
+  loai: cao_nhan
+  goi: Thủ Lăng Cổ Sĩ
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 700
+  - 980
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: the_tu
+  dich: enemy.tran_nhac_chan_quan
+  que_id: dd.dai_ngan_tong
+  tinh: Ông lão mù ngồi gác trước cổ tháp rêu phong giữa đại ngàn, tay chống cây trượng tre mòn bóng. Chỉ cần gõ trượng xuống phiến đá và lắng nghe tiếng gió lùa, lão đã đoán trọn căn cơ tu vi và vết nứt đạo cơ của người đối diện.
+  muon: Chờ ngày cổ trận thượng cổ mở khóa để truyền lại bí quyết Hóa Phàm cho bậc đại năng hữu duyên.
+  loi_gap: Cây trượng tre khẽ gõ ba tiếng cốc cốc lên bậc đá rêu, lão già mù nghiêng tai lắng nghe nhịp bước chân ngươi. "Mắt thịt nhìn hình tướng, mắt tâm mới thấy Đạo cơ. Tu vi cao mà gốc rễ lung lay, sao bước qua nổi cửa ải Hóa Phàm?"
+  bi_mat: Lão chính là thủ hộ giả cuối cùng của cổ trận trấn giữ linh mạch Đại Ngàn.
+
+- id: npc.nam_viet_mac_cuong_vu_lao
+  ten: Mặc Cương Vu Lão
+  loai: cao_nhan
+  goi: Đại Ngàn Vu Lão
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 2
+  - 6
+  tieu_canh_gioi:
+  - 0
+  - 3
+  tuoi:
+  - 260
+  - 450
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 2
+  nghe: luyen_dan
+  kieu: phap
+  dich: enemy.ngu_doc_truong_lao
+  que_id: dd.ngoc_linh_tien_tong
+  tinh: Cổ sư đại ngàn luôn mang bên hông ống trúc nuôi ngũ cổ. Tuy tu luyện độc cổ nhưng lão chưa từng hại người vô tội, chuyên dùng cổ trùng hút độc cứu thương, giải chướng khí rừng sâu và chế ám khí phòng thân.
+  muon: Chứng minh với thiên hạ rằng cổ thuật Nam Việt là đạo dưỡng sinh chứ chẳng phải tà ma ngoại đạo.
+  loi_gap: Trong ống trúc bên hông lão vọng ra tiếng sột soạt khe khẽ, lão vuốt chòm râu bạc cười khàn. "Người miền xuôi cứ nghe tới chữ Cổ là sợ mất mật. Kỳ thực độc rắn độc rết cũng do trời đất sinh ra, biết chế ngự thì chính là linh dược cứu mạng."
+  bi_mat: Trong ống trúc thứ năm của lão nuôi một con Kim Tằm Cổ trăm năm giúp hóa giải mọi loại kỳ độc.
+
+- id: npc.nam_viet_hai_lao_gia
+  ten: Hải Lão Gia
+  loai: cao_nhan
+  goi: Ngư Ông Biển Đông
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 620
+  - 900
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 2
+  kieu: tan_tu
+  dich: enemy.phuc_hai_dao_chu
+  que_id: dd.dao_phu_quoc
+  tinh: Ngư ông da đồng cổ quanh năm neo thuyền ở bến Phú Quốc. Lão thuộc lòng từng luồng hải lưu, cơn bão ngầm và quy luật thủy triều Biển Đông, từng một mái chèo đưa thuyền vượt sương mù tới tận Hải Nhãn cổ xưa.
+  muon: Tìm một hậu bối gan dạ cùng ra khơi khám phá phế tích đáy biển lúc nhật thực.
+  loi_gap: Lão ngư ông nhả khói thuốc lào, nhìn xa xăm ra mặt biển đang nổi sóng bạc đầu. "Biển Đông không chỉ có cá tôm đâu tiểu tử. Khi thủy triều rút vào ngày nhật thực, dưới làn nước xanh kia lộ ra cả một thế giới cổ xưa mà đám tu sĩ đất liền nằm mơ cũng chẳng thấy."
+  bi_mat: Chiếc la bàn đồng rỉ sét trên mũi thuyền lão luôn chỉ thẳng về lối vào Hải Nhãn Nam Hải.

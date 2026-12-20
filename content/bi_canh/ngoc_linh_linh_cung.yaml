@@ -1,0 +1,343 @@
+- id: ban_do_mau.nam_viet_ngoc_linh
+  land: '#d2e2d4'
+  heightInk:
+  - 48
+  - 76
+  - 54
+  - 0.24
+  biomeWash: 0.3
+  outside:
+    kind: paper
+    color: '#e6ece4'
+  void: ink
+  reliefFilter: sepia(0.14) saturate(1.12)
+  paperGrain: 0.25
+  ink:
+  - 52
+  - 76
+  - 56
+  shore: rgba(52,76,56,0.86)
+  water:
+    fill: '#c8e4dc'
+    edge: rgba(52,76,56,0.82)
+  sketch:
+    woods: 0.55
+    contours: 0.45
+    river: 1
+    cliffs: 0.35
+  script: nam_viet_ngoc_linh
+- id: ban_do.nam_viet_ngoc_linh
+  ten: Ngọc Linh Linh Cung
+  dat:
+    hinh: thung_lung
+  bang_tra: duoc_vien
+  ho: true
+  song: 2
+  phong_cach: nam_viet_ngoc_linh
+- id: bc.khuon.nam_viet_ngoc_linh
+  ten: Ngọc Linh Linh Cung
+  loai: ev.nam_viet_ngoc_linh_cua
+  ban_do: ban_do.nam_viet_ngoc_linh
+  so_khu:
+  - 9
+  - 12
+  han_ngay: 34
+  ty_le: 1
+  kieu_khu:
+    duoc: 3
+    thu: 3
+    cam: 2
+  hieu_ung:
+    linh_khi: 2.5
+    cam_bay: 1
+    ap_che: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_ngoc_linh_loi
+  luat: khi_khong_hoi
+  dac_trung: duoc_chin
+  nguoi:
+  - 2
+  - 3
+  dia_danh:
+    cua:
+    - Pơ-Mu Vân Môn
+    - Ngọc Sương Khẩu
+    - Đại Ngàn Thạch Môn
+    duoc:
+    - Vạn Niên Sâm Viên
+    - Linh Chi Thung Lũng
+    - Cam Lộ Dược Điền
+    thu:
+    - Mộc Tinh Cổ Lâm
+    - Sơn Quân Động
+    - Linh Viên Sào
+    cam:
+    - Thụ Hải Mê Trận
+    - Ngọc Linh Tỏa Khí Trận
+    dien:
+    - Dược Vương Cổ Điện
+    - Tùng Bách Đan Các
+    duong:
+    - Vân Sương Kiều
+    - Tùng Lâm Đạo
+    dan:
+    - Thái Y Thạch Xá
+    - Dược Đồng Cư
+    loi:
+    - Ngọc Linh Tâm Điện
+    - Thái Cổ Thần Sâm Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ds_sam_ngoc_linh_dai_ngan
+      '2':
+      - item.nam_viet_dd_duoc_sam_ngoc_linh_ngan_nam
+      '3':
+      - item.nam_viet_ld_tay_nguyen_co_thu_tam
+      - item.nam_viet_dp_truong_son_than_moc_dan
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Dược Vương Bi
+      - Pơ-Mu Cổ Ký
+      - Đại Ngàn Linh Văn
+      loi:
+      - 'Thân cây cổ thụ khắc chữ: "Hái sâm chừa gốc, nhổ cỏ chừa rễ, linh cung tự
+        mở."'
+      - 'Bia đá rêu xanh: "Hương sâm đậm nhất không ở vườn ngoài mà ở khe suối sau
+        điện."'
+      - 'Lời dặn của Dược Tiên: "Dùng tâm tĩnh lắng nghe mạch nhựa chảy trong đá."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Thần Sâm Đài
+      - Cam Lộ Đài
+      - Thanh Mộc Đài
+    thu_ve: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+    loi_mo: Hương sâm ngàn năm ngưng tụ thành sương ngọc, hòm gỗ pơ-mu tự động hé
+      mở.
+- id: ev.nam_viet_ngoc_linh_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Ngọc Linh Linh Cung
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 4
+    - 7
+    the_luc:
+    - tay_nguyen
+  requires:
+    dia_danh: dd.bi_canh_ngoc_linh_linh_cung
+    canh_gioi: '>= 4'
+  limits:
+    hoi_chieu_nam: 6
+  text: 'Giữa tầng mây mù dày đặc trên sườn núi Ngọc Linh, tán rừng pơ-mu cổ thụ bỗng
+    rẽ sang hai bên, để lộ cổng đá rêu phong tỏa mùi hương sâm cổ ngào ngạt. Tương
+    truyền đây là dược cung thiên nhiên nơi đại năng Tây Nguyên thuở xưa trồng kỳ
+    hoa dị thảo.
+
+    '
+  choices:
+  - text: Xuyên qua màn sương ngọc bích bước vào Linh Cung
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_ngoc_linh
+  - text: Đánh dấu tọa độ rồi rời bước chờ thời cơ khác
+    effects: []
+- id: ev.nam_viet_ngoc_linh_duoc
+  kind: su_kien
+  weight: 0
+  ten: Vườn Sâm Cổ Dưới Tán Pơ-Mu
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_ngoc_linh
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 4
+      - 6
+  text: 'Trong thung lũng khuất gió, đất mùn đen nhánh phủ đầy rêu xanh phát sáng
+    dịu nhẹ. Giữa vạt cỏ thuốc mọc lên một gốc {thao} rễ chằng chịt như nhân hình,
+    bên cạnh còn có một củ Sâm Ngọc Linh Đại Ngàn ngàn năm tuổi.
+
+    '
+  choices:
+  - text: Cẩn thận đào cả {thao} lẫn Sâm Ngọc Linh Đại Ngàn
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ds_tram_huong_khanh_hoa
+    - linh_thach:
+        bac: 4.5
+    - log: Ngươi dùng ngọc xẻng bọc rễ cẩn thận, thu hoạch trọn vẹn linh dược quý
+        hiếm.
+  - text: Chỉ hái phần thân {thao} và hấp thụ linh khí quanh vườn
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 45
+    - stat:
+        can_cot: 1
+        dao_tam: 1
+    - log: Lưu giữ gốc sâm giúp mạch rừng thông suốt, linh khí ùa vào kinh mạch ngươi.
+- id: ev.nam_viet_ngoc_linh_thu
+  kind: su_kien
+  weight: 0
+  ten: Thú Vương Đại Ngàn Tuần Dược
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_ngoc_linh
+  vars:
+    thu:
+      from: enemy
+      loai: yeu_thu
+      canh_gioi:
+      - 4
+      - 6
+      theo_dia_hinh: false
+  text: 'Từ sau tán dương xỉ cổ đại, {thu} bước ra với hơi thở nồng nặc mùi thảo mộc
+    linh khí. Nó gầm vang chấn động cả vạt rừng sương mù, hiển nhiên coi khu rừng
+    này là lãnh địa riêng.
+
+    '
+  choices:
+  - text: Xuất thủ trấn áp {thu}
+    effects:
+    - combat: '{thu}'
+      muc: thuong
+    - tu_vi: 55
+      if: won
+    - linh_thach:
+        bac: 5
+      if: won
+    - log: '{thu} khuất phục lùi sâu vào rừng rậm, để lại vài viên linh thạch trung
+        phẩm.'
+      if: won
+    - injury: 1
+      if: lost
+    - log: Thế công của {thu} quá mãnh liệt, ngươi đành lùi bước vào màn sương bảo
+        toàn thân thể.
+      if: lost
+  - text: Dùng Huyền Mộc Trà Tây Nguyên làm mồi nhử rồi lách qua
+    requires:
+      co_item: item.nam_viet_ds_huyen_moc_tra_tay_nguyen
+    effects:
+    - remove_item: item.nam_viet_ds_huyen_moc_tra_tay_nguyen
+    - stat:
+        khi_van: 2
+    - log: Mùi trà cổ mộc khiến {thu} say mê ngửi tìm, ngươi thừa cơ lướt qua bình
+        an vô sự.
+  - text: Thu liễm hơi thở, vòng qua khe suối
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_ngoc_linh_cam
+  kind: su_kien
+  weight: 0
+  ten: Cổ Trận Sương Độc Ngọc Linh
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_ngoc_linh
+  text: 'Phía trước là một dải thung lũng chìm trong sương mù ngũ sắc. Mùi hương thoạt
+    nghe ngọt ngào nhưng thần thức vừa chạm vào liền cảm thấy đầu óc quay cuồng —
+    đây là chướng khí trận do cây cổ thụ ngàn năm kết thành.
+
+    '
+  choices:
+  - text: Vận dụng thần thức dò tìm sinh môn xuyên qua sương độc
+    check:
+      chi_so: than_thuc
+      do_kho: 24
+    success:
+    - tu_vi: 50
+    - stat:
+        than_thuc: 2
+    - linh_thach:
+        bac: 5
+    - log: Ngươi nhìn thấu luồng gió núi, nhẹ nhàng bước qua sương độc không chút
+        tổn hao.
+    failure:
+    - injury: 1
+    - time: 0.03
+    - log: Chướng khí thấm vào hộ thể chân nguyên khiến ngươi choáng váng mất một
+        lúc mới thoát ra.
+  - text: Nuốt một viên Nam Dược Giải Độc Hoàn rồi xông thẳng qua
+    requires:
+      co_item: item.nam_viet_dp_giai_doc_u_minh
+    effects:
+    - remove_item: item.nam_viet_dp_giai_doc_u_minh
+    - tu_vi: 35
+    - log: Đan dược hóa giải sạch chướng khí, ngươi bước qua cổ trận như đi trên đất
+        bằng.
+  - text: Vận chuyển chân nguyên hộ thể, chậm rãi đi vòng qua vùng sương độc
+    effects:
+    - time: 0.03
+    - log: Ngươi tốn chút thời gian vòng qua vách đá, tránh được làn sương độc.
+- id: ev.nam_viet_ngoc_linh_loi
+  kind: su_kien
+  weight: 0
+  ten: Đàn Dược Cổ Thụ Ngàn Năm
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại lõi sâu nhất của Ngọc Linh Linh Cung, một gốc pơ-mu khổng lồ hóa thành
+    linh mộc thông thiên, dưới gốc đặt bệ ngọc chứa Sâm Ngọc Linh Ngàn Năm tỏa hào
+    quang xanh biếc. Bỗng thân cây chuyển động, Mộc Tinh Ngàn Năm Trường Sơn hiện
+    thân vung cành cổ thụ giáng xuống!
+
+    '
+  choices:
+  - text: Quyết chiến với Mộc Tinh Ngàn Năm đoạt chí bảo dược cung
+    effects:
+    - combat: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+      muc: tinh_anh
+    - add_item: item.nam_viet_dp_tu_linh_pha_quan_dan
+      if: won
+    - linh_thach:
+        bac: 12
+      if: won
+    - tu_vi: 120
+      if: won
+    - stat:
+        can_cot: 3
+        dao_tam: 2
+      if: won
+    - log: Mộc Tinh thu lại rễ cổ thụ hóa thành mộc tâm thuần khiết, ngươi thu hoạch
+        được Sâm Ngọc Linh Ngàn Năm!
+      if: won
+    - injury: 1
+      if: lost
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+      if: lost
+    - log: Cành cổ thụ giáng xuống như núi đổ, ngươi bị đẩy văng khỏi Linh Cung trong
+        gang tấc.
+      if: lost
+  - text: Chắp tay hành lễ trước cổ thụ rồi rời khỏi linh cung
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi không cưỡng cầu bảo vật, lặng lẽ rời khỏi núi rừng Ngọc Linh.

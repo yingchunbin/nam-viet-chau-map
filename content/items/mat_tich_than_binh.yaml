@@ -1,0 +1,1039 @@
+- id: item.nam_viet_mt_luc_thuy_vo_ngan
+  ten: Lục Thủy Vô Ngân Kiếm Phổ
+  loai: cong_phap
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - kim
+  hinh:
+  - AB.
+  - .AB
+  - .A.
+  tag:
+  - kiem
+  chieu:
+    ten: Lục Thủy Vô Ngân Kiếm
+    dang: cong
+    hoi: 2
+    he: thuy
+    scope: single
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.18
+      chance: 0.75
+    uy: 0.94
+    phi: 9
+  bi_dong:
+    toc_do: 0.48
+    ho_the: 0.027
+    khi_huyet: 0.033
+    chi_so:
+      than_phap: 2
+      ngo_tinh: 1
+  gia: 2800
+  mo_ta: Mật tịch Kiếm Tông lấy thế sóng gợn không dấu vết trên mặt hồ Lục Thủy làm căn bản, kiếm ra như nước chảy mây trôi. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_tq_luc_thuy_vo_ngan
+  ten: 'Tàn Quyển: Lục Thủy Vô Ngân Kiếm Phổ'
+  loai: nguyen_lieu
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 1120
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Lục Thủy Vô Ngân Kiếm Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_nhat_kiem_khai_thien
+  ten: Nhất Kiếm Khai Thiên Môn
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - kim
+  - phong
+  hinh:
+  - A.B.
+  - ABAB
+  - .AB.
+  tag:
+  - kiem
+  chieu:
+    ten: Nhất Kiếm Khai Thiên Môn
+    dang: cong
+    hoi: 3
+    he: kim
+    scope: single
+    effects: &id001
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    uy: 1.03
+    phi: 49
+  bi_dong:
+    toc_do: 1.08
+    ho_the: 0.056
+    khi_huyet: 0.056
+    chi_so:
+      than_phap: 5
+      than_thuc: 3
+  gia: 65000
+  mo_ta: Tuyệt học kiếm đạo thượng cổ, tụ toàn bộ tinh khí thần vào một đường kiếm phá tan tầng mây mở cửa trời. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_tq_nhat_kiem_khai_thien
+  ten: 'Tàn Quyển: Nhất Kiếm Khai Thiên Môn'
+  loai: nguyen_lieu
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 26000
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Nhất Kiếm Khai Thiên Môn, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_thap_bo_nhat_sat
+  ten: Thập Bộ Nhất Sát Đao Phổ
+  loai: cong_phap
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - kim
+  - hoa
+  hinh:
+  - AB.
+  - .AB
+  tag:
+  - dao
+  chieu:
+    ten: Thập Bộ Nhất Sát Đao
+    dang: cong
+    hoi: 1
+    he: kim
+    scope: single
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.16
+      chance: 0.7
+    uy: 0.87
+    phi: 5
+  bi_dong:
+    toc_do: 0.33
+    ho_the: 0.015
+    khi_huyet: 0.025
+    chi_so:
+      can_cot: 1
+      than_phap: 1
+  gia: 880
+  mo_ta: Đao phổ thực chiến nơi biên thùy, mười bước chém một kẻ địch, đao thế hung mãnh dứt khoát không chút do dự. [Vật phẩm Mod Nam Việt]
+  vu_khi: dao
+- id: item.nam_viet_tq_thap_bo_nhat_sat
+  ten: 'Tàn Quyển: Thập Bộ Nhất Sát Đao Phổ'
+  loai: nguyen_lieu
+  pham_cap: 4
+  canh_gioi: 2
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 352
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Thập Bộ Nhất Sát Đao Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_huyet_nguyet_tram_long
+  ten: Huyết Nguyệt Trảm Long Lục
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - hoa
+  - am
+  hinh:
+  - A.B.
+  - ABAB
+  - B.A.
+  tag:
+  - dao
+  chieu:
+    ten: Huyết Nguyệt Trảm Long
+    dang: cong
+    hoi: 3
+    he: hoa
+    scope: all
+    effects: &id002
+    - kind: burn
+      turns: 2
+      ratio: 0.22
+      chance: 0.75
+    uy: 0.61
+    phi: 29
+  bi_dong:
+    toc_do: 0.9
+    ho_the: 0.039
+    khi_huyet: 0.062
+    chi_so:
+      can_cot: 4
+      dao_tam: 2
+  gia: 22000
+  mo_ta: Mật tịch Đao Đạo tối cao truyền từ thời chinh chiến Nam Bắc, ánh đao đỏ rực như trăng máu có thể chém đứt giao long. [Vật phẩm Mod Nam Việt]
+  vu_khi: dao
+- id: item.nam_viet_tq_huyet_nguyet_tram_long
+  ten: 'Tàn Quyển: Huyết Nguyệt Trảm Long Lục'
+  loai: nguyen_lieu
+  pham_cap: 7
+  canh_gioi: 5
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 8800
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Huyết Nguyệt Trảm Long Lục, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_hanh_khat_tieu_dao
+  ten: Hành Khất Tiêu Dao Bổng Phổ
+  loai: cong_phap
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - phong
+  hinh:
+  - AB
+  - A.
+  - B.
+  tag:
+  - the
+  chieu:
+    ten: Hành Khất Tiêu Dao Bổng
+    dang: cong
+    hoi: 2
+    he: moc
+    scope: single
+    effects:
+    - kind: haste
+      turns: 1
+      chance: 0.9
+    uy: 0.91
+    phi: 5
+  bi_dong:
+    toc_do: 0.33
+    ho_the: 0.016
+    khi_huyet: 0.021
+    chi_so:
+      than_phap: 2
+      khi_van: 1
+  gia: 820
+  mo_ta: Bổng pháp lưu truyền từ bậc cao nhân giả dạng hành khất nơi bến chợ, chiêu thức phóng khoáng biến ảo khôn lường. [Vật phẩm Mod Nam Việt]
+  vu_khi: trong_binh
+- id: item.nam_viet_tq_hanh_khat_tieu_dao
+  ten: 'Tàn Quyển: Hành Khất Tiêu Dao Bổng Phổ'
+  loai: nguyen_lieu
+  pham_cap: 4
+  canh_gioi: 2
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 328
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Hành Khất Tiêu Dao Bổng Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_doan_nhac_ban_long
+  ten: Đoạn Nhạc Bàn Long Côn Kinh
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB.
+  - BA.
+  - .AB
+  tag:
+  - the
+  chieu:
+    ten: Đoạn Nhạc Bàn Long Côn
+    dang: cong
+    hoi: 3
+    he: tho
+    scope: spread
+    effects: &id003
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    uy: 0.79
+    phi: 17
+  bi_dong:
+    toc_do: 0.66
+    ho_the: 0.033
+    khi_huyet: 0.047
+    chi_so:
+      can_cot: 3
+      dao_tam: 1
+  gia: 7200
+  mo_ta: Côn kinh uy lực kinh người, mỗi đường côn vung lên nặng tựa núi đè, quét ngang thiên quân vạn mã. [Vật phẩm Mod Nam Việt]
+  vu_khi: trong_binh
+- id: item.nam_viet_tq_doan_nhac_ban_long
+  ten: 'Tàn Quyển: Đoạn Nhạc Bàn Long Côn Kinh'
+  loai: nguyen_lieu
+  pham_cap: 6
+  canh_gioi: 4
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 3000
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Đoạn Nhạc Bàn Long Côn Kinh, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_hang_long_kinh_hai
+  ten: Hàng Long Kinh Hải Chưởng Phổ
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - thuy
+  - loi
+  hinh:
+  - AB.
+  - BAB
+  - .AB
+  tag:
+  - the
+  chieu:
+    ten: Hàng Long Kinh Hải Chưởng
+    dang: cong
+    hoi: 2
+    he: thuy
+    scope: all
+    effects: &id004
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    uy: 0.56
+    phi: 17
+  bi_dong:
+    toc_do: 0.66
+    ho_the: 0.034
+    khi_huyet: 0.041
+    chi_so:
+      can_cot: 3
+      than_thuc: 1
+  gia: 7600
+  mo_ta: Chưởng phổ dung hợp kình lực sóng dữ Nam Hải và tiếng sấm đầu mùa, chưởng phong tung ra cuồn cuộn như rồng lượn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_hang_long_kinh_hai
+  ten: 'Tàn Quyển: Hàng Long Kinh Hải Chưởng Phổ'
+  loai: nguyen_lieu
+  pham_cap: 6
+  canh_gioi: 4
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 3040
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Hàng Long Kinh Hải Chưởng Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_kim_cang_bat_hoai
+  ten: Kim Cang Bất Hoại Quyền Yếu
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - tho
+  - kim
+  hinh:
+  - ABAB
+  - BABA
+  - .AB.
+  tag:
+  - the
+  chieu:
+    ten: Kim Cang Bất Hoại Ấn
+    dang: thu
+    hoi: 3
+    he: tho
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.25
+      chance: 1.0
+    uy: 1.05
+    phi: 84
+  bi_dong:
+    toc_do: 1.68
+    ho_the: 0.079
+    khi_huyet: 0.098
+    chi_so:
+      can_cot: 8
+      dao_tam: 4
+  gia: 165000
+  mo_ta: Quyền yếu luyện thể chí tôn, vận chuyển chân nguyên hóa thành kim thân bất hoại, vạn pháp khó xâm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_kim_cang_bat_hoai
+  ten: 'Tàn Quyển: Kim Cang Bất Hoại Quyền Yếu'
+  loai: nguyen_lieu
+  pham_cap: dao_pham
+  canh_gioi: 7
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 80000
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Kim Cang Bất Hoại Quyền Yếu, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_vo_hinh_thien_chu
+  ten: Vô Hình Thiên Chu Phổ
+  loai: cong_phap
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - moc
+  - am
+  hinh:
+  - AB.
+  - .BA
+  - A..
+  tag:
+  - am_khi
+  - co
+  chieu:
+    ten: Vô Hình Thiên Chu Tiễn
+    dang: cong
+    hoi: 2
+    he: moc
+    scope: single
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.22
+      chance: 0.8
+    uy: 0.89
+    phi: 9
+  bi_dong:
+    toc_do: 0.48
+    ho_the: 0.021
+    khi_huyet: 0.028
+    chi_so:
+      than_phap: 2
+      than_thuc: 1
+  gia: 2950
+  mo_ta: Mật tịch Độc Cổ Đại Ngàn, mượn tơ nhện vô hình và cổ trùng ngàn năm để phóng ám khí đoạt mệnh trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  vu_khi: am_khi
+- id: item.nam_viet_tq_vo_hinh_thien_chu
+  ten: 'Tàn Quyển: Vô Hình Thiên Chu Phổ'
+  loai: nguyen_lieu
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 1180
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Vô Hình Thiên Chu Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_thap_dien_mai_phuc
+  ten: Thập Diện Mai Phục Đàn Phổ
+  loai: cong_phap
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - kim
+  - phong
+  hinh:
+  - AB.
+  - .AB
+  - .A.
+  tag:
+  - am_phap
+  chieu:
+    ten: Thập Diện Mai Phục Khúc
+    dang: cong
+    hoi: 2
+    he: kim
+    scope: all
+    effects: &id005
+    - kind: bleed
+      turns: 2
+      ratio: 0.15
+      chance: 0.7
+    uy: 0.59
+    phi: 9
+  bi_dong:
+    toc_do: 0.48
+    ho_the: 0.026
+    khi_huyet: 0.026
+    chi_so:
+      than_thuc: 2
+      ngo_tinh: 1
+  gia: 3100
+  mo_ta: Đàn phổ lấy tiếng đàn đáy và cầm sắt làm binh khí, âm ba vang lên tựa mười mặt mai phục khiến kẻ địch rối loạn tâm thần. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_thap_dien_mai_phuc
+  ten: 'Tàn Quyển: Thập Diện Mai Phục Đàn Phổ'
+  loai: nguyen_lieu
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 1240
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Thập Diện Mai Phục Đàn Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_trieu_tich_nhiep_hon
+  ten: Triều Tịch Nhiếp Hồn Âm
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - thuy
+  - am
+  hinh:
+  - A.B.
+  - ABAB
+  - .AB.
+  tag:
+  - am_phap
+  chieu:
+    ten: Triều Tịch Nhiếp Hồn Âm
+    dang: khong_che
+    hoi: 3
+    he: thuy
+    controlTurns: 1
+    controlChance: 0.8
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.15
+      chance: 0.75
+    uy: 0.99
+    phi: 50
+  bi_dong:
+    toc_do: 1.08
+    ho_the: 0.048
+    khi_huyet: 0.048
+    chi_so:
+      than_thuc: 6
+      dao_tam: 3
+  gia: 62000
+  mo_ta: Tuyệt học âm luật dẫn động thủy triều tâm cảnh, một khúc cất lên có thể nhiếp phục thần hồn cường địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_trieu_tich_nhiep_hon
+  ten: 'Tàn Quyển: Triều Tịch Nhiếp Hồn Âm'
+  loai: nguyen_lieu
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 25000
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Triều Tịch Nhiếp Hồn Âm, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mt_khon_tien_toa_than
+  ten: Khốn Tiên Tỏa Thần Trận Phổ
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  - kim
+  hinh:
+  - ABAB
+  - BABA
+  - ABAB
+  tag:
+  - tran
+  chieu:
+    ten: Khốn Tiên Tỏa Thần Trận
+    dang: khong_che
+    hoi: 3
+    he: loi
+    controlTurns: 2
+    controlChance: 0.85
+    effects: &id006
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    uy: 0.93
+    phi: 142
+  bi_dong:
+    toc_do: 2.64
+    ho_the: 0.08
+    khi_huyet: 0.08
+    chi_so:
+      ngo_tinh: 10
+      than_thuc: 8
+  gia: 420000
+  mo_ta: Thượng cổ kỳ thư về trận pháp, chỉ cần một niệm bố trận có thể dẫn cửu thiên thần lôi vây khốn cả Tiên nhân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_khon_tien_toa_than
+  ten: 'Tàn Quyển: Khốn Tiên Tỏa Thần Trận Phổ'
+  loai: nguyen_lieu
+  pham_cap: tien_pham
+  canh_gioi: 8
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 220000
+  mo_ta: Mảnh giấy cổ hoặc ngọc giản ghi chép phần tinh yếu thất truyền của bộ Khốn Tiên Tỏa Thần Trận Phổ, cần tụ đủ cùng 1 Ngộ Đạo Thanh Tâm Trà (tỷ lệ 1:1) để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tb_bach_hac_thanh_suong
+  ten: Bạch Hạc Thanh Sương Kiếm
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - bang
+  - kim
+  hinh:
+  - A
+  - B
+  - A
+  tag:
+  - kiem
+  chieu:
+    ten: Bạch Hạc Thanh Sương Trảm
+    dang: cong
+    hoi: 2
+    he: bang
+    scope: spread
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.14
+      chance: 0.75
+    uy: 0.72
+    phi: 17
+  bi_dong:
+    ho_the: 0.031
+    khi_huyet: 0.039
+    chi_so:
+      than_phap: 3
+      dao_tam: 2
+  gia: 6800
+  mo_ta: Thần kiếm thân mảnh như lông hạc trắng, mũi kiếm ngưng sương lạnh thấu xương, vung lên mang theo tiếng hạc kêu. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_tb_tuyet_anh_tram_phong
+  ten: Tuyết Ảnh Trảm Phong Kiếm
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - bang
+  - phong
+  hinh:
+  - A
+  - B
+  - A
+  - B
+  tag:
+  - kiem
+  chieu:
+    ten: Tuyệt Ảnh Trảm Phong Kiếm
+    dang: cong
+    hoi: 3
+    he: kim
+    scope: single
+    effects: *id001
+    uy: 1.03
+    phi: 84
+  bi_dong:
+    ho_the: 0.04
+    khi_huyet: 0.05
+    chi_so:
+      than_phap: 7
+      than_thuc: 4
+  gia: 145000
+  mo_ta: Bảo kiếm rèn từ hàn thiết đỉnh Mẫu Sơn, kiếm ảnh như tuyết bay chém đứt cả cuồng phong lẫn hư không. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_tb_xich_huyet_nghich_lan
+  ten: Xích Huyết Nghịch Lân Đao
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - hoa
+  - kim
+  hinh:
+  - A
+  - B
+  - A
+  tag:
+  - dao
+  chieu:
+    ten: Xích Huyết Nghịch Lân Trảm
+    dang: cong
+    hoi: 2
+    he: hoa
+    scope: spread
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.2
+      chance: 0.7
+    uy: 0.7
+    phi: 9
+  bi_dong:
+    ho_the: 0.027
+    khi_huyet: 0.033
+    chi_so:
+      can_cot: 2
+      than_phap: 1
+  gia: 2600
+  mo_ta: Bảo đao thân đỏ thẫm như máu rồng, sống đao khắc vảy ngược, càng giao chiến lâu sát khí càng bùng cháy. [Vật phẩm Mod Nam Việt]
+  vu_khi: dao
+- id: item.nam_viet_tb_uong_duong_doan_lang
+  ten: Uông Dương Đoạn Lãng Đao
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - thuy
+  - kim
+  hinh:
+  - AB
+  - AB
+  - A.
+  tag:
+  - dao
+  chieu:
+    ten: Huyết Nguyệt Trảm Long
+    dang: cong
+    hoi: 3
+    he: hoa
+    scope: all
+    effects: *id002
+    uy: 0.61
+    phi: 50
+  bi_dong:
+    ho_the: 0.04
+    khi_huyet: 0.05
+    chi_so:
+      can_cot: 5
+      than_phap: 3
+  gia: 58000
+  mo_ta: Đại đao rèn từ tinh thiết đáy biển Nam Hải, một đao chém xuống đủ sức chia đôi sóng dữ đại dương. [Vật phẩm Mod Nam Việt]
+  vu_khi: dao
+- id: item.nam_viet_tb_thiet_truc_dinh_hai
+  ten: Thiết Trúc Định Hải Bổng
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - tho
+  - thuy
+  hinh:
+  - A
+  - B
+  - A
+  tag:
+  - the
+  chieu:
+    ten: Thiết Trúc Định Hải Kích
+    dang: khong_che
+    hoi: 2
+    he: tho
+    controlTurns: 1
+    controlChance: 0.75
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.12
+      chance: 0.7
+    uy: 0.92
+    phi: 9
+  bi_dong:
+    ho_the: 0.027
+    khi_huyet: 0.033
+    chi_so:
+      can_cot: 2
+      dao_tam: 1
+  gia: 2400
+  mo_ta: Thanh bổng đúc bằng thiết trúc trăm năm ngâm nước biển, nặng trịch mà dẻo dai, chuyên phá trận thế thủy triều. [Vật phẩm Mod Nam Việt]
+  vu_khi: trong_binh
+- id: item.nam_viet_tb_kim_o_phuc_ma
+  ten: Kim Ô Phục Ma Côn
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - hoa
+  - tho
+  hinh:
+  - A
+  - B
+  - A
+  - B
+  tag:
+  - the
+  chieu:
+    ten: Đoạn Nhạc Bàn Long Côn
+    dang: cong
+    hoi: 3
+    he: tho
+    scope: spread
+    effects: *id003
+    uy: 0.79
+    phi: 84
+  bi_dong:
+    ho_the: 0.04
+    khi_huyet: 0.05
+    chi_so:
+      can_cot: 7
+      dao_tam: 4
+  gia: 150000
+  mo_ta: Thần côn tỏa ánh dương quang chói lọi như chim Kim Ô, một côn nện xuống khiến yêu ma phải kinh hồn bạt vía. [Vật phẩm Mod Nam Việt]
+  vu_khi: trong_binh
+- id: item.nam_viet_tb_huyen_thiet_long_trao
+  ten: Huyền Thiết Long Trảo Thủ
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - kim
+  - tho
+  hinh:
+  - AB
+  - A.
+  tag:
+  - the
+  chieu:
+    ten: Hàng Long Kinh Hải Chưởng
+    dang: cong
+    hoi: 2
+    he: thuy
+    scope: all
+    effects: *id004
+    uy: 0.56
+    phi: 9
+  bi_dong:
+    ho_the: 0.024
+    khi_huyet: 0.031
+    chi_so:
+      can_cot: 2
+      than_phap: 1
+  gia: 2500
+  mo_ta: Đôi hộ thủ rèn từ huyền thiết đen nhánh, năm ngón uốn cong như trảo rồng, dễ dàng xé toạc hộ thể cương khí. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tb_bach_ngoc_tinh_the
+  ten: Bạch Ngọc Tịnh Thế Ấn
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB
+  - BA
+  tag:
+  - the
+  chieu:
+    ten: Bạch Ngọc Tịnh Thế Chưởng
+    dang: hoi_phuc
+    hoi: 3
+    he: tho
+    scope: self
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.28
+      chance: 1.0
+    - kind: cleanse
+      count: 1
+      chance: 1.0
+    uy: 1.05
+    phi: 49
+  bi_dong:
+    ho_the: 0.04
+    khi_huyet: 0.05
+    chi_so:
+      dao_tam: 5
+      can_cot: 3
+  gia: 55000
+  mo_ta: Bảo ấn tạc từ bạch ngọc nguyên khối, tỏa thanh quang gột rửa trược khí và bảo hộ thân thể giữa vạn quân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tb_ngan_ti_xa_anh
+  ten: Ngân Ti Xà Ảnh Trâm
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - kim
+  hinh:
+  - A
+  - B
+  tag:
+  - am_khi
+  - co
+  chieu:
+    ten: Ngân Ti Xà Ảnh Châm
+    dang: cong
+    hoi: 1
+    he: moc
+    scope: single
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.18
+      chance: 0.7
+    uy: 0.85
+    phi: 5
+  bi_dong:
+    ho_the: 0.012
+    khi_huyet: 0.014
+    chi_so:
+      than_phap: 3
+  gia: 780
+  mo_ta: Cây trâm bạc mảnh như sợi tơ, đầu trâm khắc hình rắn lục ẩn độc dược rừng sâu, xuất thủ nhanh tựa bóng chớp. [Vật phẩm Mod Nam Việt]
+  vu_khi: am_khi
+- id: item.nam_viet_tb_huyet_truc_doc_tieu
+  ten: Huyết Trúc Độc Tiêu Đồng
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  - am
+  hinh:
+  - A
+  - B
+  - A
+  tag:
+  - am_khi
+  - co
+  chieu:
+    ten: Thất Bộ Đoạn Trường Khí
+    dang: cong
+    hoi: 3
+    he: moc
+    scope: spread
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.2
+      chance: 0.8
+    uy: 0.69
+    phi: 29
+  bi_dong:
+    ho_the: 0.036
+    khi_huyet: 0.045
+    chi_so:
+      than_phap: 5
+      than_thuc: 3
+  gia: 21000
+  mo_ta: Ống tiêu chế từ trúc đỏ Tây Nguyên ngâm bách thảo độc dịch, phóng ra châm mảnh vô thanh vô tức. [Vật phẩm Mod Nam Việt]
+  vu_khi: am_khi
+- id: item.nam_viet_tb_huyen_moc_co_tranh
+  ten: Huyền Mộc Cổ Tranh
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - phong
+  hinh:
+  - AB
+  - BA
+  tag:
+  - am_phap
+  chieu:
+    ten: Thập Diện Mai Phục Khúc
+    dang: cong
+    hoi: 2
+    he: kim
+    scope: all
+    effects: *id005
+    uy: 0.59
+    phi: 5
+  bi_dong:
+    ho_the: 0.02
+    khi_huyet: 0.025
+    chi_so:
+      than_thuc: 1
+      ngo_tinh: 1
+  gia: 850
+  mo_ta: Cây đàn tranh đóng bằng gỗ huyền mộc ngàn năm, dây tơ tằm ngâm linh dịch, gảy nhẹ một tiếng vang vọng mười dặm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tb_bich_ngoc_tieu_dao
+  ten: Bích Ngọc Tiêu Dao Địch
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - thuy
+  - moc
+  hinh:
+  - A
+  - B
+  - A
+  tag:
+  - am_phap
+  chieu:
+    ten: Bích Ngọc Tiêu Dao Điệu
+    dang: hoi_phuc
+    hoi: 2
+    he: thuy
+    scope: self
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.25
+      chance: 1.0
+    uy: 1.05
+    phi: 28
+  bi_dong:
+    ho_the: 0.036
+    khi_huyet: 0.045
+    chi_so:
+      than_thuc: 5
+      dao_tam: 3
+  gia: 19500
+  mo_ta: Ống sáo ngọc bích trong suốt, thổi lên âm thanh thanh thoát như gió biển thổi qua rừng trúc, xoa dịu tâm ma. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tb_cam_thach_ngu_nhac
+  ten: Cẩm Thạch Ngũ Nhạc Trận Bàn
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB
+  - BA
+  tag:
+  - tran
+  chieu:
+    ten: Ngũ Nhạc Trấn Hải Trận
+    dang: thu
+    hoi: 3
+    he: tho
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.22
+      chance: 1.0
+    uy: 1.05
+    phi: 17
+  bi_dong:
+    ho_the: 0.031
+    khi_huyet: 0.039
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 2
+  gia: 6800
+  mo_ta: Bàn trận khắc năm ngọn núi thiêng Nam Việt, xoay nhẹ một vòng liền triệu hồi thạch thuẫn hộ thân vững như bàn thạch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tb_that_tinh_dan_loi
+  ten: Thất Tinh Dẫn Lôi Kỳ
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  - phong
+  hinh:
+  - AB
+  - BA
+  - AB
+  tag:
+  - tran
+  chieu:
+    ten: Khốn Tiên Tỏa Thần Trận
+    dang: khong_che
+    hoi: 3
+    he: loi
+    controlTurns: 2
+    controlChance: 0.85
+    effects: *id006
+    uy: 0.93
+    phi: 142
+  bi_dong:
+    ho_the: 0.04
+    khi_huyet: 0.05
+    chi_so:
+      ngo_tinh: 8
+      than_thuc: 6
+  gia: 390000
+  mo_ta: Lá cờ trận thêu chòm sao Bắc Đẩu bằng kim tuyến, phất cờ một cái liền dẫn thiên lôi giáng xuống phong tỏa bát phương. [Vật phẩm Mod Nam Việt]

@@ -1,0 +1,79 @@
+- id: chieu.nam_viet_dm_hoa_lu_long_trao
+  ten: Hoa Lư Long Trảo Kích
+  dang: cong
+  hoi: 2
+  he: tho
+  scope: single
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.14
+    chance: 0.75
+  uy: 0.96
+  phi: 9
+- id: chieu.nam_viet_dm_u_minh_doc_chuong
+  ten: U Minh Độc Chướng Phá
+  dang: cong
+  hoi: 2
+  he: moc
+  scope: spread
+  effects:
+  - kind: poison
+    turns: 2
+    ratio: 0.2
+    chance: 0.8
+  uy: 0.68
+  phi: 17
+- id: chieu.nam_viet_dm_lang_biang_tuyet_phong
+  ten: Lang Biang Tuyết Phong Kiếm
+  dang: cong
+  hoi: 2
+  he: bang
+  scope: spread
+  effects:
+  - kind: chill
+    turns: 2
+    ratio: 0.15
+    chance: 0.8
+  uy: 0.71
+  phi: 40
+- id: chieu.nam_viet_dm_hoang_sa_thach_tran
+  ten: Hoàng Sa Thạch Sàng Trận
+  dang: khong_che
+  hoi: 3
+  he: thuy
+  controlTurns: 1
+  controlChance: 0.82
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.15
+    chance: 0.8
+  uy: 0.96
+  phi: 84
+- id: chieu.nam_viet_dm_truong_son_loi_dinh
+  ten: Trường Sơn Lôi Đình Đao
+  dang: cong
+  hoi: 3
+  he: loi
+  scope: single
+  effects:
+  - kind: burn
+    turns: 2
+    ratio: 0.22
+    chance: 0.8
+  uy: 0.99
+  phi: 49
+- id: chieu.nam_viet_dm_thien_co_van_tuong
+  ten: Thiên Cơ Vạn Tượng Quyển
+  dang: cong
+  hoi: 3
+  he: kim
+  scope: all
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.15
+    chance: 0.85
+  uy: 0.62
+  phi: 142

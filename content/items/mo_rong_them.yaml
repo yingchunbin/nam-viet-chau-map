@@ -1,0 +1,807 @@
+- id: item.nam_viet_mr_trung_mang_xa_u_minh
+  ten: Trứng Mãng Xà U Minh
+  loai: trung_thu
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - am
+  - thuy
+  khuon: enemy.nam_viet_mang_xa_u_minh
+  tag:
+  - ngu_linh
+  - doc
+  gia: 1800
+  mo_ta: Trứng lớn màu lục sẫm phủ lớp nhớt lạnh, tìm thấy trong đầm lầy U Minh Hạ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_trung_voi_chin_nga
+  ten: Trứng Voi Chín Ngà Tây Nguyên (Linh Thú)
+  loai: trung_thu
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - tho
+  - kim
+  khuon: enemy.nam_viet_voi_chin_nga_tay_nguyen
+  tag:
+  - ngu_linh
+  gia: 4800
+  mo_ta: Bọc đá trắng nặng tựa cối xay, bên trong vang tiếng bước chân rung chuyển đại ngàn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_trung_bach_ma_chin_mao
+  ten: Trứng Bạch Mã Chín Hồng Mao
+  loai: trung_thu
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - phong
+  - hoa
+  khuon: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+  tag:
+  - ngu_linh
+  gia: 14000
+  mo_ta: Kỳ trứng phát ánh hồng rực, chạm vào nghe tiếng gió rít như vó ngựa phi nước đại. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_trung_moc_tinh_truong_son
+  ten: Hạt Mộc Tinh Ngàn Năm
+  loai: trung_thu
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - moc
+  khuon: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+  tag:
+  - ngu_linh
+  gia: 43000
+  mo_ta: Hạt giống cổ thụ ngàn năm Trường Sơn kết tinh linh khí, ươm trong linh thổ sẽ hóa thành Mộc Tinh hộ chủ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_trung_hai_long_vuong
+  ten: Trứng Hải Long Vương Trường Sa (Hải Nhạc)
+  loai: trung_thu
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - thuy
+  - loi
+  khuon: enemy.nam_viet_hai_long_vuong_truong_sa
+  tag:
+  - ngu_linh
+  gia: 80000
+  mo_ta: Long noãn xanh thẫm ẩn chứa lôi đình biển sâu, chỉ có linh tuyền hải nhãn mới ấp nở được. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_ban_tam_tai_dong_son
+  ten: Đông Sơn Tam Tài Trận Bàn
+  loai: tran_ban
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - kim
+  - tho
+  tran_phap:
+    kieu: ngu_hanh
+  gia: 950
+  mo_ta: Bàn trận đúc bằng đồng thau cổ khắc hoa văn chim Lạc, điều hòa ngũ hành linh khí quanh động phủ. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+- id: item.nam_viet_mr_tran_ban_me_tung_bach_dang
+  ten: Bạch Đằng Mê Tung Trận Bàn
+  loai: tran_ban
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - phong
+  tran_phap:
+    kieu: me
+  gia: 2800
+  mo_ta: Mô phỏng thế cọc ngầm sông Bạch Đằng, khiến kẻ xâm nhập lạc lối giữa sương mù thủy triều. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_ban_tu_linh_van_chay
+  ten: Vân Chày Tụ Linh Trận Bàn
+  loai: tran_ban
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  - thuy
+  tran_phap:
+    kieu: tu_linh
+  gia: 8200
+  mo_ta: Trận bàn ngọc bích hút linh khí tứ phương tụ về một điểm, rút ngắn thời gian bế quan. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_ban_phong_ho_co_loa
+  ten: Cổ Loa Phòng Hộ Trận Bàn
+  loai: tran_ban
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - tho
+  - kim
+  tran_phap:
+    kieu: phong_ho
+  gia: 22000
+  mo_ta: Lấy thế thành ốc chín vòng Cổ Loa làm gốc, dựng kết giới kim thạch bảo vệ động phủ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_ban_tuyet_sinh_nam_hai
+  ten: Nam Hải Tuyệt Sinh Trận Bàn
+  loai: tran_ban
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - thuy
+  - am
+  tran_phap:
+    kieu: tuyet_sinh
+  gia: 56500
+  mo_ta: Trận bàn hắc ngọc khắc họa hải lưu xoáy sâu, một khi kích hoạt liền cắt đứt sinh cơ của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_van_ho_chu_dong_son
+  ten: Đông Sơn Hộ Chủ Trận Văn
+  loai: tran_van
+  pham_cap: 3
+  mang:
+    dac_tinh: ho_chu
+  gia: 260
+  mo_ta: Bùa đồng cổ khắc ấn hộ vệ, dán lên khôi lỗi hoặc linh thú khiến nó tự động chắn đòn cho chủ nhân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_van_giap_da_truong_son
+  ten: Trường Sơn Giáp Đá Trận Văn
+  loai: tran_van
+  pham_cap: 4
+  mang:
+    dac_tinh: giap_da
+  gia: 750
+  mo_ta: Trận văn đá hoa cương khắc lên thân linh thú giúp da thịt cứng tựa vách núi. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_van_phan_chan_kim_quy
+  ten: Kim Quy Phản Chấn Trận Văn
+  loai: tran_van
+  pham_cap: 5
+  mang:
+    dac_tinh: phan_chan
+  gia: 2100
+  mo_ta: Văn trận mai rùa vàng phản hồi một phần lực đánh ngược lại kẻ tấn công. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_van_loi_giac_ba_vi
+  ten: Ba Vì Lôi Giác Trận Văn
+  loai: tran_van
+  pham_cap: 6
+  mang:
+    chieu: chieu.quy_nguu_loi_giac
+  gia: 6400
+  mo_ta: Khắc ấn lôi ngưu trên trán linh thú, giúp nó thi triển chiêu Lôi Giác Xung uy mãnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tran_van_liet_diem_chi_linh
+  ten: Chí Linh Liệt Diễm Trận Văn
+  loai: tran_van
+  pham_cap: 7
+  mang:
+    chieu: chieu.liet_diem_trac
+  gia: 17500
+  mo_ta: Trận văn chu sa ẩn chứa chân hỏa, giúp linh thú phun ra luồng lửa thiêu đốt địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_phu_am_binh_truyen_lenh
+  ten: Âm Binh Truyền Lệnh Phù
+  loai: phu_luc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - am
+  tran:
+    chieu:
+      uy: 1.0
+      dang: cong
+      effects:
+      - kind: decay
+        turns: 2
+        ratio: 0.25
+        chance: 0.65
+  gia: 180
+  mo_ta: Lá phù giấy bản vẽ bằng mực âm dương, ném ra gọi âm phong ăn mòn linh lực đối thủ. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+- id: item.nam_viet_mr_phu_bang_phong_fan_si_pan
+  ten: Hoàng Liên Băng Phong Phù
+  loai: phu_luc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - bang
+  tran:
+    chieu:
+      uy: 1.0
+      dang: khong_che
+      effects:
+      - kind: chill
+        turns: 2
+        ratio: 0.12
+        chance: 0.7
+  gia: 480
+  mo_ta: Phong ấn hàn khí đỉnh Hoàng Liên Sơn, kích phát sẽ làm chậm bước tiến kẻ địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_phu_cuong_phong_hoai_pho
+  ten: Hoài Phố Cuồng Phong Phù
+  loai: phu_luc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - phong
+  tran:
+    chieu:
+      uy: 0.63
+      dang: cong
+      scope: spread
+      effects:
+      - kind: sunder
+        turns: 2
+        ratio: 0.1
+        chance: 0.65
+  gia: 1400
+  mo_ta: Lá phù của thủy thủ thương cảng Hội An, tung ra cuồng phong quét ngang trận địa. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_phu_ho_tam_phat_tich
+  ten: Phật Tích Hộ Tâm Phù
+  loai: phu_luc
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - kim
+  tran:
+    chieu:
+      uy: 1.2
+      dang: thu
+      shieldTurns: 2
+      effects:
+      - kind: endure
+        turns: 2
+        chance: 0.85
+  gia: 4200
+  mo_ta: Kim phù khai quang tại chùa cổ Phật Tích, hóa thành màn kim quang hộ thể vững chãi. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_phu_huyet_du_truong_son
+  ten: Trường Sơn Huyết Dụ Phù
+  loai: phu_luc
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - hoa
+  tran:
+    chieu:
+      uy: 0.85
+      dang: cong
+      effects:
+      - kind: burn
+        turns: 2
+        ratio: 0.12
+        chance: 0.8
+  gia: 40500
+  mo_ta: Phù lục thượng phẩm vẽ bằng huyết tinh yêu thú, bùng lên ngọn lửa rừng rực thiêu rụi hộ thuẫn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_di_hoa_nui_lua_chu_dang_ya
+  ten: Chư Đăng Ya Địa Hỏa
+  loai: di_hoa
+  pham_cap: 4
+  canh_gioi: 2
+  di_hoa: 10
+  he:
+  - hoa
+  tag:
+  - co
+  gia: 1200
+  mo_ta: Ngọn lửa đỏ thẫm tích tụ dưới miệng núi lửa cổ Chư Đăng Ya, cháy bền bỉ thích hợp luyện đan. [Vật phẩm Mod Nam Việt]
+  kieu_di_hoa: burn
+- id: item.nam_viet_mr_di_hoa_tram_huong_linh_diem
+  ten: Trầm Hương Linh Diễm
+  loai: di_hoa
+  pham_cap: 6
+  canh_gioi: 4
+  di_hoa: 18
+  he:
+  - hoa
+  tag:
+  - co
+  gia: 9500
+  mo_ta: Lửa xanh lam tỏa mùi trầm hương Khánh Hòa, giúp trừ tạp khí khi luyện chế bảo đan. [Vật phẩm Mod Nam Việt]
+  kieu_di_hoa: cleanse
+- id: item.nam_viet_mr_di_hoa_ngu_hanh_chan_hoa
+  ten: Ngũ Hành Chân Hỏa
+  loai: di_hoa
+  pham_cap: 10
+  canh_gioi: 6
+  di_hoa: 26
+  he:
+  - hoa
+  tag:
+  - co
+  gia: 47500
+  mo_ta: Ngọn lửa sinh ra từ mạch địa hỏa Ngũ Hành Sơn, biến ảo năm sắc theo ý chủ nhân. [Vật phẩm Mod Nam Việt]
+  kieu_di_hoa: breach
+- id: item.nam_viet_mr_di_hoa_lac_hong_tien_diem
+  ten: Lạc Hồng Tiên Diễm
+  loai: di_hoa
+  pham_cap: 11
+  canh_gioi: 7
+  di_hoa: 34
+  he:
+  - hoa
+  tag:
+  - co
+  gia: 80000
+  mo_ta: Tiên hỏa truyền thuyết đất Lạc Hồng, đủ sức nung chảy cả tiên kim và luyện thành Đạo phẩm linh đan. [Vật phẩm Mod Nam Việt]
+  kieu_di_hoa: breach
+- id: item.nam_viet_mr_tru_vat_tui_tho_cam_tay_bac
+  ten: Túi Thổ Cẩm Tây Bắc
+  loai: tru_vat
+  pham_cap: 3
+  canh_gioi: 1
+  tru_vat: 25
+  gia: 380
+  mo_ta: Túi vải thổ cẩm dệt kèm tơ tầm linh tằm, mở rộng thêm 25 ô chứa đồ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tru_vat_hop_son_mai_ha_noi
+  ten: Hộp Sơn Mài Càn Khôn
+  loai: tru_vat
+  pham_cap: 5
+  canh_gioi: 3
+  tru_vat: 45
+  gia: 3200
+  mo_ta: Hộp gỗ sơn mài khảm trai khắc trận văn không gian, chứa được 45 ô vật phẩm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tru_vat_ho_lo_dong_son
+  ten: Hồ Lô Đồng Sơn Càn Khôn
+  loai: tru_vat
+  pham_cap: 10
+  canh_gioi: 6
+  tru_vat: 80
+  gia: 43000
+  mo_ta: Hồ lô đồng xanh đúc theo pháp môn thu nạp sơn hà, mở rộng 80 ô túi đồ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_tru_vat_cuu_dinh_can_khon
+  ten: Cửu Đỉnh Càn Khôn Ấn
+  loai: tru_vat
+  pham_cap: 11
+  canh_gioi: 7
+  tru_vat: 120
+  gia: 80000
+  mo_ta: Bảo ấn thu nhỏ mang không gian tự thành nhất giới, tăng 120 ô túi đồ cho bậc Hợp Thể. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_thi_co_mo_truyen
+  ten: Cổ Mộ Dưỡng Thi Quyết
+  loai: cong_phap
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - am
+  hinh:
+  - XX
+  tag:
+  - thi
+  linh_luc: 0.68
+  chieu:
+    ten: Thi Độc Trảo
+    dang: cong
+    hoi: 1
+    uy: 0.79
+    phi: 4
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.1
+      chance: 0.75
+    ma_hoa: true
+  bi_dong:
+    chi_so:
+      can_cot: 2
+      tam_ma: 1
+  gia: 1100
+  mo_ta: Tà công luyện thi cổ truyền vùng rừng thiêng, dùng thi khí ăn mòn kinh mạch địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_thi_thiet_giap_quan
+  ten: Thiết Giáp Cổ Quan
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - am
+  - tho
+  hinh:
+  - AB
+  - A.
+  tag:
+  - thi
+  linh_luc: 2.0
+  chieu:
+    ten: Huyền Quan Trấn Áp
+    dang: thu
+    hoi: 3
+    uy: 1.0
+    phi: 47
+    scope: self
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 0.85
+    shieldTurns: 2
+  bi_dong:
+    chi_so:
+      can_cot: 8
+      tam_ma: 4
+  gia: 47500
+  mo_ta: Quan tài sắt cổ yểm bùa trấn thi, vừa làm giáp hộ thể vừa tích tụ âm khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    when:
+      selfHpBelow: 0.5
+    do: effect
+    to: self
+    effect:
+      kind: endure
+      turns: 1
+      ratio: 0.15
+      chance: 1
+- id: item.nam_viet_mr_quy_da_xoa_trieu_hon
+  ten: Dạ Xoa Triệu Hồn Kinh
+  loai: cong_phap
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - am
+  hinh:
+  - XX.
+  tag:
+  - quy
+  linh_luc: 1.0
+  chieu:
+    ten: Bách Quỷ Dạ Hành
+    dang: cong
+    hoi: 2
+    uy: 0.81
+    phi: 8
+    scope: spread
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.25
+      chance: 0.7
+    nap: 10
+  bi_dong:
+    chi_so:
+      than_thuc: 3
+      tam_ma: 3
+  gia: 3600
+  mo_ta: Công pháp gọi bách quỷ trong sương đêm, làm suy kiệt linh lực quần địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_quy_vo_thuong_phan
+  ten: Vô Thường Đoạt Mệnh Phiên
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - am
+  - phong
+  hinh:
+  - AB
+  - BA
+  tag:
+  - quy
+  linh_luc: 3.2
+  chieu:
+    ten: Câu Hồn Đoạt Phách
+    dang: khong_che
+    hoi: 3
+    uy: 0.93
+    phi: 80
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.28
+      chance: 0.8
+    controlChance: 0.8
+    controlTurns: 2
+  bi_dong:
+    chi_so:
+      than_thuc: 8
+      than_phap: 7
+  gia: 80000
+  mo_ta: Linh phiên dẫn hồn bậc Đạo phẩm, phất nhẹ liền giam giữ thần hồn đối thủ. [Vật phẩm Mod Nam Việt]
+  ngu_linh:
+    loai: hon
+    chua_hon: 100
+- id: item.nam_viet_mr_ma_huyet_sat_tam_kinh
+  ten: Huyết Sát Tâm Kinh
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - hoa
+  hinh:
+  - XX
+  - X.
+  tag:
+  - ma
+  linh_luc: 1.37
+  chieu:
+    ten: Huyết Diễm Phệ Tâm
+    dang: cong
+    hoi: 1
+    uy: 0.61
+    phi: 14
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.12
+      chance: 0.8
+    ma_hoa: true
+    devour: true
+  bi_dong:
+    chi_so:
+      can_cot: 5
+      tam_ma: 4
+  gia: 9800
+  mo_ta: Ma công lấy huyết khí làm mồi lửa, càng đánh lâu sát ý càng cuồng bạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_ma_thien_ma_cuu_khuc_cam
+  ten: Thiên Ma Cửu Khúc Cầm
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - am
+  - loi
+  hinh:
+  - AB
+  - B.
+  tag:
+  - ma
+  linh_luc: 5.0
+  chieu:
+    ten: Ma Âm Loạn Tâm
+    dang: cong
+    hoi: 2
+    uy: 0.477
+    phi: 122
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    ma_hoa: true
+  bi_dong:
+    chi_so:
+      than_thuc: 10
+      tam_ma: 8
+  gia: 291000
+  mo_ta: Tiên phẩm ma cầm chín dây, gảy một khúc khiến vạn tu sĩ tâm ma bùng phát. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_phat_lien_hoa_chan_ngon
+  ten: Liên Hoa Chân Ngôn Lục
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - kim
+  hinh:
+  - XX
+  - .X
+  tag:
+  - phat
+  linh_luc: 1.87
+  chieu:
+    ten: Phật Quang Phổ Chiếu
+    dang: hoi_phuc
+    hoi: 2
+    uy: 1.0
+    phi: 27
+    scope: self
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.3
+      chance: 0.85
+    - kind: cleanse
+      turns: 1
+      chance: 0.85
+  bi_dong:
+    chi_so:
+      dao_tam: 7
+      ngo_tinh: 5
+  gia: 24000
+  mo_ta: Phật kinh cổ truyền chùa Một Cột, tụng niệm giúp thanh tẩy độc chướng và hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_phat_bat_nha_kim_chung
+  ten: Bát Nhã Kim Chung
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - kim
+  hinh:
+  - XX
+  - XX
+  tag:
+  - phat
+  linh_luc: 2.2
+  chieu:
+    ten: Kim Chung Hàng Ma
+    dang: cong
+    hoi: 2
+    uy: 0.67
+    phi: 47
+    scope: spread
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.12
+      chance: 0.8
+  bi_dong:
+    chi_so:
+      dao_tam: 7
+      can_cot: 5
+  gia: 52000
+  mo_ta: Đại hồng chung bằng vàng ròng, tiếng chuông vang rền chấn nát ma chướng. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_hop_hoan_phu_dung_mi_quyet
+  ten: Phù Dung Mị Ảnh Quyết
+  loai: cong_phap
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  hinh:
+  - XX
+  tag:
+  - hop_hoan
+  linh_luc: 0.68
+  chieu:
+    ten: Hoa Ảnh Nhiếp Hồn
+    dang: khong_che
+    hoi: 2
+    uy: 1.09
+    phi: 5
+    controlChance: 0.7
+    controlTurns: 1
+  bi_dong:
+    chi_so:
+      than_phap: 2
+      ngo_tinh: 1
+  gia: 1050
+  mo_ta: Tâm pháp hợp hoan lấy hương hoa phù dung làm dẫn, khiến đối phương thất thần trong khoảnh khắc. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_hop_hoan_song_tinh_ngoc_boi
+  ten: Song Tình Ngọc Bội
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - thuy
+  - moc
+  hinh:
+  - AB
+  - .A
+  tag:
+  - hop_hoan
+  linh_luc: 1.87
+  chieu:
+    ten: Tình Ti Triền Miền
+    dang: hoi_phuc
+    hoi: 2
+    uy: 1.0
+    phi: 27
+    scope: self
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.35
+      chance: 0.85
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      than_phap: 5
+  gia: 26000
+  mo_ta: Ngọc bội uyên ương khắc trận văn điều hòa âm dương, hồi phục linh lực liên tục trong giao đấu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_am_u_minh_huyen_vu_quyet
+  ten: U Minh Huyền Vũ Quyết
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
+  tag:
+  - am
+  linh_luc: 2.1
+  chieu:
+    ten: Huyền Ám Thôn Phệ
+    dang: cong
+    hoi: 2
+    uy: 0.9
+    phi: 47
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.25
+      chance: 0.8
+  bi_dong:
+    chi_so:
+      can_cot: 7
+      than_thuc: 5
+  gia: 49500
+  mo_ta: Công pháp hệ Ám bậc Hư phẩm, ngưng tụ bóng tối thành màn sương ăn mòn chân nguyên. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_mr_bang_tuyet_son_ngoc_tram
+  ten: Tuyết Sơn Hàn Ngọc Trâm
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - bang
+  hinh:
+  - XXX
+  tag:
+  - bang
+  linh_luc: 3.3
+  chieu:
+    ten: Vạn Lý Băng Phong
+    dang: khong_che
+    hoi: 3
+    uy: 0.91
+    phi: 80
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.14
+      chance: 0.85
+    controlChance: 0.8
+    controlTurns: 2
+  bi_dong:
+    chi_so:
+      ngo_tinh: 8
+      dao_tam: 7
+  gia: 80000
+  mo_ta: Trâm ngọc kết từ băng ngàn năm đỉnh Phan Xi Păng, một vung liền đóng băng đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: slow
+      turns: 1
+      chance: 0.6
+- id: item.nam_viet_mr_phong_kiem_cuu_long_quyet
+  ten: Cửu Long Phong Kiếm Quyết
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - phong
+  - kim
+  hinh:
+  - AB
+  - BA
+  tag:
+  - phong
+  - kiem
+  linh_luc: 1.37
+  chieu:
+    ten: Phong Quyển Tàn Vân
+    dang: cong
+    hoi: 1
+    uy: 0.64
+    phi: 16
+    scope: spread
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.12
+      chance: 0.75
+  bi_dong:
+    chi_so:
+      than_phap: 6
+      ngo_tinh: 3
+  gia: 9200
+  mo_ta: Kiếm quyết mượn thế gió lốc chín nhánh sông Cửu Long, xuất chiêu nhanh như chớp. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_mr_the_kiem_thanh_giong_giap
+  ten: Thánh Gióng Thiết Kiếm Giáp
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - kim
+  hinh:
+  - XXX
+  tag:
+  - the
+  - kiem
+  linh_luc: 5.2
+  chieu:
+    ten: Thiết Mã Xung Phong
+    dang: cong
+    hoi: 3
+    uy: 0.78
+    phi: 136
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    - kind: endure
+      turns: 2
+      chance: 0.85
+  bi_dong:
+    chi_so:
+      can_cot: 10
+      than_phap: 8
+  gia: 302000
+  mo_ta: Tiên phẩm chiến giáp rèn từ tinh thiết Sóc Sơn, vừa tăng cường thể phách vừa phóng ra kiếm khí phá giáp. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem

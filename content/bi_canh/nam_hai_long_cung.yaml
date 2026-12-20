@@ -1,0 +1,287 @@
+- id: ban_do_mau.nam_viet_nam_hai
+  land: '#dce2d2'
+  heightInk:
+  - 58
+  - 74
+  - 56
+  - 0.24
+  biomeWash: 0.28
+  outside:
+    kind: paper
+    color: '#eae6d8'
+  void: ink
+  reliefFilter: sepia(0.18) saturate(1.05)
+  paperGrain: 0.26
+  ink:
+  - 62
+  - 74
+  - 58
+  shore: rgba(62,74,58,0.85)
+  water:
+    fill: '#d2e2de'
+    edge: rgba(62,74,58,0.8)
+  script: nam_viet_nam_hai
+- id: ban_do.nam_viet_nam_hai
+  ten: Nam Hải Long Cung
+  dat:
+    hinh: quan_dao
+  bang_tra: day_bien
+  ho: true
+  song: 4
+  phong_cach: nam_viet_nam_hai
+- id: bc.khuon.nam_viet_nam_hai
+  ten: Nam Hải Long Cung
+  loai: ev.nam_viet_nam_hai_cua
+  ban_do: ban_do.nam_viet_nam_hai
+  so_khu:
+  - 9
+  - 12
+  han_ngay: 35
+  ty_le: 2
+  kieu_khu:
+    duoc: 2
+    cam: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_nam_hai_loi
+  luat:
+    ep_canh_gioi:
+    - 5
+    - 3
+  dac_trung: huyet_khi
+  nguoi:
+  - 2
+  - 3
+  hieu_ung:
+    linh_khi: 2
+    ap_che: 1.5
+    cam_bay: 1.5
+  loi_choi:
+    cam:
+      pha_co_quan: 0.3
+  dia_danh:
+    cua:
+    - Thủy Tinh Cung Môn
+    - Bích Ba Khẩu
+    - Long Môn Hải Đạo
+    duoc:
+    - San Hô Huyết Viên
+    - Hải Liên Dược Trì
+    - Minh Châu Phố
+    cam:
+    - Thủy Lôi Mê Trận
+    - Long Cung Kết Giới
+    - Hải Nhãn Cấm Địa
+    thu:
+    - Giao Long Đàm
+    - Hải Thú Tĩnh Quật
+    dien:
+    - Thủy Tinh Chính Điện
+    - Long Vương Bảo Khố
+    duong:
+    - Lưu Ly Trường Lang
+    - Bích Hải Đạo
+    dan:
+    - Hải Tộc Tiền Doanh
+    - Quy Tướng Thạch Thất
+    loi:
+    - Long Châu Bảo Điện
+    - Định Hải Thần Trụ
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ds_san_ho_huyet_hoang_sa
+      '2':
+      - item.nam_viet_hu_khong_linh_chau
+      '3':
+      - item.nam_viet_dp_hop_the_bao_dan_phuong
+      - item.nam_viet_yeu_dan_7
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Định Hải Bi
+      - Long Cung Ngọc Sách
+      - Giao Nhân Cổ Ký
+      loi:
+      - 'Ngọc bia phát sáng dưới nước: "Thủy triều lên mở cửa giả, thủy triều ròng
+        lộ bảo khố."'
+      - 'Văn khắc vỏ sò khổng lồ: "Kính trọng long uy mới được phép chạm vào châu
+        báu."'
+      - 'Dòng chữ bằng trân châu khảm đá: "Theo ánh lân tinh xanh nơi góc điện đổ
+        nát."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Bích Ba Đài
+      - Long Châu Đài
+      - Thủy Tinh Đài
+    thu_ve: enemy.nam_viet_giao_long_dai_tuong
+    loi_mo: Màn nước rẽ đôi, viên hải châu dẫn đường tới mật thất long cung đầy ắp
+      kỳ trân.
+- id: ev.nam_viet_nam_hai_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Nam Hải Long Cung
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 5
+    - 8
+    the_luc:
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 10
+  text: 'Giữa vùng hải vực Nam Hải sóng dữ cuồn cuộn, nước biển bỗng rẽ làm đôi để
+    lộ con đường lát ngọc lưu ly dẫn xuống thủy cung nghìn trượng. Long khí cổ xưa
+    từ đáy biển dâng lên khiến ngay cả tu sĩ Hóa Thần cũng phải kinh động.
+
+    '
+  choices:
+  - text: Thi triển tị thủy quyết, lặn xuống Long Cung
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_nam_hai
+  - text: Đứng trên bờ quan sát rồi rời đi
+    effects: []
+  requires:
+    canh_gioi: '>= 5'
+- id: ev.nam_viet_nam_hai_duoc
+  kind: su_kien
+  weight: 0
+  ten: San Hô Linh Dược Viên
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_nam_hai
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 5
+      - 8
+  text: 'Trong khu vườn san hô phát sáng rực rỡ dưới đáy biển, thủy linh khí cô đặc
+    thành từng giọt châu ngọc. Giữa rặng san hô đỏ có một gốc {thao} vạn năm cùng
+    nhánh San Hô Huyết Hoàng Sa đang rung rinh theo dòng hải lưu.
+
+    '
+  choices:
+  - text: Thu hái {thao} và San Hô Huyết Hoàng Sa
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ds_sam_ngoc_linh_dai_ngan
+    - linh_thach:
+        bac: 2
+    - tu_vi: 100
+    - log: Thủy linh khí tràn vào đan điền khi ngươi thu lấy {thao} và San Hô Huyết
+        Hoàng Sa.
+  - text: Bỏ qua, tiếp tục thăm dò khu vực khác
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_nam_hai_cam
+  kind: su_kien
+  weight: 0
+  ten: Thủy Tinh Trận Pháp
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_nam_hai
+  vars:
+    bao_vat:
+      from: item
+      loai: phap_khi
+      canh_gioi:
+      - 5
+      - 8
+  text: 'Trước mặt là một kết giới thủy tinh hình bát quái xoay tròn không ngớt, bên
+    trong phong ấn một kiện {bao_vat} cấp cao cùng quyển Hư Linh Đan phương tỏa ra
+    uy áp kinh người.
+
+    '
+  choices:
+  - text: Dùng thần thức phá giải trận văn
+    check:
+      chi_so: than_thuc
+      do_kho: 26
+    success:
+    - add_item: '{bao_vat}'
+    - add_item: item.nam_viet_dp_pha_khong_dot_pha_dan
+    - linh_thach:
+        bac: 3
+    - stat:
+        ngo_tinh: 3
+    - log: Trận văn vỡ tan thành bọt biển, ngươi thu lấy {bao_vat} và Hư Linh Đan
+        phương vào tay.
+    failure:
+    - injury: 1
+    - log: Thủy áp phản chấn khiến ngươi phun ra một ngụm máu tươi, đành lùi bước.
+  - text: Không mạo hiểm phá trận
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_nam_hai_loi
+  kind: su_kien
+  weight: 0
+  ten: Long Vương Bảo Khố
+  tags:
+    noi:
+    - bi_canh
+  vars:
+    linh_bao:
+      from: item
+      loai: phap_khi
+      canh_gioi:
+      - 6
+      - 8
+  text: 'Trung tâm Nam Hải Long Cung là một đại điện bằng vàng ròng và trân châu dạ
+    minh, sáng rực như ban ngày. Trên ngai báu đặt viên Hư Không Linh Châu lơ lửng
+    cùng {linh_bao} tuyệt thế và bí lục Hợp Thể Bảo Đan phương. Một con Giao Long
+    Đại Tướng vảy đen bóng loáng cuộn mình mở mắt, tiếng rống làm rung chuyển cả thủy
+    cung!
+
+    '
+  choices:
+  - text: Quyết chiến Giao Long Đại Tướng, đoạt lấy chí bảo Long Cung
+    effects:
+    - combat: enemy.nam_viet_giao_long_dai_tuong
+      muc: boss
+    - add_item: item.nam_viet_km_van_don_tran_hai_ban
+      if: won
+    - add_item: '{linh_bao}'
+      if: won
+    - add_item: item.nam_viet_dp_truong_sinh_thao_dan_phuong
+      if: won
+    - add_item: item.nam_viet_km_nhi_ha_thuy_long_quyet
+      if: won
+    - add_item: item.nam_viet_pha_khong_dot_pha_dan
+      if: won
+    - linh_thach:
+        bac: 5
+      if: won
+    - tu_vi: 12
+      if: won
+    - log: Giao Long Đại Tướng khuất phục, ngươi thu được Hư Không Linh Châu, Hợp
+        Thể Bảo Đan phương cùng bảo vật trấn cung của Nam Hải Long Vương!
+      if: won
+  - text: Rút lui bảo toàn tính mạng
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cảm nhận sát khí ngút trời từ Giao Long, ngươi thận trọng lui ra ngoài
+        điện.

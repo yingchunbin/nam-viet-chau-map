@@ -1,0 +1,255 @@
+- id: ban_do_mau.nam_viet_huyen_thap_trung
+  land: '#cfbfa8'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#1b1d24'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#a6c1c4'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_huyen_thap_trung
+- id: ban_do.nam_viet_huyen_thap_trung
+  ten: Cửu Trùng Huyền Tháp (Trung Tầng)
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_huyen_thap_trung
+- id: bc.khuon.nam_viet_huyen_thap_trung
+  ten: Cửu Trùng Huyền Tháp (Trung Tầng)
+  loai: ev.nam_viet_huyen_thap_trung_cua
+  ban_do: ban_do.nam_viet_huyen_thap_trung
+  so_khu:
+  - 9
+  - 11
+  han_ngay: 20
+  ty_le: 1.35
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 2
+    dien: 2
+  thoat: cua_ra
+  loi: ev.nam_viet_huyen_thap_trung_loi
+  luat: phong_tui
+  dac_trung: khao_nghiem
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    cam_bay: 1.5
+    ap_che: 1.2
+    linh_khi: 1.8
+  dia_danh:
+    cua:
+    - Động Phong Nha Thâm Uyên Môn
+    - Tháp Chàm Trung Giới
+    duoc:
+    - Địa Hỏa Dược Phố
+    - Tử Vân Thảo Đình
+    thu:
+    - Ngũ Hành Huyền Giáp Điện
+    - Hỏa Lôi Thí Luyện Quật
+    - Thủy Mộc Tướng Quân Đài
+    cam:
+    - Bát Quái Ngũ Hành Khóa Trận
+    - Linh Lực Đảo Nghịch Đạo
+    dien:
+    - Trung Tầng Kiếm Bi Đường
+    - Cổ Tháp Tàng Kinh Các
+    loi:
+    - Trung Tầng Huyền Tháp Tâm
+- id: ev.nam_viet_huyen_thap_trung_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Cửu Trùng Huyền Tháp (Trung Tầng)
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 4
+    - 5
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  limits:
+    hoi_chieu_nam: 5
+  text: Cầu thang xoắn ốc dẫn lên Trung Tầng (tầng 4–6) của Cửu Trùng Huyền Tháp tỏa
+    ra áp lực Nguyên Anh–Hóa Thần nặng nề. Khói hương đếm ngược đã bén lửa, chỉ kẻ
+    bản lĩnh mới kịp đoạt bảo trước khi cấm chế đóng lại.
+  choices:
+  - text: Thúc động chân nguyên tiến vào Cửu Trùng Huyền Tháp Trung Tầng
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_huyen_thap_trung
+  - text: Ghi nhớ vị trí cấm địa rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_huyen_thap_trung_duoc
+  kind: su_kien
+  weight: 0
+  ten: Tử Vân Dược Các Trung Tầng
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_huyen_thap_trung
+    khao_nghiem:
+    - tam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Dưới ánh sáng huyền ảo của trận pháp tụ linh, một khóm {thao} rễ ngọc tỏa
+    hương thơm ngát giữa nền đá cổ.
+  choices:
+  - text: Thu hái {thao} và hấp thụ linh khí tụ lại quanh gốc
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 2.5
+    - linh_thach:
+        bac: 8.0
+    - log: Ngươi thu hái được {thao} và dẫn linh khí vào đan điền.
+  - text: Giữ lại gốc rễ cho sơn mạch, tĩnh tọa điều tức một canh giờ
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Đạo tâm thanh tĩnh, bước chân tiến vào tầng sâu thêm vững vàng.
+- id: ev.nam_viet_huyen_thap_trung_thu
+  kind: su_kien
+  weight: 0
+  ten: Thủ Hộ Ngũ Hành Trung Tầng
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_huyen_thap_trung
+    khao_nghiem:
+    - luc
+  text: Chiến Binh Champa Cổ Ảnh khoác chiến giáp rực lửa bước ra từ hư ảnh tầng năm,
+    trường kích chỉ thẳng về phía ngươi.
+  choices:
+  - text: Xuất thủ đánh bại thủ hộ Ngũ Hành
+    effects:
+    - combat: enemy.nam_viet_chien_binh_cham_co
+      muc: thuong
+    - log: Thủ hộ gục ngã, ngươi thu lấy chiến lợi phẩm và mở thông đường đi.
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_huyen_thap_trung_cam
+  kind: su_kien
+  weight: 0
+  ten: Bát Quái Ngũ Hành Khóa Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_huyen_thap_trung
+    khao_nghiem:
+    - tri
+  text: Linh khí Ngũ Hành trong tầng tháp đảo nghịch liên hồi, tạo thành bức tường
+    cương khí chắn ngang lối tiến.
+  choices:
+  - text: Vận dụng thần thức phá giải trận nhãn Ngũ Hành
+    check:
+      chi_so: ngo_tinh
+      do_kho: 18
+    success:
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã theo tiếng vang thanh thúy, ngươi ngộ ra chút huyền cơ
+        trận đạo.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến khí huyết chấn động, ngươi đành lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở trận pháp
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_huyen_thap_trung_dien
+  kind: su_kien
+  weight: 0
+  ten: Cổ Tháp Tàng Kinh Các
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_huyen_thap_trung
+  text: Một gian các nhỏ phủ bụi ngàn năm còn sót lại giá sách đá, bên trên đặt mảnh
+    tàn quyển mật tịch của tiền nhân.
+  choices:
+  - text: Thắp hương hành lễ và kiểm tra bệ đá cổ
+    effects:
+    - add_item: item.nam_viet_tq_luc_thuy_vo_ngan
+    - stat:
+        khi_van: 1
+    - log: Trên bệ đá cổ lộ ra bảo vật tiền nhân để lại.
+  - text: Tĩnh tọa tham ngộ phù văn khắc trên cột đá
+    effects:
+    - tu_vi: 2.5
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_huyen_thap_trung_loi
+  kind: su_kien
+  weight: 0
+  ten: Trung Tầng Huyền Tháp Tâm — Thủ Bảo Yêu Tướng
+  tags:
+    noi:
+    - bi_canh
+  text: Tầng thứ sáu mở ra một khoảng không rộng lớn, Hải Giao Đoạt Bảo Vương mang
+    uy áp Hóa Thần gầm vang bảo vệ rương báu Trung Tầng!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh, đoạt lấy đại cơ duyên
+    effects:
+    - combat: enemy.nam_viet_hai_giao_doat_bao_vuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_tq_huyet_nguyet_tram_long
+      if: won
+    - log: Chinh phục Trung Tầng Cửu Trùng Huyền Tháp, ngươi thu được Huyền Tháp Tinh
+        Thạch và Mật Tịch Tàn Quyển quý giá!
+      if: won
+  - text: Cung kính hành lễ trước cổ đài rồi lui ra
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu liễm khí tức, lặng lẽ rời khỏi trung tâm bí cảnh.

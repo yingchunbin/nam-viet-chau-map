@@ -1,0 +1,357 @@
+- id: ban_do_mau.nam_viet_truong_sa
+  land: '#d8e4e0'
+  heightInk:
+  - 52
+  - 68
+  - 74
+  - 0.25
+  biomeWash: 0.28
+  outside:
+    kind: paper
+    color: '#e6ecec'
+  void: ink
+  reliefFilter: contrast(1.06) saturate(1.1)
+  paperGrain: 0.24
+  ink:
+  - 48
+  - 66
+  - 72
+  shore: rgba(48,66,72,0.88)
+  water:
+    fill: '#c2dce4'
+    edge: rgba(48,66,72,0.84)
+  sketch:
+    woods: 0.1
+    contours: 0.5
+    river: 1
+    cliffs: 0.65
+  script: nam_viet_truong_sa
+- id: ban_do.nam_viet_truong_sa
+  ten: Trường Sa Tiên Khung
+  dat:
+    hinh: quan_dao
+  bang_tra: thuong_hai
+  ho: true
+  song: 3
+  phong_cach: nam_viet_truong_sa
+- id: bc.khuon.nam_viet_truong_sa
+  ten: Trường Sa Tiên Khung
+  loai: ev.nam_viet_truong_sa_cua
+  ban_do: ban_do.nam_viet_truong_sa
+  so_khu:
+  - 12
+  - 15
+  han_ngay: 45
+  ty_le: 2.5
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 3
+    dien: 2
+  hieu_ung:
+    ap_che: 2.5
+    cam_bay: 2
+    linh_khi: 2.5
+  nguoi:
+  - 2
+  - 3
+  luat:
+    ep_canh_gioi:
+    - 6
+    - 3
+  thoat: cua_ra
+  dac_trung: khao_nghiem
+  loi_choi:
+    cam:
+      pha_co_quan: 0.35
+  dia_danh:
+    cua:
+    - Tiên Khung Hải Môn
+    - Nam Yết Thiên Quan
+    - Song Tử Tiên Khẩu
+    duoc:
+    - Hải Liên Tiên Viên
+    - Long Diên Dược Đảo
+    - Bất Tử San Hô Trì
+    thu:
+    - Kim Ô Thần Nhai
+    - Long Vương Hải Quật
+    - Thiên Bằng Sào Huyệt
+    cam:
+    - Cửu Cung Sát Trận
+    - Tiên Khung Lôi Kiếp Đạo
+    - Vạn Hải Tỏa Tiên Ấn
+    dien:
+    - Nam Hải Tiên Cung
+    - Lạc Việt Cổ Đàn
+    duong:
+    - Ngân Hà Hải Kiều
+    - Ngọc Châu Đạo
+    dan:
+    - Tiên Sứ Hành Cung
+    - Hải Tiên Thạch Xá
+    loi:
+    - Trường Sa Tiên Đỉnh
+    - Phượng Hoàng Niết Bàn Đài
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ld_truong_sa_hai_lien
+      '2':
+      - item.nam_viet_nl_truong_sa_ngoc_trai_co
+      '3':
+      - item.nam_viet_ds_long_dien_tien_huong_8
+      - item.nam_viet_dai_thua_tien_ngoc_dan
+    kha_nghi: 6
+    bia:
+      so: 3
+      ten:
+      - Tiên Khung Cổ Bi
+      - Phượng Hoàng Lạc Việt Ký
+      - Hải Vương Định Đạo Minh
+      loi:
+      - 'Tiên bia lơ lửng giữa trời biển: "Đại Thừa mới thấy khung trời thứ chín ngoài
+        Trường Sa."'
+      - 'Văn khắc lông phượng: "Lửa Niết Bàn cháy giữa sóng lớn, người sợ kiếp lôi
+        chớ tiến gần."'
+      - 'Ngọc giản trầm tích dưới đáy san hô: "Hợp đủ ấn ký Long Cung sẽ được truyền
+        tống thẳng ra ngoài."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Tiên Khung Đài
+      - Hải Long Đài
+      - Phượng Hoàng Đài
+    thu_ve: enemy.nam_viet_hai_long_vuong_truong_sa
+    loi_mo: Vòm trời Trường Sa tách đôi, hào quang Tiên phẩm chiếu rọi xuống bảo hạp
+      san hô trắng.
+  loi: ev.nam_viet_truong_sa_loi
+- id: ev.nam_viet_truong_sa_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Trường Sa Tiên Khung
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 7
+    - 8
+    the_luc:
+    - nam_hai
+  requires:
+    dia_danh: dd.truong_sa
+    canh_gioi: '>= 7'
+  limits:
+    hoi_chieu_nam: 15
+  text: 'Tại vùng biển xa nhất ngoài khơi Trường Sa, chân trời bỗng nứt ra thành một
+    khung vòm tiên khí rực rỡ ánh lôi quang. Đây là Trường Sa Tiên Khung — nơi chỉ
+    các bậc Hợp Thể và Đại Thừa đỉnh phong mới đủ sức đặt chân vào.
+
+    '
+  choices:
+  - text: Ngự không xuyên qua vòm lôi quang bước vào Trường Sa Tiên Khung
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_truong_sa
+  - text: Thu liễm khí tức đứng nhìn từ xa
+    effects: []
+- id: ev.nam_viet_truong_sa_duoc
+  kind: su_kien
+  weight: 0
+  ten: Tiên Trì Hải Liên & Long Diên Tiên Hương
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_truong_sa
+    khao_nghiem:
+    - tam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 7
+      - 8
+  text: 'Trong ao tiên giữa đảo san hô trắng xóa, một đóa {thao} vạn năm đang nở rộ
+    cùng Trường Sa Hải Liên và khối Long Diên Tiên Hương tỏa hương ngào ngạt cả trăm
+    dặm.
+
+    '
+  choices:
+  - text: Thu hoạch {thao}, Trường Sa Hải Liên và Long Diên Tiên Hương
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ld_truong_sa_hai_lien
+    - add_item: item.nam_viet_ds_long_dien_huong_truong_sa
+    - tu_vi: 31
+    - linh_thach:
+        bac: 3.5
+    - log: Tiên khí nồng đậm tràn ngập kinh mạch, tu vi Đại Thừa chuyển động mạnh
+        mẽ.
+  - text: Tiếp tục tiến sâu vào Tiên Khung
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_truong_sa_thu
+  kind: su_kien
+  weight: 0
+  ten: Kim Ô Thần Điểu Trường Sa
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_truong_sa
+    khao_nghiem:
+    - tri
+  text: 'Ánh thái dương rực cháy giáng xuống mặt biển, một con Kim Ô Thần Điểu sải
+    cánh vàng rực chắn ngang không vực, phát ra tiếng hót vang dội chín tầng mây!
+
+    '
+  choices:
+  - text: Xuất thủ đối đầu Kim Ô Thần Điểu Trường Sa
+    effects:
+    - combat: enemy.nam_viet_kim_o_than_dieu_truong_sa
+      muc: tinh_anh
+    - add_item: item.nam_viet_yt_kim_o_tan_vu
+      if: won
+    - add_item: item.nam_viet_yeu_dan_7
+      if: won
+    - tu_vi: 33
+      if: won
+    - linh_thach:
+        bac: 4
+      if: won
+    - log: Kim Ô Thần Điểu thu cánh lui vào nắng lửa, để lại Kim Ô Tàn Vũ và Thất
+        Giai Yêu Đan.
+      if: won
+  - text: Ẩn mình dưới tầng mây biển lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_truong_sa_cam
+  kind: su_kien
+  weight: 0
+  ten: Cửu Cung Sát Trận Ngoài Khơi
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_truong_sa
+    khao_nghiem:
+    - luc
+  text: 'Chín cột lôi quang nối liền trời và biển thành Trường Sa Cửu Cung Sát Trận,
+    bên trong bảo hộ Trận Bàn Trường Sa Cửu Cung Sát Trận và Cổ Châu Mẫu ngàn năm.
+
+    '
+  choices:
+  - text: Vận dụng thần thức Đại Thừa phá giải cửu cung lôi văn
+    check:
+      chi_so: than_thuc
+      do_kho: 30
+    success:
+    - add_item: item.nam_viet_tb_truong_sa_cuu_cung_sat_tran
+    - add_item: item.nam_viet_nl_truong_sa_ngoc_trai_co
+    - tu_vi: 35
+    - linh_thach:
+        bac: 4
+    - log: Chín cột lôi quang tan biến, ngươi đoạt được Cửu Cung Sát Trận và Trường
+        Sa Cổ Châu Mẫu!
+    failure:
+    - injury: 2
+    - log: Thiên lôi phản chấn khiến nguyên thần rung chuyển dữ dội.
+  - text: Lùi lại tránh vùng lôi sát
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_truong_sa_dien
+  kind: su_kien
+  weight: 0
+  ten: Nam Hải Tiên Cung — Lệnh Bài Long Cung
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_truong_sa
+  text: 'Giữa tiên điện xây bằng bạch ngọc san hô, Trường Sa Long Cung Lệnh và Đại
+    Thừa Tiên Ngọc Đan đang lơ lửng trên bệ đá cổ dưới ánh sao ban ngày.
+
+    '
+  choices:
+  - text: Giải mã đạo văn cổ trên bệ đá để thu nhận chí bảo
+    check:
+      chi_so: ngo_tinh
+      do_kho: 29
+    success:
+    - add_item: item.nam_viet_lb_hoang_sa_thuy_su_lenh
+    - add_item: item.nam_viet_hai_long_tai_sinh_dan
+    - tu_vi: 38
+    - log: Đạo văn cổ hóa thành tia sáng nhập vào mi tâm, ngươi thu trọn Long Cung
+        Lệnh và Đại Thừa Tiên Ngọc Đan!
+    failure:
+    - add_item: item.nam_viet_lb_hoang_sa_thuy_su_lenh
+    - tu_vi: 23
+    - log: Đạo văn chỉ mở nửa vòng, ngươi kịp thu lấy Long Cung Lệnh trước khi bệ
+        đá khép lại.
+  - text: Không quấy nhiễu tiên điện
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_truong_sa_loi
+  kind: su_kien
+  weight: 0
+  ten: Niết Bàn Đài — Phượng Hoàng Lạc Việt
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại đỉnh cao nhất của Trường Sa Tiên Khung, Phượng Hoàng Lạc Việt mang uy
+    áp Đại Thừa đỉnh phong giang rộng đôi cánh ngũ sắc rực lửa, bảo hộ Bát Giai Yêu
+    Đan và Phượng Hoàng Lạc Việt Chân Vũ!
+
+    '
+  choices:
+  - text: Quyết chiến Phượng Hoàng Lạc Việt, vấn đỉnh Đại Thừa
+    effects:
+    - combat: enemy.nam_viet_phuong_hoang_lac_viet
+      muc: boss
+    - add_item: item.nam_viet_yt_hai_long_vuong_ngoc_chau
+      if: won
+    - add_item: item.nam_viet_yeu_dan_7
+      if: won
+    - add_item: item.nam_viet_cuu_chuyen_tien_dan
+      if: won
+    - tu_vi: 64
+      if: won
+    - linh_thach:
+        bac: 8
+      if: won
+    - stat:
+        dao_tam: 4
+        khi_van: 4
+      if: won
+    - log: Phượng Hoàng Lạc Việt hóa thành vầng kim quang tán thưởng, để lại Chân
+        Vũ và Bát Giai Yêu Đan!
+      if: won
+  - text: Bái biệt thần điểu, rút lui khỏi Tiên Khung
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Trước thần uy Đại Thừa, ngươi thu liễm kiếm khí rút lui.

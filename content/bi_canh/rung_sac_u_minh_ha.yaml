@@ -1,0 +1,252 @@
+- id: ban_do_mau.nam_viet_rung_sac_u_minh
+  land: '#c2ccb0'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#182019'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#96b09a'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_rung_sac_u_minh
+- id: ban_do.nam_viet_rung_sac_u_minh
+  ten: Rừng Sác U Minh Hạ
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_rung_sac_u_minh
+- id: bc.khuon.nam_viet_rung_sac_u_minh
+  ten: Rừng Sác U Minh Hạ
+  loai: ev.nam_viet_rung_sac_u_minh_cua
+  ban_do: ban_do.nam_viet_rung_sac_u_minh
+  so_khu:
+  - 8
+  - 11
+  han_ngay: 24
+  ty_le: 1.3
+  kieu_khu:
+    duoc: 3
+    thu: 2
+    cam: 2
+    dien: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_rung_sac_u_minh_loi
+  luat: phong_tui
+  dac_trung: duoc_chin
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    hoa_doc: 1.6
+    linh_khi: 1.5
+  dia_danh:
+    cua:
+    - Rừng Sác Đước Cổ Khẩu
+    duoc:
+    - Đước Đỏ Dược Lâm
+    - U Minh Hạ Thảo Viên
+    - Tràm Sâu Linh Phố
+    thu:
+    - Cổ Sư Đầm Lầy
+    - Mãng Xà Rừng Ngập
+    cam:
+    - Chướng Độc Mê Tung Trận
+    - Bùn Lầy Khóa Mạch
+    dien:
+    - Ẩn Sĩ Độc Cổ Đường
+    loi:
+    - U Minh Độc Tông Tâm Đàm
+- id: ev.nam_viet_rung_sac_u_minh_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Rừng Sác U Minh Hạ
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 3
+    - 5
+    the_luc:
+    - gia_dinh
+  limits:
+    hoi_chieu_nam: 6
+  text: Nơi tận cùng rừng ngập mặn Rừng Sác – U Minh Hạ, rễ đước chằng chịt che phủ
+    một vùng bí cảnh dày đặc chướng khí.
+  choices:
+  - text: Uống đan giải độc, rẽ rễ đước tiến vào Rừng Sác U Minh Hạ
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_rung_sac_u_minh
+  - text: Ghi nhớ tọa độ bí cảnh rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_rung_sac_u_minh_duoc
+  kind: su_kien
+  weight: 0
+  ten: Đước Đỏ Dược Lâm
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_rung_sac_u_minh
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Dưới gốc đước ngàn năm, một khóm {thao} ngậm sương mặn tỏa hương thanh mát.
+  choices:
+  - text: Thu hái {thao} và gom linh thạch quanh hốc đá
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 2.4
+    - linh_thach:
+        bac: 7.5
+    - log: Ngươi thu hái được {thao} quý giá.
+  - text: Giữ lại gốc rễ cho địa mạch rồi tĩnh tọa điều tức
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_rung_sac_u_minh_thu
+  kind: su_kien
+  weight: 0
+  ten: Mãng Xà U Minh Rừng Ngập
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_rung_sac_u_minh
+  text: Mãng Xà U Minh trồi lên giữa màn sương tím, phun nọc độc chặn đứng lối đi.
+  choices:
+  - text: Xuất thủ đánh bại thủ vệ bí cảnh
+    effects:
+    - combat: enemy.nam_viet_mang_xa_u_minh
+      muc: thuong
+    - add_item: item.nam_viet_dm_tq_u_minh_doc_kinh
+      if: won
+    - tu_vi: 2.4
+      if: won
+    - linh_thach:
+        bac: 7.5
+      if: won
+    - log: Thủ vệ gục ngã, ngươi thu lấy chiến lợi phẩm!
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_rung_sac_u_minh_cam
+  kind: su_kien
+  weight: 0
+  ten: Chướng Độc Mê Tung Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_rung_sac_u_minh
+  text: Làn khói độc xanh lè cuộn tròn quanh các thân đước tạo thành trận pháp mê
+    hoặc tâm trí.
+  choices:
+  - text: Vận dụng ngộ tính phá giải cổ trận
+    check:
+      chi_so: ngo_tinh
+      do_kho: 17
+    success:
+    - tu_vi: 2.4
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã, lối đi phía trước mở rộng.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến ngươi lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_rung_sac_u_minh_dien
+  kind: su_kien
+  weight: 0
+  ten: Ẩn Sĩ Độc Cổ Đường
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_rung_sac_u_minh
+  text: Căn nhà sàn cổ mục nát giữa rừng ngập còn lưu lại bí kíp luyện cổ truyền đời.
+  choices:
+  - text: Thắp hương bái tạ và thỉnh di bảo trên bệ đá
+    effects:
+    - add_item: item.nam_viet_dm_tq_u_minh_doc_kinh
+    - stat:
+        khi_van: 1
+    - log: Ngươi thu nhận tàn quyển mật tịch của tiền nhân.
+  - text: Tham ngộ phù văn khắc trên cột đá cổ
+    effects:
+    - tu_vi: 2.4
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_rung_sac_u_minh_loi
+  kind: su_kien
+  weight: 0
+  ten: U Minh Độc Tông Tâm Đàm
+  tags:
+    noi:
+    - bi_canh
+  text: Giữa đầm nước đen kịt ở trung tâm rừng sác, Độc Cổ Sư Rừng Sác hiện thân từ
+    làn chướng khí bảo vệ mật tịch cổ!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh
+    effects:
+    - combat: enemy.nam_viet_doc_co_su_gia_dinh
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_u_minh_doc_kinh
+      if: won
+    - add_item: item.nam_viet_ld_tu_sam_ngan_nam
+      if: won
+    - linh_thach:
+        bac: 20.0
+      if: won
+    - tu_vi: 5.8
+      if: won
+    - log: Vượt qua Rừng Sác U Minh Hạ, ngươi đoạt được U Minh Độc Chướng Kinh!
+      if: won
+  - text: Cung kính hành lễ rồi rút lui
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

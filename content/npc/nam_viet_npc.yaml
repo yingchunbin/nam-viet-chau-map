@@ -1,0 +1,1913 @@
+- id: npc.nam_viet_hai_thuong_y_ton
+  ten: Lê Hữu Trác
+  loai: cao_nhan
+  goi: Hải Thượng Y Tôn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 650
+  - 850
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: luyen_dan
+  kieu: phap
+  dich: enemy.kho_hanh_dao_nhan
+  que_id: dd.hong_linh_tien_tong
+  tinh: 'Y đạo thánh thủ xứ Nghệ, một đời bỏ công danh triều đình để vào rừng hái
+    thuốc cứu người. Lão không luyện sát chiêu, chỉ dùng ngân châm và thảo dược Nam
+    bang mà ép độc tố Hóa Thần phải quy hàng.
+
+    '
+  muon: Tập hợp đủ trăm vị linh thảo Nam Việt để viết nốt bộ Y Tông Tâm Lĩnh.
+  loi_gap: 'Lão y sư áo vải nâu đang phơi rễ cây trên mẹt tre, ngẩng lên nheo mắt
+    cười: "Đạo hữu sắc mặt hơi xanh, hẳn là đêm qua luyện công quên ăn cơm? Lại đây
+    ta bắt mạch miễn phí cho, nhưng thuốc thì tính linh thạch đấy nhé."
+
+    '
+  bi_mat: Trong tay áo lão luôn giấu một viên Cửu Chuyển Tiên Đan, chỉ dành cho người
+    thật sự cứu đời chứ không bán bằng vàng bạc.
+- id: npc.nam_viet_trang_quynh
+  ten: Nguyễn Quỳnh
+  loai: cao_nhan
+  goi: Trạng Quỳnh Du Sĩ
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 4
+  - 4
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 280
+  - 380
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  kieu: tan_tu
+  dich: enemy.tan_tu_tham_lam
+  que_id: dd.tran_hoang_hoa
+  tinh: 'Tán tu Nguyên Anh kỳ quặc nhất xứ Thanh, chuyên dùng khẩu tài và mưu mẹo
+    để trêu ghẹo các trưởng lão tông môn cổ hủ. Hắn tu Đạo bằng tiếng cười, càng bị
+    chửi là vô lễ thì tâm cảnh càng thông suốt.
+
+    '
+  muon: Chơi khăm đủ chín vị chưởng môn mà vẫn được mời uống trà tiễn khách.
+  loi_gap: 'Một gã thư sinh phe phẩy chiếc quạt mo ngồi vắt vẻo trên cành đa, nháy
+    mắt gọi ngươi: "Này đạo hữu, muốn mua bí kíp ''Nấu Đá Thành Canh'' không? Giá
+    hữu nghị mười viên linh thạch, bảo đảm ăn vào nhẹ bụng!"
+
+    '
+  bi_mat: Chiếc quạt mo rách hắn cầm trên tay thực chất là Quạt Mo Cuồng Phong đã
+    phong ấn chín tầng cấm chế.
+- id: npc.nam_viet_ba_chua_kho
+  ten: Lý Thị Ngọc
+  loai: cao_nhan
+  goi: Bà Chúa Kho Linh Khố
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  tuoi:
+  - 700
+  - 950
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_loi: 3
+    trong_nghia: 2
+  nghe: luyen_bao
+  kieu: tan_tu
+  dich: enemy.thai_am_chan_quan
+  que_id: dd.bac_ninh
+  tinh: 'Chưởng quỹ huyền thoại vùng Bắc Ninh, từng cai quản kho lương thảo linh mạch
+    suốt ba triều đại. Bà tính toán chi li từng nửa viên linh thạch hạ phẩm, nhưng
+    ai vay đúng hẹn trả đủ thì bà hộ mệnh cả đời.
+
+    '
+  muon: Mở một phân hiệu linh khố vươn tới tận quần đảo Hoàng Sa, Trường Sa.
+  loi_gap: 'Bà lão đeo kính đồi mồi gảy bàn tính gỗ cạch cạch, liếc qua túi trữ vật
+    của ngươi: "Vào cửa thì dễ, vay vốn làm ăn hay mua đan dược? Nhớ nhé, nợ linh
+    thạch thì trả bằng linh thạch, nợ ân tình thì trả bằng nhân quả!"
+
+    '
+  bi_mat: Dưới nền kho lương cũ ở Bắc Ninh là một mạch linh thạch thượng phẩm mà chính
+    các đại tông môn cũng không hay biết.
+- id: npc.nam_viet_tu_thuc
+  ten: Từ Thức
+  loai: qua_duong
+  goi: Từ Thức Tiên Khách
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 3
+  - 4
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 160
+  - 240
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 4
+  kieu: tan_tu
+  dich: enemy.co_hong_kiem_khach
+  que_id: dd.dong_tu_thuc
+  tinh: 'Cựu tri huyện bỏ quan ấn chỉ để cứu một tiên tử hái hoa mẫu đơn, từ đó phiêu
+    bạt khắp động Bích Đào và bờ biển Sầm Sơn. Tính tình phóng khoáng, thích ngắm
+    hoa uống rượu hơn là tranh đoạt bí cảnh.
+
+    '
+  muon: Tìm lại con đường sương mù dẫn về động tiên năm xưa.
+  loi_gap: 'Một văn sĩ áo xanh ôm bầu rượu đứng ngắm sóng biển vỗ ghềnh đá, quay sang
+    nâng chén mời ngươi: "Ấn triện quan trường nặng tựa chì, sao bằng một nhành hoa
+    đào trong sương sớm. Đạo hữu có muốn nghe chuyện tiên giới một ngày bằng trăm
+    năm nhân gian không?"
+
+    '
+  bi_mat: Trong túi áo hắn vẫn giữ một cánh hoa mẫu đơn không bao giờ héo, phát ra
+    linh khí thượng giới nhàn nhạt.
+- id: npc.nam_viet_ly_thuong_kiet
+  ten: Lý Thường Kiệt
+  loai: cao_nhan
+  goi: Lý Thường Kiệt Kiếm Tôn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1100
+  - 1400
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+  que_id: dd.thang_long
+  tinh: 'Kiếm tôn cảnh giới Luyện Hư trấn giữ sông núi phương Nam, kiếm ý mang theo
+    khí phách "Nam Quốc Sơn Hà". Lão ít khi xuất hiện giữa chợ búa, thường đứng trên
+    đỉnh thành Thăng Long hoặc ven sông Như Nguyệt quan sát biến động biên ải.
+
+    '
+  muon: Truyền lại một kiếm Nam Quốc Sơn Hà cho hậu bối đủ tâm đủ tầm giữ nước.
+  loi_gap: 'Vị lão tướng mặc trường bào thêu hạc đứng chắp tay sau lưng, ánh mắt sắc
+    như kiếm vừa ra khỏi vỏ: "Tu tiên không chỉ là trốn vào hang sâu mà trường sinh.
+    Sơn hà còn thì đạo thống còn; ngươi cầm kiếm vì mình hay vì thiên hạ?"
+
+    '
+  bi_mat: Mỗi đêm trăng tròn, thanh kiếm bên hông lão vẫn tự động rung lên hướng về
+    Ải Nam Quan.
+- id: npc.nam_viet_chu_dong_tu
+  ten: Chử Đồng Tử
+  loai: cao_nhan
+  goi: Chử Đồng Tử
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 5
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 900
+  - 1200
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+    trong_loi: 1
+  kieu: tan_tu
+  dich: enemy.ho_son_chan_quan
+  que_id: dd.tran_khoai_chau
+  tinh: 'Tán tu xuất thân nghèo khó ven sông Hồng, lấy chiếc nón lá và cây gậy trúc
+    làm pháp bảo dựng nên cả một tòa thành thị chỉ sau một đêm. Ông xem tiền tài như
+    phù vân nhưng lại rất giỏi kinh thương giúp dân nghèo.
+
+    '
+  muon: Chứng kiến đầm Dạ Trạch hóa thành linh địa phồn hoa bất diệt.
+  loi_gap: 'Một người đàn ông mặc khố vải thô nhưng khí tức thâm bất khả trắc đang
+    chống gậy trúc bên bãi lau sậy, mỉm cười hiền hậu: "Đừng nhìn vẻ ngoài mà đoán
+    đạo hạnh, đạo hữu ạ. Có muốn vào quán trọ dưới chiếc nón lá này uống chén nước
+    vối không?"
+
+    '
+  bi_mat: Cây gậy trúc bình thường của ông có thể triệu hồi một tòa phường thị huyễn
+    cảnh trong nháy mắt.
+- id: npc.nam_viet_son_tinh
+  ten: Nguyễn Tuấn
+  loai: cao_nhan
+  goi: Sơn Tinh Đạo Quân
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2200
+  - 2800
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: phap
+  dich: enemy.nam_viet_giao_long_dai_tuong
+  que_id: dd.tan_vien
+  tinh: 'Chí tôn Hợp Thể ngự trị dãy Tản Viên, nắm giữ bí thuật dời non lấp bể và
+    ngự thú thượng cổ. Tuy uy nghi như núi Thái Sơn nhưng hễ nhắc tới chuyện sính
+    lễ năm xưa, ông lại bật cười khoe đàn voi chín ngà của mình.
+
+    '
+  muon: Giữ yên mạch núi Tản Viên trước những cơn cuồng nộ ngàn năm của Thủy Tinh.
+  loi_gap: 'Giữa mây mù đỉnh Tản Viên, một đạo quân khoác áo bào thổ cẩm đứng tựa
+    cây trượng đá, giọng trầm vang như sấm rền: "Muốn qua núi của ta thì dễ, chỉ cần
+    đừng mang theo sính lễ cá tôm gì cả. Núi cao không thiếu đá, chỉ thiếu người tâm
+    vững như bàn thạch!"
+
+    '
+  bi_mat: Ông đang âm thầm nuôi dưỡng một đàn Hậu Duệ Voi Chín Ngà trong linh động
+    ẩn sâu dưới lòng núi Ba Vì.
+- id: npc.nam_viet_thuy_tinh
+  ten: Thủy Tinh
+  loai: cao_nhan
+  goi: Thủy Tinh Hải Chủ
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2200
+  - 2800
+  pham_chat: thien_tai
+  tam_tinh:
+    hiem: 2
+    trong_nghia: 2
+  kieu: phap
+  dich: enemy.nam_viet_hai_long_vuong_truong_sa
+  que_id: dd.tam_coc
+  tinh: 'Hải chủ cảnh giới Hợp Thể thống lĩnh muôn loài thủy tộc ngoài Đông Hải, tính
+    tình nóng nảy như sóng thần nhưng rất trọng lời hứa. Ngàn năm trôi qua vẫn chưa
+    nguôi nỗi hậm hực vì năm xưa đi chậm một bước.
+
+    '
+  muon: Một trận thủy chiến sòng phẳng để chứng minh biển cả chẳng thua gì non cao.
+  loi_gap: 'Mặt biển bỗng tách làm đôi, một nam tử giáp vảy rồng xanh biếc cưỡi sóng
+    bước lên, hừ lạnh một tiếng: "Từ trên núi xuống à? Nếu ngươi không phải đệ tử
+    của lão họ Nguyễn trên Tản Viên thì ta còn nể mặt mời vào Long Cung uống rượu."
+
+    '
+  bi_mat: Thực ra hắn đã quên mất dung mạo công chúa Mỵ Nương từ lâu, giờ chỉ đánh
+    nhau với Sơn Tinh cho đỡ buồn ngàn năm.
+- id: npc.nam_viet_yet_kieu
+  ten: Yết Kiêu
+  loai: cao_nhan
+  goi: Yết Kiêu Thủy Quái
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 4
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 350
+  - 500
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+  kieu: tan_tu
+  dich: enemy.phuc_hai_dao_chu
+  que_id: dd.phuong_thi_do_son
+  tinh: 'Thủy tu kỳ tài có thể lặn sâu dưới đáy biển bảy ngày không cần vận linh khí
+    hộ thân, chuyên dùng dùi sắt đục thuyền chiến yêu tộc. Hắn nói chuyện cộc lốc
+    nhưng cực kỳ hào sảng với bằng hữu.
+
+    '
+  muon: Bắt sống một con Thuồng Luồng Sông Hồng làm tọa kỵ kéo thuyền.
+  loi_gap: 'Từ dưới mặt nước đục ngầu, một gã thợ lặn mình trần đen nhẻm ngoi lên,
+    phun phì phì ngụm nước rồi cười toe toét: "Ở trên bờ nóng nực chết đi được! Đạo
+    hữu có muốn xuống đáy sông tìm vài viên dạ minh châu với ta không?"
+
+    '
+  bi_mat: Hắn mang trong mình một tia huyết mạch Giao Long thượng cổ giúp hít thở
+    tự nhiên dưới nước.
+- id: npc.nam_viet_chu_van_an
+  ten: Chu Văn An
+  loai: cao_nhan
+  goi: Tiều Ẩn Tiên Sư
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  tuoi:
+  - 550
+  - 700
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: tran_phap
+  kieu: phap
+  vai: an_si
+  tinh_cach: nghiem
+  dich: enemy.thai_thuong_truong_lao
+  que_id: dd.tran_chi_linh
+  tinh: 'Đại nho kiêm trận sư Hóa Thần, từng dâng Thất Trảm Sớ vạch mặt bọn gian thần
+    trong tu tiên giới rồi treo ấn từ quan về núi Phượng Hoàng dạy học. Đệ tử dưới
+    trướng lão đều giữ đạo tâm thanh bạch như băng tuyết.
+
+    '
+  muon: Đào tạo được thế hệ tu sĩ biết trọng liêm sỉ hơn linh thạch.
+  loi_gap: 'Lão tiên sinh áo dài thâm ngồi bên án thư gỗ lim, khẽ đặt bút lông xuống
+    nhìn thẳng vào mắt ngươi: "Tu vi cao mà tâm thuật bất chính thì chỉ là yêu ma
+    đội lốt người. Ngươi đọc sách thánh hiền được mấy chữ rồi?"
+
+    '
+  bi_mat: Bộ Thất Trảm Sớ của lão thực chất là bảy đạo kiếm phù phong ấn đủ sức trảm
+    cả tu sĩ Luyện Hư.
+- id: npc.nam_viet_pham_ngu_lao
+  ten: Phạm Ngũ Lão
+  loai: thien_kieu
+  goi: Đan Sọt Kiếm Khách
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 2
+  - 3
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 22
+  - 32
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.de_tu_noi_mon
+  que_id: dd.hai_duong
+  tinh: 'Thiên tài trẻ tuổi ở Đường Hào, ban ngày đan sọt tre bán ngoài chợ nhưng
+    trong đầu luôn diễn luyện đại trận thiên quân vạn mã. Từng bị giáo đâm xuyên đùi
+    mà vẫn ngồi yên nghĩ kế phá địch.
+
+    '
+  muon: Đem tài mưu lược ra giúp bậc minh chủ bình định loạn thế.
+  loi_gap: 'Chàng trai trẻ ngồi ngay vệ đường thoăn thoắt đan chiếc sọt tre, thấy
+    ngựa xe qua lại cũng chẳng buồn tránh, chỉ ngẩng lên hỏi: "Đạo hữu bước chân vội
+    vã thế, phía trước có chiến sự hay có người bán sọt tre giá cao hơn ta?"
+
+    '
+  bi_mat: Mỗi nan tre hắn đan đều ẩn chứa một đường kiếm khí vô hình dùng để luyện
+    tập thần thức.
+- id: npc.nam_viet_ho_xuan_huong
+  ten: Hồ Xuân Hương
+  loai: cao_nhan
+  goi: Bà Chúa Thơ Nôm
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 4
+  - 5
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 180
+  - 260
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  kieu: phap
+  dich: enemy.co_hong_kiem_khach
+  que_id: dd.ho_tay
+  tinh: 'Nữ tu tài hoa bậc nhất Thăng Long, lấy thơ Nôm làm âm luật công kích, chuyên
+    vạch trần thói đạo đức giả của lũ trưởng lão háo sắc. Câu chữ của nàng vừa hóm
+    hỉnh vừa sắc lẹm như dao cạo.
+
+    '
+  muon: Tìm được một đối thủ đủ bản lĩnh đối thơ suốt ba đêm không đỏ mặt.
+  loi_gap: 'Nữ tử áo tứ thân cầm chiếc bánh trôi nước trên tay, nheo mắt cười khúc
+    khích nhìn ngươi: "Thân em vừa trắng lại vừa tròn, bảy nổi ba chìm với nước non.
+    Này đạo hữu, ngươi tu hành thế nào mà mới nhìn ta đã loạn nhịp tim rồi?"
+
+    '
+  bi_mat: 'Nàng sáng tạo ra bộ Âm Luật Ngôn Linh: ai không đối được vế thơ của nàng
+    sẽ bị phong bế linh lực một khắc.'
+- id: npc.nam_viet_nguyen_binh_khiem
+  ten: Nguyễn Bỉnh Khiêm
+  loai: cao_nhan
+  goi: Trạng Trình Tiên Tri
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 6
+  - 7
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 1200
+  - 1600
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+  nghe: tran_phap
+  kieu: phap
+  dich: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+  que_id: dd.thon_co_am
+  tinh: 'Bạch Vân cư sĩ ẩn mình nơi am vắng xứ Hải Dương, tinh thông Thái Ất Thần
+    Kinh và Thiên Đạo nhân quả. Lời lão nói ra luôn nửa úp nửa mở như sấm ký, người
+    đời phải ngẫm cả trăm năm mới hiểu hết nghĩa.
+
+    '
+  muon: Ngồi uống trà sen nhìn thế cuộc trăm năm xoay vần đúng như quẻ bói.
+  loi_gap: 'Lão tiên tri râu bạc trắng như cước ngồi dưới gốc thông già, vuốt râu
+    mỉm cười trước khi ngươi kịp mở miệng: "Ta biết ngươi định hỏi chuyện đột phá
+    cảnh giới. Hoành Sơn nhất đái, vạn đại dung thân — cứ đi về phía Nam mà tìm cơ
+    duyên!"
+
+    '
+  bi_mat: Lão đã viết sẵn cuộn Sấm Ký ghi lại thời khắc Thiên Kiếp Đại Thừa giáng
+    xuống Nam Việt Châu.
+- id: npc.nam_viet_tran_hung_dao
+  ten: Trần Quốc Tuấn
+  loai: cao_nhan
+  goi: Hưng Đạo Kiếm Đế
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 3000
+  - 4500
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_thien_kiep_hu_anh
+  que_id: dd.pho_hien
+  tinh: 'Cự phách Đại Thừa kỳ của Nam Việt Châu, từng dùng trận pháp Bạch Đằng Giang
+    đánh tan đại quân ngoại vực. Uy áp của ông khiến yêu thú ngàn năm cũng phải rạp
+    đầu, nhưng với dân thường và tu sĩ trẻ lại cực kỳ điềm đạm.
+
+    '
+  muon: Giữ vững Đông Hải và truyền thụ Binh Thư Yếu Lược cho đời sau.
+  loi_gap: 'Đứng trước sóng bạc Bạch Đằng, vị đại năng khoác chiến bào sẫm màu khẽ
+    gật đầu chào ngươi: "Khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng
+    sách giữ nước. Tu đạo cũng vậy, đừng đốt cháy giai đoạn mà hỏng căn cơ."
+
+    '
+  bi_mat: Dưới đáy sông Bạch Đằng vẫn còn cắm chín cây cọc gỗ lim tẩm Lôi Kiếp để
+    phòng ngày ngoại tộc tái xâm.
+- id: npc.nam_viet_le_loi
+  ten: Lê Lợi
+  loai: cao_nhan
+  goi: Thuận Thiên Kiếm Chủ
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 800
+  - 1100
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+  que_id: dd.lam_kinh
+  tinh: 'Chúa đất Lam Sơn từng nếm mật nằm gai suốt mười năm để đoạt lại giang sơn,
+    tính tình trầm ổn, biết nhẫn nhịn chờ thời. Ông từng trả thanh Thuận Thiên Kiếm
+    cho Thần Kim Quy ngay giữa hồ Lục Thủy.
+
+    '
+  muon: Thấy khắp chốn Lam Kinh không còn bóng dáng chiến tranh, nhà nhà an cư tu
+    luyện.
+  loi_gap: 'Một người đàn ông trung niên dáng vẻ uy nghi đang ngồi thả câu bên hồ
+    nước xanh biếc, khẽ mỉm cười: "Xưa ta kéo lưới được lưỡi kiếm báu, nay chỉ mong
+    kéo được một con cá chép béo về nấu canh chua. Đạo hữu có tin vào chữ ''Thuận
+    Thiên'' không?"
+
+    '
+  bi_mat: Thanh Thuận Thiên Kiếm tuy đã trả rùa thần, nhưng kiếm ý của nó vẫn nằm
+    nguyên trong thức hải ông.
+- id: npc.nam_viet_nguyen_du
+  ten: Nguyễn Du
+  loai: qua_duong
+  goi: Tố Như Cầm Sư
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 3
+  - 4
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 150
+  - 220
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+  kieu: phap
+  dich: enemy.thanh_phong_kiem_tu
+  que_id: dd.hong_linh
+  tinh: 'Tu sĩ lang thang mang theo cây đàn nguyệt và tập bản thảo dày cộm, đi khắp
+    nơi thu thập chuyện nhân tình thế thái. Tiếng đàn của hắn có thể lay động cả tâm
+    ma của người đối diện.
+
+    '
+  muon: Viết xong khúc đoạn trường cho những mảnh đời tài hoa bạc mệnh.
+  loi_gap: 'Dưới ánh trăng mờ, một văn nhân tóc điểm sương khẽ gảy dây đàn, thở dài
+    hỏi ngươi: "Trăm năm trong cõi người ta, chữ tài chữ mệnh khéo là ghét nhau. Đạo
+    hữu tu tiên ngàn năm, có khi nào thấy cô độc giữa trời đất bao la?"
+
+    '
+  bi_mat: Cuốn Truyện Kiều viết tay của hắn là một kiện linh bảo ghi chép nhân quả,
+    ai đọc hết sẽ tăng ngộ tính.
+- id: npc.nam_viet_mac_cuu
+  ten: Mạc Cửu
+  loai: cao_nhan
+  goi: Hà Tiên Trấn Chủ
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 4
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 450
+  - 620
+  pham_chat: kha
+  tam_tinh:
+    trong_loi: 3
+    trong_nghia: 2
+  nghe: luyen_bao
+  kieu: tan_tu
+  dich: enemy.phuc_hai_dao_chu
+  que_id: dd.ha_tien
+  tinh: 'Khai quốc công thần vùng cực Nam, biến vùng đầm lầy Hà Tiên hoang vu thành
+    thương cảng sầm uất bậc nhất phương Nam. Lão vừa giỏi buôn bán ngọc trai biển
+    Tây vừa có bản lĩnh trấn áp hải tặc.
+
+    '
+  muon: Biến Hà Tiên thành mười cảnh đẹp bất tử trong lòng tu sĩ khắp châu lục.
+  loi_gap: 'Lão trấn chủ mặc áo gấm ngồi trên lầu cao nhìn ra biển Hà Tiên lộng gió,
+    vẫy tay gọi ngươi: "Đường xa mệt nhọc ghé vào uống chén trà sen. Ở đây cái gì
+    cũng có, từ ngọc trai Phú Quốc tới đan dược ngoại vực, chỉ sợ đạo hữu không đủ
+    linh thạch!"
+
+    '
+  bi_mat: Trong mật thất dưới thạch động Hà Tiên cất giữ bản đồ hàng hải dẫn thẳng
+    tới đảo Phú Quốc cổ xưa.
+- id: npc.nam_viet_ba_huyen_thanh_quan
+  ten: Nguyễn Thị Hinh
+  loai: thien_kieu
+  goi: Thanh Quan Nữ Sĩ
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 3
+  - 4
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 85
+  - 130
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+  kieu: phap
+  dich: enemy.co_hong_kiem_khach
+  que_id: dd.thang_long
+  tinh: 'Nữ tu nho nhã khí chất thanh cao, thích dạo bước qua những miền đèo cao suối
+    vắng lúc chiều tà. Phong thái điềm tĩnh của nàng khiến ngay cả đám ma tu hung
+    hãn cũng phải chùn bước.
+
+    '
+  muon: Dạo hết trăm ngọn đèo Nam Việt Châu để tìm câu thơ tuyệt tác.
+  loi_gap: 'Nữ tu áo lụa tím đứng lặng trên sườn đèo nhìn khói lam chiều, khẽ nghiêng
+    mình chào ngươi: "Bước tới Đèo Ngang bóng xế tà... Đạo hữu đi ngược chiều gió
+    thế này, có thấy nhớ nhà không?"
+
+    '
+  bi_mat: Trong ống tay áo nàng luôn mang theo một chiếc ngọc bội cổ có thể bình ổn
+    tâm ma tức thì.
+- id: npc.nam_viet_dao_duy_tu
+  ten: Đào Duy Từ
+  loai: cao_nhan
+  goi: Lũy Thầy Trận Sư
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 500
+  - 680
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  nghe: tran_phap
+  kieu: phap
+  vai: an_si
+  tinh_cach: buong_tha
+  dich: enemy.truong_lao
+  que_id: dd.dong_hoi
+  tinh: 'Bậc thầy trận pháp từng bị chê xuất thân con nhà xướng ca mà phải bỏ vào
+    Nam chăn trâu, sau dựng nên Lũy Thầy bất khả xâm phạm. Lão có tật xấu là hay thử
+    thách người mới bằng mấy câu đố trận đồ hóc búa.
+
+    '
+  muon: Thiết lập một đại trận hộ sơn che chở cho cả dải đất miền Trung.
+  loi_gap: 'Lão trận sư đang dùng cành cây vẽ chi chít ký hiệu lên nền đất cát, ngẩng
+    lên cười khẩy: "Kẻ nào chê ta xuất thân thấp hèn thì bước thử vào vòng tròn cát
+    này xem có đi ra nổi trước tối nay không!"
+
+    '
+  bi_mat: Toàn bộ sơ đồ yếu huyệt của Lũy Thầy được lão giấu trong bài thơ Ngọa Long
+    Cương.
+- id: npc.nam_viet_au_co_thanh_mau
+  ten: Âu Cơ
+  loai: cao_nhan
+  goi: Bách Việt Thánh Mẫu
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 3
+  - 3
+  tuoi:
+  - 8000
+  - 12000
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: phap
+  dich: enemy.nam_viet_thien_kiep_hu_anh
+  que_id: dd.bi_canh_den_hung_co_dia
+  tinh: 'Thánh Mẫu Đại Thừa kỳ che chở cho muôn dân Bách Việt từ thuở hồng hoang khai
+    thiên lập địa. Ánh hào quang quanh bà ấm áp như nắng sớm mùa xuân, chỉ cần đứng
+    gần cũng cảm nhận được sinh cơ dạt dào.
+
+    '
+  muon: Con cháu Bách Việt dù lên non hay xuống biển vẫn mãi nhớ về nguồn cội đồng
+    bào.
+  loi_gap: 'Giữa làn mây ngũ sắc trên đỉnh Tản Viên, vị nữ tiên áo trắng tỏa ánh sáng
+    dịu hiền khẽ mỉm cười nhìn ngươi: "Hài tử đường xa vất vả rồi. Trăm trứng nở trăm
+    con, dù ngươi đi tới tận chân trời góc bể nào, đất mẹ Nam Việt vẫn luôn nâng bước
+    ngươi."
+
+    '
+  bi_mat: Bà đang canh giữ một sợi tiên khí nguyên thủy từ thời Hồng Bàng, chỉ ban
+    cho người vượt qua Thiên Kiếp Đại Thừa.
+- id: npc.nam_viet_gia_lang_n_trang
+  ten: N'Trang Lơng
+  loai: cao_nhan
+  goi: Già Làng N'Trang
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 1100
+  - 1450
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: the_tu
+  dich: enemy.nam_viet_voi_chin_nga_tay_nguyen
+  que_id: dd.buon_ma_thuot
+  tinh: 'Thủ lĩnh thể tu đại ngàn M''Nông, cả đời bảo vệ rừng già và đàn voi trắng
+    chín ngà khỏi bọn săn trộm ngoại vực. Thân thể lão cứng hơn cả thiết mộc ngàn
+    năm.
+
+    '
+  muon: Giữ yên buôn làng đại ngàn và truyền lại bí pháp rèn cốt cho người hữu duyên.
+  loi_gap: 'Bên bếp lửa nhà dài nghi ngút khói trầm, vị già làng râu tóc bạc phơ đặt
+    cây chà gạc xuống, vỗ vai ngươi vang như sấm: "Người từ đồng bằng lên núi à? Muốn
+    uống chén rượu cần này thì phải đứng vững trước tiếng cồng chiêng đã!"
+
+    '
+  bi_mat: Lão nắm giữ bí mật về mỏ huyền thiết nằm sâu dưới thác Dray Nur.
+- id: npc.nam_viet_nu_vu_ngoc_linh
+  ten: H'Linh
+  loai: cao_nhan
+  goi: Nữ Vu Ngọc Linh
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 620
+  - 820
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+  nghe: luyen_dan
+  kieu: phap
+  dich: enemy.nam_viet_da_nhan_ngoc_linh
+  que_id: dd.ngoc_linh
+  tinh: 'Đại vu sư vùng đỉnh Ngọc Linh, tinh thông dược tính hàng trăm loài sâm quý
+    ẩn trong sương mù. Bà ít khi xuống núi, chỉ xuất hiện khi có kẻ lạc vào rừng sâu
+    trúng chướng khí.
+
+    '
+  muon: Tìm được một truyền nhân biết trân trọng sinh mệnh của núi rừng thay vì tận
+    diệt linh thảo.
+  loi_gap: 'Giữa màn sương trắng đỉnh Ngọc Linh, một nữ vu khoác áo thổ cẩm thêu hoa
+    sâm khẽ nâng chiếc gùi tre: "Củ sâm này sống ba trăm năm mới thành linh, ngươi
+    đừng dẫm nát rễ của nó. Ngồi xuống đi, ta pha cho chén trà sâm ấm bụng."
+
+    '
+  bi_mat: Bà đang bảo vệ một gốc Sâm Ngọc Linh Vạn Năm chưa từng xuất thế.
+- id: npc.nam_viet_tho_ren_dam_san
+  ten: Đam San
+  loai: cao_nhan
+  goi: Thợ Rèn Đam San
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 2100
+  - 2700
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: luyen_bao
+  kieu: the_tu
+  dich: enemy.nam_viet_hoa_long_chu_dang_ya
+  que_id: dd.chu_yang_sin_kiem_tong
+  tinh: 'Luyện khí tông sư Hợp Thể cảnh, tương truyền từng chặt đổ cây Smuk thần thụ
+    và rèn binh khí bằng lửa núi lửa. Tiếng búa của lão vang vọng khắp dãy Chư Yang
+    Sin.
+
+    '
+  muon: Rèn thành một thanh thần kiếm dung hợp được tinh hoa địa hỏa Tây Nguyên.
+  loi_gap: 'Tiếng búa nện keng keng chói tai bên lò rèn đỏ rực, gã đại hán mình trần
+    vạm vỡ lau mồ hôi, cười sảng khoái: "Kiếm của ngươi nhẹ quá, chém đá còn mẻ nói
+    gì chém yêu! Đưa đây ta nung lại bằng lửa Chư Đăng Ya xem sao!"
+
+    '
+  bi_mat: Cây búa rèn của lão được đúc từ một mảnh thiên thạch rơi xuống đại ngàn
+    thuở khai thiên.
+- id: npc.nam_viet_thu_su_krong_no
+  ten: Y Blư
+  loai: thien_kieu
+  goi: Thú Sư Krông Nô
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 260
+  - 380
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  kieu: ngu_thu
+  dich: enemy.nam_viet_te_giac_tay_nguyen
+  que_id: dd.hang_krong_no
+  tinh: 'Ngự thú sư trẻ tuổi sống quanh hệ thống hang động núi lửa Krông Nô, có khả
+    năng thổi sáo trúc giao tiếp với vạn thú đại ngàn.
+
+    '
+  muon: Thuần phục một con dị thú huyết mạch cổ đại làm bạn đồng hành phi thăng.
+  loi_gap: 'Một thanh niên ngồi vắt vẻo trên lưng con tê giác con, tay xoay ống sáo
+    nứa cười toe toét: "Đừng rút kiếm vội, đạo hữu! Nó chỉ muốn ngửi xem túi ngươi
+    có củ khoai nướng nào không thôi."
+
+    '
+  bi_mat: Trong hang sâu Krông Nô, hắn đang ấp một quả trứng linh thú không rõ chủng
+    loại.
+- id: npc.nam_viet_ke_tim_tram_kon_tum
+  ten: Trần Văn Kiên
+  loai: qua_duong
+  goi: Kẻ Tìm Trầm Kon Tum
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 2
+  - 2
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 45
+  - 75
+  pham_chat: kha
+  tam_tinh:
+    trong_loi: 3
+    trong_nghia: 2
+  kieu: tan_tu
+  dich: enemy.nam_viet_bao_gam_truong_son
+  que_id: dd.kon_tum
+  tinh: 'Tán tu Trúc Cơ chuyên nghề đi điệu tìm trầm hương trong rừng già Kon Tum,
+    thuộc từng con đường mòn tránh bầy báo gấm.
+
+    '
+  muon: Tìm được một khúc Kỳ Nam ngàn năm đủ đổi lấy Trúc Cơ Đan thượng phẩm.
+  loi_gap: 'Gã phu trầm áo nâu lấm lem bùn đất thò đầu ra sau gốc cây dó bầu, thì
+    thào: "Suỵt, khẽ thôi đạo hữu! Phía trước có dấu chân báo gấm mới toanh, nhưng
+    mùi trầm hương bay ra thơm nức mũi kia kìa!"
+
+    '
+  bi_mat: Hắn giấu trong ống tre một mảnh bản đồ vẽ vị trí ba cây dó bầu cổ thụ.
+- id: npc.nam_viet_dinh_chu_chu_dang_ya
+  ten: Hỏa Tổ Chư Đăng Ya
+  loai: cao_nhan
+  goi: Đỉnh Chủ Chư Đăng Ya
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 3500
+  - 5000
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+  kieu: phap
+  dich: enemy.nam_viet_phuong_hoang_lac_viet
+  que_id: dd.hoa_nhan_chu_dang_ya
+  tinh: 'Đại năng Đại Thừa kỳ tọa thiền bên miệng núi lửa Chư Đăng Ya suốt ba ngàn
+    năm để luyện hóa dị hỏa lòng đất.
+
+    '
+  muon: Truyền thụ một tia Hỏa Chủng Bất Diệt cho hậu bối có căn cơ hỏa linh căn thuần
+    khiết.
+  loi_gap: 'Giữa biển hoa dã quỳ vàng rực trên sườn núi lửa tắt, một lão giả áo đỏ
+    ngồi lơ lửng cách mặt đất ba thước, khẽ mở mắt: "Tâm không tĩnh thì lửa đốt thân,
+    tâm đã định thì dung nham cũng hóa thanh lương. Ngươi lên đỉnh núi này cầu đạo
+    hay cầu hỏa?"
+
+    '
+  bi_mat: Dưới đáy hỏa nhãn Chư Đăng Ya đang phong ấn một sợi Nam Minh Ly Hỏa thượng
+    cổ.
+- id: npc.nam_viet_doi_truong_hoang_sa
+  ten: Phạm Quang Ảnh
+  loai: cao_nhan
+  goi: Đội Trưởng Hoàng Sa
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1050
+  - 1350
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_cu_kinh_nam_hai
+  que_id: dd.hoang_sa
+  tinh: 'Thống lĩnh Hải Đội Hoàng Sa kiêm quản Bắc Hải, quanh năm cưỡi chiến thuyền
+    vượt sóng dữ tuần tra Vạn Lý Thạch Sàng, cắm bia giữ đảo.
+
+    '
+  muon: Vẽ hoàn chỉnh bộ hải đồ nối liền Hoàng Sa – Trường Sa để hậu thế không bao
+    giờ lạc sóng.
+  loi_gap: 'Đứng trên mũi thuyền câu rẽ sóng bạc đầu, vị đội trưởng da rám nắng nắm
+    chắc chuôi trường kiếm, giọng vang giữa tiếng gió biển: "Biển Đông sóng dữ nhưng
+    lòng người giữ đảo còn cứng hơn san hô! Đạo hữu ra khơi có mang đủ la bàn và lương
+    thảo chưa?"
+
+    '
+  bi_mat: Ông giữ chiếc ấn đồng khắc năm chữ 'Hoàng Sa Bất Dịch Ấn' có thể trấn áp
+    sóng thần.
+- id: npc.nam_viet_long_nu_bich_ba
+  ten: Bích Ba
+  loai: cao_nhan
+  goi: Long Nữ Bích Ba
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 1900
+  - 2600
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+  kieu: phap
+  dich: enemy.nam_viet_hai_long_vuong_truong_sa
+  que_id: dd.truong_sa
+  tinh: 'Công chúa thủy tộc vùng Trường Sa Long Cung, nắm giữ bí pháp ngưng tụ hải
+    châu và điều khiển thủy triều Nam Hải.
+
+    '
+  muon: Giữ hòa khí giữa hải tộc đáy biển và tu sĩ nhân tộc trên đất liền.
+  loi_gap: 'Từ trong rặng san hô phát sáng bước ra một nữ tử váy lụa xanh ngọc, mái
+    tóc vương hạt trân châu lấp lánh: "Khách nhân đất liền tìm tới tận Long Cung Trường
+    Sa, hẳn không phải chỉ để nhặt vỏ ốc chứ?"
+
+    '
+  bi_mat: Nàng sở hữu viên Định Hải Châu có thể mở thông truyền tống trận nối thẳng
+    ra đất liền.
+- id: npc.nam_viet_lao_ngu_con_lon
+  ten: Ông Sáu Côn Đảo
+  loai: cao_nhan
+  goi: Lão Ngư Côn Lôn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 600
+  - 850
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+  kieu: tan_tu
+  dich: enemy.nam_viet_bach_tuoc_hoang_sa
+  que_id: dd.dao_con_lon
+  tinh: 'Ẩn sĩ Hóa Thần giả làm ngư phủ già ngồi câu cá bên ghềnh đá Đảo Côn Lôn,
+    từng cứu vô số thuyền nhân gặp bão lớn.
+
+    '
+  muon: Sống đời thanh nhàn nghe tiếng sóng vỗ Đầm Tre, không màng tranh đấu tông
+    môn.
+  loi_gap: 'Lão ngư phủ đội nón lá rách ngồi trên mỏm đá Đảo Côn Lôn, chẳng buồn quay
+    lại mà cất tiếng: "Đừng đứng chắn gió biển của lão! Muốn hỏi đường đi Trường Sa
+    hay muốn xin con cá thu nướng muối ớt?"
+
+    '
+  bi_mat: Cần câu trúc của lão là một kiện pháp bảo thu phục được cả hải thú Nguyên
+    Anh.
+- id: npc.nam_viet_hai_tac_doc_nhan
+  ten: Hắc Hải
+  loai: qua_duong
+  goi: Hải Tặc Độc Nhãn
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 4
+  - 4
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 180
+  - 290
+  pham_chat: kha
+  tam_tinh:
+    trong_loi: 4
+    hiem: 2
+  kieu: ma
+  dich: enemy.nam_viet_hai_tac_thuyen_nan
+  que_id: dd.dao_ly_son
+  tinh: 'Đầu lĩnh băng hải tặc ẩn náu quanh vùng đảo núi lửa Lý Sơn, tính tình ngang
+    tàng nhưng cực kỳ giữ chữ tín trên bàn giao dịch chợ đen.
+
+    '
+  muon: Tìm được kho báu thuyền buôn cổ bị đắm ngoài rạn san hô Lý Sơn.
+  loi_gap: 'Gã đàn ông bịt một bên mắt bằng miếng da cá mập cười khà khà, gõ thanh
+    đoản đao lên mạn thuyền: "Gió biển Lý Sơn thổi bay hết lũ nhát gan rồi. Ngươi
+    có hàng hiếm muốn trao đổi hay muốn thử độ bén của đao ta?"
+
+    '
+  bi_mat: Hắn biết mật khẩu mở khoang bí mật của một chiếc thương thuyền Đại Minh
+    bị chìm.
+- id: npc.nam_viet_thuong_khach_phu_quoc
+  ten: Chu Văn Khải
+  loai: qua_duong
+  goi: Thương Khách Phú Quốc
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 4
+  - 4
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 160
+  - 240
+  pham_chat: kha
+  tam_tinh:
+    trong_loi: 3
+    trong_nghia: 2
+  nghe: luyen_bao
+  kieu: tan_tu
+  dich: enemy.nam_viet_ca_map_den_nam_hai
+  que_id: dd.dao_phu_quoc
+  tinh: 'Thương nhân giàu có trên Đảo Ngọc Phú Quốc, chuyên thu mua ngọc trai biển
+    Tây và hồ tiêu linh dị bán cho tu sĩ khắp ngũ vực.
+
+    '
+  muon: Mở tuyến thương thuyền an toàn xuyên suốt từ Phú Quốc qua Hà Tiên ra Côn Lôn.
+  loi_gap: 'Vị thương nhân mập mạp phe phẩy chiếc quạt giấy vẽ hải đồ, niềm nở chào:
+    "Mời đạo hữu ghé sạp ngọc trai Phú Quốc! Hàng vừa vớt từ đáy biển sáng nay, chiếu
+    sáng cả đêm không tốn một viên linh thạch!"
+
+    '
+  bi_mat: Trong két sắt nhà ông cất giấu một viên Dạ Minh Châu ngàn năm to bằng quả
+    bưởi.
+- id: npc.nam_viet_nguyen_huu_canh
+  ten: Nguyễn Hữu Cảnh
+  loai: cao_nhan
+  goi: Lễ Thành Hầu Kiếm Tôn
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1000
+  - 1300
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_hoa_xa_that_son
+  que_id: dd.gia_dinh
+  tinh: 'Vị danh tướng mở cõi phương Nam cảnh giới Luyện Hư, lấy kiếm khí khai sơn
+    phá thạch, lập nên dinh Phiên Trấn và phủ Gia Định phồn hoa.
+
+    '
+  muon: Giữ cho vùng đất Gia Định – Cửu Long mãi bình yên, dân cư an cư lạc nghiệp.
+  loi_gap: 'Trên tường thành Gia Định nhìn xuống dòng sông Sài Gòn lộng gió, vị tướng
+    quân áo gấm chắp tay sau lưng, giọng trang nghiêm mà ấm áp: "Đất phương Nam rộng
+    mở đón người hiền tài bốn phương. Ngươi tới đây lập nghiệp hay tầm đạo?"
+
+    '
+  bi_mat: Thanh bảo kiếm bên hông ông từng chém đứt đuôi một con giao long quấy phá
+    cửa biển Cần Giờ.
+- id: npc.nam_viet_dao_si_that_son
+  ten: Đạo Sĩ Thất Sơn
+  loai: cao_nhan
+  goi: Thất Sơn Chân Nhân
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 2000
+  - 2600
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+  nghe: tran_phap
+  kieu: phap
+  dich: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+  que_id: dd.that_son
+  tinh: 'Chân nhân Hợp Thể ẩn tu trong hang sâu vùng Thất Sơn Bảy Núi, tinh thông
+    phù chú và trận pháp thất tinh thượng cổ.
+
+    '
+  muon: Khôi phục Thất Tinh Trận Pháp trấn áp tà khí dưới lòng Bảy Núi.
+  loi_gap: 'Giữa rừng cây thốt nốt mù sương trên đỉnh Núi Cấm, một đạo sĩ râu dài
+    áo vải xanh khẽ phất tay áo: "Bảy ngọn núi này nối liền địa mạch như chòm Bắc
+    Đẩu. Người vô duyên đi mãi không tìm thấy cửa hang, ngươi tới đây là ý trời hay
+    ý người?"
+
+    '
+  bi_mat: Lão giữ bộ ngọc giản ghi chép phương pháp độ kiếp không cần qua Thiên Kiếp
+    Lôi.
+- id: npc.nam_viet_doc_co_u_minh
+  ten: Độc Cô Thanh
+  loai: cao_nhan
+  goi: Độc Cô U Minh
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 650
+  - 900
+  pham_chat: thien_kieu
+  tam_tinh:
+    hiem: 2
+    trong_nghia: 3
+  nghe: luyen_dan
+  kieu: ma
+  dich: enemy.nam_viet_mang_xa_u_minh
+  que_id: dd.u_minh
+  tinh: 'Nữ cao thủ luyện độc vùng rừng tràm U Minh, lấy độc trị độc, chuyên luyện
+    các loại đan dược hóa giải chướng khí đầm lầy.
+
+    '
+  muon: Chế tạo được viên Vạn Độc Bất Xâm Đan từ nọc mãng xà U Minh.
+  loi_gap: 'Dưới tán rừng tràm âm u đầy sương tím, một bà lão áo đen khẽ khuấy vạc
+    thuốc bốc khói xanh biếc: "Muốn sống sót qua đầm lầy U Minh mà không uống thuốc
+    giải của ta? Cứ đi thử mười bước xem chân có hóa tím không!"
+
+    '
+  bi_mat: Trong bình ngọc bên hông bà nuôi một con Cổ Trùng Chúa đã sống tám trăm
+    năm.
+- id: npc.nam_viet_thuong_ba_cho_lon
+  ten: Bà Hai Chợ Lớn
+  loai: qua_duong
+  goi: Thương Bà Chợ Lớn
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 3
+  - 3
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 110
+  - 160
+  pham_chat: kha
+  tam_tinh:
+    trong_loi: 4
+    trong_nghia: 2
+  kieu: tan_tu
+  dich: enemy.nam_viet_doc_thiem_thu_u_minh
+  que_id: dd.phuong_thi_cho_lon
+  tinh: 'Chủ tiệm tạp hóa lớn nhất phường thị Chợ Lớn, miệng nhanh tay lẹ, không có
+    tin tức gì ở đồng bằng sông Cửu Long qua khỏi tai bà.
+
+    '
+  muon: Thu gom đủ loại đặc sản miền Tây để mở chuỗi tửu lầu khắp Gia Định.
+  loi_gap: 'Bà chủ tiệm đeo vòng ngọc đầy tay vồn vã mời chào: "Vô đây lựa hàng đi
+    cậu ơi! Túi trữ vật, phù lục đi sông, mắm cá linh hay đan dược giải độc — tiệm
+    bà Hai cái gì cũng có, thiếu mỗi cái ngươi trả giá quá tay thôi!"
+
+    '
+  bi_mat: Bà có mạng lưới tin tức ngầm nối thẳng tới các thương hội tận Phố Hiến và
+    Hoài Phố.
+- id: npc.nam_viet_thien_kieu_cuu_long
+  ten: Lê Minh Châu
+  loai: thien_kieu
+  goi: Thiên Kiêu Cửu Long
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 3
+  - 3
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 24
+  - 38
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_co_trung_u_minh
+  que_id: dd.can_tho
+  tinh: 'Thiếu nữ thiên tài của vùng Tây Đô Cần Thơ, mới hơn hai mươi tuổi đã kết
+    thành Thượng Phẩm Kim Đan, kiếm pháp nhẹ nhàng như nước chảy chín nhánh sông.
+
+    '
+  muon: Vượt qua thử thách tại bí cảnh Thất Sơn để bước vào hàng ngũ cao thủ Nguyên
+    Anh.
+  loi_gap: 'Trên chiếc xuồng ba lá lướt nhẹ giữa chợ nổi Cái Răng, thiếu nữ áo bà
+    ba trắng ngẩng lên mỉm cười rạng rỡ: "Đạo hữu cũng đi thuyền vào sáng sớm à? Ăn
+    trái xoài cát cho mát rồi mình cùng luận kiếm trên mặt sông nhé!"
+
+    '
+  bi_mat: Nàng mang trong mình Thủy Linh Thể bẩm sinh cực kỳ hiếm gặp ở nhân giới.
+- id: npc.nam_viet_chiem_ba_co_su
+  ten: Po Nagar Cổ Sư
+  loai: cao_nhan
+  goi: Chiêm Bà Cổ Sư
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 1200
+  - 1600
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+  nghe: tran_phap
+  kieu: phap
+  dich: enemy.nam_viet_chien_binh_cham_co
+  que_id: dd.thanh_do_ban
+  tinh: 'Nữ tế sư cổ xưa của vương quốc Champa tại Thành Đồ Bàn, nắm giữ bí thuật
+    khắc phù văn trên gạch nung tháp Chăm không bao giờ rêu phong.
+
+    '
+  muon: Bảo tồn những di sản phù văn cổ ngữ Champa trước sự bào mòn của thời gian.
+  loi_gap: 'Trước tòa tháp gạch đỏ sừng sững dưới nắng chiều Thành Đồ Bàn, vị nữ tế
+    sư khoác khăn choàng dệt kim tuyến khẽ nghiêng đầu: "Những viên gạch này đã đứng
+    đây ngàn năm không cần vữa. Ngươi có đọc được cổ ngữ khắc trên tường tháp không?"
+
+    '
+  bi_mat: Bà biết vị trí mật thất chứa Tượng Vàng Champa ẩn dưới nền tháp chính.
+- id: npc.nam_viet_chuong_quy_hoai_pho
+  ten: Trần Phú
+  loai: qua_duong
+  goi: Chưởng Quỹ Hoài Phố
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 4
+  - 4
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 190
+  - 270
+  pham_chat: kha
+  tam_tinh:
+    trong_loi: 4
+    trong_nghia: 2
+  nghe: luyen_bao
+  kieu: tan_tu
+  dich: enemy.nam_viet_thach_tinh_ngu_hanh
+  que_id: dd.hoai_pho
+  tinh: 'Chưởng quỹ thương hội lớn nhất Thương Cảng Hoài Phố, giao thiệp rộng rãi
+    với thương nhân Nhật Bản, Đại Minh và cả tàu buôn phương Tây.
+
+    '
+  muon: Biến Hoài Phố thành thương cảng giao dịch pháp khí số một Đông Hải.
+  loi_gap: 'Bên dãy phố đèn lồng rực rỡ soi bóng xuống sông Hoài, ông chủ mặc trường
+    bào lụa tơ tằm chắp tay cười xởi lởi: "Quý khách từ xa tới Hoài Phố! Cần gốm Chu
+    Đậu, tơ lụa Quảng Nam hay la bàn vượt biển đi Hoàng Sa, tiệm ta đều sẵn sàng!"
+
+    '
+  bi_mat: Ông đang âm thầm tài trợ cho các chuyến hải trình thám hiểm biển Đông.
+- id: npc.nam_viet_an_si_ngu_hanh_son
+  ten: Ngũ Hành Chân Nhân
+  loai: cao_nhan
+  goi: Ẩn Sĩ Ngũ Hành Sơn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2300
+  - 2900
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: phap
+  dich: enemy.nam_viet_giao_long_dai_tuong
+  que_id: dd.ngu_hanh_son
+  tinh: 'Đại năng Hợp Thể ẩn cư trong động Huyền Không vùng Ngũ Hành Sơn, dung hợp
+    cả năm hệ Kim Mộc Thủy Hỏa Thổ vào một thể.
+
+    '
+  muon: Tìm được người có Ngũ Hành Ngụy Linh Căn nhưng tâm chí kiên định để truyền
+    thụ bí pháp nghịch chuyển thành Hỗn Độn.
+  loi_gap: 'Tia nắng xuyên qua giếng trời động Huyền Không chiếu xuống vị lão giả
+    đang ngồi đánh cờ một mình: "Kim sinh Thủy, Thủy sinh Mộc... năm ngọn núi này
+    đứng cạnh nhau ngàn năm mà chẳng ngọn nào lấn át ngọn nào. Ngươi tới hỏi đạo ngũ
+    hành sao?"
+
+    '
+  bi_mat: Lão từng là đồng môn của Lê Hữu Trác thuở thiếu thời trước khi ẩn cư tại
+    Quảng Nam.
+- id: npc.nam_viet_thien_su_hai_van
+  ten: Thích Minh Hải
+  loai: cao_nhan
+  goi: Thiền Sư Hải Vân
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 700
+  - 950
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: tang
+  dich: enemy.nam_viet_khi_da_hai_van
+  que_id: dd.hai_van
+  tinh: 'Cao tăng Hóa Thần dựng am nhỏ trên đỉnh Ải Hải Vân quanh năm mây phủ, tiếng
+    chuông chùa của lão có thể đánh tan tâm ma và bão tố ngoài biển.
+
+    '
+  muon: Độ hóa những oan hồn chiến trận dọc dãy Hoành Sơn – Hải Vân sớm siêu thoát.
+  loi_gap: 'Trong tiếng chuông chùa ngân vang giữa biển mây đèo Hải Vân, vị thiền
+    sư áo cà sa sờn vai chắp tay niệm Phật: "Thiện tai! Đèo cao gió lớn, thí chủ dừng
+    chân uống chén trà thiền cho lắng bụi trần rồi hãy đi tiếp."
+
+    '
+  bi_mat: Chuỗi tràng hạt gỗ trầm trên cổ lão có thể hộ thể chống lại đòn công kích
+    Nguyên Thần.
+- id: npc.nam_viet_tong_chu_yen_tu
+  ten: Thích Pháp Vân
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.yen_tu
+  goi: Phương Trượng Yên Tử
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2400
+  - 2900
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: tang
+  dich: enemy.nam_viet_sa_doa_tang_lu_hai_van
+  que_id: dd.yen_tu
+  tinh: 'Tông chủ Yên Tử Thiền Tông, tu vi Hợp Thể hậu kỳ, dùng Phật quang phổ độ
+    và Kim Cang Hàng Ma bảo hộ linh mạch Bắc Bộ.
+
+    '
+  muon: Cảm hóa các ma tu Bắc Cương quay đầu hướng thiện, giữ yên chính đạo Đại Việt.
+  loi_gap: 'Trên đỉnh Ngọa Vân mây mù bảng lảng, vị thiền sư áo nâu khẽ gõ mõ gỗ trầm:
+    "Thí chủ vượt vạn bậc đá tới Yên Tử, tâm đã tĩnh hay còn vướng bụi trần?"
+
+    '
+  bi_mat: Lão đang trấn áp một tia ma khí thái cổ phong ấn dưới tháp Tổ.
+- id: npc.nam_viet_ma_chu_hac_son
+  ten: Huyết Sát Ma Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.huyet_sat_bac_cuong
+  goi: Ma Chủ Bắc Cương
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1400
+  - 1800
+  pham_chat: thien_kieu
+  tam_tinh:
+    hiem: 4
+    trong_loi: 3
+  kieu: ma
+  dich: enemy.nam_viet_huyet_sat_ma_tu_bac_cuong
+  que_id: dd.huyet_sat_bac_cuong
+  tinh: 'Tông chủ Hắc Sơn Ma Tông trấn giữ vùng núi đá Bắc Cương, tính tình tàn nhẫn
+    quyết đoán, tôn sùng thực lực vi tôn.
+
+    '
+  muon: Thôn phệ linh mạch các tông môn lân cận để đột phá Hợp Thể kỳ.
+  loi_gap: 'Giữa đại điện nhuộm sắc đỏ sẫm của Hắc Sơn Ma Tông, gã nam tử áo giáp
+    huyết ngọc cười lạnh: "Kẻ yếu không có tư cách bàn đạo lý với bản tọa. Xuất chiêu
+    đi!"
+
+    '
+  bi_mat: Hắn từng là đệ tử bị trục xuất khỏi một đại tông chính đạo vì tu luyện Huyết
+    Sát Cuồng Đao.
+- id: npc.nam_viet_yeu_hoang_tuyet_ho_mau_son
+  ten: Bạch Tuyết Linh Hồ
+  loai: cao_nhan
+  goi: Tuyết Hồ Yêu Hoàng
+  gioi_tinh: nu
+  ngoi: nàng
+  toc: ho
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 4200
+  - 5000
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 3
+  kieu: phap
+  dich: enemy.nam_viet_thai_co_bang_tam_tu_vuc
+  que_id: dd.bi_canh_mau_son_tuyet_vuc
+  tinh: 'Yêu vương Cửu Vĩ Tuyết Hồ thống lĩnh yêu tộc vùng băng tuyết Mẫu Sơn, thái
+    độ trung lập với nhân tộc, chỉ trọng lợi ích tộc đàn.
+
+    '
+  muon: Tìm Hàn Ngọc Băng Tâm ngàn năm để hoàn thành hóa hình đại kiếp cuối cùng.
+  loi_gap: 'Giữa cơn bão tuyết trắng xóa trên đỉnh Mẫu Sơn, nữ tử khoác áo choàng
+    lông tuyết khẽ phe phẩy quạt ngọc: "Nhân tu dám bước vào lãnh địa của bổn hoàng,
+    mang theo bảo vật gì để trao đổi?"
+
+    '
+  bi_mat: Nàng nắm giữ mật đạo dẫn thẳng tới Bí Cảnh Mẫu Sơn Tuyết Vực.
+- id: npc.nam_viet_tong_chu_thien_mu
+  ten: Bạch Liên Thiền Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.thien_mu_tong
+  goi: Tông Chủ Thiên Mụ
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2200
+  - 2700
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: luyen_dan
+  kieu: tang
+  dich: enemy.nam_viet_kiem_ma_co_than_hoanh_son
+  que_id: dd.thien_mu_tong
+  tinh: 'Tông chủ Thiên Mụ Thiền Viện bên bờ Hương Giang, tu luyện Phật quang thanh
+    tịnh kết hợp đan đạo thượng thừa.
+
+    '
+  muon: Luyện thành Tĩnh Tâm Trừ Ma Đạo Đan để thanh tẩy tà khí dọc dãy Trường Sơn.
+  loi_gap: 'Dưới tháp Phước Duyên cổ kính soi bóng xuống Hương Giang, vị nữ thiền
+    chủ nhẹ nhàng nâng chén trà sen: "Gió sông Hương thổi mát lòng người, đạo hữu
+    vào viện ngồi đàm đạo đôi câu chứ?"
+
+    '
+  bi_mat: Dưới nền tháp cổ cất giấu chuông đồng khắc kinh văn có thể chấn nhiếp Ma
+    Tôn.
+- id: npc.nam_viet_cung_chu_ba_na
+  ten: Huyết Ảnh Cung Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.ba_na_thien_cung
+  goi: Cung Chủ Bà Nà
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1300
+  - 1750
+  pham_chat: thien_kieu
+  tam_tinh:
+    hiem: 3
+    trong_loi: 4
+  kieu: kiem
+  dich: enemy.nam_viet_co_khoi_loi_thap_cham
+  que_id: dd.ba_na_thien_cung
+  tinh: 'Cung chủ Bà Nà Thiên Cung ẩn trong biển mây Hoành Sơn – Thuận Hóa, hành sự
+    quỷ dị nửa chính nửa tà, giỏi thân pháp hư ảnh.
+
+    '
+  muon: Chiếm đoạt bí thuật luyện khôi lôi cổ đại của Thành Đồ Bàn.
+  loi_gap: 'Trong làn sương mù dày đặc trên đỉnh Bà Nà, bóng dáng nữ tử áo tím lướt
+    qua như ảo ảnh: "Người lên được tới Thiên Cung này, hoặc là khách quý, hoặc là
+    kẻ lưu danh dưới kiếm ta."
+
+    '
+  bi_mat: Nàng có giao dịch ngầm với các thương hội hải ngoại tại Thương Cảng Hoài
+    Phố.
+- id: npc.nam_viet_gia_chu_co_toc_champa
+  ten: Po Klong Garai
+  loai: cao_nhan
+  goi: Gia Chủ Cổ Tộc Champa
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 4500
+  - 5200
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  nghe: luyen_bao
+  kieu: phap
+  dich: enemy.nam_viet_thai_co_kiem_ton_ta_dao
+  que_id: dd.my_son
+  tinh: 'Gia chủ đời thứ chín của cổ tộc Champa ẩn thế tại Thánh Địa Mỹ Sơn, nắm giữ
+    hỏa luyện thuật và trận pháp cổ ngữ ngàn năm.
+
+    '
+  muon: Phục hưng cổ bảo Khai Thiên của vương tộc Champa cổ xưa.
+  loi_gap: 'Giữa thung lũng tháp cổ Mỹ Sơn rêu phong, lão giả đội mũ vàng chạm khắc
+    cổ văn chậm rãi cất tiếng: "Thánh địa này không tiếp kẻ tham lam, nhưng nếu ngươi
+    hiểu đạo luyện khí, lão phu có thể chỉ điểm vài phần."
+
+    '
+  bi_mat: Lão giữ chìa khóa mở vào kho tàng Khai Thiên Thần Thiết dưới lòng thánh
+    địa.
+- id: npc.nam_viet_tong_chu_loi_nam_thien
+  ten: Lôi Đình Tông Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.loi_nam_thien_tong
+  goi: Tông Chủ Lôi Nam
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2300
+  - 2800
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: che_phu
+  kieu: phap
+  dich: enemy.nam_viet_huyet_vu_ma_su_tay_nguyen
+  que_id: dd.loi_nam_thien_tong
+  tinh: 'Tông chủ Lôi Nam Thiện Tông, tu luyện Cửu Thiên Tử Tiêu Lôi và Thần Phù Đạo,
+    tính tình cương trực chính nghĩa.
+
+    '
+  muon: Tiêu diệt tận gốc Huyết Vũ Ma Cốc để giữ bình yên cho các buôn làng Tây Nguyên.
+  loi_gap: 'Tiếng sấm rền vang trên đỉnh lôi đài Tây Nguyên, vị tông chủ râu tóc bạc
+    phơ ánh mắt sáng như điện: "Chính đạo tại tâm, lôi đình tại thủ! Đạo hữu muốn
+    cầu phù hay luận lôi pháp?"
+
+    '
+  bi_mat: Lão sở hữu một viên Cửu Thiên Huyền Lôi Ngọc truyền đời từ tổ sư khai tông.
+- id: npc.nam_viet_coc_chu_huyet_vu
+  ten: Huyết Vũ Cốc Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.huyet_vu_coc
+  goi: Cốc Chủ Huyết Vũ
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1450
+  - 1850
+  pham_chat: thien_kieu
+  tam_tinh:
+    hiem: 4
+    trong_loi: 2
+  kieu: ma
+  dich: enemy.nam_viet_thiet_giap_te_giac_tay_nguyen
+  que_id: dd.huyet_vu_coc
+  tinh: 'Cốc chủ Huyết Vũ Ma Cốc ẩn sâu trong hẻm núi đỏ Tây Nguyên, lấy huyết tế
+    luyện ma công, tàn nhẫn khát máu.
+
+    '
+  muon: Thu thập tinh huyết của đại yêu thú Tây Nguyên để luyện Tuyệt Sinh Huyết Sát
+    Trận.
+  loi_gap: 'Mùi máu tanh nồng tỏa ra từ hẻm núi u tối, gã áo choàng đỏ sẫm khẽ liếm
+    môi: "Lâu rồi mới có tu sĩ Luyện Hư tự tìm tới cửa làm tế phẩm cho bản cốc!"
+
+    '
+  bi_mat: Hắn đang bí mật cấu kết với một nhánh ma tu ở U Minh Độc Các.
+- id: npc.nam_viet_yeu_vuong_bach_ho_dai_ngan
+  ten: Bạch Hổ Đại Ngàn
+  loai: cao_nhan
+  goi: Đại Ngàn Yêu Vương
+  gioi_tinh: nam
+  ngoi: lão
+  toc: ho_cop
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 4100
+  - 4900
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 1
+  kieu: the_tu
+  dich: enemy.nam_viet_thai_co_hon_don_ma_nguu
+  que_id: dd.dai_ngan_tong
+  tinh: 'Yêu vương Bạch Hổ tu thành Đại Thừa bảo vệ khu rừng cổ thụ Đại Ngàn Tây Nguyên,
+    tính tình ngay thẳng, ghét kẻ phá hoại sơn lâm.
+
+    '
+  muon: Bảo vệ Mộc Nguyên Cổ Mạch khỏi sự xâm chiếm của ma đạo.
+  loi_gap: 'Dưới tán cổ thụ ngàn năm cao chạm mây, tráng hán tóc trắng mắt hổ khoanh
+    tay đứng chắn lối: "Rừng già có luật của rừng già. Tôn trọng sơn linh thì qua,
+    động tới một ngọn cỏ thì ở lại!"
+
+    '
+  bi_mat: Lão từng kết nghĩa huynh đệ với Thần Rèn Đam San thuở khai thiên Tây Nguyên.
+- id: npc.nam_viet_tong_chu_that_son
+  ten: Huyền Thiên Chân Nhân
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.that_son_co_tong
+  goi: Tông Chủ Thất Sơn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2400
+  - 2950
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: tran_phap
+  kieu: phap
+  dich: enemy.nam_viet_ta_tu_huyen_am_that_son
+  que_id: dd.that_son_co_tong
+  tinh: 'Tông chủ Thất Sơn Cổ Tông, tinh thông Bát Quái Tỏa Thiên Trận và phù chú
+    hộ mệnh, nhiều đời trấn giữ vùng Bảy Núi.
+
+    '
+  muon: Thanh trừ các tà tu ẩn nấp dưới cổ mộ vùng Thất Sơn.
+  loi_gap: 'Giữa sân đá khắc đồ hình Bát Quái trên đỉnh Thiên Cấm Sơn, vị đạo trưởng
+    phất nhẹ cây phất trần: "Thất Sơn linh khí hội tụ, chính tà giao tranh. Đạo hữu
+    tới cầu trận pháp hay hỏi đạo?"
+
+    '
+  bi_mat: Lão giữ bản đồ nguyên thủy của Thất Sơn Long Mạch.
+- id: npc.nam_viet_cac_chu_u_minh_doc
+  ten: Vạn Độc Các Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.u_minh_doc_cac
+  goi: Các Chủ U Minh
+  gioi_tinh: nu
+  ngoi: bà
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1500
+  - 1900
+  pham_chat: thien_kieu
+  tam_tinh:
+    hiem: 4
+    trong_loi: 3
+  nghe: luyen_dan
+  kieu: ma
+  dich: enemy.nam_viet_van_doc_co_trung_vuong
+  que_id: dd.u_minh_doc_cac
+  tinh: 'Các chủ U Minh Độc Các, chuyên luyện cổ trùng và độc đan uy lực kinh người,
+    tính tình thâm trầm khó lường.
+
+    '
+  muon: Tinh luyện U Minh Tiên Đế Thần Đan từ cổ trùng vạn năm.
+  loi_gap: 'Trong làn khói độc tím mờ ảo giữa rừng tràm U Minh, nữ các chủ khẽ nâng
+    sáo ngọc đen: "Sợ độc thì đừng bước vào U Minh Độc Các. Đã bước vào thì phải tuân
+    theo quy củ của ta!"
+
+    '
+  bi_mat: Bà và Độc Cô Thanh từng là sư tỷ muội đồng môn trước khi chia lìa con đường
+    chính tà.
+- id: npc.nam_viet_an_tien_cuu_long
+  ten: Cửu Long Ẩn Tiên
+  loai: cao_nhan
+  goi: Tán Tiên Cửu Long
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 4600
+  - 5400
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  kieu: tan_tu
+  dich: enemy.nam_viet_u_minh_ma_ton_dai_thua
+  que_id: dd.cuu_long_giang
+  tinh: 'Tán tu ẩn thế cảnh giới Đại Thừa ngộ đạo bên chín nhánh sông Cửu Long, tiêu
+    dao tự tại không màng thế sự tông môn.
+
+    '
+  muon: Tìm truyền nhân hiểu được thủy đạo vô thường để truyền lại Vạn Lý Huyền Ảnh
+    Bộ.
+  loi_gap: 'Trên chiếc thuyền câu trôi lững lờ giữa ngã chín sông Cửu Long, ông lão
+    đội nón lá rách khẽ buông cần: "Nước chảy chín nhánh rồi cũng ra biển lớn, tu
+    tiên hà tất phải tranh giành chốn hồng trần?"
+
+    '
+  bi_mat: Lão đã vượt qua tám lần thiên kiếp tán tiên, chỉ còn một bước nữa là phi
+    thăng.
+- id: npc.nam_viet_tong_chu_cuu_hai_long
+  ten: Hải Long Tôn Giả
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.cuu_hai_long_tong
+  goi: Tông Chủ Cửu Hải
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 8
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 4300
+  - 5100
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  kieu: kiem
+  dich: enemy.nam_viet_thien_bang_hai_vuong_bien_dong
+  que_id: dd.cuu_hai_long_tong
+  tinh: 'Tông chủ Cửu Hải Long Tông, đệ nhất cường giả chính đạo vùng Nam Hải, dùng
+    thủy kiếm và long trận trấn giữ hải cương.
+
+    '
+  muon: Giữ vững hòa bình trên tuyến hải trình Hoàng Sa – Trường Sa trước yêu thú
+    biển sâu.
+  loi_gap: 'Đứng trên đài quan sát sóng bạc đầu giữa biển khơi, vị tông chủ áo lam
+    phất tay áo tạo nên tường nước: "Biển rộng trời cao, kẻ giữ được tâm tĩnh giữa
+    bão tố mới xứng cầm kiếm Cửu Hải!"
+
+    '
+  bi_mat: Lão đang nuôi dưỡng một thanh Tiên Kiếm từ Chân Long Nghịch Lân dưới đáy
+    long cung.
+- id: npc.nam_viet_kiem_chu_con_lon
+  ten: U Hải Kiếm Chủ
+  loai: su_mon
+  vai: su_phu
+  the_luc_id: dd.con_lon_thuy_kiem_tong
+  goi: Kiếm Chủ Côn Lôn
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 6
+  - 6
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 1350
+  - 1750
+  pham_chat: thien_kieu
+  tam_tinh:
+    hiem: 3
+    trong_loi: 4
+  kieu: kiem
+  dich: enemy.nam_viet_hai_tac_luyen_hu_bien_dong
+  que_id: dd.con_lon_thuy_kiem_tong
+  tinh: 'Tông chủ Côn Lôn Thủy Kiếm Tông, ngầm thu nạp hải tặc và tán tu tà đạo ngoài
+    khơi Nam Hải, kiếm pháp sắc bén vô tình.
+
+    '
+  muon: Độc chiếm các hải nhãn linh mạch quanh quần đảo Côn Lôn.
+  loi_gap: 'Trên mỏm đá đen dựng đứng của đảo Côn Lôn, gã kiếm khách mắt lạnh nhìn
+    mặt biển: "Ngoài khơi này không có luật triều đình hay chính đạo, chỉ có kiếm
+    ai nhanh hơn!"
+
+    '
+  bi_mat: Hắn từng đánh chìm ba thương thuyền lớn để cướp Bản Đồ Hải Nhãn Vô Tận.
+- id: npc.nam_viet_yeu_vuong_giao_long_nam_hai
+  ten: Thương Long Hải Vương
+  loai: cao_nhan
+  goi: Giao Long Yêu Vương
+  gioi_tinh: nam
+  ngoi: lão
+  toc: giao
+  canh_gioi:
+  - 7
+  - 7
+  tieu_canh_gioi:
+  - 2
+  - 3
+  tuoi:
+  - 2600
+  - 3200
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 3
+  kieu: the_tu
+  dich: enemy.nam_viet_hai_long_vuong_truong_sa
+  que_id: dd.truong_sa_ba_binh
+  tinh: 'Giao Long Yêu Vương thống lĩnh hải tộc vùng Trường Sa, tính tình kiêu ngạo
+    nhưng giữ chữ tín, sẵn sàng giao hảo với cường giả.
+
+    '
+  muon: Thu thập Chân Long Nghịch Lân để hóa rồng bước vào Đại Thừa.
+  loi_gap: 'Từ mặt biển xanh thẳm Trường Sa, luồng nước xoáy dựng lên thành thân ảnh
+    tráng hán vảy xanh: "Nhân tu yếu ớt dám tới vùng nước của bổn vương, ngươi có
+    bản lĩnh đỡ một chưởng của ta không?"
+
+    '
+  bi_mat: Lão có quan hệ huyết thống xa với Long Nữ Bích Ba.

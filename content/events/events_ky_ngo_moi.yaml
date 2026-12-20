@@ -1,0 +1,161 @@
+- id: ev.nam_viet_kn_bich_hoa_khai_mon
+  kind: su_kien
+  ten: Bức Lụa Vẽ Cổ Trong Chợ Phiên
+  tags:
+    noi:
+    - phuong_thi
+    - tran
+    - thanh
+    canh_gioi:
+    - 1
+    - 5
+  requires:
+    not_flag: nv_kn_bich_hoa_khai_mon_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Tại một góc chợ phiên náo nhiệt ở {dia_danh}, một lão hàng rong bày bán mảnh
+    lụa cổ rách nát vẽ hình trống đồng và dòng sông Nhị Hà. Giữa lớp bụi thời gian
+    thoáng hiện đường nét của Bốn Mảnh Bích Họa Lạc Hồng.
+
+    '
+  choices:
+  - text: Dùng ít linh thạch mua lại mảnh bích họa đầu tiên và dò hỏi nguồn gốc
+    requires:
+      linh_thach: 15
+      not_flag: nv_kn_bich_hoa_khai_mon_done
+    effects:
+    - linh_thach:
+        so: -15
+    - add_item: item.nam_viet_bao_do_manh_1
+    - start_chain: chain.nam_viet_bich_hoa_lac_hong
+    - flag: nv_kn_bich_hoa_khai_mon_done
+    - log: Ngươi thu được mảnh Bích Họa Lạc Hồng thứ nhất, mở ra cơ duyên truy tìm
+        bảo khố cổ tu!
+  - text: Xem qua rồi bỏ đi, không bận tâm tới đồ cũ nát
+    effects:
+    - time: 0.01
+    - log: Ngươi lắc đầu bước qua sạp hàng, tiếp tục dạo quanh chợ phiên.
+- id: ev.nam_viet_kn_vuc_sau_khai_mon
+  kind: su_kien
+  ten: Sạt Lở Vách Núi Đèo Cao
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - hoan_thuan
+    - dai_viet
+  requires:
+    not_flag: nv_kn_vuc_sau_khai_mon_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Đang men theo vách đá cheo leo tại {dia_danh} tìm hái linh thảo, mặt đất
+    dưới chân ngươi bỗng sụt lở bất ngờ! Cả người ngươi rơi thẳng xuống vực sâu mù
+    sương bên dưới.
+
+    '
+  choices:
+  - text: Vận chuyển thân pháp giảm chấn động, tìm đường sống nơi đáy vực
+    requires:
+      not_flag: nv_kn_vuc_sau_khai_mon_done
+    effects:
+    - injury: 1
+    - start_chain: chain.nam_viet_roi_vuc_sau_bi_kip
+    - flag: nv_kn_vuc_sau_khai_mon_done
+    - log: Nhờ phản ứng kịp thời, ngươi chỉ bị thương nhẹ khi chạm đáy vực và phát
+        hiện ánh sáng kỳ lạ trong hang đá!
+  - text: Bấm quyết ngự phong cố gắng bám lại vách đá phía trên
+    check:
+      chi_so: than_phap
+      do_kho: 16
+    success:
+    - tu_vi: 1.0
+    - log: Ngươi kịp thời bám vào rễ cây tùng cổ thoát khỏi cú ngã hiểm nghèo.
+    failure:
+    - injury: 1
+    - start_chain: chain.nam_viet_roi_vuc_sau_bi_kip
+    - flag: nv_kn_vuc_sau_khai_mon_done
+    - log: Rễ cây đứt gãy khiến ngươi rơi xuống đáy vực, bất ngờ gặp phải một đoạn
+        kỳ ngộ cổ xưa.
+  - text: Kịp thời lùi lại khỏi mép vực trước khi đất đá sụt xuống
+    effects:
+    - time: 0.01
+    - log: Ngươi kịp thời lùi lại, tránh được một phen kinh hiểm.
+- id: ev.nam_viet_kn_chuong_co_khai_mon
+  kind: su_kien
+  ten: Mảnh Đồng Vỡ Dưới Chân Tháp Cổ
+  tags:
+    noi:
+    - di_tich
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 6
+  requires:
+    not_flag: nv_kn_chuong_co_khai_mon_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Bên đống gạch vụn của một ngôi cổ tự đổ nát tại {dia_danh}, ngươi nhặt được
+    một mảnh đồng chuông cổ khắc phù văn kỳ dị. Khi chạm tay vào, mảnh đồng bỗng rung
+    nhẹ theo nhịp tim.
+
+    '
+  choices:
+  - text: Cất mảnh đồng cổ vào túi, chờ đêm xuống dùng thần thức thăm dò
+    requires:
+      not_flag: nv_kn_chuong_co_khai_mon_done
+    effects:
+    - start_chain: chain.nam_viet_tan_hon_chuong_co
+    - flag: nv_kn_chuong_co_khai_mon_done
+    - stat:
+        khi_van: 1
+    - log: Mảnh đồng lặng lẽ thu vào trong áo, dường như đang chờ đợi thời khắc nửa
+        đêm.
+  - text: Đặt mảnh đồng trở lại bệ đá cổ rồi chắp tay vái chào
+    effects:
+    - stat:
+        dao_tam: 1
+    - log: Ngươi không muốn quấy rầy chốn thanh tịnh, lặng lẽ rời đi.
+- id: ev.nam_viet_kn_thap_ly_khai_mon
+  kind: su_kien
+  ten: Đêm Mưa Ghé Quán Trọ Thập Lý Đình
+  tags:
+    noi:
+    - thon
+    - tran
+    - hoang_da
+    canh_gioi:
+    - 1
+    - 6
+  requires:
+    not_flag: nv_kn_thap_ly_khai_mon_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Trời đổ cơn mưa bão tầm tã khi ngươi đi qua đoạn đường vắng gần {dia_danh}.
+    Phía trước bỗng hiện ra ánh đèn vàng hắt ra từ quán trọ Thập Lý Đình, bên trong
+    có ba vị khách lạ đang ngồi quanh ấm trà nóng.
+
+    '
+  choices:
+  - text: Bước vào quán trọ trú mưa và xin phép ngồi cùng bàn luận đạo
+    requires:
+      not_flag: nv_kn_thap_ly_khai_mon_done
+    effects:
+    - start_chain: chain.nam_viet_thap_ly_dinh_luan_dao
+    - flag: nv_kn_thap_ly_khai_mon_done
+    - stat:
+        dao_tam: 1
+    - log: Ba vị khách lạ liếc nhìn ngươi một lượt rồi khẽ gật đầu nhường chỗ bên
+        bếp lửa.
+  - text: Đứng dưới mái hiên tránh mưa chốc lát rồi tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Mưa ngớt dần, ngươi sửa lại hành trang bước tiếp vào màn đêm.

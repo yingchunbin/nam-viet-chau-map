@@ -1,0 +1,262 @@
+- id: ban_do_mau.nam_viet_da_vach
+  land: '#b9cad4'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#0f1824'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#8eb6cc'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_da_vach
+- id: ban_do.nam_viet_da_vach
+  ten: Vực Sâu Đá Vách — Hòn Tre Nam Hải
+  dat:
+    hinh: quan_dao
+  bang_tra: dong_phu
+  ho: true
+  song: 0
+  phong_cach: nam_viet_da_vach
+- id: bc.khuon.nam_viet_da_vach
+  ten: Vực Sâu Đá Vách — Hòn Tre Nam Hải
+  loai: ev.nam_viet_da_vach_cua
+  ban_do: ban_do.nam_viet_da_vach
+  so_khu:
+  - 9
+  - 12
+  han_ngay: 28
+  ty_le: 1.7
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 2
+    dien: 2
+  thoat: cua_ra
+  loi: ev.nam_viet_da_vach_loi
+  luat: phong_tui
+  dac_trung: thu_trieu
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    ap_che: 1.8
+    linh_khi: 2.1
+    cam_bay: 1.5
+  dia_danh:
+    cua:
+    - Hòn Tre Nhật Thực Khẩu
+    - Hải Uyên Thạch Môn
+    duoc:
+    - San Hô Dược Lâm
+    - Hải Thảo Tiên Phố
+    thu:
+    - Long Cung Thủ Vệ Uyên
+    - Cự Kình Đáy Vực
+    - Hải Ngục Ám Đạo
+    cam:
+    - Thủy Triều Hư Không Trận
+    - Áp Lực Thâm Hải Giới
+    dien:
+    - Tiên Cổ Phế Tích Điện
+    - Ngọc Bài Tàng Bảo Các
+    loi:
+    - Hải Nhãn Tiên Cổ Tâm
+- id: ev.nam_viet_da_vach_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Vực Sâu Đá Vách — Hòn Tre Nam Hải
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 6
+    - 8
+    the_luc:
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 5
+  text: Ngoài khơi Hòn Tre Nam Hải, khi thủy triều rút vào ngày nhật thực sẽ lộ ra
+    vết nứt đáy biển dẫn xuống phế tích Tiên Cổ chìm sâu vạn trượng.
+  choices:
+  - text: Bấm quyết tị thủy, lặn xuống Vực Sâu Đá Vách
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_da_vach
+  - text: Ghi nhớ vị trí cấm địa rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_da_vach_duoc
+  kind: su_kien
+  weight: 0
+  ten: San Hô Dược Lâm Đáy Biển
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_da_vach
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Giữa rặng san hô phát sáng lấp lánh dưới đáy vực, một gốc {thao} hấp thu hải
+    nhãn linh khí đang khẽ đung đưa.
+  choices:
+  - text: Thu hái {thao} và hấp thụ linh khí tụ lại quanh gốc
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 5.0
+    - linh_thach:
+        bac: 16.0
+    - log: Ngươi thu hái được {thao} và dẫn linh khí vào đan điền.
+  - text: Giữ lại gốc rễ cho sơn mạch, tĩnh tọa điều tức một canh giờ
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Đạo tâm thanh tĩnh, bước chân tiến vào tầng sâu thêm vững vàng.
+- id: ev.nam_viet_da_vach_thu
+  kind: su_kien
+  weight: 0
+  ten: Hải Thú Đáy Vực Hòn Tre
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_da_vach
+  text: Từ khe đá vách sâu thẳm, Cự Kình Nam Hải mang theo luồng sấm sét biển khơi
+    lao vút ra ngăn đường.
+  choices:
+  - text: Xuất thủ đánh bại thủ hộ Ngũ Hành
+    effects:
+    - combat: enemy.nam_viet_cu_kinh_nam_hai
+      muc: thuong
+    - add_item: item.nam_viet_tb_uong_duong_doan_lang
+      if: won
+    - tu_vi: 5.0
+      if: won
+    - linh_thach:
+        bac: 16.0
+      if: won
+    - log: Thủ hộ gục ngã, ngươi thu lấy chiến lợi phẩm và mở thông đường đi.
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_da_vach_cam
+  kind: su_kien
+  weight: 0
+  ten: Thủy Triều Hư Không Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_da_vach
+  text: Áp lực nước biển ngàn cân hòa cùng vết rách hư không tạo thành vòng xoáy cực
+    kỳ nguy hiểm.
+  choices:
+  - text: Vận dụng thần thức phá giải trận nhãn Ngũ Hành
+    check:
+      chi_so: ngo_tinh
+      do_kho: 22
+    success:
+    - tu_vi: 5.0
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã theo tiếng vang thanh thúy, ngươi ngộ ra chút huyền cơ
+        trận đạo.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến khí huyết chấn động, ngươi đành lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở trận pháp
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_da_vach_dien
+  kind: su_kien
+  weight: 0
+  ten: Tiên Cổ Phế Tích Điện
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_da_vach
+  text: Tòa điện ngọc đổ nát phủ đầy vỏ sò cổ, trên bệ còn lưu giữ Ngọc Bài thượng
+    giới và tàn quyển Trận Pháp.
+  choices:
+  - text: Thắp hương hành lễ và kiểm tra bệ đá cổ
+    effects:
+    - add_item: item.nam_viet_tq_trieu_tich_nhiep_hon
+    - stat:
+        khi_van: 1
+    - log: Trên bệ đá cổ lộ ra bảo vật tiền nhân để lại.
+  - text: Tĩnh tọa tham ngộ phù văn khắc trên cột đá
+    effects:
+    - tu_vi: 5.0
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_da_vach_loi
+  kind: su_kien
+  weight: 0
+  ten: Hải Nhãn Tiên Cổ Tâm
+  tags:
+    noi:
+    - bi_canh
+  text: Tại tâm Hải Nhãn yên ắng lạ thường, Giao Long Đại Tướng khoác lân giáp sấm
+    sét đang canh giữ tàn tích Tiên Khí thượng giới!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh, đoạt lấy đại cơ duyên
+    effects:
+    - combat: enemy.nam_viet_giao_long_dai_tuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_mt_trieu_tich_nhiep_hon
+      if: won
+    - add_item: item.nam_viet_son_ha_bao_do_hoan_chinh
+      if: won
+    - linh_thach:
+        bac: 48.0
+      if: won
+    - tu_vi: 12.0
+      if: won
+    - log: Chinh phục Vực Sâu Đá Vách Hòn Tre, ngươi thu trọn tàn tích Tiên Cổ và
+        Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh!
+      if: won
+  - text: Cung kính hành lễ trước cổ đài rồi lui ra
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu liễm khí tức, lặng lẽ rời khỏi trung tâm bí cảnh.

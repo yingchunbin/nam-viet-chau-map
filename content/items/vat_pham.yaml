@@ -1,0 +1,101 @@
+- id: item.nam_viet_yeu_dan_6
+  ten: Lục Giai Yêu Đan
+  loai: yeu_tai
+  pham_cap: 10
+  canh_gioi: 6
+  gia: 35000
+  mo_ta: Nội đan ngưng tụ từ yêu thú cấp Luyện Hư phương Nam, bên trong ẩn chứa linh khí tinh thuần bậc Hư Phẩm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_yeu_dan_7
+  ten: Thất Giai Yêu Đan
+  loai: yeu_tai
+  pham_cap: 11
+  canh_gioi: 7
+  gia: 80000
+  mo_ta: Nội đan của đại yêu cấp Hợp Đạo, mặt đan hiện rõ đạo văn tự nhiên, dùng luyện đan hay nuôi linh thú đều cực phẩm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_yeu_dan_8
+  ten: Bát Giai Yêu Đan
+  loai: yeu_tai
+  pham_cap: 12
+  canh_gioi: 8
+  gia: 220000
+  mo_ta: Tiên đan của yêu hoàng độ kiếp, ánh sáng rực rỡ như mặt trời nhỏ, phàm nhân nhìn thẳng cũng phải lóa mắt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_lenh_bai_nam_quan
+  ten: Lệnh Bài Nam Quan
+  loai: lenh_bai
+  pham_cap: 3
+  canh_gioi: 1
+  gia: 420
+  mo_ta: Thẻ đồng cổ khắc chữ Nam Quan trấn thủ ải Bắc, người giữ lệnh qua lại cửa ải và thương hội biên thùy đều được nể trọng. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hu_khong_linh_chau
+  ten: Thái Sơ Linh Châu
+  loai: khac
+  pham_cap: 10
+  canh_gioi: 6
+  gia: 49500
+  mo_ta: Bảo châu trong suốt như không khí, bên trong thấp thoáng hư ảnh núi sông, là tín vật mở lối vào bí cảnh thượng cổ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_banh_chung_ngu_hanh
+  ten: Bánh Chưng Ngũ Hành
+  loai: dan_duoc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - tho
+  - moc
+  dung:
+  - tu_vi: 2
+  gia: 280
+  mo_ta: Bánh chưng gói bằng lá dong linh mộc, nếp ngọc, đậu vàng và nhân linh thú, ăn vào no ấm đan điền, lòng thanh thản như ngày Tết cổ truyền. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tra_thach_thuy
+  ten: Trà Thạch Thủy
+  loai: dan_duoc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - thuy
+  - moc
+  dung:
+  - tu_luyen:
+      nam: 0.4
+      he_so: 1.35
+  gia: 850
+  mo_ta: Chè cổ thụ hái trên vách đá ẩm sương, pha bằng nước suối nguồn trong vắt, uống một chén giúp tâm ma lui tán, ngộ đạo thông suốt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hoa_hu_dan
+  ten: Hóa Hư Đan
+  loai: dan_duoc
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - vo_sac
+  dot_pha:
+    canh_gioi: 6
+    ti_le: 0.15
+  gia: 30000
+  mo_ta: Linh đan luyện từ Lục Giai Yêu Đan và linh thảo trăm năm, giúp tu sĩ Hóa Thần phá tan bình cảnh bước vào cảnh giới Luyện Hư. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hop_dao_linh_dan
+  ten: Hợp Đạo Linh Đan
+  loai: dan_duoc
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - tho
+  - thuy
+  dot_pha:
+    canh_gioi: 7
+    ti_le: 0.14
+    tam_ma: 15
+  gia: 88000
+  mo_ta: Đạo đan thượng cổ giúp thần hồn hòa nhập thiên địa đạo vận, tăng tỷ lệ đột phá cảnh giới Hợp Đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_cuu_chuyen_tien_dan
+  ten: Cửu Chuyển Tiên Đan
+  loai: dan_duoc
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - hoa
+  - kim
+  dot_pha:
+    canh_gioi: 8
+    ti_le: 0.12
+    tam_ma: 20
+  gia: 240000
+  mo_ta: Tiên đan trải qua chín lần chuyển hóa trong lò bát quái, là hy vọng lớn nhất để tu sĩ Hợp Đạo vượt qua thiên kiếp bước lên Tiên cảnh. [Vật phẩm Mod Nam Việt]

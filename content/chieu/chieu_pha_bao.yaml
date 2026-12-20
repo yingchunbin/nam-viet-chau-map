@@ -1,0 +1,122 @@
+- id: chieu.nam_viet_doat_bao_giao_trao
+  ten: Đoạt Bảo Giao Trảo
+  dang: cong
+  uy: 1.02
+  hoi: 3
+  he: thuy
+  scope: single
+  pha_bao: true
+  effects:
+  - kind: bleed
+    turns: 2
+    ratio: 0.2
+    chance: 0.75
+- id: chieu.nam_viet_toai_khi_dong_co_am
+  ten: Toái Khí Đồng Cổ Âm
+  dang: cong
+  uy: 0.76
+  hoi: 3
+  he: kim
+  scope: spread
+  pha_bao: true
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.15
+    chance: 0.8
+- id: chieu.nam_viet_phe_linh_huyet_an
+  ten: Phệ Linh Huyết Ấn
+  dang: cong
+  uy: 0.85
+  hoi: 3
+  he: am
+  scope: single
+  pha_bao: true
+  devour: true
+  effects:
+  - kind: decay
+    turns: 2
+    ratio: 0.2
+    chance: 0.75
+- id: chieu.nam_viet_chan_hon_pha_bao_chu
+  ten: Chấn Hồn Phá Bảo Chú
+  dang: cong
+  uy: 1.05
+  hoi: 4
+  he: am
+  scope: single
+  pha_bao: true
+  effects:
+  - kind: chill
+    turns: 2
+    ratio: 0.12
+    chance: 0.7
+  overlord_kin:
+  - spirit
+- id: chieu.nam_viet_thuc_kim_doc_vu
+  ten: Thực Kim Độc Vụ
+  dang: cong
+  uy: 0.58
+  hoi: 3
+  he: moc
+  scope: all
+  pha_bao: true
+  effects:
+  - kind: poison
+    turns: 2
+    ratio: 0.22
+    chance: 0.8
+- id: chieu.nam_viet_hu_khong_doan_khi_tram
+  ten: Hư Không Đoạn Khí Trảm
+  dang: cong
+  uy: 0.84
+  hoi: 3
+  he: phong
+  scope: single
+  pha_bao: true
+  effects:
+  - kind: shieldBreak
+    turns: 2
+    ratio: 0.45
+    chance: 0.85
+  - kind: sunder
+    turns: 2
+    ratio: 0.15
+    chance: 0.75
+- id: chieu.nam_viet_thai_co_liet_bao_loi_tram
+  ten: Thái Cổ Liệt Bảo Lôi Trảm
+  dang: cong
+  uy: 0.72
+  hoi: 3
+  he: loi
+  scope: spread
+  pha_bao: true
+  effects:
+  - kind: sunder
+    turns: 3
+    ratio: 0.15
+    chance: 0.85
+  - kind: shieldBreak
+    turns: 2
+    ratio: 0.45
+    chance: 0.8
+- id: chieu.nam_viet_hon_don_thuc_linh_tran
+  ten: Hỗn Độn Thực Linh Trận
+  dang: cong
+  uy: 0.56
+  hoi: 3
+  he: am
+  scope: all
+  pha_bao: true
+  devour: true
+  effects:
+  - kind: decay
+    turns: 3
+    ratio: 0.25
+    chance: 0.85
+  - kind: bleed
+    turns: 2
+    ratio: 0.22
+    chance: 0.75
+  overlord_kin:
+  - construct

@@ -1,0 +1,262 @@
+- id: ban_do_mau.nam_viet_my_son
+  land: '#d9cbb4'
+  heightInk:
+  - 78
+  - 56
+  - 42
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#221e1b'
+  void: sky
+  reliefFilter: sepia(0.22) contrast(1.06)
+  paperGrain: 0.26
+  ink:
+  - 76
+  - 54
+  - 40
+  shore: rgba(76,54,40,0.88)
+  water:
+    fill: '#b0c2be'
+    edge: rgba(76,54,40,0.84)
+  script: nam_viet_my_son
+- id: ban_do.nam_viet_my_son
+  ten: Thánh Địa Mỹ Sơn
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_my_son
+- id: bc.khuon.nam_viet_my_son
+  ten: Thánh Địa Mỹ Sơn
+  loai: ev.nam_viet_my_son_cua
+  ban_do: ban_do.nam_viet_my_son
+  so_khu:
+  - 7
+  - 9
+  han_ngay: 20
+  ty_le: 1.15
+  kieu_khu:
+    duoc: 2
+    thu: 2
+    cam: 2
+    dien: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_my_son_loi
+  luat: phong_tui
+  dac_trung: khao_nghiem
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    cam_bay: 1.25
+    linh_khi: 1.45
+  dia_danh:
+    cua:
+    - Thánh Địa Sa Thạch Môn
+    duoc:
+    - Cổ Tháp Dược Phố
+    - Hương Thảo Thánh Viên
+    thu:
+    - Thạch Sư Cổ Quật
+    - Sa Thạch Thủ Hộ Đường
+    cam:
+    - Champa Phù Văn Trận
+    - Lửa Thiêng Phong Ấn
+    dien:
+    - Thánh Đàn Tế Cổ Điện
+    loi:
+    - Mỹ Sơn Thánh Mạch Tâm
+- id: ev.nam_viet_my_son_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Thánh Địa Mỹ Sơn
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 2
+    - 4
+    the_luc:
+    - hoan_thuan
+  requires:
+    dia_danh: dd.my_son
+  limits:
+    hoi_chieu_nam: 6
+  text: 'Giữa thung lũng tháp gạch cổ Champa tại Thánh Địa Mỹ Sơn, một tòa tháp đá
+    sa thạch khẽ rung chuyển, để lộ cầu thang đá dẫn xuống thánh điện ngầm nghìn năm.
+
+    '
+  choices:
+  - text: Bước qua Thánh Địa Sa Thạch Môn tiến vào bí cảnh Mỹ Sơn
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_my_son
+  - text: Chắp tay chiêm bái tháp cổ rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_my_son_duoc
+  kind: su_kien
+  weight: 0
+  ten: Hương Thảo Thánh Viên
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_my_son
+    khao_nghiem:
+    - tam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 2
+  text: Quanh chân tháp gạch cổ rêu phong tỏa hương thơm dịu, một khóm {thao} mọc
+    chen giữa lớp tro hương hóa thạch.
+  choices:
+  - text: Thu hái {thao} và nhặt linh thạch quanh bệ tháp
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 1.6
+    - linh_thach:
+        bac: 5.0
+    - log: Ngươi thu hái được {thao} quý giá.
+  - text: Khấn bái thánh địa rồi tĩnh tọa điều tức
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_my_son_thu
+  kind: su_kien
+  weight: 0
+  ten: Sa Thạch Thủ Hộ Đường
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_my_son
+    khao_nghiem:
+    - luc
+  text: Một pho tượng đá cổ bừng sáng linh văn, vung trảo lao tới ngăn kẻ xâm nhập
+    thánh điện!
+  choices:
+  - text: Xuất thủ đánh tan tượng đá thủ hộ
+    effects:
+    - combat: enemy.nam_viet_ho_bao_my_son
+      muc: thuong
+    - add_item: item.nam_viet_tq_huyet_nguyet_tram_long
+      if: won
+    - tu_vi: 1.8
+      if: won
+    - linh_thach:
+        bac: 5.5
+      if: won
+    - log: Tượng đá vỡ vụn, ngươi thu nhận tàn quyển cùng linh thạch!
+      if: won
+  - text: Lách mình qua hàng cột sa thạch tránh giao tranh
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_my_son_cam
+  kind: su_kien
+  weight: 0
+  ten: Champa Phù Văn Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_my_son
+    khao_nghiem:
+    - tri
+  text: Những bức phù điêu trên tường đá bỗng phát quang, tạo thành màn hỏa diễm cổ
+    chắn ngang lối xuống thánh đàn.
+  choices:
+  - text: Suy diễn phù văn cổ để dập tắt màn hỏa diễm
+    check:
+      chi_so: ngo_tinh
+      do_kho: 14
+    success:
+    - tu_vi: 1.6
+    - stat:
+        ngo_tinh: 1
+    - log: Phù văn cổ lắng xuống, lối đi phía trước rộng mở.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Lửa thiêng bùng lên buộc ngươi phải lùi bước.
+  - text: Men theo khe gió mát phía chân tường lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_my_son_dien
+  kind: su_kien
+  weight: 0
+  ten: Thánh Đàn Tế Cổ Điện
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_my_son
+  text: Chính giữa cổ điện là đàn tế bằng đá sa thạch nguyên khối, lưu giữ tàn quyển
+    bí pháp cổ truyền.
+  choices:
+  - text: Hành lễ trang nghiêm rồi thỉnh tàn quyển trên đàn tế
+    effects:
+    - add_item: item.nam_viet_tq_huyet_nguyet_tram_long
+    - stat:
+        khi_van: 1
+    - log: Ngươi thu nhận tàn quyển mật tịch cổ trên thánh đàn.
+  - text: Chiêm ngưỡng phù điêu cổ để lĩnh ngộ đạo ý
+    effects:
+    - tu_vi: 1.6
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_my_son_loi
+  kind: su_kien
+  weight: 0
+  ten: Mỹ Sơn Thánh Mạch Tâm
+  tags:
+    noi:
+    - bi_canh
+  text: Nơi thánh mạch trung tâm, Thạch Sư Hộ Bảo Mỹ Sơn uy nghi gầm vang chấn động
+    cả thung lũng ngầm!
+  choices:
+  - text: Toàn lực nghênh chiến Thạch Sư Hộ Bảo Mỹ Sơn
+    effects:
+    - combat: enemy.nam_viet_ho_bao_my_son
+      muc: tinh_anh
+    - add_item: item.nam_viet_huyen_thap_tinh_thach
+      if: won
+    - linh_thach:
+        bac: 12.0
+      if: won
+    - tu_vi: 3.8
+      if: won
+    - log: Hàng phục Thạch Sư Hộ Bảo Mỹ Sơn, ngươi thu nhận Huyền Tháp Tinh Thạch!
+      if: won
+  - text: Cung kính hành lễ rồi rút lui khỏi thánh mạch
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

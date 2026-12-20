@@ -1,0 +1,260 @@
+- id: ban_do_mau.nam_viet_huyet_dam
+  land: '#c9d1b8'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#1b241d'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#9eb59c'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_huyet_dam
+- id: ban_do.nam_viet_huyet_dam
+  ten: Huyết Đầm Đồng Tháp Mười
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_huyet_dam
+- id: bc.khuon.nam_viet_huyet_dam
+  ten: Huyết Đầm Đồng Tháp Mười
+  loai: ev.nam_viet_huyet_dam_cua
+  ban_do: ban_do.nam_viet_huyet_dam
+  so_khu:
+  - 7
+  - 9
+  han_ngay: 20
+  ty_le: 1.0
+  kieu_khu:
+    duoc: 3
+    thu: 3
+    cam: 1
+    dien: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_huyet_dam_loi
+  luat: phong_tui
+  dac_trung: duoc_chin
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    hoa_doc: 1.5
+    linh_khi: 1.4
+  dia_danh:
+    cua:
+    - Bến Tràm Chướng Khẩu
+    - Huyết Liên Đầm Biên
+    duoc:
+    - Huyết Liên Dược Phố
+    - Tràm Cổ Thảo Viên
+    - Lục Bình Linh Phố
+    thu:
+    - Độc Giao Đầm Lầy
+    - Thiềm Thừ Bùn Lầy
+    - Cá Sấu Đầm Sâu
+    cam:
+    - Chướng Khí Mê Tung Đàm
+    dien:
+    - Liên Hoa Cổ Miếu
+    loi:
+    - Liên Hoa Tẩy Tủy Trì
+- id: ev.nam_viet_huyet_dam_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Huyết Đầm Đồng Tháp Mười
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 1
+    - 3
+    the_luc:
+    - gia_dinh
+  limits:
+    hoi_chieu_nam: 5
+  text: Ẩn sau rừng tràm bạt ngàn vùng Đồng Tháp Mười là một đầm sen đỏ thẫm như máu,
+    sương độc bảng lảng nhưng bên dưới lại tỏa ra sinh cơ thanh khiết lạ thường.
+  choices:
+  - text: Chèo xuồng lá rẽ đám sen đỏ tiến vào Huyết Đầm
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_huyet_dam
+  - text: Ghi nhớ vị trí cấm địa rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_huyet_dam_duoc
+  kind: su_kien
+  weight: 0
+  ten: Huyết Liên Dược Phố
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_huyet_dam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Giữa đám lá sen xanh mướt nổi lên một khóm {thao} ngậm sương mai, tỏa hương
+    thanh mát xua tan chướng khí.
+  choices:
+  - text: Thu hái {thao} và hấp thụ linh khí tụ lại quanh gốc
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 1.3
+    - linh_thach:
+        bac: 4.0
+    - log: Ngươi thu hái được {thao} và dẫn linh khí vào đan điền.
+  - text: Giữ lại gốc rễ cho sơn mạch, tĩnh tọa điều tức một canh giờ
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Đạo tâm thanh tĩnh, bước chân tiến vào tầng sâu thêm vững vàng.
+- id: ev.nam_viet_huyet_dam_thu
+  kind: su_kien
+  weight: 0
+  ten: Độc Giao Đầm Lầy
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_huyet_dam
+  text: Mặt nước đục ngầu bỗng dậy sóng, Độc Thiềm Thừ U Minh phình mang phun ra làn
+    khói độc chặn ngang con lạch.
+  choices:
+  - text: Xuất thủ đánh bại thủ hộ Ngũ Hành
+    effects:
+    - combat: enemy.nam_viet_doc_thiem_thu_u_minh
+      muc: thuong
+    - add_item: item.nam_viet_tb_ngan_ti_xa_anh
+      if: won
+    - tu_vi: 1.3
+      if: won
+    - linh_thach:
+        bac: 4.0
+      if: won
+    - log: Thủ hộ gục ngã, ngươi thu lấy chiến lợi phẩm và mở thông đường đi.
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_huyet_dam_cam
+  kind: su_kien
+  weight: 0
+  ten: Chướng Khí Mê Tung Đàm
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_huyet_dam
+  text: Sương độc đặc quánh che khuất tầm nhìn bốn phía, dễ khiến kẻ thiếu định lực
+    lạc lối giữa đầm lầy.
+  choices:
+  - text: Vận dụng thần thức phá giải trận nhãn Ngũ Hành
+    check:
+      chi_so: ngo_tinh
+      do_kho: 13
+    success:
+    - tu_vi: 1.3
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã theo tiếng vang thanh thúy, ngươi ngộ ra chút huyền cơ
+        trận đạo.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến khí huyết chấn động, ngươi đành lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở trận pháp
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_huyet_dam_dien
+  kind: su_kien
+  weight: 0
+  ten: Liên Hoa Cổ Miếu
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_huyet_dam
+  text: Ngôi miếu gỗ tràm nhỏ dựng trên gò đất nổi giữa đầm, bên trong lưu lại tàn
+    quyển Bổng Phổ của một vị tiền bối Cửu Long.
+  choices:
+  - text: Thắp hương hành lễ và kiểm tra bệ đá cổ
+    effects:
+    - add_item: item.nam_viet_tq_hanh_khat_tieu_dao
+    - stat:
+        khi_van: 1
+    - log: Trên bệ đá cổ lộ ra bảo vật tiền nhân để lại.
+  - text: Tĩnh tọa tham ngộ phù văn khắc trên cột đá
+    effects:
+    - tu_vi: 1.3
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_huyet_dam_loi
+  kind: su_kien
+  weight: 0
+  ten: Liên Hoa Tẩy Tủy Trì
+  tags:
+    noi:
+    - bi_canh
+  text: Tận cùng đầm sen mở ra một hồ nước trong vắt tỏa hương sen ngào ngạt, nhưng
+    Mãng Xà U Minh khổng lồ đang cuộn mình ngay bên bờ hồ!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh, đoạt lấy đại cơ duyên
+    effects:
+    - combat: enemy.nam_viet_mang_xa_u_minh
+      muc: tinh_anh
+    - add_item: item.nam_viet_mt_hanh_khat_tieu_dao
+      if: won
+    - add_item: item.nam_viet_da_tau_tin_vat
+      if: won
+    - linh_thach:
+        bac: 11.0
+      if: won
+    - tu_vi: 3.5
+      if: won
+    - log: Diệt trừ Độc Giao Đầm Lầy, ngươi ngâm mình trong Liên Hoa Tẩy Tủy Trì gột
+        rửa kinh mạch và thu được mật tịch cổ!
+      if: won
+  - text: Cung kính hành lễ trước cổ đài rồi lui ra
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu liễm khí tức, lặng lẽ rời khỏi trung tâm bí cảnh.

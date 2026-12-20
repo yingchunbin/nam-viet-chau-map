@@ -1,0 +1,346 @@
+- id: chain.nam_viet_no_than_co_loa
+  ten: Truyền Thuyết Nỏ Thần Cổ Loa
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_no_than_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_no_than_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 4
+      encounter: ev.nam_viet_no_than_buoc_3
+- id: ev.nam_viet_no_than_khai_mon
+  kind: su_kien
+  ten: Bóng Kim Quy Trên Hồ Cổ Loa
+  tags:
+    noi:
+    - thanh
+    - kinh_do
+    - thon
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  requires:
+    not_flag: nam_viet_no_than_khai_mon_done
+  weight: 2
+  text: 'Trong buổi chiều tà bên hào nước cổ thành, mặt nước bỗng nổi sóng lăn tăn rồi hiện lên bóng một con rùa vàng khổng
+    lồ. Từ dưới đáy nước vang lên tiếng vọng trầm hùng nhắc về chiếc lẫy nỏ Linh Trảo từng bảo vệ bờ cõi Nam Việt nghìn năm
+    trước.
+
+    '
+  choices:
+  - text: Khắc ghi dị tượng, lập chí tầm tìm dấu tích Nỏ Thần Cổ Loa
+    requires:
+      not_flag: nam_viet_no_than_khai_mon_done
+    effects:
+    - start_chain: chain.nam_viet_no_than_co_loa
+    - flag: nam_viet_no_than_khai_mon_done
+    - stat:
+        khi_van: 2
+    - log: Ánh kim quang lóe lên trên mặt hồ rồi tan biến, cơ duyên Truyền Thuyết Nỏ Thần Cổ Loa đã mở ra.
+  - text: Cho rằng chỉ là ảo ảnh hoàng hôn rồi bỏ đi
+    effects:
+    - time: 0.01
+    - log: Ngươi quay lưng rời khỏi bờ hào, mặt hồ trở lại phẳng lặng như gương.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_no_than_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Bản Vẽ Cổ Loa Tại Lò Rèn Xưa
+  tags:
+    noi:
+    - thanh
+    - tran
+    - phuong_thi
+    - kinh_do
+    the_luc:
+    - dai_viet
+  text: 'Tại một lò rèn cổ ven thành, lão thợ rèn vừa lấy ra một mảnh da thú vẽ sơ đồ trận pháp liên châu, vừa lắc đầu bảo
+    chỉ ai thông hiểu cơ quan thuật mới đọc nổi.
+
+    '
+  choices:
+  - text: Vận dụng ngộ tính giải mã bản vẽ trận pháp Cổ Loa
+    check:
+      chi_so: ngo_tinh
+      do_kho: 14
+    success:
+    - add_item: item.nam_viet_lac_hong_linh_lo
+    - tu_vi: 1.2
+    - stat:
+        ngo_tinh: 2
+    - advance_chain: chain.nam_viet_no_than_co_loa
+    - log: Ngươi đọc thông trận đồ liên châu, được lão thợ rèn tặng lại Cổ Loa Huyền Trận Kỳ làm lộ phí tìm Linh Trảo.
+    failure:
+    - time: 0.02
+    - linh_thach:
+        so: 20
+    - advance_chain: chain.nam_viet_no_than_co_loa
+    - log: Dù chưa giải hết huyền cơ, ngươi vẫn chép lại được vị trí manh mối tiếp theo.
+  - text: Đánh bại kẻ đang định cướp mảnh da thú để bảo vệ cổ vật
+    effects:
+    - combat: enemy.nam_viet_do_vat_tu_si
+      muc: thuong
+    - add_item: item.nam_viet_pm_am_ti_khoc_tang_bong
+      if: won
+    - tu_vi: 1.2
+      if: won
+    - advance_chain: chain.nam_viet_no_than_co_loa
+      if: won
+    - log: Đuổi sạch kẻ gian, lão thợ rèn cảm kích trao tặng Cổ Loa Huyền Trận Kỳ.
+      if: won
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_no_than_buoc_2
+  kind: chien_dau
+  weight: 0
+  ten: Khảo Nghiệm Của Thủ Vệ Cổ Thành
+  tags:
+    noi:
+    - thanh
+    - hoang_da
+    - son_thuy
+    - quan_ai
+    the_luc:
+    - dai_viet
+  text: 'Theo chỉ dẫn trên bản vẽ, ngươi tìm tới một mật thất ngầm dưới chân thành cổ. Thủ Vệ Ải Nam Quan khoác chiến giáp
+    đồng hiện thân chắn lối: "Muốn chạm vào di bảo Kim Quy, trước hết hãy vượt qua thương kích của ta!"
+
+    '
+  choices:
+  - text: Nghênh chiến Thủ Vệ, chứng minh bản lĩnh hộ quốc
+    effects:
+    - combat: enemy.nam_viet_linh_gac_nam_quan
+      muc: tinh_anh
+    - add_item: item.nam_viet_dd_pk_ho_tay_lien_hoa_tram
+      if: won
+    - tu_vi: 3.85
+      if: won
+    - stat:
+        can_cot: 2
+        dao_tam: 2
+      if: won
+    - advance_chain: chain.nam_viet_no_than_co_loa
+      if: won
+    - log: Thủ Vệ thu kích chắp tay, trao lại Thần Kim Quy Giáp và chỉ đường tới đàn tế Nỏ Thần!
+      if: won
+  - text: Thu kiếm rút lui, không tranh chấp cổ bảo
+    effects:
+    - fail_chain: chain.nam_viet_no_than_co_loa
+    - log: Ngươi chủ động lùi bước khỏi mật thất, truyền thuyết Nỏ Thần tạm thời khép lại.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_no_than_buoc_3
+  kind: su_kien
+  weight: 0
+  ten: Nỏ Thần Liên Châu Tái Thế
+  tags:
+    noi:
+    - thanh
+    - kinh_do
+    - linh_mach
+    - dong_phu
+    the_luc:
+    - dai_viet
+  text: 'Trên đàn tế bằng ngọc giữa sương mù, chiếc lẫy Linh Trảo tỏa hào quang vàng rực kết nối cùng trận đồ Cổ Loa trong
+    tay ngươi. Tiếng dây cung vang lên như sấm rền vang vọng khắp chín tầng mây!
+
+    '
+  choices:
+  - text: Hợp nhất trận văn và Linh Trảo, thu phục Nỏ Thần Liên Châu
+    effects:
+    - add_item: item.nam_viet_pm_huyet_ngoc_ma_dao
+    - add_item: item.nam_viet_co_loa_bat_quai_tran_quyet
+    - tu_vi: 48
+    - stat:
+        ngo_tinh: 3
+        khi_van: 3
+    - advance_chain: chain.nam_viet_no_than_co_loa
+    - log: Nỏ Thần Liên Châu cùng Cổ Loa Bát Quái Trận Quyết chính thức quy về tay ngươi!
+  - text: Chỉ lĩnh ngộ trận ý từ xa rồi để cổ bảo tiếp tục trấn mạch
+    effects:
+    - tu_vi: 48
+    - stat:
+        dao_tam: 4
+        than_thuc: 3
+    - y_canh:
+        loai: vo_sac
+        diem: 8
+    - advance_chain: chain.nam_viet_no_than_co_loa
+    - log: Không tham cầu ngoại vật khiến đạo tâm ngươi thông suốt, đạo ý tăng tiến vượt bậc.
+  limits:
+    moi_run: 1
+- id: chain.nam_viet_tu_thuc_tien_dong
+  ten: Từ Thức Nhập Tiên Động
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_tu_thuc_buoc_1
+    '2':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_tu_thuc_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 4
+      encounter: ev.nam_viet_tu_thuc_buoc_3
+- id: ev.nam_viet_tu_thuc_khai_mon
+  kind: su_kien
+  ten: Hội Hoa Mẫu Đơn — Duyên Gặp Giáng Hương
+  tags:
+    noi:
+    - phuong_thi
+    - tran
+    - son_thuy
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  requires:
+    not_flag: nam_viet_tu_thuc_khai_mon_done
+  weight: 2
+  text: 'Giữa hội hoa xuân rực rỡ, một thiếu nữ áo lụa trắng vô tình làm gãy cành mẫu đơn quý bị nhà chùa giữ lại đòi bồi
+    thường. Thấy khí chất nàng thanh thoát tựa tiên nhân, ngươi bèn lấy túi linh thạch trả thay cho nàng.
+
+    '
+  choices:
+  - text: Giúp nàng giải vây, kết một đoạn thiện duyên
+    requires:
+      linh_thach: 20
+      not_flag: nam_viet_tu_thuc_khai_mon_done
+    effects:
+    - linh_thach:
+        so: -20
+    - start_chain: chain.nam_viet_tu_thuc_tien_dong
+    - flag: nam_viet_tu_thuc_khai_mon_done
+    - stat:
+        dao_tam: 1
+        khi_van: 2
+    - log: Thiếu nữ mỉm cười trao tặng tấm lụa thơm hẹn ngày tương ngộ nơi cửa biển Thần Phù.
+  - text: Chắp tay đứng nhìn rồi rời khỏi hội hoa
+    effects:
+    - time: 0.01
+    - log: Ngươi lướt qua đám đông náo nhiệt, tiếp tục con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_tu_thuc_buoc_1
+  kind: chien_dau
+  weight: 0
+  ten: Vượt Sóng Cửa Biển Thần Phù
+  tags:
+    noi:
+    - son_thuy
+    the_luc:
+    - dai_viet
+  text: 'Tấm lụa thơm bỗng phát sáng dẫn ngươi ra cửa biển Thần Phù, nơi mây ngũ sắc kết thành chiếc cầu bắc vào một cửa động
+    lấp lánh ánh ngọc. Nhưng trước cửa động, một con Giao Long Hạ Long nổi sóng ngăn đường!
+
+    '
+  choices:
+  - text: Hàng phục Giao Long Hạ Long để mở lối vào tiên động
+    effects:
+    - combat: enemy.nam_viet_giao_long_ha_long
+      muc: thuong
+    - add_item: item.nam_viet_tra_thach_thuy
+      if: won
+    - tu_vi: 3.85
+      if: won
+    - advance_chain: chain.nam_viet_tu_thuc_tien_dong
+      if: won
+    - log: Giao Long lặn xuống biển sâu, cầu mây ngũ sắc mở thẳng vào Bích Đào Tiên Động!
+      if: won
+  - text: Quay thuyền trở lại bờ
+    effects:
+    - fail_chain: chain.nam_viet_tu_thuc_tien_dong
+    - log: Sóng dữ nổi lên cuồn cuộn, ngươi đành quay thuyền về bến cũ.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_tu_thuc_buoc_2
+  kind: su_kien
+  weight: 0
+  ten: Tiệc Đào Bích Động
+  tags:
+    noi:
+    - son_thuy
+    - dong_phu
+    - linh_mach
+    the_luc:
+    - dai_viet
+  text: 'Bước qua cửa động là một thế giới hoa đào nở rộ quanh năm, Giáng Hương tiên nữ đang bày tiệc rượu Quỳnh Tương chờ
+    sẵn. Nàng nâng chén hỏi về đạo lý nhân sinh và trường sinh bất lão.
+
+    '
+  choices:
+  - text: Đối đáp thông tuệ về đạo lý tự nhiên và nhân quả
+    check:
+      chi_so: ngo_tinh
+      do_kho: 18
+    success:
+    - add_item: item.nam_viet_linh_nam_luyen_dan_kinh
+    - add_item: item.hoi_xuan_dan
+    - tu_vi: 24
+    - stat:
+        ngo_tinh: 3
+        dao_tam: 2
+    - advance_chain: chain.nam_viet_tu_thuc_tien_dong
+    - log: Tiên nữ gật đầu tán thưởng, tặng ngươi Bách Hoa Tụ Linh Quyết và Hồi Xuân Đan.
+    failure:
+    - add_item: item.hoi_xuan_dan
+    - tu_vi: 15
+    - advance_chain: chain.nam_viet_tu_thuc_tien_dong
+    - log: Dù lời đáp còn chưa trọn vẹn, ngươi vẫn được ban một viên Hồi Xuân Đan quý giá.
+  - text: Kính cẩn uống chén rượu Quỳnh Tương rồi xin bái biệt
+    effects:
+    - tu_vi: 20
+    - stat:
+        dao_tam: 2
+    - advance_chain: chain.nam_viet_tu_thuc_tien_dong
+    - log: Hương rượu tiên thấm vào tạng phủ giúp tu vi ngươi tăng tiến rõ rệt.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_tu_thuc_buoc_3
+  kind: su_kien
+  weight: 0
+  ten: Một Ngày Động Tiên, Ngàn Năm Nhân Thế
+  tags:
+    noi:
+    - son_thuy
+    - dong_phu
+    - thon
+    the_luc:
+    - dai_viet
+  text: 'Khi bước chân ra khỏi cửa động Bích Đào, ngươi chợt nhận ra thời gian bên ngoài đã trôi qua khác hẳn. Nhìn cảnh vật
+    đổi thay mà đạo tâm vẫn vững vàng bất động, một tia linh ngộ về thời không và hóa hư bỗng lóe sáng trong thức hải!
+
+    '
+  choices:
+  - text: Ngộ đạo thời không, thu nhận tiên đan từ biệt
+    effects:
+    - add_item: item.nam_viet_dp_tinh_hon_tram_dan
+    - tu_vi: 120
+    - stat:
+        dao_tam: 4
+        khi_van: 3
+        than_thuc: 2
+    - y_canh:
+        loai: vo_sac
+        diem: 10
+    - advance_chain: chain.nam_viet_tu_thuc_tien_dong
+    - log: Một giấc tiên động hóa thành bước ngoặt đại đạo, ngươi nhận được Hóa Hư Đan và thấu hiểu sâu sắc đạo ý!
+  limits:
+    moi_run: 1

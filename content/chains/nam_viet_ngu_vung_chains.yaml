@@ -1,0 +1,1003 @@
+- id: chain.nam_viet_thang_long_long_mach
+  ten: Thăng Long Tứ Trấn Hộ Quốc
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_thang_long_long_mach_b1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_thang_long_long_mach_b2
+    '3':
+      tre_nam:
+      - 2
+      - 4
+      encounter: ev.nam_viet_thang_long_long_mach_b3
+- id: ev.nam_viet_thang_long_long_mach_khai_mon
+  kind: su_kien
+  ten: Long Khí Dao Động Nơi Thăng Long
+  tags:
+    noi:
+    - kinh_do
+    - thanh
+    - di_tich
+    canh_gioi:
+    - 3
+    - 5
+    the_luc:
+    - dai_viet
+  requires:
+    quoc_gia: dai_viet
+    not_flag: nv_thang_long_long_mach_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Đêm thu sương giăng mờ mặt hồ {dia_danh}, bốn phương kinh thành bỗng dội lên bốn luồng linh áp cổ xưa từ Bạch Mã,
+    Voi Phục, Kim Liên và Quán Thánh. Một vị đạo sĩ áo vải của Khâm Thiên Giám khẽ thở dài trước bia đá: "Tứ trấn long mạch
+    đã xuất hiện khe nứt, nếu không có cao nhân tu bổ, thủy quái sông Hồng tất thừa cơ khuấy đục kinh kỳ."
+
+    '
+  choices:
+  - text: Nhận ấn phù Tứ Trấn, lập thệ tuần tra long mạch hộ quốc
+    requires:
+      not_flag: nv_thang_long_long_mach_done
+    effects:
+    - start_chain: chain.nam_viet_thang_long_long_mach
+    - flag: nv_thang_long_long_mach_done
+    - stat:
+        dao_tam: 1
+        khi_van: 1
+    - log: Ngươi tiếp nhận phù ấn Tứ Trấn, bước vào nhân quả hộ trì long mạch Thăng Long.
+  - text: Chắp tay bái biệt, không muốn vướng vào thế sự triều đình
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm khí tức rời khỏi bia cổ, giữ thân thanh tĩnh ngoài vòng tục lụy.
+- id: ev.nam_viet_thang_long_long_mach_b1
+  kind: su_kien
+  ten: Khảo Sát Tứ Trấn Cổ Đàn
+  tags:
+    canh_gioi:
+    - 3
+    - 4
+    noi:
+    - kinh_do
+    - di_tich
+    - thanh
+    the_luc:
+    - dai_viet
+  requires:
+    quoc_gia: dai_viet
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Theo dấu ấn phù, ngươi lần lượt đặt chân tới bốn ngôi miếu trấn cổ tại {dia_danh}. Dưới lớp rêu phong ngàn năm, trận
+    văn trấn yểm thời Lý – Trần đang rỉ ra từng tia hắc khí lạnh lẽo. Một bên là chính khí của thần linh hộ quốc, một bên
+    là oán niệm thủy tộc bị phong ấn bấy lâu.
+
+    '
+  choices:
+  - text: Dùng thần thức dẫn linh lực tinh thuần vá lại trận văn Tứ Trấn
+    check:
+      chi_so: than_thuc
+      do_kho: 18
+    success:
+    - tu_vi: 24
+    - linh_thach:
+        so: 300
+    - stat:
+        dao_tam: 2
+    - advance_chain: chain.nam_viet_thang_long_long_mach
+    - log: Trận văn cổ sáng bừng kim quang, hắc khí tạm thời bị đẩy lùi xuống đáy sông.
+    failure:
+    - tu_vi: 12
+    - injury: 1
+    - advance_chain: chain.nam_viet_thang_long_long_mach
+    - log: Hắc khí phản phệ làm chấn động tâm thần, nhưng ngươi vẫn kịp ghi lại điểm yếu của long mạch.
+  - text: Lén trích lấy một tia oán khí thủy mạch để tôi luyện ma công
+    effects:
+    - tu_vi: 20
+    - stat:
+        tam_ma: 3
+        dao_tam: -1
+    - advance_chain: chain.nam_viet_thang_long_long_mach
+    - log: Oán khí nhập thể khiến tu vi tăng tiến nhanh chóng, song trận văn Tứ Trấn lại càng thêm suy yếu.
+- id: ev.nam_viet_thang_long_long_mach_b2
+  kind: chien_dau
+  ten: Trấn Áp Thuồng Luồng Sông Hồng
+  tags:
+    canh_gioi:
+    - 5
+    - 6
+    noi:
+    - son_thuy
+    - kinh_do
+    - thanh
+    the_luc:
+    - dai_viet
+  requires:
+    quoc_gia: dai_viet
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Khi khe nứt long mạch mở rộng giữa lòng sông Hồng đoạn qua {dia_danh}, sóng nước cuộn trào đỏ ngầu phù sa. Một con
+    Thuồng Luồng Sông Hồng tu vi Luyện Hư phá tan xiềng xích cổ xưa, đôi mắt đỏ rực gầm vang khiến mặt đất kinh thành rung
+    chuyển.
+
+    '
+  choices:
+  - text: Xuất thủ trực diện, chém yêu thú giữ yên bờ cõi
+    effects:
+    - combat: enemy.nam_viet_thuong_luong_song_hong
+      muc: tinh_anh
+    - tu_vi: 120
+      if: won
+    - linh_thach:
+        so: 2375
+      if: won
+    - add_item: item.van_tuong_ho_dien
+      if: won
+    - advance_chain: chain.nam_viet_thang_long_long_mach
+      if: won
+    - log: Thuồng Luồng trọng thương bỏ chạy về thủy phủ, ngươi đoạt được Thủy Giác ẩn chứa long khí.
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_thang_long_long_mach
+      if: lost
+    - log: Yêu uy Luyện Hư quá mức hung hãn, ngươi đành mượn thủy độn thoát thân.
+      if: lost
+  - text: Dẫn thủy thế chia cắt yêu thú rồi thu liễm khí tức rút lui
+    effects:
+    - fail_chain: chain.nam_viet_thang_long_long_mach
+    - log: Ngươi chọn bảo toàn tính mạng, để mặc triều đình tự lo liệu nạn thủy quái.
+- id: ev.nam_viet_thang_long_long_mach_b3
+  kind: su_kien
+  ten: Hợp Nhất Long Mạch Thăng Long
+  tags:
+    canh_gioi:
+    - 7
+    - 8
+    noi:
+    - kinh_do
+    - di_tich
+    the_luc:
+    - dai_viet
+  requires:
+    quoc_gia: dai_viet
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Đứng trên đỉnh đài Tứ Trấn giữa đất {dia_danh} với tu vi Hợp Thể – Đại Thừa, ngươi đã cảm nhận trọn vẹn chín nhánh
+    long mạch quy tụ về Thăng Long. Trước mắt ngươi là Long Mạch Chi Tâm rực rỡ kim quang: một niệm hộ quốc an dân, một niệm
+    đoạt khí tự cường.
+
+    '
+  choices:
+  - text: Lấy chính tâm dẫn đạo, khắc lại đại trận Tứ Trấn ngàn năm bất diệt
+    effects:
+    - tu_vi: 64
+    - linh_thach:
+        so: 19950
+    - add_item: item.nam_viet_van_linh_ho_thien_dinh
+    - stat:
+        dao_tam: 4
+        khi_van: 3
+    - danh_vong:
+        nuoc: 15
+    - advance_chain: chain.nam_viet_thang_long_long_mach
+    - log: Kim quang bao phủ kinh kỳ, công đức hộ quốc giúp đạo tâm ngươi viên mãn thông suốt.
+  - text: Thôn phệ tinh hoa Long Mạch Chi Tâm để đột phá cực hạn bản thân
+    effects:
+    - tu_vi: 64
+    - linh_thach:
+        so: 19950
+    - stat:
+        tam_ma: 8
+        dao_tam: -3
+    - advance_chain: chain.nam_viet_thang_long_long_mach
+    - log: Long khí cuồn cuộn rót vào đan điền khiến tu vi tăng vọt, nhưng từ nay kinh mạch Thăng Long lưu lại vết rạn khó
+        lành.
+- id: chain.nam_viet_ngu_hanh_son_phong_an
+  ten: Ngũ Hành Sơn Ấn Lục
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_ngu_hanh_son_phong_an_b1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_ngu_hanh_son_phong_an_b2
+    '3':
+      tre_nam:
+      - 2
+      - 4
+      encounter: ev.nam_viet_ngu_hanh_son_phong_an_b3
+- id: ev.nam_viet_ngu_hanh_son_phong_an_khai_mon
+  kind: su_kien
+  ten: Mật Đồ Thương Cảng Hoài Phố
+  tags:
+    noi:
+    - phuong_thi
+    - thanh
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  requires:
+    quoc_gia: hoan_thuan
+    not_flag: nv_ngu_hanh_son_phong_an_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Tại bến thuyền sầm uất ở {dia_danh}, một lão thương nhân Chăm Pa trước khi lâm chung đã dúi vào tay ngươi cuộn da
+    dê khắc năm ngọn núi Kim – Mộc – Thủy – Hỏa – Thổ. Cuộn mật đồ chỉ thẳng tới mật thất phong ấn dưới chân Ngũ Hành Sơn,
+    nơi cất giữ Ấn Lục trấn áp địa mạch miền Trung.
+
+    '
+  choices:
+  - text: Nhận cuộn mật đồ, lần theo dấu ấn Ngũ Hành Sơn
+    requires:
+      not_flag: nv_ngu_hanh_son_phong_an_done
+    effects:
+    - start_chain: chain.nam_viet_ngu_hanh_son_phong_an
+    - flag: nv_ngu_hanh_son_phong_an_done
+    - stat:
+        khi_van: 1
+    - log: Ngươi cất kỹ cuộn da dê, mở ra cơ duyên Ngũ Hành Sơn Ấn Lục.
+  - text: Đem cuộn mật đồ giao cho phường thị định giá rồi rời đi
+    effects:
+    - linh_thach:
+        so: 360
+    - log: Ngươi đổi cuộn mật đồ lấy ít lộ phí, tránh xa thị phi cổ tích.
+- id: ev.nam_viet_ngu_hanh_son_phong_an_b1
+  kind: chien_dau
+  ten: Cổ Binh Giữ Cửa Huyền Không Động
+  tags:
+    canh_gioi:
+    - 2
+    - 4
+    noi:
+    - di_tich
+    - son_thuy
+    the_luc:
+    - hoan_thuan
+  requires:
+    quoc_gia: hoan_thuan
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Bước vào hang đá vôi âm u nơi {dia_danh}, năm luồng linh quang ngũ sắc chợt bừng sáng trên vách đá. Một cỗ Chiến
+    Binh Champa Cổ Ảnh khoác giáp đồng rỉ sét bất ngờ thức tỉnh, trường mâu chỉ thẳng vào tâm mạch ngươi ngăn bước tiến vào
+    nội thất.
+
+    '
+  choices:
+  - text: Xuất chiêu phá hủy cổ ảnh, đoạt chìa khóa mở cửa động
+    effects:
+    - combat: enemy.nam_viet_chien_binh_cham_co
+      muc: thuong
+    - tu_vi: 3.85
+      if: won
+    - linh_thach:
+        so: 420
+      if: won
+    - advance_chain: chain.nam_viet_ngu_hanh_son_phong_an
+      if: won
+    - log: Cổ ảnh tan thành bụi phấn, để lại tấm phù đá khắc chữ Phạn cổ.
+      if: won
+    - injury: 1
+      if: lost
+    - fail_chain: chain.nam_viet_ngu_hanh_son_phong_an
+      if: lost
+    - log: Trường mâu cổ ảnh quá sắc bén, ngươi buộc phải rút khỏi Huyền Không Động.
+      if: lost
+  - text: Lùi bước rời hang, không mạo hiểm với sát trận cổ xưa
+    effects:
+    - fail_chain: chain.nam_viet_ngu_hanh_son_phong_an
+    - log: Ngươi rời khỏi cửa động, tạm gác lại bí mật Ngũ Hành Sơn.
+- id: ev.nam_viet_ngu_hanh_son_phong_an_b2
+  kind: chien_dau
+  ten: Cổ Khôi Lôi Tháp Chăm Phản Phệ
+  tags:
+    canh_gioi:
+    - 5
+    - 6
+    noi:
+    - di_tich
+    - phe_tich
+    the_luc:
+    - hoan_thuan
+  requires:
+    quoc_gia: hoan_thuan
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Tiến sâu vào tầng thứ hai của phế tích gần {dia_danh}, địa hỏa dưới lòng đất bỗng rít gào dữ dội. Một cỗ Cổ Khôi
+    Lôi Tháp Chăm mang hạch tâm Luyện Hư từ trong trụ đá bước ra, toàn thân bốc cháy hỏa diễm đỏ thẫm định nuốt chửng kẻ xâm
+    nhập.
+
+    '
+  choices:
+  - text: Vận dụng thân pháp áp sát, đánh nát hạch tâm cổ khôi lỗi
+    effects:
+    - combat: enemy.nam_viet_co_khoi_loi_thap_cham
+      muc: thuong
+    - tu_vi: 120
+      if: won
+    - linh_thach:
+        so: 2375
+      if: won
+    - add_item: item.hon_nguyen_kim_tuy
+      if: won
+    - advance_chain: chain.nam_viet_ngu_hanh_son_phong_an
+      if: won
+    - log: Khôi lỗi sụp đổ, ngươi thu được khối Chiêm Thành Huyết Kim quý hiếm.
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_ngu_hanh_son_phong_an
+      if: lost
+    - log: Hỏa diễm cổ trận thiêu đốt hộ thể linh quang, ngươi đành phá vách đá thoát ra.
+      if: lost
+  - text: Phong ấn cửa đá rút lui, chờ ngày thực lực thâm hậu hơn
+    effects:
+    - fail_chain: chain.nam_viet_ngu_hanh_son_phong_an
+    - log: Ngươi cẩn trọng rút lui, không để hỏa khí cổ trận làm tổn thương căn cơ.
+- id: ev.nam_viet_ngu_hanh_son_phong_an_b3
+  kind: su_kien
+  ten: Ấn Lục Ngũ Hành Quy Nguyên
+  tags:
+    canh_gioi:
+    - 6
+    - 7
+    noi:
+    - di_tich
+    - son_thuy
+    the_luc:
+    - hoan_thuan
+  requires:
+    quoc_gia: hoan_thuan
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Tại mật thất sâu nhất dưới chân Ngũ Hành Sơn gần {dia_danh}, năm khối linh thạch khổng lồ xoay vần theo thế tương
+    sinh tương khắc. Trên bệ đá trung tâm, Ấn Lục Ngũ Hành đang rung động chờ người kế thừa: hoặc dùng nó điều hòa thủy hỏa
+    cho dân lành Thuận Hóa, hoặc rút cạn tinh khí hóa thành tu vi bản thân.
+
+    '
+  choices:
+  - text: Điều hòa ngũ hành ấn lục, trấn an địa mạch vùng Hoan Thuận
+    effects:
+    - tu_vi: 31
+    - linh_thach:
+        so: 7220
+    - add_item: item.nam_viet_tb_ngu_hanh_lac_viet_tran
+    - stat:
+        dao_tam: 3
+        khi_van: 2
+    - advance_chain: chain.nam_viet_ngu_hanh_son_phong_an
+    - log: Ngũ sắc tường vân tỏa khắp năm ngọn núi, ngươi thu được Ngũ Hành Lạc Việt Trận bảo hộ.
+  - text: Cưỡng ép hấp thu hỏa mạch trung tâm để tăng tiến cảnh giới
+    effects:
+    - tu_vi: 31
+    - linh_thach:
+        so: 7220
+    - add_item: item.nam_viet_ds_tram_huong_khanh_hoa
+    - stat:
+        tam_ma: 5
+        dao_tam: -2
+    - advance_chain: chain.nam_viet_ngu_hanh_son_phong_an
+    - log: Địa hỏa cuồng bạo tràn vào kinh mạch khiến tu vi đại tăng, nhưng sơn mạch phía sau rung chuyển bất an.
+- id: chain.nam_viet_chu_yang_sin_than_moc
+  ten: Đại Thụ Chi Linh — Chu Yang Sin
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_chu_yang_sin_b1
+    '2':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_chu_yang_sin_b2
+    '3':
+      tre_nam:
+      - 2
+      - 5
+      encounter: ev.nam_viet_chu_yang_sin_b3
+- id: ev.nam_viet_chu_yang_sin_khai_mon
+  kind: su_kien
+  ten: Tiếng Gọi Từ Đỉnh Chu Yang Sin
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    - di_tich
+    canh_gioi:
+    - 6
+    - 7
+    the_luc:
+    - tay_nguyen
+  requires:
+    quoc_gia: tay_nguyen
+    not_flag: nv_chu_yang_sin_done
+    canh_gioi: '>= 6'
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Giữa biển mây đại ngàn {dia_danh}, bước chân tu sĩ Luyện Hư bỗng bắt được một nhịp đập trầm hùng vọng về từ dãy Chu
+    Yang Sin. Đó không phải tiếng trống đồng nhân gian, mà là mạch sống của gốc Thần Mộc thượng cổ đang khô héo dần sau hàng
+    vạn năm chống đỡ thiên địa linh khí cao nguyên.
+
+    '
+  choices:
+  - text: Hướng về đỉnh Chu Yang Sin, tìm hiểu cội nguồn Thần Mộc
+    requires:
+      not_flag: nv_chu_yang_sin_done
+    effects:
+    - start_chain: chain.nam_viet_chu_yang_sin_than_moc
+    - flag: nv_chu_yang_sin_done
+    - stat:
+        khi_van: 2
+    - log: Ngươi theo thanh âm cổ mộc mà tiến sâu vào vùng cấm địa đại ngàn.
+  - text: Thu hồi thần thức, tránh kinh động yêu vương Tây Nguyên
+    effects:
+    - time: 0.02
+    - log: Ngươi lặng lẽ rời đi, không can dự vào biến động của cổ rừng.
+- id: ev.nam_viet_chu_yang_sin_b1
+  kind: chien_dau
+  ten: Thử Thách Thiết Giáp Tê Giác
+  tags:
+    canh_gioi:
+    - 6
+    - 6
+    noi:
+    - hoang_da
+    - son_thuy
+    the_luc:
+    - tay_nguyen
+  requires:
+    quoc_gia: tay_nguyen
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Vượt qua hẻm núi sương mù ở {dia_danh}, đường dẫn lên Thần Mộc bị một đầu Thiết Giáp Tê Giác Tây Nguyên cảnh giới
+    Luyện Hư chắn ngang. Lớp vảy đá trên lưng nó cứng ngang pháp khí Hư phẩm, mỗi bước dậm chân đều khiến rừng thông gãy rạp.
+
+    '
+  choices:
+  - text: Thi triển thần thông Luyện Hư, trực diện hàng phục mãnh thú
+    effects:
+    - combat: enemy.nam_viet_thiet_giap_te_giac_tay_nguyen
+      muc: thuong
+    - tu_vi: 18
+      if: won
+    - linh_thach:
+        so: 9025
+      if: won
+    - add_item: item.nam_viet_yeu_dan_6
+      if: won
+    - advance_chain: chain.nam_viet_chu_yang_sin_than_moc
+      if: won
+    - log: Tê Giác vương khuất phục nhường lối, ngươi thu được Lục Giai Yêu Đan.
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_chu_yang_sin_than_moc
+      if: lost
+    - log: Đòn húc sơn băng của Thiết Giáp Tê Giác khiến ngươi trọng thương rút lui.
+      if: lost
+  - text: Rút khỏi thung lũng, không giao chiến vô ích với thú vương
+    effects:
+    - fail_chain: chain.nam_viet_chu_yang_sin_than_moc
+    - log: Ngươi xoay người rời đại ngàn, từ bỏ con đường lên đỉnh Chu Yang Sin.
+- id: ev.nam_viet_chu_yang_sin_b2
+  kind: chien_dau
+  ten: Mộc Tinh Ngàn Năm Canh Giữ Cổ Đàn
+  tags:
+    canh_gioi:
+    - 7
+    - 7
+    noi:
+    - di_tich
+    - son_thuy
+    the_luc:
+    - tay_nguyen
+  requires:
+    quoc_gia: tay_nguyen
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Dưới tán cổ thụ che khuất bầu trời {dia_danh}, linh khí Mộc – Hỏa giao tranh kịch liệt. Mộc Tinh Ngàn Năm Trường
+    Sơn tu vi Hợp Thể nhận lầm ngươi là kẻ trộm linh căn, vung hàng vạn dây leo tẩm độc quấn chặt lấy không gian xung quanh.
+
+    '
+  choices:
+  - text: Phá vỡ kết giới dây leo, đánh bại Mộc Tinh chứng minh đạo lực
+    effects:
+    - combat: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+      muc: tinh_anh
+    - tu_vi: 39
+      if: won
+    - linh_thach:
+        so: 24935
+      if: won
+    - add_item: item.nam_viet_ds_huyen_moc_tra_tay_nguyen
+      if: won
+    - advance_chain: chain.nam_viet_chu_yang_sin_than_moc
+      if: won
+    - log: Mộc Tinh thu liễm dây leo bái phục, dâng lên lá Huyền Mộc Trà ngàn năm.
+      if: won
+    - injury: 3
+      if: lost
+    - fail_chain: chain.nam_viet_chu_yang_sin_than_moc
+      if: lost
+    - log: Mộc độc xâm nhập kinh mạch khiến ngươi phải bứt khỏi vòng vây dưỡng thương.
+      if: lost
+  - text: Thiêu đốt một phần linh lực mở đường máu thoát thân
+    effects:
+    - fail_chain: chain.nam_viet_chu_yang_sin_than_moc
+    - log: Ngươi thoát khỏi rừng sâu, đành lỡ hẹn với Thần Mộc Chu Yang Sin.
+- id: ev.nam_viet_chu_yang_sin_b3
+  kind: su_kien
+  ten: Tái Sinh Hay Đoạt Hồn Thần Mộc
+  tags:
+    canh_gioi:
+    - 8
+    - 8
+    noi:
+    - di_tich
+    - son_thuy
+    the_luc:
+    - tay_nguyen
+  requires:
+    quoc_gia: tay_nguyen
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Đứng trước gốc Thần Mộc sừng sững chạm tầng mây tại {dia_danh}, tu sĩ Đại Thừa mới thấu rõ: thân cây đã hóa thạch
+    phân nửa, chỉ còn một giọt Tâm Mộc Linh Tủy đang thoi thóp. Cứu sống Thần Mộc sẽ hồi sinh linh mạch cả Tây Nguyên, còn
+    luyện hóa giọt tủy kia đủ giúp ngươi chạm ngưỡng Phi Thăng.
+
+    '
+  choices:
+  - text: Tách một phần chân nguyên Đại Thừa tưới tẩm, tái sinh Thần Mộc
+    effects:
+    - tu_vi: 121
+    - linh_thach:
+        so: 53200
+    - add_item: item.nam_viet_dp_dai_thua_tien_dan_phuong
+    - stat:
+        dao_tam: 5
+        khi_van: 4
+    - advance_chain: chain.nam_viet_chu_yang_sin_than_moc
+    - log: Chồi non xanh biếc bật ra khắp tán đại thụ, thiên địa Tây Nguyên đồng thanh chúc tụng công đức của ngươi.
+  - text: Thu lấy Tâm Mộc Linh Tủy luyện vào bản mệnh kim thân
+    effects:
+    - tu_vi: 121
+    - linh_thach:
+        so: 53200
+    - add_item: item.nam_viet_yeu_dan_8
+    - stat:
+        tam_ma: 10
+        dao_tam: -4
+    - advance_chain: chain.nam_viet_chu_yang_sin_than_moc
+    - log: Thần Mộc hóa thành tro bụi trong tiếng gió rít thảm thiết, còn khí tức Đại Thừa của ngươi tăng vọt dị thường.
+- id: chain.nam_viet_cuu_long_thuy_trieu
+  ten: Cửu Long Hội Thủy Triều
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_cuu_long_thuy_trieu_b1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_cuu_long_thuy_trieu_b2
+    '3':
+      tre_nam:
+      - 2
+      - 4
+      encounter: ev.nam_viet_cuu_long_thuy_trieu_b3
+- id: ev.nam_viet_cuu_long_thuy_trieu_khai_mon
+  kind: su_kien
+  ten: Dị Tượng Chín Nhánh Cửu Long
+  tags:
+    noi:
+    - thanh
+    - phuong_thi
+    - son_thuy
+    canh_gioi:
+    - 4
+    - 6
+    the_luc:
+    - gia_dinh
+  requires:
+    quoc_gia: gia_dinh
+    not_flag: nv_cuu_long_thuy_trieu_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Mùa nước nổi năm nay tại {dia_danh}, nước chín cửa sông Cửu Long không đổ ra biển mà đồng loạt chảy ngược về phía
+    Thất Sơn, kéo theo sương độc và yêu khí dày đặc. Các bô lão vùng Gia Định truyền tai nhau về một cổ trận trị thủy thất
+    truyền đang bị tà tu âm thầm phá hoại.
+
+    '
+  choices:
+  - text: Nhận lời điều tra dị tượng thủy triều vùng Gia Định
+    requires:
+      not_flag: nv_cuu_long_thuy_trieu_done
+    effects:
+    - start_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - flag: nv_cuu_long_thuy_trieu_done
+    - stat:
+        khi_van: 1
+    - log: Ngươi xuôi thuyền theo dòng nước ngược, dấn thân vào vụ án Cửu Long Hội Thủy Triều.
+  - text: Đóng cửa bế quan, mặc kệ thủy triều lên xuống
+    effects:
+    - time: 0.01
+    - log: Ngươi không muốn dính líu tới thủy tộc phương Nam, bình thản rời bến.
+- id: ev.nam_viet_cuu_long_thuy_trieu_b1
+  kind: su_kien
+  ten: Trận Pháp Trị Thủy Bên Bờ Sông Cái
+  tags:
+    canh_gioi:
+    - 4
+    - 5
+    noi:
+    - son_thuy
+    - di_tich
+    the_luc:
+    - gia_dinh
+  requires:
+    quoc_gia: gia_dinh
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Lần theo dòng nước đục tại {dia_danh}, ngươi phát hiện chín trụ đá cổ khắc đồ án rùa thần bị kẻ gian đục khoét, khiến
+    thủy khí rò rỉ khắp vùng đồng bằng. Muốn sửa chữa trước khi lũ lớn ập tới, cần người thông hiểu trận đạo hoặc có ngộ tính
+    xuất chúng.
+
+    '
+  choices:
+  - text: Vận dụng sở học Trận Pháp tái lập tuyến phòng ngự thủy triều
+    requires:
+      nghe: tran_phap
+    effects:
+    - kinh_nghiem_nghe:
+        tran_phap: 60
+    - tu_vi: 50
+    - linh_thach:
+        so: 650
+    - stat:
+        dao_tam: 2
+    - advance_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - log: Chín trụ đá phát ra thanh quang dịu mắt, dòng nước ngược bắt đầu bình ổn trở lại.
+  - text: Thử dùng ngộ tính đẩy ngược dòng linh lực vào trụ đá trung tâm
+    check:
+      chi_so: ngo_tinh
+      do_kho: 22
+    success:
+    - tu_vi: 60
+    - linh_thach:
+        so: 812
+    - advance_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - log: Trụ đá khép lại vết nứt, hé lộ dấu vết kẻ chủ mưu hướng về rừng U Minh.
+    failure:
+    - injury: 1
+    - tu_vi: 25
+    - advance_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - log: Thủy áp dội ngược làm ngươi xây xẩm, nhưng ngươi vẫn truy ra hướng rút lui của tà tu.
+  - text: Tạm lánh khỏi bờ sông đang dâng lũ, không mạo hiểm sửa trận
+    effects:
+    - fail_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - time: 0.02
+    - log: Ngươi rút lên gò đất cao tránh dòng nước xiết, tạm gác lại việc điều tra.
+- id: ev.nam_viet_cuu_long_thuy_trieu_b2
+  kind: chien_dau
+  ten: Đối Đầu Ngũ Độc Cổ Vương Nam Bộ
+  tags:
+    canh_gioi:
+    - 6
+    - 7
+    noi:
+    - hoang_da
+    - di_tich
+    the_luc:
+    - gia_dinh
+  requires:
+    quoc_gia: gia_dinh
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Trong đầm lầy tối tăm ở {dia_danh}, Ngũ Độc Cổ Vương Nam Bộ tu vi Hợp Thể đang tế luyện vạn trùng độc vào mạch nước
+    ngầm Cửu Long. Thấy ngươi phá hỏng đại kế, lão quái cười khẩy tung ra màn sương tím đặc quánh mùi tử khí.
+
+    '
+  choices:
+  - text: Quyết chiến trừ hại cho bách tính châu thổ
+    effects:
+    - combat: enemy.nam_viet_ngu_doc_co_vuong_nam_bo
+      muc: tinh_anh
+    - tu_vi: 18
+      if: won
+    - linh_thach:
+        so: 9025
+      if: won
+    - add_item: item.nam_viet_u_minh_giai_doc_than_dan
+      if: won
+    - advance_chain: chain.nam_viet_cuu_long_thuy_trieu
+      if: won
+    - log: Ngũ Độc Cổ Vương bị đánh tan độc đan, ngươi thu hồi U Minh Giải Độc Thần Đan.
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_cuu_long_thuy_trieu
+      if: lost
+    - log: Ngũ độc công tâm khiến ngươi phải tháo chạy khỏi đầm lầy để thanh lọc kinh mạch.
+      if: lost
+  - text: Thu liễm hơi thở rút khỏi vùng chướng khí
+    effects:
+    - fail_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - log: Ngươi chọn giữ thân an toàn trước vạn cổ độc trận.
+- id: ev.nam_viet_cuu_long_thuy_trieu_b3
+  kind: su_kien
+  ten: Khai Mở Cửu Long Thủy Mạch
+  tags:
+    canh_gioi:
+    - 7
+    - 8
+    noi:
+    - son_thuy
+    - thanh
+    the_luc:
+    - gia_dinh
+  requires:
+    quoc_gia: gia_dinh
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Khi độc chướng tan biến, chín nhánh Cửu Long tại {dia_danh} đồng loạt hội tụ tại một huyệt vị khổng lồ dưới đáy sông,
+    hóa thành Thủy Nguyên Tinh Hoa thuần khiết. Lúc này, ngươi có thể dẫn nguồn linh khí ấy tưới mát ruộng đồng châu thổ,
+    hoặc nuốt trọn vào đan điền.
+
+    '
+  choices:
+  - text: Thuận theo thiên đạo, khơi dòng Thủy Nguyên nuôi dưỡng đất Gia Định
+    effects:
+    - tu_vi: 64
+    - linh_thach:
+        so: 19950
+    - add_item: item.nam_viet_hop_dao_linh_dan
+    - stat:
+        dao_tam: 4
+        khi_van: 3
+    - danh_vong:
+        nuoc: 12
+    - advance_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - log: Nước sông trong vắt trở lại, nhân quả thiện lành ban tặng cho ngươi Hợp Đạo Linh Đan quý giá.
+  - text: Hút cạn Thủy Nguyên Tinh Hoa vào đan điền để cầu một bước đột phá
+    effects:
+    - tu_vi: 64
+    - linh_thach:
+        so: 19950
+    - stat:
+        tam_ma: 7
+        dao_tam: -3
+    - advance_chain: chain.nam_viet_cuu_long_thuy_trieu
+    - log: Thủy nguyên cuồn cuộn giúp tu vi bạo tăng, nhưng hạ lưu Cửu Long suốt trăm năm sau phải chịu cảnh khô hạn.
+- id: chain.nam_viet_truong_sa_van_ly_tien_lo
+  ten: Vạn Lý Thạch Sàng Vấn Tiên
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_truong_sa_van_ly_b1
+    '2':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_truong_sa_van_ly_b2
+    '3':
+      tre_nam:
+      - 2
+      - 5
+      encounter: ev.nam_viet_truong_sa_van_ly_b3
+- id: ev.nam_viet_truong_sa_van_ly_khai_mon
+  kind: su_kien
+  ten: Hải Đồ Vạn Lý Thạch Sàng
+  tags:
+    noi:
+    - phuong_thi
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 6
+    - 7
+    the_luc:
+    - nam_hai
+  requires:
+    quoc_gia: nam_hai
+    not_flag: nv_truong_sa_van_ly_done
+    canh_gioi: '>= 6'
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Giữa biển khơi {dia_danh}, nơi hải lộ Hoàng Sa – Trường Sa giao nhau, một tấm hải đồ ngọc bích trôi dạt theo con
+    nước lớn. Trên ngọc bích khắc rõ tuyến đường vượt qua Vạn Lý Thạch Sàng tiến vào Tiên Khung Trường Sa – nơi lưu giữ bí
+    ẩn Phi Thăng của các bậc tiền bối Nam Hải.
+
+    '
+  choices:
+  - text: Thu nhận hải đồ ngọc bích, giương buồm vấn tiên giữa Biển Đông
+    requires:
+      not_flag: nv_truong_sa_van_ly_done
+    effects:
+    - start_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+    - flag: nv_truong_sa_van_ly_done
+    - stat:
+        khi_van: 2
+    - log: Ngọc bích phát sáng chỉ hướng Trường Sa, hành trình Vạn Lý Thạch Sàng Vấn Tiên chính thức khởi động.
+  - text: Ném trả ngọc bích xuống biển sâu, không màng truyền thuyết hư ảo
+    effects:
+    - time: 0.02
+    - log: Ngươi đứng trên boong tàu nhìn sóng vỗ, lòng không gợn sóng trước cám dỗ tiên duyên.
+- id: ev.nam_viet_truong_sa_van_ly_b1
+  kind: chien_dau
+  ten: Phá Vòng Vây Hải Tặc Biển Đông
+  tags:
+    canh_gioi:
+    - 6
+    - 6
+    noi:
+    - son_thuy
+    - hoang_da
+    the_luc:
+    - nam_hai
+  requires:
+    quoc_gia: nam_hai
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Vượt qua bãi đá ngầm quanh {dia_danh}, chiến thuyền của ngươi bị hạm đội Hải Tặc Luyện Hư Biển Đông vây kín bốn bề.
+    Tên đầu lĩnh cầm trường đao chỉ thẳng vào tấm hải đồ ngọc bích: "Kẻ nào muốn qua Vạn Lý Thạch Sàng, phải để lại linh thạch
+    và bảo vật mở đường!"
+
+    '
+  choices:
+  - text: Bạt kiếm nghênh chiến, quét sạch hải tặc giữ yên hải lộ
+    effects:
+    - combat: enemy.nam_viet_hai_tac_luyen_hu_bien_dong
+      muc: thuong
+    - tu_vi: 18
+      if: won
+    - linh_thach:
+        so: 9025
+      if: won
+    - add_item: item.nam_viet_lb_nam_hai_thuong_lenh
+      if: won
+    - advance_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+      if: won
+    - log: Hải tặc đại bại tháo chạy, ngươi thu hồi Nam Hải Thương Lệnh thông hành biển khơi.
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+      if: lost
+    - log: Hỏa lực hải tặc quá dày đặc, ngươi phải phá không độn rút lui.
+      if: lost
+  - text: Chuyển hướng tàu rút khỏi hải vực nguy hiểm
+    effects:
+    - fail_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+    - log: Ngươi cho thuyền quay mũi trở về đất liền, tạm gác hành trình ra Trường Sa.
+- id: ev.nam_viet_truong_sa_van_ly_b2
+  kind: chien_dau
+  ten: Khiêu Chiến Hải Long Vương Trường Sa
+  tags:
+    canh_gioi:
+    - 7
+    - 7
+    noi:
+    - di_tich
+    - son_thuy
+    the_luc:
+    - nam_hai
+  requires:
+    quoc_gia: nam_hai
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Tại cửa vào Long Cung gần {dia_danh}, mặt biển bỗng tách làm đôi để lộ bậc thềm san hô huyết đỏ. Hải Long Vương Trường
+    Sa tu vi Hợp Thể hiện thân trong vầng lôi quang xanh biếc, gầm lên thử thách khí phách kẻ dám mạo phạm thánh địa hải tộc.
+
+    '
+  choices:
+  - text: Đón nhận thử thách, cùng Hải Long Vương phân cao thấp
+    effects:
+    - combat: enemy.nam_viet_hai_long_vuong_truong_sa
+      muc: tinh_anh
+    - tu_vi: 39
+      if: won
+    - linh_thach:
+        so: 24935
+      if: won
+    - add_item: item.nam_viet_truong_sa_hai_long_an
+      if: won
+    - advance_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+      if: won
+    - log: Hải Long Vương gật đầu tán thưởng, trao tặng Trường Sa Hải Long Ấn mở đường vào Tiên Khung.
+      if: won
+    - injury: 3
+      if: lost
+    - fail_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+      if: lost
+    - log: Long uy Hợp Thể chấn vỡ hộ thể pháp bảo, ngươi buộc phải rút khỏi Long Cung.
+      if: lost
+  - text: Hành lễ cáo từ Long Vương rồi quay về
+    effects:
+    - fail_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+    - log: Ngươi biết lượng sức mình, không cưỡng cầu tiến vào Tiên Khung.
+- id: ev.nam_viet_truong_sa_van_ly_b3
+  kind: chien_dau
+  ten: Phượng Hoàng Lạc Việt Nơi Tiên Khung
+  tags:
+    canh_gioi:
+    - 8
+    - 8
+    noi:
+    - di_tich
+    - son_thuy
+    the_luc:
+    - nam_hai
+  requires:
+    quoc_gia: nam_hai
+  limits:
+    moi_run: 1
+  weight: 0
+  text: 'Giữa tầng mây rực rỡ trên vùng biển {dia_danh}, Tiên Khung Trường Sa mở ra như một cõi mộng huyền ảo. Phượng Hoàng
+    Lạc Việt mang uy áp Đại Thừa sải cánh lửa rực trời, chỉ khi vượt qua ngọn lửa niết bàn này, tu sĩ mới thực sự chứng được
+    đại đạo Trường Sa.
+
+    '
+  choices:
+  - text: Dốc toàn lực Đại Thừa, giao đấu với Phượng Hoàng Lạc Việt chứng đạo
+    effects:
+    - combat: enemy.nam_viet_phuong_hoang_lac_viet
+      muc: boss
+    - tu_vi: 150
+      if: won
+    - linh_thach:
+        so: 66500
+      if: won
+    - add_item: item.nam_viet_cuu_chuyen_tien_dan
+      if: won
+    - stat:
+        dao_tam: 5
+        khi_van: 4
+      if: won
+    - advance_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+      if: won
+    - log: Phượng Hoàng hóa thành vầng tiên quang tán dương, ban cho Cửu Chuyển Tiên Đan mở lối Phi Thăng.
+      if: won
+    - injury: 3
+      if: lost
+    - fail_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+      if: lost
+    - log: Niết bàn chân hỏa quá đỗi kinh khủng, ngươi bị đánh văng khỏi Tiên Khung giữa biển khơi.
+      if: lost
+  - text: Ngẩng đầu bái vọng thần điểu rồi lặng lẽ rời Tiên Khung
+    effects:
+    - fail_chain: chain.nam_viet_truong_sa_van_ly_tien_lo
+    - log: Ngươi thu lại chiến ý, giữ lại một phần tôn kính cho cổ thần Lạc Việt.

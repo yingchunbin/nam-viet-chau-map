@@ -1,0 +1,144 @@
+# Công thức luyện đan nhập môn & 5 Đan phương Ngộ Đạo
+# === 5 ĐAN PHƯƠNG NHẬP MÔN (CG0–CG2) ===
+- id: dp.nam_viet_tan_vien_bo_khi_hoan
+  ten: Tản Viên Bổ Khí Hoàn phương
+  nghe: luyen_dan
+  ra: item.nam_viet_tan_vien_bo_khi_hoan
+  chu:
+  - id: item.son_sam
+    so: 1
+  - id: item.sa_can_thao
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 5
+  mo_ta: Phương thuốc nhập môn luyện bằng lửa văn từ sơn sâm và sa căn thảo, thích hợp cho tu sĩ Luyện Khí tập tành giữ lửa.
+
+- id: dp.nam_viet_quan_luong_dan
+  ten: Quân Lương Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_quan_luong_dan
+  chu:
+  - id: item.son_sam
+    so: 2
+  - id: item.mach_hoa_thao
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 19
+  mo_ta: Dùng lửa văn cô đặc dược tính sơn sâm và mạch hoa thảo, chế thành viên lương khô dã chiến cho binh sĩ biên ải.
+
+- id: dp.nam_viet_huyet_lien_tay_tuy_dan
+  ten: Huyết Liên Tẩy Tủy Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_huyet_lien_tay_tuy_dan
+  chu:
+  - id: item.huyet_linh_chi
+    so: 2
+  - id: item.ha_diep_suong
+    so: 2
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 59
+  mo_ta: Mượn hơi sương lá sen điều hòa tính nhiệt của Huyết Linh Chi, giúp tẩy rửa kinh mạch êm ái.
+
+- id: dp.nam_viet_ngu_co_giai_chuong_hoan
+  ten: Ngũ Cổ Giải Chướng Hoàn phương
+  nghe: luyen_dan
+  ra: item.nam_viet_ngu_co_giai_chuong_hoan
+  chu:
+  - id: item.thanh_tam_thao
+    so: 2
+  - id: item.dien_nien_qua
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 45
+  mo_ta: Phép phối dược cổ truyền Tây Nguyên Vu Cổ Bộ, lấy thanh tâm thảo áp chế độc tố chướng khí.
+
+- id: dp.nam_viet_cuu_long_duong_mach_dan
+  ten: Cửu Long Dưỡng Mạch Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_cuu_long_duong_mach_dan
+  chu:
+  - id: item.huyet_linh_chi
+    so: 2
+  - id: item.son_sam
+    so: 2
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 383
+  mo_ta: Đan phương lưu truyền tại Cửu Long Tiêu Cục, dung hợp huyết linh chi và sơn sâm để bồi bổ kinh mạch bền bỉ.
+
+# === 5 ĐAN PHƯƠNG NGỘ ĐẠO (CG1–CG4) ===
+- id: dp.nam_viet_ngo_dao_thanh_tam_tra
+  ten: Ngộ Đạo Thanh Tâm Trà phương
+  nghe: luyen_dan
+  ra: item.nam_viet_ngo_dao_thanh_tam_tra
+  chu:
+  - id: item.thanh_tam_thao
+    so: 2
+  - id: item.ha_diep_suong
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 137
+  mo_ta: Dùng lửa văn sao khô thanh tâm thảo cùng sương lá sen, luyện thành trà đan giúp thanh minh thần trí khi đọc mật tịch.
+
+- id: dp.nam_viet_yen_tu_trieu_suong_dan
+  ten: Yên Tử Triều Sương Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_yen_tu_trieu_suong_dan
+  chu:
+  - id: item.dien_nien_qua
+    so: 1
+  - id: item.huyet_linh_chi
+    so: 2
+  - id: item.thanh_tam_thao
+    so: 2
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 100
+  mo_ta: Luyện vào giờ Dần bằng lửa văn, giữ trọn linh khí sương sớm để khai mở ngộ tính cho tu sĩ Trúc Cơ.
+
+- id: dp.nam_viet_hong_linh_kiem_y_dan
+  ten: Hồng Lĩnh Kiếm Ý Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hong_linh_kiem_y_dan
+  chu:
+  - id: item.xich_tinh_qua
+    so: 2
+  - id: item.huyet_linh_chi
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 908
+  mo_ta: Dùng lửa vũ kích phát hỏa kim tinh hoa trong Xích Tinh Quả, trợ giúp kiếm tu Kết Đan lĩnh ngộ kiếm ý thất truyền.
+
+- id: dp.nam_viet_that_son_hoa_pham_hoan
+  ten: Thất Sơn Hóa Phàm Hoàn phương
+  nghe: luyen_dan
+  ra: item.nam_viet_that_son_hoa_pham_hoan
+  chu:
+  - id: item.bang_phach_lien
+    so: 1
+  - id: item.thanh_tam_thao
+    so: 3
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 1347
+  mo_ta: Phương thuốc tĩnh tâm của ẩn sĩ Thất Sơn, dùng hàn khí Băng Phách Liên làm lắng dịu tạp niệm trước khi Hóa Phàm.
+
+- id: dp.nam_viet_nam_hai_tinh_than_dan
+  ten: Nam Hải Tỉnh Thần Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_nam_hai_tinh_than_dan
+  chu:
+  - id: item.hoa_tam_tuyet_lien
+    so: 2
+  - id: item.bang_phach_lien
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 2496
+  mo_ta: Điều hòa thủy hỏa tương tế giữa Hỏa Tâm Tuyết Liên và Băng Phách Liên, luyện thành linh đan thượng phẩm cho bậc Nguyên Anh.

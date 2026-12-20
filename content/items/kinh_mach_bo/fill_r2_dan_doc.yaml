@@ -1,0 +1,1325 @@
+- id: item.nam_viet_km_r2a_01
+  ten: Thanh Thảo Ngưng Đan Quyết
+  loai: cong_phap
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - moc
+  hinh:
+  - .X.
+  - XXX
+  - .X.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg3
+  gia: 2720
+  chieu:
+    ten: Thanh Thảo Hồi Nguyên
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.2
+    uy: 1.03
+    phi: 9
+  bi_dong:
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 1
+    toc_do: 0.45
+  mo_ta: Thanh Thảo Ngưng Đan Quyết là khẩu quyết tu luyện dành cho giai đoạn kết tụ kim đan, mang theo dây leo linh mộc ẩn hiện theo từng nhịp thở, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Khi thi triển Thanh Thảo Hồi Nguyên, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_02
+  ten: Xích Hỏa Luyện Đan Đỉnh
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - hoa
+  hinh:
+  - .X.
+  - XXX
+  - .X.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg3
+  gia: 2240
+  chieu:
+    ten: Xích Hỏa Phần Đỉnh
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.75
+      ratio: 0.2
+    uy: 0.73
+    phi: 9
+  bi_dong:
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 1
+    toc_do: 0.14
+  mo_ta: Tương truyền pháp khí này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Xích Hỏa Luyện Đan Đỉnh, ngọn chân hỏa thuần thanh rèn giũa thần hồn liền bừng phát dữ dội. Vận chuyển chiêu thức Xích Hỏa Phần Đỉnh, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_03
+  ten: Bích Diệp Tụ Linh Kinh
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  hinh:
+  - XXX
+  - .X.
+  - .X.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg4
+  gia: 5100
+  linh_luc: 5.61
+  bi_dong:
+    toc_do: 0.69
+    khi_huyet: 0.058
+    chi_so:
+      ngo_tinh: 2
+      dao_tam: 4
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bích Diệp Tụ Linh Kinh, dây leo linh mộc ẩn hiện theo từng nhịp thở liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_04
+  ten: Cửu Dương Đan Lô
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - hoa
+  hinh: &id007
+  - XX
+  - X.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg4
+  gia: 7550
+  chieu:
+    ten: Cửu Dương Luyện Hồn
+    hoi: 1
+    dang: khong_che
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.7
+      ratio: 0.18
+    controlTurns: 1
+    controlChance: 0.7
+    uy: 0.72
+    phi: 15
+  bi_dong:
+    chi_so:
+      ngo_tinh: 2
+      dao_tam: 1
+    toc_do: 0.156
+  mo_ta: Ẩn chứa tro tàn và tàn lửa bay múa theo từng chiêu thức, chiếc bảo đỉnh Cửu Dương Đan Lô giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, đặc biệt phù hợp với bậc Nguyên Anh. Mỗi khi tung ra Cửu Dương Luyện Hồn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_05
+  ten: Ngọc Lộ Trường Xuân Phổ
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  hinh: &id006
+  - XXX
+  - .X.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg4
+  gia: 6500
+  chieu:
+    ten: Ngọc Lộ Sinh Cơ
+    hoi: 3
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: endure
+      turns: 1
+      chance: 1.0
+      ratio: 0.22
+    uy: 0.96
+    phi: 15
+  bi_dong:
+    chi_so:
+      ngo_tinh: 2
+      dao_tam: 2
+    toc_do: 0.44
+  mo_ta: Ẩn chứa làn thanh khí thảo mộc dịu mát như sương mai, bản cổ phổ Ngọc Lộ Trường Xuân Phổ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, đặc biệt phù hợp với cảnh giới Nguyên Anh xuất khiếu. Khi thi triển Ngọc Lộ Sinh Cơ, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_06
+  ten: Thiên Hỏa Cửu Chuyển Đỉnh
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - hoa
+  hinh: &id003
+  - XXXX
+  - XXXX
+  tag:
+  - dan
+  - dan_dao
+  - km_cg4
+  gia: 6200
+  linh_luc: 4
+  bi_dong:
+    toc_do: 0.203
+    chi_so:
+      can_cot: 1
+      khi_van: 2
+  mo_ta: Ẩn chứa hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân, chiếc bảo đỉnh Thiên Hỏa Cửu Chuyển Đỉnh tinh thông đạo lý luyện đan và điều hòa dược lực, đặc biệt phù hợp với bậc Nguyên Anh. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_07
+  ten: Vạn Thảo Quy Nguyên Đại Pháp
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  hinh: &id004
+  - XXX
+  - XXX
+  - XXX
+  tag:
+  - dan
+  - dan_dao
+  - km_cg4
+  gia: 7900
+  chieu:
+    ten: Vạn Thảo Triều Tông
+    hoi: 0
+    dang: cong
+    scope: spread
+    effects:
+    - kind: empower
+      turns: 2
+      chance: 0.75
+      ratio: 0.2
+    uy: 0.63
+    phi: 18
+  bi_dong:
+    chi_so:
+      ngo_tinh: 6
+      dao_tam: 3
+    toc_do: 1.11
+  mo_ta: Từng đường nét trên Vạn Thảo Quy Nguyên Đại Pháp đều phảng phất ánh lục bảo ôn hòa lan tỏa khắp kinh mạch, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với bậc Nguyên Anh, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_08
+  ten: Huyền Mộc Dưỡng Đan Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  hinh: &id005
+  - XXX
+  - XX.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg5
+  gia: 20100
+  linh_luc: 7.65
+  bi_dong:
+    toc_do: 0.94
+    khi_huyet: 0.074
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 5
+  mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Huyền Mộc Dưỡng Đan Quyết, mộc khí thuần hậu nuôi dưỡng căn cơ bền vững liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_09
+  ten: Chu Tước Đan Viêm Lô
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - hoa
+  hinh: &id001
+  - XXX
+  - XXX
+  tag:
+  - dan
+  - dan_dao
+  - km_cg5
+  gia: 16800
+  chieu:
+    ten: Chu Tước Phần Đan
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.8
+      ratio: 0.22
+    uy: 0.76
+    phi: 30
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 3
+    toc_do: 0.403
+  mo_ta: Ẩn chứa hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân, chiếc bảo đỉnh Chu Tước Đan Viêm Lô kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, đặc biệt phù hợp với cảnh giới cảm ngộ thiên địa. Vận chuyển chiêu thức Chu Tước Phần Đan, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_10
+  ten: Thanh Liên Dược Vương Kinh
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  hinh: *id001
+  tag:
+  - dan
+  - dan_dao
+  - km_cg5
+  gia: 14600
+  chieu:
+    ten: Thanh Liên Độ Ách
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.22
+    uy: 1.11
+    phi: 30
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 3
+    toc_do: 1.04
+  mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Thanh Liên Dược Vương Kinh còn gợi lên sức sống thanh tịnh của cổ thụ trăm năm khiến người chứng kiến phải kinh ngạc. Khi thi triển Thanh Liên Độ Ách, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_11
+  ten: Thái Ất Đan Hỏa Ấn
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - hoa
+  hinh: &id002
+  - XXXX
+  - XXX.
+  tag:
+  - dan
+  - dan_dao
+  - km_cg5
+  gia: 21200
+  chieu:
+    ten: Thái Ất Định Hỏa
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 1.06
+    phi: 31
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 4
+    toc_do: 0.483
+  mo_ta: Từng đường nét trên Thái Ất Đan Hỏa Ấn đều phảng phất hơi nóng hầm hập như lò luyện đan thượng cổ, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với tu sĩ Kết Tinh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_12
+  ten: Bách Dược Linh Thụ Tâm Pháp
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg5
+  gia: 17900
+  chieu:
+    ten: Bách Dược Hộ Thân
+    hoi: 3
+    dang: thu
+    scope: self
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 1.0
+      ratio: 0.25
+    uy: 1.15
+    phi: 31
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 4
+    toc_do: 1.22
+  mo_ta: Không chỉ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, Bách Dược Linh Thụ Tâm Pháp còn gợi lên mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không khiến người chứng kiến phải kinh ngạc. Lúc kích phát Bách Dược Hộ Thân, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_13
+  ten: Phần Thiên Bát Quái Đan Đỉnh
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - hoa
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg5
+  gia: 23400
+  linh_luc: 5
+  bi_dong:
+    toc_do: 0.24
+    chi_so:
+      can_cot: 1
+      khi_van: 6
+  mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ tia hỏa tinh lấp lánh ẩn chứa sức thiêu đốt kinh người cùng sự tinh diệu của Phần Thiên Bát Quái Đan Đỉnh mà cảnh giới cảm ngộ thiên địa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_14
+  ten: Hư Không Tụ Đan Pháp
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - moc
+  hinh: *id001
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 67250
+  linh_luc: 9.18
+  bi_dong:
+    toc_do: 1.22
+    khi_huyet: 0.108
+    chi_so:
+      ngo_tinh: 4
+      dao_tam: 4
+  mo_ta: Ẩn chứa dây leo linh mộc ẩn hiện theo từng nhịp thở, bí pháp Hư Không Tụ Đan Pháp kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_15
+  ten: Xích Đế Hỏa Long Đỉnh
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - hoa
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 57500
+  chieu:
+    ten: Hỏa Long Xuất Đỉnh
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.8
+      ratio: 0.24
+    uy: 0.76
+    phi: 54
+  bi_dong:
+    chi_so:
+      ngo_tinh: 6
+      dao_tam: 5
+    toc_do: 1.76
+  mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Xích Đế Hỏa Long Đỉnh còn gợi lên tro tàn và tàn lửa bay múa theo từng chiêu thức khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Hỏa Long Xuất Đỉnh, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_16
+  ten: Thần Nông Bách Thảo Đồ
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - moc
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 47750
+  chieu:
+    ten: Bách Thảo Phục Sinh
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.24
+    uy: 1.15
+    phi: 54
+  bi_dong:
+    chi_so:
+      ngo_tinh: 7
+      dao_tam: 5
+    toc_do: 2.02
+  mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Thần Nông Bách Thảo Đồ còn gợi lên hương dược thảo ngàn năm thoang thoảng dịu nhẹ khiến người chứng kiến phải kinh ngạc. Khi thi triển Bách Thảo Phục Sinh, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_17
+  ten: Lục Đinh Thần Hỏa Lô
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - hoa
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 70500
+  chieu:
+    ten: Lục Đinh Trấn Viêm
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 1.06
+    phi: 54
+  bi_dong:
+    chi_so:
+      ngo_tinh: 7
+      dao_tam: 5
+    toc_do: 2.02
+  mo_ta: Mỗi khi tung ra Lục Đinh Trấn Viêm, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ tia hỏa tinh lấp lánh ẩn chứa sức thiêu đốt kinh người cùng sự tinh diệu của Lục Đinh Thần Hỏa Lô mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_18
+  ten: Trường Sinh Mộc Đế Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - moc
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 60750
+  chieu:
+    ten: Mộc Đế Hộ Tâm
+    hoi: 3
+    dang: thu
+    scope: self
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 1.0
+      ratio: 0.26
+    uy: 1.15
+    phi: 54
+  bi_dong:
+    chi_so:
+      ngo_tinh: 7
+      dao_tam: 5
+    toc_do: 2.02
+  mo_ta: Từng đường nét trên Trường Sinh Mộc Đế Kinh đều phảng phất làn thanh khí thảo mộc dịu mát như sương mai, tinh thông đạo lý luyện đan và điều hòa dược lực. Đối với bậc Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_19
+  ten: Phần Dương Cửu Tiêu Quyết
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - hoa
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 51000
+  chieu:
+    ten: Phần Dương Phá Hư
+    hoi: 0
+    dang: cong
+    scope: spread
+    effects:
+    - kind: empower
+      turns: 2
+      chance: 0.75
+      ratio: 0.22
+    uy: 0.63
+    phi: 54
+  bi_dong:
+    chi_so:
+      ngo_tinh: 7
+      dao_tam: 5
+    toc_do: 2.02
+  mo_ta: Không chỉ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, Phần Dương Cửu Tiêu Quyết còn gợi lên hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Phần Dương Phá Hư, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_20
+  ten: Ngọc Hư Luyện Đan Bảo Bình
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - moc
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 41250
+  linh_luc: 6
+  bi_dong:
+    toc_do: 0.32
+    chi_so:
+      can_cot: 1
+      khi_van: 6
+  mo_ta: Ẩn chứa hương dược thảo ngàn năm thoang thoảng dịu nhẹ, món pháp khí Ngọc Hư Luyện Đan Bảo Bình giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_21
+  ten: Hỗn Độn Đan Đạo Tổng Cương
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - hoa
+  hinh: *id004
+  tag:
+  - dan
+  - dan_dao
+  - km_cg6
+  gia: 67000
+  linh_luc: 9.18
+  bi_dong:
+    toc_do: 1.24
+    khi_huyet: 0.101
+    chi_so:
+      ngo_tinh: 4
+      dao_tam: 4
+  mo_ta: Không chỉ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, Hỗn Độn Đan Đạo Tổng Cương còn gợi lên ngọn chân hỏa thuần thanh rèn giũa thần hồn khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_22
+  ten: Đạo Nguyên Tụ Dược Quyết
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - moc
+  hinh: *id005
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 156500
+  linh_luc: 14.28
+  bi_dong:
+    toc_do: 1.75
+    khi_huyet: 0.106
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 6
+  mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Đạo Nguyên Tụ Dược Quyết còn gợi lên sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_23
+  ten: Thái Thượng Bát Cảnh Đỉnh
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - hoa
+  hinh: *id001
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 131000
+  chieu:
+    ten: Bát Cảnh Luyện Đạo
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.85
+      ratio: 0.25
+    uy: 0.72
+    phi: 89
+  bi_dong:
+    chi_so:
+      ngo_tinh: 8
+      dao_tam: 6
+    toc_do: 2.35
+  mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Thái Thượng Bát Cảnh Đỉnh còn gợi lên nhiệt lượng cuồng bạo làm không khí xung quanh vặn vẹo khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Bát Cảnh Luyện Đạo, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_24
+  ten: Thanh Đế Trường Sinh Đan Kinh
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - moc
+  hinh: *id001
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 190500
+  chieu:
+    ten: Thanh Đế Phục Nguyên
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.25
+    uy: 1.11
+    phi: 89
+  bi_dong:
+    chi_so:
+      ngo_tinh: 8
+      dao_tam: 6
+    toc_do: 2.35
+  mo_ta: Thanh Đế Trường Sinh Đan Kinh là quyển chân kinh dành cho tu sĩ Hóa Cảnh kỳ, mang theo dây leo linh mộc ẩn hiện theo từng nhịp thở, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Khi thi triển Thanh Đế Phục Nguyên, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_25
+  ten: Nam Minh Ly Hỏa Đan Lô
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - hoa
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 165000
+  chieu:
+    ten: Ly Hỏa Tỏa Mạch
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 1.06
+    phi: 92
+  bi_dong:
+    chi_so:
+      ngo_tinh: 9
+      dao_tam: 7
+    toc_do: 2.74
+  mo_ta: Từng đường nét trên Nam Minh Ly Hỏa Đan Lô đều phảng phất ngọn địa hỏa rực cháy bừng bừng không tắt, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_26
+  ten: Vạn Mộc Triều Sinh Bảo Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 190000
+  chieu:
+    ten: Vạn Mộc Bất Diệt
+    hoi: 3
+    dang: thu
+    scope: self
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 1.0
+      ratio: 0.28
+    uy: 1.15
+    phi: 92
+  bi_dong:
+    chi_so:
+      ngo_tinh: 9
+      dao_tam: 7
+    toc_do: 2.74
+  mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Vạn Mộc Triều Sinh Bảo Điển còn gợi lên dây leo linh mộc ẩn hiện theo từng nhịp thở khiến người chứng kiến phải kinh ngạc. Lúc kích phát Vạn Mộc Bất Diệt, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_27
+  ten: Viêm Hoàng Đan Đạo Chân Giải
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - hoa
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 199000
+  chieu:
+    ten: Viêm Hoàng Phần Thiên
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.75
+      ratio: 0.2
+    uy: 0.49
+    phi: 92
+  bi_dong:
+    chi_so:
+      ngo_tinh: 9
+      dao_tam: 7
+    toc_do: 2.74
+  mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Viêm Hoàng Đan Đạo Chân Giải, hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân liền bừng phát dữ dội. Vận chuyển chiêu thức Viêm Hoàng Phần Thiên, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_28
+  ten: Cửu Diệp Kim Liên Dược Hồ
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 173500
+  linh_luc: 9
+  bi_dong:
+    toc_do: 0.57
+    chi_so:
+      can_cot: 1
+      khi_van: 9
+  mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Cửu Diệp Kim Liên Dược Hồ còn gợi lên ánh lục bảo ôn hòa lan tỏa khắp kinh mạch khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_29
+  ten: Chí Dương Đan Tâm Đại Pháp
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - hoa
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg7
+  gia: 156000
+  linh_luc: 14.28
+  bi_dong:
+    toc_do: 1.92
+    khi_huyet: 0.179
+    chi_so:
+      ngo_tinh: 6
+      dao_tam: 7
+  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Chí Dương Đan Tâm Đại Pháp, ngọn địa hỏa rực cháy bừng bừng không tắt liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_30
+  ten: Tiên Thiên Thanh Mộc Đan Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - moc
+  hinh: *id005
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 340000
+  linh_luc: 22.44
+  bi_dong:
+    toc_do: 2.75
+    khi_huyet: 0.138
+    chi_so:
+      ngo_tinh: 8
+      dao_tam: 8
+  mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Tiên Thiên Thanh Mộc Đan Kinh, mộc khí thuần hậu nuôi dưỡng căn cơ bền vững liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_31
+  ten: Cửu Thiên Thần Hỏa Đan Đỉnh
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - hoa
+  hinh: *id001
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 508000
+  chieu:
+    ten: Cửu Thiên Đan Kiếp
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      chance: 0.85
+      ratio: 0.26
+    uy: 0.71
+    phi: 149
+  bi_dong:
+    chi_so:
+      ngo_tinh: 11
+      dao_tam: 10
+    toc_do: 3.63
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Cửu Thiên Thần Hỏa Đan Đỉnh, nhiệt lượng cuồng bạo làm không khí xung quanh vặn vẹo liền bừng phát dữ dội. Vận chuyển chiêu thức Cửu Thiên Đan Kiếp, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_32
+  ten: Bất Tử Thần Thảo Bảo Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 436000
+  chieu:
+    ten: Bất Tử Tạo Hóa
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.28
+    uy: 1.15
+    phi: 128
+  bi_dong:
+    chi_so:
+      ngo_tinh: 13
+      dao_tam: 11
+    toc_do: 4.23
+  mo_ta: Ẩn chứa làn thanh khí thảo mộc dịu mát như sương mai, bí pháp Bất Tử Thần Thảo Bảo Điển giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Khi thi triển Bất Tử Tạo Hóa, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_33
+  ten: Thái Thanh Tiên Lô
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - hoa
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 508000
+  chieu:
+    ten: Thái Thanh Trấn Hồn
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 1.06
+    phi: 155
+  bi_dong:
+    chi_so:
+      ngo_tinh: 13
+      dao_tam: 11
+    toc_do: 4.23
+  mo_ta: Mỗi khi tung ra Thái Thanh Trấn Hồn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ hơi nóng hầm hập như lò luyện đan thượng cổ cùng sự tinh diệu của Thái Thanh Tiên Lô mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_34
+  ten: Càn Khôn Đan Đạo Chân Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 532000
+  chieu:
+    ten: Càn Khôn Hộ Đạo
+    hoi: 3
+    dang: thu
+    scope: self
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 1.0
+      ratio: 0.3
+    uy: 1.15
+    phi: 128
+  bi_dong:
+    chi_so:
+      ngo_tinh: 13
+      dao_tam: 11
+    toc_do: 4.23
+  mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Càn Khôn Đan Đạo Chân Kinh, sức sống thanh tịnh của cổ thụ trăm năm liền bừng phát dữ dội. Lúc kích phát Càn Khôn Hộ Đạo, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_35
+  ten: Đâu Suất Cung Đan Hỏa Quyết
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - hoa
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 532000
+  chieu:
+    ten: Đâu Suất Thần Diễm
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: empower
+      turns: 2
+      chance: 0.8
+      ratio: 0.25
+    uy: 0.49
+    phi: 126
+  bi_dong:
+    chi_so:
+      ngo_tinh: 15
+      dao_tam: 13
+    toc_do: 4.84
+  mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Đâu Suất Cung Đan Hỏa Quyết, nhiệt lượng cuồng bạo làm không khí xung quanh vặn vẹo liền bừng phát dữ dội. Vận chuyển chiêu thức Đâu Suất Thần Diễm, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_36
+  ten: Vạn Thọ Tiên Dược Hồ Lô
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - moc
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 484000
+  linh_luc: 14
+  bi_dong:
+    toc_do: 0.89
+    chi_so:
+      can_cot: 8
+      khi_van: 8
+  mo_ta: Từng đường nét trên Vạn Thọ Tiên Dược Hồ Lô đều phảng phất dây leo linh mộc ẩn hiện theo từng nhịp thở, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_37
+  ten: Hồng Mông Đan Đạo Chí Bảo
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - hoa
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 556000
+  linh_luc: 14
+  bi_dong:
+    toc_do: 0.89
+    chi_so:
+      can_cot: 8
+      khi_van: 8
+  mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Hồng Mông Đan Đạo Chí Bảo còn gợi lên hơi nóng hầm hập như lò luyện đan thượng cổ khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_38
+  ten: Thái Cổ Dược Thần Tâm Pháp
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - moc
+  hinh: *id003
+  tag:
+  - dan
+  - dan_dao
+  - km_cg8
+  gia: 484000
+  linh_luc: 22.44
+  bi_dong:
+    toc_do: 3.02
+    khi_huyet: 0.233
+    chi_so:
+      ngo_tinh: 11
+      dao_tam: 12
+  mo_ta: Từng đường nét trên Thái Cổ Dược Thần Tâm Pháp đều phảng phất mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_39
+  ten: U Minh Huyền Chướng Kinh
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - am
+  hinh: *id006
+  tag:
+  - doc
+  - km_cg4
+  gia: 5800
+  chieu:
+    ten: U Minh Tán Độc
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: poison
+      turns: 2
+      chance: 0.8
+      ratio: 0.2
+    uy: 0.67
+    phi: 15
+  bi_dong:
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 1
+    toc_do: 0.44
+  mo_ta: Không chỉ ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, U Minh Độc Chướng Kinh còn gợi lên luồng ma khí cuộn trào khiến lòng người bất an khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức U Minh Tán Độc, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_40
+  ten: Vạn Độc Thực Tâm Đỉnh
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  hinh: *id005
+  tag:
+  - doc
+  - km_cg4
+  gia: 7600
+  chieu:
+    ten: Thực Tâm Độc Vụ
+    hoi: 1
+    dang: khong_che
+    scope: single
+    effects:
+    - kind: poison
+      turns: 2
+      chance: 0.7
+      ratio: 0.18
+    controlTurns: 1
+    controlChance: 0.7
+    uy: 0.82
+    phi: 17
+  bi_dong:
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 2
+    toc_do: 0.24
+  mo_ta: Ẩn chứa sức sống thanh tịnh của cổ thụ trăm năm, chiếc bảo đỉnh Vạn Độc Thực Tâm Đỉnh từng giọt độc tố đều đủ sức ăn mòn hộ thể chân khí, đặc biệt phù hợp với bậc Nguyên Anh. Mỗi khi tung ra Thực Tâm Độc Vụ, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_41
+  ten: Hủ Cốt Âm Độc Tâm Pháp
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - am
+  hinh: *id001
+  tag:
+  - doc
+  - km_cg4
+  gia: 7200
+  linh_luc: 5.61
+  bi_dong:
+    toc_do: 0.74
+    khi_huyet: 0.074
+    chi_so:
+      ngo_tinh: 2
+      than_thuc: 3
+  mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Hủ Cốt Âm Độc Tâm Pháp, bóng tối thâm trầm nuốt chửng mọi thanh âm liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_42
+  ten: Thiên Tàm Độc Phiên
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - doc
+  - km_cg4
+  gia: 6150
+  linh_luc: 4
+  bi_dong:
+    toc_do: 0.15
+    chi_so:
+      can_cot: 1
+      khi_van: 3
+  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ làn thanh khí thảo mộc dịu mát như sương mai cùng sự tinh diệu của Thiên Tàm Độc Phiên mà cảnh giới Nguyên Anh xuất khiếu có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_43
+  ten: Cửu U Hóa Độc Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - am
+  hinh: *id005
+  tag:
+  - doc
+  - km_cg5
+  gia: 14600
+  chieu:
+    ten: Cửu U Độc Tiễn
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: poison
+      turns: 2
+      chance: 0.85
+      ratio: 0.22
+    uy: 0.69
+    phi: 28
+  bi_dong:
+    chi_so:
+      ngo_tinh: 4
+      dao_tam: 2
+    toc_do: 0.82
+  mo_ta: Ẩn chứa âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, khẩu quyết tu luyện Cửu U Hóa Độc Quyết luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, đặc biệt phù hợp với tu sĩ Kết Tinh kỳ. Vận chuyển chiêu thức Cửu U Độc Tiễn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_44
+  ten: Ngũ Độc Thiên La Trận Bàn
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  hinh: *id001
+  tag:
+  - doc
+  - km_cg5
+  gia: 22300
+  chieu:
+    ten: Ngũ Độc Phệ Hồn
+    hoi: 0
+    dang: cong
+    scope: spread
+    effects:
+    - kind: poison
+      turns: 2
+      chance: 0.75
+      ratio: 0.2
+    uy: 0.59
+    phi: 30
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 3
+    toc_do: 0.403
+  mo_ta: Từng đường nét trên Ngũ Độc Thiên La Trận Bàn đều phảng phất ánh lục bảo ôn hòa lan tỏa khắp kinh mạch, luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị. Đối với cảnh giới cảm ngộ thiên địa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_45
+  ten: Huyết Độc Thực Nguyên Phiên
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - am
+  hinh: *id001
+  tag:
+  - doc
+  - km_cg5
+  gia: 19000
+  chieu:
+    ten: Thực Nguyên Độc Chú
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 1.03
+    phi: 30
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 3
+    toc_do: 0.403
+  mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Huyết Độc Thực Nguyên Phiên, hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường liền bừng phát dữ dội. Mỗi khi tung ra Thực Nguyên Độc Chú, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_46
+  ten: Bích Lân Độc Vương Kinh
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  hinh: *id002
+  tag:
+  - doc
+  - km_cg5
+  gia: 20000
+  linh_luc: 7.65
+  bi_dong:
+    toc_do: 1.03
+    khi_huyet: 0.077
+    chi_so:
+      ngo_tinh: 3
+      than_thuc: 4
+  mo_ta: Từng đường nét trên Bích Lân Độc Vương Kinh đều phảng phất hương dược thảo ngàn năm thoang thoảng dịu nhẹ, từng giọt độc tố đều đủ sức ăn mòn hộ thể chân khí. Đối với cảnh giới cảm ngộ thiên địa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_47
+  ten: Vạn Cổ Độc Tôn Bảo Bình
+  loai: phap_khi
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - am
+  hinh: *id002
+  tag:
+  - doc
+  - km_cg5
+  gia: 23400
+  linh_luc: 5
+  bi_dong:
+    toc_do: 0.26
+    chi_so:
+      can_cot: 1
+      khi_van: 5
+  mo_ta: Không chỉ ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, Vạn Cổ Độc Tôn Bảo Bình còn gợi lên hàn ý quỷ dị bám chặt lấy thần thức kẻ địch khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_48
+  ten: Thái Cổ Vạn Độc Nguyên Châu
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - am
+  hinh:
+  - XX..
+  - .XX.
+  - ..XX
+  tag:
+  - doc
+  - km_cg8
+  gia: 484000
+  linh_luc: 14
+  bi_dong:
+    toc_do: 1.01
+    chi_so:
+      can_cot: 6
+      khi_van: 6
+  mo_ta: Tương truyền pháp khí này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Thái Cổ Vạn Độc Nguyên Châu, luồng ma khí cuộn trào khiến lòng người bất an liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2a_49
+  ten: Hỗn Độn Độc Đế Chân Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - moc
+  hinh: *id007
+  tag:
+  - doc
+  - km_cg8
+  gia: 412000
+  chieu:
+    ten: Độc Đế Diệt Thế
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: poison
+      turns: 2
+      chance: 0.85
+      ratio: 0.25
+    uy: 0.4
+    phi: 114
+  bi_dong:
+    chi_so:
+      ngo_tinh: 5
+      dao_tam: 4
+    toc_do: 1.62
+  mo_ta: Hỗn Độn Độc Đế Chân Kinh là quyển chân kinh dành cho cảnh giới tiệm cận chân tiên, mang theo mộc khí thuần hậu nuôi dưỡng căn cơ bền vững, ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng. Vận chuyển chiêu thức Độc Đế Diệt Thế, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]

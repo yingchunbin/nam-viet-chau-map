@@ -1,0 +1,348 @@
+- id: ban_do_mau.nam_viet_ngu_hanh_son
+  land: '#dfd7c8'
+  heightInk:
+  - 76
+  - 64
+  - 52
+  - 0.25
+  biomeWash: 0.26
+  outside:
+    kind: paper
+    color: '#ece6da'
+  void: ink
+  reliefFilter: sepia(0.2) saturate(1.08)
+  paperGrain: 0.28
+  ink:
+  - 72
+  - 62
+  - 50
+  shore: rgba(72,62,50,0.88)
+  water:
+    fill: '#cbe0de'
+    edge: rgba(72,62,50,0.84)
+  sketch:
+    woods: 0.35
+    contours: 0.55
+    river: 1
+    cliffs: 0.65
+  script: nam_viet_ngu_hanh_son
+- id: ban_do.nam_viet_ngu_hanh_son
+  ten: Ngũ Hành Sơn Tiên Phủ
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 2
+  phong_cach: nam_viet_ngu_hanh_son
+- id: bc.khuon.nam_viet_ngu_hanh_son
+  ten: Ngũ Hành Sơn Tiên Phủ
+  loai: ev.nam_viet_ngu_hanh_son_cua
+  ban_do: ban_do.nam_viet_ngu_hanh_son
+  so_khu:
+  - 10
+  - 14
+  han_ngay: 36
+  ty_le: 1.5
+  kieu_khu:
+    duoc: 2
+    cam: 3
+    thu: 2
+    dien: 2
+  hieu_ung:
+    linh_khi: 2
+    hoa_doc: 1
+    cam_bay: 1.5
+  nguoi:
+  - 2
+  - 3
+  luat: phong_tui
+  thoat:
+    gom_chia: 3
+  dac_trung: khao_nghiem
+  loi_choi:
+    cam:
+      pha_co_quan: 0.3
+  dia_danh:
+    cua:
+    - Thủy Sơn Thạch Môn
+    - Kim Sơn Khẩu
+    - Hỏa Sơn Quan
+    duoc:
+    - Ngọc Sơn Thảo Phố
+    - Phong Lan Nhai
+    - Lưu Ly Dược Trì
+    cam:
+    - Ngũ Hành Tương Sinh Trận
+    - Hỏa Thổ Huyễn Đạo
+    - Kim Mộc Khóa Ấn
+    thu:
+    - Thạch Tinh Cổ Quật
+    - Hỏa Diễm Thú Huyệt
+    dien:
+    - Ngũ Hành Cổ Điện
+    - Tam Thái Bảo Các
+    duong:
+    - Bàn Thạch Trường Lang
+    - Đá Ngầm Đạo
+    dan:
+    - Sơn Tăng Thạch Xá
+    - Luyện Đan Cổ Phòng
+    loi:
+    - Ngũ Hành Tiên Phủ Tâm Điện
+    - Thái Cực Quy Nguyên Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ld_hai_van_phong_lan
+      '2':
+      - item.nam_viet_tp_tran_ngu_hanh_son
+      '3':
+      - item.nam_viet_tb_ngu_hanh_lac_viet_tran
+      - item.nam_viet_mr_di_hoa_ngu_hanh_chan_hoa
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Ngũ Hành Sinh Khắc Bi
+      - Thạch Thư Tam Thái
+      - Tiên Phủ Minh Văn
+      loi:
+      - 'Bia đá khắc năm vòng tròn: "Kim sinh Thủy, Thủy sinh Mộc, bước nghịch tất
+        gặp hỏa kiếp."'
+      - 'Chữ cổ trên vách Thủy Sơn: "Ba mảnh ngọc ấn hợp nhất mới mở được tiên phủ
+        trung tâm."'
+      - 'Dòng chữ khắc cạnh lò đan tắt: "Chân hỏa Ngũ Hành không đốt người tĩnh tâm."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Kim Thủy Đài
+      - Mộc Hỏa Đài
+      - Hậu Thổ Đài
+    thu_ve: enemy.nam_viet_thach_tinh_ngu_hanh
+    loi_mo: Năm luồng linh quang Kim Mộc Thủy Hỏa Thổ giao hội, cửa đá Tiên Phủ từ
+      từ mở ra.
+  loi: ev.nam_viet_ngu_hanh_son_loi
+- id: ev.nam_viet_ngu_hanh_son_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Ngũ Hành Sơn Tiên Phủ
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 5
+    - 7
+    the_luc:
+    - hoan_thuan
+  requires:
+    dia_danh: dd.ngu_hanh_son
+    canh_gioi: '>= 5'
+  limits:
+    hoi_chieu_nam: 8
+  text: 'Dưới năm ngọn núi đá Ngũ Hành Sơn sừng sững bên biển Hoan Châu Thuận Hóa,
+    một cánh cửa đá cẩm thạch năm sắc bỗng rực sáng đồ hình Ngũ Hành Tương Sinh. Khí
+    tức Hóa Thần và Hợp Thể hòa quyện từ trong tiên phủ cổ xưa tràn ra.
+
+    '
+  choices:
+  - text: Vận chuyển linh lực theo Ngũ Hành ấn, bước vào Tiên Phủ
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_ngu_hanh_son
+  - text: Chiêm ngưỡng cổ môn rồi rời bước
+    effects: []
+- id: ev.nam_viet_ngu_hanh_son_duoc
+  kind: su_kien
+  weight: 0
+  ten: Lưu Ly Thảo Phố Ngũ Hành
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_ngu_hanh_son
+    khao_nghiem:
+    - tam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 5
+      - 7
+  text: 'Trong thung lũng đá cẩm thạch ẩm ướt hơi sương, một gốc {thao} mọc cạnh khóm
+    Hải Vân Phong Lan đang hấp thu tinh khí Ngũ Hành tỏa ánh sáng năm màu.
+
+    '
+  choices:
+  - text: Cẩn trọng thu hái {thao} và Hải Vân Phong Lan
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ds_sam_ngoc_linh_dai_ngan
+    - tu_vi: 85
+    - linh_thach:
+        bac: 4.5
+    - log: Linh khí Ngũ Hành theo dược hương tràn vào kinh mạch, tu vi ngươi tinh
+        tiến rõ rệt.
+  - text: Giữ lại căn nguyên linh thảo rồi đi tiếp
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_ngu_hanh_son_cam
+  kind: su_kien
+  weight: 0
+  ten: Trận Đồ Ngũ Hành Tương Khắc
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_ngu_hanh_son
+    khao_nghiem:
+    - tri
+  text: 'Năm trụ đá khắc ấn Kim Mộc Thủy Hỏa Thổ xoay chuyển liên hồi, phong tỏa một
+    bệ ngọc đặt Ngọc Sơn Linh Lưu Ly và Trận Bàn Ngũ Hành Lạc Việt.
+
+    '
+  choices:
+  - text: Dựa vào ngộ tính suy diễn chu kỳ tương sinh để phá trận
+    check:
+      chi_so: ngo_tinh
+      do_kho: 23
+    success:
+    - add_item: item.nam_viet_tp_tran_ngu_hanh_son
+    - add_item: item.nam_viet_mr_tran_ban_phong_ho_co_loa
+    - tu_vi: 100
+    - linh_thach:
+        bac: 5.5
+    - log: Năm trụ đá ngừng xoay, ngươi thu trọn Ngọc Sơn Linh Lưu Ly và Ngũ Hành
+        Lạc Việt Trận!
+    failure:
+    - injury: 1
+    - log: Tương khắc chi lực phản phệ khiến kinh mạch chấn động.
+  - text: Lách theo khe đá tránh trận pháp
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_ngu_hanh_son_thu
+  kind: su_kien
+  weight: 0
+  ten: Hộ Phủ Thạch Tinh
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_ngu_hanh_son
+    khao_nghiem:
+    - luc
+  text: 'Từ vách đá Hỏa Sơn, một con Thạch Tinh Ngũ Hành thân phủ nham thạch rực lửa
+    chắn ngang lối đi, đôi mắt lóe sáng uy áp cổ thú.
+
+    '
+  choices:
+  - text: Xuất thủ hàng phục Thạch Tinh Ngũ Hành
+    effects:
+    - combat: enemy.nam_viet_thach_tinh_ngu_hanh
+      muc: tinh_anh
+    - add_item: item.nam_viet_hoa_hu_dan
+      if: won
+    - tu_vi: 95
+      if: won
+    - linh_thach:
+        bac: 5.5
+      if: won
+    - log: Thạch Tinh vỡ tan thành tinh thạch tinh thuần, để lại Lục Giai Yêu Đan.
+      if: won
+  - text: Né tránh giao chiến, đi đường vòng
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_ngu_hanh_son_dien
+  kind: su_kien
+  weight: 0
+  ten: Cổ Điện Tam Thái — Lò Luyện Chân Hỏa
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_ngu_hanh_son
+  text: 'Bên trong chính điện cổ phủ đầy rêu ngọc, một ngọn Ngũ Hành Chân Hỏa vẫn
+    âm ỉ cháy suốt ngàn năm bên cạnh cuốn Trận Bàn Ngũ Hành Sơn cổ.
+
+    '
+  choices:
+  - text: Dùng thần thức thu phục Ngũ Hành Chân Hỏa
+    check:
+      chi_so: than_thuc
+      do_kho: 24
+    success:
+    - add_item: item.nam_viet_km_hai_van_cuong_phong_phien
+    - add_item: item.nam_viet_tp_tran_ngu_hanh_son
+    - tu_vi: 120
+    - linh_thach:
+        bac: 6
+    - log: Ngũ Hành Chân Hỏa ngoan ngoãn thu vào đan điền, ngươi còn nhận được Ngũ
+        Hành Sơn Trận Bàn!
+    failure:
+    - injury: 1
+    - add_item: item.nam_viet_tp_tran_ngu_hanh_son
+    - log: Hỏa diễm bùng lên làm bỏng nhẹ tay, ngươi chỉ kịp đoạt lấy trận bàn rồi
+        lùi ra.
+  - text: Rời khỏi cổ điện
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_ngu_hanh_son_loi
+  kind: su_kien
+  weight: 0
+  ten: Tâm Điện Tiên Phủ — Kiếm Ma Hoành Sơn
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại trung tâm Ngũ Hành Sơn Tiên Phủ, luồng kiếm khí u ám của Kiếm Ma Cô Thần
+    Hoành Sơn đang trấn giữ bàn thờ đặt Ngũ Hành Đạo Văn Trận và Hợp Thể Ngộ Đạo Đan
+    phương.
+
+    '
+  choices:
+  - text: Toàn lực quyết chiến Kiếm Ma Cô Thần Hoành Sơn
+    effects:
+    - combat: enemy.nam_viet_kiem_ma_co_than_hoanh_son
+      muc: boss
+    - add_item: item.nam_viet_tp_tran_ngu_hanh_son
+      if: won
+    - add_item: item.nam_viet_dp_truong_sinh_thao_dan
+      if: won
+    - tu_vi: 12
+      if: won
+    - linh_thach:
+        bac: 12
+      if: won
+    - stat:
+        dao_tam: 2
+        ngo_tinh: 2
+      if: won
+    - log: Kiếm Ma tiêu tan, ngươi thu trọn Ngũ Hành Đạo Văn Trận và Hợp Thể Ngộ Đạo
+        Đan phương!
+      if: won
+  - text: Rút lui bảo toàn thực lực
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu liễm khí tức, tạm thời rút lui khỏi tâm điện.

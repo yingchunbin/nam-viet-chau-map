@@ -1,0 +1,182 @@
+- id: ev.nam_viet_kn_gieng_ngoc_khai_mon
+  kind: su_kien
+  ten: Dị Tượng Giếng Ngọc Cổ Loa
+  tags:
+    noi:
+    - thanh
+    - di_tich
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - dai_viet
+  requires:
+    not_flag: nv_kn_gieng_ngoc_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Đi ngang qua khu di tích Cổ Loa tại {dia_danh}, ngươi nghe dân làng bàn tán
+    mấy đêm gần đây Giếng Ngọc thường phát ra ánh sáng trắng xóa lúc canh ba.
+
+    '
+  choices:
+  - text: Chờ tới nửa đêm đến bên thành Giếng Ngọc dò xét dị tượng
+    requires:
+      not_flag: nv_kn_gieng_ngoc_done
+    effects:
+    - start_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - flag: nv_kn_gieng_ngoc_done
+    - log: Ngươi tìm chỗ kín đáo gần Giếng Ngọc chờ trời tối.
+  - text: Nghe qua rồi tiếp tục hành trình
+    effects:
+    - time: 0.01
+    - log: Ngươi rời khỏi khu di tích cổ thành.
+- id: ev.nam_viet_kn_doat_tieu_khai_mon
+  kind: su_kien
+  ten: Lời Cầu Viện Của Tiêu Cục Trường Sơn
+  tags:
+    noi:
+    - hoang_da
+    - quan_ai
+    - tran
+    canh_gioi:
+    - 4
+    - 7
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  requires:
+    canh_gioi: '>= 4'
+    not_flag: nv_kn_doat_tieu_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Tại trạm dịch {dia_danh}, một kỵ sĩ áo giáp nhuốm máu vừa phi ngựa tới báo
+    tin đoàn tiêu chở bảo vật Thiên Cơ Các sắp bị sơn tặc phục kích trên đường Trường
+    Sơn.
+
+    '
+  choices:
+  - text: Lập tức lên đường chi viện cho đoàn tiêu đường Trường Sơn
+    requires:
+      not_flag: nv_kn_doat_tieu_done
+    effects:
+    - start_chain: chain.nam_viet_doat_tieu_truong_son
+    - flag: nv_kn_doat_tieu_done
+    - log: Ngươi phóng mình theo con đường mòn tiến thẳng vào dãy Trường Sơn.
+  - text: Khuyên kỵ sĩ báo tin cho quan phủ địa phương rồi rời đi
+    effects:
+    - time: 0.01
+    - log: Ngươi tiếp tục lộ trình riêng của mình.
+- id: ev.nam_viet_kn_chua_mot_cot_khai_mon
+  kind: su_kien
+  ten: Hương Sen Cổ Tự Chùa Một Cột
+  tags:
+    noi:
+    - kinh_do
+    - thanh
+    - di_tich
+    canh_gioi:
+    - 5
+    - 7
+    the_luc:
+    - dai_viet
+  requires:
+    canh_gioi: '>= 5'
+    not_flag: nv_kn_chua_mot_cot_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Ghé thăm Chùa Một Cột giữa hồ sen thơm ngát tại {dia_danh}, ngươi bất ngờ
+    cảm nhận được một luồng kiếm ý bàng bạc ẩn giấu trong trụ đá ngàn năm.
+
+    '
+  choices:
+  - text: Tiến lại gần trụ đá thăm dò nguồn gốc luồng kiếm ý
+    requires:
+      not_flag: nv_kn_chua_mot_cot_done
+    effects:
+    - start_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - flag: nv_kn_chua_mot_cot_done
+    - log: Luồng kiếm ý khẽ rung lên đáp lại thần thức của ngươi.
+  - text: Dâng hương lễ Phật rồi rời khỏi hồ sen
+    effects:
+    - time: 0.01
+    - log: Tâm hồn thanh thản, ngươi bước ra khỏi cổng chùa.
+- id: ev.nam_viet_kn_thuyen_ma_khai_mon
+  kind: su_kien
+  ten: Hải Trình Gặp Bóng Thuyền Ma Biển Đông
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 6
+    - 8
+    the_luc:
+    - nam_hai
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_kn_thuyen_ma_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Khi vượt biển qua vùng hải vực {dia_danh}, thủy thủ trên thuyền bỗng la lớn
+    chỉ về phía chân trời nơi một chiến thuyền cổ rách nát đang lướt đi ngược gió!
+
+    '
+  choices:
+  - text: Cho thuyền áp sát vào màn sương mù truy tìm chiếc thuyền ma
+    requires:
+      not_flag: nv_kn_thuyen_ma_done
+    effects:
+    - start_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - flag: nv_kn_thuyen_ma_done
+    - log: Con thuyền rẽ sóng tiến vào vùng sương mù dày đặc ngoài khơi Nam Hải.
+  - text: Đổi hướng lái tránh xa vùng biển dị thường
+    effects:
+    - time: 0.01
+    - log: Thuyền trưởng bẻ lái xuôi gió, tránh xa bóng thuyền ma.
+- id: ev.nam_viet_ev_thien_co_moc_8000
+  kind: su_kien
+  ten: Thiên Cơ Lão Nhân — Đỉnh Phong Thang Mốc 8000
+  tags:
+    noi:
+    - kinh_do
+    - thanh
+    - phuong_thi
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_ev_thien_co_moc_8000_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Giữa lầu cao Thiên Cơ Các tại {dia_danh}, Thiên Cơ Lão Nhân nâng chén trà
+    ngọc chúc mừng ngươi đã lập chiến công hiển hách trên thang mốc Thiên Cơ Lệnh
+    (500–8000), mở ra kho tàng chân kinh thượng cổ!
+
+    '
+  choices:
+  - text: Nhận lấy Thiên Cơ Vạn Tượng Chân Kinh và Chí Tôn Thiên Cơ Lệnh
+    effects:
+    - add_item: item.nam_viet_dm_mt_thien_co_van_tuong
+    - add_item: item.nam_viet_chi_ton_thien_co_lenh
+    - tu_vi: 12.0
+    - flag: nv_ev_thien_co_moc_8000_done
+    - log: Thiên Cơ Lão Nhân trao trọn bộ Thiên Cơ Vạn Tượng Chân Kinh cho bậc kỳ
+        tài Nam Việt!
+  - text: Thỉnh cầu Thượng Cổ Bí Đồ và Thiên Cơ Bí Hạp để tiếp tục khám phá cõi Nam
+      Việt
+    effects:
+    - add_item: item.nam_viet_thuong_co_bi_do
+    - add_item: item.nam_viet_thien_co_bi_hap
+    - tu_vi: 8.0
+    - flag: nv_ev_thien_co_moc_8000_done
+    - log: Ngươi thu nhận Thượng Cổ Bí Đồ cùng Thiên Cơ Bí Hạp rồi cáo từ.
+  - text: Chắp tay cảm tạ rồi lui ra khỏi lầu các
+    effects:
+    - time: 0.01
+    - log: Ngươi giữ lễ khiêm nhường rồi rời khỏi Thiên Cơ Các.

@@ -1,0 +1,329 @@
+- id: ev.nam_viet_kn_db_lac_long_chau
+  kind: su_kien
+  ten: Long Đàm Lạc Long & Bích Họa Hồng Bàng
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    - di_tich
+    canh_gioi:
+    - 5
+    - 7
+  requires:
+    canh_gioi: '>= 5'
+    not_flag: nv_kn_db_lac_long_chau_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Nơi long đàm tĩnh lặng ẩn sâu trong núi rừng {dia_danh}, ánh sáng ngũ sắc
+    từ đáy nước chiếu rọi lên bức bích họa Hồng Bàng Thái Sơ trên vách đá. Truyền
+    thuyết kể nơi đây cất giữ Lạc Long Linh Châu thuộc hàng Nghịch Thiên.
+  choices:
+  - text: Lặn xuống đáy long đàm, tìm kiếm Lạc Long Linh Châu và cơ duyên Nghịch Thiên
+    check:
+      chi_so: dao_tam
+      do_kho: 22
+    success:
+    - tu_vi: 6.0
+    - linh_thach:
+        so: 72
+    - add_item: item.nam_viet_nt_lac_long_linh_chau
+      if:
+        not_flag: di_bao_xong_nam_viet_nt_lac_long_linh_chau
+    - roi_di_bao: 0.03
+    - flag: nv_kn_db_lac_long_chau_done
+    - log: Đáy đàm mở ra luồng long khí thanh khiết, ngươi thu được bảo vật Nghịch
+        Thiên cùng túi linh thạch cổ.
+    failure:
+    - injury: 1
+    - time: 0.03
+    - log: Long khí dưới đáy đàm quá nặng khiến khí huyết cuộn trào, ngươi phải ngoi
+        lên bờ.
+  - text: Tham ngộ bích họa cổ trên vách đá để thỉnh Hồng Bàng Thái Sơ Quyển
+    requires:
+      not_flag: di_bao_xong_nam_viet_nt_hong_bang_thai_so_quyen
+    check:
+      chi_so: ngo_tinh
+      do_kho: 22
+    success:
+    - tu_vi: 5.5
+    - linh_thach:
+        so: 54
+    - add_item: item.nam_viet_nt_hong_bang_thai_so_quyen
+    - flag: nv_kn_db_lac_long_chau_done
+    - log: Bích họa tự động tách khỏi vách đá hóa thành Hồng Bàng Thái Sơ Quyển bay
+        vào tay ngươi!
+    failure:
+    - time: 0.02
+    - log: Nét vẽ cổ xưa ẩn chứa huyền cơ thâm sâu khiến ngươi nhất thời chưa thể
+        thấu triệt.
+  - text: Ngồi thiền bên bờ long đàm dưỡng thần rồi tiếp tục hành trình
+    effects:
+    - linh_thach:
+        so: 54
+    - stat:
+        dao_tam: 1
+        khi_van: 1
+    - flag: nv_kn_db_lac_long_chau_done
+    - log: Khí tức long đàm giúp tâm cảnh bình lặng, dưới chân tảng đá lại có ít linh
+        thạch bị bỏ quên.
+- id: ev.nam_viet_kn_db_nam_hai_chan_hoa
+  kind: su_kien
+  ten: Hỏa Mạch Nam Hải Phun Trào Chân Hỏa
+  tags:
+    noi:
+    - hoang_da
+    - khoang_mach
+    - linh_mach
+    canh_gioi:
+    - 5
+    - 7
+    the_luc:
+    - nam_hai
+  requires:
+    canh_gioi: '>= 5'
+    not_flag: nv_kn_db_nam_hai_chan_hoa_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Từ vết nứt địa mạch tại {dia_danh}, cột lửa đỏ rực mang theo hơi thở biển
+    sâu bỗng bùng lên tận trời. Trong tâm hỏa mạch ẩn hiện một đóa Nam Hải Chân Hỏa
+    thuộc phẩm cấp Nghịch Thiên đang kết tụ.
+  choices:
+  - text: Vận dụng căn cốt Hóa Thần bước vào tâm hỏa mạch thu lấy Nam Hải Chân Hỏa
+    requires:
+      not_flag: di_bao_xong_nam_viet_nt_nam_hai_chan_hoa
+    check:
+      chi_so: can_cot
+      do_kho: 22
+    success:
+    - tu_vi: 120
+    - linh_thach:
+        so: 650
+    - add_item: item.nam_viet_nt_nam_hai_chan_hoa
+    - flag: nv_kn_db_nam_hai_chan_hoa_done
+    - log: Vượt qua nhiệt độ thiêu đốt vạn vật, ngươi thu được Nam Hải Chân Hỏa Nghịch
+        Thiên vào đan điền!
+    failure:
+    - injury: 1
+    - time: 0.03
+    - log: Nhiệt lãng cuồng bạo đẩy lùi bước chân ngươi, đành đứng ngoài điều tức
+        hồi phục.
+  - text: Thu nhặt tinh hỏa thạch kết tinh quanh miệng vết nứt địa mạch
+    effects:
+    - linh_thach:
+        so: 490
+    - stat:
+        can_cot: 1
+    - flag: nv_kn_db_nam_hai_chan_hoa_done
+    - log: Những khối tinh hỏa thạch sáng rực mang lại nguồn linh thạch dồi dào cho
+        hành trình.
+- id: ev.nam_viet_kn_db_co_loa_thu_bao
+  kind: chien_dau
+  ten: Cổ Thành Cổ Loa Thủ Bảo Tượng
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    - quan_ai
+    canh_gioi:
+    - 6
+    - 7
+    the_luc:
+    - dai_viet
+  requires:
+    canh_gioi: '>=6'
+    not_flag: nv_kn_db_co_loa_thu_bao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Lạc vào tầng sâu vòng thành xoắn ốc tại {dia_danh}, trước mắt ngươi sừng sững
+    Cổ Loa Thủ Bảo Tượng bằng đồng đen cao ba trượng. Sau lưng pho tượng là Cổ Loa
+    Thần Nỏ Ấn tỏa hào quang Hư phẩm!
+  choices:
+  - text: Xuất toàn lực giao chiến với Cổ Loa Thủ Bảo Tượng để đoạt Thần Nỏ Ấn
+    effects:
+    - combat: enemy.nam_viet_db_co_loa_thu_bao_tuong
+      muc: boss
+    - tu_vi: 31
+      if: won
+    - linh_thach:
+        so: 7220
+      if: won
+    - add_item: item.nam_viet_db_co_loa_than_no_an
+      if: won
+    - stat:
+        than_thuc: 2
+      if: won
+    - flag: nv_kn_db_co_loa_thu_bao_done
+      if: won
+    - log: Cổ Loa Thủ Bảo Tượng vỡ tan thành bụi đồng, ngươi thu được Cổ Loa Thần
+        Nỏ Ấn Hư phẩm!
+      if: won
+    - injury: 2
+      if: lost
+    - log: Tiễn khí từ pho tượng đồng quá sắc bén khiến ngươi trọng thương rút khỏi
+        vòng thành.
+      if: lost
+  - text: Quan sát trận thế vòng thành Cổ Loa từ xa rồi lặng lẽ rút lui
+    effects:
+    - tu_vi: 15
+    - stat:
+        ngo_tinh: 1
+    - flag: nv_kn_db_co_loa_thu_bao_done
+    - log: Đường nét phòng ngự xoắn ốc của Cổ Loa gợi mở nhiều ý niệm trận pháp quý
+        giá.
+- id: ev.nam_viet_kn_db_tan_vien_ho_phap
+  kind: chien_dau
+  ten: Đỉnh Tản Viên Hộ Pháp Linh & Song Hỏa Đạo Phẩm
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    - linh_mach
+    canh_gioi:
+    - 7
+    - 8
+    the_luc:
+    - dai_viet
+  requires:
+    canh_gioi: '>=7'
+    not_flag: nv_kn_db_tan_vien_ho_phap_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Giữa đỉnh mây Tản Viên Linh Sơn ở {dia_danh}, Tản Viên Hộ Pháp Linh uy nghi
+    đứng canh giữ Tản Viên Sơn Thánh Quyết cùng tia Thiên Lôi Tử Hỏa đang nổ tí tách.
+    Phía khe núi băng tuyết bên cạnh lại ẩn giấu ngọn Huyền Băng Lãnh Hỏa Đạo phẩm.
+  choices:
+  - text: Trực diện nghênh chiến Tản Viên Hộ Pháp Linh, đoạt Sơn Thánh Quyết và Thiên
+      Lôi Tử Hỏa
+    effects:
+    - combat: enemy.nam_viet_db_tan_vien_ho_phap_linh
+      muc: boss
+    - tu_vi: 64
+      if: won
+    - linh_thach:
+        so: 19950
+      if: won
+    - add_item: item.nam_viet_db_tan_vien_son_thanh_quyet
+      if: won
+    - add_item: item.nam_viet_dh_thien_loi_tu_hoa
+      if: won
+    - stat:
+        dao_tam: 2
+      if: won
+    - flag: nv_kn_db_tan_vien_ho_phap_done
+      if: won
+    - log: Hộ Pháp Linh khom mình hóa thành linh quang, ngươi thu trọn Tản Viên Sơn
+        Thánh Quyết và Thiên Lôi Tử Hỏa!
+      if: won
+    - injury: 2
+      if: lost
+    - log: Sơn uy Hợp Thể giáng xuống nặng nề khiến ngươi phải thu hồi khí tức rút
+        lui.
+      if: lost
+  - text: Vận thần thức tránh né Hộ Pháp Linh, lặng lẽ thu phục Huyền Băng Lãnh Hỏa
+      nơi khe băng
+    check:
+      chi_so: than_thuc
+      do_kho: 25
+    success:
+    - tu_vi: 33
+    - linh_thach:
+        so: 14960
+    - add_item: item.nam_viet_dh_huyen_bang_lanh_hoa
+    - flag: nv_kn_db_tan_vien_ho_phap_done
+    - log: Ngọn Huyền Băng Lãnh Hỏa lạnh thấu xương lặng lẽ quy thuận vào thức hải
+        của ngươi.
+    failure:
+    - injury: 1
+    - time: 0.03
+    - log: Hàn khí đột ngột bộc phát làm kinh mạch tê cóng, ngươi vội lùi khỏi khe
+        băng.
+  - text: Chắp tay hành lễ bái sơn rồi theo đường cũ xuống núi
+    effects:
+    - tu_vi: 23
+    - stat:
+        khi_van: 1
+    - flag: nv_kn_db_tan_vien_ho_phap_done
+    - log: Khí linh núi Tản Viên khẽ rung nhẹ đáp lễ, để lại cảm giác khoan khoái
+        trong đan điền.
+- id: ev.nam_viet_kn_db_nam_hai_long_than
+  kind: chien_dau
+  ten: Long Cung Nam Hải & Long Thần Vương
+  tags:
+    noi:
+    - bi_canh
+    - thuong_hai_thien_cung
+    - son_thuy
+    canh_gioi:
+    - 8
+    - 8
+    the_luc:
+    - nam_hai
+  requires:
+    canh_gioi: '>=8'
+    not_flag: nv_kn_db_nam_hai_long_than_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Sâu dưới đáy biển {dia_danh}, tòa Long Cung Nam Hải rực rỡ tiên quang Đại
+    Thừa hiện ra trước mắt. Nam Hải Long Thần Vương ngự trên long tọa bảo vệ Cửu Long
+    Thiên Đạo Kiếm và Thái Dương Tiên Diễm, trong khi Lạc Việt Thái Ất Đỉnh cùng Hỗn
+    Độn Tiên Hỏa đang xoay tròn nơi thiên đàn bên cạnh.
+  choices:
+  - text: Khiêu chiến Nam Hải Long Thần Vương, đoạt Cửu Long Thiên Đạo Kiếm và Thái
+      Dương Tiên Diễm
+    effects:
+    - combat: enemy.nam_viet_db_nam_hai_long_than_vuong
+      muc: boss
+    - tu_vi: 121
+      if: won
+    - linh_thach:
+        so: 53200
+      if: won
+    - add_item: item.nam_viet_db_cuu_long_thien_dao_kiem
+      if: won
+    - add_item: item.nam_viet_dh_thai_duong_tien_diem
+      if: won
+    - stat:
+        can_cot: 3
+        dao_tam: 2
+      if: won
+    - flag: nv_kn_db_nam_hai_long_than_done
+      if: won
+    - log: Long Thần Vương thu lại long uy quy phục, ngươi thu được Cửu Long Thiên
+        Đạo Kiếm Tiên phẩm và Thái Dương Tiên Diễm!
+      if: won
+    - injury: 2
+      if: lost
+    - log: Long tức Đại Thừa cuộn trào đánh bật ngươi ra khỏi kết giới Long Cung.
+      if: lost
+  - text: Giải mã tiên trận nơi thiên đàn, thu lấy Lạc Việt Thái Ất Đỉnh và Hỗn Độn
+      Tiên Hỏa
+    check:
+      chi_so: dao_tam
+      do_kho: 28
+    success:
+    - tu_vi: 92
+    - linh_thach:
+        so: 39900
+    - add_item: item.nam_viet_db_lac_viet_thai_at_dinh
+    - add_item: item.nam_viet_dh_hon_don_tien_hoa
+    - flag: nv_kn_db_nam_hai_long_than_done
+    - log: Tiên trận tự động mở lối, ngươi thu được Lạc Việt Thái Ất Đỉnh Tiên phẩm
+        cùng Hỗn Độn Tiên Hỏa!
+    failure:
+    - injury: 1
+    - time: 0.04
+    - log: Tiên trận phản chấn khiến đạo tâm dao động, ngươi đành tạm lùi khỏi thiên
+        đàn.
+  - text: Chiêm ngưỡng long khí hải nhãn từ ngoài kết giới rồi rời đi
+    effects:
+    - tu_vi: 45
+    - stat:
+        dao_tam: 2
+    - flag: nv_kn_db_nam_hai_long_than_done
+    - log: Long khí cuộn trào ngoài kết giới giúp cảnh giới Đại Thừa của ngươi thêm
+        phần viên mãn.

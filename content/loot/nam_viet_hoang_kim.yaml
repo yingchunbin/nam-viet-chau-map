@@ -1,0 +1,290 @@
+- id: loot.nam_viet_hk_chinh
+  dong:
+  - loai: phap_khi
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 4
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2.5
+    pham_hiem: true
+  - loai: dan_duoc
+    canh_gioi:
+    - -1
+    - 0
+    trong_so: 3
+  - loai: nguyen_lieu
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    trong_so: 2.5
+  ngon:
+  - loai: phap_khi
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2
+    pham_hiem: true
+  - loai: tru_vat
+    canh_gioi:
+    - -1
+    - 0
+    trong_so: 1.5
+    pham_hiem: true
+- id: loot.nam_viet_hk_phap
+  dong:
+  - loai: cong_phap
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3.5
+    pham_hiem: true
+  - loai: phap_khi
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3.5
+    pham_hiem: true
+  - loai: linh_duoc
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    trong_so: 2.5
+  - loai: nguyen_lieu
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    trong_so: 2
+  ngon:
+  - loai: cong_phap
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3
+    pham_hiem: true
+  - loai: phap_khi
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2.5
+    pham_hiem: true
+  - loai: dan_duoc
+    canh_gioi:
+    - 0
+    - 0
+    trong_so: 1.5
+    pham_hiem: true
+- id: loot.nam_viet_hk_ta
+  dong:
+  - loai: phap_khi
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 4
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2.5
+    pham_hiem: true
+  - loai: yeu_tai
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3
+  - loai: nguyen_lieu
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    trong_so: 2
+  ngon:
+  - loai: phap_khi
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2
+    pham_hiem: true
+  - loai: tru_vat
+    canh_gioi:
+    - -1
+    - 0
+    trong_so: 1
+    pham_hiem: true
+- id: loot.nam_viet_hk_nghe
+  dong:
+  - loai: nguyen_lieu
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 4
+  - loai: linh_duoc
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    trong_so: 3
+  - loai: phap_khi
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2.5
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 1.5
+    pham_hiem: true
+  ngon:
+  - loai: dung_cu
+    canh_gioi:
+    - -1
+    - 0
+    trong_so: 2.5
+    pham_hiem: true
+  - loai: tran_ban
+    canh_gioi:
+    - -1
+    - 0
+    trong_so: 2
+    pham_hiem: true
+  - loai: don_phuong
+    canh_gioi:
+    - -1
+    - 0
+    trong_so: 2
+    pham_hiem: true
+- id: loot.nam_viet_hk_ngu_linh
+  dong:
+  - loai: yeu_tai
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 4
+  - loai: phap_khi
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2
+    pham_hiem: true
+  - loai: nguyen_lieu
+    canh_gioi:
+    - -1
+    - 0
+    theo_dich:
+    - he
+    trong_so: 2
+  ngon:
+  - loai: phap_khi
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 3
+    pham_hiem: true
+  - loai: cong_phap
+    canh_gioi:
+    - 0
+    - 0
+    theo_dich:
+    - he
+    - toc
+    trong_so: 2
+    pham_hiem: true
+  - loai: dan_duoc
+    canh_gioi:
+    - 0
+    - 0
+    trong_so: 1.5
+    pham_hiem: true

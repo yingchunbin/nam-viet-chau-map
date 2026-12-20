@@ -1,0 +1,337 @@
+- id: ban_do_mau.nam_viet_bach_ma
+  land: '#d4e2dc'
+  heightInk:
+  - 52
+  - 70
+  - 68
+  - 0.24
+  biomeWash: 0.28
+  outside:
+    kind: paper
+    color: '#e6ece8'
+  void: ink
+  reliefFilter: sepia(0.12) saturate(1.1)
+  paperGrain: 0.25
+  ink:
+  - 50
+  - 68
+  - 64
+  shore: rgba(50,68,64,0.88)
+  water:
+    fill: '#cbe2e6'
+    edge: rgba(50,68,64,0.84)
+  sketch:
+    woods: 0.5
+    contours: 0.55
+    river: 1
+    cliffs: 0.6
+  script: nam_viet_bach_ma
+- id: ban_do.nam_viet_bach_ma
+  ten: Bạch Mã Vân Hải
+  dat:
+    hinh: thung_lung
+  bang_tra: han_bang
+  ho: true
+  song: 3
+  phong_cach: nam_viet_bach_ma
+- id: bc.khuon.nam_viet_bach_ma
+  ten: Bạch Mã Vân Hải
+  loai: ev.nam_viet_bach_ma_cua
+  ban_do: ban_do.nam_viet_bach_ma
+  so_khu:
+  - 10
+  - 14
+  han_ngay: 38
+  ty_le: 2
+  kieu_khu:
+    duoc: 3
+    thu: 2
+    cam: 2
+    dien: 2
+  hieu_ung:
+    han_khi: 1.5
+    linh_khi: 2.5
+    cam_bay: 1.5
+  nguoi:
+  - 2
+  - 3
+  luat: khi_khong_hoi
+  thoat: cua_ra
+  dac_trung: gia_ret
+  dia_danh:
+    cua:
+    - Bạch Vân Sơn Môn
+    - Vọng Hải Đài Khẩu
+    - Ngũ Hồ Thạch Quan
+    duoc:
+    - Cửu Diệp Thảo Nhai
+    - Bạch Mã Dược Phố
+    - Ngộ Đạo Trà Viên
+    thu:
+    - Bạch Mã Thú Lâm
+    - Tê Giác Hàn Quật
+    cam:
+    - Vân Hải Mê Tung Trận
+    - Hàn Sương Tỏa Cốc
+    dien:
+    - Vọng Hải Tiên Các
+    - Bạch Mã Cổ Điện
+    duong:
+    - Thiên Thang Vân Đạo
+    - Thạch Tuyền Lộ
+    dan:
+    - Ẩn Tiên Thảo Xá
+    - Thủ Sơn Cổ Trại
+    loi:
+    - Bạch Mã Đỉnh Vân Hải
+    - Bạch Trạch Ngộ Đạo Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ld_bach_ma_cuu_diep_thao
+      '2':
+      - item.nam_viet_pt_bach_ma_than_xa
+      '3':
+      - item.nam_viet_ld_thien_dao_ngo_dao_tra
+      - item.nam_viet_cuu_chuyen_bat_tu_dan
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Vọng Hải Bi
+      - Bạch Mã Tiên Ký
+      - Vân Hải Đạo Minh
+      loi:
+      - 'Bia đá phủ băng mỏng trên đỉnh núi: "Biển mây che mắt phàm, chỉ người tĩnh
+        tâm mới thấy đường lên đỉnh."'
+      - 'Chữ khắc trên vách thác Đỗ Quyên: "Chín lá cỏ thiêng mọc nơi hơi lạnh và
+        nắng sớm gặp nhau."'
+      - 'Lời dặn của tiên nhân ẩn cư: "Đừng kinh động Bạch Mã Thần Thú khi sương chưa
+        tan."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Vọng Hải Đài
+      - Vân Tiêu Đài
+      - Bạch Trạch Đài
+    thu_ve: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+    loi_mo: Biển mây tách ra thành cầu vồng trắng, để lộ bảo hạp tiên trà và đan dược
+      ngàn năm.
+  loi: ev.nam_viet_bach_ma_loi
+- id: ev.nam_viet_bach_ma_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Bạch Mã Vân Hải
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 6
+    - 8
+    the_luc:
+    - hoan_thuan
+  requires:
+    dia_danh: dd.bi_canh_bach_ma_tien_gioi
+    canh_gioi: '>= 6'
+  limits:
+    hoi_chieu_nam: 12
+  text: 'Trên đỉnh Bạch Mã nơi mây trắng phủ kín quanh năm, giữa hai vùng Hoan Châu
+    Thuận Hóa và Tây Nguyên bỗng hiện ra biển mây cuồn cuộn tựa tiên cảnh. Hơi lạnh
+    thanh khiết hòa lẫn linh khí nồng đậm của Luyện Hư – Đại Thừa tỏa ra từ cổng đá
+    ẩn trong sương.
+
+    '
+  choices:
+  - text: Bước lên cầu mây tiến vào Bạch Mã Vân Hải
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_bach_ma
+  - text: Ngắm biển mây từ xa rồi rời đi
+    effects: []
+- id: ev.nam_viet_bach_ma_duoc
+  kind: su_kien
+  weight: 0
+  ten: Vườn Cửu Diệp Thảo & Tiên Trà Đỉnh Núi
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_bach_ma
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 6
+      - 8
+  text: 'Bên thác nước lạnh đóng sương trắng xóa, một gốc {thao} mọc cạnh khóm Bạch
+    Mã Cửu Diệp Thảo và cây Thiên Đạo Ngộ Đạo Trà tỏa hương thanh tao khiến thần thức
+    minh mẫn lạ thường.
+
+    '
+  choices:
+  - text: Thu hái {thao}, Bạch Mã Cửu Diệp Thảo và lá Ngộ Đạo
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ld_hai_van_phong_lan
+    - add_item: item.nam_viet_ds_huyen_moc_tra_tay_nguyen
+    - tu_vi: 14
+    - linh_thach:
+        bac: 3
+    - log: Hương linh diệp và linh khí đỉnh núi khiến thần thức thanh tỉnh, tu vi
+        tăng tiến!
+  - text: Rời vườn dược tiến vào biển mây
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_bach_ma_thu
+  kind: su_kien
+  weight: 0
+  ten: Ngựa Chín Hồng Mao Bạch Mã
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_bach_ma
+  text: 'Tiếng hí vang dội tầng mây! Một con Ngựa Chín Hồng Mao Bạch Mã toàn thân
+    trắng muốt tựa tuyết, chín dải bờm đỏ rực như ráng chiều lao ra từ trong sương
+    dày.
+
+    '
+  choices:
+  - text: Giao thủ thử sức cùng Bạch Mã Thần Thú
+    effects:
+    - combat: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+      muc: tinh_anh
+    - add_item: item.nam_viet_yt_bach_ma_hong_mao
+      if: won
+    - add_item: item.nam_viet_tt_trung_bach_ma_chin_hong_mao
+      if: won
+    - tu_vi: 15
+      if: won
+    - linh_thach:
+        bac: 3.5
+      if: won
+    - log: Bạch Mã thần thú tâm phục khẩu phục, để lại Bạch Mã Thần Mao và linh trùng
+        quý hiếm!
+      if: won
+  - text: Thu liễm khí tức tránh làm kinh động thần thú
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_bach_ma_cam
+  kind: su_kien
+  weight: 0
+  ten: Vân Hải Mê Tung Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_bach_ma
+  text: 'Sương mù dày đặc ngưng kết thành băng tinh, khóa chặt lối vào thạch đình
+    nơi đặt Bạch Mã Thần Xa cổ xưa.
+
+    '
+  choices:
+  - text: Vận dụng thần thức xuyên thấu màn sương tìm mắt trận
+    check:
+      chi_so: than_thuc
+      do_kho: 27
+    success:
+    - add_item: item.nam_viet_pt_bach_ma_than_xa
+    - tu_vi: 16
+    - linh_thach:
+        bac: 3.5
+    - log: Màn sương tan biến, ngươi thu nhận được Bạch Mã Thần Xa!
+    failure:
+    - injury: 1
+    - log: Hàn khí thấu xương làm kinh mạch ngưng trệ.
+  - text: Lùi lại tìm đường khác
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_bach_ma_dien
+  kind: su_kien
+  weight: 0
+  ten: Vọng Hải Tiên Các
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_bach_ma
+  text: 'Trên mỏm đá nhìn xuống biển Đông xa tít, ngôi các gỗ trầm hương vẫn giữ nguyên
+    vẻ uy nghiêm cổ kính, trên bàn ngọc đặt bình Cửu Chuyển Bất Tử Đan.
+
+    '
+  choices:
+  - text: Thử giải cổ cấm trên bàn ngọc
+    check:
+      chi_so: ngo_tinh
+      do_kho: 28
+    success:
+    - add_item: item.nam_viet_luyen_hu_cuu_chuyen_hoi_huyet_dan
+    - tu_vi: 18
+    - log: Cấm chế nhẹ nhàng tan ra, ngươi thu được Cửu Chuyển Bất Tử Đan!
+    failure:
+    - tu_vi: 9
+    - log: Cấm chế không mở, ngươi chỉ kịp cảm ngộ chút đạo vận rồi rời các.
+  - text: Rời khỏi Vọng Hải Tiên Các
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_bach_ma_loi
+  kind: su_kien
+  weight: 0
+  ten: Đỉnh Vân Hải — Bạch Trạch Thủ Hộ Cổ Địa
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại đỉnh cao nhất của Bạch Mã Vân Hải, thần thú Bạch Trạch Thủ Hộ Cổ Địa
+    mang uy áp Đại Thừa lặng lẽ tọa trấn bên đàn ngọc, ánh mắt như nhìn thấu vạn vật
+    thế gian.
+
+    '
+  choices:
+  - text: Toàn lực thỉnh giáo Bạch Trạch Thủ Hộ Cổ Địa
+    effects:
+    - combat: enemy.nam_viet_bach_trach_thu_ho_co_dia
+      muc: boss
+    - add_item: item.nam_viet_yt_bach_ma_hong_mao
+      if: won
+    - add_item: item.nam_viet_yeu_dan_6
+      if: won
+    - tu_vi: 32
+      if: won
+    - linh_thach:
+        bac: 7
+      if: won
+    - stat:
+        ngo_tinh: 3
+        dao_tam: 3
+      if: won
+    - log: Bạch Trạch gật đầu tán thưởng rồi tan vào biển mây, để lại Bạch Trạch Linh
+        Giác và Thất Giai Yêu Đan!
+      if: won
+  - text: Cung kính bái biệt rút lui
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu liễm khí tức, kính cẩn lui khỏi đỉnh Vân Hải.

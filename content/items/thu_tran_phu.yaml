@@ -1,0 +1,249 @@
+- id: item.nam_viet_tp_trung_ho_ly_ho_tay
+  ten: Trứng Hồ Ly Hồ Tây
+  loai: trung_thu
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - am
+  - hoa
+  khuon: enemy.nam_viet_ho_ly_ho_tay
+  tag:
+  - ngu_linh
+  gia: 220
+  mo_ta: Quả trứng màu trắng ngà thoảng hương hoa sen, vỏ trứng ấm áp như có ngọn lửa nhỏ cháy ngầm bên trong. Ấp nở ra tiểu hồ ly chín đuôi tinh khôn vùng Hồ Tây. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_trung_cop_xam_u_minh
+  ten: Trứng Cọp Xám U Minh
+  loai: trung_thu
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - tho
+  - phong
+  khuon: enemy.nam_viet_cop_xam_u_minh
+  tag:
+  - ngu_linh
+  gia: 550
+  mo_ta: Trứng thú lớn bằng hai nắm tay, vỏ xám có vằn đen tự nhiên như vằn hổ. Đặt cạnh lò sưởi rừng tràm nghe tiếng gầm khẽ vọng từ bên trong. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_trung_giao_long_ha_long
+  ten: Trứng Giao Long Hạ Long (Linh Thú)
+  loai: trung_thu
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - thuy
+  - phong
+  khuon: enemy.nam_viet_giao_long_ha_long
+  tag:
+  - ngu_linh
+  gia: 4200
+  mo_ta: Trứng phủ lớp vảy ngọc xanh biếc, tìm thấy trong hang đá vôi ngập thủy triều vịnh Hạ Long. Phải ngâm trong nước biển mặn mới chịu nứt vỏ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_trung_ga_chin_cua
+  ten: Trứng Gà Chín Cựa Hùng Sơn (Linh Thú)
+  loai: trung_thu
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - hoa
+  - phong
+  khuon: enemy.nam_viet_ga_chin_cua_hung_son
+  tag:
+  - ngu_linh
+  gia: 12500
+  mo_ta: Quả trứng đỏ rực như than hồng, vỏ cứng tựa ngọc thạch, tương truyền là hậu duệ thần kê chín cựa đất Tổ Hùng Sơn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_trung_thuong_luong_song_hong
+  ten: Trứng Thuồng Luồng Sông Hồng
+  loai: trung_thu
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - thuy
+  - am
+  khuon: enemy.nam_viet_thuong_luong_song_hong
+  tag:
+  - ngu_linh
+  gia: 45000
+  mo_ta: Trứng thủy quái nặng trĩu, mặt vỏ cuộn xoáy hoa văn phù sa đỏ thẫm. Khi sắp nở, nước xung quanh tự động dâng cao thành vòng xoáy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_tran_bat_quai_co_loa
+  ten: Bát Quái Cổ Loa Trận Bàn
+  loai: tran_ban
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - tho
+  - kim
+  tran_phap:
+    kieu: me
+  gia: 2600
+  mo_ta: Trận bàn đồng thau khắc hình chín vòng thành ốc Cổ Loa lồng vào nhau. Bày trận xuống liền sinh ra sương mù mê chướng, khiến kẻ địch lạc lối không tìm được đường ra. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+- id: item.nam_viet_tp_tran_bach_dang_thuy
+  ten: Bạch Đằng Thủy Trận Bàn
+  loai: tran_ban
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - thuy
+  - moc
+  tran_phap:
+    kieu: khon
+  gia: 6500
+  mo_ta: Bàn gỗ lim đen tẩm bùn sông Bạch Đằng, xung quanh cắm những mũi cọc nhọn thu nhỏ. Kích hoạt trận pháp sẽ gọi thủy triều dâng cao, cạm bẫy vây khốn chặt đối thủ. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+- id: item.nam_viet_tp_tran_ngu_hanh_son
+  ten: Ngũ Hành Sơn Trận Bàn
+  loai: tran_ban
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - kim
+  - moc
+  - thuy
+  - hoa
+  - tho
+  tran_phap:
+    kieu: ngu_hanh
+  gia: 18000
+  mo_ta: Trận bàn đá cẩm thạch tạc năm ngọn núi Kim, Mộc, Thủy, Hỏa, Thổ cân đối. Ngũ hành xoay chuyển tương sinh bất tận, trấn áp linh khí đối phương. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+- id: item.nam_viet_tp_tran_linh_nam_tu_linh
+  ten: Lĩnh Nam Tụ Linh Trận Bàn
+  loai: tran_ban
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - tho
+  - thuy
+  tran_phap:
+    kieu: tu_linh
+  gia: 24000
+  mo_ta: Bàn ngọc khắc địa mạch Lĩnh Nam, đặt xuống liền dẫn tụ linh khí bốn phương tám hướng về giữa trận, trợ giúp hồi phục và bế quan. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+- id: item.nam_viet_tp_tran_van_kiep_sat
+  ten: Vạn Kiếp Sát Trận Bàn
+  loai: tran_ban
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - kim
+  - loi
+  tran_phap:
+    kieu: sat
+  gia: 28000
+  mo_ta: Trận bàn sắt đen mang sát khí chiến trường Vạn Kiếp, bên trên khắc hàng trăm mũi thương gãy. Khi mở trận, kiếm khí và lôi đình giáng xuống liên hồi không dứt. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+- id: item.nam_viet_tp_phu_ngu_loi_dinh_lang
+  ten: Phù Ngũ Lôi Đình Làng
+  loai: phu_luc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - loi
+  tran:
+    chieu:
+      uy: 1.0
+  gia: 380
+  mo_ta: Lá phù giấy dó vẽ bằng chu sa trộn tro hương đình làng, ném ra giữa trận liền gọi năm đạo thiên lôi đánh thẳng xuống đầu đối thủ. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+- id: item.nam_viet_tp_phu_tang_hinh_ho_tay
+  ten: Phù Tàng Hình Hồ Tây
+  loai: phu_luc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - phong
+  dung:
+  - tranh_hiem: 0.45
+  gia: 1000
+  mo_ta: Lá phù lụa mỏng màu xám bạc, đốt lên thân hình liền tan vào màn sương mù mặt Hồ Tây lúc tảng sáng, giúp ẩn tung tích và né tránh hiểm họa. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+- id: item.nam_viet_tp_phu_ho_than_den_hung
+  ten: Phù Hộ Thân Đền Hùng
+  loai: phu_luc
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - tho
+  - kim
+  tran:
+    thuan: 0.35
+  gia: 4000
+  mo_ta: Phù vàng khắc ấn triện núi Nghĩa Lĩnh, dán lên ngực liền dựng thành vòng hộ thân vững chãi như thành đồng vách sắt đất Tổ. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+- id: item.nam_viet_tp_phu_do_duong_nam_quan
+  ten: Phù Độn Thổ Nam Quan
+  loai: phu_luc
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - tho
+  dung:
+  - dung_truyen_tong_phu:
+      kieu: na_di
+      tam: 600
+  gia: 8000
+  mo_ta: Lá phù ngọc khắc địa mạch biên thùy Ải Nam Quan. Đốt phù kèm linh thạch dẫn đường, thân hóa hoàng quang vượt sáu nghìn dặm tới chốn từng đi qua. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+- id: item.nam_viet_tp_phu_tran_ma_van_kiep
+  ten: Phù Trấn Ma Vạn Kiếp
+  loai: phu_luc
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - hoa
+  - loi
+  tran:
+    chieu:
+      uy: 1.0
+      dang: khong_che
+  gia: 20000
+  mo_ta: Thần phù thượng cổ nhuộm máu rồng và chu sa ngàn năm, tung ra phát ánh dương lôi rực rỡ, vừa công sát vừa khống chế tâm thần ma tu. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+- id: item.nam_viet_tp_xe_hac_giay_yen_tu
+  ten: Hạc Giấy Yên Tử
+  loai: phuong_tien
+  pham_cap: 3
+  canh_gioi: 1
+  di_lai: 18
+  bay: true
+  phuc_kich: 0.72
+  gia: 450
+  mo_ta: Chim hạc gấp bằng giấy dó tẩm linh mực của đạo sĩ Yên Tử. Rót một tia linh lực vào cánh, hạc liền hóa lớn chở người lướt gió bay qua đỉnh núi trúc. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_xe_thuyen_rong_nhi_ha
+  ten: Thuyền Rồng Nhị Hà
+  loai: phuong_tien
+  pham_cap: 5
+  canh_gioi: 3
+  di_lai: 36
+  vuot_bien: true
+  tui: 8
+  bo_chay: 0.75
+  gia: 3200
+  mo_ta: Thuyền rồng gỗ lim sơn son thếp vàng, mũi thuyền chạm đầu rồng ngậm ngọc. Rẽ sóng sông Nhị Hà lẫn biển Đông như đi trên đất bằng, khoang chứa rộng rãi. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_xe_tan_vien_van_xa
+  ten: Tản Viên Vân Xa
+  loai: phuong_tien
+  pham_cap: 7
+  canh_gioi: 5
+  di_lai: 72
+  bay: true
+  tam: 420
+  than_phap: 0.18
+  bo_chay: 0.65
+  gia: 21000
+  mo_ta: Bảo xa kết từ mây ngũ sắc đỉnh Ba Vì theo truyền thuyết Sơn Tinh, lướt gió không tiếng động, đứng trên xe có thể quan sát rõ bốn trăm hai mươi dặm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_xe_canh_chim_lac
+  ten: Cánh Chim Lạc
+  loai: phuong_tien
+  pham_cap: 10
+  canh_gioi: 6
+  di_lai: 82
+  bay: true
+  tam: 650
+  than_phap: 0.25
+  duoi_theo: 0.2
+  gia: 60000
+  mo_ta: Đôi cánh đồng thau mỏng nhẹ như lông hồng, khắc hoa văn chim Lạc trống đồng Đông Sơn. Xòe cánh là ngự phong phá không, kẻ chạy trốn khó lòng thoát khỏi. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tp_xe_kim_quy_linh_chu
+  ten: Kim Quy Linh Chu
+  loai: phuong_tien
+  pham_cap: 11
+  canh_gioi: 7
+  di_lai: 112
+  bay: true
+  vuot_bien: true
+  tam: 900
+  tui: 12
+  bo_chay: 0.5
+  gia: 80000
+  mo_ta: Linh chu mang dáng rùa vàng thần thoại, mai rùa khắc bát quái hộ thân. Có thể vừa ngự không trên chín tầng mây vừa lặn sâu vượt biển lớn Trường Sa. [Vật phẩm Mod Nam Việt]

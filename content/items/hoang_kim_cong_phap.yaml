@@ -1,0 +1,2350 @@
+- id: item.nam_viet_hk_cp_kiem_cg5_a
+  ten: Hóa Thần Thanh Phong Kiếm Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id001
+  - kim
+  - phong
+  hinh: &id003
+  - AA
+  - BB
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kiem
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Kiếm Quy Nguyên
+    dang: cong
+    hoi: 2
+    scope: spread
+    effects: &id002
+    - kind: sunder
+      turns: 2
+      ratio: 0.12
+      chance: 0.7
+    uy: 0.776
+    phi: 30
+- id: item.nam_viet_hk_cp_kiem_cg6_a
+  ten: Luyện Hư Thái Bạch Kiếm Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id001
+  hinh: &id005
+  - A.
+  - AB
+  - .B
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kiem
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Kiếm Quy Nguyên
+    dang: cong
+    hoi: 2
+    scope: spread
+    effects: *id002
+    uy: 0.776
+    phi: 53
+- id: item.nam_viet_hk_cp_kiem_cg7_a
+  ten: Hợp Thể Vô Cực Kiếm Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id001
+  hinh: &id006
+  - AB
+  - A.
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kiem
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Kiếm Quy Nguyên
+    dang: cong
+    hoi: 2
+    scope: spread
+    effects: *id002
+    uy: 0.776
+    phi: 90
+- id: item.nam_viet_hk_cp_kiem_cg8_a
+  ten: Đại Thừa Thiên Kiếm Chân Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id001
+  hinh: &id007
+  - AB.
+  - .AB
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kiem
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Kiếm Quy Nguyên
+    dang: cong
+    hoi: 2
+    scope: spread
+    effects: *id002
+    uy: 0.776
+    phi: 124
+- id: item.nam_viet_hk_cp_the_cg5_a
+  ten: Thiết Cốt Hóa Thần Công
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id004
+  - tho
+  - kim
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - the
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Thể Tu, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      can_cot: 1.614
+      khi_van: 1.614
+- id: item.nam_viet_hk_cp_the_cg6_a
+  ten: Luyện Hư Bàn Thạch Thể Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id004
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - the
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Thể Tu, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      can_cot: 1.56
+      khi_van: 2.34
+- id: item.nam_viet_hk_cp_the_cg7_a
+  ten: Hợp Thể Bất Diệt Kim Thân
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id004
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - the
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Thể Tu, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      can_cot: 2.674
+      khi_van: 3.566
+- id: item.nam_viet_hk_cp_the_cg8_a
+  ten: Đại Thừa Hỗn Độn Chiến Thể
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id004
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - the
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Thể Tu, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      can_cot: 5.72
+      khi_van: 5.72
+- id: item.nam_viet_hk_cp_phat_cg5_a
+  ten: Yên Tử Bát Nhã Tâm Kinh
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id008
+  - kim
+  hinh: &id011
+  - XX
+  - XX
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phat
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Phật Môn, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      dao_tam: 1.614
+      can_cot: 1.614
+- id: item.nam_viet_hk_cp_phat_cg6_a
+  ten: Luyện Hư Kim Cương Chân Ngôn
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id008
+  hinh: &id013
+  - X.
+  - XX
+  - .X
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phat
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Phật Môn, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      dao_tam: 1.56
+      can_cot: 2.34
+- id: item.nam_viet_hk_cp_phat_cg7_a
+  ten: Hợp Thể Đại Nhật Như Lai Kinh
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id008
+  hinh: &id014
+  - XX
+  - X.
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phat
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Phật Môn, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      dao_tam: 2.674
+      can_cot: 3.566
+- id: item.nam_viet_hk_cp_phat_cg8_a
+  ten: Đại Thừa Vô Lượng Công Đức Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id008
+  hinh: &id015
+  - XXX
+  - .X.
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phat
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Phật Môn, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      dao_tam: 5.72
+      can_cot: 5.72
+- id: item.nam_viet_hk_cp_am_cg5_a
+  ten: Hóa Thần Lạc Nhạn Âm Phổ
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id009
+  - phong
+  - am
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Khúc Chấn Tâm
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: &id010
+    - kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.7
+    uy: 0.621
+    phi: 30
+- id: item.nam_viet_hk_cp_am_cg6_a
+  ten: Luyện Hư Cửu Khúc Nhiếp Hồn
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id009
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Khúc Chấn Tâm
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: *id010
+    uy: 0.621
+    phi: 53
+- id: item.nam_viet_hk_cp_am_cg7_a
+  ten: Hợp Thể Thiên Lại Thanh Âm Kinh
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id009
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Khúc Chấn Tâm
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: *id010
+    uy: 0.621
+    phi: 90
+- id: item.nam_viet_hk_cp_am_cg8_a
+  ten: Đại Thừa Thái Cổ Vô Thanh Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id009
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Khúc Chấn Tâm
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: *id010
+    uy: 0.621
+    phi: 124
+- id: item.nam_viet_hk_cp_nho_cg5_a
+  ten: Chính Khí Hóa Thần Thư
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id012
+  - tho
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - nho
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Nho Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      ngo_tinh: 1.614
+      dao_tam: 1.614
+- id: item.nam_viet_hk_cp_nho_cg6_a
+  ten: Luyện Hư Hạo Nhiên Văn Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id012
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - nho
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Nho Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      ngo_tinh: 1.56
+      dao_tam: 2.34
+- id: item.nam_viet_hk_cp_nho_cg7_a
+  ten: Hợp Thể Xuân Thu Đại Nghĩa
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id012
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - nho
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Nho Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      ngo_tinh: 2.674
+      dao_tam: 3.566
+- id: item.nam_viet_hk_cp_nho_cg8_a
+  ten: Đại Thừa Thánh Đạo Chân Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id012
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - nho
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Nho Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      ngo_tinh: 5.72
+      dao_tam: 5.72
+- id: item.nam_viet_hk_cp_am_sat_cg5_a
+  ten: Ám Ảnh Hóa Thần Lục
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id016
+  - am
+  - phong
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_sat
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: U Ảnh Truy Hồn
+    dang: cong
+    hoi: 0
+    scope: single
+    effects: &id017
+    - kind: afterimage
+      turns: 1
+      ratio: 0.4
+      chance: 0.85
+    uy: 0.794
+    phi: 30
+- id: item.nam_viet_hk_cp_am_sat_cg6_a
+  ten: Luyện Hư Tịch Diệt Thích Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id016
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_sat
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: U Ảnh Truy Hồn
+    dang: cong
+    hoi: 0
+    scope: single
+    effects: *id017
+    uy: 0.794
+    phi: 53
+- id: item.nam_viet_hk_cp_am_sat_cg7_a
+  ten: Hợp Thể Vô Ảnh Đoạt Mệnh Quyết
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id016
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_sat
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: U Ảnh Truy Hồn
+    dang: cong
+    hoi: 0
+    scope: single
+    effects: *id017
+    uy: 0.794
+    phi: 90
+- id: item.nam_viet_hk_cp_am_sat_cg8_a
+  ten: Đại Thừa Dạ Hành Đạo Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id016
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_sat
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: U Ảnh Truy Hồn
+    dang: cong
+    hoi: 0
+    scope: single
+    effects: *id017
+    uy: 0.794
+    phi: 125
+- id: item.nam_viet_hk_cp_hoa_phap_cg5_a
+  ten: Chu Tước Luyện Hỏa Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id018
+  - hoa
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hoa_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Chu Tước Phần Nguyên
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: &id019
+    - kind: burn
+      turns: 2
+      ratio: 0.18
+      chance: 0.75
+    uy: 0.604
+    phi: 30
+- id: item.nam_viet_hk_cp_hoa_phap_cg6_a
+  ten: Luyện Hư Thái Dương Viêm Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id018
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hoa_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Chu Tước Phần Nguyên
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: *id019
+    uy: 0.604
+    phi: 53
+- id: item.nam_viet_hk_cp_hoa_phap_cg7_a
+  ten: Hợp Thể Phần Thiên Liệt Diễm
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id018
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hoa_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Chu Tước Phần Nguyên
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: *id019
+    uy: 0.604
+    phi: 90
+- id: item.nam_viet_hk_cp_hoa_phap_cg8_a
+  ten: Đại Thừa Niết Bàn Chân Hỏa
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id018
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hoa_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Chu Tước Phần Nguyên
+    dang: cong
+    hoi: 2
+    scope: all
+    effects: *id019
+    uy: 0.604
+    phi: 124
+- id: item.nam_viet_hk_cp_loi_phap_cg5_a
+  ten: Thần Tiêu Lôi Đình Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id020
+  - loi
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - loi_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Thiên Kiếp Hàng Thế
+    dang: cong
+    hoi: 3
+    scope: all
+    effects: &id021
+    - kind: empower
+      turns: 2
+      ratio: 0.2
+      chance: 0.85
+    uy: 0.661
+    phi: 30
+- id: item.nam_viet_hk_cp_loi_phap_cg6_a
+  ten: Luyện Hư Tử Điện Chân Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id020
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - loi_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Thiên Kiếp Hàng Thế
+    dang: cong
+    hoi: 3
+    scope: all
+    effects: *id021
+    uy: 0.661
+    phi: 53
+- id: item.nam_viet_hk_cp_loi_phap_cg7_a
+  ten: Hợp Thể Ngũ Lôi Phá Ác Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id020
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - loi_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Thiên Kiếp Hàng Thế
+    dang: cong
+    hoi: 3
+    scope: all
+    effects: *id021
+    uy: 0.661
+    phi: 90
+- id: item.nam_viet_hk_cp_loi_phap_cg8_a
+  ten: Đại Thừa Thiên Kiếp Lôi Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id020
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - loi_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Thiên Kiếp Hàng Thế
+    dang: cong
+    hoi: 3
+    scope: all
+    effects: *id021
+    uy: 0.661
+    phi: 124
+- id: item.nam_viet_hk_cp_bang_phap_cg5_a
+  ten: Hàn Ngọc Ngưng Băng Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id022
+  - bang
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - bang_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Huyền Băng Tịch Diệt
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: &id023
+    - kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.75
+    uy: 0.683
+    phi: 30
+- id: item.nam_viet_hk_cp_bang_phap_cg6_a
+  ten: Luyện Hư Huyền Băng Chân Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id022
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - bang_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Huyền Băng Tịch Diệt
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: *id023
+    uy: 0.683
+    phi: 53
+- id: item.nam_viet_hk_cp_bang_phap_cg7_a
+  ten: Hợp Thể Tuyệt Hàn Băng Phách
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id022
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - bang_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Huyền Băng Tịch Diệt
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: *id023
+    uy: 0.683
+    phi: 90
+- id: item.nam_viet_hk_cp_bang_phap_cg8_a
+  ten: Đại Thừa Thái Âm Băng Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id022
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - bang_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Huyền Băng Tịch Diệt
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: *id023
+    uy: 0.683
+    phi: 125
+- id: item.nam_viet_hk_cp_kim_phap_cg5_a
+  ten: Canh Kim Sát Phạt Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id024
+  - kim
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kim_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Bạch Hổ Trảm Thiên
+    dang: cong
+    hoi: 2
+    scope: single
+    effects: &id025
+    - kind: bleed
+      turns: 2
+      ratio: 0.2
+      chance: 0.75
+    uy: 0.985
+    phi: 30
+- id: item.nam_viet_hk_cp_kim_phap_cg6_a
+  ten: Luyện Hư Thái Bạch Kim Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id024
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kim_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Bạch Hổ Trảm Thiên
+    dang: cong
+    hoi: 2
+    scope: single
+    effects: *id025
+    uy: 0.985
+    phi: 53
+- id: item.nam_viet_hk_cp_kim_phap_cg7_a
+  ten: Hợp Thể Bạch Hổ Phá Quân Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id024
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kim_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Bạch Hổ Trảm Thiên
+    dang: cong
+    hoi: 2
+    scope: single
+    effects: *id025
+    uy: 0.985
+    phi: 90
+- id: item.nam_viet_hk_cp_kim_phap_cg8_a
+  ten: Đại Thừa Vạn Kim Quy Nguyên
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id024
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - kim_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Bạch Hổ Trảm Thiên
+    dang: cong
+    hoi: 2
+    scope: single
+    effects: *id025
+    uy: 0.985
+    phi: 124
+- id: item.nam_viet_hk_cp_moc_phap_cg5_a
+  ten: Trường Xuân Dưỡng Sinh Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id026
+  - moc
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - moc_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Mộc Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      can_cot: 1.614
+      dao_tam: 1.614
+- id: item.nam_viet_hk_cp_moc_phap_cg6_a
+  ten: Luyện Hư Thanh Đế Mộc Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id026
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - moc_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Mộc Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      can_cot: 1.56
+      dao_tam: 2.34
+- id: item.nam_viet_hk_cp_moc_phap_cg7_a
+  ten: Hợp Thể Vạn Mộc Sinh Sinh Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id026
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - moc_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Mộc Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      can_cot: 2.674
+      dao_tam: 3.566
+- id: item.nam_viet_hk_cp_moc_phap_cg8_a
+  ten: Đại Thừa Thái Cổ Thần Mộc Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id026
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - moc_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Mộc Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      can_cot: 5.72
+      dao_tam: 5.72
+- id: item.nam_viet_hk_cp_tho_phap_cg5_a
+  ten: Hậu Thổ Trấn Nhạc Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id027
+  - tho
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tho_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Thổ Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      can_cot: 1.614
+      dao_tam: 1.614
+- id: item.nam_viet_hk_cp_tho_phap_cg6_a
+  ten: Luyện Hư Sơn Hà Địa Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id027
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tho_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Thổ Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      can_cot: 1.56
+      dao_tam: 2.34
+- id: item.nam_viet_hk_cp_tho_phap_cg7_a
+  ten: Hợp Thể Cửu Đỉnh Bất Động Công
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id027
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tho_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Thổ Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      can_cot: 2.674
+      dao_tam: 3.566
+- id: item.nam_viet_hk_cp_tho_phap_cg8_a
+  ten: Đại Thừa Thái Cổ Hậu Thổ Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id027
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tho_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Thổ Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      can_cot: 5.72
+      dao_tam: 5.72
+- id: item.nam_viet_hk_cp_phong_phap_cg5_a
+  ten: Phiêu Diêu Ngự Phong Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id028
+  - phong
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phong_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Phương Phong Quyển
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: &id029
+    - kind: afterimage
+      turns: 1
+      ratio: 0.4
+      chance: 0.85
+    uy: 0.661
+    phi: 30
+- id: item.nam_viet_hk_cp_phong_phap_cg6_a
+  ten: Luyện Hư Cuồng Phong Phá Lãng
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id028
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phong_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Phương Phong Quyển
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: *id029
+    uy: 0.661
+    phi: 53
+- id: item.nam_viet_hk_cp_phong_phap_cg7_a
+  ten: Hợp Thể Cửu Phương Phong Thần
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id028
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phong_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Phương Phong Quyển
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: *id029
+    uy: 0.661
+    phi: 90
+- id: item.nam_viet_hk_cp_phong_phap_cg8_a
+  ten: Đại Thừa Thái Cổ Thiên Phong Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id028
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phong_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cửu Phương Phong Quyển
+    dang: cong
+    hoi: 1
+    scope: spread
+    effects: *id029
+    uy: 0.661
+    phi: 124
+- id: item.nam_viet_hk_cp_am_phap_cg5_a
+  ten: U Minh Ám Ảnh Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id030
+  - am
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vĩnh Dạ Giáng Lâm
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: &id031
+    - kind: decay
+      turns: 2
+      ratio: 0.22
+      chance: 0.7
+    uy: 0.957
+    phi: 30
+- id: item.nam_viet_hk_cp_am_phap_cg6_a
+  ten: Luyện Hư Thực Ảnh Chân Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id030
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vĩnh Dạ Giáng Lâm
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: *id031
+    uy: 0.957
+    phi: 53
+- id: item.nam_viet_hk_cp_am_phap_cg7_a
+  ten: Hợp Thể Thâm Uyên Hắc Ám Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id030
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vĩnh Dạ Giáng Lâm
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: *id031
+    uy: 0.957
+    phi: 90
+- id: item.nam_viet_hk_cp_am_phap_cg8_a
+  ten: Đại Thừa Vĩnh Dạ Thái Cổ Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id030
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - am_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vĩnh Dạ Giáng Lâm
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: *id031
+    uy: 0.957
+    phi: 124
+- id: item.nam_viet_hk_cp_dan_cg5_a
+  ten: Lĩnh Nam Luyện Đan Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id032
+  - hoa
+  - moc
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - dan
+  - dan_dao
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Đan Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      ngo_tinh: 1.614
+      dao_tam: 1.614
+- id: item.nam_viet_hk_cp_dan_cg6_a
+  ten: Luyện Hư Dược Vương Chân Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id032
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - dan
+  - dan_dao
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Đan Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      ngo_tinh: 1.56
+      dao_tam: 2.34
+- id: item.nam_viet_hk_cp_dan_cg7_a
+  ten: Hợp Thể Cửu Chuyển Tiên Đan Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id032
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - dan
+  - dan_dao
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Đan Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      ngo_tinh: 2.674
+      dao_tam: 3.566
+- id: item.nam_viet_hk_cp_dan_cg8_a
+  ten: Đại Thừa Thần Nông Dược Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id032
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - dan
+  - dan_dao
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Đan Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      ngo_tinh: 5.72
+      dao_tam: 5.72
+- id: item.nam_viet_hk_cp_khi_cg5_a
+  ten: Đông Sơn Luyện Bảo Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id033
+  - kim
+  - hoa
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khi
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Khí Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      can_cot: 1.614
+      ngo_tinh: 1.614
+- id: item.nam_viet_hk_cp_khi_cg6_a
+  ten: Luyện Hư Thiên Công Chú Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id033
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khi
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Khí Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      can_cot: 1.56
+      ngo_tinh: 2.34
+- id: item.nam_viet_hk_cp_khi_cg7_a
+  ten: Hợp Thể Vạn Khí Quy Nguyên Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id033
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khi
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Khí Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      can_cot: 2.674
+      ngo_tinh: 3.566
+- id: item.nam_viet_hk_cp_khi_cg8_a
+  ten: Đại Thừa Khai Thiên Chú Bảo Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id033
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khi
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Khí Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      can_cot: 5.72
+      ngo_tinh: 5.72
+- id: item.nam_viet_hk_cp_phu_cg5_a
+  ten: Linh Phù Chỉ Huyền Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id034
+  - loi
+  - tho
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phu
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Phù Trấn Hồn
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: &id035
+    - kind: sunder
+      turns: 2
+      ratio: 0.12
+      chance: 0.7
+    uy: 0.957
+    phi: 30
+- id: item.nam_viet_hk_cp_phu_cg6_a
+  ten: Luyện Hư Thiên Sư Phù Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id034
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phu
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Phù Trấn Hồn
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: *id035
+    uy: 0.957
+    phi: 53
+- id: item.nam_viet_hk_cp_phu_cg7_a
+  ten: Hợp Thể Cửu Tiêu Thần Phù Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id034
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phu
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Phù Trấn Hồn
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: *id035
+    uy: 0.957
+    phi: 90
+- id: item.nam_viet_hk_cp_phu_cg8_a
+  ten: Đại Thừa Vạn Phù Thông Thiên Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id034
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - phu
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Vạn Phù Trấn Hồn
+    dang: khong_che
+    hoi: 2
+    controlChance: 0.8
+    controlTurns: 1
+    effects: *id035
+    uy: 0.957
+    phi: 124
+- id: item.nam_viet_hk_cp_tran_cg5_a
+  ten: Cổ Loa Bát Quái Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id036
+  - tho
+  - thuy
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tran
+  - tran_phap
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Trận Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      ngo_tinh: 1.614
+      than_thuc: 1.614
+- id: item.nam_viet_hk_cp_tran_cg6_a
+  ten: Luyện Hư Cửu Cung Trận Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id036
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tran
+  - tran_phap
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Trận Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      ngo_tinh: 1.56
+      than_thuc: 2.34
+- id: item.nam_viet_hk_cp_tran_cg7_a
+  ten: Hợp Thể Tam Tài Tứ Linh Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id036
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tran
+  - tran_phap
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Trận Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      ngo_tinh: 2.674
+      than_thuc: 3.566
+- id: item.nam_viet_hk_cp_tran_cg8_a
+  ten: Đại Thừa Hỗn Nguyên Trận Đạo Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id036
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - tran
+  - tran_phap
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Trận Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      ngo_tinh: 5.72
+      than_thuc: 5.72
+- id: item.nam_viet_hk_cp_ngu_thu_cg5_a
+  ten: Sơn Tinh Ngự Thú Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id037
+  - moc
+  - tho
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ngu_thu
+  - ngu_linh
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Ngự Thú, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      khi_van: 1.614
+      than_thuc: 1.614
+- id: item.nam_viet_hk_cp_ngu_thu_cg6_a
+  ten: Luyện Hư Bách Thú Tâm Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id037
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ngu_thu
+  - ngu_linh
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ngự Thú, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      khi_van: 1.56
+      than_thuc: 2.34
+- id: item.nam_viet_hk_cp_ngu_thu_cg7_a
+  ten: Hợp Thể Linh Thú Đồng Tâm Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id037
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ngu_thu
+  - ngu_linh
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ngự Thú, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      khi_van: 2.674
+      than_thuc: 3.566
+- id: item.nam_viet_hk_cp_ngu_thu_cg8_a
+  ten: Đại Thừa Vạn Thú Triều Tông Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id037
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ngu_thu
+  - ngu_linh
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ngự Thú, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      khi_van: 5.72
+      than_thuc: 5.72
+- id: item.nam_viet_hk_cp_khoi_loi_cg5_a
+  ten: Thiên Cơ Ngự Ngẫu Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id038
+  - kim
+  - tho
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khoi_loi
+  - ngu_linh
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Khôi Lỗi, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      ngo_tinh: 1.614
+      can_cot: 1.614
+- id: item.nam_viet_hk_cp_khoi_loi_cg6_a
+  ten: Luyện Hư Cơ Quan Khôi Lỗi Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id038
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khoi_loi
+  - ngu_linh
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Khôi Lỗi, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      ngo_tinh: 1.56
+      can_cot: 2.34
+- id: item.nam_viet_hk_cp_khoi_loi_cg7_a
+  ten: Hợp Thể Bách Chiến Thần Cơ Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id038
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khoi_loi
+  - ngu_linh
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Khôi Lỗi, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      ngo_tinh: 2.674
+      can_cot: 3.566
+- id: item.nam_viet_hk_cp_khoi_loi_cg8_a
+  ten: Đại Thừa Thái Cổ Chiến Ngẫu Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id038
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - khoi_loi
+  - ngu_linh
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Khôi Lỗi, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      ngo_tinh: 5.72
+      can_cot: 5.72
+- id: item.nam_viet_hk_cp_ma_cg5_a
+  ten: Thiên Ma Đoạt Hồn Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id039
+  - am
+  - hoa
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Ma Khí Phần Tâm
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: &id040
+    - kind: decay
+      turns: 2
+      ratio: 0.22
+      chance: 0.7
+    uy: 0.623
+    phi: 24
+- id: item.nam_viet_hk_cp_ma_cg6_a
+  ten: Luyện Hư Hỗn Độn Ma Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id039
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Ma Khí Phần Tâm
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: *id040
+    uy: 0.623
+    phi: 42
+- id: item.nam_viet_hk_cp_ma_cg7_a
+  ten: Hợp Thể Cửu U Diệt Thế Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id039
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Ma Khí Phần Tâm
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: *id040
+    uy: 0.623
+    phi: 72
+- id: item.nam_viet_hk_cp_ma_cg8_a
+  ten: Đại Thừa Thái Cổ Ma Tôn Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id039
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Ma Khí Phần Tâm
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: *id040
+    uy: 0.623
+    phi: 100
+- id: item.nam_viet_hk_cp_thi_cg5_a
+  ten: Cổ Mộ Luyện Thi Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id041
+  - tho
+  - am
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - thi
+  - ngu_linh
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Thi Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      can_cot: 1.614
+      khi_van: 1.614
+- id: item.nam_viet_hk_cp_thi_cg6_a
+  ten: Luyện Hư Hàn Thi Bất Hủ Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id041
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - thi
+  - ngu_linh
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Thi Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      can_cot: 1.56
+      khi_van: 2.34
+- id: item.nam_viet_hk_cp_thi_cg7_a
+  ten: Hợp Thể Cương Thi Luyện Cốt Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id041
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - thi
+  - ngu_linh
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Thi Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      can_cot: 2.674
+      khi_van: 3.566
+- id: item.nam_viet_hk_cp_thi_cg8_a
+  ten: Đại Thừa Thái Cổ Thi Vương Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id041
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - thi
+  - ngu_linh
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Thi Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      can_cot: 5.72
+      khi_van: 5.72
+- id: item.nam_viet_hk_cp_quy_cg5_a
+  ten: Quỷ Môn Đạm Hồn Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id042
+  - am
+  hinh: *id011
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - quy
+  - ngu_linh
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Âm Ty Chiêu Hồn
+    dang: cong
+    hoi: 1
+    scope: spread
+    ma_hoa: true
+    effects: &id043
+    - kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.7
+    uy: 0.556
+    phi: 24
+- id: item.nam_viet_hk_cp_quy_cg6_a
+  ten: Luyện Hư Diêm La Phán Quan Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id042
+  hinh: *id013
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - quy
+  - ngu_linh
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Âm Ty Chiêu Hồn
+    dang: cong
+    hoi: 1
+    scope: spread
+    ma_hoa: true
+    effects: *id043
+    uy: 0.556
+    phi: 42
+- id: item.nam_viet_hk_cp_quy_cg7_a
+  ten: Hợp Thể Thập Điện Sinh Tử Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id042
+  hinh: *id014
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - quy
+  - ngu_linh
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Âm Ty Chiêu Hồn
+    dang: cong
+    hoi: 1
+    scope: spread
+    ma_hoa: true
+    effects: *id043
+    uy: 0.556
+    phi: 72
+- id: item.nam_viet_hk_cp_quy_cg8_a
+  ten: Đại Thừa U Minh Vạn Quỷ Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id042
+  hinh: *id015
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - quy
+  - ngu_linh
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Âm Ty Chiêu Hồn
+    dang: cong
+    hoi: 1
+    scope: spread
+    ma_hoa: true
+    effects: *id043
+    uy: 0.556
+    phi: 100
+- id: item.nam_viet_hk_cp_doc_cg5_a
+  ten: Lam Sơn Bí Trùng Quyết
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id044
+  - moc
+  - am
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - doc
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cổ Trùng Bạo Phát
+    dang: cong
+    hoi: 2
+    scope: single
+    ma_hoa: true
+    effects: &id045
+    - kind: detonate
+      ratio: 0.6
+      chance: 0.85
+    uy: 0.793
+    phi: 24
+- id: item.nam_viet_hk_cp_doc_cg6_a
+  ten: Luyện Hư Thiên Trùng Độc Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id044
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - doc
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cổ Trùng Bạo Phát
+    dang: cong
+    hoi: 2
+    scope: single
+    ma_hoa: true
+    effects: *id045
+    uy: 0.793
+    phi: 42
+- id: item.nam_viet_hk_cp_doc_cg7_a
+  ten: Hợp Thể Vạn Độc Phệ Tâm Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id044
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - doc
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cổ Trùng Bạo Phát
+    dang: cong
+    hoi: 2
+    scope: single
+    ma_hoa: true
+    effects: *id045
+    uy: 0.793
+    phi: 72
+- id: item.nam_viet_hk_cp_doc_cg8_a
+  ten: Đại Thừa Thái Cổ Độc Tôn Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id044
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - doc
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Cổ Trùng Bạo Phát
+    dang: cong
+    hoi: 2
+    scope: single
+    ma_hoa: true
+    effects: *id045
+    uy: 0.793
+    phi: 100
+- id: item.nam_viet_hk_cp_hop_hoan_cg5_a
+  ten: Xuân Phong Mị Tâm Khúc
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id046
+  - moc
+  - phong
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hop_hoan
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Hợp Hoan, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 7.88
+  bi_dong:
+    toc_do: 0.81
+    khi_huyet: 0.05
+    ho_the: 0.019
+    chi_so:
+      than_phap: 1.614
+      khi_van: 1.614
+- id: item.nam_viet_hk_cp_hop_hoan_cg6_a
+  ten: Luyện Hư Phù Dung Mị Quyết
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id046
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hop_hoan
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Hợp Hoan, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 9.45
+  bi_dong:
+    toc_do: 1.21
+    khi_huyet: 0.117
+    ho_the: 0.043
+    chi_so:
+      than_phap: 1.56
+      khi_van: 2.34
+- id: item.nam_viet_hk_cp_hop_hoan_cg7_a
+  ten: Hợp Thể Hồng Trần Như Mộng Kinh
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id046
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hop_hoan
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Hợp Hoan, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 14.7
+  bi_dong:
+    toc_do: 1.88
+    khi_huyet: 0.178
+    ho_the: 0.067
+    chi_so:
+      than_phap: 2.674
+      khi_van: 3.566
+- id: item.nam_viet_hk_cp_hop_hoan_cg8_a
+  ten: Đại Thừa Thái Cổ Tinh Hải Điển
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id046
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - hop_hoan
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Hợp Hoan, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  linh_luc: 23.1
+  bi_dong:
+    toc_do: 2.96
+    khi_huyet: 0.267
+    ho_the: 0.095
+    chi_so:
+      than_phap: 5.72
+      khi_van: 5.72
+- id: item.nam_viet_hk_cp_ma_huyet_cg5_a
+  ten: Huyết Sát Chân Kinh
+  loai: cong_phap
+  pham_cap: 7
+  canh_gioi: 5
+  he: &id047
+  - hoa
+  - am
+  hinh: *id003
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma_huyet
+  - ma
+  gia: 27800
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hóa Thần của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Tu La Phệ Huyết
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: &id048
+    - kind: bleed
+      turns: 2
+      ratio: 0.2
+      chance: 0.75
+    uy: 0.593
+    phi: 24
+- id: item.nam_viet_hk_cp_ma_huyet_cg6_a
+  ten: Luyện Hư Tu La Huyết Ma Kinh
+  loai: cong_phap
+  pham_cap: 10
+  canh_gioi: 6
+  he: *id047
+  hinh: *id005
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma_huyet
+  - ma
+  gia: 86000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Tu La Phệ Huyết
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: *id048
+    uy: 0.593
+    phi: 42
+- id: item.nam_viet_hk_cp_ma_huyet_cg7_a
+  ten: Hợp Thể Huyết Hải Cuồng Đào Điển
+  loai: cong_phap
+  pham_cap: 11
+  canh_gioi: 7
+  he: *id047
+  hinh: *id006
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma_huyet
+  - ma
+  gia: 235000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Tu La Phệ Huyết
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: *id048
+    uy: 0.593
+    phi: 72
+- id: item.nam_viet_hk_cp_ma_huyet_cg8_a
+  ten: Đại Thừa Thái Cổ Tu La Kinh
+  loai: cong_phap
+  pham_cap: 12
+  canh_gioi: 8
+  he: *id047
+  hinh: *id007
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  - ma_huyet
+  - ma
+  gia: 630000
+  mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  chieu:
+    ten: Tu La Phệ Huyết
+    dang: cong
+    hoi: 2
+    scope: spread
+    ma_hoa: true
+    effects: *id048
+    uy: 0.593
+    phi: 100

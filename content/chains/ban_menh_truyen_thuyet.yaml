@@ -1,0 +1,432 @@
+- id: chain.nam_viet_te_luyen_ban_menh
+  ten: Tế Luyện Bản Mệnh Chi Lộ
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_bm_chain1_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_bm_chain1_buoc_2
+    '3':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_bm_chain1_buoc_3
+- id: ev.nam_viet_bm_chain1_khai_mon
+  kind: su_kien
+  ten: Lão Thợ Rèn Chỉ Điểm Bản Mệnh
+  tags:
+    noi:
+    - phuong_thi
+    - thanh
+    - tran
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: false
+    not_flag: nv_bm_te_luyen_chain_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Tại một góc khuất cuối phường thị {dia_danh}, lão thợ rèn áo vải đang mài một thanh đoản kiếm không mũi bỗng ngẩng
+    đầu nhìn ngươi. Ánh mắt lão sắc như tia lửa lò: "Khí cơ Trúc Cơ đã vững, nhưng trong đan điền vẫn trống vắng một món Bản
+    mệnh pháp bảo gắn liền sinh mạng. Nếu hữu duyên, hãy theo chỉ dẫn của ta đi tìm nguyên phôi hợp ngũ hành."'
+  choices:
+  - text: Khom người thi lễ, tiếp nhận bản đồ tầm bảo của lão thợ
+    requires:
+      not_flag: nv_bm_te_luyen_chain_done
+    effects:
+    - start_chain: chain.nam_viet_te_luyen_ban_menh
+    - flag: nv_bm_te_luyen_chain_done
+    - stat:
+        khi_van: 1
+    - log: Lão thợ trao cho ngươi tấm thẻ trúc khắc vị trí cổ mạch, hành trình Tế Luyện Bản Mệnh Chi Lộ chính thức mở ra.
+  - text: Tự tin vào công pháp hiện tại, khước từ rồi rời đi
+    effects:
+    - time: 0.01
+    - log: Ngươi chắp tay từ tạ lão thợ rồi hòa vào dòng người tấp nập nơi phường thị.
+- id: ev.nam_viet_bm_chain1_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Chọn Nguyên Phôi Hợp Ngũ Hành
+  tags:
+    noi:
+    - khoang_mach
+    - hoang_da
+    - son_thuy
+  requires:
+    co_ban_menh: false
+  limits:
+    moi_run: 1
+  text: Theo dấu thẻ trúc tiến sâu vào cổ mạch {dia_danh}, trước mắt ngươi hiện ra một bệ đá tụ linh. Trên bệ đặt hai phôi
+    bảo khí Địa phẩm đang tỏa hào quang ngũ hành, nhưng bên cạnh có một con Cọp Xám U Minh đang gầm gừ canh giữ.
+  choices:
+  - text: Vận dụng kỹ nghệ luyện bảo, lặng lẽ thẩm định và thu lấy Nhị Hà Long Châu
+    check:
+      chi_so: ngo_tinh
+      do_kho: 14
+    success:
+    - add_item: item.nam_viet_nhi_ha_long_chau
+    - tu_vi: 3.0
+    - linh_thach:
+        so: 54
+    - kinh_nghiem_nghe:
+        luyen_bao: 20
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+    - log: Ngươi nhận ra mạch thủy lưu thông trong Nhị Hà Long Châu, khéo léo thu bảo mà không đánh động yêu thú.
+    failure:
+    - time: 0.02
+    - linh_thach:
+        so: 36
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+    - log: Linh khí dao động khiến yêu thú giật mình, ngươi đành rút lui với mảnh linh thạch vụn và manh mối lò cổ.
+  - text: Rút kiếm trực chiến Cọp Xám U Minh để đoạt Chày Giã Gạo Kim Cương
+    effects:
+    - combat: enemy.nam_viet_cop_xam_u_minh
+      muc: thuong
+    - add_item: item.nam_viet_chay_gia_gao_kim_cuong
+      if: won
+    - tu_vi: 3.2
+      if: won
+    - linh_thach:
+        so: 72
+      if: won
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+      if: won
+    - log: Đánh lui Cọp Xám U Minh, ngươi thu được Chày Giã Gạo Kim Cương làm nguyên phôi vững chắc.
+      if: won
+    - injury: 1
+      if: lost
+    - fail_chain: chain.nam_viet_te_luyen_ban_menh
+      if: lost
+    - log: Hung thú quá mạnh khiến ngươi trọng thương rút chạy, cơ duyên chọn phôi đành lỡ dở.
+      if: lost
+- id: ev.nam_viet_bm_chain1_buoc_2
+  kind: chien_dau
+  weight: 0
+  ten: Địa Hỏa Cổ Lô & Kẻ Tranh Bảo
+  tags:
+    noi:
+    - di_tich
+    - dong_phu
+    - son_thuy
+  requires:
+    co_ban_menh: false
+  limits:
+    moi_run: 1
+  text: Mang nguyên phôi tới Địa Hỏa Cổ Lô dưới lòng núi {dia_danh}, ngọn lửa xanh lục âm ỉ cháy suốt ngàn năm bỗng bùng lên.
+    Đúng lúc ngươi định khai lò ôn dưỡng phôi khí, một tên Đô Vật Tu Sĩ từ bóng tối xông ra quát lớn đòi cướp lò!
+  choices:
+  - text: Nghênh chiến Đô Vật Tu Sĩ, bảo vệ Địa Hỏa Cổ Lô
+    effects:
+    - combat: enemy.nam_viet_do_vat_tu_si
+      muc: tinh_anh
+    - tu_vi: 3.8
+      if: won
+    - linh_thach:
+        so: 72
+      if: won
+    - kinh_nghiem_nghe:
+        luyen_bao: 25
+      if: won
+    - stat:
+        dao_tam: 1
+      if: won
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+      if: won
+    - log: Đánh bại kẻ cướp lò, ngươi dùng Địa Hỏa gột rửa tạp chất trong nguyên phôi, sẵn sàng bước vào tĩnh tâm tế luyện.
+      if: won
+    - injury: 1
+      if: lost
+    - fail_chain: chain.nam_viet_te_luyen_ban_menh
+      if: lost
+    - log: Thế công của đối phương quá hung hãn, ngươi đành bỏ lại cổ lô để bảo toàn tính mạng.
+      if: lost
+  - text: Chủ động nhường cổ lô, âm thầm rút lui bảo toàn nguyên phôi
+    effects:
+    - fail_chain: chain.nam_viet_te_luyen_ban_menh
+    - log: Ngươi thu hồi nguyên phôi rút lui vào sương mù, chuỗi tế luyện tạm khép lại tại đây.
+- id: ev.nam_viet_bm_chain1_buoc_3
+  kind: su_kien
+  weight: 0
+  ten: Tĩnh Tâm Tế Luyện Tâm Quyết
+  tags:
+    noi:
+    - dong_phu
+    - linh_mach
+    - tong_mon
+  requires:
+    co_ban_menh: false
+  limits:
+    moi_run: 1
+  text: Bên dòng linh mạch thanh tịnh tại {dia_danh}, lão thợ rèn năm xưa bất ngờ hiện thân từ làn khói lam. Lão gật đầu tán
+    thưởng tâm chí kiên định của ngươi rồi truyền thụ bí quyết dẫn tinh huyết vào đan điền để lập Bản mệnh pháp bảo.
+  choices:
+  - text: Ngồi xếp bằng tĩnh tâm, lĩnh ngộ trọn vẹn Tế Luyện Tâm Quyết
+    check:
+      chi_so: dao_tam
+      do_kho: 15
+    success:
+    - tu_vi: 8.0
+    - linh_thach:
+        so: 90
+    - add_item: item.nam_viet_dd_pk_ho_tay_lien_hoa_tram
+    - stat:
+        dao_tam: 2
+        than_thuc: 1
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+    - log: Tâm thần hòa quyện cùng thiên địa, lão thợ tặng thêm Hồ Tây Liên Hoa Trâm để ngươi tùy nghi chọn làm Bản mệnh hoặc
+        thôn phệ.
+    failure:
+    - tu_vi: 5.5
+    - linh_thach:
+        so: 72
+    - stat:
+        dao_tam: 1
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+    - log: Dù chưa lĩnh ngộ hết tầng sâu nhất, ngươi vẫn nắm vững phép tĩnh tâm tế luyện Bản mệnh pháp bảo.
+  - text: Chắp tay bái biệt lão thợ, giữ tinh lực tự mình khai mở Bản mệnh sau
+    effects:
+    - tu_vi: 5.5
+    - linh_thach:
+        so: 72
+    - stat:
+        khi_van: 2
+    - advance_chain: chain.nam_viet_te_luyen_ban_menh
+    - log: Ngươi ghi nhớ lời dặn giữ thọ nguyên gấp đôi lượng tinh huyết cần đốt trước khi chính thức tế luyện.
+- id: chain.nam_viet_duong_khi_sinh_linh
+  ten: Dưỡng Khí Sinh Linh
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_bm_chain2_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_bm_chain2_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 4
+      encounter: ev.nam_viet_bm_chain2_buoc_3
+- id: ev.nam_viet_bm_chain2_khai_mon
+  kind: su_kien
+  ten: Tiếng Ngân Bản Mệnh Trong Đan Điền
+  tags:
+    noi:
+    - linh_mach
+    - dong_phu
+    - tong_mon
+    canh_gioi:
+    - 3
+    - 7
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_duong_khi_chain_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Trong đêm tĩnh tọa tại {dia_danh}, Bản mệnh pháp bảo đang nằm yên trong đan điền bỗng phát ra tiếng ngân thanh thúy
+    như chuông cổ. Một tia linh tính mơ hồ khẽ rung động, chỉ hướng về những cổ bia khắc thần văn nơi thâm sơn.
+  choices:
+  - text: Thuận theo cảm ứng, khởi hành tôi luyện tâm huyết và sinh linh cho Bản mệnh
+    requires:
+      not_flag: nv_bm_duong_khi_chain_done
+    effects:
+    - start_chain: chain.nam_viet_duong_khi_sinh_linh
+    - flag: nv_bm_duong_khi_chain_done
+    - stat:
+        dao_tam: 1
+    - log: Bản mệnh pháp bảo khẽ tỏa ấm áp trong đan điền, hành trình Dưỡng Khí Sinh Linh đã mở ra.
+  - text: Thu liễm thần thức, chuyên tâm vào tu luyện thường nhật
+    effects:
+    - time: 0.01
+    - log: Ngươi bình ổn lại tâm thần, tiếng ngân trong đan điền dần lắng xuống.
+- id: ev.nam_viet_bm_chain2_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Cổ Bia Thần Văn Bản Mệnh
+  tags:
+    noi:
+    - di_tich
+    - son_thuy
+    - phe_tich
+  requires:
+    co_ban_menh: true
+  limits:
+    moi_run: 1
+  text: Trước vách đá Ngũ Hành tại {dia_danh}, những đường vân cổ tự như rồng bay phượng múa đang phát sáng đồng điệu với
+    Bản mệnh pháp bảo của ngươi. Bỗng đất đá rung chuyển, một con Thạch Tinh Ngũ Hành trồi lên chắn trước bia đá!
+  choices:
+  - text: Vận dụng ngộ tính đọc thẳng thần văn bản mệnh giữa uy áp của Thạch Tinh
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - tu_vi: 20
+    - linh_thach:
+        so: 240
+    - stat:
+        than_thuc: 2
+        ngo_tinh: 1
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+    - log: Ngươi lĩnh ngộ được nguyên lý khắc văn Liệt và Kim Chung lên Bản mệnh, Thạch Tinh tự động lùi lại nhường lối.
+    failure:
+    - time: 0.03
+    - linh_thach:
+        so: 120
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+    - log: Thần văn quá huyền ảo khiến thần thức mỏi mệt, ngươi chỉ kịp ghi nhớ phần đại cương.
+  - text: Tế xuất Bản mệnh pháp bảo, đánh bại Thạch Tinh Ngũ Hành
+    effects:
+    - combat: enemy.nam_viet_thach_tinh_ngu_hanh
+      muc: tinh_anh
+    - tu_vi: 24
+      if: won
+    - linh_thach:
+        so: 240
+      if: won
+    - stat:
+        can_cot: 1
+        than_thuc: 1
+      if: won
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+      if: won
+    - log: Bản mệnh tung hoành đánh tan Thạch Tinh, tâm huyết cộng hưởng tăng tiến rõ rệt!
+      if: won
+    - injury: 1
+      if: lost
+    - fail_chain: chain.nam_viet_duong_khi_sinh_linh
+      if: lost
+    - log: Thạch Tinh đập nát thế công khiến Bản mệnh chấn động, ngươi phải rút lui điều tức.
+      if: lost
+- id: ev.nam_viet_bm_chain2_buoc_2
+  kind: chien_dau
+  weight: 0
+  ten: Trừ Tà Khí & Phá Thuật Đoạt Bảo
+  tags:
+    canh_gioi:
+    - 4
+    - 7
+    noi:
+    - quan_ai
+    - hoang_da
+    - di_tich
+  requires:
+    co_ban_menh: true
+  limits:
+    moi_run: 1
+  text: Trên đường tìm Chân Hỏa để dưỡng giai Bản mệnh qua {dia_danh}, một Chiến Binh Champa Cổ Ảnh toàn thân quấn tà khí
+    bỗng chặn đường. Hắn thi triển cấm thuật hòng đánh nứt liên kết Bản mệnh trong cơ thể ngươi!
+  choices:
+  - text: Toàn lực nghênh chiến, dùng Bản mệnh chém tan tà khí
+    effects:
+    - combat: enemy.nam_viet_chien_binh_cham_co
+      muc: tinh_anh
+    - tu_vi: 50
+      if: won
+    - linh_thach:
+        so: 650
+      if: won
+    - add_item: item.nam_viet_km_chi_linh_kiem_hoan
+      if: won
+    - stat:
+        dao_tam: 2
+      if: won
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+      if: won
+    - log: Tà khí tan biến dưới uy thế Bản mệnh, ngươi thu được Chi Linh Kiếm Hoàn Tiên phẩm làm tư lương dưỡng bảo.
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_duong_khi_sinh_linh
+      if: lost
+    - log: Tà thuật phản chấn khiến Bản mệnh bị tổn thương, ngươi đành độn thổ thoát thân.
+      if: lost
+  - text: Giữ vững đạo tâm, kết trận hộ thân phá giải tà ấn từ xa
+    check:
+      chi_so: dao_tam
+      do_kho: 20
+    success:
+    - tu_vi: 40
+    - linh_thach:
+        so: 490
+    - stat:
+        dao_tam: 2
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+    - log: Đạo tâm bất động khiến tà khí tự tan, Bản mệnh pháp bảo càng thêm thuần khiết.
+    failure:
+    - injury: 1
+    - fail_chain: chain.nam_viet_duong_khi_sinh_linh
+    - log: Tà khí xâm nhập kinh mạch làm ngươi trọng thương rút lui, hành trình tạm dừng.
+- id: ev.nam_viet_bm_chain2_buoc_3
+  kind: su_kien
+  weight: 0
+  ten: Chân Hỏa Linh Tuyền — Nâng Tầm Khí Linh
+  tags:
+    canh_gioi:
+    - 5
+    - 7
+    noi:
+    - linh_mach
+    - dong_phu
+    - bi_canh
+  requires:
+    co_ban_menh: true
+  limits:
+    moi_run: 1
+  text: Tại hồ Chân Hỏa Linh Tuyền sâu trong lòng đất {dia_danh}, Bản mệnh pháp bảo tự động bay ra lơ lửng giữa dòng hỏa tuyền
+    tinh thuần. Ngay khoảnh khắc khí linh sắp thành hình, một luồng Hư Không Tâm Ma từ đáy đan điền trỗi dậy thử thách chủ
+    nhân!
+  choices:
+  - text: Dẫn Bản mệnh trực diện trảm diệt Hư Không Tâm Ma
+    effects:
+    - combat: enemy.nam_viet_hu_khong_tam_ma
+      muc: tinh_anh
+    - tu_vi: 12
+      if: won
+    - linh_thach:
+        so: 1900
+      if: won
+    - add_item: item.nam_viet_dp_truong_sinh_thao_dan
+      if: won
+    - stat:
+        dao_tam: 3
+        than_thuc: 2
+      if: won
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+      if: won
+    - log: Tâm ma tiêu tán, Bản mệnh pháp bảo phát ra thanh âm như phượng gáy, khí linh chân chính thức tỉnh!
+      if: won
+    - injury: 2
+      if: lost
+    - fail_chain: chain.nam_viet_duong_khi_sinh_linh
+      if: lost
+    - log: Tâm ma quấy nhiễu khiến Chân Hỏa phản phệ, ngươi phải thu bảo rút khỏi linh tuyền.
+      if: lost
+  - text: Dùng đạo tâm kiên định điều hòa Chân Hỏa, hoàn tất nghi thức dưỡng linh
+    check:
+      chi_so: dao_tam
+      do_kho: 22
+    success:
+    - tu_vi: 10
+    - linh_thach:
+        so: 1600
+    - stat:
+        dao_tam: 3
+        khi_van: 2
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+    - log: Chân Hỏa nhu hòa bao bọc Bản mệnh, khí linh ngưng tụ thành hình, sẵn sàng cho con đường Dưỡng Giai và Tế Huyết.
+    failure:
+    - tu_vi: 100
+    - time: 0.05
+    - advance_chain: chain.nam_viet_duong_khi_sinh_linh
+    - log: Linh tuyền dần cạn lực trước khi khí linh viên mãn, nhưng Bản mệnh vẫn thu được lượng lớn tinh hoa.

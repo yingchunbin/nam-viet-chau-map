@@ -1,0 +1,1420 @@
+- id: enemy.truong_lao
+  ten: Trưởng lão tông môn
+  loai: tu_si
+  kieu: phap
+  canh_gioi: 3
+  muc: tinh_anh
+  chieu:
+  - chieu.phap_tuong
+  roi:
+  - linh_thach: 300
+  - tu_vi: 3
+  - roi_quy: item.thu_thuy_kiem_quyet
+    if:
+      quoc_gia: dai_viet
+  - roi_quy: item.kho_moc_phung_xuan_quyet
+    if:
+      quoc_gia: gia_dinh
+  - roi_quy: item.ly_hoa_hoan_dao
+    if:
+      quoc_gia: tay_nguyen
+  - roi_quy: item.liet_dia_quyen
+    if:
+      quoc_gia: nam_hai
+  - roi_quy: item.cuu_tiet_truc_tien
+    if:
+      quoc_gia: hoan_thuan
+  - roi_quy: item.long_ho_dan
+    if:
+      canh_gioi: == 3
+  - roi_quy: item.quy_hai_kinh
+  - roi_quy: item.tu_di_gioi
+    uu_tien: 0.5
+  - add_item: item.uan_dan_lo
+    if:
+      ngau_nhien: 0.1
+- id: enemy.chuong_mon
+  ten: Chưởng môn
+  loai: tu_si
+  kieu: phap
+  canh_gioi: 4
+  muc: boss
+  chieu:
+  - chieu.phap_tuong
+  - chieu.linh_vuc
+  roi:
+  - linh_thach: 1500
+  - tu_vi: 5
+  - roi_quy: item.vinh_trieu_chuong
+    if:
+      quoc_gia: dai_viet
+  - roi_quy: item.phu_tang_than_moc
+    if:
+      quoc_gia: gia_dinh
+  - roi_quy: item.liet_duong_than_kich
+    if:
+      quoc_gia: tay_nguyen
+  - roi_quy: item.ban_son_an
+    if:
+      quoc_gia: nam_hai
+  - roi_quy: item.bat_bao_kim_chung
+    if:
+      quoc_gia: hoan_thuan
+  - roi_quy: item.huyen_anh_dan
+    if:
+      canh_gioi: == 4
+  - roi_quy: item.cuu_pham_lien_dai
+  - roi_quy: item.kim_than_phap_tuong
+  - roi_quy: item.dp_van_tam_dan
+  - add_item: item.boi_anh_dan
+    if:
+      ngau_nhien: 0.06
+  - roi_quy: item.tran_ban_thien_cuong_toa_linh
+- id: npc.phu_son_lao_nhan
+  loai: cao_nhan
+  ten: Lạc Thanh Sơn
+  goi: Phụ Sơn Lão Nhân
+  gioi_tinh: nam
+  kieu: tan_tu
+  ngoi: lão
+  tuoi:
+  - 1300
+  - 1500
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  pham_chat: kha
+  dich: enemy.phu_son_lao_nhan
+  tam_tinh:
+    trong_nghia: 4
+  que_id: dd.thang_long
+  tinh: Tán tu Hóa Thần Đại viên mãn, tạp linh căn, tu bằng gánh củi mà lên tới đỉnh.
+    Ba trăm năm nay sống ở Tam Mộc Thôn như một ông tiều, ghét nhất kẻ cậy mạnh hiếp
+    yếu.
+  muon: Không phi thăng được thì gánh củi tới ngày nhắm mắt.
+  bi_mat: Túi thêu chỉ vàng đầu đòn gánh là mồi. Kẻ cướp nào chặn lão đều phải gánh
+    thử một lần.
+  loi_gap: 'Lão già đặt gánh củi xuống, lau mồ hôi: "Đường núi dài, gánh nặng. Đi
+    cùng một quãng chứ?"'
+- id: npc.kieu_vien_son
+  loai: su_mon
+  vai: su_phu
+  ten: Kiều Viễn Sơn
+  goi: trưởng lão chủ chiến Thanh Vân
+  gioi_tinh: nam
+  kieu: kiem
+  ngoi: lão
+  tuoi:
+  - 180
+  - 220
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.truong_lao
+  tinh_cach: nghiem
+  nghe: luyen_bao
+  tam_tinh:
+    trong_nghia: 3
+  the_luc_id: dd.yen_tu
+  tinh: Trưởng lão trẻ chủ chiến. Dạy kiếm nhanh, hay kéo đồ đệ ra trận.
+  muon: Một trận đánh để Đại Việt thôi mua đan theo giá Gia Định.
+  loi_gap: 'Kiều Viễn Sơn rút kiếm chém đứt một cành tùng, không nhìn ai: "Kiếm của
+    Thanh Vân là để dùng, không phải để treo."'
+- id: npc.pho_thanh_nghi
+  loai: su_mon
+  vai: su_phu
+  ten: Phó Thanh Nghi
+  goi: nữ trưởng lão giữ hòa ước
+  gioi_tinh: nu
+  kieu: kiem
+  ngoi: bà
+  tuoi:
+  - 380
+  - 450
+  canh_gioi:
+  - 4
+  - 4
+  dich: enemy.chuong_mon
+  tinh_cach: che_cho
+  tam_tinh:
+    trong_nghia: 4
+  the_luc_id: dd.yen_tu
+  tinh: Nghiêm, ít khen, che chở đồ đệ trước tông quy.
+  muon: Giữ hòa ước năm 2.800 thêm một đời nữa.
+  loi_gap: 'Phó Thanh Nghi đặt chén trà xuống: "Đồ đệ của ta sai thì ta phạt. Người
+    khác muốn phạt thì đến tìm ta."'
+- id: npc.tan_mac
+  loai: su_mon
+  vai: dong_mon
+  ten: Tần Mặc
+  goi: đại sư huynh Thanh Vân
+  gioi_tinh: nam
+  kieu: kiem
+  tuoi:
+  - 24
+  - 28
+  canh_gioi:
+  - 2
+  - 2
+  tam_tinh:
+    trong_nghia: 4
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.yen_tu
+  tinh: Đại sư huynh chính trực, ai cũng quý.
+  muon: Che cho các sư đệ, sư muội tới ngày họ tự đứng được.
+  bi_mat: Nếu chiến tranh nổ, hắn sẽ là người đầu tiên xung trận, và rất dễ không
+    về.
+  loi_gap: 'Tần Mặc vỗ vai ngươi, cười rộng: "Sư đệ mới à? Có gì không hiểu cứ hỏi
+    ta. Đừng hỏi Mộ Dung, hắn cắn người."'
+- id: npc.nam_cung_linh
+  loai: su_mon
+  vai: dong_mon
+  ten: Nam Cung Linh
+  goi: tiểu thư Nam Cung gia
+  gioi_tinh: nu
+  kieu: kiem
+  ngoi: nàng
+  tuoi:
+  - 16
+  - 17
+  canh_gioi:
+  - 1
+  - 1
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 1
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.yen_tu
+  que_id: dd.hoang_lien_kiem_tong
+  tinh: Con gái Nam Cung gia chủ hòa, vị hôn thê của Mộ Dung Triệt.
+  muon: Thoát khỏi hôn ước.
+  bi_mat: Đã định bỏ trốn khỏi tông trước ngày cưới, chỉ còn thiếu một người giúp.
+  loi_gap: 'Nam Cung Linh kéo ngươi vào góc khuất: "Ngươi là người mới, chưa ai mua
+    chuộc được. Tốt. Sau này có việc, ta tìm ngươi."'
+- id: npc.tong_ban_ha
+  loai: su_mon
+  vai: su_phu
+  ten: Tống Bán Hạ
+  goi: đan sư già Đan Hà Cốc
+  gioi_tinh: nam
+  kieu: phap
+  ngoi: lão
+  tuoi:
+  - 260
+  - 300
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.truong_lao
+  tinh_cach: nghiem
+  nghe: luyen_dan
+  tam_tinh:
+    trong_nghia: 3
+  the_luc_id: dd.that_son_ma_phai
+  tinh: Mê đan, ngây ngô thế sự. Dạy đan giỏi nhất cốc, không che chở được ai.
+  muon: Một lò đan chưa ai luyện thành.
+  loi_gap: 'Tống Bán Hạ dí một nắm thảo dược vào mũi ngươi: "Ngửi đi. Ngửi ra mấy
+    vị? Không ra thì đừng làm đồ đệ ta."'
+- id: npc.tu_ma_lan
+  loai: su_mon
+  vai: su_phu
+  ten: Tư Mã Lan
+  goi: trưởng lão Tư Mã gia
+  gioi_tinh: nu
+  kieu: phap
+  ngoi: bà
+  tuoi:
+  - 190
+  - 240
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.truong_lao
+  tinh_cach: loi_dung
+  nghe: luyen_dan
+  tam_tinh:
+    trong_loi: 4
+  the_luc_id: dd.that_son_ma_phai
+  que_id: dd.cuu_long_thuy_tong
+  tinh: Xuất thân Tư Mã gia, nối với thương hội. Cho tài nguyên nhiều, mọi thứ đều
+    có giá.
+  muon: Đưa Tư Mã gia lên ngồi ngang với họ Hà.
+  loi_gap: 'Tư Mã Lan lật sổ sách, không ngẩng lên: "Đồ đệ của ta không thiếu linh
+    thạch. Chỉ cần nhớ ai cho."'
+- id: npc.phung_tu_uyen
+  loai: su_mon
+  vai: dong_mon
+  ten: Phùng Tử Uyển
+  goi: sư tỷ Đan Hà Cốc
+  gioi_tinh: nu
+  kieu: phap
+  ngoi: nàng
+  tuoi:
+  - 22
+  - 26
+  canh_gioi:
+  - 2
+  - 2
+  tam_tinh:
+    hiem: 3
+    trong_loi: 1
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.that_son_ma_phai
+  tinh: 'Sư tỷ giỏi, đố kỵ. Hãm hại kiểu đan đạo: tráo dược liệu, đổ lỗi nổ lò.'
+  muon: Đứng trên Ôn Như Ngọc, dù chỉ một lần.
+  bi_mat: Lò đan nổ năm xưa làm chết một sư muội là do nàng tráo dược.
+  loi_gap: 'Phùng Tử Uyển cười ngọt: "Sư đệ mới à? Dược liệu của sư đệ, cứ để sư tỷ
+    giữ giúp."'
+- id: npc.hua_tieu_an
+  loai: su_mon
+  vai: dong_mon
+  ten: Hứa Tiểu An
+  goi: sư đệ phàm xuất thân
+  gioi_tinh: nam
+  kieu: phap
+  tuoi:
+  - 14
+  - 16
+  canh_gioi:
+  - 1
+  - 1
+  pham_chat: pham
+  tam_tinh:
+    trong_nghia: 4
+  dich: enemy.tan_tu_tham_lam
+  the_luc_id: dd.that_son_ma_phai
+  tinh: Phàm nhân xuất thân, linh căn kém, tốt bụng.
+  muon: Đủ tiền gửi về cho mẹ già.
+  bi_mat: Biết mình sẽ già và chết trước mọi người, nên cố cười nhiều hơn.
+  loi_gap: 'Hứa Tiểu An chìa ra nửa cái bánh bao: "Sư huynh ăn đi, ta ăn rồi." Bụng
+    cậu kêu ọc ọc.'
+- id: npc.hach_lien_ho
+  loai: su_mon
+  vai: su_phu
+  ten: Hách Liên Hổ
+  goi: phong chủ Chiến Phong
+  gioi_tinh: nam
+  kieu: ma
+  ngoi: lão
+  tuoi:
+  - 300
+  - 380
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.ma_dau
+  tinh_cach: che_cho
+  tam_tinh:
+    trong_nghia: 3
+    hiem: 1
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Trấn ải ba trăm năm. Ma tu nhưng là anh hùng ải, trọng người dám đánh.
+  muon: Ải không vỡ trong đời lão.
+  loi_gap: 'Hách Liên Hổ ném cho ngươi một thanh đao cùn: "Ra ải đứng một đêm. Còn
+    sống thì về đây gọi ta là sư phụ."'
+- id: npc.am_cuu_u
+  loai: su_mon
+  vai: su_phu
+  ten: Âm Cửu U
+  goi: phong chủ Âm Phong
+  gioi_tinh: nam
+  kieu: ma
+  ngoi: lão
+  tuoi:
+  - 470
+  - 495
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.ma_dau
+  tinh_cach: an_y
+  nghe: luyen_dan
+  tam_tinh:
+    hiem: 4
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Trung thành với Lệ Vô Thương. Rất tốt với đồ đệ, cho công pháp quý.
+  muon: Sống tiếp.
+  bi_mat: Thân thể sắp mục. Lão nhận đồ đệ để đoạt xá.
+  loi_gap: 'Âm Cửu U nhìn ngươi bằng đôi mắt đục như nước giếng, giọng khàn: "Căn
+    cốt tốt. Rất tốt. Lại đây, để vi sư xem kỹ."'
+- id: npc.doc_co_anh
+  loai: su_mon
+  vai: dong_mon
+  ten: Độc Cô Ảnh
+  goi: sư tỷ nhà Độc Cô
+  gioi_tinh: nu
+  kieu: ma
+  ngoi: nàng
+  tuoi:
+  - 22
+  - 26
+  canh_gioi:
+  - 2
+  - 2
+  tam_tinh:
+    trong_nghia: 3
+  dich: enemy.ma_tu_hut_mau
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Lạnh, trung với Lệ Vô Thương, đã hứa thì giữ.
+  muon: Nhà Độc Cô không phải quỳ trước ai.
+  bi_mat: Biết chuyện huyết tế một thành mà Lệ Vô Thương đang chuẩn bị.
+  loi_gap: 'Độc Cô Ảnh lướt qua, chỉ để lại một câu: "Ở đây, ai yếu thì chết. Đừng
+    chết trước mặt ta."'
+- id: npc.lenh_ho_dat
+  loai: su_mon
+  vai: dong_mon
+  ten: Lệnh Hồ Dật
+  goi: con tin nhà Lệnh Hồ
+  gioi_tinh: nam
+  kieu: ma
+  tuoi:
+  - 17
+  - 19
+  canh_gioi:
+  - 1
+  - 1
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 1
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Con tin nhà Lệnh Hồ (theo Liệt Dương), cười nhiều, nói ít điều thật.
+  muon: Sống sót tới ngày dư đảng Liệt Dương trở về.
+  bi_mat: Là gián điệp của dư đảng Liệt Dương trong Huyết Sát Tông. Cần một người
+    che.
+  loi_gap: 'Lệnh Hồ Dật nháy mắt: "Người mới à? Đừng tin ai ở đây. Kể cả ta."'
+- id: npc.hue_chan
+  loai: su_mon
+  vai: su_phu
+  ten: Huệ Chân
+  goi: thủ tọa La Hán Đường
+  gioi_tinh: nam
+  kieu: tang
+  ngoi: sư
+  tuoi:
+  - 250
+  - 320
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.vo_tang_tru_ta
+  tinh_cach: nghiem
+  nghe: che_phu
+  tam_tinh:
+    trong_nghia: 3
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Trừ tà, sắt đá.
+  muon: Không còn một miếu tà thần nào trên đất Viêm.
+  loi_gap: 'Huệ Chân dựng thiền trượng xuống đá, tiếng vang dội cả sân: "Phật pháp
+    không phải để nói. Là để trừ."'
+- id: npc.lieu_tran
+  loai: su_mon
+  vai: su_phu
+  ten: Liễu Trần
+  goi: tăng coi tàng kinh
+  gioi_tinh: nam
+  kieu: tang
+  ngoi: sư
+  tuoi:
+  - 280
+  - 340
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.vo_tang_tru_ta
+  tinh_cach: che_cho
+  nghe: che_phu
+  tam_tinh:
+    trong_nghia: 4
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Tăng phái độ hóa bị dồn ra coi tàng kinh. Hiền, hay giấu người.
+  muon: Một ngày phái độ hóa được nói lại trong chánh điện.
+  bi_mat: Sau giá kinh có một gian hầm, trong đó là mấy tín đồ Xà Nương được sư giấu
+    đi.
+  loi_gap: 'Liễu Trần phủi bụi một quyển kinh: "Ở đây ít người tới. Con muốn đọc gì
+    cứ đọc, chỉ đừng hỏi phía sau giá kinh có gì."'
+- id: npc.minh_phap
+  loai: su_mon
+  vai: dong_mon
+  ten: Minh Pháp
+  goi: sư huynh trừ tà
+  gioi_tinh: nam
+  kieu: tang
+  ngoi: sư
+  tuoi:
+  - 24
+  - 28
+  canh_gioi:
+  - 2
+  - 2
+  tam_tinh:
+    trong_nghia: 2
+    hiem: 1
+  dich: enemy.vo_tang_tru_ta
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Cuồng tín, thật lòng tin mình đang cứu dân.
+  muon: Đập ngôi miếu tà thần thứ một trăm.
+  loi_gap: 'Minh Pháp nhìn ngươi từ đầu tới chân: "Trên người sư đệ có mùi khói hương
+    lạ. Ngày mai theo ta đi trừ tà."'
+- id: npc.a_man
+  loai: su_mon
+  vai: dong_mon
+  ten: A Mãn
+  goi: tiểu sa di
+  gioi_tinh: nam
+  kieu: tang
+  tuoi:
+  - 12
+  - 14
+  canh_gioi:
+  - 1
+  - 1
+  tam_tinh:
+    trong_nghia: 4
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Tiểu sa di lanh lợi, thích nghe kinh, sợ nước.
+  muon: Được nghe kinh mãi.
+  bi_mat: Là Viên tộc hóa hình lẻn vào chùa nghe kinh. Lộ ra thì cả chùa phải chọn.
+  loi_gap: 'A Mãn ngồi vắt vẻo trên xà nhà, gãi tai: "Sư huynh mới! Sư huynh có quả
+    gì không?"'
+- id: npc.thac_bat_kinh
+  loai: su_mon
+  seat: leader
+  vai: su_phu
+  ten: Thác Bạt Kình
+  goi: tông chủ Huyền Vũ Môn
+  gioi_tinh: nam
+  kieu: phap
+  ngoi: lão
+  tuoi:
+  - 600
+  - 700
+  canh_gioi:
+  - 4
+  - 4
+  dich: enemy.chuong_mon
+  tinh_cach: loi_dung
+  nghe: luyen_bao
+  tam_tinh:
+    trong_loi: 2
+    trong_nghia: 1
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: Cháu lão tổ, già, bảo thủ. Nhận đồ đệ để giữ quyền chọn người kế.
+  muon: Người kế lão tổ phải do lão chọn.
+  loi_gap: 'Thác Bạt Kình chống gậy, mắt khép hờ: "Muốn làm đồ đệ ta? Được. Đồ đệ
+    ta đi đâu, nói gì, ta phải biết."'
+- id: npc.uy_tri_han
+  loai: su_mon
+  vai: su_phu
+  ten: Úy Trì Hàn
+  goi: trưởng lão tuần biên
+  gioi_tinh: nam
+  kieu: phap
+  ngoi: lão
+  tuoi:
+  - 210
+  - 260
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.truong_lao
+  tinh_cach: buong_tha
+  tam_tinh:
+    trong_loi: 2
+    trong_nghia: 2
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: Trưởng lão tuần biên, thực dụng, sẵn sàng đưa người ngoài lên làm người kế.
+  muon: Nam Hải còn đứng được sau khi lão tổ tọa hóa.
+  loi_gap: 'Úy Trì Hàn vứt cho ngươi bản đồ biên giới: "Ta không có thời gian dạy.
+    Tự đi, tự học, sống sót thì về kể ta nghe."'
+- id: npc.han_thu_thanh
+  loai: su_mon
+  vai: su_phu
+  ten: Hàn Thủ Thành
+  goi: trưởng lão trận đường
+  gioi_tinh: nam
+  kieu: phap
+  ngoi: lão
+  tuoi:
+  - 280
+  - 330
+  canh_gioi:
+  - 3
+  - 3
+  dich: enemy.truong_lao
+  tinh_cach: nghiem
+  nghe: tran_phap
+  tam_tinh:
+    trong_nghia: 3
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: Ba trăm năm giữ hộ sơn đại trận, thuộc từng lá trận kỳ trên núi. Ít lời, ghét
+    kẻ khắc ẩu.
+  muon: Hộ sơn đại trận còn đứng sau khi lão tổ tọa hóa.
+  loi_gap: 'Hàn Thủ Thành không ngẩng lên, tay vẫn khắc: "Trận hở một nét là cả núi
+    chết. Học thì học cho kỹ, không thì về."'
+- id: npc.thach_kien
+  loai: su_mon
+  vai: dong_mon
+  ten: Thạch Kiên
+  goi: sư huynh thể tu
+  gioi_tinh: nam
+  kieu: the_tu
+  tuoi:
+  - 23
+  - 27
+  canh_gioi:
+  - 2
+  - 2
+  tam_tinh:
+    trong_nghia: 4
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: Thể tu, lì, trung, không giỏi nói.
+  muon: Đứng chắn trước cổng núi tới hơi thở cuối cùng.
+  loi_gap: Thạch Kiên gật đầu với ngươi một cái. Rồi thêm một cái nữa. Rồi thôi.
+- id: npc.ha_hau_nhu
+  loai: su_mon
+  vai: dong_mon
+  ten: Hạ Hầu Nhu
+  goi: tiểu thư Hạ Hầu gia
+  gioi_tinh: nu
+  kieu: phap
+  ngoi: nàng
+  tuoi:
+  - 15
+  - 17
+  canh_gioi:
+  - 1
+  - 1
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 2
+  dich: enemy.de_tu_noi_mon
+  the_luc_id: dd.truong_sa_ba_binh
+  que_id: dd.truong_sa_long_mon_cac
+  tinh: Con gái Hạ Hầu Chiêu, gửi lên núi học. Vừa là con tin vừa là cầu nối Tây Minh.
+  muon: Về nhà mà không phải mang theo một bức mật thư nào.
+  bi_mat: Mỗi tháng đều gửi thư về Lạc Đao Thành, kể chuyện trên núi cho cha.
+  loi_gap: 'Hạ Hầu Nhu khẽ cúi chào, giọng mang âm Tây Minh: "Sư huynh từ đâu tới?
+    Ta từ Lạc Đao Thành, bên kia biển."'
+- id: npc.tham_kinh_loi
+  loai: su_mon
+  seat: ancestor
+  ten: Thẩm Kinh Lôi
+  goi: Thanh Vân Kiếm Tôn
+  gioi_tinh: nam
+  kieu: kiem
+  ngoi: lão
+  tuoi:
+  - 1300
+  - 1500
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  dich: enemy.thai_thuong_truong_lao
+  tam_tinh:
+    trong_nghia: 2
+    hiem: 1
+  the_luc_id: dd.yen_tu
+  tinh: Lão tổ Thanh Vân, Hóa Thần Đại viên mãn. Chủ chiến, nóng, không chịu nổi việc
+    Đại Việt mua đan theo giá Gia Định.
+  muon: Một trận để thiên hạ nhớ lại kiếm Thanh Vân.
+  loi_gap: 'Kiếm khí trên đỉnh Thanh Vân rạch mây làm đôi. Thẩm Kinh Lôi không quay
+    lại: "Hòa ước? Giấy thì cháy được."'
+- id: npc.luc_tung_nien
+  loai: su_mon
+  seat: leader
+  ten: Lục Tùng Niên
+  goi: tông chủ Thanh Vân
+  gioi_tinh: nam
+  kieu: kiem
+  ngoi: ông
+  tuoi:
+  - 600
+  - 700
+  canh_gioi:
+  - 4
+  - 4
+  dich: enemy.chuong_mon
+  tam_tinh:
+    trong_nghia: 3
+  the_luc_id: dd.yen_tu
+  tinh: Người ký hòa ước năm 2.800. Giữ hòa, chịu tiếng hèn trong tông.
+  muon: Giữ hòa ước tới khi lão tổ chịu thôi.
+  loi_gap: 'Lục Tùng Niên gấp tờ hòa ước cũ, cất vào tay áo: "Đánh thì dễ. Nuôi một
+    tông sau trận đánh mới khó."'
+- id: npc.ha_tram
+  loai: su_mon
+  seat: ancestor
+  ten: Hà Trầm
+  goi: Bách Thảo Lão Tổ
+  gioi_tinh: nam
+  kieu: phap
+  ngoi: lão
+  tuoi:
+  - 1500
+  - 1700
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  dich: enemy.thai_thuong_truong_lao
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 1
+  the_luc_id: dd.that_son_ma_phai
+  tinh: Lão tổ Đan Hà, Hóa Thần Đại viên mãn, tử quan đã ba trăm năm. Chỉ ra khi tông
+    sắp diệt.
+  muon: Một viên đan chưa ai luyện thành.
+  loi_gap: 'Cửa tử quan hé ra một khe. Mùi thuốc ba trăm năm tràn ra cả cốc. Hà Trầm
+    chỉ hỏi: "Lò nào đang cháy?"'
+- id: npc.ha_thanh_y
+  loai: su_mon
+  seat: leader
+  ten: Hà Thanh Y
+  goi: cốc chủ Đan Hà
+  gioi_tinh: nu
+  kieu: phap
+  ngoi: bà
+  tuoi:
+  - 500
+  - 600
+  canh_gioi:
+  - 4
+  - 4
+  dich: enemy.chuong_mon
+  tam_tinh:
+    trong_loi: 2
+    trong_nghia: 1
+  the_luc_id: dd.that_son_ma_phai
+  tinh: Giữ hòa bằng tiền. Đứng giữa thương hội và thế gia.
+  muon: Đan Hà không cần kiếm, chỉ cần ai cũng nợ Đan Hà.
+  bi_mat: Bí mật luyện Diên Thọ Đan cho Huyền Vũ Lão Tổ của Nam Hải.
+  loi_gap: 'Hà Thanh Y lật sổ, không ngẩng lên: "Ngươi muốn gì, cứ nói giá. Ở Đan
+    Hà, cái gì cũng có giá."'
+- id: npc.than_do_hoang
+  loai: su_mon
+  seat: ancestor
+  ten: Thân Đồ Hoang
+  goi: Huyết Thành Lão Tổ
+  gioi_tinh: nam
+  kieu: ma
+  ngoi: lão
+  tuoi:
+  - 1850
+  - 1950
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  dich: enemy.thai_thuong_truong_lao
+  tam_tinh:
+    hiem: 2
+    trong_loi: 1
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Lão tổ Huyết Sát, Hóa Thần Đại viên mãn. Năm 2.620 dựng huyết trận chặn thú
+    triều giữ Uy Vân Kinh, đổi cho ma tông vị trí hộ quốc. Thọ nguyên sắp cạn, ngày
+    ngày ngâm mình trong ao máu cầm hơi.
+  muon: Thêm trăm năm nữa. Máu một thành có lẽ đủ.
+  bi_mat: 'Dã sử nói đúng: thú triều năm ấy do chính lão dụ tới.'
+  loi_gap: 'Dưới chân núi có một ao máu, lão già khô như que củi ngâm tới cổ. Lão
+    mở mắt, mặt ao gợn sóng: "Lệ Vô Thương sai ngươi tới đếm xem ta còn thở được mấy
+    hơi?"'
+- id: npc.le_vo_thuong
+  loai: su_mon
+  seat: leader
+  ten: Lệ Vô Thương
+  goi: tông chủ Huyết Sát
+  gioi_tinh: nam
+  kieu: ma
+  ngoi: hắn
+  tuoi:
+  - 850
+  - 950
+  canh_gioi:
+  - 4
+  - 4
+  dich: enemy.chuong_mon
+  tam_tinh:
+    hiem: 2
+    trong_loi: 1
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Nguyên Anh hậu kỳ, kẹt ngưỡng Hóa Thần. Lão tổ Thân Đồ Hoang sắp cạn thọ;
+    lão nhắm mắt mà chưa ai lên thay thì Lương mất chỗ dựa, ngôi lão tổ về tay kẻ
+    nhanh chân nhất.
+  muon: Hóa Thần trước khi lão tổ tọa hóa, bằng bất cứ giá nào.
+  bi_mat: Chuẩn bị huyết tế một thành để phá cảnh. Lão tổ cũng nhắm đúng thành ấy
+    để kéo thọ.
+  loi_gap: 'Lệ Vô Thương lau máu trên móng tay: "Lão tổ còn thở được mấy năm? Chính
+    đạo cũng đang đếm, như ta."'
+- id: npc.vien_giac
+  loai: su_mon
+  seat: ancestor
+  ten: Viên Giác
+  goi: Viên Giác Thánh Tăng
+  gioi_tinh: nam
+  kieu: tang
+  ngoi: ngài
+  tuoi:
+  - 1400
+  - 1600
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  dich: enemy.thai_thuong_truong_lao
+  tam_tinh:
+    trong_nghia: 4
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Khô thiền ở hậu sơn. Chỗ dựa tinh thần của phái độ hóa, nhưng không lên tiếng.
+  muon: Không ai biết. Có lẽ là được im lặng thêm trăm năm.
+  loi_gap: Ở hậu sơn, một lão tăng khô như gốc cây ngồi giữa lá rụng. Ngài không mở
+    mắt, nhưng gió quanh đó ngừng thổi.
+- id: npc.hue_nghiem
+  loai: su_mon
+  seat: leader
+  ten: Huệ Nghiêm
+  goi: phương trượng Yên Tử Thiền Tự
+  gioi_tinh: nam
+  kieu: tang
+  ngoi: sư
+  tuoi:
+  - 600
+  - 700
+  canh_gioi:
+  - 4
+  - 4
+  dich: enemy.chuong_mon
+  tam_tinh:
+    trong_nghia: 3
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Phương trượng trừ tà. Dạy rằng thần thật không cần hương hỏa.
+  muon: Đất Viêm sạch tà thần.
+  loi_gap: 'Huệ Nghiêm chắp tay, giọng đều như mõ: "Kẻ ăn hương hỏa là kẻ cướp. Thí
+    chủ đến đây vì Phật hay vì chùa?"'
+- id: npc.thac_bat_thuong_hai
+  loai: su_mon
+  seat: ancestor
+  ten: Thác Bạt Thương Hải
+  goi: Huyền Vũ Lão Tổ
+  gioi_tinh: nam
+  kieu: the_tu
+  ngoi: lão
+  tuoi:
+  - 1800
+  - 1950
+  canh_gioi:
+  - 5
+  - 5
+  tieu_canh_gioi:
+  - 3
+  - 3
+  dich: enemy.thai_thuong_truong_lao
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 1
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: '"Huyền Vũ Lão Tổ" là danh hiệu truyền đời của người giữ tông; ông là đời
+    thứ tư. Thọ đã cạn.'
+  muon: Sống thêm đủ lâu để chọn người kế.
+  bi_mat: Đang chờ Diên Thọ Đan từ Đan Hà.
+  loi_gap: 'Thác Bạt Thương Hải ngồi như một tảng đá phủ tuyết. Ông thở ra một hơi,
+    sương đóng trên râu: "Còn trẻ. Tốt."'
+- id: npc.mo_dung_triet
+  loai: thien_kieu
+  ten: Mộ Dung Triệt
+  goi: con trưởng Mộ Dung gia
+  gioi_tinh: nam
+  kieu: kiem
+  tuoi:
+  - 17
+  - 18
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.de_tu_noi_mon
+  tam_tinh:
+    trong_nghia: 3
+    hiem: 1
+  the_luc_id: dd.yen_tu
+  que_id: dd.huyet_sat_bac_cuong
+  tinh: Kiêu ngạo, chính trực đến cứng nhắc. Kim thiên linh căn, kiếm cốt.
+  muon: Chứng minh Đại Việt mới là chính thống của Ngũ Tổ.
+  bi_mat: Có hôn ước chính trị với Nam Cung Linh, con gái nhà chủ hòa. Cả hai đều
+    không muốn cuộc hôn nhân này.
+  loi_gap: 'Một thiếu niên áo trắng đeo kiếm dài liếc ngươi từ đầu tới chân: "Ta là
+    Mộ Dung Triệt, Thanh Vân Kiếm Tông. Nghe nói ngươi cũng có chút tiếng tăm. Hy
+    vọng không phải hữu danh vô thực."'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 6
+    - 10
+  - moc: thanh_hon
+    nam:
+    - 18
+    - 24
+    neu:
+      the_luc_con: dd.yen_tu
+    log: 'Thanh Vân Kiếm Tông treo đèn đỏ khắp núi: Mộ Dung Triệt thành hôn với Nam
+      Cung Linh.'
+  - moc: dan_quan
+    khi: world.chinh_dao_tru_ma
+    neu:
+      the_luc_con: dd.yen_tu
+    log: Nghe nói Mộ Dung Triệt dẫn đệ tử Thanh Vân xuống núi trừ ma, kiếm chưa tra
+      vào vỏ đã ba tháng.
+  - moc: tu_tran
+    khi: world.chinh_dao_tru_ma
+    ti_le: 0.15
+    neu:
+      not_flag: cuu_mo_dung_triet
+    log: 'Tin dữ từ chiến trường trừ ma: Mộ Dung Triệt tử trận, kiếm gãy làm ba.'
+  - moc: ket_dan
+    nam:
+    - 28
+    - 40
+  - moc: nguyen_anh
+    nam:
+    - 70
+    - 110
+    ti_le: 0.5
+- id: npc.on_nhu_ngoc
+  loai: thien_kieu
+  ten: Ôn Như Ngọc
+  goi: chân truyền Đan Hà Cốc
+  gioi_tinh: nu
+  kieu: phap
+  ngoi: nàng
+  tuoi:
+  - 16
+  - 17
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.de_tu_noi_mon
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 2
+  the_luc_id: dd.that_son_ma_phai
+  tinh: Ôn hòa, tính toán, không bao giờ bội khế ước. Mộc – Hỏa song linh căn.
+  muon: Luyện được loại đan kéo dài thọ nguyên đúng nghĩa.
+  bi_mat: Đang giúp sư phụ Hà Thanh Y luyện Diên Thọ Đan cho Huyền Vũ Lão Tổ của Bắc
+    Minh.
+  loi_gap: 'Một nữ tu áo xanh nhạt đang cân dược liệu, ngẩng lên mỉm cười: "Ôn Như
+    Ngọc, Đan Hà Cốc. Đạo hữu có cần đan không? Giá cả dễ nói, chỉ là nói rồi thì
+    phải giữ lời."'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 7
+    - 12
+  - moc: lo_dan_la
+    nam:
+    - 25
+    - 40
+    neu:
+      the_luc_con: dd.that_son_ma_phai
+    log: Nghe nói Đan Hà Cốc đóng cửa một lò đan suốt ba năm, người canh lò là Ôn
+      Như Ngọc. Không ai biết lò ấy luyện gì.
+  - moc: ket_dan
+    nam:
+    - 30
+    - 45
+  - moc: nguyen_anh
+    nam:
+    - 90
+    - 140
+    ti_le: 0.4
+- id: npc.co_tan
+  loai: thien_kieu
+  ten: Cố Tẫn
+  goi: lính trẻ Huyết Sát Tông
+  gioi_tinh: nam
+  kieu: ma
+  tuoi:
+  - 16
+  - 17
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.ma_tu_hut_mau
+  tam_tinh:
+    trong_nghia: 2
+    hiem: 2
+  the_luc_id: dd.van_thu_son_trang
+  tinh: Lầm lì, sát tâm nặng, trọng người đứng ở ải. Hỏa biến dị, thể chất Liệt Dương.
+  muon: Sống, rồi mạnh hơn mọi kẻ từng giẫm lên mình.
+  bi_mat: Là Liệt Dương Chân Nhân chuyển thế. Đêm nào cũng mơ thấy mặt trời cháy,
+    chưa biết đó là ký ức của mình.
+  loi_gap: 'Một thiếu niên gầy, áo giáp sứt mẻ, ngồi mài đao bên đống lửa. Hắn không
+    ngẩng lên: "Cố Tẫn. Muốn đánh thì đánh, muốn đi thì đi. Đừng đứng đó nhìn."'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 5
+    - 9
+  - moc: mong_mat_troi
+    nam:
+    - 10
+    - 16
+    neu:
+      the_luc_con: dd.van_thu_son_trang
+    log: Nghe nói ở Huyết Sát Tông có tên lính trẻ nửa đêm thét lên, quanh người bốc
+      lửa, đốt cháy cả doanh trại.
+  - moc: ket_dan
+    nam:
+    - 22
+    - 35
+  - moc: tu_tran
+    khi: world.ma_tu_hoanh_hanh
+    ti_le: 0.08
+    log: Cố Tẫn chết ở biên ải, xác không tìm thấy, chỉ còn một vùng đất cháy đen.
+  - moc: quay_giao
+    nam:
+    - 40
+    - 60
+    ti_le: 0.5
+    neu:
+      the_luc_con: dd.van_thu_son_trang
+    log: 'Chấn động Hoan Thuận: Cố Tẫn phản Huyết Sát Tông, một mình đốt sạch Âm Phong
+      rồi biến mất.'
+  - moc: nguyen_anh
+    nam:
+    - 60
+    - 100
+    ti_le: 0.5
+- id: npc.minh_do
+  loai: thien_kieu
+  ten: Minh Độ
+  goi: tiểu tăng Yên Tử Thiền Tự
+  gioi_tinh: nam
+  kieu: tang
+  ngoi: sư
+  tuoi:
+  - 16
+  - 18
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.vo_tang_tru_ta
+  tam_tinh:
+    trong_nghia: 4
+  the_luc_id: dd.hoanh_son_kiem_phai
+  tinh: Hiền, nghe lời, trong lòng nghiêng về độ hóa. Thổ linh căn, Phật cốt.
+  muon: Không phải đập thêm ngôi miếu nào nữa.
+  bi_mat: Lớn lên ở một miếu Xà Nương trước khi bị chùa đón đi. Vẫn còn giữ một chiếc
+    vảy rắn trong tay áo.
+  loi_gap: 'Một tiểu tăng chắp tay, mắt cụp xuống: "A di đà Phật. Bần tăng Minh Độ.
+    Thí chủ đi đường xa, có cần chén nước không?" Trong tay áo sư lấp ló một vật óng
+    ánh như vảy rắn.'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 8
+    - 14
+  - moc: do_hoa
+    khi: world.chinh_dao_tru_ma
+    log: Nghe nói khi chính đạo trừ ma, có một tiểu tăng Yên Tử Thiền Tự quỳ trước cửa
+      miếu, xin tha cho người trong đó. Tên sư là Minh Độ.
+  - moc: ket_dan
+    nam:
+    - 35
+    - 50
+- id: npc.thac_bat_suong
+  loai: thien_kieu
+  ten: Thác Bạt Sương
+  goi: chắt của Huyền Vũ Lão Tổ
+  gioi_tinh: nu
+  kieu: the_tu
+  ngoi: nàng
+  tuoi:
+  - 17
+  - 18
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.de_tu_noi_mon
+  tam_tinh:
+    trong_nghia: 4
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: Lì, ít nói, đã hứa thì giữ. Thủy – Thổ linh căn, Huyền Vũ thể.
+  muon: Được lão tổ chọn làm người kế.
+  bi_mat: Kinh mạch có tật bẩm sinh. Không có cơ duyên Trung Châu thì không qua nổi
+    Nguyên Anh.
+  loi_gap: 'Một thiếu nữ khoác áo lông đen đứng chắn giữa đường tuyết, nhìn ngươi
+    rất lâu rồi mới nói: "Thác Bạt Sương. Huyền Vũ Môn." Nói xong thì thôi, như thế
+    đã là đủ.'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 7
+    - 11
+  - moc: ket_dan
+    nam:
+    - 30
+    - 42
+  - moc: nguoi_ke
+    nam:
+    - 50
+    - 80
+    ti_le: 0.4
+    neu:
+      the_luc_con: dd.truong_sa_ba_binh
+    log: 'Huyền Vũ Môn gióng chuông chín hồi: lão tổ chọn Thác Bạt Sương làm người
+      kế.'
+- id: npc.yen_bac_quy
+  loai: thien_kieu
+  ten: Yến Bắc Quy
+  goi: kiếm khách Ngân Hạc
+  gioi_tinh: nam
+  kieu: kiem
+  tuoi:
+  - 18
+  - 19
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.de_tu_noi_mon
+  tam_tinh:
+    trong_loi: 3
+    hiem: 1
+  the_luc_id: dd.cu_lao_cham_hoa_tong
+  tinh: Sáng chói, tham vọng, quyến rũ. Phong biến dị linh căn.
+  muon: Đưa Ngân Hạc Kiếm Tông thay Huyền Vũ Môn làm chủ Nam Hải.
+  bi_mat: Là người của Tầm Thiên Hội.
+  loi_gap: 'Một thanh niên tuấn tú dựa lan can, phe phẩy quạt: "Yến Bắc Quy, Ngân
+    Hạc Kiếm Tông. Đạo hữu có đôi mắt tốt. Người có mắt tốt, sớm muộn gì cũng sẽ cần
+    một người bạn như ta."'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 5
+    - 8
+  - moc: tam_thien
+    nam:
+    - 20
+    - 35
+    neu:
+      the_luc_con: dd.cu_lao_cham_hoa_tong
+    log: Nghe nói Yến Bắc Quy biến mất khỏi Ngân Hạc Kiếm Tông nửa năm, trở về thì
+      tu vi tăng vọt, không ai biết hắn đi đâu.
+  - moc: ket_dan
+    nam:
+    - 22
+    - 32
+  - moc: nguyen_anh
+    nam:
+    - 60
+    - 90
+    ti_le: 0.4
+- id: npc.bang_that
+  loai: thien_kieu
+  ten: Bằng Thất
+  goi: thiếu chủ Tuyết Bằng tộc
+  gioi_tinh: nam
+  tuoi:
+  - 18
+  - 20
+  canh_gioi:
+  - 1
+  - 1
+  dich: enemy.huyet_nha_bao
+  tam_tinh:
+    trong_nghia: 1
+    hiem: 2
+  the_luc_id: dd.truong_sa_ba_binh
+  tinh: Ngạo, nhớ thù, có lúc lại như con chim non.
+  muon: Thống nhất yêu tộc, báo thù Đoạn Thiên.
+  bi_mat: Hồn Yêu Hoàng đang nhập dần vào hắn. Càng mạnh, càng ít còn lại "Bằng Thất".
+  loi_gap: 'Một bóng trắng sà xuống từ vách núi, hóa thành thiếu niên tóc bạc, mắt
+    vàng như mắt chim ưng: "Nhân tộc. Ta là Bằng Thất. Ngươi đứng trên đất của tộc
+    ta mà không biết sợ, cũng hiếm."'
+  menh_do:
+  - moc: truc_co
+    nam:
+    - 3
+    - 6
+  - moc: ket_dan
+    nam:
+    - 18
+    - 30
+  - moc: yeu_hoang
+    nam:
+    - 40
+    - 70
+    log: Yêu khí từ Tàn Bằng Uyên bốc lên tận trời. Người ta nói Bằng Thất mở mắt
+      ra mà không còn nhận ra ai.
+  - moc: nguyen_anh
+    nam:
+    - 50
+    - 90
+    ti_le: 0.6
+- id: npc.do_thap_tam_nuong
+  loai: thien_kieu
+  ten: Đỗ Thập Tam Nương
+  goi: tán tu con nhà thợ săn
+  gioi_tinh: nu
+  kieu: tan_tu
+  ngoi: cô
+  tuoi:
+  - 15
+  - 16
+  canh_gioi:
+  - 0
+  - 0
+  pham_chat: kha
+  dich: enemy.tan_tu_tham_lam
+  tam_tinh:
+    trong_nghia: 4
+  que_id: dd.phu_xuan
+  tinh: Lém lỉnh, liều, nghĩa khí kiểu giang hồ. Tạp linh căn.
+  muon: Cho thiên hạ thấy tán tu cũng lên được.
+  bi_mat: Không có. Cô là người duy nhất trên Thiên Kiêu Bảng không mang bí mật nào.
+  loi_gap: 'Một cô gái buộc tóc đuôi ngựa, sau lưng đeo cây cung cao hơn người, chìa
+    tay: "Đỗ Thập Tam Nương. Con thứ mười ba nhà thợ săn. Ngươi có rượu không? Không
+    có thì ta mời."'
+  menh_do:
+  - moc: luyen_khi
+    nam:
+    - 2
+    - 5
+  - moc: truc_co
+    nam:
+    - 12
+    - 20
+    ti_le: 0.7
+  - moc: cam_co
+    khi: world.ma_tu_hoanh_hanh
+    ti_le: 0.5
+    log: Nghe nói tán tu ở Lương dựng cờ đánh ma tu, người cầm cờ là một cô gái đeo
+      cung tên Đỗ Thập Tam Nương.
+  - moc: tu_tran
+    khi: world.thu_trieu
+    ti_le: 0.08
+    log: Thú triều tràn qua. Người ta tìm thấy cây cung của Đỗ Thập Tam Nương gãy
+      đôi giữa xác yêu thú.
+  - moc: ket_dan
+    nam:
+    - 45
+    - 70
+    ti_le: 0.5
+    neu:
+      npc:
+        id: '{doi_tuong}'
+        canh_gioi: '>= 2'
+- id: origin.thu_sinh_rot_khoa
+  ten: Thư sinh rớt Tiên khoa
+  mo_ta: Ba lần lều chõng lên phủ thi Tiên khoa, ba lần không thấy tên trên bảng.
+    Kinh điển thuộc làu, linh căn thì mờ như đèn cạn dầu.
+  xuat_phat_theo:
+    loai:
+    - thanh
+    quoc_gia:
+    - dai_viet
+  khoi_dau:
+  - stat:
+      ngo_tinh: 5
+      than_thuc: 1
+      can_cot: -2
+  - flag: ung_tu_bai
+  - flag: rot_khoa
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - linh_thach: 10
+  - linh_ngo: item.han_bang_phu
+  - linh_ngo: item.cot_thu
+- id: origin.con_quan_tu
+  ten: Con nhà quan tu
+  mo_ta: Cha đỗ Tiên khoa nhờ Mộ Dung gia tiến cử, làm quan tu trong phủ. Nhà có tu
+    bài, có chút của để dành, và một món ân tình chưa trả.
+  xuat_phat_theo:
+    loai:
+    - thanh
+    - kinh_do
+    quoc_gia:
+    - dai_viet
+  khoi_dau:
+  - linh_thach: 35
+  - flag: ung_tu_bai
+  - flag: no_the_gia
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - stat:
+      khi_van: 1
+  - linh_ngo: item.thanh_phong_kiem
+- id: origin.con_buon
+  ten: Con buôn
+  mo_ta: Lớn lên sau quầy hàng của cha ở cảng thị, tính nhẩm nhanh hơn niệm chú. Chưởng
+    quỹ Vạn Bảo Thương Hội gọi ngươi bằng tên.
+  xuat_phat_theo:
+    loai:
+    - tran
+    - thanh
+    - kinh_do
+    quoc_gia:
+    - gia_dinh
+  khoi_dau:
+  - linh_thach: 70
+  - stat:
+      khi_van: 2
+      ngo_tinh: 1
+  - flag: moi_thuong_hoi
+  - linh_ngo: item.xich_viem_phu
+- id: origin.hoc_do_dan_phong
+  ten: Học đồ đan phòng
+  mo_ta: Mười năm quạt lò ở ngoại viện Đan Hà Cốc, thuộc được hai bí phương, mang
+    theo cái lò đất cũ. Đổi lại là tờ khế ước điểm chỉ, học nghề của cốc thì nợ cốc.
+  xuat_phat_theo:
+    dia_danh:
+    - dd.that_son_ma_phai
+  khoi_dau:
+  - linh_ngo: item.cot_thu
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - hoc_don_phuong: dp.hoi_xuan_dan
+  - hoc_don_phuong: dp.kim_sang_duoc
+  - add_item: item.dan_lo_dat
+  - add_item:
+      id: item.son_sam
+      so: 2
+  - stat:
+      than_thuc: 2
+  - linh_thach: 10
+  - flag: no_dan_ha
+- id: origin.linh_quan_ai
+  ten: Lính quan ải
+  mo_ta: Đá trắc linh sáng năm mười hai tuổi, sáu năm sau mới được về. Thanh đao,
+    tấm khiên mây, và những năm tuổi trẻ đã để lại ở ải.
+  xuat_phat_theo:
+    quoc_gia:
+    - tay_nguyen
+    dac_trung:
+    - tran_bien
+  tuoi: 6
+  khoi_dau:
+  - stat:
+      can_cot: 3
+      than_phap: 2
+      dao_tam: 1
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - tu_vi: 2
+  - linh_thach: 15
+  - flag: quan_tich_luong
+  - linh_ngo: item.khai_son_dao
+  - linh_ngo: item.dang_bai
+- id: origin.con_tin_huyet_sat
+  ten: Con tin Huyết Sát
+  mo_ta: Con thứ của một thế gia võ tướng, đưa vào Huyết Sát Tông làm tin từ năm lên
+    sáu. Cửa tông mở cho ngươi vào, chưa từng mở cho ngươi ra.
+  xuat_phat_theo:
+    dia_danh:
+    - dd.van_thu_son_trang
+  khoi_dau:
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - gia_nhap_mon_phai: true
+  - cong_hien: 10
+  - linh_thach: 25
+  - flag: con_tin_huyet_sat
+  - linh_ngo: item.cot_thu
+- id: origin.con_chau_tuan_bien
+  ten: Con cháu tuần biên
+  mo_ta: Ba đời nhà ngươi đi tuần bắc cương, ông nội nằm lại dưới tuyết. Sổ binh Bắc
+    Minh có tên ngươi từ ngày lọt lòng.
+  xuat_phat_theo:
+    quoc_gia:
+    - nam_hai
+    dac_trung:
+    - tran_bien
+  khoi_dau:
+  - linh_ngo: item.khai_son_dao
+  - stat:
+      can_cot: 2
+      dao_tam: 1
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - linh_ngo: item.thiet_bo_sam
+  - flag: tuan_bien
+  - linh_ngo: item.hau_tho_thuan
+- id: origin.nguoi_giu_dai
+  ten: Người giữ đài
+  mo_ta: Lớn lên trên đài canh lửa, đêm nào cũng nhìn về phía bắc tới khi mắt quen
+    bóng tối. Nhà không có gì ngoài củi và gió.
+  xuat_phat_theo:
+    loai:
+    - thon
+    - tran
+    quoc_gia:
+    - nam_hai
+  khoi_dau:
+  - linh_ngo: item.cot_thu
+  - stat:
+      than_thuc: 5
+      dao_tam: 1
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - flag: giu_dai
+  - linh_ngo: item.thau_cot_cham
+- id: origin.con_nuoi_mieu_than
+  ten: Con nuôi miếu thần
+  mo_ta: Bỏ rơi trước miếu thần làng, được "thần" nuôi lớn bằng sữa dê và hơi sương.
+    Ngươi biết thần ấy có vảy, và ngươi còn nợ một ân tình.
+  xuat_phat_theo:
+    quoc_gia:
+    - hoan_thuan
+    dac_trung:
+    - mieu_tho
+  linh_can_he:
+  - moc
+  - thuy
+  khoi_dau:
+  - linh_ngo: item.cot_thu
+  - flag: co_cong_phap
+  - linh_ngo: item.thanh_moc_quyet
+    if:
+      linh_can_he: moc
+  - linh_ngo: item.moc_dang_tac
+    if:
+      linh_can_he: moc
+  - linh_ngo: item.huyen_thuy_quyet
+    if:
+      not:
+        linh_can_he: moc
+  - linh_ngo: item.huyen_thuy_chau
+    if:
+      not:
+        linh_can_he: moc
+  - stat:
+      khi_van: 1
+  - flag: an_tinh_xa_toc
+- id: origin.tieu_sa_di
+  ten: Tiểu sa di
+  mo_ta: Lớn lên trong Yên Tử Thiền Tự, quét sân, gánh nước, tụng kinh từ khi chưa biết
+    chữ. Lòng tĩnh như giếng cổ, chỉ có giới luật là nặng.
+  xuat_phat_theo:
+    dia_danh:
+    - dd.hoanh_son_kiem_phai
+  khoi_dau:
+  - linh_ngo: item.cot_thu
+  - flag: co_cong_phap
+  - linh_ngo: item.dan_khi_quyet
+  - gia_nhap_mon_phai: true
+  - stat:
+      dao_tam: 3
+  - flag: gioi_luat
+  - linh_ngo: item.kim_chung_trao

@@ -1,0 +1,54 @@
+- id: lore.nam_viet_the_luc_dai_viet_ho_quoc_minh
+  ten: Đại Việt Hộ Quốc Minh (大越護國盟)
+  lop: chinh_thong
+  nhom: the_luc_nam_viet
+  quoc_gia: dai_viet
+  dia_danh_id: dd.thang_long
+  text: |
+    Liên minh chính đạo các danh môn Bắc Bộ lập nên từ thời Lý – Trần, đặt tổng đàn tại Thăng Long Thành (đại bản doanh cảnh giới Hợp Thể). Trọng nghĩa khí hộ quốc, tinh thông kiếm pháp, trận pháp và thương thuật; giữ vững biên cương Ải Chi Lăng cùng cửa biển Bạch Đằng mỗi khi Phong Hỏa Biên Thùy bùng phát.
+    Tiêu chí gia nhập: Tu sĩ chính đạo không vướng huyết án, từng lập công giữ ải hoặc trừ yêu nơi đồng bằng Bắc Bộ.
+    Bảo vật trấn phái: Lạc Hồng Hộ Quốc Lệnh, Bạch Đằng Thủy Trận Bàn. Đồng minh với Hồng Lĩnh Tiên Tông; đối địch Huyết Sát Bắc Cương.
+
+- id: lore.nam_viet_the_luc_hong_linh_kiem_cac
+  ten: Hồng Lĩnh Kiếm Các (鴻嶺劍閣)
+  lop: chinh_thong
+  nhom: the_luc_nam_viet
+  quoc_gia: hoan_thuan
+  dia_danh_id: dd.hong_linh_tien_tong
+  text: |
+    Kiếm phái chính đạo ẩn trên chín mươi chín ngọn Hồng Lĩnh (đặt sơn môn gần Hồng Lĩnh Tiên Tông), đệ tử lấy kiếm tâm làm gốc, coi khinh phù hoa thế tục, chuyên tu kiếm đạo và âm luật. Mỗi độ thu về, các trưởng lão lại mở Kiếm Đài luận đạo, truyền thụ Hồng Lĩnh Vân Kiếm Quyết cho kẻ hữu duyên.
+    Tiêu chí gia nhập: Ngộ tính thanh minh, tâm không tạp niệm, vượt qua ba nén nhang khảo nghiệm trước Thạch Kiếm Bi.
+    Bảo vật trấn phái: Bạch Hạc Thanh Sương Kiếm, Hồng Lĩnh Vân Kiếm Quyết. Đồng minh với Thăng Long Thanh Các; đối địch Huyết Vũ Ma Cốc.
+
+- id: lore.nam_viet_the_luc_tay_nguyen_vu_co_bo
+  ten: Tây Nguyên Vu Cổ Bộ (西原巫蠱部)
+  lop: chinh_thong
+  nhom: the_luc_nam_viet
+  quoc_gia: tay_nguyen
+  dia_danh_id: dd.dai_ngan_tong
+  text: |
+    Liên bộ tộc trung lập cổ xưa giữ rừng thiêng đại ngàn (gắn với Đại Ngàn Cổ Tông), thông hiểu Ngũ Cổ Dưỡng Sinh, độc cổ và cổ trận đá dựng. Người ngoài tưởng họ tà dị, kỳ thực chỉ lấy độc trị độc, luyện đan dưỡng sinh, bảo vệ sơn thần và linh mạch Ngọc Linh khỏi kẻ tham lam xâm phạm.
+    Tiêu chí gia nhập: Được trưởng lão bộ tộc công nhận qua lễ thử lửa đại ngàn, không tàn sát linh thú vô cớ.
+    Bảo vật trấn phái: Ngũ Cổ Giải Chướng Hoàn, Cổ Đỉnh Đại Ngàn. Giao hảo với U Minh Độc Tông.
+
+- id: lore.nam_viet_the_luc_cuu_long_tieu_cuc
+  ten: Cửu Long Tiêu Cục (九龍鏢局)
+  lop: chinh_thong
+  nhom: the_luc_nam_viet
+  quoc_gia: gia_dinh
+  dia_danh_id: dd.trong_tran_cuu_long_minh
+  text: |
+    Tiêu cục trung lập lớn nhất chín nhánh sông Cửu Long (đặt tổng cục tại Trọng Trấn Cửu Long Minh), thuyền tiêu giăng buồm đỏ nối liền chợ nổi Cái Răng với thương cảng Hoài Phố và đảo Phú Quốc. Giữ chữ tín ngàn vàng, hàng mất người còn, là mạch máu giao thương đặc sản và phù lục khắp Nam Việt.
+    Tiêu chí gia nhập: Giỏi thủy chiến hoặc đường dài, chuyên đao – bổng – chưởng, hoàn thành ba chuyến hộ tiêu bình an qua vùng chướng khí.
+    Bảo vật trấn phái: Cửu Long Tiêu Kỳ, Thần Hành Độ Thủy Phù. Giao hảo với Hoài Phố Lôi Môn.
+
+- id: lore.nam_viet_the_luc_huyet_sat_ma_tong
+  ten: Huyết Sát Ma Tông (血煞魔宗)
+  lop: chinh_thong
+  nhom: the_luc_nam_viet
+  quoc_gia: hoan_thuan
+  dia_danh_id: dd.huyet_sat_bac_cuong
+  text: |
+    Ma tông khét tiếng lập đàn nơi núi đá hiểm trở (đặt cứ điểm tại Hắc Sơn – Huyết Sát), tôn sùng cường giả vi tôn, lấy sát khí, huyết đạo và ám sát luyện công. Thường khuấy động phong hỏa biên thùy và sai thích khách đoạt bảo từ tay tu sĩ giang hồ.
+    Tiêu chí gia nhập: Tâm ngoan thủ lạt, không màng luân thường thế tục, dâng nạp chiến tích sát phạt.
+    Bảo vật trấn phái: Huyết Sát Ma Lệnh, Xích Huyết Nghịch Lân Đao. Đối địch với Thăng Long Thanh Các và Hồng Lĩnh Tiên Tông.

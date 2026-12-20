@@ -1,0 +1,266 @@
+- id: ban_do_mau.nam_viet_hoang_sa_co_tran
+  land: '#c6d3dc'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#101824'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#90b8ce'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_hoang_sa_co_tran
+- id: ban_do.nam_viet_hoang_sa_co_tran
+  ten: Quần Đảo Hoàng Sa Cổ Trận
+  dat:
+    hinh: quan_dao
+  bang_tra: dong_phu
+  ho: true
+  song: 0
+  phong_cach: nam_viet_hoang_sa_co_tran
+- id: bc.khuon.nam_viet_hoang_sa_co_tran
+  ten: Quần Đảo Hoàng Sa Cổ Trận
+  loai: ev.nam_viet_hoang_sa_co_tran_cua
+  ban_do: ban_do.nam_viet_hoang_sa_co_tran
+  so_khu:
+  - 10
+  - 12
+  han_ngay: 28
+  ty_le: 1.8
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 3
+    dien: 2
+  thoat: cua_ra
+  loi: ev.nam_viet_hoang_sa_co_tran_loi
+  luat: phong_tui
+  dac_trung: thu_trieu
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    ap_che: 1.9
+    cam_bay: 1.7
+    linh_khi: 2.2
+  dia_danh:
+    cua:
+    - Vạn Lý Thạch Sàng Trận Khẩu
+    duoc:
+    - San Hô Tiên Phố
+    - Hải Nhãn Dược Đàm
+    thu:
+    - Bích Lân Hải Xà Huyệt
+    - Cự Tước Đảo Hoang
+    - Long Thần Thủ Vệ Uyên
+    cam:
+    - Vạn Lý Thạch Sàng Mê Trận
+    - Hải Triều Hư Không Giới
+    dien:
+    - Phú Lâm Cổ Trấn Điện
+    - Thạch Sàng Tàng Bảo Các
+    loi:
+    - Hoàng Sa Cổ Trận Tâm
+- id: ev.nam_viet_hoang_sa_co_tran_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Quần Đảo Hoàng Sa Cổ Trận
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 6
+    - 8
+    the_luc:
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 6
+  text: Giữa quần đảo Hoàng Sa – Vạn Lý Thạch Sàng, hàng ngàn rạn đá san hô tự nhiên
+    xếp thành một tòa cổ trận khổng lồ trấn giữ Hải Nhãn Biển Đông.
+  choices:
+  - text: Ngự không vượt sóng dữ, tiến vào Quần Đảo Hoàng Sa Cổ Trận
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_hoang_sa_co_tran
+  - text: Ghi nhớ tọa độ bí cảnh rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_hoang_sa_co_tran_duoc
+  kind: su_kien
+  weight: 0
+  ten: Hải Nhãn Dược Đàm Hoàng Sa
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_hoang_sa_co_tran
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Trong vũng nước trong vắt giữa vòng san hô, một gốc {thao} hấp thu tinh hoa
+    biển sâu đang tỏa sáng.
+  choices:
+  - text: Thu hái {thao} và gom linh thạch quanh hốc đá
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 6.0
+    - linh_thach:
+        bac: 20.0
+    - log: Ngươi thu hái được {thao} quý giá.
+  - text: Giữ lại gốc rễ cho địa mạch rồi tĩnh tọa điều tức
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_co_tran_thu
+  kind: su_kien
+  weight: 0
+  ten: Hải Thú Trấn Thủ Thạch Sàng
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_hoang_sa_co_tran
+  text: Hoàng Sa Bích Lân Hải Xà dài hàng chục trượng trồi lên từ khe đá san hô chặn
+    lối.
+  choices:
+  - text: Xuất thủ đánh bại thủ vệ bí cảnh
+    effects:
+    - combat: enemy.nam_viet_hoang_sa_hai_xa_6
+      muc: thuong
+    - add_item: item.nam_viet_dm_tq_hoang_sa_thach_tran
+      if: won
+    - tu_vi: 6.0
+      if: won
+    - linh_thach:
+        bac: 20.0
+      if: won
+    - log: Thủ vệ gục ngã, ngươi thu lấy chiến lợi phẩm!
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_co_tran_cam
+  kind: su_kien
+  weight: 0
+  ten: Vạn Lý Thạch Sàng Mê Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_hoang_sa_co_tran
+  text: Thủy triều lên xuống kéo theo lực hút hư không từ đáy biển sâu cực kỳ hung
+    hiểm.
+  choices:
+  - text: Vận dụng ngộ tính phá giải cổ trận
+    check:
+      chi_so: ngo_tinh
+      do_kho: 22
+    success:
+    - tu_vi: 6.0
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã, lối đi phía trước mở rộng.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến ngươi lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_co_tran_dien
+  kind: su_kien
+  weight: 0
+  ten: Phú Lâm Cổ Trấn Điện
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_hoang_sa_co_tran
+  text: Phế tích tòa điện ngọc ngoài đảo Phú Lâm còn lưu giữ tàn quyển trận đồ cổ
+    xưa.
+  choices:
+  - text: Thắp hương bái tạ, giải mã phù văn trên bệ đá để thỉnh di bảo
+    check:
+      chi_so: ngo_tinh
+      do_kho: 22
+    success:
+    - add_item: item.nam_viet_dm_tq_thien_co_van_tuong
+    - stat:
+        khi_van: 1
+    - log: Ngươi lĩnh ngộ phù văn thượng cổ và thu nhận tàn quyển mật tịch của tiền
+        nhân.
+    failure:
+    - tu_vi: 3.0
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Phù văn quá thâm sâu, ngươi chỉ kịp cảm ngộ ít đạo vận rồi rời điện.
+  - text: Tham ngộ phù văn khắc trên cột đá cổ
+    effects:
+    - tu_vi: 6.0
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_co_tran_loi
+  kind: su_kien
+  weight: 0
+  ten: Hoàng Sa Cổ Trận Tâm — Long Thần Bảo Khố
+  tags:
+    noi:
+    - bi_canh
+  text: Tại tâm điểm Quần Đảo Hoàng Sa Cổ Trận, Nam Hải Long Thần Vương uy nghi vạn
+    trượng gầm vang chấn động cả vùng biển!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh
+    effects:
+    - combat: enemy.nam_viet_db_nam_hai_long_than_vuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_hoang_sa_thach_tran
+      if: won
+    - linh_thach:
+        bac: 45.0
+      if: won
+    - tu_vi: 12.0
+      if: won
+    - log: Phá giải Quần Đảo Hoàng Sa Cổ Trận! Ngươi đoạt được Hoàng Sa Thạch Sàng
+        Trận Đồ!
+      if: won
+  - text: Cung kính hành lễ rồi rút lui
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

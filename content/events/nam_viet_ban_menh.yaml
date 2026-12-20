@@ -1,0 +1,865 @@
+- id: ev.nam_viet_bm_duong_tam_huyet
+  kind: su_kien
+  ten: Dưỡng Tâm Huyết Giữa Linh Mạch
+  tags:
+    noi:
+    - linh_mach
+    - dong_phu
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_duong_tam_huyet_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Ngồi tĩnh tọa bên dòng linh mạch thuần khiết ở {dia_danh}, Bản mệnh pháp bảo
+    trong đan điền tự động xoay tròn, hút lấy tinh hoa thiên địa hòa vào từng giọt
+    tâm huyết của ngươi.
+  choices:
+  - text: Dẫn linh khí ôn dưỡng Bản mệnh suốt nửa tuần trăng
+    effects:
+    - tu_vi: 1.5
+    - stat:
+        dao_tam: 1
+    - time: 0.04
+    - flag: nv_bm_duong_tam_huyet_done
+    - log: Tâm huyết và Bản mệnh giao hòa, khí tức trong đan điền trở nên trầm ổn
+        hơn hẳn.
+  - text: Chỉ hấp thu một phần linh khí rồi mau chóng lên đường
+    effects:
+    - heal: 30
+    - flag: nv_bm_duong_tam_huyet_done
+    - log: Linh lực tươi mới giúp kinh mạch thư thái, tinh thần phấn chấn.
+- id: ev.nam_viet_bm_tim_co_lo
+  kind: su_kien
+  ten: Cổ Lô Địa Hỏa Dưới Chân Núi
+  tags:
+    noi:
+    - khoang_mach
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_tim_co_lo_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Trong một khe núi khuất tại {dia_danh}, ngươi phát hiện một chiếc cổ lô đúc
+    bằng đồng đen vẫn còn giữ lại tia Địa Hỏa thuần hòa, cực kỳ thích hợp để tinh
+    luyện và trừ tạp chất cho Bản mệnh pháp bảo.
+  choices:
+  - text: Khai lô mượn Địa Hỏa tôi luyện thân bảo
+    check:
+      chi_so: can_cot
+      do_kho: 13
+    success:
+    - linh_thach:
+        so: 45
+    - kinh_nghiem_nghe:
+        luyen_bao: 25
+    - stat:
+        can_cot: 1
+    - flag: nv_bm_tim_co_lo_done
+    - log: Địa Hỏa đốt sạch tì vết trên Bản mệnh, ngươi còn thu nhặt được ít tinh
+        thiết sót lại dưới đáy lô.
+    failure:
+    - injury: 1
+    - time: 0.02
+    - log: Hỏa khí bùng lên bất ngờ làm bỏng nhẹ bàn tay, ngươi đành đóng nắp cổ lô.
+  - text: Ghi nhớ kỹ thuật khống hỏa khắc trên thân cổ lô
+    effects:
+    - kinh_nghiem_nghe:
+        luyen_bao: 15
+    - flag: nv_bm_tim_co_lo_done
+    - log: Những phù văn khống hỏa cổ xưa mở mang thêm hiểu biết về Luyện Bảo.
+- id: ev.nam_viet_bm_khac_van_co_bi
+  kind: su_kien
+  ten: Tàn Bia Khắc Văn Bản Mệnh
+  tags:
+    noi:
+    - di_tich
+    - phe_tich
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_khac_van_co_bi_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Giữa phế tích cổ tự ở {dia_danh}, một tấm bia đá sứt mẻ khắc hai đồ án cổ:
+    bên trái là nét bút sắc bén như Văn Liệt, bên phải là vòng sáng kiên cố như Văn
+    Hộ Thể.'
+  choices:
+  - text: Ngộ ý từ nét khắc sắc bén để mài giũa sát khí Bản mệnh
+    check:
+      chi_so: ngo_tinh
+      do_kho: 15
+    success:
+    - tu_vi: 10
+    - stat:
+        ngo_tinh: 1
+        than_thuc: 1
+    - flag: nv_bm_khac_van_co_bi_done
+    - log: Thần thức sắc bén hơn trước, ngươi hiểu rõ hơn cách phối hợp các ô văn
+        trên Bản mệnh.
+    failure:
+    - time: 0.02
+    - log: Nét đá quá mờ khiến ngươi không thể nhìn thấu huyền cơ.
+  - text: Tĩnh tâm quan sát đồ án hộ thể bên phải
+    effects:
+    - stat:
+        dao_tam: 1
+        can_cot: 1
+    - linh_thach:
+        so: 90
+    - flag: nv_bm_khac_van_co_bi_done
+    - log: Ý niệm thủ hộ thấm vào tâm thần, ngươi nhặt được vài khối linh thạch cổ
+        dưới chân bia.
+- id: ev.nam_viet_bm_doi_thoai_luyen_bao_su
+  kind: su_kien
+  ten: Luận Đạo Cùng Luyện Bảo Sư
+  tags:
+    noi:
+    - thanh
+    - phuong_thi
+    - tong_mon
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_doi_thoai_luyen_bao_su_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Tại bảo các của phường thị {dia_danh}, một vị Luyện Bảo Sư trung niên nhận
+    ra dao động Bản mệnh trên người ngươi bèn mời vào trà thất đàm đạo về phép dưỡng
+    giai và tiết chế hao tổn tinh huyết.
+  choices:
+  - text: Dâng trà thỉnh giáo bí quyết giảm hao tinh huyết khi dưỡng giai
+    requires:
+      linh_thach: 30
+    effects:
+    - linh_thach:
+        so: -30
+    - kinh_nghiem_nghe:
+        luyen_bao: 35
+    - stat:
+        ngo_tinh: 1
+    - flag: nv_bm_doi_thoai_luyen_bao_su_done
+    - log: Luyện Bảo Sư giảng giải tỉ mỉ mối liên hệ giữa phẩm giai nghề và lượng
+        tinh huyết cần đốt khi Dưỡng Giai.
+  - text: Trao đổi vài tâm đắc thực chiến với Bản mệnh pháp bảo
+    effects:
+    - kinh_nghiem_nghe:
+        luyen_bao: 15
+    - danh_vong:
+        nuoc: 2
+    - flag: nv_bm_doi_thoai_luyen_bao_su_done
+    - log: Cuộc đàm đạo ngắn ngủi giúp cả hai đều thu được nhiều góc nhìn thực tế.
+- id: ev.nam_viet_bm_tinh_duong_chan_ton
+  kind: su_kien
+  ten: Thanh Tâm Tuyền Xoa Dịu Chấn Tổn
+  tags:
+    noi:
+    - son_thuy
+    - dong_phu
+    - an_si
+    canh_gioi:
+    - 2
+    - 5
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_tinh_duong_chan_ton_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Giữa thung lũng yên tĩnh tại {dia_danh}, một dòng suối mát lạnh tỏa hơi sương
+    dịu nhẹ. Tương truyền đây là nơi các tu sĩ thường dừng chân tĩnh dưỡng khi Bản
+    mệnh pháp bảo gặp chấn tổn sau đại chiến.
+  choices:
+  - text: Tĩnh tọa bên suối, điều hòa khí huyết và xoa dịu tâm thần
+    effects:
+    - heal: 50
+    - stat:
+        dao_tam: 1
+    - time: 0.03
+    - flag: nv_bm_tinh_duong_chan_ton_done
+    - log: Hơi sương thanh khiết thấm vào kinh mạch, mọi mệt mỏi và chấn động tâm
+        thần đều tan biến.
+  - text: Múc một bầu nước suối giữ lại phòng lúc cần tĩnh dưỡng
+    effects:
+    - linh_thach:
+        so: 36
+    - stat:
+        khi_van: 1
+    - flag: nv_bm_tinh_duong_chan_ton_done
+    - log: Nước suối tuy mất dần linh khí khi rời nguồn nhưng vẫn mang lại cảm giác
+        sảng khoái dễ chịu.
+- id: ev.nam_viet_bm_thon_phe_linh_tinh
+  kind: su_kien
+  ten: Phôi Pháp Khí Tàn Khuyết Nơi Khe Đá
+  tags:
+    noi:
+    - hoang_da
+    - phe_tich
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_thon_phe_linh_tinh_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Bản mệnh pháp bảo trong người ngươi bỗng phát ra lực hút nhẹ hướng về một
+    khe đá sụp đổ ở {dia_danh}. Bên trong có một thanh Bách Việt Thanh Kiếm tuy đã
+    phủ bụi thời gian nhưng linh văn vẫn còn nguyên vẹn.
+  choices:
+  - text: Dùng thần thức gỡ bỏ cấm chế tàn dư để thu lấy bảo kiếm làm tư lương thôn
+      phệ
+    check:
+      chi_so: than_thuc
+      do_kho: 16
+    success:
+    - add_item: item.nam_viet_dd_pk_bach_viet_thanh_kiem
+    - linh_thach:
+        so: 120
+    - flag: nv_bm_thon_phe_linh_tinh_done
+    - log: Cấm chế tàn dư tan vỡ, ngươi thu được Bách Việt Thanh Kiếm Thiên phẩm để
+        tùy nghi bồi văn hoặc ngộ văn mới.
+    failure:
+    - injury: 1
+    - time: 0.02
+    - log: Cấm chế phản phệ nhẹ khiến ngươi phải thu tay lùi lại.
+  - text: Chỉ dẫn Bản mệnh hấp thu chút linh khí tản mát xung quanh
+    effects:
+    - tu_vi: 8
+    - flag: nv_bm_thon_phe_linh_tinh_done
+    - log: Tàn dư linh khí hóa thành dòng ấm áp chảy vào đan điền.
+- id: ev.nam_viet_bm_ngu_hanh_tuong_sinh
+  kind: su_kien
+  ten: Trận Pháp Ngũ Hành Cộng Hưởng
+  tags:
+    noi:
+    - tong_mon
+    - linh_mach
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_ngu_hanh_tuong_sinh_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Khi đi ngang qua một tòa trận pháp tụ linh tại {dia_danh}, ánh sáng ngũ hành
+    trên mặt đất bỗng xoay chuyển, cộng hưởng mạnh mẽ với thuộc tính của Bản mệnh
+    pháp bảo.
+  choices:
+  - text: Bước vào trung tâm trận pháp để cảm nhận sự tương sinh của ngũ hành
+    effects:
+    - tu_vi: 1.3
+    - stat:
+        ngo_tinh: 1
+    - flag: nv_bm_ngu_hanh_tuong_sinh_done
+    - log: Ngươi nhận ra khi Bản mệnh đồng hệ với linh căn chủ đạo, uy lực phát ra
+        tăng tiến rõ rệt.
+  - text: Quan sát kết cấu trận bàn từ bên ngoài
+    effects:
+    - kinh_nghiem_nghe:
+        tran_phap: 20
+    - flag: nv_bm_ngu_hanh_tuong_sinh_done
+    - log: Đường nét vận chuyển linh khí của trận bàn mang lại nhiều gợi ý quý giá.
+- id: ev.nam_viet_bm_phong_bi_pha_bao
+  kind: chien_dau
+  ten: Kẻ Tu Luyện Phá Bảo Thuật
+  tags:
+    noi:
+    - hoang_da
+    - quan_ai
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_phong_bi_pha_bao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Giữa rừng rậm âm u gần {dia_danh}, một luồng cổ trùng đen kịt lao tới cùng
+    tiếng cười khàn đục. Kẻ thù đang mưu toan dùng bí thuật đánh vỡ liên kết Bản mệnh
+    pháp bảo của tu sĩ qua đường!
+  choices:
+  - text: Vận dụng thần thức áp chế, trực tiếp tiêu diệt Cổ Trùng U Minh
+    effects:
+    - combat: enemy.nam_viet_co_trung_u_minh
+      muc: thuong
+    - tu_vi: 12
+      if: won
+    - linh_thach:
+        so: 150
+      if: won
+    - stat:
+        than_thuc: 1
+      if: won
+    - flag: nv_bm_phong_bi_pha_bao_done
+      if: won
+    - log: Nhờ thần thức vững vàng, ngươi hóa giải đòn Phá Bảo và diệt trừ cổ trùng.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Cổ trùng cắn phá khiến khí huyết tổn hao, ngươi đành rút lui giữ sức.
+      if: lost
+  - text: Thu liễm khí tức Bản mệnh vào sâu đan điền rồi lặng lẽ né tránh
+    effects:
+    - time: 0.02
+    - flag: nv_bm_phong_bi_pha_bao_done
+    - log: Không để lộ dao động pháp bảo, ngươi bình yên vượt qua khu vực nguy hiểm.
+- id: ev.nam_viet_bm_di_van_so_hien
+  kind: su_kien
+  ten: Thoáng Thấy Quang Mang Dị Văn
+  tags:
+    noi:
+    - dong_phu
+    - linh_mach
+    canh_gioi:
+    - 4
+    - 6
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_di_van_so_hien_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Trong khoảnh khắc xuất thần khi ôn dưỡng Bản mệnh tại {dia_danh}, một đường
+    văn trên thân bảo bỗng lóe lên ánh tím lạ thường, tỏa ra uy áp vượt xa văn thường.
+  choices:
+  - text: Tập trung toàn bộ thần thức nắm bắt tia biến dị ấy
+    check:
+      chi_so: ngo_tinh
+      do_kho: 19
+    success:
+    - tu_vi: 40
+    - stat:
+        ngo_tinh: 2
+        than_thuc: 1
+    - flag: nv_bm_di_van_so_hien_done
+    - log: Ngươi lĩnh ngộ được cơ duyên hóa Dị Văn khi bồi dưỡng văn lên cấp cao,
+        uy lực bội tăng.
+    failure:
+    - time: 0.03
+    - stat:
+        dao_tam: 1
+    - log: Quang mang tắt lịm sau một hơi thở, nhưng tâm cảnh ngươi vẫn vững vàng
+        hơn trước.
+  - text: Không cưỡng cầu dị tượng, giữ nhịp điều tức bình ổn
+    effects:
+    - stat:
+        dao_tam: 2
+    - linh_thach:
+        so: 325
+    - flag: nv_bm_di_van_so_hien_done
+    - log: Tâm bất loạn thì đạo tự thành, ngươi tìm thấy vài viên linh thạch ẩn dưới
+        tảng đá ngồi thiền.
+- id: ev.nam_viet_bm_can_nhac_te_huyet
+  kind: su_kien
+  ten: Tàn Quyển Ghi Chép Cấm Chiêu Tế Huyết
+  tags:
+    noi:
+    - di_tich
+    - tong_mon
+    canh_gioi:
+    - 4
+    - 6
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_can_nhac_te_huyet_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Trong tàng thư các cũ kỹ tại {dia_danh}, ngươi lật mở một quyển trục ố vàng
+    ghi chép về chiêu thức Tế Huyết chỉ mở khóa khi Bản mệnh đạt tầng Viên mãn: một
+    đòn uy lực gấp đôi nhưng phải trả giá bằng khí huyết và thọ nguyên.'
+  choices:
+  - text: Đọc kỹ từng chữ để hiểu rõ giới hạn an toàn của Tế Huyết
+    effects:
+    - stat:
+        dao_tam: 2
+        ngo_tinh: 1
+    - flag: nv_bm_can_nhac_te_huyet_done
+    - log: Ngươi ghi nhớ kỹ chỉ dùng Tế Huyết vào thời khắc sinh tử để tránh hao tổn
+        thọ nguyên vô ích.
+  - text: Gấp quyển trục lại, tự nhủ chỉ dựa vào thực lực chính thống
+    effects:
+    - linh_thach:
+        so: 280
+    - stat:
+        can_cot: 1
+    - flag: nv_bm_can_nhac_te_huyet_done
+    - log: Không sa vào cấm thuật, đạo cơ của ngươi càng thêm vững chắc.
+- id: ev.nam_viet_bm_bao_vat_ho_than
+  kind: su_kien
+  ten: Bảo Vật Tự Chủ Hộ Thân
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 3
+    - 6
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_bao_vat_ho_than_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Khi băng qua hẻm đá lở ở {dia_danh}, một tảng đá lớn bất ngờ rơi xuống từ
+    vách núi. Chưa kịp ra tay, Bản mệnh pháp bảo đã tự động tỏa ra vầng sáng hộ thể
+    đẩy lùi hiểm nguy.
+  choices:
+  - text: Cảm ứng sự ăn ý của Bản mệnh, nhân cơ hội rèn luyện phản xạ hộ thân
+    effects:
+    - stat:
+        can_cot: 2
+        than_phap: 1
+    - flag: nv_bm_bao_vat_ho_than_done
+    - log: Sự liên kết giữa chủ nhân và Bản mệnh càng thêm khăng khít.
+  - text: Dọn đá mở đường, nhặt được ít khoáng thạch lộ ra sau vụ sạt lở
+    effects:
+    - linh_thach:
+        so: 120
+    - flag: nv_bm_bao_vat_ho_than_done
+    - log: Ngươi thu dọn được một túi linh thạch lẫn trong đá vụn rồi tiếp tục hành
+        trình.
+- id: ev.nam_viet_bm_tay_luyen_tap_chat
+  kind: su_kien
+  ten: Tẩy Luyện Tạp Khí Sau Thôn Phệ
+  tags:
+    noi:
+    - linh_mach
+    - an_si
+    canh_gioi:
+    - 5
+    - 7
+  requires:
+    co_ban_menh: true
+    not_flag: nv_bm_tay_luyen_tap_chat_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Sau nhiều lần nuốt pháp khí để bồi dưỡng văn, trong Bản mệnh pháp bảo khó
+    tránh khỏi chút tạp khí hỗn tạp. Tại linh tuyền {dia_danh}, làn nước tinh khiết
+    bốc hơi ấm giúp gột rửa hoàn toàn gợn đục.
+  choices:
+  - text: Ngâm Bản mệnh trong linh tuyền suốt bảy ngày để thanh lọc
+    effects:
+    - tu_vi: 60
+    - stat:
+        dao_tam: 2
+    - time: 0.02
+    - flag: nv_bm_tay_luyen_tap_chat_done
+    - log: Bản mệnh sáng bóng như mới đúc, linh lực lưu thông không chút trắc trở.
+  - text: Dẫn nước linh tuyền tưới mát kinh mạch bản thân
+    effects:
+    - heal: 60
+    - linh_thach:
+        so: 800
+    - flag: nv_bm_tay_luyen_tap_chat_done
+    - log: Khí huyết dồi dào, thần thức thanh tỉnh hẳn lên.
+- id: ev.nam_viet_bm_phoi_bao_phuong_thi
+  kind: su_kien
+  ten: Phôi Bảo Khí Cũ Trong Sạp Hàng Cũ
+  tags:
+    noi:
+    - phuong_thi
+    - thanh
+    - tran
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: false
+    not_flag: nv_bm_phoi_bao_phuong_thi_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Dạo bước qua một sạp đồ cũ tại phường thị {dia_danh}, ngươi nhận thấy một
+    chiếc Đồng Thau Hộ Tâm Kính tuy phủ lớp gỉ xanh nhưng chất liệu cực kỳ tinh thuần,
+    rất hợp để tu sĩ Trúc Cơ trở lên tế luyện thành Bản mệnh pháp bảo.
+  choices:
+  - text: Trả linh thạch mua lại Đồng Thau Hộ Tâm Kính
+    requires:
+      linh_thach: 45
+    effects:
+    - linh_thach:
+        so: -45
+    - add_item: item.nam_viet_nh_dong_thau_ho_tam_kinh
+    - flag: nv_bm_phoi_bao_phuong_thi_done
+    - log: Ngươi mua được Đồng Thau Hộ Tâm Kính Huyền phẩm với giá hời, có thể tìm
+        nơi tĩnh tâm để tế luyện Bản mệnh.
+  - text: Hỏi thăm chủ sạp về nguồn gốc món cổ vật rồi rời đi
+    effects:
+    - kinh_nghiem_nghe:
+        luyen_bao: 15
+    - flag: nv_bm_phoi_bao_phuong_thi_done
+    - log: Chủ sạp kể lại vài giai thoại về cách nhận biết phôi bảo hợp làm Bản mệnh.
+- id: ev.nam_viet_bm_loi_khuyen_tho_nguyen
+  kind: su_kien
+  ten: Lời Khuyên Về Ngưỡng Thọ Nguyên
+  tags:
+    noi:
+    - tong_mon
+    - an_si
+    - thanh
+    canh_gioi:
+    - 2
+    - 3
+  requires:
+    co_ban_menh: false
+    not_flag: nv_bm_loi_khuyen_tho_nguyen_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Bên quán trà ven đường tại {dia_danh}, một lão tu sĩ tóc bạc nhắc nhở các
+    hậu bối Trúc Cơ: "Tế luyện Bản mệnh phải đốt tinh huyết, thọ nguyên còn lại ít
+    nhất phải gấp đôi số năm dự kiến mới an toàn, chớ nên nóng vội chọn phôi quá cao
+    khi nghề Luyện Bảo còn non."'
+  choices:
+  - text: Chắp tay lắng nghe và ghi chép cẩn thận lời răn dạy
+    effects:
+    - stat:
+        dao_tam: 1
+        ngo_tinh: 1
+    - kinh_nghiem_nghe:
+        luyen_bao: 15
+    - flag: nv_bm_loi_khuyen_tho_nguyen_done
+    - log: Ngươi hiểu rõ sự cân bằng giữa phẩm cấp phôi gốc, nghề Luyện Bảo và thọ
+        nguyên khi lập Bản mệnh.
+  - text: Mời lão tu sĩ một chén trà rồi cáo từ
+    effects:
+    - stat:
+        khi_van: 1
+    - flag: nv_bm_loi_khuyen_tho_nguyen_done
+    - log: Lão tu sĩ mỉm cười chúc ngươi sớm tìm được Bản mệnh pháp bảo như ý.
+- id: ev.nam_viet_bm_linh_can_cong_huong
+  kind: su_kien
+  ten: Cảm Ứng Linh Căn Trước Phôi Bảo
+  tags:
+    noi:
+    - dong_phu
+    - khoang_mach
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: false
+    not_flag: nv_bm_linh_can_cong_huong_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Khi chạm vào những mạch khoáng ngũ hành tại {dia_danh}, linh căn trong cơ
+    thể ngươi bỗng phát sinh cộng hưởng kỳ lạ, giúp ngươi nhận ra món pháp khí cùng
+    hệ linh căn chủ đạo sẽ phát huy uy lực mạnh hơn hẳn khi lập Bản mệnh.
+  choices:
+  - text: Ngồi lại cảm nhận quy luật tương hợp giữa linh căn và pháp khí
+    effects:
+    - tu_vi: 1.4
+    - stat:
+        than_thuc: 1
+    - flag: nv_bm_linh_can_cong_huong_done
+    - log: Ngộ tính thông suốt, sau này ngươi sẽ ưu tiên chọn nguyên phôi đồng hệ
+        với linh căn chính.
+  - text: Thu nhặt vài mảnh tinh khoáng lộ thiên bên vách đá
+    effects:
+    - linh_thach:
+        so: 40
+    - flag: nv_bm_linh_can_cong_huong_done
+    - log: Mảnh khoáng thạch tuy nhỏ nhưng cũng đủ bổ sung chút linh thạch lộ phí.
+- id: ev.nam_viet_bm_tan_tich_lo_ren_truc_co
+  kind: su_kien
+  ten: Tàn Tích Lò Rèn Sơ Khai
+  tags:
+    noi:
+    - di_tich
+    - tran
+    canh_gioi:
+    - 2
+    - 4
+  requires:
+    co_ban_menh: false
+    not_flag: nv_bm_tan_tich_lo_ren_truc_co_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Trong khu lò rèn bỏ hoang ở ngoại ô {dia_danh}, những bức tường vẫn còn lưu
+    lại sơ đồ vẽ cách tách phụ phẩm pháp khí khi tế luyện Bản mệnh thành công.
+  choices:
+  - text: Nghiên cứu kỹ phương pháp giữ gìn phụ phẩm khi tế luyện
+    effects:
+    - kinh_nghiem_nghe:
+        luyen_bao: 25
+    - linh_thach:
+        so: 36
+    - flag: nv_bm_tan_tich_lo_ren_truc_co_done
+    - log: Ngươi nắm được cách tận dụng linh khí dư thừa trong lò để kết thành pháp
+        khí phụ phẩm.
+  - text: Tìm kiếm xem còn vật tư luyện khí nào sót lại không
+    effects:
+    - linh_thach:
+        so: 50
+    - flag: nv_bm_tan_tich_lo_ren_truc_co_done
+    - log: Dưới lớp tro tàn vẫn còn sót lại một túi linh thạch nhỏ.
+- id: ev.nam_viet_bm_duong_giai_hu_pham
+  kind: su_kien
+  ten: Linh Trì Dưỡng Giai Hư Phẩm
+  tags:
+    noi:
+    - linh_mach
+    - dong_phu
+    canh_gioi:
+    - 6
+    - 7
+  requires:
+    co_ban_menh: true
+    canh_gioi: '>=6'
+    not_flag: nv_bm_duong_giai_hu_pham_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Tại một linh trì sâu thẳm dưới lòng đất ở {dia_danh}, linh khí Luyện Hư ngưng
+    tụ thành sương mù trắng xóa. Bản mệnh pháp bảo trong đan điền bỗng rung lên từng
+    hồi thanh thúy, tựa như đang tìm kiếm cơ hội vượt qua bình cảnh Thần phẩm để bước
+    vào cảnh giới Hư phẩm.
+  choices:
+  - text: Dẫn tinh huyết giao hòa cùng linh mạch, cảm ngộ bước nhảy lên Hư phẩm
+    check:
+      chi_so: dao_tam
+      do_kho: 22
+    success:
+    - tu_vi: 14
+    - kinh_nghiem_nghe:
+        luyen_bao: 50
+    - stat:
+        dao_tam: 2
+        can_cot: 1
+    - flag: nv_bm_duong_giai_hu_pham_done
+    - log: Tâm thần và linh khí giao dung, ngươi thông suốt bí quyết Dưỡng Giai từ
+        Thần phẩm lên Hư phẩm mà không làm loạn đạo cơ.
+    failure:
+    - time: 0.04
+    - injury: 1
+    - log: Linh áp trong linh trì phản phệ nhẹ khiến kinh mạch chấn động, ngươi đành
+        thu hồi tâm thần.
+  - text: Thu thập linh tinh kết tụ bên rìa linh trì để bồi bổ linh lực
+    effects:
+    - linh_thach:
+        so: 3600
+    - stat:
+        khi_van: 1
+    - flag: nv_bm_duong_giai_hu_pham_done
+    - log: Những viên linh tinh tinh thuần bên bờ trì giúp hành trang thêm phần sung
+        túc.
+- id: ev.nam_viet_bm_tang_thong_linh_thuc_tinh
+  kind: su_kien
+  ten: Khí Linh Thông Ngôn Ở Tầng Thông Linh
+  tags:
+    noi:
+    - dong_phu
+    - an_si
+    - tong_mon
+    canh_gioi:
+    - 6
+    - 7
+  requires:
+    co_ban_menh: true
+    canh_gioi: '>=6'
+    not_flag: nv_bm_tang_thong_linh_thuc_tinh_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: Giữa đêm tĩnh mịch tại {dia_danh}, khi tâm huyết nuôi dưỡng Bản mệnh pháp
+    bảo chạm ngưỡng tầng Thông Linh, một luồng linh thức non trẻ nhưng thanh minh
+    bỗng cất tiếng đáp lại thần thức của ngươi từ sâu trong đan điền.
+  choices:
+  - text: Mở rộng thức hải đối thoại cùng khí linh, khai thông ô văn thứ năm
+    check:
+      chi_so: than_thuc
+      do_kho: 23
+    success:
+    - tu_vi: 15
+    - stat:
+        than_thuc: 2
+        ngo_tinh: 2
+    - flag: nv_bm_tang_thong_linh_thuc_tinh_done
+    - log: Khí linh hoàn toàn thức tỉnh ở tầng Thông Linh, mở rộng kinh mạch khắc
+        văn lên năm ô rực rỡ linh quang.
+    failure:
+    - time: 0.03
+    - stat:
+        dao_tam: 1
+    - log: Linh thức của khí linh còn chập chờn chưa định hình trọn vẹn, nhưng sự
+        liên kết đã sâu sắc hơn trước.
+  - text: Tĩnh tâm ôn dưỡng tâm huyết để khí linh tự nhiên trưởng thành
+    effects:
+    - tu_vi: 120
+    - linh_thach:
+        so: 3200
+    - flag: nv_bm_tang_thong_linh_thuc_tinh_done
+    - log: Không vội cưỡng cầu, ngươi giữ nhịp điều tức ôn hòa và thu nhặt ít linh
+        thạch quanh động phủ.
+- id: ev.nam_viet_bm_co_van_lac_hong_bach_dang
+  kind: su_kien
+  ten: Cổ Thạch Khắc Văn Lạc Hồng - Bạch Đằng
+  tags:
+    noi:
+    - di_tich
+    - phe_tich
+    - son_thuy
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    co_ban_menh: true
+    canh_gioi: '>=6'
+    not_flag: nv_bm_co_van_lac_hong_bach_dang_done
+  limits:
+    moi_run: 1
+  weight: 3
+  text: 'Trên vách đá cổ phủ rêu phong tại {dia_danh}, ba đồ án cổ văn Nam Việt hiện
+    lên dưới ánh trăng: nét khắc uy nghiêm của Văn Lạc Hồng, thế trận thủy triều cuồn
+    cuộn của Văn Bạch Đằng và long ảnh tung hoành của Văn Cửu Long.'
+  choices:
+  - text: Suy diễn thế trận Bạch Đằng và uy thế Cửu Long để gia tăng sát phạt
+    check:
+      chi_so: ngo_tinh
+      do_kho: 23
+    success:
+    - tu_vi: 16
+    - stat:
+        ngo_tinh: 2
+        than_thuc: 1
+    - flag: nv_bm_co_van_lac_hong_bach_dang_done
+    - log: Ngươi lĩnh ngộ được tinh túy công phạt của cổ văn Bạch Đằng và Cửu Long,
+        khí thế Bản mệnh sắc bén hơn hẳn.
+    failure:
+    - time: 0.03
+    - log: Cổ văn ẩn chứa sát ý quá nặng khiến thần thức mỏi mệt, ngươi đành tạm dừng
+        tham ngộ.
+  - text: Lĩnh hội căn cơ Lạc Hồng hộ thể bảo vận rồi thu hồi linh thạch cổ
+    effects:
+    - linh_thach:
+        so: 3610
+    - stat:
+        can_cot: 1
+        khi_van: 2
+    - flag: nv_bm_co_van_lac_hong_bach_dang_done
+    - log: Ý niệm Lạc Hồng trầm ổn hòa vào khí huyết, dưới chân vách đá lại lộ ra
+        một túi linh thạch cổ.
+- id: ev.nam_viet_bm_duong_giai_dao_pham
+  kind: su_kien
+  ten: Đạo Thành Cảm Ứng, Dưỡng Giai Đạo Phẩm
+  tags:
+    noi:
+    - linh_mach
+    - tong_mon
+    - dong_phu
+    canh_gioi:
+    - 7
+    - 8
+  requires:
+    co_ban_menh: true
+    canh_gioi: '>=7'
+    not_flag: nv_bm_duong_giai_dao_pham_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Bước vào cảnh giới Hợp Thể tại {dia_danh}, đạo vận quanh thân ngươi tự nhiên
+    cộng hưởng cùng Bản mệnh pháp bảo. Ánh sáng tầng Đạo Thành lấp lánh trên thân
+    bảo, báo hiệu thời cơ Dưỡng Giai lên Đạo phẩm và khai mở ô văn thứ sáu đã cận
+    kề.
+  choices:
+  - text: Hợp nhất đạo ý Hợp Thể vào Bản mệnh, xung kích Đạo phẩm và tầng Đạo Thành
+    check:
+      chi_so: dao_tam
+      do_kho: 26
+    success:
+    - tu_vi: 32
+    - kinh_nghiem_nghe:
+        luyen_bao: 70
+    - stat:
+        dao_tam: 3
+        ngo_tinh: 1
+    - flag: nv_bm_duong_giai_dao_pham_done
+    - log: Bản mệnh vang lên tiếng long ngâm trầm hùng, đạo vận dung hợp viên mãn
+        mở ra con đường tiến lên Đạo phẩm và sáu ô khắc văn.
+    failure:
+    - time: 0.05
+    - injury: 1
+    - log: Đạo ý Hợp Thể chưa đủ thuần thục nên bị khí cơ phản chấn, ngươi phải điều
+        tức hồi phục.
+  - text: Thu nạp thiên địa linh khí củng cố đạo cơ và tích lũy linh thạch
+    effects:
+    - tu_vi: 16
+    - linh_thach:
+        so: 9980
+    - flag: nv_bm_duong_giai_dao_pham_done
+    - log: Linh khí dồi dào giúp đạo cơ vững chắc hơn, chuẩn bị sẵn sàng cho lần dưỡng
+        giai sắp tới.
+- id: ev.nam_viet_bm_tien_pham_dai_thua_van
+  kind: su_kien
+  ten: Tiên Khí Đạo Thành, Ngộ Văn Đồng Sơn - Thiên Long
+  tags:
+    noi:
+    - di_tich
+    - an_si
+    - linh_mach
+    canh_gioi:
+    - 8
+    - 8
+  requires:
+    co_ban_menh: true
+    canh_gioi: '>=8'
+    not_flag: nv_bm_tien_pham_dai_thua_van_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: Đứng trên đỉnh núi mây mù vây phủ ở {dia_danh}, khí tức Đại Thừa dẫn động
+    dị tượng trên bầu trời. Hư ảnh hai đạo cổ văn chí cao là Đồng Sơn và Thiên Long
+    hiện ra giữa tầng mây, cộng hưởng mãnh liệt với Bản mệnh pháp bảo đang hướng tới
+    Tiên phẩm.
+  choices:
+  - text: Vận dụng thần thức Đại Thừa khắc sâu đạo vận Đồng Sơn và Thiên Long vào
+      thức hải
+    check:
+      chi_so: ngo_tinh
+      do_kho: 29
+    success:
+    - tu_vi: 66
+    - stat:
+        ngo_tinh: 3
+        than_thuc: 3
+    - flag: nv_bm_tien_pham_dai_thua_van_done
+    - log: Hai đạo văn Đồng Sơn và Thiên Long hiện rõ từng đường nét trong thức hải,
+        uy năng Bản mệnh chạm ngưỡng Tiên phẩm vô song.
+    failure:
+    - time: 0.05
+    - stat:
+        dao_tam: 1
+    - log: Thiên uy quá lớn khiến dị tượng tan biến giữa chừng, nhưng tâm cảnh Đại
+        Thừa của ngươi càng thêm kiên định.
+  - text: Cảm ứng tiên khí lan tỏa để ôn dưỡng thân bảo và thu thập tiên tinh
+    effects:
+    - tu_vi: 33
+    - linh_thach:
+        so: 26600
+    - flag: nv_bm_tien_pham_dai_thua_van_done
+    - log: Luồng tiên khí tinh thuần giúp Bản mệnh sáng rực, lại thu được nhiều linh
+        thạch thượng phẩm quanh đỉnh núi.

@@ -1,0 +1,270 @@
+- id: ban_do_mau.nam_viet_tan_vien
+  land: '#dce2d2'
+  heightInk:
+  - 58
+  - 74
+  - 56
+  - 0.24
+  biomeWash: 0.28
+  outside:
+    kind: paper
+    color: '#eae6d8'
+  void: ink
+  reliefFilter: sepia(0.18) saturate(1.05)
+  paperGrain: 0.26
+  ink:
+  - 62
+  - 74
+  - 58
+  shore: rgba(62,74,58,0.85)
+  water:
+    fill: '#d2e2de'
+    edge: rgba(62,74,58,0.8)
+  script: nam_viet_tan_vien
+- id: ban_do.nam_viet_tan_vien
+  ten: Tản Viên Linh Động
+  dat:
+    hinh: thung_lung
+  bang_tra: thu_coc
+  ho: true
+  song: 2
+  phong_cach: nam_viet_tan_vien
+- id: bc.khuon.nam_viet_tan_vien
+  ten: Tản Viên Linh Động
+  loai: ev.nam_viet_tan_vien_cua
+  ban_do: ban_do.nam_viet_tan_vien
+  so_khu:
+  - 8
+  - 11
+  han_ngay: 25
+  ty_le: 1
+  kieu_khu:
+    duoc: 3
+    thu: 2
+  thoat: cua_ra
+  loi: ev.nam_viet_tan_vien_loi
+  luat:
+    ep_canh_gioi:
+    - 3
+    - 3
+  dac_trung: khao_nghiem
+  nguoi:
+  - 2
+  - 3
+  hieu_ung:
+    linh_khi: 2
+    ap_che: 1
+  dia_danh:
+    cua:
+    - Tam Đỉnh Sơn Môn
+    - Vân Sơn Động Khẩu
+    duoc:
+    - Sơn Thần Dược Viên
+    - Bách Thảo Nhai
+    - Vân Chi Phố
+    thu:
+    - Linh Hầu Động
+    - Hắc Hổ Huyệt
+    cam:
+    - Tản Viên Thạch Trận
+    - Ngũ Nhạc Phong Ấn
+    dien:
+    - Sơn Tinh Cổ Điện
+    - Ngự Thú Các
+    duong:
+    - Vân Đỉnh Đạo
+    - Thạch Bậc Lộ
+    dan:
+    - Sơn Dân Thạch Xá
+    - Ẩn Tu Am
+    loi:
+    - Thánh Tản Linh Cung
+    - Đỉnh Thiên Thạch Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_banh_chung_ngu_hanh
+      '2':
+      - item.nam_viet_tra_thach_thuy
+      '3':
+      - item.nam_viet_km_tan_vien_son_than_the_kinh
+    kha_nghi: 4
+    bia:
+      so: 3
+      ten:
+      - Sơn Thánh Bi
+      - Ngũ Nhạc Minh
+      - Tản Viên Cổ Thư
+      loi:
+      - 'Bia đá đỉnh núi: "Núi cao không sợ nước lũ, tâm vững không sợ tà phong."'
+      - 'Lời truyền Sơn Thánh: "Kẻ bảo vệ muôn thú mới được nhận ấn tín núi Tản."'
+      - 'Vết gậy chống trên đá: "Nơi mây tụ ba tầng là cửa vào chân truyền."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Thánh Tản Đài
+      - Vân Đỉnh Đài
+      - Sơn Nhạc Đài
+    thu_ve: enemy.nam_viet_linh_vien_co_thu
+    loi_mo: Mây ngũ sắc tản ra quanh đỉnh đá, lộ ra truyền thừa Sơn Thánh Tản Viên.
+- id: ev.nam_viet_tan_vien_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Tản Viên Linh Động
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - dai_viet
+  limits:
+    hoi_chieu_nam: 5
+  text: 'Giữa tầng mây trắng phủ đỉnh Tản Viên quanh năm, một khe núi cổ xưa bỗng
+    tách ra, để lộ cầu đá bắc vào động phủ linh khí ngút ngàn. Tương truyền đây là
+    nơi Sơn Thánh từng dừng chân luyện đan, bên trong vẫn còn lưu giữ nhiều linh thảo
+    và dị thú trấn giữ.
+
+    '
+  choices:
+  - text: Bước qua cầu đá tiến vào linh động
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_tan_vien
+  - text: Chờ cơ duyên khác rồi quay lại
+    effects: []
+- id: ev.nam_viet_tan_vien_duoc
+  kind: su_kien
+  weight: 0
+  ten: Vườn Thảo Dược Sơn Thánh
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_tan_vien
+    khao_nghiem:
+    - tam
+    - tri
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 0
+      - 1
+  text: 'Ven suối đá trong vắt có một khoảnh đất bậc thang trồng đầy linh thảo cổ.
+    Sương sớm đọng trên lá phát ra tiếng leng keng như ngọc. Giữa luống thuốc mọc
+    lên một gốc {thao} tươi tốt, bên cạnh còn có một hũ trà đá thạch thủy được ướp
+    bằng hàn khí khe núi.
+
+    '
+  choices:
+  - text: Thu hái {thao} và mang theo Trà Thạch Thủy
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_tra_thach_thuy
+    - log: Ngươi cẩn thận thu hoạch linh thảo cùng hũ trà mát lành.
+  - text: Chỉ hái phần ngọn để giữ gốc cho mùa sau
+    effects:
+    - add_item: '{thao}'
+    - stat:
+        dao_tam: 1
+        khi_van: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Giữ lại mạch sống cho linh thảo khiến thiên địa cảm ứng, khí vận tăng nhẹ.
+- id: ev.nam_viet_tan_vien_thu
+  kind: su_kien
+  weight: 0
+  ten: Bầy Linh Thú Giữ Rừng Trúc
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_tan_vien
+    khao_nghiem:
+    - luc
+  vars:
+    thu:
+      from: enemy
+      loai: yeu_thu
+      canh_gioi:
+      - 0
+      - 0
+      theo_dia_hinh: false
+  text: 'Trong rừng trúc ngà Tản Viên, {thu} đang nằm gặm măng non, thấy bóng người
+    lạ liền gầm lên thị uy, lông dựng đứng như chông.
+
+    '
+  choices:
+  - text: Ra tay hàng phục {thu}
+    effects:
+    - combat: '{thu}'
+      muc: thuong
+    - tu_vi: 3.5
+      if: won
+    - linh_thach:
+        bac: 2.5
+      if: won
+  - text: Ném một chiếc Bánh Chưng Ngũ Hành làm thân rồi lách qua
+    requires:
+      co_item: item.nam_viet_banh_chung_ngu_hanh
+    effects:
+    - remove_item: item.nam_viet_banh_chung_ngu_hanh
+    - stat:
+        khi_van: 2
+    - log: '{thu} ngửi thấy mùi thơm nức mũi liền vẫy đuôi ăn ngấu nghiến, mặc kệ
+        ngươi đi qua.'
+  - text: Nhẹ bước rút lui
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_tan_vien_loi
+  kind: su_kien
+  weight: 0
+  ten: Linh Điện Sơn Thần
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại trung tâm Tản Viên Linh Động sừng sững một tòa thạch điện cổ kính khắc
+    phù văn Sơn Thánh. Trước bệ thờ đặt một hộp ngọc tỏa hào quang, nhưng bị một con
+    Linh Viên Cổ Thú canh giữ suốt ngàn năm chắn ngang lối vào.
+
+    '
+  choices:
+  - text: Quyết chiến với Linh Viên Cổ Thú đoạt cơ duyên
+    effects:
+    - combat: enemy.nam_viet_linh_vien_co_thu
+      muc: tinh_anh
+    - linh_thach:
+        bac: 8
+      if: won
+    - tu_vi: 8
+      if: won
+    - stat:
+        dao_tam: 2
+        can_cot: 2
+      if: won
+    - add_item: item.nam_viet_banh_chung_ngu_hanh
+      if: won
+    - log: Linh Viên Cổ Thú gục ngã rồi hóa thành tảng đá xanh, bệ đá mở ra truyền
+        thừa tinh thuần.
+      if: won
+  - text: Bái tạ Sơn Thần rồi rời khỏi thạch điện
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi chắp tay hành lễ trước tượng cổ rồi lặng lẽ rút lui.

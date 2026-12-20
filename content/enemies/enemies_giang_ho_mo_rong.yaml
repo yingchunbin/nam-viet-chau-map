@@ -1,0 +1,479 @@
+- id: enemy.nam_viet_son_tac_chi_lang
+  ten: Sơn Tặc Ải Chi Lăng
+  loai: tu_si
+  canh_gioi: 0
+  he:
+  - tho
+  chieu:
+  - chieu.sat_chieu
+  - chieu.phap_thuat
+  than_phap: 12
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - dai_viet
+  mo_ta: Bọn cướp núi ẩn nấp sau vách đá dựng đứng Ải Chi Lăng, chuyên chặn đường
+    thu tiền mãi lộ của thương nhân.
+  roi:
+  - linh_thach: 7
+  - tu_vi: 0.35
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.75
+- id: enemy.nam_viet_thao_khau_song_da
+  ten: Thảo Khấu Sông Đà
+  loai: tu_si
+  canh_gioi: 1
+  he:
+  - thuy
+  - moc
+  chieu:
+  - chieu.sat_chieu
+  - chieu.ho_the_chan_khi
+  than_phap: 13
+  dia_hinh:
+  - ho_nuoc
+  - rung_ram
+  tags:
+    quoc_gia:
+    - dai_viet
+  mo_ta: Đám lục lâm dùng thuyền độc mộc lướt nhanh trên thác ghềnh Sông Đà, chuyên
+    cướp bóc dược liệu từ núi cao chuyển về.
+  roi:
+  - linh_thach: 24
+  - tu_vi: 0.8
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_hac_phong_dao_tac_tam_dao
+  ten: Hắc Phong Đạo Tặc Tam Đảo
+  loai: tu_si
+  canh_gioi: 3
+  he:
+  - phong
+  - am
+  chieu:
+  - chieu.loan_phach_dao
+  - chieu.ho_the_chan_khi
+  - chieu.lieu_thuong
+  than_phap: 15
+  dia_hinh:
+  - son_mach
+  - rung_ram
+  tags:
+    quoc_gia:
+    - dai_viet
+  mo_ta: Tán tu sa ngã lập trại trong sương mù Tam Đảo, thân pháp quỷ quyệt, chuyên
+    cướp mật thư và bảo vật của đệ tử tông môn.
+  roi:
+  - linh_thach: 245
+  - tu_vi: 2.9
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_ho_bao_hoang_lien
+  ten: Bạch Hổ Hoàng Liên Sơn
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 5
+  he:
+  - kim
+  - phong
+  chieu:
+  - chieu.vo
+  - chieu.gam_thet
+  - chieu.ho_uy_ap
+  than_phap: 18
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - dai_viet
+  mo_ta: Chúa sơn lâm lông trắng vằn bạc canh giữ mạch linh thảo trên đỉnh Hoàng Liên
+    Sơn, tiếng gầm rung chuyển mây mù.
+  roi:
+  - linh_thach: 1650
+  - tu_vi: 11.0
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.95
+  ho_quai: ho_quai.bao
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_thuy_tac_vam_co
+  ten: Thủy Tặc Vàm Cỏ
+  loai: tu_si
+  canh_gioi: 0
+  he:
+  - thuy
+  chieu:
+  - chieu.sat_chieu
+  - chieu.phap_thuat
+  than_phap: 11
+  dia_hinh:
+  - ho_nuoc
+  - dam_lay
+  tags:
+    quoc_gia:
+    - gia_dinh
+  mo_ta: Giặc sông ẩn mình trong rặng dừa nước dọc sông Vàm Cỏ, chuyên dùng móc sắt
+    kéo thuyền buôn vào lạch hẹp.
+  roi:
+  - linh_thach: 6
+  - tu_vi: 0.3
+  he_so_suc:
+    khi_huyet: 0.5
+    sat_thuong: 0.72
+- id: enemy.nam_viet_dia_long_dong_thap
+  ten: Địa Long Đồng Tháp
+  loai: yeu_thu
+  canh_gioi: 2
+  he:
+  - tho
+  - moc
+  chieu:
+  - chieu.can_xe
+  - chieu.doc_phan_phun
+  than_phap: 13
+  dia_hinh:
+  - dam_lay
+  tags:
+    quoc_gia:
+    - gia_dinh
+  mo_ta: Quái trùng khổng lồ sống dưới lớp bùn sâu Đồng Tháp Mười, chuyên trồi lên
+    nuốt chửng kẻ hái sen cổ.
+  roi:
+  - linh_thach: 60
+  - tu_vi: 1.5
+  ho_quai: ho_quai.doc_trung
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_hoa_xa_u_minh
+  ten: Hỏa Xà Rừng U Minh
+  loai: yeu_thu
+  canh_gioi: 3
+  he:
+  - hoa
+  - moc
+  chieu:
+  - chieu.doc_phan_phun
+  - chieu.liet_diem_trac
+  - chieu.co_doc_xam_mach
+  than_phap: 15
+  dia_hinh:
+  - rung_ram
+  - dam_lay
+  tags:
+    quoc_gia:
+    - gia_dinh
+  mo_ta: Rắn vảy đỏ rực như than hồng ẩn trong hốc tràm U Minh, nọc độc bốc cháy ngay
+    khi chạm vào linh khí.
+  roi:
+  - linh_thach: 235
+  - tu_vi: 2.8
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.9
+  ho_quai: ho_quai.doc_trung
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_ac_ba_cho_noi
+  ten: Ác Bá Chợ Nổi
+  loai: tu_si
+  muc: tinh_anh
+  canh_gioi: 4
+  he:
+  - thuy
+  - kim
+  chieu:
+  - chieu.loan_phach_dao
+  - chieu.phien_giang_lang
+  - chieu.ho_the_chan_khi
+  than_phap: 15
+  dia_hinh:
+  - ho_nuoc
+  tags:
+    quoc_gia:
+    - gia_dinh
+  mo_ta: Đầu nậu thủy phỉ hoành hành khắp các ngã ba sông Cửu Long, cậy tu vi Nguyên
+    Anh ép thương thuyền nộp thuế bảo kê.
+  roi:
+  - linh_thach: 650
+  - tu_vi: 5.4
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_hai_khau_cat_ba
+  ten: Hải Khấu Đảo Cát Bà
+  loai: tu_si
+  canh_gioi: 1
+  he:
+  - thuy
+  - phong
+  chieu:
+  - chieu.sat_chieu
+  - chieu.phi_xoa
+  than_phap: 14
+  dia_hinh:
+  - bo_bien
+  tags:
+    quoc_gia:
+    - nam_hai
+  mo_ta: Bọn cướp biển ẩn trong các hang đá vôi vịnh Cát Bà, thường chèo thuyền mành
+    tấn công thuyền chở đặc sản.
+  roi:
+  - linh_thach: 25
+  - tu_vi: 0.85
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_thuy_quai_tho_chu
+  ten: Thủy Quái Hải Vực Thổ Chu
+  loai: yeu_thu
+  canh_gioi: 2
+  he:
+  - thuy
+  - am
+  chieu:
+  - chieu.u_thuy_trao
+  - chieu.can_xe
+  than_phap: 14
+  dia_hinh:
+  - bo_bien
+  tags:
+    quoc_gia:
+    - nam_hai
+  mo_ta: Thủy thú vảy xanh mọc gai nhọn sống quanh rạn đá Thổ Chu, chuyên quật đuôi
+    đánh đắm thuyền nhỏ.
+  roi:
+  - linh_thach: 66
+  - tu_vi: 1.6
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.85
+  ho_quai: ho_quai.thuy_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_giao_nhan_hoang_sa
+  ten: Giao Nhân Vệ Sĩ Hoàng Sa
+  loai: yeu_thu
+  canh_gioi: 4
+  he:
+  - thuy
+  - loi
+  chieu:
+  - chieu.ly_long_vi_tao
+  - chieu.u_thuy_trao
+  - chieu.phi_xoa
+  than_phap: 16
+  dia_hinh:
+  - bo_bien
+  tags:
+    quoc_gia:
+    - nam_hai
+  mo_ta: Chiến binh giao nhân cầm đinh ba san hô tuần tra các bãi cạn Hoàng Sa, ngăn
+    người lạ tiếp cận rạn ngọc cổ.
+  roi:
+  - linh_thach: 610
+  - tu_vi: 5.0
+  ho_quai: ho_quai.thuy_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_hai_kiem_khach_con_lon
+  ten: Hải Kiếm Khách Côn Lôn
+  loai: tu_si
+  muc: tinh_anh
+  canh_gioi: 5
+  he:
+  - thuy
+  - kim
+  chieu:
+  - chieu.loan_phach_dao
+  - chieu.ho_the_chan_khi
+  - chieu.lieu_thuong
+  than_phap: 18
+  dia_hinh:
+  - bo_bien
+  - son_mach
+  tags:
+    quoc_gia:
+    - nam_hai
+  mo_ta: Kiếm tu lưu lạc ngoài hải đảo Côn Lôn, kiếm pháp mang theo hơi mặn và uy
+    thế của sóng dữ Biển Đông.
+  roi:
+  - linh_thach: 1700
+  - tu_vi: 11.5
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_tinh_yeu_thong_lang_biang
+  ten: Thông Tinh Lang Biang
+  loai: yeu_thu
+  canh_gioi: 1
+  he:
+  - moc
+  chieu:
+  - chieu.thanh_dang_kich
+  - chieu.thanh_dang_phuoc
+  than_phap: 11
+  dia_hinh:
+  - rung_ram
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Cây thông cổ hút sương núi hóa tinh, cành lá cứng như kim châm phóng ra trói
+    chặt kẻ đi rừng mất cảnh giác.
+  roi:
+  - linh_thach: 24
+  - tu_vi: 0.8
+  ho_quai: ho_quai.moc_tinh
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_tho_khoi_ea_sup
+  ten: Thổ Khôi Cổ Mộ Ea Súp
+  loai: yeu_thu
+  canh_gioi: 3
+  he:
+  - tho
+  chieu:
+  - chieu.bi_hi_thach_than
+  - chieu.toai_thach_trao
+  than_phap: 10
+  dia_hinh:
+  - son_mach
+  - hang_dong
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Khôi lỗi đất nung cổ xưa bảo vệ mộ tiền nhân vùng Ea Súp, thân thể nặng nề
+    nhưng đánh một quyền nứt đá tảng.
+  roi:
+  - linh_thach: 250
+  - tu_vi: 2.9
+  ho_quai: ho_quai.moc_khoi
+  tag:
+  - khoi_loi
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_huyet_ung_chu_dang_ya
+  ten: Huyết Ưng Chư Đăng Ya
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 5
+  he:
+  - hoa
+  - phong
+  chieu:
+  - chieu.liet_diem_trac
+  - chieu.phi_liem_quyen_phong
+  - chieu.trao_phong_truong_khieu
+  than_phap: 19
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - tay_nguyen
+  mo_ta: Thần điểu lông đỏ làm tổ trong miệng núi lửa tắt Chư Đăng Ya, mỗi cú lao
+    xuống như ngọn đuốc xé toạc bầu trời.
+  roi:
+  - linh_thach: 1680
+  - tu_vi: 11.2
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 0.95
+  ho_quai: ho_quai.duc_thu
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_luu_khau_deo_ngang
+  ten: Lưu Khấu Đèo Ngang
+  loai: tu_si
+  canh_gioi: 0
+  he:
+  - tho
+  - phong
+  chieu:
+  - chieu.sat_chieu
+  - chieu.phap_thuat
+  than_phap: 12
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Lính đào ngũ tụ tập dưới chân Đèo Ngang, chuyên rình người đi đường mệt mỏi
+    để cướp lương thảo và lộ phí.
+  roi:
+  - linh_thach: 7
+  - tu_vi: 0.35
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.75
+- id: enemy.nam_viet_co_linh_tra_kieu
+  ten: Cổ Linh Thành Trà Kiệu
+  loai: yeu_thu
+  canh_gioi: 2
+  he:
+  - am
+  - tho
+  chieu:
+  - chieu.am_phong
+  - chieu.nhiep_hon
+  than_phap: 14
+  dia_hinh:
+  - hoang_da
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Tàn hồn cổ chiến sĩ vương vấn quanh phế tích thành Trà Kiệu, nửa đêm thường
+    hiện thân thử thách gan dạ kẻ tầm bảo.
+  roi:
+  - linh_thach: 64
+  - tu_vi: 1.6
+  chung: ma
+  ho_quai: ho_quai.oan_linh
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82
+- id: enemy.nam_viet_ho_bao_my_son
+  ten: Thạch Sư Hộ Bảo Mỹ Sơn
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 4
+  he:
+  - tho
+  - kim
+  chieu:
+  - chieu.bi_hi_phu_bi
+  - chieu.bi_hi_thach_than
+  - chieu.toai_thach_trao
+  than_phap: 13
+  dia_hinh:
+  - son_mach
+  tags:
+    quoc_gia:
+    - hoan_thuan
+  mo_ta: Tượng sư tử đá cổ tại thung lũng Mỹ Sơn sống dậy nhờ linh khí ngàn năm, canh
+    giữ lối vào cổ khố tiền nhân.
+  roi:
+  - linh_thach: 660
+  - tu_vi: 5.5
+  ho_quai: ho_quai.dong_khoi
+  tag:
+  - khoi_loi
+  he_so_suc:
+    khi_huyet: 0.82
+    sat_thuong: 0.82

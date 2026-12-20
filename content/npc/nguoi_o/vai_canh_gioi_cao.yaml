@@ -1,0 +1,138 @@
+- id: role.nam_viet_tran_quoc_dai_tuong
+  ten: Trấn Quốc Đại Tướng
+  loai: giu
+  tuoi:
+  - 300
+  - 1800
+  biet_tin: 0.85
+  tu_si: 1
+  canh_gioi:
+  - 6
+  - 8
+  theo_nen: true
+  chan_dung: quan
+  dau_noi:
+  - quan_ai
+  viec_nho:
+    slay: 4
+    deliver: 2
+  goi_y:
+  - Ải Nam Quan
+  - Tứ Trấn
+  - Biên ải
+- id: role.nam_viet_thanh_chu_hoa_thuan
+  ten: Thành Chủ Linh Thành
+  loai: giu
+  tuoi:
+  - 250
+  - 1400
+  biet_tin: 0.9
+  tu_si: 1
+  canh_gioi:
+  - 6
+  - 7
+  theo_nen: true
+  chan_dung: quan
+  viec_nho:
+    deliver: 3
+    slay: 2
+    escort: 2
+  goi_y:
+  - Phủ thành chủ
+  - Linh mạch thành
+  - Công đường
+- id: role.nam_viet_hai_cang_do_doc
+  ten: Hải Cảng Đô Đốc
+  loai: giu
+  tuoi:
+  - 300
+  - 1600
+  biet_tin: 0.95
+  tu_si: 1
+  canh_gioi:
+  - 6
+  - 8
+  theo_nen: true
+  chan_dung: quan
+  dau_noi:
+  - phuong_thi
+  viec_nho:
+    escort: 3
+    slay: 3
+    deliver: 2
+  goi_y:
+  - Bến tàu
+  - Hải đồ
+  - Thương hội
+- id: role.nam_viet_thu_mo_truong_lao
+  ten: Thủ Mộ Trưởng Lão
+  loai: giu
+  tuoi:
+  - 400
+  - 2200
+  biet_tin: 0.75
+  tu_si: 1
+  canh_gioi:
+  - 6
+  - 7
+  theo_nen: true
+  chan_dung: lao_dong
+  dau_noi:
+  - di_tich
+  viec_nho:
+    fetch: 3
+    slay: 3
+  goi_y:
+  - Cổ mộ
+  - Bia đá
+  - Di tích
+- id: role.nam_viet_tong_su_luyen_khi
+  ten: Đại Tông Sư Luyện Khí
+  loai: giu
+  tuoi:
+  - 350
+  - 2000
+  biet_tin: 0.6
+  tu_si: 1
+  canh_gioi:
+  - 6
+  - 8
+  theo_nen: true
+  phai: khi
+  chan_dung: tho
+  viec_nho:
+    fetch: 4
+    deliver: 2
+  goi_y:
+  - Lò luyện khí
+  - Khoáng mạch
+  - Hư phẩm pháp khí
+- id: role.nam_viet_ho_phap_linh_mach
+  ten: Hộ Pháp Linh Mạch
+  loai: giu
+  tuoi:
+  - 600
+  - 3500
+  biet_tin: 0.7
+  tu_si: 1
+  canh_gioi:
+  - 7
+  - 8
+  theo_nen: true
+  chan_dung: quan
+  dau_noi:
+  - linh_mach
+  viec_nho:
+    slay: 3
+    fetch: 2
+  goi_y:
+  - Linh mạch
+  - Hộ sơn đại trận
+  - Động phủ
+- id: favor_fetch.nam_viet_canh_gioi_cao
+  vai:
+  - nam_viet_thu_mo_truong_lao
+  - nam_viet_tong_su_luyen_khi
+  - nam_viet_ho_phap_linh_mach
+  loai:
+  - nguyen_lieu

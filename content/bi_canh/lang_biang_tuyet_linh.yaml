@@ -1,0 +1,256 @@
+- id: ban_do_mau.nam_viet_lang_biang_tuyet_linh
+  land: '#dde6ee'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#18202c'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#bdd8ea'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_lang_biang_tuyet_linh
+- id: ban_do.nam_viet_lang_biang_tuyet_linh
+  ten: Đỉnh Lang Biang Tuyết Lĩnh
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_lang_biang_tuyet_linh
+- id: bc.khuon.nam_viet_lang_biang_tuyet_linh
+  ten: Đỉnh Lang Biang Tuyết Lĩnh
+  loai: ev.nam_viet_lang_biang_tuyet_linh_cua
+  ban_do: ban_do.nam_viet_lang_biang_tuyet_linh
+  so_khu:
+  - 9
+  - 11
+  han_ngay: 26
+  ty_le: 1.55
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 2
+    dien: 2
+  thoat: cua_ra
+  loi: ev.nam_viet_lang_biang_tuyet_linh_loi
+  luat: phong_tui
+  dac_trung: gia_ret
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    han_khi: 2.0
+    ap_che: 1.4
+    linh_khi: 1.8
+  dia_danh:
+    cua:
+    - Lang Biang Tuyết Vực Môn
+    duoc:
+    - Thông Cổ Dược Nhai
+    - Tuyết Liên Đại Ngàn
+    thu:
+    - Tê Giác Tuyết Lĩnh
+    - Vu Chủ Tuyết Sơn
+    - Lôi Thú Đỉnh Núi
+    cam:
+    - Băng Phong Đại Ngàn Trận
+    - Hàn Khí Tỏa Linh
+    dien:
+    - Lang Biang Tuyết Các
+    - Cổ Sư Tàng Thư Động
+    loi:
+    - Lang Biang Tuyết Đỉnh Đài
+- id: ev.nam_viet_lang_biang_tuyet_linh_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Đỉnh Lang Biang Tuyết Lĩnh
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 5
+    - 7
+    the_luc:
+    - tay_nguyen
+  limits:
+    hoi_chieu_nam: 6
+  text: Trên đỉnh Lang Biang Tuyết Lĩnh quanh năm mây mù giá rét, hàn khí đại ngàn
+    kết tụ thành cảnh giới băng tuyết hiếm thấy phương Nam.
+  choices:
+  - text: Vận hỏa nguyên hộ thân, bước lên Đỉnh Lang Biang Tuyết Lĩnh
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_lang_biang_tuyet_linh
+  - text: Ghi nhớ tọa độ bí cảnh rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_lang_biang_tuyet_linh_duoc
+  kind: su_kien
+  weight: 0
+  ten: Tuyết Liên Đại Ngàn
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_lang_biang_tuyet_linh
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Bên vách đá phủ băng giá, một đóa {thao} tỏa ánh lam dịu nhẹ.
+  choices:
+  - text: Thu hái {thao} và gom linh thạch quanh hốc đá
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 4.2
+    - linh_thach:
+        bac: 14.0
+    - log: Ngươi thu hái được {thao} quý giá.
+  - text: Giữ lại gốc rễ cho địa mạch rồi tĩnh tọa điều tức
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_lang_biang_tuyet_linh_thu
+  kind: su_kien
+  weight: 0
+  ten: Thủ Hộ Tuyết Lĩnh Đại Ngàn
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_lang_biang_tuyet_linh
+  text: Thiết Giáp Tê Giác Tây Nguyên toàn thân phủ băng sương gầm vang lao tới.
+  choices:
+  - text: Xuất thủ đánh bại thủ vệ bí cảnh
+    effects:
+    - combat: enemy.nam_viet_thiet_giap_te_giac_tay_nguyen
+      muc: thuong
+    - add_item: item.nam_viet_dm_tq_lang_biang_tuyet_kiem
+      if: won
+    - tu_vi: 4.2
+      if: won
+    - linh_thach:
+        bac: 14.0
+      if: won
+    - log: Thủ vệ gục ngã, ngươi thu lấy chiến lợi phẩm!
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_lang_biang_tuyet_linh_cam
+  kind: su_kien
+  weight: 0
+  ten: Băng Phong Đại Ngàn Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_lang_biang_tuyet_linh
+  text: Cuồng phong mang theo băng vụn quấn chặt lấy kinh mạch khiến linh lực trì
+    trệ.
+  choices:
+  - text: Vận dụng ngộ tính phá giải cổ trận
+    check:
+      chi_so: ngo_tinh
+      do_kho: 20
+    success:
+    - tu_vi: 4.2
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã, lối đi phía trước mở rộng.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến ngươi lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_lang_biang_tuyet_linh_dien
+  kind: su_kien
+  weight: 0
+  ten: Lang Biang Tuyết Các
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_lang_biang_tuyet_linh
+  text: Tòa các nhỏ bằng gỗ thông hóa thạch lưu giữ tàn quyển kiếm quyết và đao lục
+    đại ngàn.
+  choices:
+  - text: Thắp hương bái tạ và thỉnh di bảo trên bệ đá
+    effects:
+    - add_item: item.nam_viet_dm_tq_truong_son_loi_dao
+    - stat:
+        khi_van: 1
+    - log: Ngươi thu nhận tàn quyển mật tịch của tiền nhân.
+  - text: Tham ngộ phù văn khắc trên cột đá cổ
+    effects:
+    - tu_vi: 4.2
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_lang_biang_tuyet_linh_loi
+  kind: su_kien
+  weight: 0
+  ten: Lang Biang Tuyết Đỉnh Đài
+  tags:
+    noi:
+    - bi_canh
+  text: Tại đỉnh tuyết cao nhất Lang Biang, Cổ Vu Chủ Đại Ngàn đứng giữa trận pháp
+    gió tuyết ngăn cản kẻ ngoại lai!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh
+    effects:
+    - combat: enemy.nam_viet_co_vu_chu_tay_nguyen
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_lang_biang_tuyet_kiem
+      if: won
+    - add_item: item.nam_viet_dm_mt_truong_son_loi_dao
+      if: won
+    - linh_thach:
+        bac: 34.0
+      if: won
+    - tu_vi: 9.5
+      if: won
+    - log: Chinh phục Đỉnh Lang Biang Tuyết Lĩnh, ngươi thu trọn hai bộ tuyệt học
+        Đại Ngàn!
+      if: won
+  - text: Cung kính hành lễ rồi rút lui
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

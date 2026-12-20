@@ -1,0 +1,151 @@
+- id: ev.nam_viet_enc_tcl_500_long_mach
+  kind: chien_dau
+  ten: Thiên Cơ Lệnh (Mốc 500–2000) — Trấn Thủ Long Mạch
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - linh_mach
+    canh_gioi:
+    - 5
+    - 7
+  requires:
+    canh_gioi: '>= 5'
+  weight: 2
+  text: 'Theo mật lệnh Thiên Cơ cấp cao tại {dia_danh}, ngươi phải thanh trừ Huyết
+    Sát Thống Lĩnh Hoan Thuận đang phá hoại mắt long mạch!
+
+    '
+  choices:
+  - text: Xuất thủ chế ngự Huyết Sát Thống Lĩnh Hoan Thuận, bảo toàn long mạch
+    effects:
+    - combat: enemy.nam_viet_huyet_sat_thong_linh_hoan_thuan
+      muc: tinh_anh
+    - add_item: item.nam_viet_thien_co_bao_hap
+      if: won
+    - add_item: item.nam_viet_dm_tq_lang_biang_tuyet_kiem
+      if: won
+    - linh_thach:
+        bac: 26
+      if: won
+    - tu_vi: 6.5
+      if: won
+    - log: Long mạch yên ổn trở lại, ngươi hoàn thành ủy thác mốc cao Thiên Cơ Lệnh!
+      if: won
+  - text: Tạm lui quan sát địa thế chờ thời cơ ra tay
+    effects:
+    - time: 0.02
+    - log: Ngươi thu liễm khí tức lùi ra ngoài phạm vi long mạch.
+- id: ev.nam_viet_enc_tcl_3000_ma_ton
+  kind: chien_dau
+  ten: Thiên Cơ Lệnh (Mốc 3000–5000) — Phá Trận Ma Tôn
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+  weight: 2
+  text: 'Lệnh bài Thiên Cơ rung lên báo hiệu Huyết Sát Ma Tu Bắc Cương đang dựng huyết
+    trận tàn sát sinh linh tại {dia_danh}!
+
+    '
+  choices:
+  - text: Phá tan huyết trận, trảm trừ Huyết Sát Ma Tu Bắc Cương
+    effects:
+    - combat: enemy.nam_viet_huyet_sat_ma_tu_bac_cuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_thien_co_bi_hap
+      if: won
+    - add_item: item.nam_viet_dm_tq_truong_son_loi_dao
+      if: won
+    - linh_thach:
+        bac: 42
+      if: won
+    - tu_vi: 11.0
+      if: won
+    - log: Huyết trận sụp đổ, uy danh Thiên Cơ Lệnh của ngươi vang dội đại ngàn!
+      if: won
+  - text: Gửi phi kiếm báo tin về Thiên Cơ Các rồi rút lui
+    effects:
+    - time: 0.02
+    - log: Ngươi đánh dấu tọa độ huyết trận rồi tạm thời rút lui.
+- id: ev.nam_viet_enc_tcl_6000_van_dao
+  kind: chien_dau
+  ten: Thiên Cơ Lệnh (Mốc 6000–8000) — Đỉnh Phong Vấn Đạo
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 7
+    - 8
+  requires:
+    canh_gioi: '>= 7'
+  weight: 2
+  text: 'Nhiệm vụ tối cao trên thang mốc 6000–8000 của Thiên Cơ Lệnh dẫn ngươi tới
+    {dia_danh}, nơi Đại Ngàn Thạch Vương Chư Yang Sin đang khảo nghiệm thực lực tu
+    sĩ!
+
+    '
+  choices:
+  - text: Nghênh chiến Đại Ngàn Thạch Vương Chư Yang Sin, chứng minh đạo quả
+    effects:
+    - combat: enemy.nam_viet_chu_yang_thach_vuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_chi_ton_thien_co_lenh
+      if: won
+    - add_item: item.nam_viet_dm_tq_thien_co_van_tuong
+      if: won
+    - linh_thach:
+        bac: 70
+      if: won
+    - tu_vi: 18.0
+      if: won
+    - log: Vượt qua khảo nghiệm đỉnh phong, ngươi nhận được Chí Tôn Thiên Cơ Lệnh
+        và tàn quyển chân kinh!
+      if: won
+  - text: Chắp tay hành lễ trước uy áp Thiên Tôn rồi cáo lui
+    effects:
+    - time: 0.02
+    - log: Ngươi hẹn ngày tu vi viên mãn sẽ quay lại luận đạo.
+- id: ev.nam_viet_enc_tinh_anh_hoang_sa_8000
+  kind: chien_dau
+  ten: Hải Vực Cấm Địa — Khiêu Chiến Thái Cổ Long Vương
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 7
+    - 8
+  requires:
+    canh_gioi: '>= 7'
+  weight: 2
+  text: 'Tại hải vực xa xôi {dia_danh}, Trường Sa Thái Cổ Long Vương hiện thân giữa
+    làn lôi quang trắng xóa, kiểm nghiệm tư chất người nắm giữ Thượng Cổ Bí Đồ.
+
+    '
+  choices:
+  - text: Giao chiến cùng Trường Sa Thái Cổ Long Vương để đoạt lấy bí bảo
+    effects:
+    - combat: enemy.nam_viet_truong_sa_thai_co_long_vuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_thuong_co_bi_do
+      if: won
+    - add_item: item.nam_viet_phoi_than_binh_thuong_co
+      if: won
+    - tu_vi: 16.0
+      if: won
+    - log: Thái Cổ Long Vương gật đầu tán thưởng rồi ẩn mình vào biển sâu, để lại
+        Thượng Cổ Bí Đồ và Phôi Thần Binh Thượng Cổ!
+      if: won
+  - text: Cung kính bái tạ linh thú thượng cổ rồi rời đi
+    effects:
+    - time: 0.02
+    - log: Ngươi thu liễm khí tức rời khỏi cổ địa.

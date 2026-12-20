@@ -1,0 +1,99 @@
+- id: dp.nam_viet_phu_am_binh_truyen_lenh
+  nghe: che_phu
+  ten: Âm Binh Truyền Lệnh Phù phương
+  ra: item.nam_viet_mr_phu_am_binh_truyen_lenh
+  chu:
+  - id: item.chu_sa
+    so: 1
+  - id: item.phu_chi
+    so: 1
+  hoa: vu
+  linh_thach: 96
+  nguon:
+  - pho_bien
+  mo_ta: Hòa chu sa với tro hương miếu cổ, hạ bút một hơi vẽ lệnh ấn triệu hoán âm binh hộ thân.
+
+- id: dp.nam_viet_phu_ngu_loi_dinh_lang
+  nghe: che_phu
+  ten: Phù Ngũ Lôi Đình Làng phương
+  ra: item.nam_viet_tp_phu_ngu_loi_dinh_lang
+  chu:
+  - id: item.chu_sa
+    so: 2
+  - id: item.phu_chi
+    so: 2
+  hoa: vu
+  linh_thach: 203
+  nguon:
+  - pho_bien
+  mo_ta: Vẽ năm nét lôi văn hội tụ chính giữa lá phù giấy dó, kích phát tiếng sấm rền chấn nhiếp tà ma.
+
+- id: dp.nam_viet_phu_tang_hinh_ho_tay
+  nghe: che_phu
+  ten: Phù Tàng Hình Hồ Tây phương
+  ra: item.nam_viet_tp_phu_tang_hinh_ho_tay
+  chu:
+  - id: item.chu_sa
+    so: 2
+  - id: item.phu_chi
+    so: 2
+  phu:
+  - loai: linh_duoc
+    he:
+    - thuy
+    so: 1
+  hoa: van
+  linh_thach: 538
+  nguon:
+  - pho_bien
+  mo_ta: Mài mực chu sa cùng nước sương lá sen Hồ Tây, nét vẽ mảnh nhẹ giúp ẩn giấu khí tức giữa làn sương.
+
+- id: dp.nam_viet_phu_ho_than_den_hung
+  nghe: che_phu
+  ten: Phù Hộ Thân Đền Hùng phương
+  ra: item.nam_viet_tp_phu_ho_than_den_hung
+  chu:
+  - id: item.chu_sa
+    so: 3
+  - id: item.phu_chi
+    so: 3
+  hoa: van
+  linh_thach: 2191
+  nguon:
+  - pho_bien
+  mo_ta: Khởi bút từ trung tâm vẽ vòng hộ thuẫn cổ văn Nghĩa Lĩnh, tụ chính khí tổ sơn bảo vệ thân thể.
+
+- id: dp.nam_viet_phu_do_duong_nam_quan
+  nghe: che_phu
+  ten: Phù Độn Thổ Nam Quan phương
+  ra: item.nam_viet_tp_phu_do_duong_nam_quan
+  chu:
+  - id: item.chu_sa
+    so: 3
+  - id: item.phu_chi
+    so: 3
+  phu:
+  - loai: linh_duoc
+    he:
+    - tho
+    so: 1
+  hoa: vu
+  linh_thach: 4388
+  nguon:
+  - pho_bien
+  mo_ta: Trộn bột linh thảo hệ Thổ vào mực chu sa, vẽ mạch dẫn địa khí giúp thuấn di thoát hiểm trong chớp mắt.
+
+- id: dp.nam_viet_phu_tran_ma_van_kiep
+  nghe: che_phu
+  ten: Phù Trấn Ma Vạn Kiếp phương
+  ra: item.nam_viet_tp_phu_tran_ma_van_kiep
+  chu:
+  - id: item.chu_sa
+    so: 4
+  - id: item.phu_chi
+    so: 4
+  hoa: vu
+  linh_thach: 10988
+  nguon:
+  - pho_bien
+  mo_ta: Vẽ chín tầng kim quang phù ấn trấn áp tà khí, đòi hỏi thần thức vững vàng không đứt nét giữa chừng.

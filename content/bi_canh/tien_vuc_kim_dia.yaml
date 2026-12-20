@@ -1,0 +1,262 @@
+- id: ban_do_mau.nam_viet_tien_vuc_kim_dia
+  land: '#d8cfb8'
+  heightInk:
+  - 76
+  - 64
+  - 44
+  - 0.25
+  biomeWash: 0.24
+  outside:
+    kind: sky
+    color: '#202226'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.24
+  ink:
+  - 74
+  - 62
+  - 42
+  shore: rgba(74,62,42,0.88)
+  water:
+    fill: '#b8c8c4'
+    edge: rgba(74,62,42,0.84)
+  script: nam_viet_tien_vuc_kim_dia
+- id: ban_do.nam_viet_tien_vuc_kim_dia
+  ten: Tiên Vực Kim Địa
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_tien_vuc_kim_dia
+- id: bc.khuon.nam_viet_tien_vuc_kim_dia
+  ten: Tiên Vực Kim Địa
+  loai: ev.nam_viet_tien_vuc_kim_dia_cua
+  ban_do: ban_do.nam_viet_tien_vuc_kim_dia
+  so_khu:
+  - 7
+  - 9
+  han_ngay: 20
+  ty_le: 1.15
+  kieu_khu:
+    duoc: 2
+    thu: 2
+    cam: 2
+    dien: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_tien_vuc_kim_dia_loi
+  luat: phong_tui
+  dac_trung: khao_nghiem
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    cam_bay: 1.25
+    linh_khi: 1.45
+  dia_danh:
+    cua:
+    - Kim Địa Cổ Môn
+    duoc:
+    - Hoàng Kim Thảo Viên
+    - Linh Tuyền Kim Cốc
+    thu:
+    - Kim Hổ Cổ Quật
+    - Thạch Kim Thú Huyệt
+    cam:
+    - Canh Kim Kiếm Trận
+    - Tụ Kim Phong Ấn
+    dien:
+    - Kim Tiên Cổ Điện
+    loi:
+    - Tiên Vực Kim Mạch Tâm
+- id: ev.nam_viet_tien_vuc_kim_dia_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Tiên Vực Kim Địa
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 2
+    - 4
+    the_luc:
+    - hoan_thuan
+  requires:
+    dia_danh: dd.tien_vuc_kim_dia
+  limits:
+    hoi_chieu_nam: 6
+  text: 'Giữa vùng núi đá phía nam Hoan Châu Thuận Hóa, ánh kim quang bàng bạc tỏa
+    ra từ khe nứt địa mạch tại Tiên Vực Kim Địa, mở ra một tòa cổ động phủ ẩn chứa
+    tinh kim linh khí.
+
+    '
+  choices:
+  - text: Vận chuyển linh lực mở Kim Địa Cổ Môn, bước vào bí cảnh
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_tien_vuc_kim_dia
+  - text: Ghi nhớ vị trí cổ môn rồi rời đi
+    effects: []
+- id: ev.nam_viet_tien_vuc_kim_dia_duoc
+  kind: su_kien
+  weight: 0
+  ten: Hoàng Kim Thảo Viên
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_tien_vuc_kim_dia
+    khao_nghiem:
+    - tam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 2
+  text: Trong khe đá ánh kim dịu nhẹ, một khóm {thao} vươn mình hấp thu tinh hoa Canh
+    Kim địa mạch.
+  choices:
+  - text: Cẩn trọng thu hái {thao} và nhặt linh thạch rơi vãi
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 1.6
+    - linh_thach:
+        bac: 5.0
+    - log: Ngươi thu hái được {thao} thuần khiết.
+  - text: Lưu lại phần gốc rễ dưỡng mạch rồi điều tức
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_tien_vuc_kim_dia_thu
+  kind: su_kien
+  weight: 0
+  ten: Thủ Vệ Kim Địa Cổ Quật
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_tien_vuc_kim_dia
+    khao_nghiem:
+    - luc
+  text: Một con Kim Địa Thú toàn thân lấp lánh vảy đồng lao ra từ góc hang, gầm vang
+    chặn đứng lối đi!
+  choices:
+  - text: Xuất chiêu đánh bại thủ vệ bí cảnh
+    effects:
+    - combat: enemy.nam_viet_co_linh_dong_co
+      muc: thuong
+    - add_item: item.nam_viet_tq_kim_cang_bat_hoai
+      if: won
+    - tu_vi: 1.8
+      if: won
+    - linh_thach:
+        bac: 5.5
+      if: won
+    - log: Đánh tan thủ vệ, ngươi thu nhận tàn quyển cùng linh thạch!
+      if: won
+  - text: Thu liễm khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_tien_vuc_kim_dia_cam
+  kind: su_kien
+  weight: 0
+  ten: Canh Kim Kiếm Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_tien_vuc_kim_dia
+    khao_nghiem:
+    - tri
+  text: Vô số kiếm khí Canh Kim đan xen thành lưới ánh sáng sắc bén trước hành lang
+    đá.
+  choices:
+  - text: Quan sát trận văn tìm mắt trận để phá giải
+    check:
+      chi_so: ngo_tinh
+      do_kho: 14
+    success:
+    - tu_vi: 1.6
+    - stat:
+        ngo_tinh: 1
+    - log: Kiếm trận ngừng vận chuyển, lối đi mở thông.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Kiếm khí quét ngang khiến ngươi phải lùi bước.
+  - text: Chờ nhịp kiếm khí lắng xuống rồi lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_tien_vuc_kim_dia_dien
+  kind: su_kien
+  weight: 0
+  ten: Kim Tiên Cổ Điện
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_tien_vuc_kim_dia
+  text: Trong cổ điện tĩnh mịch đặt một chiếc bàn đá khắc đạo vận Kim hành tinh thuần.
+  choices:
+  - text: Thỉnh lấy tàn quyển hộ thể lưu trên bàn đá
+    effects:
+    - add_item: item.nam_viet_tq_kim_cang_bat_hoai
+    - stat:
+        khi_van: 1
+    - log: Ngươi thu nhận tàn quyển Kim Cang Bất Hoại.
+  - text: Khoanh chân tham ngộ đạo vận khắc trên vách điện
+    effects:
+    - tu_vi: 1.6
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_tien_vuc_kim_dia_loi
+  kind: su_kien
+  weight: 0
+  ten: Tiên Vực Kim Mạch Tâm
+  tags:
+    noi:
+    - bi_canh
+  text: Giữa lõi Kim mạch cổ xưa, một tôn cổ tượng thủ hộ khoác giáp đồng đứng sừng
+    sững trước bảo khố!
+  choices:
+  - text: Nghênh chiến thủ lĩnh trấn giữ lõi Tiên Vực Kim Địa
+    effects:
+    - combat: enemy.nam_viet_db_co_loa_thu_bao_tuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_huyen_thap_tinh_thach
+      if: won
+    - linh_thach:
+        bac: 12.0
+      if: won
+    - tu_vi: 3.8
+      if: won
+    - log: Hạ gục cổ tượng thủ hộ, ngươi thu nhận Huyền Tháp Tinh Thạch cùng linh thạch!
+      if: won
+  - text: Cung kính hành lễ rồi rút lui khỏi lõi bí cảnh
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

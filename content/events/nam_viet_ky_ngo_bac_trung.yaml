@@ -1,0 +1,2311 @@
+- id: ev.nam_viet_bac_bo_cho_am_phu_co_do
+  kind: su_kien
+  ten: Chợ Âm Phủ Cố Đô
+  tags:
+    noi:
+    - thanh
+    - phuong_thi
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Canh ba sương xuống trắng xóa phiên chợ Âm Phủ tại {dia_danh}. Ánh đèn dầu
+    leo lét hắt lên những sạp hàng bày toàn đồ cổ quái từ thời tiền triều; một lão
+    lái buôn áo chàm khẽ nâng chiếc túi gấm thổ cẩm Tây Bắc, ánh mắt dò xét kẻ tu
+    hành vừa ghé qua.
+  choices:
+  - text: Xuất 15 linh thạch trao đổi Túi Thổ Cẩm Tây Bắc ẩn chứa không gian trữ vật
+    requires:
+      linh_thach: 15
+      not_flag: nv_bac_bo_cho_am_phu_co_do_done
+    effects:
+    - linh_thach:
+        so: -15
+    - add_item: item.nam_viet_mr_tru_vat_tui_tho_cam_tay_bac
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_cho_am_phu_co_do_done
+    - log: Vừa chạm tay vào túi gấm, ngươi đã cảm nhận được không gian trữ vật ổn
+        định bên trong.
+  - text: Dùng thần thức dò xét hàng giả thật giữa chợ đêm, tìm nhặt cổ tệ sót lại
+    check:
+      chi_so: than_thuc
+      do_kho: 11
+    success:
+    - linh_thach:
+        so: 24
+    - tu_vi: 1.2
+    - stat:
+        than_thuc: 1
+    - log: Giữa đống đồ đồng nát, ngươi nhận ra mấy khối linh thạch phong trần bị
+        bỏ quên.
+    failure:
+    - time: 0.02
+    - log: Sương đêm âm u làm nhiễu loạn thần thức, ngươi không thu hoạch được gì
+        thêm.
+  - text: Thu liễm khí tức, lặng lẽ rời khỏi phiên chợ trước lúc gà gáy
+    effects:
+    - stat:
+        tam_ma: -1
+    - time: 0.01
+    - log: Không tham lam tài vật chốn âm u, tâm cảnh ngươi thêm phần thanh thản.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_ben_do_nhi_ha_suong_mu
+  kind: su_kien
+  ten: Bến Đò Nhị Hà Sương Mù
+  tags:
+    noi:
+    - son_thuy
+    - thon
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Bến đò {dia_danh} sáng sớm mù sương, sóng nước Nhị Hà cuộn chảy mang theo
+    hơi lạnh từ thượng nguồn. Một con thuyền nan lặng lẽ cập bến, lão lái đò râu tóc
+    bạc phơ vừa chống sào vừa ngân nga câu ca cổ về mạch nước tụ linh.
+  choices:
+  - text: Xin quá giang qua sông, nương theo nhịp sóng điều tức đan điền
+    check:
+      chi_so: ngo_tinh
+      do_kho: 9
+    success:
+    - tu_vi: 0.9
+    - heal: 1
+    - stat:
+        tam_ma: -2
+    - time: 0.04
+    - log: Nhịp chèo khoan thai hòa cùng thủy khí Nhị Hà giúp kinh mạch ngươi thông
+        suốt.
+    failure:
+    - tu_vi: 0.4
+    - time: 0.03
+    - log: Sóng gió giữa dòng hơi xiết, ngươi chỉ kịp ổn định hơi thở trước khi cập
+        bờ.
+  - text: Biếu lão lái đò 5 linh thạch, hỏi thăm tin tức các di tích dọc sông
+    requires:
+      linh_thach: 5
+    effects:
+    - linh_thach:
+        so: -5
+    - danh_vong:
+        nuoc: 3
+    - stat:
+        khi_van: 1
+    - log: Lão lái đò cảm kích chỉ cho ngươi vài khúc sông ẩn chứa linh khí.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_tieng_chuong_chua_keo
+  kind: tu_luyen
+  ten: Tiếng Chuông Chùa Cổ
+  tags:
+    noi:
+    - di_tich
+    - son_thuy
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Hoàng hôn buông xuống mái ngói rêu phong tại {dia_danh}. Ba hồi chuông đồng
+    cổ ngân vang trầm ấm, thanh âm lan tỏa khiến sát khí và tạp niệm trong thức hải
+    như bị gột rửa sạch sẽ.
+  choices:
+  - text: Ngồi xếp bằng dưới hiên cổ tự, mượn tiếng chuông hàng phục tâm ma
+    check:
+      chi_so: dao_tam
+      do_kho: 12
+    success:
+    - tu_vi: 1.6
+    - stat:
+        tam_ma: -3
+        dao_tam: 1
+    - heal: 1
+    - time: 0.05
+    - log: Dư âm chuông cổ thấm sâu vào nguyên thần, tâm ma tiêu tan, đạo tâm sáng
+        tỏ.
+    failure:
+    - tu_vi: 0.6
+    - stat:
+        tam_ma: -1
+    - time: 0.03
+    - log: Tiếng chuông giúp lòng ngươi dịu lại đôi phần nhưng vẫn chưa thể hoàn toàn
+        nhập định.
+  - text: Thành tâm thắp nén hương trầm rồi tiếp tục vân du
+    effects:
+    - danh_vong:
+        nuoc: 2
+    - stat:
+        khi_van: 1
+    - time: 0.01
+    - log: Lòng thành hướng đạo, bước chân rời chùa nhẹ nhàng hơn hẳn.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_vo_si_son_tay
+  kind: chien_dau
+  ten: Võ Sĩ Sơn Tây Thách Đấu
+  tags:
+    noi:
+    - tran
+    - thanh
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Giữa bãi đất trống ven {dia_danh}, một vị Đô Vật Tu Sĩ vai u thịt bắp đang
+    bày lôi đài luận võ. Hắn vỗ ngực ầm ầm, khí huyết cuồn cuộn như trâu mộng, lớn
+    tiếng mời khách tu hành lên đài so tài quyền cước.
+  choices:
+  - text: Nhận lời lên đài tỷ thí, lấy thực chiến mài giũa thể phách
+    effects:
+    - combat: enemy.nam_viet_do_vat_tu_si
+    - linh_thach:
+        so: 25
+      if: won
+    - tu_vi: 1.4
+      if: won
+    - stat:
+        can_cot: 1
+      if: won
+    - danh_vong:
+        nuoc: 5
+      if: won
+    - log: Một trận quyền cước sảng khoái! Đối thủ tâm phục khẩu phục, tặng ngươi
+        ít linh thạch làm lộ phí.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Chiêu thức vật của đối phương quá nặng, ngươi đành ôm quyền nhận thua.
+      if: lost
+  - text: Đứng ngoài quan sát bộ pháp tấn công rồi lặng lẽ rời đi
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi ghi nhớ được vài biến chiêu né tránh linh hoạt từ cuộc tỷ thí.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_bac_bo_lo_gom_phu_lang
+  kind: su_kien
+  ten: Lò Gốm Phù Lãng Luyện Khí
+  tags:
+    noi:
+    - thon
+    - phuong_thi
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Khói lò nung bốc lên nghi ngút bên bờ sông tại {dia_danh}. Những nghệ nhân
+    Phù Lãng đang điều khiển ngọn lửa hồng rực để nung thứ men da lươn cổ truyền;
+    trong lò phảng phất linh hỏa thuần khiết hiếm gặp.
+  choices:
+  - text: Bỏ 12 linh thạch mua một chiếc đai trữ vật nung kèm linh sa cổ
+    requires:
+      linh_thach: 12
+      not_flag: nv_bac_bo_lo_gom_phu_lang_done
+    effects:
+    - linh_thach:
+        so: -12
+    - add_item: item.tru_vat_dai
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_lo_gom_phu_lang_done
+    - log: Chiếc đai chứa không gian vừa vặn, lại phảng phất mùi đất nung ấm áp.
+  - text: Phụ giúp thợ gốm canh giữ hỏa hầu, lĩnh ngộ đạo Luyện Khí
+    check:
+      chi_so: ngo_tinh
+      do_kho: 9
+    success:
+    - kinh_nghiem_nghe:
+        luyen_bao: 20
+    - linh_thach:
+        so: 18
+    - log: Quan sát cách điều tiết hỏa hầu giúp tay nghề Luyện Khí của ngươi tiến
+        bộ rõ rệt.
+    failure:
+    - time: 0.02
+    - log: Ngọn lửa bùng quá gắt, ngươi không kịp nắm bắt quy luật biến hóa của men
+        gốm.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_hat_xoan_dinh_lang
+  kind: su_kien
+  ten: Hội Hát Xoan Đình Làng
+  tags:
+    noi:
+    - thon
+    - tran
+    canh_gioi:
+    - 0
+    - 2
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Đêm hội đình làng tại {dia_danh} sáng rực ánh đuốc. Tiếng trống chầu vang
+    lên rộn rã, điệu hát Xoan cổ kính hòa quyện cùng khí tức nhân gian bình dị khiến
+    người tu đạo bôn ba lâu ngày bỗng thấy lòng nhẹ bẫng.
+  choices:
+  - text: Ngồi bên thềm đình thưởng thức điệu hát cổ, dưỡng tâm an thần
+    check:
+      chi_so: khi_van
+      do_kho: 8
+    success:
+    - tu_vi: 0.8
+    - stat:
+        tam_ma: -2
+        dao_tam: 1
+    - linh_thach:
+        so: 10
+    - log: Âm vận mộc mạc giúp ngươi ngộ ra chút chân ý hồng trần, tâm cảnh vững vàng
+        hơn.
+    failure:
+    - stat:
+        tam_ma: -1
+    - time: 0.02
+    - log: Không khí náo nhiệt giúp ngươi thư giãn gân cốt trước khi lên đường.
+  - text: Góp vài đồng lễ mọn vào hòm công đức đình làng rồi cáo từ
+    requires:
+      linh_thach: 3
+    effects:
+    - linh_thach:
+        so: -3
+    - danh_vong:
+        nuoc: 4
+    - stat:
+        khi_van: 1
+    - log: Bô lão trong làng cảm kích tiễn ngươi ra tận cổng tam quan.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_thuy_quai_ho_ba_be
+  kind: chien_dau
+  ten: Thủy Quái Hồ Ba Bể
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Mặt nước xanh thẳm giữa núi đá vôi tại {dia_danh} bỗng nổi sóng cuồn cuộn.
+    Một con Giao Long hung dữ trồi lên từ vực sâu, vảy đen bóng loáng, gầm vang làm
+    rung chuyển cả vách đá ven hồ.
+  choices:
+  - text: Ngự kiếm xuất thủ, trảm yêu trừ họa cho vùng sơn thủy
+    effects:
+    - combat: enemy.nam_viet_giao_long_ha_long
+    - linh_thach:
+        so: 95
+      if: won
+    - tu_vi: 3.0
+      if: won
+    - danh_vong:
+        nuoc: 8
+      if: won
+    - log: Giao Long bị đánh trọng thương phải lặn sâu đáy vực, ngươi thu được linh
+        thạch tích tụ nơi hang ổ.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Thủy triều cuồng nộ hất văng ngươi lên bờ đá, đành tạm lánh đi.
+      if: lost
+  - text: Mượn địa thế rừng rậm men theo triền núi vòng qua mặt hồ
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi ẩn giấu khí tức, bình an vượt qua vùng nước nguy hiểm.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_bac_bo_suong_gio_deo_pha_din
+  kind: su_kien
+  ten: Sương Gió Đèo Pha Đin
+  tags:
+    noi:
+    - quan_ai
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Con dốc cheo leo quanh co giữa mây mù tại {dia_danh} đón những cơn gió núi
+    sắc như dao cắt. Trên đỉnh đèo, luồng cương phong hội tụ tạo thành thế áp bức
+    tự nhiên lên thân pháp người qua lại.
+  choices:
+  - text: Ngược gió vận công leo thẳng lên đỉnh đèo để tôi luyện thân pháp
+    check:
+      chi_so: than_phap
+      do_kho: 15
+    success:
+    - tu_vi: 2.2
+    - stat:
+        than_phap: 2
+        can_cot: 1
+    - linh_thach:
+        so: 60
+    - log: Lướt đi giữa luồng cương phong giúp thân pháp ngươi nhẹ tựa hồng nhạn.
+    failure:
+    - injury: 1
+    - time: 0.03
+    - log: Gió núi quật mạnh khiến ngươi trượt chân xây xát nhẹ.
+  - text: Tìm hốc đá khuất gió nghỉ chân, thu nhặt ít thảo dược ven vách
+    effects:
+    - heal: 1
+    - linh_thach:
+        so: 35
+    - time: 0.02
+    - log: Nghỉ ngơi hồi phục thể lực, ngươi lại nhặt được vài gốc linh thảo nhỏ bán
+        đổi linh thạch.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_bac_bo_phien_cho_vung_cao
+  kind: su_kien
+  ten: Phiên Chợ Vùng Cao Tây Bắc
+  tags:
+    noi:
+    - phuong_thi
+    - tran
+    canh_gioi:
+    - 0
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Phiên chợ vùng cao tại {dia_danh} rực rỡ sắc thổ cẩm, vang tiếng khèn Mông
+    réo rắt. Giữa hàng quán bán thảo dược rừng và khoáng thạch, một bà lão người Dao
+    bày ra một quả trứng linh thú tỏa hàn khí nhè nhẹ.
+  choices:
+  - text: Bỏ 12 linh thạch mua Trứng Bạch Vận Âu Hồ về ấp dưỡng
+    requires:
+      linh_thach: 12
+      not_flag: nv_bac_bo_phien_cho_vung_cao_done
+    effects:
+    - linh_thach:
+        so: -12
+    - add_item: item.trung_bach_van_au_ho
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_phien_cho_vung_cao_done
+    - log: Vỏ trứng ấm dần trong lòng bàn tay, hứa hẹn một trợ thủ trung thành.
+  - text: Dạo quanh các sạp dược liệu trao đổi kinh nghiệm nhận biết linh thảo
+    check:
+      chi_so: ngo_tinh
+      do_kho: 9
+    success:
+    - kinh_nghiem_nghe:
+        luyen_dan: 20
+    - linh_thach:
+        so: 20
+    - log: Ngươi học được vài bí quyết phân biệt thảo dược núi cao của bản địa.
+    failure:
+    - time: 0.02
+    - log: Tiếng địa phương bất đồng khiến ngươi khó hiểu hết công dụng từng loại
+        rễ cây.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_bia_da_co_thanh_nha_ho
+  kind: su_kien
+  ten: Bia Đá Cổ Thành Nhà Hồ
+  tags:
+    noi:
+    - di_tich
+    - phe_tich
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Trước cổng đá sừng sững tại {dia_danh}, một tấm bia đá rêu phong khắc đầy
+    cổ văn chữ Nôm pha lẫn phù chú trấn trạch. Khi ngươi bước lại gần, những nét khắc
+    bỗng phát ra kim quang nhàn nhạt.
+  choices:
+  - text: Vận thần thức giải mã cổ văn, lĩnh hội trận ý tiền nhân
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - tu_vi: 3.0
+    - kinh_nghiem_nghe:
+        tran_phap: 30
+    - stat:
+        ngo_tinh: 1
+    - log: Cổ văn hóa thành từng đạo kim quang nhập vào thức hải, trận đạo của ngươi
+        tăng tiến rõ rệt.
+    failure:
+    - tu_vi: 0.8
+    - time: 0.03
+    - log: Văn tự quá cổ xưa, ngươi chỉ lĩnh hội được vài nét bút cơ bản.
+  - text: Dập đầu hành lễ trước bia đá cổ rồi tiếp tục hành trình
+    effects:
+    - danh_vong:
+        nuoc: 4
+    - stat:
+        dao_tam: 1
+    - time: 0.01
+    - log: Lòng kính trọng tiên hiền giúp đạo tâm ngươi càng thêm vững chắc.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_lao_ngu_ben_song_ma
+  kind: su_kien
+  ten: Lão Ngư Bến Sông Mã
+  tags:
+    noi:
+    - son_thuy
+    - thon
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Bên ghềnh đá sông Mã tại {dia_danh}, một lão ngư đang kéo lưới giữa làn nước
+    xoáy. Trong mẻ lưới lấp lánh ánh kim loại đen tuyền nặng trĩu — một khối U Minh
+    Thiết thô vừa vớt được từ đáy sông.
+  choices:
+  - text: Trả 12 linh thạch mua lại khối U Minh Thiết quý hiếm
+    requires:
+      linh_thach: 12
+      not_flag: nv_bac_bo_lao_ngu_ben_song_ma_done
+    effects:
+    - linh_thach:
+        so: -12
+    - add_item: item.u_minh_thiet
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_lao_ngu_ben_song_ma_done
+    - log: Khối U Minh Thiết lạnh buốt tay, là nguyên liệu tuyệt hảo để rèn pháp khí.
+  - text: Giúp lão ngư kéo lưới vượt thác dữ, nhận chút quà đáp tạ
+    check:
+      chi_so: can_cot
+      do_kho: 9
+    success:
+    - linh_thach:
+        so: 20
+    - stat:
+        can_cot: 1
+    - danh_vong:
+        nuoc: 3
+    - log: Lão ngư vui mừng chia cho ngươi ít tinh thạch vớt được dưới lòng sông.
+    failure:
+    - time: 0.02
+    - log: Dòng nước chảy xiết làm rách góc lưới, hai người đành tay không lên bờ.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_ho_ly_hang_bo
+  kind: chien_dau
+  ten: Hồ Ly Hang Bồ Hiện Hình
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Cửa hang đá tối om tại {dia_danh} thoang thoảng mùi xạ hương mê hoặc. Một
+    con Hồ Ly Hồ Tây lông trắng muốt hiện nguyên hình bên tảng đá, đôi mắt lúng liếng
+    phát ra mị thuật hòng nhiễu loạn tâm trí kẻ lạc bước.
+  choices:
+  - text: Giữ vững linh đài, xuất kiếm phá tan mị thuật của yêu hồ
+    effects:
+    - combat: enemy.nam_viet_ho_ly_ho_tay
+    - linh_thach:
+        so: 30
+      if: won
+    - tu_vi: 1.2
+      if: won
+    - danh_vong:
+        nuoc: 4
+      if: won
+    - log: Yêu hồ trúng thương chạy biến vào rừng sâu, để lại ít linh thạch bên cửa
+        hang.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Mị thuật làm ngươi phân tâm trong khoảnh khắc, bị vuốt hồ cào sượt vai.
+      if: lost
+  - text: Cắn đầu lưỡi giữ tỉnh táo, nhanh chóng rút lui khỏi hang
+    effects:
+    - stat:
+        dao_tam: 1
+    - time: 0.02
+    - log: Ý chí kiên định giúp ngươi thoát khỏi ảo cảnh mà không tốn một giọt chân
+        nguyên.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_suoi_khoang_kim_boi
+  kind: tu_luyen
+  ten: Suối Khoáng Linh Tuyền
+  tags:
+    noi:
+    - linh_mach
+    - son_thuy
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Giữa thung lũng yên tĩnh tại {dia_danh}, dòng suối khoáng nóng bốc hơi nghi
+    ngút, mang theo hơi ấm thuần hậu của địa mạch. Nước suối trong vắt, chỉ ngửi mùi
+    thôi cũng thấy gân cốt khoan khoái.
+  choices:
+  - text: Ngâm mình trong suối khoáng, vận công tẩy kinh phạt tủy
+    check:
+      chi_so: can_cot
+      do_kho: 12
+    success:
+    - tu_vi: 1.5
+    - heal: 2
+    - stat:
+        can_cot: 1
+        tam_ma: -2
+    - time: 0.05
+    - log: Địa nhiệt thấm vào từng lỗ chân lông, thương thế lành hẳn và căn cốt thêm
+        dẻo dai.
+    failure:
+    - heal: 1
+    - tu_vi: 0.5
+    - time: 0.04
+    - log: Hơi nước ấm áp giúp ngươi hồi phục chút thể lực trước chặng đường dài.
+  - text: Vốc vài ngụm nước khoáng mát lành rồi tiếp tục lên đường
+    effects:
+    - heal: 1
+    - time: 0.01
+    - log: Tinh thần sảng khoái, ngươi sải bước rời thung lũng.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_tranh_dong_ho_hoan_hon
+  kind: su_kien
+  ten: Tranh Đông Hồ Ẩn Linh Văn
+  tags:
+    noi:
+    - thon
+    - phuong_thi
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Gian nhà tranh ven đê tại {dia_danh} bày đầy những bản khắc gỗ tranh Đông
+    Hồ nhuộm màu điệp óng ánh. Dưới ánh nắng xiên, một bức tranh cổ dường như ẩn giấu
+    đường nét trận đồ tụ linh kỳ ảo.
+  choices:
+  - text: Bỏ 12 linh thạch thỉnh Bàn Trận Túc Địa được ngụy trang sau bức tranh
+    requires:
+      linh_thach: 12
+      not_flag: nv_bac_bo_tranh_dong_ho_hoan_hon_done
+    effects:
+    - linh_thach:
+        so: -12
+    - add_item: item.tran_ban_suc_dia
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_tranh_dong_ho_hoan_hon_done
+    - log: Nghệ nhân gật đầu tán thưởng nhãn lực của ngươi và trao lại cổ vật.
+  - text: Nghiên cứu nét khắc gỗ tinh xảo để lĩnh ngộ thêm về trận văn
+    check:
+      chi_so: ngo_tinh
+      do_kho: 10
+    success:
+    - kinh_nghiem_nghe:
+        tran_phap: 22
+    - linh_thach:
+        so: 22
+    - log: Đường nét mộc bản gợi mở cho ngươi cách bố trí trận kỳ gọn nhẹ hơn.
+    failure:
+    - time: 0.02
+    - log: Nét vẽ tuy đẹp nhưng huyền cơ bên trong vẫn còn mờ mịt.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_tuan_tra_ai_chi_lang
+  kind: chien_dau
+  ten: Tuần Tra Ải Chi Lăng
+  tags:
+    noi:
+    - quan_ai
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Vách đá dựng đứng hai bên ải {dia_danh} tạo thành thế hiểm yếu như miệng hổ.
+    Một Thủ Vệ Ải Nam Quan giáp trụ sáng loáng đang đứng chắn lối, quát hỏi hành tung
+    và đòi kiểm tra bài thi võ nghệ qua ải.
+  choices:
+  - text: Xuất thủ giao phong, chứng tỏ thực lực qua ải đường hoàng
+    effects:
+    - combat: enemy.nam_viet_linh_gac_nam_quan
+    - linh_thach:
+        so: 90
+      if: won
+    - tu_vi: 2.5
+      if: won
+    - danh_vong:
+        nuoc: 6
+      if: won
+    - log: Thủ vệ thu thương ôm quyền nhường lối, còn tặng ngươi lộ phí qua ải.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Thương pháp thủ ải quá kín kẽ, ngươi đành rút lui tìm đường khác.
+      if: lost
+  - text: Thi triển thân pháp men theo triền đá khuất tầm nhìn vượt ải
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi nhẹ nhàng lướt qua vách đá hiểm trở mà không kinh động ai.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_bac_bo_rung_truc_yen_tu
+  kind: tu_luyen
+  ten: Rừng Trúc Yên Tử Tĩnh Tâm
+  tags:
+    noi:
+    - son_thuy
+    - an_si
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Rừng trúc xanh ngắt tại {dia_danh} rì rào trong gió sớm, sương mù bảng lảng
+    quanh những bậc đá cổ dẫn lên chùa Đồng. Từng ngọn trúc thẳng tắp tỏa ra thanh
+    khí tinh thuần của bậc chân tu.
+  choices:
+  - text: Tĩnh tọa dưới gốc trúc ngàn năm, dẫn thanh khí nhập thể
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - tu_vi: 3.5
+    - heal: 2
+    - stat:
+        tam_ma: -3
+        dao_tam: 1
+    - time: 0.05
+    - log: Thanh khí Yên Tử tẩy sạch tạp chất, tu vi và đạo tâm đều tăng tiến.
+    failure:
+    - tu_vi: 1.0
+    - stat:
+        tam_ma: -1
+    - time: 0.04
+    - log: Ngồi thiền giữa rừng trúc giúp tâm thần an ổn hơn nhiều.
+  - text: Hít một hơi sâu khí trời thanh khiết rồi tiếp tục đăng sơn
+    effects:
+    - stat:
+        can_cot: 1
+    - time: 0.01
+    - log: Bước chân lên đỉnh núi nhẹ nhàng như bay.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_dong_chieng_ma_troi
+  kind: chien_dau
+  ten: Ma Trơi Động Chiêng
+  tags:
+    noi:
+    - hoang_da
+    - thon
+    canh_gioi:
+    - 0
+    - 2
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Cánh đồng trũng ven {dia_danh} đêm xuống lập lòe những đốm lửa xanh rờn lơ
+    lửng giữa không trung. Đám Ma Trơi Đồng Chiêm tụ tập thành bầy, phát ra tiếng
+    rít ghê rợn hút lấy sinh khí người đi đêm.
+  choices:
+  - text: Tế xuất pháp thuật đánh tan bầy ma trơi, trả lại bình yên cho thôn xóm
+    effects:
+    - combat: enemy.nam_viet_ma_troi_dong_chieng
+    - linh_thach:
+        so: 18
+      if: won
+    - tu_vi: 0.6
+      if: won
+    - danh_vong:
+        nuoc: 3
+      if: won
+    - log: Lửa ma tan rã hóa thành chút tinh hoa âm hỏa, dân làng quanh vùng hết sức
+        cảm kích.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Quỷ hỏa bủa vây khiến ngươi bị bỏng nhẹ phải rút chạy.
+      if: lost
+  - text: Thu liễm dương khí, lặng lẽ đi vòng qua bờ đê cao
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi bình an vượt qua bãi sình lầy trong đêm tối.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_quan_chao_hanh_phu_thi
+  kind: su_kien
+  ten: Quán Cháo Hành Đêm Khuya
+  tags:
+    noi:
+    - tran
+    - phuong_thi
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Cuối con ngõ nhỏ ngoại thành {dia_danh}, ánh đèn dầu từ quán cháo hành đêm
+    khuya tỏa hơi ấm giữa tiết trời se lạnh. Bà chủ quán tóc búi cao múc ra bát cháo
+    nóng hổi rắc đầy hành lá và tiêu bắc thơm lừng.
+  choices:
+  - text: Trả 4 linh thạch dùng một bát cháo nóng, hồi phục nguyên khí
+    requires:
+      linh_thach: 4
+    effects:
+    - linh_thach:
+        so: -4
+    - heal: 2
+    - stat:
+        tam_ma: -2
+        can_cot: 1
+    - log: Bát cháo nóng hổi khiến mồ hôi vã ra, bao mệt mỏi đường xa tan biến sạch.
+  - text: Ngồi trò chuyện cùng bà chủ quán, nghe chuyện giang hồ gần đây
+    effects:
+    - danh_vong:
+        nuoc: 2
+    - stat:
+        khi_van: 1
+    - time: 0.01
+    - log: Những câu chuyện dân gian giúp ngươi hiểu thêm về nhân tình thế thái vùng
+        này.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_thap_co_pho_minh
+  kind: su_kien
+  ten: Tháp Cổ Phổ Minh
+  tags:
+    noi:
+    - di_tich
+    - thanh
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Ngọn tháp gạch 14 tầng uy nghiêm tại {dia_danh} in bóng xuống mặt hồ tĩnh
+    lặng. Xung quanh chân tháp, những phù văn Phật môn cổ xưa tỏa ra ánh sáng vàng
+    nhạt đầy uy nghiêm.
+  choices:
+  - text: Nhiễu tháp ba vòng, tham ngộ thiền ý khắc trên gạch cổ
+    check:
+      chi_so: dao_tam
+      do_kho: 13
+    success:
+    - tu_vi: 2.0
+    - stat:
+        dao_tam: 2
+        tam_ma: -2
+    - linh_thach:
+        so: 45
+    - log: Thiền ý lắng đọng giúp đạo tâm ngươi kiên cố như bàn thạch.
+    failure:
+    - tu_vi: 0.7
+    - time: 0.03
+    - log: Ánh nắng chiều tà rọi lên ngọn tháp khiến lòng ngươi thêm phần tĩnh lặng.
+  - text: Kiểm tra dấu tích trận pháp hộ tự quanh thềm đá
+    effects:
+    - kinh_nghiem_nghe:
+        tran_phap: 24
+    - time: 0.02
+    - log: Cách sắp đặt gạch đá theo bát quái cho ngươi nhiều gợi ý hay.
+  limits:
+    hoi_chieu_nam: 10
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_doi_che_thai_nguyen
+  kind: su_kien
+  ten: Đồi Chè Thái Nguyên Hương Linh
+  tags:
+    noi:
+    - son_thuy
+    - thon
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Những đồi chè xanh mướt uốn lượn như bát úp tại {dia_danh} đẫm sương mai.
+    Hương trà thanh mát quyện cùng linh khí đất trời khiến thức hải ngươi trở nên
+    minh mẫn lạ thường.
+  choices:
+  - text: Bỏ 12 linh thạch mua Đai Trữ Vật ướp hương trà từ lão nông
+    requires:
+      linh_thach: 12
+      not_flag: nv_bac_bo_doi_che_thai_nguyen_done
+    effects:
+    - linh_thach:
+        so: -12
+    - add_item: item.tru_vat_dai
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_doi_che_thai_nguyen_done
+    - log: Lão nông cười hiền trao chiếc đai trữ vật, lại tặng thêm nắm búp trà non.
+  - text: Học cách sao chè giữ linh khí, hỗ trợ thuật Luyện Đan
+    check:
+      chi_so: ngo_tinh
+      do_kho: 9
+    success:
+    - kinh_nghiem_nghe:
+        luyen_dan: 22
+    - linh_thach:
+        so: 20
+    - log: Kỹ thuật điều hỏa sao chè giúp ngươi kiểm soát đan hỏa khéo léo hơn.
+    failure:
+    - time: 0.02
+    - log: Lửa quá tay làm sém vài mẻ lá, ngươi chỉ biết cười trừ cáo từ.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_mua_roi_nuoc_ho_tay
+  kind: su_kien
+  ten: Phường Múa Rối Nước Cổ
+  tags:
+    noi:
+    - thanh
+    - kinh_do
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Thủy đình mái cong bên mặt hồ {dia_danh} đang diễn tích múa rối nước. Những
+    con rối gỗ sơn son thếp vàng lướt trên mặt sóng nhịp nhàng như có linh hồn điều
+    khiển từ sợi dây vô hình dưới đáy nước.
+  choices:
+  - text: Quan sát kỹ thuật điều khiển rối bằng khí kình xuyên nước
+    check:
+      chi_so: than_thuc
+      do_kho: 12
+    success:
+    - tu_vi: 1.6
+    - stat:
+        than_thuc: 2
+    - linh_thach:
+        so: 35
+    - log: Ngươi ngộ ra cách phân tách thần thức điều khiển nhiều pháp khí cùng lúc!
+    failure:
+    - stat:
+        tam_ma: -1
+    - time: 0.02
+    - log: Màn biểu diễn sinh động giúp ngươi giải tỏa muộn phiền.
+  - text: Thưởng vài linh thạch cho gánh hát rối rồi rời đi
+    requires:
+      linh_thach: 5
+    effects:
+    - linh_thach:
+        so: -5
+    - danh_vong:
+        nuoc: 5
+    - stat:
+        khi_van: 1
+    - log: Nghệ nhân gánh rối chắp tay cảm tạ vị công tử hào phóng.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_ran_luc_hang_da
+  kind: chien_dau
+  ten: Rắn Lục Hang Đá Ninh Bình
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 1
+    - 3
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Bên vách đá vôi ẩm ướt tại {dia_danh}, một con Rắn Lục Chàm thân dài cả trượng
+    đang cuộn tròn trên tảng đá rêu, miệng phì phì phun ra sương độc màu xanh lục.
+  choices:
+  - text: Ra tay diệt trừ độc xà, thu lấy mật rắn luyện dược
+    effects:
+    - combat: enemy.nam_viet_ran_luc_cham
+    - linh_thach:
+        so: 26
+      if: won
+    - tu_vi: 1.1
+      if: won
+    - danh_vong:
+        nuoc: 3
+      if: won
+    - log: Độc xà bị chém đứt làm đôi, ngươi thu được linh thạch và túi nọc quý.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Nọc độc làm mắt hoa lên, ngươi phải lùi ra ngoài giải độc.
+      if: lost
+  - text: Ném một nắm thảo mộc xua rắn rồi vòng qua lối mòn khác
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi tránh được cuộc đụng độ vô ích với loài độc vật.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_bac_bo_dinh_thien_cam_son
+  kind: tu_luyen
+  ten: Đỉnh Mẫu Sơn Ngắm Mây
+  tags:
+    noi:
+    - son_thuy
+    - linh_mach
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Trên đỉnh núi cao quanh năm mây mù giăng kín tại {dia_danh}, biển mây trắng
+    xóa cuộn trào dưới chân như tiên cảnh. Hàn khí phương Bắc quyện cùng linh khí
+    sơn lâm tạo nên khung cảnh tráng lệ.
+  choices:
+  - text: Khoanh chân giữa biển mây, vận chuyển chu thiên hấp thu linh khí
+    check:
+      chi_so: ngo_tinh
+      do_kho: 15
+    success:
+    - tu_vi: 2.6
+    - heal: 1
+    - stat:
+        tam_ma: -2
+        ngo_tinh: 1
+    - time: 0.05
+    - log: Linh khí đỉnh Mẫu Sơn thuần khiết rót vào đan điền, tâm ma lắng xuống rõ
+        rệt.
+    failure:
+    - tu_vi: 0.9
+    - time: 0.04
+    - log: Sương lạnh đỉnh núi hơi gắt, ngươi chỉ kịp thu nạp một phần tinh hoa.
+  - text: Đứng trên mỏm đá ngắm biển mây cuộn trôi rồi xuống núi
+    effects:
+    - stat:
+        than_phap: 1
+        dao_tam: 1
+    - time: 0.01
+    - log: Lòng rộng mở trước đất trời bao la, ngươi sải bước xuống sơn lộ.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_thuong_nhan_van_don
+  kind: su_kien
+  ten: Thương Nhân Vân Đồn Giao Dịch
+  tags:
+    noi:
+    - phuong_thi
+    - thanh
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Thương cảng {dia_danh} tấp nập thuyền buồm ra vào. Một thương nhân áo gấm
+    đứng bên kho hàng ngọc trai, đang rao bán bó Kim Tuệ Mạch óng ánh ánh kim vốn
+    dùng để luyện đan hoặc dệt phù.
+  choices:
+  - text: Bỏ 40 linh thạch mua Kim Tuệ Mạch của thương nhân
+    requires:
+      linh_thach: 40
+      not_flag: nv_bac_bo_thuong_nhan_van_don_done
+    effects:
+    - linh_thach:
+        so: -40
+    - add_item: item.kim_tue_mach
+    - stat:
+        dao_tam: 1
+    - flag: nv_bac_bo_thuong_nhan_van_don_done
+    - log: Thương nhân sảng khoái giao hàng, ngươi cất kỹ Kim Tuệ Mạch vào túi.
+  - text: Đàm đạo giá cả thị trường vùng biển để tích lũy nhãn lực thương nhân
+    check:
+      chi_so: khi_van
+      do_kho: 15
+    success:
+    - linh_thach:
+        so: 75
+    - danh_vong:
+        van_bao: 4
+    - log: Ngươi chỉ ra vài món hàng quý bị định giá thấp và được thương nhân hậu
+        tạ.
+    failure:
+    - time: 0.02
+    - log: Thương trường như chiến trường, ngươi chưa kịp bắt kịp nhịp buôn bán nơi
+        hải cảng.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_den_hung_linh_khi
+  kind: tu_luyen
+  ten: Linh Khí Đền Hùng
+  tags:
+    noi:
+    - di_tich
+    - linh_mach
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Trên đỉnh Nghĩa Lĩnh linh thiêng tại {dia_danh}, hương khói ngàn năm quyện
+    cùng long mạch tổ tiên tạo thành luồng khí tức trang nghiêm, hùng tráng mà ấm
+    áp lạ thường.
+  choices:
+  - text: Thành tâm bái tổ, nương nhờ long mạch cổ điều hòa kinh mạch
+    check:
+      chi_so: dao_tam
+      do_kho: 12
+    success:
+    - tu_vi: 2.2
+    - heal: 2
+    - stat:
+        tam_ma: -3
+        khi_van: 1
+    - time: 0.05
+    - log: Long khí Lạc Hồng hộ thể khiến kinh mạch bừng sáng, vạn tà bất xâm.
+    failure:
+    - tu_vi: 0.8
+    - stat:
+        dao_tam: 1
+    - time: 0.04
+    - log: Lòng thành kính giúp tâm cảnh ngươi vững vàng hơn.
+  - text: Chắp tay hành lễ trước điện thờ rồi lặng lẽ xuống núi
+    effects:
+    - danh_vong:
+        nuoc: 5
+    - time: 0.01
+    - log: Khí chất trang nghiêm nơi đất tổ theo chân ngươi suốt chặng đường.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_ca_hue_tren_song
+  kind: su_kien
+  ten: Đêm Ca Huế Trên Sông Hương
+  tags:
+    noi:
+    - kinh_do
+    - son_thuy
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 3
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Đêm Ca Huế Trên Sông Hương" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Tiến lại gần thăm dò cẩn thận
+    requires:
+      not_flag: nv_hoan_thuan_ca_hue_tren_song_done
+    check:
+      chi_so: can_cot
+      do_kho: 13
+    success:
+    - danh_vong:
+        nuoc: 2
+    - linh_thach:
+        so: 260
+    - stat:
+        khi_van: 1
+    - flag: nv_hoan_thuan_ca_hue_tren_song_done
+    - log: Cơ duyên bất ngờ rơi vào tay, ngươi thu được linh thạch cùng một tia khí
+        vận.
+    failure:
+    - time: 0.02
+    - log: Dấu vết đã mờ nhạt theo năm tháng, ngươi không tìm thấy gì thêm.
+  - text: Đứng từ xa quan sát phong thủy địa thế rồi rời đi
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.01
+    - log: Ngươi ghi nhớ địa hình nơi này vào tâm, thu hoạch thêm chút kinh nghiệm.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_lang_huong_thuy_xuan
+  kind: su_kien
+  ten: Làng Hương Thủy Xuân Luyện Đan
+  tags:
+    noi:
+    - thon
+    - phuong_thi
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Con đường làng Thủy Xuân tại {dia_danh} rực rỡ sắc đỏ vàng của những bó chân
+    hương phơi nắng. Lão nghệ nhân đang điều chế thứ hương trầm đặc biệt giúp an thần,
+    lại giấu sau quầy một Bàn Trận Huyền Quy cổ.
+  choices:
+  - text: Bỏ 20 linh thạch thỉnh Bàn Trận Huyền Quy cùng hương trầm an thần
+    requires:
+      linh_thach: 20
+      not_flag: nv_hoan_thuan_lang_huong_thuy_xuan_done
+    effects:
+    - linh_thach:
+        so: -20
+    - add_item: item.tran_ban_huyen_quy
+    - tu_vi: 4
+    - stat:
+        dao_tam: 1
+        tam_ma: -2
+    - flag: nv_hoan_thuan_lang_huong_thuy_xuan_done
+    - log: Hương trầm thoang thoảng giúp thần thức ngươi thanh tỉnh, cổ trận bàn cũng
+        rất vừa ý.
+  - text: Phụ giúp phơi hương và tìm hiểu bí quyết phối ngũ thảo mộc
+    check:
+      chi_so: khi_van
+      do_kho: 13
+    success:
+    - linh_thach:
+        so: 240
+    - tu_vi: 4
+    - stat:
+        than_phap: 1
+        tam_ma: -2
+    - log: Lão nghệ nhân biếu ngươi túi linh thạch cảm tạ cùng nắm trầm vụn giúp an
+        định tâm ma.
+    failure:
+    - tu_vi: 1.5
+    - time: 0.02
+    - log: Mùi hương dịu nhẹ giúp ngươi thư thái trước khi tiếp tục hành trình.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_deo_hai_van_suong_mu
+  kind: chien_dau
+  ten: Đèo Hải Vân Mây Phủ
+  tags:
+    noi:
+    - quan_ai
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Sương mù dày đặc phủ kín con đèo hiểm trở tại {dia_danh}. Một bầy Khỉ Đá Hải
+    Vân thân hình rắn như thiết thạch bất ngờ nhảy ra từ vách núi, ném đá chặn đường
+    khách bộ hành.
+  choices:
+  - text: Rút binh khí đánh tan bầy yêu thú, mở thông đèo Hải Vân
+    effects:
+    - combat: enemy.nam_viet_khi_da_hai_van
+    - linh_thach:
+        so: 320
+      if: won
+    - tu_vi: 6
+      if: won
+    - stat:
+        dao_tam: 1
+      if: won
+    - danh_vong:
+        nuoc: 6
+      if: won
+    - log: Bầy Khỉ Đá tan tác chạy vào rừng, ngươi tìm thấy ít linh thạch trong hang
+        ổ của chúng.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Đá núi lở xuống khiến ngươi bị thương nhẹ phải tạm lùi xuống chân đèo.
+      if: lost
+  - text: Nương theo làn sương dày lặng lẽ vượt qua triền núi
+    effects:
+    - stat:
+        than_phap: 1
+        tam_ma: -1
+    - time: 0.02
+    - log: Ngươi ẩn mình trong sương mù, bình an vượt qua đèo cao.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_hoan_thuan_pha_tam_giang_chieu_ta
+  kind: su_kien
+  ten: Phá Tam Giang Chiều Tà
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - hoan_thuan
+  weight: 3
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Phá Tam Giang Chiều Tà" hiện ra trước mắt
+    với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu cơ
+    duyên.
+  choices:
+  - text: Khoanh chân ngồi xuống, dẫn linh khí nhập thể điều tức
+    check:
+      chi_so: ngo_tinh
+      do_kho: 12
+    success:
+    - linh_thach:
+        so: 220
+    - heal: 1
+    - stat:
+        tam_ma: -2
+    - time: 0.05
+    - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
+        phục.
+    failure:
+    - tu_vi: 70
+    - time: 0.04
+    - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
+        hoa.
+  - text: Hít một hơi sâu rồi tiếp tục lên đường
+    effects:
+    - stat:
+        linh_luc: 1
+    - time: 0.01
+    - log: Tinh thần phấn chấn, ngươi tiếp tục bước trên con đường tu đạo.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_hoan_thuan_thap_cham_co_an
+  kind: su_kien
+  ten: Tháp Chàm Cổ Ẩn Phù Văn
+  tags:
+    noi:
+    - di_tich
+    - phe_tich
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Tháp Chàm Cổ Ẩn Phù Văn" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Tiến lại gần thăm dò cẩn thận
+    requires:
+      not_flag: nv_hoan_thuan_thap_cham_co_an_done
+    check:
+      chi_so: ngo_tinh
+      do_kho: 17
+    success:
+    - tu_vi: 1.6
+    - linh_thach:
+        so: 420
+    - stat:
+        khi_van: 1
+    - flag: nv_hoan_thuan_thap_cham_co_an_done
+    - log: Cơ duyên bất ngờ rơi vào tay, ngươi thu được linh thạch cùng một tia khí
+        vận.
+    failure:
+    - time: 0.02
+    - log: Dấu vết đã mờ nhạt theo năm tháng, ngươi không tìm thấy gì thêm.
+  - text: Đứng từ xa quan sát phong thủy địa thế rồi rời đi
+    effects:
+    - stat:
+        ngo_tinh: 1
+    - time: 0.01
+    - log: Ngươi ghi nhớ địa hình nơi này vào tâm, thu hoạch thêm chút kinh nghiệm.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_cho_dong_ba_nhon_nhip
+  kind: su_kien
+  ten: Chợ Đông Ba Nhộn Nhịp
+  tags:
+    noi:
+    - phuong_thi
+    - kinh_do
+    canh_gioi:
+    - 0
+    - 4
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Chợ Đông Ba bên bờ sông Hương tại {dia_danh} đông vui tấp nập. Giữa hàng gấm
+    vóc và gia vị cung đình, một thư sinh nghèo đang bán bộ Hỏa Sơn Tích Dương Quyết
+    chép tay cũ kỹ.
+  choices:
+  - text: Xuất 15 linh thạch mua lại bộ bí kíp cổ cho thư sinh có lộ phí
+    requires:
+      linh_thach: 15
+      not_flag: nv_hoan_thuan_cho_dong_ba_nhon_nhip_done
+    effects:
+    - linh_thach:
+        so: -15
+    - add_item: item.nam_viet_hoa_son_tich_duong_quyet
+    - tu_vi: 3
+    - stat:
+        dao_tam: 2
+    - flag: nv_hoan_thuan_cho_dong_ba_nhon_nhip_done
+    - log: Thư sinh cảm kích cúi đầu, còn ngươi thu được một quyển công pháp Hỏa hệ
+        thực dụng.
+  - text: Dạo chợ dùng thần thức tìm kiếm linh thạch cổ lẫn trong sạp đồ cũ
+    check:
+      chi_so: khi_van
+      do_kho: 10
+    success:
+    - linh_thach:
+        so: 220
+    - tu_vi: 3
+    - stat:
+        can_cot: 1
+    - log: Ngươi mua hời được vài khối linh thạch ẩn dưới lớp gỉ sét.
+    failure:
+    - tu_vi: 1.2
+    - time: 0.02
+    - log: Chợ đông đúc ồn ã, ngươi chỉ dạo một vòng cho biết phong tục rồi đi.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_rung_quang_binh_quan
+  kind: chien_dau
+  ten: Rừng Sâu Quảng Bình Quan
+  tags:
+    noi:
+    - quan_ai
+    - hoang_da
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Rừng Sâu Quảng Bình Quan" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Xuất thủ nghênh chiến, trừ họa cho phương này
+    effects:
+    - combat: enemy.nam_viet_hai_tac_thuyen_nan
+    - linh_thach:
+        so: 340
+      if: won
+    - if: won
+      heal: 1
+    - danh_vong:
+        nuoc: 6
+      if: won
+    - log: Sau một hồi giao phong kịch liệt, ngươi giành phần thắng và thu hoạch chiến
+        lợi phẩm.
+      if: won
+  - text: Thu liễm khí tức, lặng lẽ vòng qua tránh phiền phức
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi ẩn mình theo địa thế, bình an rời khỏi nơi nguy hiểm.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_hoan_thuan_non_nuoc_thach_tinh
+  kind: chien_dau
+  ten: Thạch Tinh Ngũ Hành Sơn
+  tags:
+    noi:
+    - son_thuy
+    - sao_huyet
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 3
+  text: Giữa năm ngọn núi đá cẩm thạch tại {dia_danh}, một con Thạch Tinh Ngũ Hành
+    Sơn đột nhiên tỉnh giấc từ vách đá, thân hình cao lớn mang theo lực áp bức nặng
+    nề chặn ngang lối vào động.
+  choices:
+  - text: Xuất thủ phá tan thạch giáp, thu lấy tinh hạch của Thạch Tinh
+    effects:
+    - combat: enemy.nam_viet_thach_tinh_ngu_hanh
+    - linh_thach:
+        so: 350
+      if: won
+    - tu_vi: 8
+      if: won
+    - stat:
+        can_cot: 1
+      if: won
+    - danh_vong:
+        nuoc: 6
+      if: won
+    - log: Thạch Tinh vỡ vụn để lại khối linh thạch ngũ hành tinh khiết.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Nắm đấm đá nặng tựa Thái Sơn khiến ngươi phải lùi bước.
+      if: lost
+  - text: Thu liễm khí tức, nhẹ nhàng lách qua khe núi đá
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi bình an vượt qua khu vực thạch trận.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_hoai_pho_den_long
+  kind: su_kien
+  ten: Đêm Đèn Lồng Hoài Phố
+  tags:
+    noi:
+    - phuong_thi
+    - thanh
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 3
+  text: Đêm rằm bên sông Hoài tại {dia_danh}, hàng ngàn chiếc đèn lồng lụa đủ màu
+    soi bóng xuống dòng nước lung linh. Trong một tiệm cổ vật ven phố, chủ tiệm đang
+    giữ tấm Phù Âm Binh Truyền Lệnh hiếm thấy.
+  choices:
+  - text: Bỏ 25 linh thạch thỉnh Phù Âm Binh Truyền Lệnh
+    requires:
+      linh_thach: 25
+      not_flag: nv_hoan_thuan_hoai_pho_den_long_done
+    effects:
+    - linh_thach:
+        so: -25
+    - add_item: item.nam_viet_mr_phu_am_binh_truyen_lenh
+    - tu_vi: 5
+    - stat:
+        dao_tam: 1
+    - flag: nv_hoan_thuan_hoai_pho_den_long_done
+    - log: Tấm lệnh phù lạnh lẽo ẩn chứa uy lực điều khiển âm binh hộ thân.
+  - text: Thả hoa đăng cầu đạo trên sông Hoài, tĩnh tâm cảm ngộ thiên địa
+    check:
+      chi_so: khi_van
+      do_kho: 14
+    success:
+    - linh_thach:
+        so: 280
+    - tu_vi: 5
+    - stat:
+        dao_tam: 1
+        tam_ma: -2
+    - log: Ánh đèn hoa đăng hòa cùng linh khí sông nước giúp ngươi ngộ đạo và nhặt
+        được lễ vật cầu phúc.
+    failure:
+    - stat:
+        tam_ma: -1
+    - time: 0.02
+    - log: Đêm đèn lồng rực rỡ giúp tâm hồn ngươi nhẹ nhàng hơn.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_cua_dai_bien_dong
+  kind: su_kien
+  ten: Cửa Đại Sóng Vỗ
+  tags:
+    noi:
+    - son_thuy
+    - tran
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Cửa Đại Sóng Vỗ" hiện ra trước mắt với
+    luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu cơ duyên.
+  choices:
+  - text: Tiến lại gần thăm dò cẩn thận
+    requires:
+      not_flag: nv_hoan_thuan_cua_dai_bien_dong_done
+    check:
+      chi_so: than_phap
+      do_kho: 13
+    success:
+    - tu_vi: 0.5
+    - linh_thach:
+        so: 220
+    - stat:
+        khi_van: 1
+    - flag: nv_hoan_thuan_cua_dai_bien_dong_done
+    - log: Cơ duyên bất ngờ rơi vào tay, ngươi thu được linh thạch cùng một tia khí
+        vận.
+    failure:
+    - time: 0.02
+    - log: Dấu vết đã mờ nhạt theo năm tháng, ngươi không tìm thấy gì thêm.
+  - text: Đứng từ xa quan sát phong thủy địa thế rồi rời đi
+    effects:
+    - stat:
+        can_cot: 1
+    - time: 0.01
+    - log: Ngươi ghi nhớ địa hình nơi này vào tâm, thu hoạch thêm chút kinh nghiệm.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_linh_son_hong_linh
+  kind: tu_luyen
+  ten: Chùa Hương Tích Hồng Lĩnh
+  tags:
+    noi:
+    - son_thuy
+    - an_si
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 3
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Chùa Hương Tích Hồng Lĩnh" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Khoanh chân ngồi xuống, dẫn linh khí nhập thể điều tức
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - tu_vi: 1.6
+    - heal: 1
+    - stat:
+        tam_ma: -2
+    - time: 0.05
+    - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
+        phục.
+    failure:
+    - tu_vi: 8
+    - time: 0.04
+    - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
+        hoa.
+  - text: Hít một hơi sâu rồi tiếp tục lên đường
+    effects:
+    - stat:
+        can_cot: 1
+    - time: 0.01
+    - log: Tinh thần phấn chấn, ngươi tiếp tục bước trên con đường tu đạo.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_deo_ngang_chieu_ta
+  kind: su_kien
+  ten: Bước Tới Đèo Ngang Bóng Xế Tà
+  tags:
+    noi:
+    - quan_ai
+    - di_tich
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Bước Tới Đèo Ngang Bóng Xế Tà" hiện ra
+    trước mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước
+    tìm hiểu cơ duyên.
+  choices:
+  - text: Tiến lại gần thăm dò cẩn thận
+    requires:
+      not_flag: nv_hoan_thuan_deo_ngang_chieu_ta_done
+    check:
+      chi_so: khi_van
+      do_kho: 13
+    success:
+    - tu_vi: 0.5
+    - linh_thach:
+        so: 220
+    - stat:
+        khi_van: 1
+    - flag: nv_hoan_thuan_deo_ngang_chieu_ta_done
+    - log: Cơ duyên bất ngờ rơi vào tay, ngươi thu được linh thạch cùng một tia khí
+        vận.
+    failure:
+    - time: 0.02
+    - log: Dấu vết đã mờ nhạt theo năm tháng, ngươi không tìm thấy gì thêm.
+  - text: Đứng từ xa quan sát phong thủy địa thế rồi rời đi
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.01
+    - log: Ngươi ghi nhớ địa hình nơi này vào tâm, thu hoạch thêm chút kinh nghiệm.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_ho_tay_quang_tri
+  kind: chien_dau
+  ten: Thành Cổ Quảng Trị Oan Hồn
+  tags:
+    noi:
+    - phe_tich
+    - di_tich
+    canh_gioi:
+    - 3
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Giữa những bức tường gạch rêu phong loang lổ vết đao kiếm tại {dia_danh},
+    oán khí chiến trường xưa ngưng tụ thành Chiến Binh Champa Cổ Ảnh cầm giáo đồng
+    đứng gác giữa làn sương lạnh.
+  choices:
+  - text: Xuất thủ siêu độ cổ ảnh, trả lại thanh tịnh cho thành cổ
+    effects:
+    - combat: enemy.nam_viet_chien_binh_cham_co
+    - linh_thach:
+        so: 480
+      if: won
+    - tu_vi: 10
+      if: won
+    - stat:
+        dao_tam: 1
+        tam_ma: -2
+      if: won
+    - danh_vong:
+        nuoc: 8
+      if: won
+    - log: Cổ ảnh tan biến thành ánh sáng vàng, để lại túi linh thạch cổ dưới chân
+        thành.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Sát khí chiến trường quá nặng khiến ngươi phải rút khỏi thành cổ.
+      if: lost
+  - text: Thắp nén hương trầm tưởng niệm vong linh rồi rời đi
+    effects:
+    - stat:
+        dao_tam: 1
+        tam_ma: -2
+    - time: 0.02
+    - log: Lòng thành kính giúp sát khí quanh thành lắng dịu đôi phần.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_yen_sao_cu_lao
+  kind: su_kien
+  ten: Yến Sào Cù Lao Quý Hiếm
+  tags:
+    noi:
+    - phuong_thi
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Trên vách đá cheo leo ven biển {dia_danh}, những tổ yến sào tinh khiết hấp
+    thụ linh khí biển cả tỏa mùi thơm thanh khiết. Một người thợ hái yến đang chào
+    bán Trứng Cọp Xám U Minh nhặt được từ thuyền buôn.
+  choices:
+  - text: Bỏ 30 linh thạch mua Trứng Cọp Xám U Minh về bồi dưỡng linh thú
+    requires:
+      linh_thach: 30
+      not_flag: nv_hoan_thuan_yen_sao_cu_lao_done
+    effects:
+    - linh_thach:
+        so: -30
+    - add_item: item.nam_viet_tp_trung_cop_xam_u_minh
+    - tu_vi: 6
+    - stat:
+        dao_tam: 1
+    - flag: nv_hoan_thuan_yen_sao_cu_lao_done
+    - log: Người thợ hái yến vui vẻ giao trứng linh thú, lại biếu thêm bát yến chưng
+        bổ khí.
+  - text: Thi triển thân pháp leo vách đá thu hoạch yến sào linh khí đổi linh thạch
+    check:
+      chi_so: than_phap
+      do_kho: 16
+    success:
+    - linh_thach:
+        so: 380
+    - tu_vi: 7
+    - stat:
+        than_phap: 1
+        tam_ma: -2
+    - log: Ngươi hái được nhiều tổ yến thượng hạng, bán lại cho thương nhân thu về
+        kha khá linh thạch.
+    failure:
+    - tu_vi: 2
+    - time: 0.02
+    - log: Gió biển thổi mạnh, ngươi chỉ kịp hái ít yến nhỏ rồi leo xuống an toàn.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_suoi_voi_bach_ma
+  kind: tu_luyen
+  ten: Suối Voi Bạch Mã Tẩy Trần
+  tags:
+    noi:
+    - son_thuy
+    - linh_mach
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Suối Voi Bạch Mã Tẩy Trần" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Khoanh chân ngồi xuống, dẫn linh khí nhập thể điều tức
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - tu_vi: 1.6
+    - heal: 1
+    - stat:
+        tam_ma: -2
+    - time: 0.05
+    - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
+        phục.
+    failure:
+    - tu_vi: 8
+    - time: 0.04
+    - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
+        hoa.
+  - text: Hít một hơi sâu rồi tiếp tục lên đường
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.01
+    - log: Tinh thần phấn chấn, ngươi tiếp tục bước trên con đường tu đạo.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_vo_duong_binh_dinh
+  kind: chien_dau
+  ten: Võ Đường Đất Võ Bình Định
+  tags:
+    noi:
+    - thanh
+    - tran
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Tiếng hô luyện quyền vang dội khắp sân võ đường cổ tại {dia_danh}. Một vị
+    võ tu bản địa thân thủ phi phàm bước ra chấp tay mời ngươi lên đài giao lưu quyền
+    cước đất võ.
+  choices:
+  - text: Lên đài tỷ thí quyền cước, mài giũa thực chiến
+    effects:
+    - combat: enemy.nam_viet_do_vat_tu_si
+    - linh_thach:
+        so: 360
+      if: won
+    - tu_vi: 7
+      if: won
+    - stat:
+        can_cot: 1
+        dao_tam: 1
+      if: won
+    - danh_vong:
+        nuoc: 6
+      if: won
+    - log: Võ tu tâm phục khẩu phục, kính tặng ngươi túi linh thạch kết giao bằng
+        hữu.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Quyền pháp đất võ cương mãnh khiến ngươi bị chấn thương nhẹ.
+      if: lost
+  - text: Ngồi bên trà thất đàm luận võ đạo cùng các sư phụ rồi cáo từ
+    effects:
+    - tu_vi: 3
+    - stat:
+        than_phap: 1
+        dao_tam: 1
+    - time: 0.02
+    - log: Những lời chỉ điểm về bộ pháp giúp ngươi thu hoạch không ít.
+  limits:
+    hoi_chieu_nam: 10
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_ghenh_da_dia_ky_quan
+  kind: su_kien
+  ten: Ghềnh Đá Đĩa Huyền Cơ
+  tags:
+    noi:
+    - son_thuy
+    - linh_mach
+    canh_gioi:
+    - 3
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Ghềnh Đá Đĩa Huyền Cơ" hiện ra trước mắt
+    với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu cơ
+    duyên.
+  choices:
+  - text: Tiến lại gần thăm dò cẩn thận
+    requires:
+      not_flag: nv_hoan_thuan_ghenh_da_dia_ky_quan_done
+    check:
+      chi_so: ngo_tinh
+      do_kho: 21
+    success:
+    - danh_vong:
+        nuoc: 4
+    - linh_thach:
+        so: 560
+    - stat:
+        khi_van: 1
+    - flag: nv_hoan_thuan_ghenh_da_dia_ky_quan_done
+    - log: Cơ duyên bất ngờ rơi vào tay, ngươi thu được linh thạch cùng một tia khí
+        vận.
+    failure:
+    - time: 0.02
+    - log: Dấu vết đã mờ nhạt theo năm tháng, ngươi không tìm thấy gì thêm.
+  - text: Đứng từ xa quan sát phong thủy địa thế rồi rời đi
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.01
+    - log: Ngươi ghi nhớ địa hình nơi này vào tâm, thu hoạch thêm chút kinh nghiệm.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_tram_huong_khanh_hoa
+  kind: su_kien
+  ten: Thợ Săn Trầm Hương Khánh Hòa
+  tags:
+    noi:
+    - thon
+    - phuong_thi
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Giữa phường thị {dia_danh}, hương trầm kỳ nam thơm ngát lan tỏa từ gánh hàng
+    của một thợ săn trầm vừa từ rừng sâu trở về. Bên cạnh những khúc trầm quý, hắn
+    còn giữ được quyển Quỷ Môn Dẫn Hồn Quyết.
+  choices:
+  - text: Bỏ 30 linh thạch thu mua Quỷ Môn Dẫn Hồn Quyết
+    requires:
+      linh_thach: 30
+      not_flag: nv_hoan_thuan_tram_huong_khanh_hoa_done
+    effects:
+    - linh_thach:
+        so: -30
+    - add_item: item.nam_viet_pm_quy_mon_dan_hon_quyet
+    - tu_vi: 6
+    - stat:
+        dao_tam: 1
+    - flag: nv_hoan_thuan_tram_huong_khanh_hoa_done
+    - log: Ngươi cất kỹ bí kíp vào túi, mùi trầm hương quanh đó khiến tinh thần sảng
+        khoái.
+  - text: Giúp thợ trầm thẩm định phẩm chất kỳ nam, nhận phần thù lao xứng đáng
+    check:
+      chi_so: khi_van
+      do_kho: 16
+    success:
+    - linh_thach:
+        so: 420
+    - tu_vi: 6
+    - stat:
+        tam_ma: -2
+        than_phap: 1
+    - log: Nhờ ngươi chỉ đúng khối kỳ nam chìm nước, thợ trầm hậu tạ số linh thạch
+        lớn.
+    failure:
+    - tu_vi: 2
+    - time: 0.02
+    - log: Hương trầm giúp ngươi tỉnh táo hơn dù chưa phân biệt được loại thượng phẩm.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_vinh_quy_nhon_bao_to
+  kind: chien_dau
+  ten: Bão Tố Vịnh Quy Nhơn
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 3
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Mây đen vần vũ trên mặt vịnh {dia_danh}, sóng lớn đánh ầm ầm vào ghềnh đá.
+    Từ lòng biển động, một con Cá Mập Đen Nam Hải khổng lồ lao lên tấn công thuyền
+    đánh cá gần bờ.
+  choices:
+  - text: Ngự kiếm lao ra mặt biển, chém giết hải thú cứu ngư dân
+    effects:
+    - combat: enemy.nam_viet_ca_map_den_nam_hai
+    - linh_thach:
+        so: 450
+      if: won
+    - tu_vi: 9
+      if: won
+    - stat:
+        dao_tam: 1
+      if: won
+    - danh_vong:
+        nuoc: 8
+      if: won
+    - log: Hải thú bị đánh lui, ngư dân cảm kích dâng tặng ngọc biển và linh thạch.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Sóng dữ quật mạnh buộc ngươi phải bay ngược vào bờ.
+      if: lost
+  - text: Giúp ngư dân neo đậu thuyền bè vào vịnh kín gió
+    effects:
+    - linh_thach:
+        so: 210
+    - danh_vong:
+        nuoc: 4
+    - stat:
+        tam_ma: -2
+    - time: 0.02
+    - log: Việc thiện nhỏ giữa cơn bão giúp tâm cảnh ngươi thêm sáng suốt.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_hoan_thuan_cu_lao_cham_linh_duoc
+  kind: su_kien
+  ten: Linh Dược Cù Lao Chàm
+  tags:
+    noi:
+    - son_thuy
+    - thon
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Trên hòn đảo xanh biếc tại {dia_danh}, gió biển thổi mát rượi qua những vạt
+    rừng thuốc quý. Một vị dược sư bản địa đang phơi lá thuốc, bên hông đeo tấm Trận
+    Văn Giáp Da Trường Sơn cũ.
+  choices:
+  - text: Bỏ 30 linh thạch đổi lấy Trận Văn Giáp Da Trường Sơn phòng thân
+    requires:
+      linh_thach: 30
+      not_flag: nv_hoan_thuan_cu_lao_cham_linh_duoc_done
+    effects:
+    - linh_thach:
+        so: -30
+    - add_item: item.nam_viet_mr_tran_van_giap_da_truong_son
+    - tu_vi: 6
+    - stat:
+        dao_tam: 1
+    - flag: nv_hoan_thuan_cu_lao_cham_linh_duoc_done
+    - log: Tấm giáp da khắc trận văn bền chắc, bảo vệ kinh mạch rất tốt.
+  - text: Cùng dược sư lên núi hái linh thảo ven vách đá
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - linh_thach:
+        so: 390
+    - tu_vi: 7
+    - stat:
+        than_phap: 1
+        tam_ma: -2
+    - log: Ngươi thu hái được nhiều thảo dược quý và chia phần linh thạch cùng dược
+        sư.
+    failure:
+    - tu_vi: 2
+    - time: 0.02
+    - log: Chuyến đi giúp ngươi biết thêm vài loại thảo mộc hải đảo.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_cho_vieng_nam_dinh
+  kind: su_kien
+  ten: Chợ Viềng Mua May Bán Rủi
+  tags:
+    noi:
+    - phuong_thi
+    - tran
+    canh_gioi:
+    - 0
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Phiên chợ Viềng chỉ họp một đêm duy nhất trong năm tại {dia_danh} lúc nào
+    cũng đông nghịt người mua may bán rủi. Giữa tiếng rao rộn rã, một đạo sĩ mù bày
+    trước mặt vài lá Thần Hành Phù vẽ bằng chu sa cổ.
+  choices:
+  - text: Bỏ 12 linh thạch mua Thần Hành Phù lấy may đầu năm
+    requires:
+      linh_thach: 12
+      not_flag: nv_bac_bo_cho_vieng_nam_dinh_done
+    effects:
+    - linh_thach:
+        so: -12
+    - add_item: item.than_hanh_phu
+    - stat:
+        khi_van: 1
+    - flag: nv_bac_bo_cho_vieng_nam_dinh_done
+    - log: Đạo sĩ mỉm cười trao lá phù, ngươi cảm thấy bước chân nhẹ bẫng.
+  - text: Dạo chợ cầu may, thử vận khí tại sạp đồ cổ ven đường
+    check:
+      chi_so: khi_van
+      do_kho: 10
+    success:
+    - linh_thach:
+        so: 30
+    - stat:
+        khi_van: 1
+    - log: Ngươi nhặt được một miếng ngọc bội cũ chứa linh khí dồi dào.
+    failure:
+    - time: 0.02
+    - log: Dòng người chen chúc khiến ngươi không tìm được món nào vừa ý.
+  - text: Chắp tay cáo từ, lặng lẽ tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi thu liễm tâm thần, tiếp tục bước trên con đường tu hành.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_bac_bo_song_da_thac_du
+  kind: chien_dau
+  ten: Thác Dữ Sông Đà
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - dai_viet
+  weight: 2
+  text: Ghềnh thác sông Đà tại {dia_danh} gầm rú như sấm rền, bọt nước tung trắng
+    xóa giữa hai vách đá dựng đứng. Giữa dòng thác hung dữ, một con Linh Viên Cổ Thú
+    đang gào thét, ném đá chặn lối thuyền bè.
+  choices:
+  - text: Đạp sóng tiến lên hàng phục yêu thú giữ yên mặt sông
+    effects:
+    - combat: enemy.nam_viet_linh_vien_co_thu
+    - linh_thach:
+        so: 95
+      if: won
+    - tu_vi: 2.8
+      if: won
+    - danh_vong:
+        nuoc: 7
+      if: won
+    - log: Linh Viên gục ngã rút vào hang đá, ngươi thu được linh thạch kẹt giữa khe
+        thác.
+      if: won
+    - injury: 1
+      if: lost
+    - log: Sóng thác quá mạnh kết hợp đòn đánh của cổ thú buộc ngươi phải rút lên
+        bờ.
+      if: lost
+  - text: Vận khinh công bám vách đá vượt qua đoạn thác dữ
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.02
+    - log: Ngươi lướt nhẹ trên vách đá trơn trượt, bình an vượt thác.
+  limits:
+    hoi_chieu_nam: 10
+- id: ev.nam_viet_bac_bo_hang_pac_bo_linh_tuyen
+  kind: tu_luyen
+  ten: Thanh Long Linh Tuyền Pác Bó
+  tags:
+    noi:
+    - son_thuy
+    - linh_mach
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+  weight: 3
+  text: Bên trong hang đá vôi mát lạnh tại {dia_danh}, một dòng suối ngầm xanh ngắt
+    như ngọc bích tuôn chảy không ngừng, gọi là Thanh Long Linh Tuyền. Hơi nước mát
+    lành mang theo thủy linh khí cực kỳ tinh khiết.
+  choices:
+  - text: Khoanh chân bên bờ suối ngọc, dẫn thủy linh khí tẩy rửa kinh mạch
+    check:
+      chi_so: ngo_tinh
+      do_kho: 12
+    success:
+    - tu_vi: 1.8
+    - heal: 2
+    - stat:
+        tam_ma: -2
+        ngo_tinh: 1
+    - time: 0.05
+    - log: Dòng suối ngọc giúp kinh mạch thông suốt, tạp niệm tan biến, thương thế
+        hồi phục.
+    failure:
+    - tu_vi: 0.6
+    - heal: 1
+    - time: 0.04
+    - log: Hơi nước mát lạnh giúp ngươi tỉnh táo hơn dù chưa thể dẫn trọn vẹn linh
+        khí.
+  - text: Uống một ngụm nước suối thanh khiết rồi rời khỏi sơn động
+    effects:
+    - stat:
+        can_cot: 1
+    - heal: 1
+    - time: 0.01
+    - log: Nước suối ngọt lịm thấm vào ngũ tạng, ngươi phấn chấn lên đường.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_dong_thien_duong_ngoc
+  kind: su_kien
+  ten: Động Thiên Đường Nhũ Đá
+  tags:
+    noi:
+    - di_tich
+    - linh_mach
+    canh_gioi:
+    - 3
+    - 6
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Động Thiên Đường Nhũ Đá" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Tiến lại gần thăm dò cẩn thận
+    requires:
+      not_flag: nv_hoan_thuan_dong_thien_duong_ngoc_done
+    check:
+      chi_so: than_phap
+      do_kho: 21
+    success:
+    - tu_vi: 10
+    - linh_thach:
+        so: 560
+    - stat:
+        khi_van: 1
+    - flag: nv_hoan_thuan_dong_thien_duong_ngoc_done
+    - log: Cơ duyên bất ngờ rơi vào tay, ngươi thu được linh thạch cùng một tia khí
+        vận.
+    failure:
+    - time: 0.02
+    - log: Dấu vết đã mờ nhạt theo năm tháng, ngươi không tìm thấy gì thêm.
+  - text: Đứng từ xa quan sát phong thủy địa thế rồi rời đi
+    effects:
+    - stat:
+        than_phap: 1
+    - time: 0.01
+    - log: Ngươi ghi nhớ địa hình nơi này vào tâm, thu hoạch thêm chút kinh nghiệm.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_hoan_thuan_vung_ang_cua_bien
+  kind: tu_luyen
+  ten: Cửa Biển Vũng Áng Tụ Linh
+  tags:
+    noi:
+    - son_thuy
+    - tran
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - hoan_thuan
+  weight: 2
+  text: Đặt chân tới {dia_danh}, cảnh sắc "Cửa Biển Vũng Áng Tụ Linh" hiện ra trước
+    mắt với luồng linh khí bản địa đậm đà, thôi thúc người tu đạo dừng bước tìm hiểu
+    cơ duyên.
+  choices:
+  - text: Khoanh chân ngồi xuống, dẫn linh khí nhập thể điều tức
+    check:
+      chi_so: ngo_tinh
+      do_kho: 12
+    success:
+    - tu_vi: 0.5
+    - heal: 1
+    - stat:
+        tam_ma: -2
+    - time: 0.05
+    - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
+        phục.
+    failure:
+    - tu_vi: 70
+    - time: 0.04
+    - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
+        hoa.
+  - text: Hít một hơi sâu rồi tiếp tục lên đường
+    effects:
+    - stat:
+        ngo_tinh: 1
+    - time: 0.01
+    - log: Tinh thần phấn chấn, ngươi tiếp tục bước trên con đường tu đạo.
+  limits:
+    moi_run: 1

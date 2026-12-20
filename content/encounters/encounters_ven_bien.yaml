@@ -1,0 +1,247 @@
+- id: ev.nam_viet_vb_ha_long_suong_mu
+  kind: su_kien
+  ten: Thuyền Cổ Trong Sương Vịnh Hạ Long
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - dai_viet
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 4
+  weight: 2
+  text: 'Sương sớm giăng kín mặt vịnh quanh {dia_danh}, giữa các dãy núi đá vôi sừng sững chợt trôi ra một chiếc thuyền nan không người lái, mũi thuyền đặt chiếc đèn bão cổ còn le lói ánh xanh.'
+  choices:
+  - text: Vận linh lực kéo thuyền nan lại gần kiểm tra khoang thuyền
+    effects:
+    - tu_vi: 1.4
+    - linh_thach:
+        so: 45
+    - log: Trong khoang thuyền có mấy khối đá ngọc biển và mảnh phù cổ còn sót lại, ngươi thu nhận rồi tiếp tục hải trình.
+  - text: Chắp tay bái vọng rồi chèo thuyền tránh xa làn sương
+    effects:
+    - tu_vi: 0.8
+    - heal: 1
+    - log: Ngươi giữ lòng thanh tĩnh, lặng lẽ vượt qua vùng vịnh mờ sương.
+
+- id: ev.nam_viet_vb_cua_lo_luoi_ca
+  kind: su_kien
+  ten: Kéo Lưới Đêm Trăng Bãi Cửa Lò
+  tags:
+    noi:
+    - thon
+    - phuong_thi
+    - son_thuy
+    canh_gioi:
+    - 0
+    - 3
+    the_luc:
+    - dai_viet
+    - hoan_thuan
+  limits:
+    hoi_chieu_nam: 4
+  weight: 2
+  text: 'Dọc bãi cát trắng gần {dia_danh}, đoàn ngư dân đang hò kéo mẻ lưới rùng nặng trĩu dưới ánh trăng. Sóng biển dập dềnh ánh lân tinh khiến mẻ lưới sáng rực bất thường.'
+  choices:
+  - text: Ghé vai phụ ngư dân kéo lưới lên bờ
+    effects:
+    - stat:
+        ngo_tinh: 1
+    - linh_thach:
+        so: 25
+    - log: Bà con cảm kích biếu ngươi ít cá linh và mấy viên linh thạch vụn nhặt được trong lưới.
+  - text: Ngồi trên gò cát ngắm sóng biển ngộ đạo
+    effects:
+    - tu_vi: 1.0
+    - log: Nghe tiếng sóng vỗ nhịp nhàng, khí tức trong đan điền ngươi thêm phần điều hòa.
+
+- id: ev.nam_viet_vb_lang_co_dam_lap_an
+  kind: su_kien
+  ten: Đầm Lập An Lắng Sóng Đón Bình Minh
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - hoan_thuan
+  limits:
+    hoi_chieu_nam: 4
+  weight: 2
+  text: 'Mặt nước đầm phá cạnh {dia_danh} phẳng lặng như tấm gương khổng lồ phản chiếu dãy Bạch Mã. Hơi nước thanh khiết quyện cùng linh khí núi non tỏa ra dịu mát.'
+  choices:
+  - text: Khoanh chân tọa thiền bên mép nước đón ánh bình minh
+    effects:
+    - tu_vi: 2.0
+    - heal: 1
+    - log: Hấp thu thủy linh khí thuần khiết lúc giao thời, tâm cảnh ngươi sáng rõ hơn bội phần.
+  - text: Tìm nhặt vỏ ốc linh quanh ghềnh đá ven bờ
+    effects:
+    - linh_thach:
+        so: 60
+    - log: Ngươi nhặt được vài vỏ ốc ngậm linh khí đem đổi lấy ít linh thạch ở chợ cá gần đó.
+
+- id: ev.nam_viet_vb_nha_trang_thap_ba
+  kind: su_kien
+  ten: Chuông Gió Cổ Tháp Ponagar Ven Biển
+  tags:
+    noi:
+    - di_tich
+    - son_thuy
+    - phuong_thi
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  limits:
+    hoi_chieu_nam: 5
+  weight: 2
+  text: 'Trên đồi đá nhìn ra cửa biển tại {dia_danh}, những ngọn tháp gạch đỏ cổ kính rung lên tiếng gió vi vu như khúc nhạc xưa, gợi nhắc dấu tích tu hành của tiền nhân.'
+  choices:
+  - text: Lắng nghe âm luật cổ tháp, đối chiếu tâm pháp bản thân
+    effects:
+    - stat:
+        ngo_tinh: 1
+    - tu_vi: 2.2
+    - log: Tiếng gió qua vòm gạch cổ giúp ngươi lĩnh ngộ thêm vài điểm tinh diệu trong vận chuyển linh lực.
+  - text: Thắp nén hương trầm kính bái tiền nhân rồi rời bước
+    effects:
+    - tu_vi: 1.0
+    - heal: 1
+    - log: Lòng thành kính khiến khí tức quanh thân ngươi trở nên ôn hòa, an ổn.
+
+- id: ev.nam_viet_vb_vung_tau_muoi_gio
+  kind: su_kien
+  ten: Mũi Đá Đón Gió Vùng Ô Cấp
+  tags:
+    noi:
+    - hoang_da
+    - quan_ai
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 5
+    the_luc:
+    - gia_dinh
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 4
+  weight: 2
+  text: 'Sóng bạc đầu vỗ tung bọt trắng vào vách đá dựng đứng gần {dia_danh}. Giữa khe đá cao có một hốc nhỏ bị sóng đánh lộ ra lớp tinh thể muối linh lấp lánh.'
+  choices:
+  - text: Mượn thân pháp leo vách đá thu lấy tinh thể muối linh
+    check:
+      chi_so: than_phap
+      do_kho: 14
+    success:
+    - linh_thach:
+        so: 140
+    - tu_vi: 1.5
+    - log: Ngươi nhẹ nhàng đáp xuống khe đá thu trọn số muối linh quý giá.
+    failure:
+    - injury: 1
+    - log: Cơn gió biển bất ngờ quật mạnh khiến ngươi trầy xước nhẹ phải thu thân trở lại bờ.
+  - text: Đứng trên đỉnh ghềnh rèn luyện kình lực chống gió biển
+    effects:
+    - tu_vi: 1.4
+    - log: Đứng vững trước từng đợt hải phong giúp căn cơ thân thể thêm kiên cố.
+
+- id: ev.nam_viet_vb_ha_tien_thach_dong
+  kind: su_kien
+  ten: Khám Phá Hang Đá Vôi Bến Hà Tiên
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 1
+    - 4
+    the_luc:
+    - gia_dinh
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 4
+  weight: 2
+  text: 'Bên vách núi đá vôi sát mép biển gần {dia_danh}, thủy triều rút xuống để lộ một cửa hang nhỏ khắc mấy dòng chữ Hán cổ đã mờ theo năm tháng.'
+  choices:
+  - text: Thắp đuốc bước vào hang dò xét trước khi triều lên
+    effects:
+    - tu_vi: 1.6
+    - linh_thach:
+        so: 75
+    - log: Bên trong hang có phiến đá khắc giản đồ dẫn khí, ngươi ghi nhớ rồi kịp thoát ra trước khi nước dâng.
+  - text: Chép lại nét chữ trên vách đá ngoài cửa hang
+    effects:
+    - stat:
+        ngo_tinh: 1
+    - log: Nét bút cổ phóng khoáng ẩn chứa kiếm ý, giúp ngộ tính của ngươi tinh tiến đôi chút.
+
+- id: ev.nam_viet_vb_ly_son_toi_linh
+  kind: su_kien
+  ten: Ruộng Tỏi Bờ Cát Đảo Lý Sơn
+  tags:
+    noi:
+    - thon
+    - phuong_thi
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - hoan_thuan
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 4
+  weight: 2
+  text: 'Trên những thửa ruộng phủ cát san hô trắng tinh gần {dia_danh}, hương tỏi cay nồng hòa cùng gió biển tạo nên mùi vị đặc trưng giúp tỉnh thần khu trừ chướng khí.'
+  choices:
+  - text: Mua ít sản vật địa phương bồi bổ khí huyết
+    effects:
+    - linh_thach:
+        so: -20
+    - heal: 2
+    - tu_vi: 1.2
+    - log: Dùng món dược thiện dân dã từ sản vật vùng đảo giúp thân thể thư thái, kinh mạch thông suốt.
+  - text: Trò chuyện cùng lão nông hỏi thăm tin tức vùng biển lân cận
+    effects:
+    - stat:
+        ngo_tinh: 1
+    - tu_vi: 0.8
+    - log: Ngươi biết thêm nhiều kinh nghiệm xem hướng gió và luồng nước từ lão ngư dân.
+
+- id: ev.nam_viet_vb_con_dao_bai_nhat
+  kind: su_kien
+  ten: Rùa Biển Đẻ Trứng Bãi Cát Đêm Côn Lôn
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 3
+    - 7
+    the_luc:
+    - nam_hai
+    - gia_dinh
+  limits:
+    hoi_chieu_nam: 5
+  weight: 2
+  text: 'Đêm thanh vắng bên bãi cát hoang vắng tại {dia_danh}, một con linh quy cổ mai ánh ngọc chậm rãi bò lên bờ, xung quanh tỏa ra vầng sáng thủy linh dịu nhẹ.'
+  choices:
+  - text: Đứng xa hộ pháp canh chừng dã thú để linh quy yên tâm làm tổ
+    effects:
+    - linh_thach:
+        so: 180
+    - tu_vi: 2.6
+    - log: Linh quy hoàn tất việc đẻ trứng liền gật đầu cảm tạ, để lại một viên ngọc trai ngậm linh khí rồi lặn xuống biển sâu.
+  - text: Khoanh chân ngồi tĩnh tâm cảm ứng hơi thở đại dương
+    effects:
+    - tu_vi: 2.0
+    - log: Đêm biển yên bình giúp thần thức ngươi lắng đọng và vững vàng hơn.

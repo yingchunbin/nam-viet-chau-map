@@ -1,0 +1,532 @@
+- id: chain.nam_viet_gieng_ngoc_co_loa
+  ten: Bí Mật Giếng Ngọc Cổ Loa
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_kn_gieng_ngoc_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_kn_gieng_ngoc_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_kn_gieng_ngoc_buoc_3
+- id: ev.nam_viet_kn_gieng_ngoc_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Ánh Ngọc Đáy Giếng Cổ Loa Lúc Nửa Đêm
+  tags:
+    noi:
+    - thanh
+    - di_tich
+    the_luc:
+    - dai_viet
+  text: 'Đêm khuya thanh vắng bên Giếng Ngọc Cổ Loa, mặt nước giếng bỗng phát ra ánh
+    bạch ngọc dịu nhẹ. Một luồng linh khí thủy nguyên tinh khiết từ đáy giếng sâu
+    cuộn trào lên thành cổ.
+
+    '
+  choices:
+  - text: Thả dây lặn xuống lòng giếng dò xét nguồn sáng kỳ lạ
+    check:
+      chi_so: can_cot
+      do_kho: 15
+    success:
+    - add_item: item.nam_viet_dm_tq_hoa_lu_long_quyen
+    - tu_vi: 2.0
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Dưới khe đá đáy giếng, ngươi nhặt được một cuộn ngọc giản còn nguyên vẹn!
+    failure:
+    - time: 0.02
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Áp lực nước dưới đáy giếng quá mạnh đẩy ngươi trở lên bờ.
+  - text: Hứng một bầu nước Giếng Ngọc rồi ngồi thiền bên thành giếng
+    effects:
+    - tu_vi: 1.5
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Nước giếng mát lành giúp tâm thần tỉnh táo, nhận ra cửa mật đạo bên hông
+        giếng.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_gieng_ngoc_buoc_2
+  kind: su_kien
+  weight: 0
+  ten: Mật Thất Đồng Cổ Dưới Thành Cổ Loa
+  tags:
+    noi:
+    - thanh
+    - di_tich
+    the_luc:
+    - dai_viet
+  text: 'Men theo cửa mật đạo nối liền đáy Giếng Ngọc, ngươi bước vào một thạch thất
+    khắc đầy hình chim Lạc và mũi tên đồng. Giữa phòng đặt chiếc hộp ngọc khóa bởi
+    cơ quan Ngũ Hành.
+
+    '
+  choices:
+  - text: Giải mã cơ quan Ngũ Hành theo thứ tự Kim–Thủy–Mộc–Hỏa–Thổ
+    check:
+      chi_so: ngo_tinh
+      do_kho: 17
+    success:
+    - add_item: item.nam_viet_huyen_thiet_phoi_kiem
+    - tu_vi: 3.0
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Cơ quan bật mở, bên trong đặt một thanh Huyền Thiết Phôi Kiếm sáng bóng!
+    failure:
+    - injury: 1
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Cơ quan sai lệch khiến luồng kiếm khí bắn ra làm sượt vai ngươi.
+  - text: Chép lại đồ án nỏ liên châu trên vách đá rồi tiến vào tầng trong
+    effects:
+    - stat:
+        ngo_tinh: 2
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Đồ án cổ truyền giúp ngộ tính của ngươi tăng tiến rõ rệt.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_gieng_ngoc_buoc_3
+  kind: chien_dau
+  weight: 0
+  ten: Thủ Bảo Tượng Thức Tỉnh Dưới Thành Cổ Loa
+  tags:
+    noi:
+    - thanh
+    - di_tich
+    the_luc:
+    - dai_viet
+  text: 'Vừa chạm vào chiếc ngọc bội giữa mật thất, Cổ Loa Thủ Bảo Tượng liền rung
+    chuyển đứng dậy, trường kích quét ngang tạo thành gió lốc dữ dội!
+
+    '
+  choices:
+  - text: Quyết chiến Cổ Loa Thủ Bảo Tượng, đoạt trọn di bảo Cổ Loa
+    effects:
+    - combat: enemy.nam_viet_db_co_loa_thu_bao_tuong
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_hoa_lu_long_quyen
+      if: won
+    - linh_thach:
+        bac: 18
+      if: won
+    - tu_vi: 5.0
+      if: won
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Đánh bại Thủ Bảo Tượng, ngươi thu nhận Hoa Lư Long Quyền Phổ và bảo rương
+        cổ!
+      if: won
+  - text: Rút lui nhanh qua cửa mật đạo trở lại mặt đất
+    effects:
+    - time: 0.01
+    - advance_chain: chain.nam_viet_gieng_ngoc_co_loa
+    - log: Ngươi thoát khỏi mật thất an toàn trước khi cửa đá khép lại.
+  limits:
+    moi_run: 1
+- id: chain.nam_viet_doat_tieu_truong_son
+  ten: Đoạt Tiêu Đường Trường Sơn
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_kn_doat_tieu_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_kn_doat_tieu_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_kn_doat_tieu_buoc_3
+- id: ev.nam_viet_kn_doat_tieu_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Mật Thư Cướp Tiêu Trên Đường Mòn Trường Sơn
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - quan_ai
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  text: 'Tại trạm nghỉ chân dọc sườn Trường Sơn, ngươi bắt gặp một mảnh mật thư đánh
+    rơi ghi rõ kế hoạch phục kích đoàn tiêu chở bảo vật Thiên Cơ Các vào canh hai
+    đêm nay.
+
+    '
+  choices:
+  - text: Đốt lửa phát tín hiệu cảnh báo đoàn tiêu và phục kích ngược lại bọn cướp
+    effects:
+    - stat:
+        khi_van: 2
+    - tu_vi: 2.0
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Đoàn tiêu nhận được tín hiệu kịp thời chuyển hướng vào hẻm núi an toàn.
+  - text: Lặng lẽ theo sát đoàn tiêu để chờ thời cơ đoạt lại bảo vật
+    effects:
+    - stat:
+        than_phap: 2
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Ngươi ẩn mình giữa tán cây rừng, bám sát tung tích toán sơn tặc.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_doat_tieu_buoc_2
+  kind: su_kien
+  weight: 0
+  ten: Hẻm Núi Mưa Bão & Xe Tiêu Bị Kẹt
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  text: 'Cơn mưa rừng xối xả khiến bánh xe tiêu lún sâu xuống rãnh đá trong hẻm núi.
+    Phía trước vang lên tiếng tù và tập kích của sơn tặc đại ngàn!
+
+    '
+  choices:
+  - text: Vận chuyển chân nguyên nhấc bổng bánh xe tiêu thoát khỏi rãnh đá
+    check:
+      chi_so: can_cot
+      do_kho: 18
+    success:
+    - add_item: item.nam_viet_thien_co_bao_hap
+    - tu_vi: 3.5
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Xe tiêu vượt qua chướng ngại kịp lúc, tiêu đầu cảm kích tặng ngươi Thiên
+        Cơ Bảo Hạp!
+    failure:
+    - injury: 1
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Đất đá trơn trượt khiến ngươi trật khớp nhẹ, đành chuẩn bị nghênh địch
+        tại chỗ.
+  - text: Dựng chướng ngại bằng thân cây đổ để chặn đường tiến của bọn cướp
+    effects:
+    - tu_vi: 2.5
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Hàng cây đổ chắn ngang hẻm núi làm chậm hẳn đà tiến của sơn tặc.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_doat_tieu_buoc_3
+  kind: chien_dau
+  weight: 0
+  ten: Quyết Chiến Phản Đồ Trên Đỉnh Đèo Trường Sơn
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  text: 'Kẻ cầm đầu vụ đoạt tiêu lộ diện chính là Phản Đồ Trưởng Lão Luyện Hư! Lão
+    vung đao lôi hỏa chắn ngay đầu đèo, đòi giao nộp rương bảo vật Thiên Cơ!
+
+    '
+  choices:
+  - text: Toàn lực nghênh chiến Phản Đồ Trưởng Lão bảo vệ tiêu vật
+    effects:
+    - combat: enemy.nam_viet_phan_do_truong_lao_luyen_hu
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_truong_son_loi_dao
+      if: won
+    - add_item: item.nam_viet_chi_ton_thien_co_lenh
+      if: won
+    - linh_thach:
+        bac: 32
+      if: won
+    - tu_vi: 8.0
+      if: won
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Phản đồ bị đánh bại! Ngươi thu được Trường Sơn Lôi Đình Đao Lục và Chí
+        Tôn Thiên Cơ Lệnh!
+      if: won
+  - text: Yểm trợ đoàn tiêu rút lui theo đường mòn bí mật
+    effects:
+    - time: 0.02
+    - advance_chain: chain.nam_viet_doat_tieu_truong_son
+    - log: Toàn bộ nhân mã tiêu cục đều rút lui an toàn vào trấn gần nhất.
+  limits:
+    moi_run: 1
+- id: chain.nam_viet_tan_pho_chua_mot_cot
+  ten: Võ Lâm Tàn Phổ Chùa Một Cột
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_kn_chua_mot_cot_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_kn_chua_mot_cot_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_kn_chua_mot_cot_buoc_3
+- id: ev.nam_viet_kn_chua_mot_cot_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Trang Kinh Bị Kẹp Trong Trụ Đá Chùa Một Cột
+  tags:
+    noi:
+    - kinh_do
+    - thanh
+    - di_tich
+    the_luc:
+    - dai_viet
+    canh_gioi:
+    - 5
+    - 7
+  text: 'Khi vãn cảnh hồ sen Chùa Một Cột tại kinh đô, ngươi tình cờ thấy trong khe
+    hở của trụ đá lớn kẹp một trang giấy dó cổ vẽ chiêu thức kiếm pháp tuyệt luân.
+
+    '
+  choices:
+  - text: Xin phép nhà chùa cho mượn trang tàn phổ để đối chiếu nguồn gốc
+    effects:
+    - add_item: item.nam_viet_dm_tq_lang_biang_tuyet_kiem
+    - stat:
+        dao_tam: 1
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Vị sư trụ trì mỉm cười gật đầu, dặn ngươi mang trả lại phần chú giải sau
+        khi lĩnh ngộ.
+  - text: Chép lại hình vẽ chiêu thức vào ngọc giản rồi để nguyên trang giấy cũ
+    effects:
+    - tu_vi: 2.0
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Ngươi ghi nhớ từng nét vẽ tinh tế trên trang tàn phổ.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_chua_mot_cot_buoc_2
+  kind: su_kien
+  weight: 0
+  ten: Thử Thách Tâm Cảnh Dưới Tán Bồ Đề
+  tags:
+    noi:
+    - kinh_do
+    - di_tich
+    the_luc:
+    - dai_viet
+    canh_gioi:
+    - 5
+    - 7
+  text: 'Đêm xuống dưới tán cây bồ đề cổ thụ, chữ viết trên trang tàn phổ bỗng bay
+    lên không trung hóa thành ảo ảnh kiếm khách diễn luyện ba trăm chiêu thức biến
+    ảo khôn lường.
+
+    '
+  choices:
+  - text: Tĩnh tâm nhập định, dùng thần thức đuổi theo bóng kiếm trong hư không
+    check:
+      chi_so: ngo_tinh
+      do_kho: 18
+    success:
+    - stat:
+        ngo_tinh: 3
+        dao_tam: 2
+    - tu_vi: 4.0
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Ba trăm chiêu thức hợp làm một, kiếm ý trong tâm ngươi trở nên viên mãn!
+    failure:
+    - time: 0.03
+    - tu_vi: 2.0
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Ảo ảnh biến mất khi trống canh năm vang lên, để lại nhiều suy ngẫm sâu
+        sắc.
+  - text: Chắp tay thi lễ trước ảo ảnh tiền bối để giữ lòng thanh tịnh
+    effects:
+    - stat:
+        dao_tam: 2
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Tâm cảnh bình lặng như mặt nước hồ thu.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_chua_mot_cot_buoc_3
+  kind: chien_dau
+  weight: 0
+  ten: Kẻ Trộm Kinh Đêm Khuya Nơi Cổ Tự
+  tags:
+    noi:
+    - kinh_do
+    - di_tich
+    the_luc:
+    - dai_viet
+    canh_gioi:
+    - 5
+    - 7
+  text: 'Một bóng đen mang khí tức Kiếm Ma Cô Thần Hoành Sơn lẻn qua tường chùa định
+    cướp trang tàn phổ Chùa Một Cột!
+
+    '
+  choices:
+  - text: Ngăn chặn Kiếm Ma Cô Thần, bảo vệ bảo vật cổ tự
+    effects:
+    - combat: enemy.nam_viet_kiem_ma_co_than_hoanh_son
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_lang_biang_tuyet_kiem
+      if: won
+    - linh_thach:
+        bac: 35
+      if: won
+    - tu_vi: 9.0
+      if: won
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Đánh bại Kiếm Ma, nhà chùa cảm kích trao tặng toàn bộ Lang Biang Tuyết
+        Lĩnh Kiếm Quyết!
+      if: won
+  - text: Đánh chuông chùa báo động khiến kẻ gian phải rút lui vào màn đêm
+    effects:
+    - stat:
+        khi_van: 2
+    - advance_chain: chain.nam_viet_tan_pho_chua_mot_cot
+    - log: Tiếng chuông chùa vang vọng khiến kẻ trộm kinh hoảng bỏ chạy.
+  limits:
+    moi_run: 1
+- id: chain.nam_viet_hai_chien_thuyen_ma
+  ten: Hải Chiến Thuyền Ma Biển Đông
+  steps:
+    '1':
+      tre_nam:
+      - 1
+      - 2
+      encounter: ev.nam_viet_kn_thuyen_ma_buoc_1
+    '2':
+      tre_nam:
+      - 1
+      - 3
+      encounter: ev.nam_viet_kn_thuyen_ma_buoc_2
+    '3':
+      tre_nam:
+      - 2
+      - 3
+      encounter: ev.nam_viet_kn_thuyen_ma_buoc_3
+- id: ev.nam_viet_kn_thuyen_ma_buoc_1
+  kind: su_kien
+  weight: 0
+  ten: Bóng Chiến Thuyền Cổ Trong Sương Mù Biển Đông
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    the_luc:
+    - nam_hai
+    canh_gioi:
+    - 6
+    - 8
+  text: 'Giữa vùng biển sương mù dày đặc ngoài khơi Nam Hải, một chiếc chiến thuyền
+    ba cột buồm rách nát không người lái lặng lẽ trôi ngang qua mũi thuyền ngươi,
+    trên boong lấp lánh ánh lửa xanh ma quái.
+
+    '
+  choices:
+  - text: Phi thân nhảy lên boong thuyền ma thăm dò khoang lái
+    effects:
+    - add_item: item.nam_viet_dm_tq_hoang_sa_thach_tran
+    - tu_vi: 3.0
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Trong khoang lái phủ rong rêu còn nguyên một cuộn hải đồ và Tàn Quyển Hoàng
+        Sa Thạch Sàng!
+  - text: Quan sát hướng trôi của thuyền ma từ xa để tránh rạn đá ngầm
+    effects:
+    - stat:
+        than_thuc: 2
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Ngươi phát hiện chiếc thuyền đang hướng thẳng về một Hải Nhãn cổ xưa.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_thuyen_ma_buoc_2
+  kind: su_kien
+  weight: 0
+  ten: Phá Giải Oán Linh Trận Trên Boong Thuyền Ma
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    the_luc:
+    - nam_hai
+    canh_gioi:
+    - 6
+    - 8
+  text: 'Cửa hầm kho báu dưới boong thuyền ma bị khóa chặt bởi hàng trăm sợi tơ oán
+    linh của thủy thủ thời cổ tử nạn trên biển.
+
+    '
+  choices:
+  - text: Tụng thanh âm chính khí siêu độ oán linh và mở cửa hầm
+    check:
+      chi_so: dao_tam
+      do_kho: 21
+    success:
+    - add_item: item.nam_viet_phoi_than_binh_thuong_co
+    - tu_vi: 6.0
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Oán khí tan biến theo làn gió biển, dưới hầm lộ ra Phôi Thần Binh Thượng
+        Cổ!
+    failure:
+    - injury: 1
+    - tu_vi: 3.0
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Luồng âm hàn khí xộc vào kinh mạch, song cửa hầm cũng đã hé mở một khe
+        lớn.
+  - text: Phóng hỏa linh lực đốt sạch tơ oán linh trước khi xuống hầm
+    effects:
+    - tu_vi: 4.0
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Ngọn lửa linh lực quét sạch sương mù trên boong thuyền.
+  limits:
+    moi_run: 1
+- id: ev.nam_viet_kn_thuyen_ma_buoc_3
+  kind: chien_dau
+  weight: 0
+  ten: Tán Tiên Sa Đọa Thống Lĩnh Thuyền Ma
+  tags:
+    noi:
+    - son_thuy
+    - hoang_da
+    the_luc:
+    - nam_hai
+    canh_gioi:
+    - 6
+    - 8
+  text: 'Từ đáy hầm thuyền ma bước lên một bóng người khoác áo giáp san hô vỡ nát
+    — Tán Tiên Sa Đọa Bạch Đằng! Lão vung tam xoa kích triệu hồi sóng thần bao vây
+    bốn phía!
+
+    '
+  choices:
+  - text: Toàn lực quyết chiến Tán Tiên Sa Đọa giữa biển khơi
+    effects:
+    - combat: enemy.nam_viet_tan_tien_sa_doa_bach_dang
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_hoang_sa_thach_tran
+      if: won
+    - add_item: item.nam_viet_dm_mt_thien_co_van_tuong
+      if: won
+    - linh_thach:
+        bac: 55
+      if: won
+    - tu_vi: 14.0
+      if: won
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Tán Tiên Sa Đọa tan thành bọt biển! Ngươi thu trọn Hoàng Sa Thạch Sàng
+        Trận Đồ và Thiên Cơ Vạn Tượng Chân Kinh!
+      if: won
+  - text: Cướp lấy ngọc giản trên boong rồi ngự kiếm bay khỏi thuyền ma
+    effects:
+    - time: 0.02
+    - advance_chain: chain.nam_viet_hai_chien_thuyen_ma
+    - log: Ngươi thoát khỏi vùng xoáy biển trước khi chiếc thuyền ma chìm xuống đáy
+        sâu.
+  limits:
+    moi_run: 1

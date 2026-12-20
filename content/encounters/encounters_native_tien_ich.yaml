@@ -1,0 +1,46 @@
+- id: ev.nam_viet_muc_da_lao_nhan
+  ten: Mục Dã Lão Nhân
+  kind: su_kien
+  tien_ich: true
+  nhom: khac
+  weight: 1
+  mo_thang: true
+  tags:
+    noi:
+    - kinh_do
+    - thanh
+    - tran
+    - thon
+    - phuong_thi
+  text: >-
+    Dưới gốc đa góc chợ phiên, lão già râu bạc ngồi bên ấm trà lá vối còn bốc khói,
+    trước mặt bày mấy thẻ ngọc Thiên Cơ Lệnh. Lão ngước mắt cười nhạt: "Bụi trần náo
+    nhiệt, nhưng việc thiên hạ lại gói gọn trong mấy thẻ này. Ngươi rảnh tay thì lại ngồi."
+  choices:
+  - text: Hỏi việc Thiên Cơ Lệnh
+    effects: []
+  - text: Cáo từ rời đi
+    effects: []
+
+- id: ev.nam_viet_cuu_trung_huyen_thap_vao
+  ten: Vào Cửu Trùng Huyền Tháp
+  kind: su_kien
+  tien_ich: true
+  nhom: tham_hiem
+  weight: 1
+  mo_thang: true
+  requires:
+    dia_danh: dd.cuu_trung_huyen_thap
+  tags:
+    noi:
+    - di_tich
+  text: Trước mắt ngươi sừng sững ngôi cổ tháp chín tầng phủ rêu phong và phù văn
+    ngũ hành. Linh khí quanh tháp cuộn xoáy như gió lốc, từng bậc đá tỏa ánh huyền
+    quang mờ ảo dẫn lối vào cửa thí luyện.
+  choices:
+  - text: Bước vào Cửu Trùng Huyền Tháp (khiêu chiến / Bảo Khố)
+    effects:
+    - log: Ngươi bước qua kết giới cổ tháp, tiến vào Cửu Trùng Huyền Tháp.
+  - text: Rời khỏi tháp
+    effects:
+    - log: Ngươi xoay người rời khỏi bậc đá trước cổng tháp.

@@ -1,0 +1,119 @@
+- id: item.nam_viet_dp_phu_am_binh_truyen_lenh
+  ten: Âm Binh Truyền Lệnh Phù phương
+  loai: don_phuong
+  pham_cap: 3
+  canh_gioi: 1
+  day: dp.nam_viet_phu_am_binh_truyen_lenh
+  gia: 150
+  icon: nv_icon_011.webp
+  mo_ta: Thẻ gỗ cổ ghi phép hòa chu sa với tro hương miếu cũ, hướng dẫn từng nét hạ bút triệu hoán âm binh hộ thân. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_phu_ngu_loi_dinh_lang
+  ten: Phù Ngũ Lôi Đình Làng phương
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_phu_ngu_loi_dinh_lang
+  gia: 320
+  icon: nv_icon_013.webp
+  mo_ta: Tờ giấy dó chép ngũ lôi cổ văn lưu truyền nơi đình làng Bắc Bộ, dặn rõ cách tụ khí ở chính tâm lá phù. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_phu_tang_hinh_ho_tay
+  ten: Phù Tàng Hình Hồ Tây phương
+  loai: don_phuong
+  pham_cap: 5
+  canh_gioi: 3
+  day: dp.nam_viet_phu_tang_hinh_ho_tay
+  gia: 850
+  icon: nv_icon_015.webp
+  mo_ta: Cuộn lụa mỏng ghi phép mài chu sa cùng sương lá sen Hồ Tây, nét vẽ thanh mảnh giúp ẩn giấu khí tức. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_phu_ho_than_den_hung
+  ten: Phù Hộ Thân Đền Hùng phương
+  loai: don_phuong
+  pham_cap: 6
+  canh_gioi: 4
+  day: dp.nam_viet_phu_ho_than_den_hung
+  gia: 3400
+  icon: nv_icon_017.webp
+  mo_ta: Thẻ đồng khắc ấn triện cổ sơn Nghĩa Lĩnh, truyền thụ pháp vẽ vòng hộ thuẫn tụ chính khí đất Tổ. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_phu_do_duong_nam_quan
+  ten: Phù Độn Thổ Nam Quan phương
+  loai: don_phuong
+  pham_cap: 7
+  canh_gioi: 5
+  day: dp.nam_viet_phu_do_duong_nam_quan
+  gia: 8000
+  icon: nv_icon_019.webp
+  mo_ta: Mảnh ngọc bản chép mạch dẫn địa khí vùng Ải Nam Quan, chỉ cách trộn bột linh thảo Thổ vào mực phù. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_phu_tran_ma_van_kiep
+  ten: Phù Trấn Ma Vạn Kiếp phương
+  loai: don_phuong
+  pham_cap: 7
+  canh_gioi: 5
+  day: dp.nam_viet_phu_tran_ma_van_kiep
+  gia: 16000
+  icon: nv_icon_021.webp
+  mo_ta: Bí quyển thượng cổ chép chín tầng kim quang phù ấn trấn ma, đòi hỏi thần thức vững vàng khi hạ bút. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_tran_tam_tai_dong_son
+  ten: Đông Sơn Tam Tài Trận Đồ phương
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_tran_tam_tai_dong_son
+  gia: 800
+  icon: nv_icon_023.webp
+  mo_ta: Bản vẽ cổ mô phỏng hoa văn mặt trời và chim Lạc trên trống đồng, hướng dẫn bố cục Thiên – Địa – Nhân. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_tran_bat_quai_co_loa
+  ten: Bát Quái Cổ Loa Trận Đồ phương
+  loai: don_phuong
+  pham_cap: 5
+  canh_gioi: 3
+  day: dp.nam_viet_tran_bat_quai_co_loa
+  gia: 2200
+  icon: nv_icon_025.webp
+  mo_ta: Đồ hình chín vòng thành ốc Cổ Loa khắc trên thẻ tre, dạy cách xoay chuyển phương vị sinh sương mê chướng. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_tran_bach_dang_thuy
+  ten: Bạch Đằng Thủy Trận Đồ phương
+  loai: don_phuong
+  pham_cap: 6
+  canh_gioi: 4
+  day: dp.nam_viet_tran_bach_dang_thuy
+  gia: 5500
+  icon: nv_icon_027.webp
+  mo_ta: Mảnh lụa xanh chép thế cọc ngầm theo con nước thủy triều sông Bạch Đằng, truyền phép mượn thủy lực khóa trận. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_tran_ngu_hanh_son
+  ten: Ngũ Hành Sơn Trận Đồ phương
+  loai: don_phuong
+  pham_cap: 7
+  canh_gioi: 5
+  day: dp.nam_viet_tran_ngu_hanh_son
+  gia: 15000
+  icon: nv_icon_029.webp
+  mo_ta: Thẻ đá cẩm thạch khắc đồ hình năm ngọn núi tương sinh tương khắc, hướng dẫn điều hòa ngũ hành linh khí. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_tran_linh_nam_tu_linh
+  ten: Lĩnh Nam Tụ Linh Trận Đồ phương
+  loai: don_phuong
+  pham_cap: 7
+  canh_gioi: 5
+  day: dp.nam_viet_tran_linh_nam_tu_linh
+  gia: 19000
+  icon: nv_icon_011.webp
+  mo_ta: Bí bản khắc địa mạch phương Nam, chỉ dẫn cách dẫn tụ thiên địa linh khí về trung tâm trận bàn để bế quan. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_tran_van_kiep_sat
+  ten: Vạn Kiếp Sát Trận Đồ phương
+  loai: don_phuong
+  pham_cap: 7
+  canh_gioi: 5
+  day: dp.nam_viet_tran_van_kiep_sat
+  gia: 22000
+  icon: nv_icon_013.webp
+  mo_ta: Cổ quyển ghi lại sát trận chiến trường Vạn Kiếp, khắc họa bảy mũi kiếm khí giao thoa trấn áp quần ma. [Vật phẩm Mod Nam Việt]

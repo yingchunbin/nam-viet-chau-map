@@ -1,0 +1,956 @@
+- id: dp.nam_viet_thai_hu_tu_vi_dan
+  ten: Thái Hư Tu Vi Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thai_hu_tu_vi_dan
+  chu:
+  - id: item.nam_viet_ld_thien_nam_linh_sam
+    so: 1
+  - id: item.nam_viet_yt_cu_kinh_long_tu
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 66909
+  mo_ta: Bí phương lưu truyền tại các danh sơn Bắc Bộ, dùng Thiên Nam Linh Sâm làm
+    quân dược luyện thành Thái Hư Tu Vi Đan.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_pha_khong_dot_pha_dan
+  ten: Phá Không Đột Phá Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_pha_khong_dot_pha_dan
+  chu:
+  - id: item.nam_viet_ld_ngoc_linh_thien_sam
+    so: 1
+  - id: item.nam_viet_yt_bach_ma_hong_mao
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 29500
+  mo_ta: Đan phương cổ khắc trên thẻ ngọc, ghi rõ phép dùng Ngọc Linh Thiên Sâm kết
+    hợp Bạch Mã Thần Mao phá vỡ bức tường không gian.
+  so:
+  - 16
+  - 20
+  - 24
+  - 28
+- id: dp.nam_viet_luyen_hu_cuu_chuyen_hoi_huyet_dan
+  ten: Luyện Hư Hồi Huyết Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_luyen_hu_cuu_chuyen_hoi_huyet_dan
+  chu:
+  - id: item.nam_viet_ld_huyen_linh_hoa_lien
+    so: 1
+  - id: item.nam_viet_ld_cuu_long_thuy_thao
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 71197
+  mo_ta: Phương thuốc trị thương của Y Tông Nam Việt, kết hợp Hỏa Liên và Thủy Thảo
+    điều hòa thủy hỏa.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_tam_thanh_ho_tam_dan
+  ten: Tam Thanh Hộ Tâm Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_tam_thanh_ho_tam_dan
+  chu:
+  - id: item.nam_viet_ld_truong_sa_hai_lien
+    so: 1
+  - id: item.nam_viet_ld_bach_thao_suong_ngoc
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 93747
+  mo_ta: Đan phương Thiền viện Trúc Lâm, lấy Trường Sa Hải Liên làm chủ vị để thanh
+    tâm trừ ma.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_van_tho_truc_cot_dan
+  ten: Vạn Thọ Trúc Cốt Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_van_tho_truc_cot_dan
+  chu:
+  - id: item.nam_viet_ld_hoang_lien_ngoc_chi
+    so: 1
+  - id: item.nam_viet_yt_voi_chin_nga_bach_ngoc
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 68490
+  mo_ta: Bí phương dưỡng sinh thượng cổ dùng Hoàng Liên Ngọc Chi và ngà voi chín ngà
+    luyện suốt bốn chín ngày.
+  so:
+  - 8
+  - 10
+  - 12
+  - 15
+- id: dp.nam_viet_loi_quang_chien_dan
+  ten: Lôi Quang Chiến Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_loi_quang_chien_dan
+  chu:
+  - id: item.nam_viet_ld_loi_kich_tu_truc
+    so: 1
+  - id: item.nam_viet_yt_ga_chin_cua_kim_cua
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 86290
+  mo_ta: Đan phương chiến trận của võ tu Luyện Hư, dùng Lôi Kích Tử Trúc kích phát
+    tiềm năng bộc phát.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_u_minh_giai_doc_than_dan
+  ten: U Minh Giải Độc Thần Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_u_minh_giai_doc_than_dan
+  chu:
+  - id: item.nam_viet_ld_u_minh_huyet_tram
+    so: 1
+  - id: item.nam_viet_yt_u_minh_co_trung_xac
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 56797
+  mo_ta: Phương thuốc bí truyền vùng U Minh, lấy độc trị độc bằng Huyết Tràm và xác
+    Cổ Trùng.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_thanh_van_than_phap_dan
+  ten: Thanh Vân Thân Pháp Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thanh_van_than_phap_dan
+  chu:
+  - id: item.nam_viet_ld_hai_van_phong_lan
+    so: 1
+  - id: item.nam_viet_yt_bach_ma_hong_mao
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 62909
+  mo_ta: Đan phương chế tác từ Hải Vân Phong Lan và bờm Ngựa Chín Hồng Mao.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_kim_than_ho_the_dan
+  ten: Kim Thân Hộ Thể Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_kim_than_ho_the_dan
+  chu:
+  - id: item.nam_viet_ld_kim_tuyen_huyet_thao
+    so: 1
+  - id: item.nam_viet_yt_thiet_giap_te_giac_giac
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 73565
+  mo_ta: Phương thuốc luyện thể dùng Kim Tuyến Huyết Thảo và sừng Tê Giác Một Sừng.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_tu_khi_an_than_dan
+  ten: Tụ Khí An Thần Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_tu_khi_an_than_dan
+  chu:
+  - id: item.nam_viet_ld_cuu_long_thuy_thao
+    so: 1
+  - id: item.nam_viet_ld_truong_sa_hai_lien
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 77047
+  mo_ta: Đan phương ôn hòa kết hợp Cửu Long Thủy Thảo và Trường Sa Hải Liên.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_thien_tinh_khai_tri_dan
+  ten: Thiên Tinh Khai Trí Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thien_tinh_khai_tri_dan
+  chu:
+  - id: item.nam_viet_ld_loi_kich_tu_truc
+    so: 1
+  - id: item.nam_viet_ld_cuu_long_thuy_thao
+    so: 2
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 74697
+  mo_ta: Đan phương dùng Lôi Kích Tử Trúc kích thích thần thức kết hợp Thủy Thảo ôn
+    dưỡng.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_hoa_xa_cuong_huyet_dan
+  ten: Hỏa Xà Cường Huyết Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hoa_xa_cuong_huyet_dan
+  chu:
+  - id: item.nam_viet_ld_huyen_linh_hoa_lien
+    so: 1
+  - id: item.nam_viet_yt_hoa_xa_xich_lan
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 72490
+  mo_ta: Bí phương dùng Hỏa Xà Xích Lân làm dẫn để kích hoạt dược lực Hỏa Liên.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_thuong_luong_thuy_ngoc_dan
+  ten: Thuồng Luồng Thủy Ngọc Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thuong_luong_thuy_ngoc_dan
+  chu:
+  - id: item.nam_viet_yt_thuong_luong_thuy_giac
+    so: 1
+  - id: item.nam_viet_ld_phu_quoc_ho_phach_qua
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 72247
+  mo_ta: Phương thuốc bí truyền vùng sông Hồng dùng sừng Thuồng Luồng kết hợp Hổ Phách
+    Quả.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_khi_van_phuc_duyen_dan
+  ten: Khí Vận Phúc Duyên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_khi_van_phuc_duyen_dan
+  chu:
+  - id: item.nam_viet_ld_phu_quoc_ho_phach_qua
+    so: 1
+  - id: item.nam_viet_yt_ngoc_linh_da_nhan_cot
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 67122
+  mo_ta: Đan phương cổ truyền vùng đảo ngọc Phú Quốc.
+  so:
+  - 8
+  - 10
+  - 12
+  - 15
+- id: dp.nam_viet_luyen_hu_cuu_khi_dan
+  ten: Luyện Hư Cửu Khí Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_luyen_hu_cuu_khi_dan
+  chu:
+  - id: item.nam_viet_ld_ngoc_linh_thien_sam
+    so: 1
+  - id: item.nam_viet_yt_giao_long_huyet_tinh
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 74240
+  mo_ta: Đan phương trấn phái dùng Ngọc Linh Thiên Sâm và Giao Long Huyết Tinh.
+  so:
+  - 8
+  - 10
+  - 12
+  - 15
+- id: dp.nam_viet_hop_the_ngu_dao_dan
+  ten: Hợp Thể Ngộ Đạo Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hop_the_ngu_dao_dan
+  chu:
+  - id: item.nam_viet_ld_lac_viet_thai_tue
+    so: 1
+  - id: item.nam_viet_yt_hai_long_vuong_ngoc_chau
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 146497
+  mo_ta: Đạo phương cổ truyền Lạc Việt, dùng Thái Tuế và Long Châu luyện suốt tám
+    mươi mốt ngày.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_hop_the_pha_gioi_than_dan
+  ten: Hợp Thể Phá Giới Thần Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hop_the_pha_gioi_than_dan
+  chu:
+  - id: item.nam_viet_ld_dao_nguyen_phan_dao
+    so: 1
+  - id: item.nam_viet_yt_kim_o_tan_vu
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 106202
+  mo_ta: Bí phương tối cao dùng Bàn Đào và Kim Ô Tàn Vũ điều hòa âm dương phá giới.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_hai_long_tai_sinh_dan
+  ten: Hải Long Tái Sinh Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hai_long_tai_sinh_dan
+  chu:
+  - id: item.nam_viet_ld_bach_ma_cuu_diep_thao
+    so: 1
+  - id: item.nam_viet_yt_hai_long_vuong_long_can
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 147997
+  mo_ta: Phương thuốc bí truyền dùng Cửu Diệp Thảo kết hợp Long Cân Hải Long Vương.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_tinh_tam_tru_ma_dao_dan
+  ten: Tịnh Tâm Trừ Ma Đạo Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_tinh_tam_tru_ma_dao_dan
+  chu:
+  - id: item.nam_viet_ld_thien_son_tuyet_ngoc_lien
+    so: 1
+  - id: item.nam_viet_yt_moc_tinh_chi_le
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 147997
+  mo_ta: Đạo phương thanh tu dùng Tuyết Ngọc Liên và Mộc Tinh Chi Lệ.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_cuu_tho_bat_lao_dan
+  ten: Cửu Thọ Bất Lão Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_cuu_tho_bat_lao_dan
+  chu:
+  - id: item.nam_viet_ld_tay_nguyen_co_thu_tam
+    so: 1
+  - id: item.nam_viet_ld_dao_nguyen_phan_dao
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 95615
+  mo_ta: Phương đan trường sinh đại ngàn Tây Nguyên, lấy Cổ Thụ Tâm làm chủ.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_hoa_long_diet_the_dan
+  ten: Hỏa Long Diệt Thế Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hoa_long_diet_the_dan
+  chu:
+  - id: item.nam_viet_ld_chu_dang_ya_phuong_hoa
+    so: 1
+  - id: item.nam_viet_yt_hoa_long_nham_tinh
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 103990
+  mo_ta: Bí phương chiến đấu dùng Phượng Hoa và Hỏa Long Nham Tinh.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_truong_son_than_moc_dan
+  ten: Trường Sơn Thần Mộc Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_truong_son_than_moc_dan
+  chu:
+  - id: item.nam_viet_yt_truong_son_moc_tinh_hach
+    so: 1
+  - id: item.nam_viet_ld_bach_ma_cuu_diep_thao
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 147997
+  mo_ta: Đạo phương rừng già Trường Sơn dùng Mộc Tinh Hạch.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_luu_van_vo_anh_dan
+  ten: Lưu Vân Vô Ảnh Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_luu_van_vo_anh_dan
+  chu:
+  - id: item.nam_viet_ld_ba_vi_van_linh_chi
+    so: 1
+  - id: item.nam_viet_yt_liet_khong_ung_trao
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 103997
+  mo_ta: Đạo phương đỉnh Tản Viên dùng Ba Vì Vân Linh Chi.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_kim_tu_bat_hoai_dan
+  ten: Kim Tử Bất Hoại Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_kim_tu_bat_hoai_dan
+  chu:
+  - id: item.nam_viet_ld_dong_nai_kim_tu_qua
+    so: 1
+  - id: item.nam_viet_yt_phan_son_ho_vuong_cot
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 81990
+  mo_ta: Đạo phương luyện thể Đồng Nai kết hợp Kim Tử Quả và xương Phần Sơn Hổ.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_that_son_than_thuc_dan
+  ten: Thất Sơn Thần Thức Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_that_son_than_thuc_dan
+  chu:
+  - id: item.nam_viet_ld_that_son_u_lan
+    so: 1
+  - id: item.nam_viet_ld_hoang_sa_thien_nham_sam
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 103997
+  mo_ta: Bí phương vùng Thất Sơn dùng U Lan và Thiên Nham Sâm.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_hong_ha_long_mach_dan
+  ten: Hồng Hà Long Mạch Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hong_ha_long_mach_dan
+  chu:
+  - id: item.nam_viet_ld_hong_ha_long_tu_thao
+    so: 1
+  - id: item.nam_viet_yt_cu_kinh_than_cot
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 81997
+  mo_ta: Đạo phương sông Hồng dùng Long Tu Thảo và Cự Kình Thần Cốt.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_con_lon_khi_van_dan
+  ten: Côn Lôn Khí Vận Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_con_lon_khi_van_dan
+  chu:
+  - id: item.nam_viet_ld_con_lon_huyen_hai_qua
+    so: 1
+  - id: item.nam_viet_yt_ngu_doc_co_vuong_chau
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 81990
+  mo_ta: Đạo phương cổ trên đảo Côn Lôn.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_bich_lan_hoa_doc_dan
+  ten: Bích Lân Hóa Độc Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_bich_lan_hoa_doc_dan
+  chu:
+  - id: item.nam_viet_yt_bich_lan_mang_dam
+    so: 1
+  - id: item.nam_viet_ld_bach_ma_cuu_diep_thao
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 147990
+  mo_ta: Phương thuốc luyện từ mật Bích Lân Mãng.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_chu_dang_ya_duong_viem_dan
+  ten: Chư Đăng Ya Dương Viêm Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_chu_dang_ya_duong_viem_dan
+  chu:
+  - id: item.nam_viet_yt_chu_dang_ya_hoa_long_lan
+    so: 1
+  - id: item.nam_viet_ld_chu_dang_ya_phuong_hoa
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 81997
+  mo_ta: Đạo phương núi lửa Chư Đăng Ya.
+  so:
+  - 8
+  - 11
+  - 14
+  - 16
+- id: dp.nam_viet_hop_the_vien_man_dan
+  ten: Hợp Thể Viên Mãn Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hop_the_vien_man_dan
+  chu:
+  - id: item.nam_viet_ld_lac_viet_thai_tue
+    so: 2
+  - id: item.nam_viet_ld_tay_nguyen_co_thu_tam
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 91090
+  mo_ta: Đan phương chí bảo kết hợp Lạc Việt Thái Tuế và Tây Nguyên Cổ Thụ Tâm.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_dai_thua_tien_ngoc_dan
+  ten: Đại Thừa Tiên Ngọc Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dai_thua_tien_ngoc_dan
+  chu:
+  - id: item.nam_viet_ld_nam_viet_long_mach_sam
+    so: 1
+  - id: item.nam_viet_yt_than_quy_nguyen_linh_tinh
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 692597
+  mo_ta: Tiên phương thượng cổ dùng Nam Việt Long Mạch Sâm làm chủ dược.
+  so:
+  - 12
+  - 16
+  - 20
+  - 24
+- id: dp.nam_viet_thien_kiep_thanh_tien_dan
+  ten: Thiên Kiếp Thành Tiên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thien_kiep_thanh_tien_dan
+  chu:
+  - id: item.nam_viet_ld_thai_co_niet_ban_qua
+    so: 1
+  - id: item.nam_viet_yt_phuong_hoang_niet_ban_huyet
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 237000
+  mo_ta: Tiên phương tối thượng kết hợp Thái Cổ Niết Bàn Quả và tinh huyết Phượng
+    Hoàng.
+  so:
+  - 14
+  - 18
+  - 22
+  - 26
+- id: dp.nam_viet_cuu_chuyen_bat_tu_dan
+  ten: Cửu Chuyển Bất Tử Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_cuu_chuyen_bat_tu_dan
+  chu:
+  - id: item.nam_viet_ld_cuu_chuyen_hoan_hon_lien
+    so: 1
+  - id: item.nam_viet_ld_bach_hoa_tien_lo
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 664197
+  mo_ta: Tiên phương y đạo kết hợp Hoàn Hồn Liên và Bách Hoa Tiên Lộ.
+  so:
+  - 12
+  - 16
+  - 20
+  - 24
+- id: dp.nam_viet_thai_thuong_vo_cuc_dan
+  ten: Thái Thượng Vô Cực Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thai_thuong_vo_cuc_dan
+  chu:
+  - id: item.nam_viet_ld_huyen_bang_tien_tinh_thao
+    so: 1
+  - id: item.nam_viet_yt_bach_trach_linh_giac
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 576697
+  mo_ta: Tiên phương thanh tâm dùng Huyền Băng Tiên Tinh Thảo và sừng Bạch Trạch.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_truong_sinh_van_co_dan
+  ten: Trường Sinh Vạn Cổ Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_truong_sinh_van_co_dan
+  chu:
+  - id: item.nam_viet_ld_hong_hoang_bat_tu_thao
+    so: 1
+  - id: item.nam_viet_yt_than_quy_luc_thuy_giap
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 552490
+  mo_ta: Tiên phương Hồng Hoang dùng Bất Tử Thảo và mai Thần Quy.
+  so:
+  - 9
+  - 12
+  - 15
+  - 18
+- id: dp.nam_viet_chan_long_chien_thien_dan
+  ten: Chân Long Chiến Thiên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_chan_long_chien_thien_dan
+  chu:
+  - id: item.nam_viet_ld_cuu_thien_loi_van_qua
+    so: 1
+  - id: item.nam_viet_yt_chan_long_nghich_lan
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 628140
+  mo_ta: Tiên phương chiến trận dùng Nghịch Lân Chân Long và Lôi Văn Quả.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_hoan_hon_phuc_mach_dan
+  ten: Hoàn Hồn Phục Mạch Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hoan_hon_phuc_mach_dan
+  chu:
+  - id: item.nam_viet_ld_cuu_chuyen_hoan_hon_lien
+    so: 1
+  - id: item.nam_viet_ld_dong_hai_tien_san_ho_chi
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 615497
+  mo_ta: Tiên phương phục mạch dùng Hoàn Hồn Liên và Tiên San Hô Chi.
+  so:
+  - 11
+  - 15
+  - 19
+  - 22
+- id: dp.nam_viet_thien_bang_phien_than_dan
+  ten: Thiên Bằng Phiên Thân Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thien_bang_phien_than_dan
+  chu:
+  - id: item.nam_viet_yt_thien_bang_vuong_tuc
+    so: 1
+  - id: item.nam_viet_ld_thien_co_ngoc_nhuy
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 610797
+  mo_ta: Tiên phương dùng xương cánh Thiên Bằng Vương.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_hon_don_ma_than_dan
+  ten: Hỗn Độn Ma Thân Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hon_don_ma_than_dan
+  chu:
+  - id: item.nam_viet_yt_hon_don_ma_nguu_giac
+    so: 1
+  - id: item.nam_viet_yt_thien_yeu_hoang_cot
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 579815
+  mo_ta: Tiên phương luyện thể Hồng Hoang dùng sừng Ma Ngưu và Thiên Yêu Hoàng Cốt.
+  so:
+  - 10
+  - 13
+  - 16
+  - 20
+- id: dp.nam_viet_u_minh_tien_de_than_dan
+  ten: U Minh Tiên Đế Thần Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_u_minh_tien_de_than_dan
+  chu:
+  - id: item.nam_viet_ld_u_minh_tien_de_linh_chi
+    so: 1
+  - id: item.nam_viet_yt_cuu_vi_thien_ho_vinh_mao
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 535322
+  mo_ta: Tiên phương dùng U Minh Tiên Đế Linh Chi và lông đuôi Cửu Vĩ Thiên Hồ.
+  so:
+  - 10
+  - 13
+  - 16
+  - 20
+- id: dp.nam_viet_thien_dao_ngo_chan_dan
+  ten: Thiên Đạo Ngộ Chân Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thien_dao_ngo_chan_dan
+  chu:
+  - id: item.nam_viet_ld_thien_dao_ngo_dao_tra
+    so: 1
+  - id: item.nam_viet_yt_ky_lan_thuy_ngoc_tinh
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 578447
+  mo_ta: Tiên phương ngộ đạo dùng Thiên Đạo Ngộ Đạo Trà và Kỳ Lân Thụy Ngọc Tinh.
+  so:
+  - 10
+  - 13
+  - 16
+  - 20
+- id: dp.nam_viet_thai_duong_chan_duong_dan
+  ten: Thái Dương Chân Dương Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_thai_duong_chan_duong_dan
+  chu:
+  - id: item.nam_viet_ld_thai_duong_kim_diem_thao
+    so: 1
+  - id: item.nam_viet_yt_phuong_hoang_lac_viet_chan_vu
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: vu
+  linh_thach: 544515
+  mo_ta: Tiên phương chí dương dùng Thái Dương Kim Diễm Thảo và Chân Vũ Phượng Hoàng.
+  so:
+  - 10
+  - 13
+  - 16
+  - 20
+- id: dp.nam_viet_bang_tam_tien_linh_dan
+  ten: Băng Tàm Tiên Linh Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_bang_tam_tien_linh_dan
+  chu:
+  - id: item.nam_viet_yt_thai_co_bang_tam_ti
+    so: 1
+  - id: item.nam_viet_ld_huyen_bang_tien_tinh_thao
+    so: 1
+  phu:
+  - loai: linh_duoc
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 586297
+  mo_ta: Tiên phương hệ Băng dùng Thái Cổ Băng Tàm Ti.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_ky_lan_thuy_duyen_dan
+  ten: Kỳ Lân Thụy Duyên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_ky_lan_thuy_duyen_dan
+  chu:
+  - id: item.nam_viet_yt_ky_lan_thuy_ngoc_tinh
+    so: 1
+  - id: item.nam_viet_ld_thien_co_ngoc_nhuy
+    so: 1
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 571690
+  mo_ta: Tiên phương tụ khí vận từ Kỳ Lân Thụy Ngọc Tinh.
+  so:
+  - 10
+  - 13
+  - 16
+  - 20
+- id: dp.nam_viet_dai_thua_vo_thuong_dan
+  ten: Đại Thừa Vô Thượng Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dai_thua_vo_thuong_dan
+  chu:
+  - id: item.nam_viet_ld_nam_viet_long_mach_sam
+    so: 1
+  - id: item.nam_viet_ld_hong_hoang_bat_tu_thao
+    so: 2
+  phu:
+  - loai: yeu_tai
+    so: 1
+  nguon: bi_truyen
+  hoa: van
+  linh_thach: 557740
+  mo_ta: Tiên phương tối cao của Đan Đỉnh Tông Nam Việt.
+  so:
+  - 11
+  - 15
+  - 19
+  - 22

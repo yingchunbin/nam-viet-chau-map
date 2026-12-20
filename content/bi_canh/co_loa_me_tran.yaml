@@ -1,0 +1,271 @@
+- id: ban_do_mau.nam_viet_co_loa
+  land: '#e0d3b8'
+  heightInk:
+  - 88
+  - 72
+  - 48
+  - 0.25
+  biomeWash: 0.22
+  outside:
+    kind: paper
+    color: '#eee5cf'
+  void: ink
+  reliefFilter: sepia(0.28) contrast(1.04)
+  paperGrain: 0.3
+  ink:
+  - 88
+  - 74
+  - 52
+  shore: rgba(88,74,52,0.92)
+  water:
+    fill: '#dfd4ba'
+    edge: rgba(88,74,52,0.88)
+  sketch:
+    woods: 0.35
+    contours: 0.5
+    river: 1
+    cliffs: 0.55
+  script: nam_viet_co_loa
+- id: ban_do.nam_viet_co_loa
+  ten: Cổ Loa Mê Trận
+  dat:
+    hinh: luc_dia
+  bang_tra: hong_hoang
+  ho: true
+  song: 2
+  phong_cach: nam_viet_co_loa
+- id: bc.khuon.nam_viet_co_loa
+  ten: Cổ Loa Mê Trận
+  loai: ev.nam_viet_co_loa_cua
+  ban_do: ban_do.nam_viet_co_loa
+  so_khu:
+  - 8
+  - 11
+  han_ngay: 30
+  ty_le: 1
+  kieu_khu:
+    duoc: 2
+    cam: 3
+  thoat: cua_ra
+  loi: ev.nam_viet_co_loa_loi
+  luat: phong_tui
+  dac_trung: cua_xoay
+  nguoi:
+  - 2
+  - 3
+  hieu_ung:
+    cam_bay: 2
+    ap_che: 1
+    linh_khi: 1
+  loi_choi:
+    cam:
+      pha_co_quan: 0.35
+  dia_danh:
+    cua:
+    - Thổ Thành Môn
+    - Bát Quái Khẩu
+    - Ngoại Thành Quan
+    duoc:
+    - Cổ Thành Dược Phố
+    - Ngọc Lộ Viên
+    - Thanh Thảo Đài
+    cam:
+    - Cửu Cung Mê Trận
+    - Bát Quái Thạch Lâm
+    - Kim Nỗ Hành Lang
+    thu:
+    - Đồng Cổ Thú Huyệt
+    - Thạch Khôi Lỗi Trì
+    dien:
+    - Lục Giác Binh Các
+    - Thục Phán Cổ Điện
+    duong:
+    - Hoàn Thành Đạo
+    - Khúc Chiết Lộ
+    dan:
+    - Tướng Đài Cũ
+    - Thủ Thành Doanh
+    loi:
+    - Trung Tâm Bát Quái Đàn
+    - Lõi Cổ Loa Thành
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_co_loa_bat_quai_tran_quyet
+      '2':
+      - item.nam_viet_km_co_loa_huyen_tran_ky
+      '3':
+      - item.nam_viet_than_kim_quy_giap
+    kha_nghi: 4
+    bia:
+      so: 3
+      ten:
+      - Cổ Loa Trận Bi
+      - Kim Quy Minh Văn
+      - Thành Hoàng Bi
+      loi:
+      - 'Chữ khắc trên gạch thành cổ: "Chín vòng xoáy trôn ốc đều hướng về một mắt
+        trận."'
+      - 'Văn bia ghi: "Kẻ hiểu Bát Quái không phá cửa, chỉ xoay đá."'
+      - 'Dấu móng rùa hằn trên đá: "Nơi nước giếng Ngọc không gợn sóng là chỗ giấu
+        nỏ thần."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Càn Khôn Đài
+      - Bát Quái Đài
+      - Kim Quy Đài
+    thu_ve: enemy.nam_viet_linh_gac_nam_quan
+    loi_mo: Chín vòng hào quang đồng loạt thu về tâm trận, để lộ hòm đồng cổ khắc
+      đồ hình Kim Quy.
+- id: ev.nam_viet_co_loa_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Cổ Loa Mê Trận
+  tags:
+    noi:
+    - thanh
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 2
+    - 4
+    the_luc:
+    - dai_viet
+  limits:
+    hoi_chieu_nam: 6
+  text: 'Dưới chân bức tường đất xoáy trôn ốc rêu phong, một vầng bát quái bằng đồng
+    thau bỗng phát sáng trong sương chiều. Truyền thuyết kể rằng chín vòng thành Cổ
+    Loa xưa vốn là đại trận thiên cơ hộ quốc, bên trong vẫn ẩn giấu binh pháp và bảo
+    vật của tiền nhân.
+
+    '
+  choices:
+  - text: Theo đồ hình bát quái bước vào mê trận Cổ Loa
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_co_loa
+  - text: Đứng ngoài chiêm ngưỡng cổ thành rồi rời bước
+    effects: []
+- id: ev.nam_viet_co_loa_duoc
+  kind: su_kien
+  weight: 0
+  ten: Cổ Thành Linh Dược Phố
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_co_loa
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 0
+      - 1
+  text: 'Giữa những bức tường đất cổ đổ nát trong vòng thành thứ năm, linh khí tụ
+    lại thành một khu vườn nhỏ đầy cỏ thuốc. Nổi bật giữa nền gạch vỡ là một gốc {thao}
+    tỏa hương thơm ngát.
+
+    '
+  choices:
+  - text: Thu hái {thao} cất vào túi trữ vật
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 3
+    - linh_thach:
+        bac: 4
+    - log: Ngươi thu hoạch {thao}, cảm nhận dư âm linh khí cổ thành thấm vào kinh
+        mạch.
+  - text: Tiếp tục đi sâu vào vòng thành trong
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_co_loa_cam
+  kind: su_kien
+  weight: 0
+  ten: Trận Văn Xoáy Ốc Cổ Loa
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_co_loa
+  vars:
+    bao_vat:
+      from: item
+      loai: phap_khi
+      canh_gioi:
+      - 0
+      - 1
+  text: 'Trước mắt ngươi là một bàn cờ trận bằng đá xanh xoay chuyển không ngừng theo
+    chín vòng xoáy ốc. Ở trung tâm trận nhãn lơ lửng một lá cờ trận cổ và kiện {bao_vat}
+    phát ra ánh kim rực rỡ.
+
+    '
+  choices:
+  - text: Dùng ngộ tính phá giải trận nhãn bát quái
+    check:
+      chi_so: ngo_tinh
+      do_kho: 16
+    success:
+    - add_item: item.nam_viet_mr_tran_ban_tam_tai_dong_son
+    - add_item: '{bao_vat}'
+    - stat:
+        ngo_tinh: 2
+        than_thuc: 1
+    - linh_thach:
+        bac: 5
+    - log: Trận văn dừng lại đúng vị trí sinh môn, ngươi thu được Cổ Loa Huyền Trận
+        Kỳ cùng {bao_vat}!
+    failure:
+    - injury: 1
+    - log: Đi nhầm vào tử môn, mũi tên ảo ảnh bắn ra khiến ngươi bị thương nhẹ.
+  - text: Không mạo hiểm phá trận
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_co_loa_loi
+  kind: su_kien
+  weight: 0
+  ten: Đàn Tế Kim Quy Cổ Thành
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại tâm điểm của Cổ Loa Mê Trận sừng sững một tòa đài đá khắc hình thần quy
+    đội bia. Một vị Thủ Vệ Ải Nam Quan mặc giáp đồng cổ xưa đứng chắn trước đài tế,
+    tay lăm lăm trường kích, ánh mắt lạnh lùng khảo nghiệm người tới.
+
+    '
+  choices:
+  - text: Giao chiến với Thủ Vệ Cổ Thành để chứng minh tư cách
+    effects:
+    - combat: enemy.nam_viet_linh_gac_nam_quan
+      muc: tinh_anh
+    - add_item: item.nam_viet_co_loa_bat_quai_tran_quyet
+      if: won
+    - add_item: item.nam_viet_dd_pk_kim_quy_ho_tam_kinh
+      if: won
+    - linh_thach:
+        bac: 12
+      if: won
+    - tu_vi: 8
+      if: won
+    - log: Thủ Vệ chắp tay bái phục rồi tan vào sương khói, để lại Cổ Loa Bát Quái
+        Trận Quyết và Thần Kim Quy Giáp!
+      if: won
+  - text: Cúi đầu hành lễ rồi rời khỏi đài tế
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu kiếm lui bước, giữ lòng cung kính với anh linh cổ thành.

@@ -1,0 +1,4827 @@
+- id: enemy.nam_viet_hk_kiem_cg5
+  ten: Bạch Đằng Kiếm Ma
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: kiem
+  chung: nhan
+  gioi: nam
+  phai: kiem
+  he: &id001
+  - kim
+  - phong
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_nam_quoc_son_ha_kiem
+  - chieu.nam_viet_thuan_thien_cuu_kiem
+  - chieu.kiem_khi_tung_hoanh
+  - chieu.van_kiem_quy_tong
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Hàn Giang Đoạn Thủy
+  dia_hinh: &id002
+  - son_mach
+  - di_tich
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Hàn Giang Đoạn Thủy, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_kiem_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kiem_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kiem_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kiem_cg6
+  ten: Tản Lĩnh Cô Hồng Lão Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: kiem
+  chung: nhan
+  gioi: nam
+  phai: kiem
+  he: *id001
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_nam_quoc_son_ha_kiem
+  - chieu.nam_viet_thuan_thien_cuu_kiem
+  - chieu.kiem_khi_tung_hoanh
+  - chieu.van_kiem_quy_tong
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Vân Đỉnh Nhất Kiếm
+  dia_hinh: *id002
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Vân Đỉnh Nhất Kiếm, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_kiem_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kiem_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kiem_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kiem_cg7
+  ten: Lam Sơn Lạc Ảnh Kiếm Tôn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: kiem
+  chung: nhan
+  gioi: nu
+  phai: kiem
+  he: *id001
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_nam_quoc_son_ha_kiem
+  - chieu.nam_viet_thuan_thien_cuu_kiem
+  - chieu.kiem_khi_tung_hoanh
+  - chieu.van_kiem_quy_tong
+  - chieu.nhat_tuyen_thien
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Bách Bộ Phi Sương
+  dia_hinh: *id002
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Bách Bộ Phi Sương, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_kiem_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kiem_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kiem_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kiem_cg8
+  ten: Đông A Trảm Long Đạo Quân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: kiem
+  chung: nhan
+  gioi: nam
+  phai: kiem
+  he: *id001
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_nam_quoc_son_ha_kiem
+  - chieu.nam_viet_thuan_thien_cuu_kiem
+  - chieu.kiem_khi_tung_hoanh
+  - chieu.van_kiem_quy_tong
+  - chieu.nhat_tuyen_thien
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Thiên Địa Nhất Trảm
+  dia_hinh: *id002
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Địa Nhất Trảm, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_kiem_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kiem_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kiem_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_the_cg5
+  ten: Trường Sơn Man Hoang Cự Tượng
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: the_tu
+  chung: nhan
+  gioi: nam
+  phai: the
+  he: &id003
+  - tho
+  - kim
+  ai: tinh_toan
+  chieu:
+  - chieu.liet_son_quyen
+  - chieu.hung_chan_dia
+  - chieu.bi_hi_thach_than
+  - chieu.nam_viet_tan_vien_ban_thach
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Bạt Sơn Hám Nhạc
+  dia_hinh: &id004
+  - nui_cao
+  - son_mach
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Bạt Sơn Hám Nhạc, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_the_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_the_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_the_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_the_cg6
+  ten: Hùng Lĩnh Thiết Cốt Kim Cương
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: the_tu
+  chung: nhan
+  gioi: nam
+  phai: the
+  he: *id003
+  ai: tinh_toan
+  chieu:
+  - chieu.liet_son_quyen
+  - chieu.hung_chan_dia
+  - chieu.bi_hi_thach_than
+  - chieu.nam_viet_tan_vien_ban_thach
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Bất Hoại Huyền Thân
+  dia_hinh: *id004
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Bất Hoại Huyền Thân, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_the_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_the_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_the_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_the_cg7
+  ten: Bạch Hạc Lực Sĩ Hồng Hoang
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: the_tu
+  chung: nhan
+  gioi: nam
+  phai: the
+  he: *id003
+  ai: da_tinh
+  chieu:
+  - chieu.liet_son_quyen
+  - chieu.hung_chan_dia
+  - chieu.bi_hi_thach_than
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.phap_tuong
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Bàn Thạch Phá Không
+  dia_hinh: *id004
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Bàn Thạch Phá Không, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_the_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_the_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_the_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_the_cg8
+  ten: Lạc Hồng Thái Cổ Chiến Thần
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: the_tu
+  chung: nhan
+  gioi: nam
+  phai: the
+  he: *id003
+  ai: tinh_toan
+  chieu:
+  - chieu.liet_son_quyen
+  - chieu.hung_chan_dia
+  - chieu.bi_hi_thach_than
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.phap_tuong
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Vạn Kiếp Bất Diệt
+  dia_hinh: *id004
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Kiếp Bất Diệt, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_the_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_the_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_the_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phat_cg5
+  ten: Yên Tử Kim Thân Cổ Tăng
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: tang
+  chung: nhan
+  gioi: nam
+  phai: phat
+  he: &id005
+  - kim
+  - vo_sac
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_kim_cang_phuc_ma_an
+  - chieu.kim_cuong_phuc_ma
+  - chieu.nam_viet_phat_quang_pho_chieu
+  - chieu.kim_chung_trao
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Phạn Âm Phục Ma
+  dia_hinh: &id006
+  - son_mach
+  - di_tich
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Phạn Âm Phục Ma, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_phat_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phat_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phat_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phat_cg6
+  ten: Chùa Dâu Bạch Liên Tôn Giả
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: tang
+  chung: nhan
+  gioi: nu
+  phai: phat
+  he: *id005
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_kim_cang_phuc_ma_an
+  - chieu.kim_cuong_phuc_ma
+  - chieu.nam_viet_phat_quang_pho_chieu
+  - chieu.kim_chung_trao
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Từ Bi Hàng Yêu
+  dia_hinh: *id006
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Từ Bi Hàng Yêu, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_phat_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phat_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phat_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phat_cg7
+  ten: Tây Thiên Vô Lượng Thiền Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: tang
+  chung: nhan
+  gioi: nam
+  phai: phat
+  he: *id005
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_kim_cang_phuc_ma_an
+  - chieu.kim_cuong_phuc_ma
+  - chieu.nam_viet_phat_quang_pho_chieu
+  - chieu.kim_chung_trao
+  - chieu.xa_huong_hoa_kim_than
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Kim Cang Bất Động
+  dia_hinh: *id006
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Kim Cang Bất Động, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_phat_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phat_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phat_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phat_cg8
+  ten: Phật Tích Già Lam La Hán
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: tang
+  chung: nhan
+  gioi: nam
+  phai: phat
+  he: *id005
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_kim_cang_phuc_ma_an
+  - chieu.kim_cuong_phuc_ma
+  - chieu.nam_viet_phat_quang_pho_chieu
+  - chieu.kim_chung_trao
+  - chieu.xa_huong_hoa_kim_than
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Phổ Độ Cửu Châu
+  dia_hinh: *id006
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Phổ Độ Cửu Châu, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_phat_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phat_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phat_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_cg5
+  ten: Nhị Hà Bích Ngọc Cầm Tiên
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: am
+  he: &id007
+  - phong
+  - am
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_cong_chieng_chan_hon_khuc
+  - chieu.nam_viet_doan_truong_co_cam_am
+  - chieu.thien_am_chan_hon
+  - chieu.thien_lai_tinh_tam
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Thanh Âm Đoạt Phách
+  dia_hinh: &id008
+  - ho_nuoc
+  - son_mach
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Thanh Âm Đoạt Phách, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_am_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_cg6
+  ten: Côn Sơn Thiết Địch Ẩn Sĩ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: am
+  he: *id007
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cong_chieng_chan_hon_khuc
+  - chieu.nam_viet_doan_truong_co_cam_am
+  - chieu.thien_am_chan_hon
+  - chieu.thien_lai_tinh_tam
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Vân Tiêu Nhất Khúc
+  dia_hinh: *id008
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Vân Tiêu Nhất Khúc, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_am_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_cg7
+  ten: Tây Nguyên Đồng La Thần Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: am
+  he: *id007
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cong_chieng_chan_hon_khuc
+  - chieu.nam_viet_doan_truong_co_cam_am
+  - chieu.thien_am_chan_hon
+  - chieu.thien_lai_tinh_tam
+  - chieu.chung_co_te_minh
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Chấn Hồn Bách Lĩnh
+  dia_hinh: *id008
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Chấn Hồn Bách Lĩnh, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_am_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_cg8
+  ten: Hương Giang Nguyệt Huyền Đạo Chủ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: am
+  he: *id007
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_cong_chieng_chan_hon_khuc
+  - chieu.nam_viet_doan_truong_co_cam_am
+  - chieu.thien_am_chan_hon
+  - chieu.thien_lai_tinh_tam
+  - chieu.chung_co_te_minh
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Thiên Lại Vô Song
+  dia_hinh: *id008
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Lại Vô Song, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_am_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_nho_cg5
+  ten: Thăng Long Bạch Y Văn Thánh
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: nho
+  chung: nhan
+  gioi: nam
+  phai: nho
+  he: &id009
+  - tho
+  - vo_sac
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.minh_kinh_cao_huyen
+  - chieu.than_thuc_tran_ap
+  - chieu.luu_ly_bich_chuong
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Hạo Nhiên Chính Khí
+  dia_hinh: &id010
+  - di_tich
+  - son_mach
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Hạo Nhiên Chính Khí, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_nho_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_nho_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_nho_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_nho_cg6
+  ten: Văn Miếu Thái Bạch Phu Tử
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: nho
+  chung: nhan
+  gioi: nam
+  phai: nho
+  he: *id009
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.minh_kinh_cao_huyen
+  - chieu.than_thuc_tran_ap
+  - chieu.luu_ly_bich_chuong
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Xuân Thu Định Luận
+  dia_hinh: *id010
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Xuân Thu Định Luận, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_nho_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_nho_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_nho_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_nho_cg7
+  ten: Lam Hồng Thanh Tâm Quốc Sĩ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: nho
+  chung: nhan
+  gioi: nam
+  phai: nho
+  he: *id009
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.minh_kinh_cao_huyen
+  - chieu.than_thuc_tran_ap
+  - chieu.luu_ly_bich_chuong
+  - chieu.linh_vuc
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Bút Lạc Kinh Thiên
+  dia_hinh: *id010
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Bút Lạc Kinh Thiên, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_nho_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_nho_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_nho_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_nho_cg8
+  ten: Thiên Trường Hạo Khí Đại Nho
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: nho
+  chung: nhan
+  gioi: nam
+  phai: nho
+  he: *id009
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.minh_kinh_cao_huyen
+  - chieu.than_thuc_tran_ap
+  - chieu.luu_ly_bich_chuong
+  - chieu.linh_vuc
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Ngôn Xuất Pháp Tùy
+  dia_hinh: *id010
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Ngôn Xuất Pháp Tùy, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_nho_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_nho_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_nho_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_sat_cg5
+  ten: Dạ Xoa Ảnh Sát Nam Quan
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: tan_tu
+  chung: nhan
+  gioi: nam
+  phai: am_sat
+  he: &id011
+  - am
+  - phong
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_vo_anh_phong_kiem
+  - chieu.nam_viet_hu_khong_doan_khi_tram
+  - chieu.phong_hau_thich
+  - chieu.anh_don
+  than_phap: 14
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Nhất Kích Tất Sát
+  dia_hinh: &id012
+  - rung_ram
+  - hoang_mac
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Nhất Kích Tất Sát, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_am_sat_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_sat_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_sat_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_sat_cg6
+  ten: Hắc Thủy U Minh Thích Khách
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: tan_tu
+  chung: nhan
+  gioi: nu
+  phai: am_sat
+  he: *id011
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_vo_anh_phong_kiem
+  - chieu.nam_viet_hu_khong_doan_khi_tram
+  - chieu.phong_hau_thich
+  - chieu.anh_don
+  than_phap: 16
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Vô Ảnh Đoạt Mệnh
+  dia_hinh: *id012
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Vô Ảnh Đoạt Mệnh, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_am_sat_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_sat_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_sat_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_sat_cg7
+  ten: Bát Tràng Huyết Nhẫn Vô Thường
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: tan_tu
+  chung: nhan
+  gioi: nam
+  phai: am_sat
+  he: *id011
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_vo_anh_phong_kiem
+  - chieu.nam_viet_hu_khong_doan_khi_tram
+  - chieu.phong_hau_thich
+  - chieu.anh_don
+  - chieu.toa_hon_ti
+  than_phap: 16
+  an_tuc: 19
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Tâm Vô Khả Tầm
+  dia_hinh: *id012
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Tâm Vô Khả Tầm, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_am_sat_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_sat_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_sat_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_sat_cg8
+  ten: Vân Hải Tàng Hình Quỷ Sứ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: tan_tu
+  chung: nhan
+  gioi: nam
+  phai: am_sat
+  he: *id011
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_vo_anh_phong_kiem
+  - chieu.nam_viet_hu_khong_doan_khi_tram
+  - chieu.phong_hau_thich
+  - chieu.anh_don
+  - chieu.toa_hon_ti
+  than_phap: 18
+  an_tuc: 20
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Hư Không Đoạn Hầu
+  dia_hinh: *id012
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Hư Không Đoạn Hầu, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_chinh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_am_sat_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_sat_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_sat_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hoa_phap_cg5
+  ten: Xích Diễm Lão Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: hoa_phap
+  he: &id013
+  - hoa
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_chiem_thanh_hoa_thap
+  - chieu.nam_viet_tat_phuong_lieu_nguyen
+  - chieu.tam_muoi_chan_hoa
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Phần Thiên Liệt Nhật
+  dia_hinh: &id014
+  - hoang_mac
+  - nui_cao
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Phần Thiên Liệt Nhật, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hoa_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hoa_phap_cg6
+  ten: Chiêm Thành Hỏa Phượng Thánh Cô
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: hoa_phap
+  he: *id013
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chiem_thanh_hoa_thap
+  - chieu.nam_viet_tat_phuong_lieu_nguyen
+  - chieu.tam_muoi_chan_hoa
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Nam Minh Ly Hỏa
+  dia_hinh: *id014
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Nam Minh Ly Hỏa, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hoa_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hoa_phap_cg7
+  ten: Chư Đăng Ya Dung Nham Đạo Quân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: hoa_phap
+  he: *id013
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_chiem_thanh_hoa_thap
+  - chieu.nam_viet_tat_phuong_lieu_nguyen
+  - chieu.tam_muoi_chan_hoa
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  - chieu.dung_nham_phun_dung
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Địa Tâm Bạo Viêm
+  dia_hinh: *id014
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Địa Tâm Bạo Viêm, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hoa_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hoa_phap_cg8
+  ten: Thái Dương Chân Hỏa Cổ Tôn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: hoa_phap
+  he: *id013
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chiem_thanh_hoa_thap
+  - chieu.nam_viet_tat_phuong_lieu_nguyen
+  - chieu.tam_muoi_chan_hoa
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  - chieu.dung_nham_phun_dung
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Tam Muội Diệt Thế
+  dia_hinh: *id014
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Tam Muội Diệt Thế, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hoa_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hoa_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_loi_phap_cg5
+  ten: Hồng Lĩnh Lôi Công
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: loi_phap
+  he: &id015
+  - loi
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_thien_tu_tieu_loi
+  - chieu.nam_viet_loi_nguc_cam_co
+  - chieu.nam_viet_nam_hai_than_loi
+  - chieu.ngu_loi
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Cửu Thiên Thần Phạt
+  dia_hinh: &id016
+  - nui_cao
+  - bien_lon
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Cửu Thiên Thần Phạt, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_loi_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_loi_phap_cg6
+  ten: Nam Hải Tử Tiêu Lôi Mẫu
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: loi_phap
+  he: *id015
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_cuu_thien_tu_tieu_loi
+  - chieu.nam_viet_loi_nguc_cam_co
+  - chieu.nam_viet_nam_hai_than_loi
+  - chieu.ngu_loi
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Vạn Điện Quy Tông
+  dia_hinh: *id016
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Điện Quy Tông, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_loi_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_loi_phap_cg7
+  ten: Ba Vì Chấn Thiên Đạo Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: loi_phap
+  he: *id015
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_thien_tu_tieu_loi
+  - chieu.nam_viet_loi_nguc_cam_co
+  - chieu.nam_viet_nam_hai_than_loi
+  - chieu.ngu_loi
+  - chieu.doan_thien_nhat_kich
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Lôi Ngục Tỏa Không
+  dia_hinh: *id016
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Lôi Ngục Tỏa Không, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_loi_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_loi_phap_cg8
+  ten: Thiên Lôi Trì Huyền Sát Quân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: loi_phap
+  he: *id015
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_thien_tu_tieu_loi
+  - chieu.nam_viet_loi_nguc_cam_co
+  - chieu.nam_viet_nam_hai_than_loi
+  - chieu.ngu_loi
+  - chieu.doan_thien_nhat_kich
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Đoạn Thiên Nhất Kích
+  dia_hinh: *id016
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Đoạn Thiên Nhất Kích, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_loi_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_loi_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_bang_phap_cg5
+  ten: Mẫu Sơn Huyền Băng Tiên Tử
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: bang_phap
+  he: &id017
+  - bang
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_huyen_bang_dong_thien
+  - chieu.nam_viet_tuyet_ngoc_bang_tam_giap
+  - chieu.van_nien_han_phong
+  - chieu.tuyet_son_ap_dinh
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Vạn Lý Băng Phong
+  dia_hinh: &id018
+  - nui_cao
+  - ho_nuoc
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Lý Băng Phong, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_bang_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_bang_phap_cg6
+  ten: Phan Xi Păng Băng Phách Lão Quái
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: bang_phap
+  he: *id017
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_huyen_bang_dong_thien
+  - chieu.nam_viet_tuyet_ngoc_bang_tam_giap
+  - chieu.van_nien_han_phong
+  - chieu.tuyet_son_ap_dinh
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Hàn Tuyết Già Thiên
+  dia_hinh: *id018
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Hàn Tuyết Già Thiên, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_bang_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_bang_phap_cg7
+  ten: Bắc Hải Bạch Tuyết Cung Chủ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: bang_phap
+  he: *id017
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_huyen_bang_dong_thien
+  - chieu.nam_viet_tuyet_ngoc_bang_tam_giap
+  - chieu.van_nien_han_phong
+  - chieu.tuyet_son_ap_dinh
+  - chieu.huyen_bang_phong
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Tuyết Ngọc Vô Tình
+  dia_hinh: *id018
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Tuyết Ngọc Vô Tình, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_bang_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_bang_phap_cg8
+  ten: Thái Cổ Hàn Đàm Băng Đế
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: bang_phap
+  he: *id017
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_huyen_bang_dong_thien
+  - chieu.nam_viet_tuyet_ngoc_bang_tam_giap
+  - chieu.van_nien_han_phong
+  - chieu.tuyet_son_ap_dinh
+  - chieu.huyen_bang_phong
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Đống Tuyệt Càn Khôn
+  dia_hinh: *id018
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Đống Tuyệt Càn Khôn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_bang_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_bang_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kim_phap_cg5
+  ten: Cổ Loa Đồng Cổ Đại Tướng
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: kim_phap
+  he: &id019
+  - kim
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_doan_nhac_than_dao
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.kim_giap_ngung
+  - chieu.bach_ho_liet_sat
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Canh Kim Phá Giáp
+  dia_hinh: &id020
+  - son_mach
+  - di_tich
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Canh Kim Phá Giáp, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kim_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kim_phap_cg6
+  ten: Tĩnh Gia Bạch Hổ Kim Tôn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: kim_phap
+  he: *id019
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_doan_nhac_than_dao
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.kim_giap_ngung
+  - chieu.bach_ho_liet_sat
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Sát Phạt Vô Song
+  dia_hinh: *id020
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Sát Phạt Vô Song, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kim_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kim_phap_cg7
+  ten: Thái Nguyên Huyền Thiết Đạo Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: kim_phap
+  he: *id019
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_doan_nhac_than_dao
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.kim_giap_ngung
+  - chieu.bach_ho_liet_sat
+  - chieu.cu_dinh_tran
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Vạn Binh Quy Phục
+  dia_hinh: *id020
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Binh Quy Phục, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kim_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_kim_phap_cg8
+  ten: Đông Sơn Thần Binh Đế Quân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: kim_phap
+  he: *id019
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_doan_nhac_than_dao
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.kim_giap_ngung
+  - chieu.bach_ho_liet_sat
+  - chieu.cu_dinh_tran
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Hoàng Kim Bất Hoại
+  dia_hinh: *id020
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Hoàng Kim Bất Hoại, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_kim_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_kim_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_moc_phap_cg5
+  ten: Cúc Phương Vạn Cổ Thụ Ông
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: moc_phap
+  he: &id021
+  - moc
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.thanh_loan_hoi_xuan
+  - chieu.ban_can_phuoc
+  - chieu.cu_mang_thon_thien
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Thanh Mộc Trường Sinh
+  dia_hinh: &id022
+  - rung_ram
+  - dam_lay
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Thanh Mộc Trường Sinh, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_moc_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_moc_phap_cg6
+  ten: Đại Ngàn Linh Mộc Thánh Nữ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: moc_phap
+  he: *id021
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.thanh_loan_hoi_xuan
+  - chieu.ban_can_phuoc
+  - chieu.cu_mang_thon_thien
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Bàn Căn Tỏa Địa
+  dia_hinh: *id022
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Bàn Căn Tỏa Địa, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_moc_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_moc_phap_cg7
+  ten: U Minh Cổ Đằng Lão Yêu
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: moc_phap
+  he: *id021
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.thanh_loan_hoi_xuan
+  - chieu.ban_can_phuoc
+  - chieu.cu_mang_thon_thien
+  - chieu.van_lai_doat_linh
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Thôn Linh Hóa Mộc
+  dia_hinh: *id022
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Thôn Linh Hóa Mộc, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_moc_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_moc_phap_cg8
+  ten: Trường Sơn Thái Sơ Đạo Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: moc_phap
+  he: *id021
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.thanh_loan_hoi_xuan
+  - chieu.ban_can_phuoc
+  - chieu.cu_mang_thon_thien
+  - chieu.van_lai_doat_linh
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Sinh Sinh Bất Tức
+  dia_hinh: *id022
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Sinh Sinh Bất Tức, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_moc_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_moc_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tho_phap_cg5
+  ten: Tản Viên Bàn Thạch Tôn Giả
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tho_phap
+  he: &id023
+  - tho
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chu_dang_ya_dia_viem
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.boi_son_tran_hai
+  - chieu.co_an_tran_son
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Trấn Nhạc Ngưng Sơn
+  dia_hinh: &id024
+  - son_mach
+  - hoang_mac
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Trấn Nhạc Ngưng Sơn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tho_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tho_phap_cg6
+  ten: Hòa Bình Hậu Thổ Nương Nương
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: tho_phap
+  he: *id023
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chu_dang_ya_dia_viem
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.boi_son_tran_hai
+  - chieu.co_an_tran_son
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Đại Địa Cửu Trọng
+  dia_hinh: *id024
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Đại Địa Cửu Trọng, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tho_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tho_phap_cg7
+  ten: Ngũ Hành Sơn Thạch Linh Tổ Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tho_phap
+  he: *id023
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chu_dang_ya_dia_viem
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.boi_son_tran_hai
+  - chieu.co_an_tran_son
+  - chieu.bi_hi_thach_than
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Bất Động Như Sơn
+  dia_hinh: *id024
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Bất Động Như Sơn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tho_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tho_phap_cg8
+  ten: Hoàng Long Khôn Nguyên Đạo Quân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tho_phap
+  he: *id023
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chu_dang_ya_dia_viem
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.boi_son_tran_hai
+  - chieu.co_an_tran_son
+  - chieu.bi_hi_thach_than
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Bối Sơn Trấn Hải
+  dia_hinh: *id024
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Bối Sơn Trấn Hải, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tho_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tho_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phong_phap_cg5
+  ten: Hoành Sơn Cuồng Phong Lão Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: phong_phap
+  he: &id025
+  - phong
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_hoanh_son_phong_kiem
+  - chieu.nam_viet_van_ly_huyen_anh_bo
+  - chieu.cuong_phong_nhan
+  - chieu.phu_dieu
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Ngự Phong Phá Không
+  dia_hinh: &id026
+  - nui_cao
+  - bien_lon
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Ngự Phong Phá Không, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phong_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phong_phap_cg6
+  ten: Hải Vân Thanh Vũ Tiên Cô
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: phong_phap
+  he: *id025
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_hoanh_son_phong_kiem
+  - chieu.nam_viet_van_ly_huyen_anh_bo
+  - chieu.cuong_phong_nhan
+  - chieu.phu_dieu
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Phiêu Diêu Vạn Lý
+  dia_hinh: *id026
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Phiêu Diêu Vạn Lý, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phong_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phong_phap_cg7
+  ten: Bạch Mã Bát Phong Tán Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: phong_phap
+  he: *id025
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_hoanh_son_phong_kiem
+  - chieu.nam_viet_van_ly_huyen_anh_bo
+  - chieu.cuong_phong_nhan
+  - chieu.phu_dieu
+  - chieu.phi_liem_phong_toa
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Cuồng Tiêu Quyển Địa
+  dia_hinh: *id026
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Cuồng Tiêu Quyển Địa, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phong_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phong_phap_cg8
+  ten: Cửu Tiêu Phù Diêu Thánh Chủ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: phong_phap
+  he: *id025
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_hoanh_son_phong_kiem
+  - chieu.nam_viet_van_ly_huyen_anh_bo
+  - chieu.cuong_phong_nhan
+  - chieu.phu_dieu
+  - chieu.phi_liem_phong_toa
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Phong Ảnh Vô Tung
+  dia_hinh: *id026
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Phong Ảnh Vô Tung, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phong_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phong_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_phap_cg5
+  ten: Hoa Lư U Minh Huyền Cơ Tử
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: am_phap
+  he: &id027
+  - am
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_chan_hon_pha_bao_chu
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.huyen_am_chan
+  - chieu.u_minh_dan_hon
+  than_phap: 14
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Ảo Ảnh Mê Tung
+  dia_hinh: &id028
+  - di_tich
+  - dam_lay
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Ảo Ảnh Mê Tung, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_am_phap_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_phap_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_phap_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_phap_cg6
+  ten: Thất Sơn Dạ Nguyệt Cô Hồn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: am_phap
+  he: *id027
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chan_hon_pha_bao_chu
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.huyen_am_chan
+  - chieu.u_minh_dan_hon
+  than_phap: 16
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Huyền Âm Đoạt Thức
+  dia_hinh: *id028
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Huyền Âm Đoạt Thức, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_am_phap_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_phap_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_phap_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_phap_cg7
+  ten: Hoàng Tuyền Minh Hải Tôn Giả
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: am_phap
+  he: *id027
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_chan_hon_pha_bao_chu
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.huyen_am_chan
+  - chieu.u_minh_dan_hon
+  - chieu.tan_hinh_tu_linh
+  than_phap: 16
+  an_tuc: 19
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Vĩnh Dạ Vô Biên
+  dia_hinh: *id028
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Vĩnh Dạ Vô Biên, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_am_phap_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_phap_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_phap_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_am_phap_cg8
+  ten: Thái Âm Hư Vô Đạo Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: am_phap
+  he: *id027
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_chan_hon_pha_bao_chu
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.huyen_am_chan
+  - chieu.u_minh_dan_hon
+  - chieu.tan_hinh_tu_linh
+  than_phap: 18
+  an_tuc: 20
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Mạt Thế Ám Vực
+  dia_hinh: *id028
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Mạt Thế Ám Vực, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_phap
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_am_phap_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_am_phap_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_am_phap_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_dan_cg5
+  ten: Vạn Dược Viên Hồng Lô Lão Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: dan
+  he: &id029
+  - hoa
+  - moc
+  ai: tinh_toan
+  chieu:
+  - chieu.dinh_hoa_phan
+  - chieu.duoc_huong_me_than
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Cửu Chuyển Hoàn Hồn
+  dia_hinh: &id030
+  - son_mach
+  - rung_ram
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Cửu Chuyển Hoàn Hồn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_dan_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_dan_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_dan_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_dan_cg6
+  ten: Tam Đảo Bách Thảo Tiên Cô
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: dan
+  he: *id029
+  ai: tinh_toan
+  chieu:
+  - chieu.dinh_hoa_phan
+  - chieu.duoc_huong_me_than
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Dược Hương Mê Thần
+  dia_hinh: *id030
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Dược Hương Mê Thần, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_dan_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_dan_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_dan_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_dan_cg7
+  ten: Đỉnh Sơn Huyền Đan Đại Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: dan
+  he: *id029
+  ai: tinh_toan
+  chieu:
+  - chieu.dinh_hoa_phan
+  - chieu.duoc_huong_me_than
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  - chieu.chi_van_ho_the
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Luyện Nhật Dung Tinh
+  dia_hinh: *id030
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Luyện Nhật Dung Tinh, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_dan_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_dan_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_dan_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_dan_cg8
+  ten: Thần Nông Cốc Đan Đế
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: dan
+  he: *id029
+  ai: tinh_toan
+  chieu:
+  - chieu.dinh_hoa_phan
+  - chieu.duoc_huong_me_than
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  - chieu.nam_viet_phuong_hoang_niet_ban_viem
+  - chieu.chi_van_ho_the
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Vạn Đan Triều Tông
+  dia_hinh: *id030
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Đan Triều Tông, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_dan_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_dan_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_dan_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khi_cg5
+  ten: Đông Triều Thần Lô Chú Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: khi
+  he: &id031
+  - kim
+  - hoa
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.nam_viet_thai_co_liet_bao_loi_tram
+  - chieu.cu_dinh_tran
+  - chieu.doat_bao_chi
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Thiên Công Luyện Bảo
+  dia_hinh: &id032
+  - di_tich
+  - nui_cao
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Công Luyện Bảo, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_khi_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khi_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khi_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khi_cg6
+  ten: Phù Đổng Thiết Chùy Lão Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: khi
+  he: *id031
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.nam_viet_thai_co_liet_bao_loi_tram
+  - chieu.cu_dinh_tran
+  - chieu.doat_bao_chi
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Chú Kiếm Đoạn Nhạc
+  dia_hinh: *id032
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Chú Kiếm Đoạn Nhạc, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_khi_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khi_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khi_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khi_cg7
+  ten: Ngũ Hành Đỉnh Xích Đồng Tử
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: khi
+  he: *id031
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.nam_viet_thai_co_liet_bao_loi_tram
+  - chieu.cu_dinh_tran
+  - chieu.doat_bao_chi
+  - chieu.kim_chung_trao
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Luyện Khí Thông Thần
+  dia_hinh: *id032
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Luyện Khí Thông Thần, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_khi_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khi_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khi_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khi_cg8
+  ten: Thái Cổ Thần Binh Tông Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: khi
+  he: *id031
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.nam_viet_thai_co_liet_bao_loi_tram
+  - chieu.cu_dinh_tran
+  - chieu.doat_bao_chi
+  - chieu.kim_chung_trao
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Vạn Bảo Quy Nhất
+  dia_hinh: *id032
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Bảo Quy Nhất, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_khi_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khi_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khi_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phu_cg5
+  ten: Độc Cước Linh Phù Đại Pháp Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: phu
+  he: &id033
+  - loi
+  - tho
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_linh_ho_menh_phu
+  - chieu.nam_viet_that_son_phu_tran
+  - chieu.nam_viet_thai_at_thien_phu_dan
+  - chieu.tran_pham_phu
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Nhất Phù Trấn Yêu
+  dia_hinh: &id034
+  - di_tich
+  - son_mach
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Nhất Phù Trấn Yêu, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_phu_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phu_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phu_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phu_cg6
+  ten: Thất Sơn Chu Sa Thánh Nữ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nu
+  phai: phu
+  he: *id033
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_linh_ho_menh_phu
+  - chieu.nam_viet_that_son_phu_tran
+  - chieu.nam_viet_thai_at_thien_phu_dan
+  - chieu.tran_pham_phu
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Cửu Linh Hộ Mệnh
+  dia_hinh: *id034
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Cửu Linh Hộ Mệnh, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_phu_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phu_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phu_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phu_cg7
+  ten: Lạng Sơn Thái Ất Đạo Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: phu
+  he: *id033
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_linh_ho_menh_phu
+  - chieu.nam_viet_that_son_phu_tran
+  - chieu.nam_viet_thai_at_thien_phu_dan
+  - chieu.tran_pham_phu
+  - chieu.ngu_loi
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Thiên Phù Giáng Ma
+  dia_hinh: *id034
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Phù Giáng Ma, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_phu_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phu_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phu_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_phu_cg8
+  ten: Huyền Thiên Thần Phù Lão Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: phu
+  he: *id033
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_cuu_linh_ho_menh_phu
+  - chieu.nam_viet_that_son_phu_tran
+  - chieu.nam_viet_thai_at_thien_phu_dan
+  - chieu.tran_pham_phu
+  - chieu.ngu_loi
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Phù Lục Thông Thiên
+  dia_hinh: *id034
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Phù Lục Thông Thiên, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_phu_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_phu_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_phu_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tran_cg5
+  ten: Bạch Đằng Cửu Khúc Tông Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tran
+  he: &id035
+  - tho
+  - thuy
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_bach_dang_thuy_tran
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.nam_viet_cuu_long_thuy_long_tran
+  - chieu.lien_quan_tran
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Bố Trận Tỏa Long
+  dia_hinh: &id036
+  - di_tich
+  - ho_nuoc
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Bố Trận Tỏa Long, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_tran_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tran_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tran_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tran_cg6
+  ten: Thiên Cơ Các Bát Quái Tiên Ông
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tran
+  he: *id035
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_bach_dang_thuy_tran
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.nam_viet_cuu_long_thuy_long_tran
+  - chieu.lien_quan_tran
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Tinh Đấu Chuyển Di
+  dia_hinh: *id036
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Tinh Đấu Chuyển Di, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_tran_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tran_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tran_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tran_cg7
+  ten: Vương Lăng Huyền Giáp Trận Chủ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tran
+  he: *id035
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_bach_dang_thuy_tran
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.nam_viet_cuu_long_thuy_long_tran
+  - chieu.lien_quan_tran
+  - chieu.tran_nhan_trung_khai
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Thiên La Địa Võng
+  dia_hinh: *id036
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên La Địa Võng, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_tran_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tran_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tran_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_tran_cg8
+  ten: Thái Cực Âm Dương Trận Đế
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: phap
+  chung: nhan
+  gioi: nam
+  phai: tran
+  he: *id035
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_bach_dang_thuy_tran
+  - chieu.nam_viet_bat_quai_toa_thien_tran
+  - chieu.nam_viet_cuu_long_thuy_long_tran
+  - chieu.lien_quan_tran
+  - chieu.tran_nhan_trung_khai
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Trận Nhãn Vô Khuyết
+  dia_hinh: *id036
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Trận Nhãn Vô Khuyết, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_nghe
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_tran_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_tran_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_tran_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ngu_thu_cg5
+  ten: Rừng Sác Vạn Thú Lão Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: ngu_thu
+  chung: nhan
+  gioi: nam
+  phai: ngu_thu
+  he: &id037
+  - moc
+  - tho
+  ai: tinh_toan
+  chieu:
+  - chieu.khu_thu_tien
+  - chieu.ngu_thu_hong
+  - chieu.bo_thu_giap
+  - chieu.yeu_uy_chan_nhiep
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Bách Thú Triều Hoàng
+  dia_hinh: &id038
+  - rung_ram
+  - son_mach
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Bách Thú Triều Hoàng, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ngu_thu_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ngu_thu_cg6
+  ten: Tây Nguyên Bạch Tượng Thánh Nữ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: ngu_thu
+  chung: nhan
+  gioi: nu
+  phai: ngu_thu
+  he: *id037
+  ai: da_tinh
+  chieu:
+  - chieu.khu_thu_tien
+  - chieu.ngu_thu_hong
+  - chieu.bo_thu_giap
+  - chieu.yeu_uy_chan_nhiep
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Ngự Linh Chấn Sơn
+  dia_hinh: *id038
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Ngự Linh Chấn Sơn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ngu_thu_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ngu_thu_cg7
+  ten: U Minh Huyền Giao Thuần Thú Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: ngu_thu
+  chung: nhan
+  gioi: nam
+  phai: ngu_thu
+  he: *id037
+  ai: tinh_toan
+  chieu:
+  - chieu.khu_thu_tien
+  - chieu.ngu_thu_hong
+  - chieu.bo_thu_giap
+  - chieu.yeu_uy_chan_nhiep
+  - chieu.yeu_huyet_tai_sinh
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Long Hổ Tùy Hành
+  dia_hinh: *id038
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Long Hổ Tùy Hành, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ngu_thu_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ngu_thu_cg8
+  ten: Hồng Hoang Vạn Yêu Thống Soái
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: ngu_thu
+  chung: nhan
+  gioi: nam
+  phai: ngu_thu
+  he: *id037
+  ai: tinh_toan
+  chieu:
+  - chieu.khu_thu_tien
+  - chieu.ngu_thu_hong
+  - chieu.bo_thu_giap
+  - chieu.yeu_uy_chan_nhiep
+  - chieu.yeu_huyet_tai_sinh
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Thần Thú Cộng Minh
+  dia_hinh: *id038
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Thần Thú Cộng Minh, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ngu_thu_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ngu_thu_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khoi_loi_cg5
+  ten: Cổ Loa Bách Cơ Công Tượng
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: khoi_loi
+  chung: nhan
+  gioi: nam
+  phai: khoi_loi
+  he: &id039
+  - kim
+  - tho
+  ai: tinh_toan
+  chieu:
+  - chieu.khoi_ti_ho_chu
+  - chieu.thien_ti_khien
+  - chieu.co_quan_lien_no
+  - chieu.van_co_tien
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Thiên Cơ Bất Tử
+  dia_hinh: &id040
+  - di_tich
+  - hoang_mac
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Cơ Bất Tử, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khoi_loi_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khoi_loi_cg6
+  ten: Thiên Quan Mộc Ngẫu Tiên Cô
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: khoi_loi
+  chung: nhan
+  gioi: nu
+  phai: khoi_loi
+  he: *id039
+  ai: tinh_toan
+  chieu:
+  - chieu.khoi_ti_ho_chu
+  - chieu.thien_ti_khien
+  - chieu.co_quan_lien_no
+  - chieu.van_co_tien
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Khôi Ti Khống Hồn
+  dia_hinh: *id040
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Khôi Ti Khống Hồn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khoi_loi_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khoi_loi_cg7
+  ten: Lạc Việt Đồng Nhân Đại Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: khoi_loi
+  chung: nhan
+  gioi: nam
+  phai: khoi_loi
+  he: *id039
+  ai: tinh_toan
+  chieu:
+  - chieu.khoi_ti_ho_chu
+  - chieu.thien_ti_khien
+  - chieu.co_quan_lien_no
+  - chieu.van_co_tien
+  - chieu.nam_viet_tan_vien_ban_thach
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Vạn Cổ Cơ Quan
+  dia_hinh: *id040
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Cổ Cơ Quan, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khoi_loi_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_khoi_loi_cg8
+  ten: Thượng Cổ Chiến Khôi Đế Tôn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: khoi_loi
+  chung: nhan
+  gioi: nam
+  phai: khoi_loi
+  he: *id039
+  ai: tinh_toan
+  chieu:
+  - chieu.khoi_ti_ho_chu
+  - chieu.thien_ti_khien
+  - chieu.co_quan_lien_no
+  - chieu.van_co_tien
+  - chieu.nam_viet_tan_vien_ban_thach
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Bất Hoại Thần Ngẫu
+  dia_hinh: *id040
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Bất Hoại Thần Ngẫu, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ngu_linh
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_khoi_loi_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_khoi_loi_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_cg5
+  ten: Hắc Thủy Ma Tôn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: ma
+  he: &id041
+  - am
+  - hoa
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.nam_viet_huyet_sat_cuong_dao
+  - chieu.huyet_hai_phien_dao
+  - chieu.than_thuc_tran_ap
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Vạn Ma Triều Bái
+  dia_hinh: &id042
+  - hoang_mac
+  - di_tich
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Ma Triều Bái, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_ma_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_cg6
+  ten: Bạch Hạc Huyết Sát Ma Nữ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: ma
+  chung: ma
+  gioi: nu
+  phai: ma
+  he: *id041
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.nam_viet_huyet_sat_cuong_dao
+  - chieu.huyet_hai_phien_dao
+  - chieu.than_thuc_tran_ap
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Phá Giới Nhập Ma
+  dia_hinh: *id042
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Phá Giới Nhập Ma, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_ma_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_cg7
+  ten: U Châu Thôn Thiên Lão Ma
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: ma
+  he: *id041
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.nam_viet_huyet_sat_cuong_dao
+  - chieu.huyet_hai_phien_dao
+  - chieu.than_thuc_tran_ap
+  - chieu.nguyen_to_bao_tau
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Ma Uy Nhiếp Thế
+  dia_hinh: *id042
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Ma Uy Nhiếp Thế, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_ma_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_cg8
+  ten: Thái Cổ Cửu U Ma Đế
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: ma
+  he: *id041
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.nam_viet_huyet_sat_cuong_dao
+  - chieu.huyet_hai_phien_dao
+  - chieu.than_thuc_tran_ap
+  - chieu.nguyen_to_bao_tau
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Hỗn Độn Diệt Đạo
+  dia_hinh: *id042
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Hỗn Độn Diệt Đạo, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_ma_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_thi_cg5
+  ten: Hạn Bạt Cổ Mộ Thi Vương
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: thi_hon
+  chung: thi
+  gioi: nam
+  phai: thi
+  he: &id043
+  - tho
+  - am
+  ai: tinh_toan
+  chieu:
+  - chieu.bat_hu_thi_than
+  - chieu.thi_doc_thuc_cot
+  - chieu.thi_khoi_bao
+  - chieu.am_thi_vu
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Bất Hủ Kim Thi
+  dia_hinh: &id044
+  - di_tich
+  - dam_lay
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Bất Hủ Kim Thi, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_thi_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_thi_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_thi_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_thi_cg6
+  ten: Ngân Sơn Bạch Cốt Phu Nhân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: thi_hon
+  chung: thi
+  gioi: nu
+  phai: thi
+  he: *id043
+  ai: tinh_toan
+  chieu:
+  - chieu.bat_hu_thi_than
+  - chieu.thi_doc_thuc_cot
+  - chieu.thi_khoi_bao
+  - chieu.am_thi_vu
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Hàn Thi Thực Cốt
+  dia_hinh: *id044
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Hàn Thi Thực Cốt, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_thi_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_thi_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_thi_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_thi_cg7
+  ten: Vương Lăng Thiết Giáp Cương Thi
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: thi_hon
+  chung: thi
+  gioi: nam
+  phai: thi
+  he: *id043
+  ai: tinh_toan
+  chieu:
+  - chieu.bat_hu_thi_than
+  - chieu.thi_doc_thuc_cot
+  - chieu.thi_khoi_bao
+  - chieu.am_thi_vu
+  - chieu.toa_cot_xich
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: bulwark
+  boss_trait: none
+  boss_epithet: Vạn Niên Bất Hủ
+  dia_hinh: *id044
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Niên Bất Hủ, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_thi_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_thi_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_thi_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_thi_cg8
+  ten: Hoàng Tuyền Huyền Âm Thi Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: thi_hon
+  chung: thi
+  gioi: nam
+  phai: thi
+  he: *id043
+  ai: tinh_toan
+  chieu:
+  - chieu.bat_hu_thi_than
+  - chieu.thi_doc_thuc_cot
+  - chieu.thi_khoi_bao
+  - chieu.am_thi_vu
+  - chieu.toa_cot_xich
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Chúa Tể Tử Vong
+  dia_hinh: *id044
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Chúa Tể Tử Vong, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_thi_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_thi_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_thi_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_quy_cg5
+  ten: Bách Quỷ Dạ Hành Quỷ Vương
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: thi_hon
+  chung: quy
+  gioi: nam
+  phai: quy
+  he: &id045
+  - am
+  ai: da_tinh
+  chieu:
+  - chieu.bach_quy_da_hanh
+  - chieu.van_oan_trien_than
+  - chieu.hon_phe
+  - chieu.u_minh_dan_hon
+  than_phap: 14
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Vạn Oán Triền Thân
+  dia_hinh: &id046
+  - dam_lay
+  - di_tich
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Oán Triền Thân, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_quy_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_quy_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_quy_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_quy_cg6
+  ten: Quỷ Môn Quan Bạch Y U Linh
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: thi_hon
+  chung: quy
+  gioi: nu
+  phai: quy
+  he: *id045
+  ai: tinh_toan
+  chieu:
+  - chieu.bach_quy_da_hanh
+  - chieu.van_oan_trien_than
+  - chieu.hon_phe
+  - chieu.u_minh_dan_hon
+  than_phap: 16
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Đoạt Hồn Nhiếp Phách
+  dia_hinh: *id046
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Đoạt Hồn Nhiếp Phách, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_quy_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_quy_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_quy_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_quy_cg7
+  ten: Diêm La Điện Phán Quan Lão Quái
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: thi_hon
+  chung: quy
+  gioi: nam
+  phai: quy
+  he: *id045
+  ai: tinh_toan
+  chieu:
+  - chieu.bach_quy_da_hanh
+  - chieu.van_oan_trien_than
+  - chieu.hon_phe
+  - chieu.u_minh_dan_hon
+  - chieu.thon_hon_bo_than
+  than_phap: 16
+  an_tuc: 19
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Sinh Tử Bất Dung
+  dia_hinh: *id046
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Sinh Tử Bất Dung, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_quy_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_quy_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_quy_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_quy_cg8
+  ten: U Minh Quỷ Đế Vô Thường
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: thi_hon
+  chung: quy
+  gioi: nam
+  phai: quy
+  he: *id045
+  ai: da_tinh
+  chieu:
+  - chieu.bach_quy_da_hanh
+  - chieu.van_oan_trien_than
+  - chieu.hon_phe
+  - chieu.u_minh_dan_hon
+  - chieu.thon_hon_bo_than
+  than_phap: 18
+  an_tuc: 20
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Bách Quỷ Phục Tùng
+  dia_hinh: *id046
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Bách Quỷ Phục Tùng, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_quy_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_quy_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_quy_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_doc_cg5
+  ten: Rừng U Minh Vạn Độc Lão Quái
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: doc
+  he: &id047
+  - moc
+  - am
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_thuc_kim_doc_vu
+  - chieu.nam_viet_u_minh_chuong_doc
+  - chieu.nam_viet_u_minh_van_doc_linh
+  - chieu.co_doc_xam_mach
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Ngũ Độc Xâm Tâm
+  dia_hinh: &id048
+  - dam_lay
+  - rung_ram
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Ngũ Độc Xâm Tâm, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_doc_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_doc_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_doc_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_doc_cg6
+  ten: Thập Vạn Đại Sơn Cổ Thần Nữ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: ma
+  chung: ma
+  gioi: nu
+  phai: doc
+  he: *id047
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_thuc_kim_doc_vu
+  - chieu.nam_viet_u_minh_chuong_doc
+  - chieu.nam_viet_u_minh_van_doc_linh
+  - chieu.co_doc_xam_mach
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Thiên Tằm Phệ Cốt
+  dia_hinh: *id048
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Tằm Phệ Cốt, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_doc_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_doc_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_doc_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_doc_cg7
+  ten: Chướng Khí Cốc Hắc Mãng Độc Sư
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: doc
+  he: *id047
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_thuc_kim_doc_vu
+  - chieu.nam_viet_u_minh_chuong_doc
+  - chieu.nam_viet_u_minh_van_doc_linh
+  - chieu.co_doc_xam_mach
+  - chieu.van_co_xuat_dong
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Mạn Thiên Độc Vụ
+  dia_hinh: *id048
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Mạn Thiên Độc Vụ, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_doc_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_doc_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_doc_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_doc_cg8
+  ten: Thái Cổ Thực Kim Cổ Đế
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: doc
+  he: *id047
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_thuc_kim_doc_vu
+  - chieu.nam_viet_u_minh_chuong_doc
+  - chieu.nam_viet_u_minh_van_doc_linh
+  - chieu.co_doc_xam_mach
+  - chieu.van_co_xuat_dong
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Vạn Độc Bất Xâm
+  dia_hinh: *id048
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Độc Bất Xâm, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_doc_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_doc_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_doc_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hop_hoan_cg5
+  ten: Đào Hoa Đảo Mị Ảnh Tiên Cô
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: ma
+  chung: ma
+  gioi: nu
+  phai: hop_hoan
+  he: &id049
+  - moc
+  - phong
+  ai: da_tinh
+  chieu:
+  - chieu.dao_hoa_phi_vu
+  - chieu.mi_nhan_cau_hon
+  - chieu.van_hoa_doat_nguyen
+  - chieu.thien_ma_mi_vu
+  than_phap: 14
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Khuynh Thành Đoạt Phách
+  dia_hinh: &id050
+  - ho_nuoc
+  - rung_ram
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Khuynh Thành Đoạt Phách, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hop_hoan_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hop_hoan_cg6
+  ten: Hồ Điệp Cốc Hồng Tụ Cung Chủ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: ma
+  chung: ma
+  gioi: nu
+  phai: hop_hoan
+  he: *id049
+  ai: tinh_toan
+  chieu:
+  - chieu.dao_hoa_phi_vu
+  - chieu.mi_nhan_cau_hon
+  - chieu.van_hoa_doat_nguyen
+  - chieu.thien_ma_mi_vu
+  than_phap: 16
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Thiên Ma Mị Vũ
+  dia_hinh: *id050
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Thiên Ma Mị Vũ, uy áp kinh thiên động địa, là một trong những cường giả đỉnh phong
+    khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hop_hoan_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hop_hoan_cg7
+  ten: Tương Tư Lĩnh Phong Lưu Ma Quân
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: hop_hoan
+  he: *id049
+  ai: tinh_toan
+  chieu:
+  - chieu.dao_hoa_phi_vu
+  - chieu.mi_nhan_cau_hon
+  - chieu.van_hoa_doat_nguyen
+  - chieu.thien_ma_mi_vu
+  - chieu.hong_tu_trien_ti
+  than_phap: 16
+  an_tuc: 19
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: control
+  boss_trait: none
+  boss_epithet: Vạn Hoa Đoạt Nguyên
+  dia_hinh: *id050
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Vạn Hoa Đoạt Nguyên, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hop_hoan_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_hop_hoan_cg8
+  ten: Cửu Vĩ Huyễn Mộng Thánh Nữ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: ma
+  chung: ma
+  gioi: nu
+  phai: hop_hoan
+  he: *id049
+  ai: tinh_toan
+  chieu:
+  - chieu.dao_hoa_phi_vu
+  - chieu.mi_nhan_cau_hon
+  - chieu.van_hoa_doat_nguyen
+  - chieu.thien_ma_mi_vu
+  - chieu.hong_tu_trien_ti
+  than_phap: 18
+  an_tuc: 20
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Mộng Điệp Mê Hồn
+  dia_hinh: *id050
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Mộng Điệp Mê Hồn, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_hop_hoan_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_hop_hoan_cg8_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_huyet_cg5
+  ten: Huyết Hải Lão Tổ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: ma_huyet
+  he: &id051
+  - hoa
+  - am
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_phe_linh_huyet_an
+  - chieu.nam_viet_huyet_hai_thon_thien
+  - chieu.huyet_anh_doat_menh
+  - chieu.huyet_te
+  than_phap: 14
+  an_tuc: 15
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.52
+    sat_thuong: 0.5
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Thôn Thiên Phệ Huyết
+  dia_hinh: &id052
+  - hoang_mac
+  - dam_lay
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hóa Thần trấn giữ bí địa Nam Việt. Danh hiệu
+    Thôn Thiên Phệ Huyết, uy áp kinh thiên động địa, là một trong những cường giả
+    đỉnh phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 4200
+  - tu_vi: 10
+  - roi_quy: item.nam_viet_hk_lenh_cg5
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg5_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_huyet_cg5_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg5_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_huyet_cg6
+  ten: Xích Luyện Huyết Sát Ma Cơ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: ma
+  chung: ma
+  gioi: nu
+  phai: ma_huyet
+  he: *id051
+  ai: da_tinh
+  chieu:
+  - chieu.nam_viet_phe_linh_huyet_an
+  - chieu.nam_viet_huyet_hai_thon_thien
+  - chieu.huyet_anh_doat_menh
+  - chieu.huyet_te
+  than_phap: 16
+  an_tuc: 16
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.56
+    sat_thuong: 0.56
+  actions: 1
+  combo: 0.0
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Huyết Vũ Phiêu Linh
+  dia_hinh: *id052
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Luyện Hư trấn giữ bí địa Nam Việt. Danh hiệu
+    Huyết Vũ Phiêu Linh, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 9600
+  - tu_vi: 28
+  - roi_quy: item.nam_viet_hk_lenh_cg6
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg6_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_huyet_cg6_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg6_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_huyet_cg7
+  ten: Hoan Thuận Huyết Trì Tà Vương
+  loai: tu_si
+  muc: boss
+  canh_gioi: 7
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: ma_huyet
+  he: *id051
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_phe_linh_huyet_an
+  - chieu.nam_viet_huyet_hai_thon_thien
+  - chieu.huyet_anh_doat_menh
+  - chieu.huyet_te
+  - chieu.hoang_huyet_bao_no
+  than_phap: 16
+  an_tuc: 17
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.62
+  actions: 1
+  combo: 0.0
+  boss_style: sustain
+  boss_trait: none
+  boss_epithet: Huyết Tế Tái Sinh
+  dia_hinh: *id052
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Hợp Thể trấn giữ bí địa Nam Việt. Danh hiệu
+    Huyết Tế Tái Sinh, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 21000
+  - tu_vi: 68
+  - roi_quy: item.nam_viet_hk_lenh_cg7
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg7_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_huyet_cg7_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg7_b
+    if:
+      ngau_nhien: 0.08
+- id: enemy.nam_viet_hk_ma_huyet_cg8
+  ten: Thái Cổ Tu La Huyết Đế
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: ma
+  chung: ma
+  gioi: nam
+  phai: ma_huyet
+  he: *id051
+  ai: tinh_toan
+  chieu:
+  - chieu.nam_viet_phe_linh_huyet_an
+  - chieu.nam_viet_huyet_hai_thon_thien
+  - chieu.huyet_anh_doat_menh
+  - chieu.huyet_te
+  - chieu.hoang_huyet_bao_no
+  than_phap: 18
+  an_tuc: 18
+  ho_the: 0.0
+  he_so_suc:
+    khi_huyet: 0.68
+    sat_thuong: 0.68
+  actions: 1
+  combo: 0.0
+  boss_style: blight
+  boss_trait: none
+  boss_epithet: Huyết Hải Vô Biên
+  dia_hinh: *id052
+  mo_ta: Thủ lĩnh Hoàng Kim cảnh giới Đại Thừa trấn giữ bí địa Nam Việt. Danh hiệu
+    Huyết Hải Vô Biên, uy áp kinh thiên động địa, là một trong những cường giả đỉnh
+    phong khó lường nhất cõi tu chân.
+  roi_bang: loot.nam_viet_hk_ta
+  roi:
+  - linh_thach: 48000
+  - tu_vi: 160
+  - roi_quy: item.nam_viet_hk_lenh_cg8
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg8_a
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_hk_cp_ma_huyet_cg8_a
+    if:
+      ngau_nhien: 0.18
+  - add_item: item.nam_viet_hk_pk_ma_huyet_cg8_b
+    if:
+      ngau_nhien: 0.08

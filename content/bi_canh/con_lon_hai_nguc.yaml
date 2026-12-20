@@ -1,0 +1,367 @@
+- id: ban_do_mau.nam_viet_con_lon
+  land: '#dce2d2'
+  heightInk:
+  - 58
+  - 74
+  - 56
+  - 0.24
+  biomeWash: 0.28
+  outside:
+    kind: paper
+    color: '#eae6d8'
+  void: ink
+  reliefFilter: sepia(0.18) saturate(1.05)
+  paperGrain: 0.26
+  ink:
+  - 62
+  - 74
+  - 58
+  shore: rgba(62,74,58,0.85)
+  water:
+    fill: '#d2e2de'
+    edge: rgba(62,74,58,0.8)
+  script: nam_viet_con_lon
+- id: ban_do.nam_viet_con_lon
+  ten: Côn Lôn Hải Ngục
+  dat:
+    hinh: quan_dao
+  bang_tra: hong_hoang
+  ho: true
+  song: 4
+  phong_cach: nam_viet_con_lon
+- id: bc.khuon.nam_viet_con_lon
+  ten: Côn Lôn Hải Ngục
+  loai: ev.nam_viet_con_lon_cua
+  ban_do: ban_do.nam_viet_con_lon
+  so_khu:
+  - 10
+  - 13
+  han_ngay: 40
+  ty_le: 2
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 2
+  thoat: cua_ra
+  loi: ev.nam_viet_con_lon_loi
+  luat: khi_khong_hoi
+  dac_trung: huyet_khi
+  nguoi:
+  - 2
+  - 3
+  hieu_ung:
+    ap_che: 2.5
+    rut_mau: 2
+    cam_bay: 2
+    han_khi: 1.5
+  loi_choi:
+    cam:
+      pha_co_quan: 0.35
+  dia_danh:
+    cua:
+    - Hắc Lưu Tuyền Khẩu
+    - Xiềng Thiết Hải Môn
+    - Đoạn Hồn Nhai
+    duoc:
+    - San Hô Tủy Quật
+    - Long Tiên Dược Trì
+    - Hải Tảo Lâm
+    thu:
+    - Hải Long Tù Huyệt
+    - Cự Kình Cốt Quật
+    - Thâm Uyên Thú Sào
+    cam:
+    - Trấn Ngục Cổ Đạo
+    - Hồng Hoang Tỏa Liên Trận
+    - Cửu U Hải Ấn
+    dien:
+    - Tù Long Cổ Điện
+    - Hắc Thiết Tàng Các
+    duong:
+    - Hải Lưu Ám Đạo
+    - Thiết Tỏa Kiều
+    dan:
+    - Tù Nhân Thạch Thất
+    - Hải Tu Cổ Trại
+    loi:
+    - Đáy Ngục Hồng Hoang
+    - Thiên Kiếp Tế Đài
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ds_ngoc_tuy_con_lon
+      '2':
+      - item.nam_viet_cuu_chuyen_tien_dan
+      '3':
+      - item.nam_viet_dp_dai_thua_tien_dan_phuong
+      - item.nam_viet_yeu_dan_8
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Trấn Hải Thiết Bi
+      - Long Tù Ký
+      - Hồng Hoang Cổ Minh
+      loi:
+      - 'Xiềng xích khắc dòng chữ cổ: "Chín vòng khóa biển, vòng thứ chín không khóa
+        thú mà khóa bảo."'
+      - 'Bia đá ngấm muối biển: "Đừng tin tiếng long ngâm dưới đáy, hãy tìm nơi nước
+        lặng không bọt."'
+      - 'Vết kiếm chém sâu ba tấc: "Kẻ sống sót ra khỏi hải ngục mới xứng mở hộp ngọc."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Tỏa Long Đài
+      - Hải Uyên Đài
+      - Huyền Thiết Đài
+    thu_ve: enemy.nam_viet_hai_long_vuong_truong_sa
+    loi_mo: Xiềng xích huyền thiết đứt phăng, hòm ngọc hải ngục trồi lên khỏi vòng
+      xoáy đen thẫm.
+- id: ev.nam_viet_con_lon_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Côn Lôn Hải Ngục
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 6
+    - 8
+    the_luc:
+    - nam_hai
+  limits:
+    hoi_chieu_nam: 12
+  text: 'Ngoài khơi quần đảo Côn Lôn, vòng xoáy hải lưu đen thẫm bỗng xé toạc không
+    gian, để lộ xiềng xích huyền thiết khổng lồ nối thẳng xuống đáy ngục hồng hoang.
+    Uy áp Hợp Thể và Đại Thừa cuồn cuộn tỏa ra từ lòng biển, chỉ những bậc đại năng
+    mới dám đặt chân vào thử thách cổ xưa này.
+
+    '
+  choices:
+  - text: Xé rách hư không, tiến vào Côn Lôn Hải Ngục
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_con_lon
+  - text: Khoanh tay đứng nhìn vòng xoáy biển rồi rời đi
+    effects: []
+  requires:
+    canh_gioi: '>= 6'
+- id: ev.nam_viet_con_lon_duoc
+  kind: su_kien
+  weight: 0
+  ten: Tiên Dược Đáy Ngục
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_con_lon
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 5
+      - 8
+  text: 'Trên mỏm đá ngầm được kết giới bảo hộ giữa hải ngục, một gốc {thao} vạn năm
+    cùng lò đan cổ còn sót lại viên Hợp Đạo Linh Đan và khối Ngọc Tủy Côn Lôn đang
+    tỏa hương dị thường.
+
+    '
+  choices:
+  - text: Thu lấy {thao} và Ngọc Tủy Côn Lôn bên ngoài kết giới
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ld_truong_sa_hai_lien
+    - linh_thach:
+        bac: 3
+    - tu_vi: 14
+    - log: Tiên khí cuồn cuộn tràn vào đan điền khi ngươi thu lấy linh dược và Ngọc
+        Tủy Côn Lôn.
+  - text: Vận dụng thần thức phá giải cổ cấm quanh lò đan, đoạt trọn Hợp Đạo Linh
+      Đan
+    check:
+      chi_so: than_thuc
+      do_kho: 28
+    success:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_hop_dao_linh_dan
+    - add_item: item.nam_viet_ld_truong_sa_hai_lien
+    - linh_thach:
+        bac: 3
+    - tu_vi: 15
+    - log: Thần thức sắc bén xuyên phá cổ cấm, ngươi thu trọn {thao}, Hợp Đạo Linh
+        Đan và Ngọc Tủy Côn Lôn!
+    failure:
+    - injury: 1
+    - add_item: '{thao}'
+    - tu_vi: 9
+    - log: Cổ cấm quanh lò đan phản chấn khiến thần thức chấn động, ngươi chỉ kịp
+        hái lấy {thao} rồi lùi lại.
+  - text: Lưu lại tinh hoa, tiếp tục thám hiểm
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_con_lon_thu
+  kind: su_kien
+  weight: 0
+  ten: Hồng Hoang Hải Thú
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_con_lon
+  text: 'Sóng ngầm cuộn trào dữ dội, một vị Hải Long Vương Trường Sa thân dài trăm
+    trượng bị giam cầm tại đây hàng vạn năm bỗng vùng dậy gầm thét!
+
+    '
+  choices:
+  - text: Trấn áp Hải Long Vương Trường Sa
+    effects:
+    - combat: enemy.nam_viet_hai_long_vuong_truong_sa
+      muc: tinh_anh
+    - add_item: item.nam_viet_yeu_dan_6
+      if: won
+    - add_item: item.nam_viet_ds_san_ho_huyet_hoang_sa
+      if: won
+    - tu_vi: 17
+      if: won
+    - linh_thach:
+        bac: 4
+      if: won
+    - log: Hải Long Vương khuất phục, để lại Thất Giai Yêu Đan và Long Diên Hương
+        Trường Sa sáng chói.
+      if: won
+  - text: Né tránh giao tranh, lách sang khu vực khác
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_con_lon_cam
+  kind: su_kien
+  weight: 0
+  ten: Kết Giới Trấn Ngục Cổ Đạo
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_con_lon
+  text: 'Một tấm bia đá hồng hoang khắc đầy đạo văn Đại Thừa chắn ngang hành lang
+    ngầm, bên trong phong ấn một bình Cửu Chuyển Tiên Đan, Đại Thừa Tiên Đan phương
+    và kiếm kinh thất truyền.
+
+    '
+  choices:
+  - text: Dùng thần thức Hợp Thể phá giải đạo văn cổ
+    check:
+      chi_so: than_thuc
+      do_kho: 28
+    success:
+    - add_item: item.nam_viet_dp_hu_linh_dan
+    - add_item: item.nam_viet_dp_thai_hu_tu_vi_dan
+    - add_item: item.nam_viet_km_truong_sa_han_hai_quyet
+    - linh_thach:
+        bac: 3.5
+    - stat:
+        ngo_tinh: 3
+        than_thuc: 2
+    - log: Đạo văn hóa giải thành từng tia kim quang, ngươi thu được Cửu Chuyển Tiên
+        Đan, Đại Thừa Tiên Đan phương và Vạn Pháp Quy Nhất Kiếm Kinh!
+    failure:
+    - injury: 2
+    - log: Phản chấn từ đạo văn hồng hoang khiến nguyên thần ngươi chấn động mạnh.
+  - text: Không cưỡng cầu phá ấn
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_con_lon_loi
+  kind: su_kien
+  weight: 0
+  ten: Đáy Ngục Hồng Hoang — Hư Ảnh Thiên Kiếp
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tận cùng Côn Lôn Hải Ngục là một vực sâu không đáy, nơi xiềng xích hội tụ
+    thành đài tế cổ xưa. Giữa đài tế lơ lửng ngọc bài Hồng Lạc Tiên Phù Ngọc cùng
+    Bát Giai Yêu Đan, nhưng một Thiên Kiếp Hư Ảnh mang uy áp Đại Thừa đỉnh phong đang
+    ngưng tụ hình hài ngăn cản tất cả!
+
+    '
+  choices:
+  - text: Toàn lực nghênh chiến Thiên Kiếp Hư Ảnh, đoạt chí bảo Đại Thừa
+    effects:
+    - combat: enemy.nam_viet_thien_kiep_hu_anh
+      muc: boss
+    - add_item: item.nam_viet_truong_sa_hai_long_an
+      if: won
+    - add_item: item.nam_viet_yeu_dan_6
+      if: won
+    - add_item: item.nam_viet_thai_hu_tu_vi_dan
+      if: won
+    - linh_thach:
+        bac: 6
+      if: won
+    - tu_vi: 33
+      if: won
+    - stat:
+        dao_tam: 4
+        khi_van: 4
+      if: won
+    - log: Thiên Kiếp Hư Ảnh tan biến vào hư không, ngươi đoạt được Hồng Lạc Tiên
+        Phù Ngọc và Bát Giai Yêu Đan trấn giữ hải ngục!
+      if: won
+  - text: Bảo toàn nguyên thần, lui khỏi đáy ngục
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Trước uy áp Đại Thừa ngập trời, ngươi chọn cách bảo toàn thực lực rút lui.
+- id: ev.nam_viet_con_lon_cam_2
+  kind: su_kien
+  weight: 0
+  ten: Tỏa Long Liên Hoàn Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_con_lon
+  text: 'Chín sợi xiềng xích huyền thiết đan chéo thành đại trận khóa chặt một rương
+    ngọc hồng hoang lơ lửng giữa dòng hải lưu. Phù văn cổ phát ra từng nhịp chấn động
+    thử thách thần thức và thân pháp.
+
+    '
+  choices:
+  - text: Vận chuyển thần thức theo nhịp xiềng xích để tháo giải cấm chế
+    check:
+      chi_so: than_thuc
+      do_kho: 27
+    success:
+    - add_item: item.nam_viet_tam_thanh_ho_tam_dan
+    - add_item: item.nam_viet_nl_bien_dong_han_ngoc
+    - tu_vi: 16
+    - linh_thach:
+        bac: 3.5
+    - log: Cấm chế xiềng xích lặng lẽ mở ra, ngươi thu được Cửu Chuyển Tiên Đan và
+        Hỗn Nguyên Tiên Ngọc!
+    failure:
+    - injury: 2
+    - log: Xiềng xích giật ngược đánh bật nguyên thần, khiến ngươi thổ huyết lùi lại.
+  - text: Lách qua khe trận, giữ sức tiến sâu hơn
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

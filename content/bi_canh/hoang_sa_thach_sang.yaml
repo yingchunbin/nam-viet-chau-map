@@ -1,0 +1,346 @@
+- id: ban_do_mau.nam_viet_hoang_sa
+  land: '#e2dcc8'
+  heightInk:
+  - 68
+  - 72
+  - 60
+  - 0.24
+  biomeWash: 0.25
+  outside:
+    kind: paper
+    color: '#ede7d6'
+  void: ink
+  reliefFilter: sepia(0.16) saturate(1.06)
+  paperGrain: 0.24
+  ink:
+  - 60
+  - 70
+  - 62
+  shore: rgba(60,70,62,0.88)
+  water:
+    fill: '#cde2e4'
+    edge: rgba(60,70,62,0.82)
+  sketch:
+    woods: 0.15
+    contours: 0.45
+    river: 1
+    cliffs: 0.55
+  script: nam_viet_hoang_sa
+- id: ban_do.nam_viet_hoang_sa
+  ten: Hoàng Sa Thạch Sàng
+  dat:
+    hinh: quan_dao
+  bang_tra: day_bien
+  ho: true
+  song: 2
+  phong_cach: nam_viet_hoang_sa
+- id: bc.khuon.nam_viet_hoang_sa
+  ten: Hoàng Sa Thạch Sàng
+  loai: ev.nam_viet_hoang_sa_cua
+  ban_do: ban_do.nam_viet_hoang_sa
+  so_khu:
+  - 11
+  - 14
+  han_ngay: 38
+  ty_le: 2
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 2
+    dien: 2
+  hieu_ung:
+    cam_bay: 2
+    ap_che: 1.5
+    linh_khi: 1.5
+  nguoi:
+  - 2
+  - 3
+  luat: khi_khong_hoi
+  thoat: pha_nhan
+  dac_trung: cua_xoay
+  loi_choi:
+    cam:
+      pha_co_quan: 0.35
+  dia_danh:
+    cua:
+    - Vạn Lý Thạch Khẩu
+    - Bãi Cát Vàng Quan
+    - San Hô Hải Môn
+    duoc:
+    - Thiên Nham Sâm Nhai
+    - Huyết San Hô Viên
+    - Bích Hải Thảo Phố
+    thu:
+    - Cự Tước Thạch Đảo
+    - Cự Kình Hải Uyên
+    - Hải Tặc Ám Quật
+    cam:
+    - Thạch Sàng Mê Hải Trận
+    - Tỏa Hải Phong Ba Ấn
+    dien:
+    - Hải Đội Cổ Miếu
+    - Long Cốt Tàng Các
+    duong:
+    - Cồn Cát Lưu Thủy Đạo
+    - Đá Ngầm Trường Lang
+    dan:
+    - Thủy Sư Cổ Trại
+    - Ngư Thần Thạch Xá
+    loi:
+    - Vạn Lý Thạch Sàng Tâm Đảo
+    - Giao Long Cổ Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_ds_san_ho_huyet_hoang_sa
+      '2':
+      - item.nam_viet_ld_hoang_sa_thien_nham_sam
+      '3':
+      - item.nam_viet_pt_hoang_sa_hai_long_chu
+      - item.nam_viet_tv_hoang_sa_hai_trieu_van
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Hải Đội Thạch Bi
+      - Vạn Lý Thạch Ký
+      - Thủy Sư Cổ Minh
+      loi:
+      - 'Bia đá dựng giữa bãi cát: "Thủy triều rút lộ bảy mươi hai đá ngầm, đá giữa
+        cất hải đồ."'
+      - 'Văn khắc trên xương kình ngư: "Gió nam thổi mạnh là lúc mắt trận chuyển sang
+        hướng đông."'
+      - 'Lời thề Hải Đội Hoàng Sa: "Linh khí không tự hồi giữa biển khơi, phải biết
+        giữ sức."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Thạch Sàng Đài
+      - Hải Triều Đài
+      - Long Cốt Đài
+    thu_ve: enemy.nam_viet_hoang_sa_cu_tuoc
+    loi_mo: Đá ngầm dưới chân tách ra để lộ hòm gỗ lim ngâm nước biển trăm năm không
+      mục.
+  loi: ev.nam_viet_hoang_sa_loi
+- id: ev.nam_viet_hoang_sa_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Hoàng Sa Thạch Sàng
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 6
+    - 7
+    the_luc:
+    - nam_hai
+  requires:
+    dia_danh: dd.hoang_sa
+    canh_gioi: '>= 6'
+  limits:
+    hoi_chieu_nam: 10
+  text: 'Giữa vùng biển Hoàng Sa sóng bạc đầu, dải Vạn Lý Thạch Sàng dài hàng trăm
+    dặm bỗng nổi lên khỏi mặt nước, để lộ những trụ đá san hô khắc đầy trận văn Nam
+    Hải cổ xưa. Linh khí Luyện Hư và Hợp Thể cuộn trào theo từng con sóng.
+
+    '
+  choices:
+  - text: Đạp sóng tiến vào Hoàng Sa Thạch Sàng
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_hoang_sa
+  - text: Thu hồi hải đồ rồi rời khơi
+    effects: []
+- id: ev.nam_viet_hoang_sa_duoc
+  kind: su_kien
+  weight: 0
+  ten: Bãi San Hô Huyết & Thiên Nham Sâm
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_hoang_sa
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 6
+      - 7
+  text: 'Trên vách đá ngầm lộ thiên khi thủy triều rút, một gốc {thao} mọc xen giữa
+    rặng San Hô Huyết Hoàng Sa và Thiên Nham Sâm ngàn năm tỏa ráng đỏ rực.
+
+    '
+  choices:
+  - text: Thu hoạch {thao}, Thiên Nham Sâm và San Hô Huyết
+    effects:
+    - add_item: '{thao}'
+    - add_item: item.nam_viet_ld_cuu_long_thuy_thao
+    - add_item: item.nam_viet_ds_san_ho_huyet_hoang_sa
+    - tu_vi: 13
+    - linh_thach:
+        bac: 5
+    - log: Tinh hoa hải dương thấm vào đan điền, ngươi thu trọn dược liệu quý của
+        Hoàng Sa.
+  - text: Tiếp tục thám hiểm vùng biển đá ngầm
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_thu
+  kind: su_kien
+  weight: 0
+  ten: Hải Thú Tuần Tiễu Thạch Sàng
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_hoang_sa
+  text: 'Bóng đen khổng lồ lướt qua mặt biển — một con Hoàng Sa Cự Tước sải cánh che
+    trời lao xuống từ tầng mây, bảo vệ lãnh địa đá ngầm.
+
+    '
+  choices:
+  - text: Nghênh chiến Hoàng Sa Cự Tước
+    effects:
+    - combat: enemy.nam_viet_hoang_sa_cu_tuoc
+      muc: tinh_anh
+    - add_item: item.nam_viet_yt_hoang_sa_cu_tuoc_tuc
+      if: won
+    - add_item: item.nam_viet_yeu_dan_6
+      if: won
+    - tu_vi: 14
+      if: won
+    - linh_thach:
+        bac: 6
+      if: won
+    - log: Hoàng Sa Cự Tước gục ngã, để lại Cự Tước Túc và Lục Giai Yêu Đan.
+      if: won
+  - text: Lặn xuống khe san hô né tránh
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_cam
+  kind: su_kien
+  weight: 0
+  ten: Mê Trận Đá Ngầm Vạn Lý
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_hoang_sa
+  text: 'Vòng xoáy thủy triều xoay tròn quanh bảy trụ đá ngầm, bên trong giấu Hoàng
+    Sa Long Cốt Thạch và Hoàng Sa Hải Triều Văn đang lấp lánh.
+
+    '
+  choices:
+  - text: Dùng thần thức Luyện Hư phá giải mắt trận thủy triều
+    check:
+      chi_so: than_thuc
+      do_kho: 26
+    success:
+    - add_item: item.nam_viet_nl_bien_dong_han_ngoc
+    - add_item: item.nam_viet_tb_nam_hai_khon_long_tran
+    - tu_vi: 16
+    - linh_thach:
+        bac: 6
+    - log: Sóng dữ lặng xuống, ngươi thu được Long Cốt Thạch và Hoàng Sa Hải Triều
+        Văn!
+    failure:
+    - injury: 1
+    - log: Sóng ngầm cuộn xiết đánh bật ngươi ra ngoài vòng xoáy.
+  - text: Bỏ qua vòng xoáy tiến về phía trước
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_dien
+  kind: su_kien
+  weight: 0
+  ten: Cổ Miếu Hải Đội Hoàng Sa
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_hoang_sa
+  text: 'Giữa đảo đá cổ sừng sững ngôi miếu đá san hô thờ các vị tiền hiền Hải Đội
+    Hoàng Sa. Trên án thờ còn lưu giữ Hoàng Sa Thủy Sư Lệnh và bản vẽ Hoàng Sa Hải
+    Long Chu.
+
+    '
+  choices:
+  - text: Bái lễ tiền nhân, tiếp nhận truyền thừa thủy sư
+    check:
+      chi_so: dao_tam
+      do_kho: 24
+    success:
+    - add_item: item.nam_viet_lb_nam_hai_thuong_lenh
+    - add_item: item.nam_viet_pt_hu_khong_van_thuyen
+    - tu_vi: 18
+    - linh_thach:
+        bac: 6
+    - log: Hào quang cổ miếu chiếu rọi, ngươi nhận được Thủy Sư Lệnh và Hoàng Sa Hải
+        Long Chu!
+    failure:
+    - add_item: item.nam_viet_lb_nam_hai_thuong_lenh
+    - tu_vi: 9
+    - log: Khí tức biển cả nặng nề khiến ngươi chỉ kịp thỉnh lấy Thủy Sư Lệnh rồi
+        lui ra.
+  - text: Thắp nén hương rồi rời miếu
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoang_sa_loi
+  kind: su_kien
+  weight: 0
+  ten: Tâm Đảo Thạch Sàng — Giao Long Đại Tướng
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại hố sâu trung tâm Hoàng Sa Thạch Sàng, Giao Long Đại Tướng cảnh giới Hợp
+    Thể quấn mình quanh khối Long Cốt cổ đại, trấn giữ Thất Giai Yêu Đan và bảo vật
+    long tộc.
+
+    '
+  choices:
+  - text: Toàn lực quyết chiến Giao Long Đại Tướng
+    effects:
+    - combat: enemy.nam_viet_giao_long_dai_tuong
+      muc: boss
+    - add_item: item.nam_viet_yeu_dan_6
+      if: won
+    - add_item: item.nam_viet_yt_giao_long_huyet_tinh
+      if: won
+    - tu_vi: 31
+      if: won
+    - linh_thach:
+        bac: 14
+      if: won
+    - stat:
+        dao_tam: 3
+        khi_van: 2
+      if: won
+    - log: Giao Long Đại Tướng khuất phục, ngươi thu trọn Thất Giai Yêu Đan và Giao
+        Long Huyết Tinh!
+      if: won
+  - text: Rút lui khỏi vùng biển xoáy
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu kiếm rút lui khỏi tâm đảo Thạch Sàng.

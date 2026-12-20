@@ -1,0 +1,339 @@
+- id: dp.nam_viet_hoi_xuan_thang_hai_thuong
+  ten: Hồi Xuân Thang Hải Thượng phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_hoi_xuan_thang_hai_thuong
+  chu:
+  - id: item.son_sam
+    so: 2
+  - id: item.ha_diep_suong
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 68
+  mo_ta: Sắc bằng lửa văn theo phép Hải Thượng Y Tông để giữ trọn dược tính hồi phục.
+- id: dp.nam_viet_giai_doc_u_minh
+  ten: Nam Dược Giải Độc Hoàn phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_giai_doc_u_minh
+  chu:
+  - id: item.thanh_tam_thao
+    so: 2
+  - id: item.dien_nien_qua
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 45
+  mo_ta: Phương thuốc Nam Dược Thần Hiệu hóa giải chướng khí U Minh.
+- id: dp.nam_viet_boi_nguyen_dan
+  ten: Bồi Nguyên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_boi_nguyen_dan
+  chu:
+  - id: item.huyet_linh_chi
+    so: 2
+  - id: item.son_sam
+    so: 2
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 421
+  mo_ta: Luyện từ huyết linh chi và sơn sâm, bồi bổ nguyên khí đan điền.
+- id: dp.nam_viet_thanh_tam_ngo_dao_dan
+  ten: Thanh Tâm Ngộ Đạo Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_thanh_tam_ngo_dao_dan
+  chu:
+  - id: item.thanh_tam_thao
+    so: 2
+  - id: item.tinh_huyet_lien
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 566
+  mo_ta: Dùng Tịnh Huyết Liên điều hòa thần thức, trợ giúp ngộ đạo.
+- id: dp.nam_viet_tu_linh_pha_quan_dan
+  ten: Tụ Linh Phá Quan Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_tu_linh_pha_quan_dan
+  chu:
+  - id: item.xich_tinh_qua
+    so: 2
+  - id: item.tinh_huyet_lien
+    so: 2
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 2410
+  mo_ta: Dùng lửa vũ kích phát linh khí Xích Tinh Quả, xung kích bình cảnh.
+- id: dp.nam_viet_tinh_hon_tram_dan
+  ten: Tỉnh Hồn Hương Trầm Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_tinh_hon_tram_dan
+  chu:
+  - id: item.hoa_tam_tuyet_lien
+    so: 2
+  - id: item.bang_phach_lien
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 3252
+  mo_ta: Ủ cùng tuyết liên và băng phách liên để an định nguyên thần.
+- id: dp.nam_viet_truong_sinh_thao_dan
+  ten: Trường Sinh Bất Lão Thảo Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_truong_sinh_thao_dan
+  chu:
+  - id: item.van_nien_ban_dao
+    so: 1
+  - id: item.cuu_thien_bat_tu_thao
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 8800
+  mo_ta: Thượng cổ diên thọ đan phương, lấy Bàn Đào và Bất Tử Thảo làm chủ.
+  so:
+  - 6
+  - 8
+  - 10
+  - 12
+- id: dp.nam_viet_hu_linh_dan
+  ten: Hư Linh Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_hu_linh_dan
+  chu:
+  - id: item.nam_viet_yeu_dan_6
+    so: 1
+  - id: item.van_nien_ban_dao
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 14197
+  mo_ta: Luyện hóa Lục Giai Yêu Đan cùng tiên quả để rèn luyện linh lực Luyện Hư.
+  phu:
+  - loai: linh_duoc
+    so: 1
+  so:
+  - 3
+  - 4
+  - 5
+  - 6
+- id: dp.nam_viet_hop_the_bao_dan
+  ten: Hợp Thể Bảo Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_hop_the_bao_dan
+  chu:
+  - id: item.nam_viet_yeu_dan_7
+    so: 1
+  - id: item.cuu_thien_bat_tu_thao
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 15313
+  mo_ta: Đan phương Hợp Thể cảnh, dung hợp thất giai yêu đan và bất tử thần thảo.
+  phu:
+  - loai: linh_duoc
+    so: 1
+  so:
+  - 3
+  - 4
+  - 5
+  - 6
+- id: dp.nam_viet_dai_thua_tien_dan
+  ten: Đại Thừa Tiên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_dp_dai_thua_tien_dan
+  chu:
+  - id: item.nam_viet_yeu_dan_8
+    so: 1
+  - id: item.cuu_thien_bat_tu_thao
+    so: 2
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 62197
+  mo_ta: Tiên đan chí bảo bậc Đại Thừa, dùng bát giai yêu đan làm lõi.
+  phu:
+  - loai: linh_duoc
+    so: 1
+  so:
+  - 3
+  - 4
+  - 5
+  - 6
+- id: dp.nam_viet_song_bo_hoan
+  ten: Song Bổ Hoàn phương
+  nghe: luyen_dan
+  ra: item.song_bo_hoan
+  chu:
+  - id: item.son_sam
+    so: 2
+  - id: item.bach_ngoc_me
+    so: 2
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 41
+  mo_ta: Phối hợp sơn sâm và bạch ngọc mễ, vừa hồi phục khí huyết vừa bồi bổ linh
+    lực.
+- id: dp.nam_viet_hoi_nguyen_tan
+  ten: Hồi Nguyên Tán phương
+  nghe: luyen_dan
+  ra: item.hoi_nguyen_tan
+  chu:
+  - id: item.huyet_linh_chi
+    so: 2
+  - id: item.han_ngoc_sam
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 158
+  mo_ta: Tán dược hồi phục nguyên khí cấp tốc sau đại chiến, giữ cho kinh mạch không
+    bị khô kiệt.
+  so:
+  - 4
+  - 5
+  - 6
+  - 8
+- id: dp.nam_viet_xa_dam_hoan
+  ten: Xà Đảm Hoàn phương
+  nghe: luyen_dan
+  ra: item.xa_dam_hoan
+  chu:
+  - id: item.thanh_tam_thao
+    so: 2
+  - id: item.bach_cot_hoa
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 28
+  mo_ta: Đan phương phá chướng giải độc vùng đầm lầy, dùng lửa vũ khu trừ âm hàn độc
+    tố.
+  so:
+  - 6
+  - 8
+  - 10
+  - 12
+- id: dp.nam_viet_nghich_menh_dan
+  ten: Nghịch Mệnh Đan phương
+  nghe: luyen_dan
+  ra: item.nghich_menh_dan
+  chu:
+  - id: item.cuu_thien_bat_tu_thao
+    so: 2
+  - id: item.hau_tho_than_coc
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 13797
+  mo_ta: Thượng cổ bí phương phá chướng nghịch thiên, đoạt tạo hóa hộ giữ sinh cơ
+    trước tử kiếp.
+  phu:
+  - loai: linh_duoc
+    so: 1
+  so:
+  - 39
+  - 52
+  - 65
+  - 78
+- id: dp.nam_viet_thiet_huyet_tan
+  ten: Thiết Huyết Tán phương
+  nghe: luyen_dan
+  ra: item.thiet_huyet_tan
+  chu:
+  - id: item.bat_tu_niem
+    so: 2
+  - id: item.hoa_mac_dang
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 38
+  mo_ta: Bí phương hộ mạch cường thân của thể tu Nam Việt, giúp kinh mạch chịu được
+    xung kích mãnh liệt.
+  so:
+  - 15
+  - 20
+  - 25
+  - 30
+- id: dp.nam_viet_huyen_giap_cao
+  ten: Huyền Giáp Cao phương
+  nghe: luyen_dan
+  ra: item.huyen_giap_cao
+  chu:
+  - id: item.bat_tu_niem
+    so: 2
+  - id: item.co_moc_tam
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 49
+  mo_ta: Cao dược ngưng tụ linh thuẫn hộ thể, giảm thiểu sát thương ngoại lực khi
+    giao chiến.
+  so:
+  - 10
+  - 14
+  - 18
+  - 21
+- id: dp.nam_viet_co_co_dan
+  ten: Cố Cơ Đan phương
+  nghe: luyen_dan
+  ra: item.co_co_dan
+  chu:
+  - id: item.han_ngoc_sam
+    so: 2
+  - id: item.dien_nien_qua
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 440
+  mo_ta: Ôn dưỡng đạo cơ, củng cố căn cơ trước khi xung kích Kim Đan và Nguyên Anh.
+  so:
+  - 3
+  - 4
+  - 5
+  - 6
+- id: dp.nam_viet_hoa_hu_dan
+  ten: Hóa Hư Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hoa_hu_dan
+  chu:
+  - id: item.hoa_long_thao
+    so: 2
+  - id: item.bang_tuy_chi
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 100
+  mo_ta: Ôn dưỡng đạo cơ Luyện Hư kỳ, điều hòa hư thực linh lực giữa trời đất.
+  phu:
+  - loai: linh_duoc
+    so: 1
+- id: dp.nam_viet_hop_dao_linh_dan
+  ten: Hợp Đạo Linh Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_hop_dao_linh_dan
+  chu:
+  - id: item.bang_tam_thanh_lien
+    so: 1
+  - id: item.hau_tho_than_coc
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 500
+  mo_ta: Đan phương hộ mạch Hợp Thể cảnh, giữ nguyên thần và nhục thân tương dung
+    bất tán.
+  phu:
+  - loai: linh_duoc
+    so: 1
+- id: dp.nam_viet_cuu_chuyen_tien_dan
+  ten: Cửu Chuyển Tiên Đan phương
+  nghe: luyen_dan
+  ra: item.nam_viet_cuu_chuyen_tien_dan
+  chu:
+  - id: item.cuu_thien_bat_tu_thao
+    so: 2
+  - id: item.van_nien_ban_dao
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 80200
+  mo_ta: Tuyệt thế tiên phương hồi phục toàn diện và ôn dưỡng đạo cơ Đại Thừa sau
+    thiên kiếp.
+  phu:
+  - loai: linh_duoc
+    so: 1

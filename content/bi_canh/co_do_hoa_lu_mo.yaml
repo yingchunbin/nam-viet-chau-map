@@ -1,0 +1,259 @@
+- id: ban_do_mau.nam_viet_hoa_lu_co_mo
+  land: '#d6ccb8'
+  heightInk:
+  - 68
+  - 58
+  - 48
+  - 0.26
+  biomeWash: 0.25
+  outside:
+    kind: sky
+    color: '#1e2228'
+  void: sky
+  reliefFilter: sepia(0.18) contrast(1.06)
+  paperGrain: 0.25
+  ink:
+  - 68
+  - 58
+  - 48
+  shore: rgba(68,58,48,0.88)
+  water:
+    fill: '#b2c8c8'
+    edge: rgba(68,58,48,0.84)
+  script: nam_viet_hoa_lu_co_mo
+- id: ban_do.nam_viet_hoa_lu_co_mo
+  ten: Cố Đô Cổ Mộ — Hoa Lư
+  dat:
+    hinh: luc_dia
+  bang_tra: dong_phu
+  ho: true
+  song: 1
+  phong_cach: nam_viet_hoa_lu_co_mo
+- id: bc.khuon.nam_viet_hoa_lu_co_mo
+  ten: Cố Đô Cổ Mộ — Hoa Lư
+  loai: ev.nam_viet_hoa_lu_co_mo_cua
+  ban_do: ban_do.nam_viet_hoa_lu_co_mo
+  so_khu:
+  - 8
+  - 10
+  han_ngay: 22
+  ty_le: 1.15
+  kieu_khu:
+    duoc: 2
+    thu: 3
+    cam: 2
+    dien: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_hoa_lu_co_mo_loi
+  luat: phong_tui
+  dac_trung: khao_nghiem
+  nguoi:
+  - 1
+  - 3
+  hieu_ung:
+    cam_bay: 1.3
+    linh_khi: 1.5
+  dia_danh:
+    cua:
+    - Cố Đô Hoa Lư Mộ Khẩu
+    duoc:
+    - Thạch Thất Dược Viên
+    - Trường Yên Thảo Phố
+    thu:
+    - Long Trấn Cổ Quật
+    - Đồng Cổ Thủ Hộ Đường
+    - Đá Vôi Mê Đạo
+    cam:
+    - Cửu Khúc Thạch Trận
+    - Đế Đô Khóa Ấn
+    dien:
+    - Đinh Lê Cổ Bi Điện
+    loi:
+    - Hoa Lư Long Mạch Tâm
+- id: ev.nam_viet_hoa_lu_co_mo_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Cố Đô Cổ Mộ — Hoa Lư
+  tags:
+    noi:
+    - son_thuy
+    - bi_canh
+    canh_gioi:
+    - 2
+    - 4
+    the_luc:
+    - dai_viet
+  limits:
+    hoi_chieu_nam: 6
+  text: Giữa rừng núi đá vôi Tràng An – Cố Đô Hoa Lư ẩn giấu một tòa cổ mộ đế vương
+    từ thời tiền sử, cửa đá khắc đồ án rồng cuộn.
+  choices:
+  - text: Đẩy mở cửa đá rêu phong, tiến vào Cố Đô Cổ Mộ Hoa Lư
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_hoa_lu_co_mo
+  - text: Ghi nhớ tọa độ bí cảnh rồi quay lại sau
+    effects: []
+- id: ev.nam_viet_hoa_lu_co_mo_duoc
+  kind: su_kien
+  weight: 0
+  ten: Trường Yên Linh Dược Viên
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_hoa_lu_co_mo
+    khao_nghiem:
+    - tam
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - -1
+      - 1
+  text: Trong sân đá ngầm rêu phủ, một khóm {thao} mọc lên từ khe nứt đá vôi.
+  choices:
+  - text: Thu hái {thao} và gom linh thạch quanh hốc đá
+    effects:
+    - add_item: '{thao}'
+    - tu_vi: 1.8
+    - linh_thach:
+        bac: 5.5
+    - log: Ngươi thu hái được {thao} quý giá.
+  - text: Giữ lại gốc rễ cho địa mạch rồi tĩnh tọa điều tức
+    effects:
+    - stat:
+        dao_tam: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoa_lu_co_mo_thu
+  kind: su_kien
+  weight: 0
+  ten: Thủ Vệ Cổ Mộ Hoa Lư
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_hoa_lu_co_mo
+    khao_nghiem:
+    - luc
+  text: Cổ Linh Đồng Cổ Đông Sơn phát ra tiếng ngân vang trầm đục rồi lao tới chặn
+    lối.
+  choices:
+  - text: Xuất thủ đánh bại thủ vệ bí cảnh
+    effects:
+    - combat: enemy.nam_viet_co_linh_dong_co
+      muc: thuong
+    - add_item: item.nam_viet_dm_tq_hoa_lu_long_quyen
+      if: won
+    - tu_vi: 1.8
+      if: won
+    - linh_thach:
+        bac: 5.5
+      if: won
+    - log: Thủ vệ gục ngã, ngươi thu lấy chiến lợi phẩm!
+      if: won
+  - text: Ẩn khí tức men theo vách đá lách qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoa_lu_co_mo_cam
+  kind: su_kien
+  weight: 0
+  ten: Cửu Khúc Thạch Trận
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_hoa_lu_co_mo
+    khao_nghiem:
+    - tri
+  text: Hàng loạt trụ đá vôi xoay chuyển tạo thành mê cung che khuất lối xuống lăng
+    tẩm.
+  choices:
+  - text: Vận dụng ngộ tính phá giải cổ trận
+    check:
+      chi_so: ngo_tinh
+      do_kho: 15
+    success:
+    - tu_vi: 1.8
+    - stat:
+        ngo_tinh: 1
+    - log: Trận văn tan rã, lối đi phía trước mở rộng.
+    failure:
+    - injury: 1
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Cấm chế phản phệ khiến ngươi lùi bước.
+  - text: Thuận theo khí mạch lách qua khe hở
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoa_lu_co_mo_dien
+  kind: su_kien
+  weight: 0
+  ten: Đinh Lê Cổ Bi Điện
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_hoa_lu_co_mo
+  text: Gian điện ngầm lưu giữ bia đá khắc quyền pháp hộ quốc cổ xưa.
+  choices:
+  - text: Thắp hương bái tạ và thỉnh di bảo trên bệ đá
+    effects:
+    - add_item: item.nam_viet_dm_tq_hoa_lu_long_quyen
+    - stat:
+        khi_van: 1
+    - log: Ngươi thu nhận tàn quyển mật tịch của tiền nhân.
+  - text: Tham ngộ phù văn khắc trên cột đá cổ
+    effects:
+    - tu_vi: 1.8
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_hoa_lu_co_mo_loi
+  kind: su_kien
+  weight: 0
+  ten: Hoa Lư Long Mạch Tâm
+  tags:
+    noi:
+    - bi_canh
+  text: Giữa long mạch cố đô, Thủ Vệ Ải Nam Quan khoác chiến giáp đồng cổ đứng gác
+    trước bảo khố!
+  choices:
+  - text: Quyết chiến thủ lĩnh trấn giữ lõi bí cảnh
+    effects:
+    - combat: enemy.nam_viet_linh_gac_nam_quan
+      muc: tinh_anh
+    - add_item: item.nam_viet_dm_mt_hoa_lu_long_quyen
+      if: won
+    - add_item: item.nam_viet_huyen_thap_tinh_thach
+      if: won
+    - linh_thach:
+        bac: 14.0
+      if: won
+    - tu_vi: 4.2
+      if: won
+    - log: Chinh phục Cố Đô Cổ Mộ Hoa Lư, ngươi thu nhận Hoa Lư Long Quyền Phổ!
+      if: won
+  - text: Cung kính hành lễ rồi rút lui
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false

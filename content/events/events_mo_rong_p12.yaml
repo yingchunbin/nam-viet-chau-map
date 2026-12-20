@@ -1,0 +1,287 @@
+- id: ev.nam_viet_kn_hac_thi_trang_ram_khai_mon
+  kind: su_kien
+  ten: Tin Đồn Hắc Thị Đêm Trăng Rằm
+  tags:
+    noi:
+    - phuong_thi
+    - tran
+    - thanh
+    canh_gioi:
+    - 1
+    - 6
+    the_luc:
+    - gia_dinh
+    - hoan_thuan
+  requires:
+    not_flag: nv_kn_hac_thi_trang_ram_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Ngồi uống trà tại quán ven bến {dia_danh}, ngươi tình cờ nghe hai gã lái
+    buôn thì thầm về một phiên Hắc Thị bí mật chỉ họp vào đêm trăng rằm bên bến vắng,
+    nơi bày bán đủ loại tàn đồ và cổ vật thất truyền.
+
+    '
+  choices:
+  - text: Ghi nhớ địa điểm và thời khắc, quyết định đêm trăng rằm tới thăm dò
+    requires:
+      not_flag: nv_kn_hac_thi_trang_ram_done
+    effects:
+    - start_chain: chain.nam_viet_hac_thi_trang_ram
+    - flag: nv_kn_hac_thi_trang_ram_done
+    - log: Ngươi đánh dấu vị trí bến vắng trên bản đồ, chờ đêm trăng tròn.
+  - text: Bỏ ngoài tai lời đồn đại nơi quán trà rồi tiếp tục lên đường
+    effects:
+    - time: 0.01
+    - log: Ngươi trả tiền trà rồi bước ra khỏi quán.
+- id: ev.nam_viet_kn_tieu_cuc_rung_tram_khai_mon
+  kind: su_kien
+  ten: Tờ Cáo Thị Tiêu Cục Mất Tích
+  tags:
+    noi:
+    - thanh
+    - tran
+    - thon
+    canh_gioi:
+    - 1
+    - 5
+    the_luc:
+    - gia_dinh
+  requires:
+    not_flag: nv_kn_tieu_cuc_rung_tram_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Trước cổng trấn {dia_danh} dán đầy cáo thị tìm kiếm một đoàn tiêu xa chở
+    dược liệu quý cho Thiên Cơ Các vừa mất tích bí ẩn khi đi ngang rừng tràm.
+
+    '
+  choices:
+  - text: Nhận lời truy tìm tung tích đoàn tiêu cục thất lạc
+    requires:
+      not_flag: nv_kn_tieu_cuc_rung_tram_done
+    effects:
+    - start_chain: chain.nam_viet_tieu_cuc_rung_tram
+    - flag: nv_kn_tieu_cuc_rung_tram_done
+    - log: Ngươi gỡ tờ cáo thị xuống, lập tức hướng về phía rừng tràm bạt ngàn.
+  - text: Lắc đầu bước qua bảng cáo thị
+    effects:
+    - time: 0.01
+    - log: Việc giang hồ vốn nhiều hiểm trở, ngươi chọn tiếp tục lộ trình riêng.
+- id: ev.nam_viet_kn_co_bi_hai_van_khai_mon
+  kind: su_kien
+  ten: Truyền Thuyết Cổ Bi Trên Đèo Hải Vân
+  tags:
+    noi:
+    - son_thuy
+    - quan_ai
+    - tran
+    canh_gioi:
+    - 2
+    - 6
+    the_luc:
+    - hoan_thuan
+  requires:
+    not_flag: nv_kn_co_bi_hai_van_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Một vị lão tăng hành hương ngang qua {dia_danh} kể rằng mỗi khi mây mù tan
+    trên đỉnh đèo Hải Vân, tấm cổ bi đá có khắc kiếm ý tiền nhân lại phát ra ánh quang
+    mờ ảo.
+
+    '
+  choices:
+  - text: Cảm tạ lão tăng, men theo đường núi lên đỉnh Hải Vân tầm tìm cổ bi
+    requires:
+      not_flag: nv_kn_co_bi_hai_van_done
+    effects:
+    - start_chain: chain.nam_viet_co_bi_hai_van
+    - flag: nv_kn_co_bi_hai_van_done
+    - log: Con đường đá uốn lượn quanh sườn núi mở ra trước mắt ngươi.
+  - text: Chắp tay thi lễ rồi tiếp tục hành trình dưới chân núi
+    effects:
+    - time: 0.01
+    - log: Ngươi tạm biệt lão tăng, xuôi theo con đường cái quan.
+- id: ev.nam_viet_kn_ngu_ong_chuong_dong_khai_mon
+  kind: su_kien
+  ten: Lão Ngư Ông Vớt Được Chuông Cổ Ngoài Khơi
+  tags:
+    noi:
+    - son_thuy
+    - thon
+    - tran
+    canh_gioi:
+    - 4
+    - 7
+    the_luc:
+    - nam_hai
+  requires:
+    canh_gioi: '>= 4'
+    not_flag: nv_kn_ngu_ong_chuong_dong_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Ngoài bến cá {dia_danh}, đám dân chài đang xúm lại xem một chiếc chuông đồng
+    cổ nặng hàng trăm cân vừa mắc vào lưới đánh cá đêm qua của lão ngư ông.
+
+    '
+  choices:
+  - text: Bước tới giúp lão ngư ông xem xét chiếc chuông đồng cổ
+    requires:
+      not_flag: nv_kn_ngu_ong_chuong_dong_done
+    effects:
+    - start_chain: chain.nam_viet_ngu_ong_chuong_dong
+    - flag: nv_kn_ngu_ong_chuong_dong_done
+    - log: Vừa chạm vào thân chuông, một luồng linh khí biển sâu khẽ rung động.
+  - text: Đứng nhìn từ xa rồi rời bến cá
+    effects:
+    - time: 0.01
+    - log: Ngươi quay bước rời khỏi đám đông ồn ào nơi bến thuyền.
+- id: ev.nam_viet_ev_tham_do_danh_lam_bac
+  kind: su_kien
+  ten: Thăm Dò Danh Lam — Chùa Hương Tích Linh Sơn
+  tags:
+    noi:
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 0
+    - 5
+    the_luc:
+    - dai_viet
+  requires:
+    not_flag: nv_ev_danh_lam_bac_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Chèo thuyền dọc suối Yến tới danh lam Chùa Hương Tích tại {dia_danh}, hương
+    khói trầm mặc hòa cùng tiếng chuông chùa vang vọng khiến lòng người chợt tĩnh
+    lặng lạ thường.
+
+    '
+  choices:
+  - text: Dâng hương cầu đạo và ghi chép địa thế danh lam cho Thiên Cơ Lệnh
+    effects:
+    - add_item: item.nam_viet_thien_co_lenh
+    - stat:
+        dao_tam: 1
+    - tu_vi: 1.5
+    - flag: nv_ev_danh_lam_bac_done
+    - log: Hoàn thành ghi chép danh lam phương Bắc, ngươi nhận được Thiên Cơ Lệnh
+        và đạo tâm thêm vững.
+  - text: Dạo bước vãn cảnh non nước rồi xuống núi
+    effects:
+    - tu_vi: 1.0
+    - flag: nv_ev_danh_lam_bac_done
+    - log: Cảnh sắc thiên nhiên hùng vĩ giúp tâm cảnh ngươi thư thái.
+- id: ev.nam_viet_ev_tham_do_danh_lam_trung
+  kind: su_kien
+  ten: Thăm Dò Danh Lam — Ngũ Hành Non Nước & Biển Hồ
+  tags:
+    noi:
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 1
+    - 6
+    the_luc:
+    - hoan_thuan
+    - tay_nguyen
+  requires:
+    not_flag: nv_ev_danh_lam_trung_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Đặt chân tới vùng danh thắng kỳ vĩ tại {dia_danh}, núi đá cẩm thạch soi bóng
+    xuống mặt hồ xanh biếc tạo nên bức tranh sơn thủy hiếm thấy trên dải đất Nam Việt.
+
+    '
+  choices:
+  - text: Khảo sát linh mạch danh lam và lập đồ án gửi Thiên Cơ Lão Nhân
+    effects:
+    - add_item: item.nam_viet_tan_phien_tay_nguyen
+    - stat:
+        khi_van: 1
+    - tu_vi: 2.2
+    - flag: nv_ev_danh_lam_trung_done
+    - log: Ngươi thu được Tàn Phiến Tây Nguyên ẩn giấu trong kẽ đá bên bờ danh lam!
+  - text: Ngồi bên bờ đá ngắm mây trôi rồi tiếp tục hành trình
+    effects:
+    - tu_vi: 1.5
+    - flag: nv_ev_danh_lam_trung_done
+    - log: Gió núi mát lành xua tan mệt mỏi đường dài.
+- id: ev.nam_viet_ev_tham_do_danh_lam_nam
+  kind: su_kien
+  ten: Thăm Dò Danh Lam — Bến Ninh Kiều & Cù Lao Chàm
+  tags:
+    noi:
+    - son_thuy
+    - phuong_thi
+    canh_gioi:
+    - 1
+    - 6
+    the_luc:
+    - gia_dinh
+    - nam_hai
+  requires:
+    not_flag: nv_ev_danh_lam_nam_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Gió sông Cửu Long lồng lộng thổi qua bến nước {dia_danh}, thuyền bè tấp nập
+    qua lại dưới ánh hoàng hôn rực rỡ.
+
+    '
+  choices:
+  - text: Ghi lại thủy triều và tuyến thuyền cho mạng lưới Thiên Cơ Lệnh
+    effects:
+    - add_item: item.nam_viet_thien_co_bao_hap
+    - tu_vi: 2.0
+    - flag: nv_ev_danh_lam_nam_done
+    - log: Hoàn thành khảo sát thủy lộ phương Nam, ngươi nhận được Thiên Cơ Bảo Hạp!
+  - text: Nghe điệu hò trên sông rồi rời bến
+    effects:
+    - tu_vi: 1.2
+    - flag: nv_ev_danh_lam_nam_done
+    - log: Tiếng hò vang vọng mặt sông khiến lòng lữ khách thêm phần khoan khoái.
+- id: ev.nam_viet_ev_thien_co_doi_moc_cao
+  kind: su_kien
+  ten: Thiên Cơ Lão Nhân — Nghiệm Thu Mốc Thiên Cơ Lệnh
+  tags:
+    noi:
+    - thanh
+    - tran
+    - phuong_thi
+    canh_gioi:
+    - 4
+    - 8
+  requires:
+    canh_gioi: '>= 4'
+    not_flag: nv_ev_thien_co_moc_cao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Tại trà quán góc phố {dia_danh}, Thiên Cơ Lão Nhân mỉm cười vuốt râu nhìn
+    ngươi: "Tiểu hữu hành tẩu năm vùng không quản gian lao, nay lão phu đặc biệt mở
+    kho Thiên Cơ để trao tặng phần thưởng xứng đáng."
+
+    '
+  choices:
+  - text: Giao nộp Thiên Cơ Lệnh tích lũy để nhận Chí Tôn Thiên Cơ Lệnh
+    effects:
+    - add_item: item.nam_viet_chi_ton_thien_co_lenh
+    - add_item: item.nam_viet_thien_co_bi_hap
+    - tu_vi: 5.0
+    - flag: nv_ev_thien_co_moc_cao_done
+    - log: Thiên Cơ Lão Nhân trao tặng Chí Tôn Thiên Cơ Lệnh và Thiên Cơ Bí Hạp!
+  - text: Xin lão nhân ban tặng một tấm Thượng Cổ Bí Đồ để tiếp tục tầm bảo
+    effects:
+    - add_item: item.nam_viet_thuong_co_bi_do
+    - tu_vi: 3.0
+    - flag: nv_ev_thien_co_moc_cao_done
+    - log: Lão nhân khẽ gật đầu, trao cho ngươi tấm Thượng Cổ Bí Đồ bí ẩn.
+  - text: Chắp tay bái biệt lão nhân rồi tiếp tục vân du
+    effects:
+    - time: 0.01
+    - log: Ngươi uống cạn chén trà nóng rồi lên đường.

@@ -1,0 +1,553 @@
+- id: chieu.nam_viet_tat_phuong_lieu_nguyen
+  ten: Tất Phương Liệu Nguyên
+  dang: cong
+  uy: 0.5
+  hoi: 3
+  he: hoa
+  scope: all
+  effects:
+  - kind: detonate
+    turns: 1
+    ratio: 0.6
+    chance: 0.85
+    kinds:
+    - burn
+  - kind: burn
+    turns: 2
+    ratio: 0.25
+    chance: 0.6
+- id: chieu.nam_viet_nam_quoc_son_ha_kiem
+  ten: Nam Quốc Sơn Hà Kiếm
+  dang: cong
+  uy: 0.73
+  hoi: 2
+  he: kim
+  scope: single
+  effects:
+  - kind: bleed
+    turns: 2
+    ratio: 0.2
+    chance: 0.75
+  - kind: sunder
+    turns: 2
+    ratio: 0.12
+    chance: 0.7
+- id: chieu.nam_viet_bach_dang_thuy_tran
+  ten: Bạch Đằng Thủy Trận
+  dang: khong_che
+  uy: 0.99
+  hoi: 3
+  he: thuy
+  controlTurns: 1
+  controlChance: 0.7
+  effects:
+  - kind: chill
+    turns: 2
+    ratio: 0.12
+    chance: 0.75
+  overlord_kin:
+  - construct
+- id: chieu.nam_viet_tan_vien_ban_thach
+  ten: Tản Viên Bàn Thạch Thuẫn
+  dang: thu
+  uy: 1.15
+  hoi: 3
+  he: tho
+  scope: self
+  shieldTurns: 2
+  effects:
+  - kind: endure
+    turns: 2
+    ratio: 0.25
+    chance: 1.0
+  overlord_kin:
+  - construct
+- id: chieu.nam_viet_hoanh_son_phong_kiem
+  ten: Hoành Sơn Phong Kiếm
+  dang: cong
+  uy: 0.63
+  hoi: 2
+  he: phong
+  scope: spread
+  effects:
+  - kind: haste
+    turns: 1
+    chance: 1.0
+- id: chieu.nam_viet_chiem_thanh_hoa_thap
+  ten: Chiêm Thành Hỏa Tháp
+  dang: cong
+  uy: 0.82
+  hoi: 2
+  he: hoa
+  scope: single
+  effects:
+  - kind: burn
+    turns: 2
+    ratio: 0.25
+    chance: 0.75
+- id: chieu.nam_viet_dai_ngan_moc_hoan
+  ten: Đại Ngàn Mộc Hoàn
+  dang: hoi_phuc
+  uy: 1.1
+  hoi: 3
+  he: moc
+  scope: self
+  effects:
+  - kind: regen
+    turns: 2
+    ratio: 0.3
+    chance: 1.0
+  - kind: cleanse
+    count: 1
+    chance: 1.0
+- id: chieu.nam_viet_chu_dang_ya_dia_viem
+  ten: Chư Đăng Ya Địa Viêm
+  dang: cong
+  uy: 0.62
+  hoi: 3
+  he: tho
+  scope: all
+  effects:
+  - kind: burn
+    turns: 2
+    ratio: 0.2
+    chance: 0.7
+- id: chieu.nam_viet_u_minh_chuong_doc
+  ten: U Minh Chướng Độc
+  dang: cong
+  uy: 0.65
+  hoi: 2
+  he: moc
+  scope: spread
+  effects:
+  - kind: poison
+    turns: 2
+    ratio: 0.25
+    chance: 0.75
+- id: chieu.nam_viet_that_son_phu_tran
+  ten: Thất Sơn Phù Trận
+  dang: khong_che
+  uy: 1.02
+  hoi: 3
+  he: am
+  controlTurns: 1
+  controlChance: 0.65
+  effects:
+  - kind: decay
+    turns: 2
+    ratio: 0.25
+    chance: 0.75
+  overlord_kin:
+  - construct
+- id: chieu.nam_viet_hoang_sa_hai_trieu
+  ten: Hoàng Sa Hải Triều
+  dang: cong
+  uy: 0.62
+  hoi: 2
+  he: thuy
+  scope: all
+  effects:
+  - kind: chill
+    turns: 2
+    ratio: 0.12
+    chance: 0.7
+- id: chieu.nam_viet_nam_hai_than_loi
+  ten: Nam Hải Thần Lôi
+  dang: cong
+  uy: 1.0
+  hoi: 3
+  he: loi
+  scope: single
+  effects:
+  - kind: shieldBreak
+    turns: 1
+    ratio: 0.4
+    chance: 0.8
+- id: chieu.nam_viet_thuan_thien_cuu_kiem
+  ten: Thuận Thiên Cửu Kiếm
+  dang: cong
+  uy: 0.72
+  hoi: 3
+  he: kim
+  scope: single
+  pha_bao: true
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.15
+    chance: 0.8
+  - kind: bleed
+    turns: 2
+    ratio: 0.28
+    chance: 0.75
+- id: chieu.nam_viet_vo_anh_phong_kiem
+  ten: Vô Ảnh Phong Kiếm
+  dang: cong
+  uy: 0.49
+  hoi: 2
+  he: phong
+  scope: spread
+  effects:
+  - kind: haste
+    turns: 2
+    chance: 1.0
+  - kind: bleed
+    turns: 2
+    ratio: 0.22
+    chance: 0.7
+- id: chieu.nam_viet_huyet_sat_cuong_dao
+  ten: Huyết Sát Cuồng Đao
+  dang: cong
+  uy: 0.51
+  hoi: 2
+  he: hoa
+  scope: single
+  effects:
+  - kind: bleed
+    turns: 3
+    ratio: 0.3
+    chance: 0.8
+  - kind: empower
+    turns: 2
+    ratio: 0.25
+    chance: 1.0
+- id: chieu.nam_viet_doan_nhac_than_dao
+  ten: Đoạn Nhạc Thần Đao
+  dang: cong
+  uy: 0.8
+  hoi: 3
+  he: kim
+  scope: single
+  effects:
+  - kind: shieldBreak
+    ratio: 0.45
+    chance: 0.85
+    turns: 2
+  - kind: sunder
+    turns: 3
+    ratio: 0.15
+    chance: 0.75
+- id: chieu.nam_viet_cuu_thien_tu_tieu_loi
+  ten: Cửu Thiên Tử Tiêu Lôi
+  dang: cong
+  uy: 0.49
+  hoi: 3
+  he: loi
+  scope: all
+  pha_bao: true
+  effects:
+  - kind: shieldBreak
+    ratio: 0.4
+    chance: 0.8
+    turns: 2
+  - kind: sunder
+    turns: 2
+    ratio: 0.12
+    chance: 0.7
+- id: chieu.nam_viet_loi_nguc_cam_co
+  ten: Lôi Ngục Cấm Cố
+  dang: khong_che
+  uy: 0.96
+  hoi: 3
+  he: loi
+  scope: single
+  controlTurns: 2
+  controlChance: 0.75
+  effects:
+  - kind: decay
+    turns: 2
+    ratio: 0.25
+    chance: 0.75
+- id: chieu.nam_viet_phuong_hoang_niet_ban_viem
+  ten: Phượng Hoàng Niết Bàn Viêm
+  dang: hoi_phuc
+  uy: 1.15
+  hoi: 3
+  he: hoa
+  scope: self
+  effects:
+  - kind: regen
+    turns: 3
+    ratio: 0.35
+    chance: 1.0
+  - kind: cleanse
+    count: 2
+    chance: 1.0
+  overlord_kin:
+  - beast
+- id: chieu.nam_viet_dia_tam_dung_nham_tri
+  ten: Địa Tâm Dung Nham Trì
+  dang: cong
+  uy: 0.36
+  hoi: 3
+  he: hoa
+  scope: all
+  effects:
+  - kind: burn
+    turns: 3
+    ratio: 0.3
+    chance: 0.8
+  - kind: detonate
+    ratio: 0.7
+    chance: 0.8
+    kinds:
+    - burn
+- id: chieu.nam_viet_huyen_bang_dong_thien
+  ten: Huyền Băng Đống Thiên
+  dang: khong_che
+  uy: 0.78
+  hoi: 3
+  he: bang
+  scope: spread
+  controlTurns: 2
+  controlChance: 0.72
+  effects:
+  - kind: chill
+    turns: 3
+    ratio: 0.15
+    chance: 0.85
+- id: chieu.nam_viet_tuyet_ngoc_bang_tam_giap
+  ten: Tuyết Ngọc Băng Tâm Giáp
+  dang: thu
+  uy: 1.0
+  hoi: 3
+  he: bang
+  scope: self
+  shieldTurns: 3
+  effects:
+  - kind: endure
+    turns: 2
+    ratio: 0.35
+    chance: 1.0
+  - kind: cleanse
+    count: 1
+    chance: 1.0
+- id: chieu.nam_viet_u_minh_van_doc_linh
+  ten: U Minh Vạn Độc Lĩnh
+  dang: cong
+  uy: 0.36
+  hoi: 3
+  he: moc
+  scope: all
+  effects:
+  - kind: poison
+    turns: 3
+    ratio: 0.3
+    chance: 0.85
+  - kind: decay
+    turns: 3
+    ratio: 0.28
+    chance: 0.75
+- id: chieu.nam_viet_co_vuong_phe_huyet
+  ten: Cổ Vương Phệ Huyết
+  dang: cong
+  uy: 0.65
+  hoi: 2
+  he: am
+  scope: single
+  effects:
+  - kind: poison
+    turns: 2
+    ratio: 0.28
+    chance: 0.8
+  - kind: steal
+    count: 1
+    chance: 0.75
+- id: chieu.nam_viet_phat_quang_pho_chieu
+  ten: Phật Quang Phổ Chiếu
+  dang: hoi_phuc
+  uy: 1.12
+  hoi: 3
+  he: vo_sac
+  scope: allies
+  effects:
+  - kind: regen
+    turns: 2
+    ratio: 0.32
+    chance: 1.0
+  - kind: cleanse
+    count: 2
+    chance: 1.0
+  overlord_kin:
+  - beast
+- id: chieu.nam_viet_kim_cang_phuc_ma_an
+  ten: Kim Cang Phục Ma Ấn
+  dang: khong_che
+  uy: 0.85
+  hoi: 3
+  he: kim
+  scope: single
+  controlTurns: 1
+  controlChance: 0.8
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.15
+    chance: 0.8
+  - kind: shieldBreak
+    ratio: 0.4
+    chance: 0.8
+    turns: 2
+  overlord_kin:
+  - spirit
+- id: chieu.nam_viet_huyet_hai_thon_thien
+  ten: Huyết Hải Thôn Thiên
+  dang: cong
+  uy: 0.6
+  hoi: 3
+  he: am
+  scope: single
+  devour: true
+  effects:
+  - kind: bleed
+    turns: 3
+    ratio: 0.3
+    chance: 0.8
+- id: chieu.nam_viet_u_minh_ma_vuc
+  ten: U Minh Ma Vực
+  dang: cong
+  uy: 0.49
+  hoi: 3
+  he: am
+  scope: all
+  effects:
+  - kind: decay
+    turns: 3
+    ratio: 0.3
+    chance: 0.8
+  - kind: steal
+    count: 1
+    chance: 0.7
+  overlord_kin:
+  - spirit
+- id: chieu.nam_viet_thai_at_thien_phu_dan
+  ten: Thái Ất Thiên Phù Đạn
+  dang: cong
+  uy: 0.55
+  hoi: 2
+  he: loi
+  scope: spread
+  effects:
+  - kind: mark
+    mark: thien_phu
+    turns: 3
+    ratio: 0.35
+    chance: 0.85
+  - kind: sunder
+    turns: 2
+    ratio: 0.12
+    chance: 0.7
+- id: chieu.nam_viet_cuu_linh_ho_menh_phu
+  ten: Cửu Linh Hộ Mệnh Phù
+  dang: thu
+  uy: 1.0
+  hoi: 3
+  he: tho
+  scope: self
+  shieldTurns: 3
+  effects:
+  - kind: endure
+    turns: 2
+    ratio: 0.32
+    chance: 1.0
+  - kind: regen
+    turns: 2
+    ratio: 0.25
+    chance: 1.0
+- id: chieu.nam_viet_bat_quai_toa_thien_tran
+  ten: Bát Quái Tỏa Thiên Trận
+  dang: khong_che
+  uy: 0.59
+  hoi: 3
+  he: vo_sac
+  scope: all
+  controlTurns: 2
+  controlChance: 0.7
+  effects:
+  - kind: decay
+    turns: 2
+    ratio: 0.25
+    chance: 0.75
+  overlord_kin:
+  - construct
+- id: chieu.nam_viet_cuu_long_thuy_long_tran
+  ten: Cửu Long Thủy Long Trận
+  dang: cong
+  uy: 0.49
+  hoi: 3
+  he: thuy
+  scope: all
+  effects:
+  - kind: chill
+    turns: 3
+    ratio: 0.15
+    chance: 0.8
+  - kind: shieldBreak
+    ratio: 0.35
+    chance: 0.75
+    turns: 2
+  overlord_kin:
+  - beast
+- id: chieu.nam_viet_cong_chieng_chan_hon_khuc
+  ten: Cồng Chiêng Chấn Hồn Khúc
+  dang: cong
+  uy: 0.44
+  hoi: 2
+  he: phong
+  scope: all
+  effects:
+  - kind: sunder
+    turns: 2
+    ratio: 0.14
+    chance: 0.75
+  - kind: bleed
+    turns: 2
+    ratio: 0.2
+    chance: 0.7
+  overlord_kin:
+  - spirit
+- id: chieu.nam_viet_doan_truong_co_cam_am
+  ten: Đoạn Trường Cổ Cầm Âm
+  dang: khong_che
+  uy: 0.92
+  hoi: 3
+  he: am
+  scope: single
+  controlTurns: 1
+  controlChance: 0.82
+  effects:
+  - kind: decay
+    turns: 3
+    ratio: 0.28
+    chance: 0.8
+- id: chieu.nam_viet_van_ly_huyen_anh_bo
+  ten: Vạn Lý Huyễn Ảnh Bộ
+  dang: thu
+  uy: 1.05
+  hoi: 3
+  he: phong
+  scope: self
+  shieldTurns: 2
+  effects:
+  - kind: haste
+    turns: 2
+    chance: 1.0
+  - kind: endure
+    turns: 1
+    ratio: 0.25
+    chance: 1.0
+- id: chieu.nam_viet_hu_khong_na_di_than
+  ten: Hư Không Na Di Thân
+  dang: cong
+  uy: 0.63
+  hoi: 2
+  he: vo_sac
+  scope: single
+  effects:
+  - kind: haste
+    turns: 2
+    chance: 1.0
+  - kind: empower
+    turns: 2
+    ratio: 0.3
+    chance: 1.0

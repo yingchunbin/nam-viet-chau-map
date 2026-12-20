@@ -1,0 +1,121 @@
+- id: enemy.nam_viet_db_co_loa_thu_bao_tuong
+  ten: Cổ Loa Thủ Bảo Tượng
+  loai: yeu_thu
+  muc: boss
+  canh_gioi: 5
+  tieu_canh_gioi: 3
+  he:
+  - kim
+  - tho
+  chieu:
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.nam_viet_cuu_linh_ho_menh_phu
+  than_phap: 17
+  dia_hinh:
+  - di_tich
+  - son_mach
+  mo_ta: Thần tượng đồng cổ trấn giữ bảo khố thành Cổ Loa từ ngàn xưa, trải qua năm
+    tháng đản sinh linh trí Hóa Thần viên mãn, thủ hộ những dị bảo nghịch thiên.
+  roi:
+  - linh_thach: 2100
+  - tu_vi: 6.0
+  - roi_di_bao: 0.03
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  chung: yeu
+  ho_quai: ho_quai.khi_linh
+  tag:
+  - linh_khi
+  - co_vat
+- id: enemy.nam_viet_db_tan_vien_ho_phap_linh
+  ten: Tản Viên Hộ Pháp Linh
+  loai: yeu_thu
+  muc: boss
+  canh_gioi: 7
+  he:
+  - tho
+  - kim
+  chieu:
+  - chieu.nam_viet_doan_nhac_than_dao
+  - chieu.nam_viet_tan_vien_ban_thach
+  - chieu.nam_viet_kim_cang_phuc_ma_an
+  than_phap: 19
+  dia_hinh:
+  - nui_cao
+  - son_mach
+  mo_ta: Sơn linh hộ pháp cảnh giới Hợp Thể trấn giữ cấm địa đỉnh Tản Viên, thân thể
+    ngưng tụ từ tinh kim và đá thiêng vạn năm, bảo vệ thần kiếm cổ xưa.
+  roi:
+  - linh_thach: 7600
+  - tu_vi: 48
+  - roi_quy: item.nam_viet_nl_thai_at_tinh_kim
+  - add_item: item.nam_viet_db_phu_dong_thiet_kiem
+    if:
+      ngau_nhien: 0.18
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  chung: yeu
+  ho_quai: ho_quai.khi_linh
+  tag:
+  - linh_khi
+  - co_vat
+  he_so_suc:
+    khi_huyet: 0.85
+    sat_thuong: 0.9
+  ho_the: 0.2
+  actions: 1
+  combo: 0.1
+  overlord: true
+  overlord_kin: construct
+  boss_style: bulwark
+  boss_trait: iron_body
+  boss_epithet: Tản Viên Hộ Pháp
+- id: enemy.nam_viet_db_nam_hai_long_than_vuong
+  ten: Nam Hải Long Thần Vương
+  loai: yeu_thu
+  muc: boss
+  canh_gioi: 8
+  he:
+  - thuy
+  - loi
+  chieu:
+  - chieu.nam_viet_cuu_long_thuy_long_tran
+  - chieu.nam_viet_cuu_thien_tu_tieu_loi
+  - chieu.nam_viet_bach_dang_thuy_tran
+  than_phap: 20
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Long vương Đại Thừa thống ngự hải nhãn Nam Hải, vảy rồng nhuốm thiên lôi
+    và thủy áp vô tận, nắm giữ thanh thần kiếm Cửu Long trấn áp đáy biển sâu.
+  roi:
+  - linh_thach: 22400
+  - tu_vi: 135
+  - roi_quy: item.nam_viet_yt_chan_long_nghich_lan
+  - add_item: item.nam_viet_db_cuu_long_thien_dao_kiem
+    if:
+      ngau_nhien: 0.15
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  toc: giao
+  ho_quai: ho_quai.long_due
+  tag:
+  - than_thu
+  he_so_suc:
+    khi_huyet: 0.5
+    sat_thuong: 0.52
+  ho_the: 0.12
+  actions: 1
+  combo: 0.05
+  overlord: true
+  overlord_kin: beast
+  boss_style: chain
+  boss_trait: array
+  boss_epithet: Nam Hải Long Thần

@@ -1,0 +1,185 @@
+- id: item.nam_viet_thien_co_lenh
+  ten: Thiên Cơ Lệnh
+  loai: lenh_bai
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - thien_co
+  dung:
+  - khi_van: 1
+  - tu_vi: 0.5
+  - say:
+      text: Ngươi truyền linh lực vào Thiên Cơ Lệnh, đồ án bát quái khẽ xoay chuyển, dẫn tụ một luồng
+        khí vận trời đất cùng chút cảm ngộ tu vi.
+  gia: 120
+  mo_ta: Thẻ ngọc khắc đồ án bát quái do Thiên Cơ Lão Nhân ban phát, dùng để tiếp nhận và nghiệm thu chuỗi
+    ủy thác giang hồ khắp năm vùng Nam Việt, hoặc kích hoạt trực tiếp để thu chút khí vận và tu vi. [Vật
+    phẩm Mod Nam Việt]
+- id: item.nam_viet_pha_ai_lenh
+  ten: Phá Ải Lệnh
+  loai: lenh_bai
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - huyen_thap
+  gia: 180
+  mo_ta: Kim bài cổ khắc chín tầng tháp ảnh, là tín vật duy nhất giúp tu sĩ phá bỏ kết giới bên ngoài
+    để tiến vào Cửu Trùng Huyền Tháp thí luyện. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_huyen_thap_tinh_thach
+  ten: Huyền Tháp Tinh Thạch
+  loai: nguyen_lieu
+  pham_cap: 4
+  canh_gioi: 2
+  tag:
+  - huyen_thap
+  gia: 480
+  mo_ta: Viên tinh thạch ngưng kết từ linh khí Ngũ Hành thuần khiết trong Cửu Trùng Huyền Tháp, dùng để
+    đổi bảo vật hoặc rèn luyện phôi thần binh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_da_tau_tin_vat
+  ten: Dã Tẩu Tín Vật
+  loai: lenh_bai
+  pham_cap: 2
+  canh_gioi: 0
+  tag:
+  - chi_khai_bao
+  - da_tau
+  gia: 45
+  mo_ta: Chiếc thẻ tre buộc dây gai đỏ của Mục Dã Lão Nhân bên bến đò Nhị Hà, ghi dấu công trạng hoàn
+    thành ủy thác dân gian và giang hồ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bao_do_manh_1
+  ten: Mảnh Bích Họa Lạc Hồng (Thứ Nhất)
+  loai: khac
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 150
+  mo_ta: Mảnh lụa cổ vẽ nét trống đồng và dòng sông Nhị Hà mờ ảo, một trong bốn mảnh ghép nên Lạc Hồng
+    Tàng Bảo Đồ. Cần mang tới Mặc Bút Tiên Sinh hoặc hợp nhất tại địa danh tương ứng. Dùng trực tiếp từ
+    túi đồ khi đủ 4 mảnh để hợp nhất. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi áp mảnh Bích Họa thứ nhất vào lòng bàn tay; nét trống đồng và dòng Nhị Hà khẽ ánh lên,
+        chờ đủ bốn mảnh để hợp nhất.
+- id: item.nam_viet_bao_do_manh_2
+  ten: Mảnh Bích Họa Lạc Hồng (Thứ Hai)
+  loai: khac
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 150
+  mo_ta: Mảnh da thú cổ khắc dãy Trường Sơn uốn lượn bên bờ Hoài Phố, là mảnh thứ hai của Lạc Hồng Tàng
+    Bảo Đồ. Dùng trực tiếp từ túi đồ khi đủ 4 mảnh để hợp nhất. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi mở mảnh Bích Họa thứ hai; dãy Trường Sơn ẩn hiện linh quang, chờ đủ bốn mảnh để hợp
+        nhất.
+- id: item.nam_viet_bao_do_manh_3
+  ten: Mảnh Bích Họa Lạc Hồng (Thứ Ba)
+  loai: khac
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 150
+  mo_ta: Mảnh vỏ cây cổ thụ thấm chu sa vẽ đại ngàn Tây Nguyên và cột đá dựng trời, là mảnh thứ ba của
+    Lạc Hồng Tàng Bảo Đồ. Dùng trực tiếp từ túi đồ khi đủ 4 mảnh để hợp nhất. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi soi mảnh Bích Họa thứ ba dưới ánh sáng; phù văn Tây Nguyên rung nhẹ, chờ đủ bốn mảnh
+        để hợp nhất.
+- id: item.nam_viet_bao_do_manh_4
+  ten: Mảnh Bích Họa Lạc Hồng (Thứ Tư)
+  loai: khac
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 150
+  mo_ta: Mảnh ngọc phiến mỏng khắc chín nhánh sông Cửu Long đổ ra Nam Hải, mảnh cuối cùng hoàn thiện Lạc
+    Hồng Tàng Bảo Đồ. Dùng trực tiếp từ túi đồ khi đủ 4 mảnh để hợp nhất. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi nâng mảnh Bích Họa thứ tư; chín nhánh sông Cửu Long phát sáng mờ ảo, chờ đủ bốn mảnh
+        để hợp nhất.
+- id: item.nam_viet_lac_hong_tang_bao_do
+  ten: Lạc Hồng Tàng Bảo Đồ
+  loai: khac
+  pham_cap: 4
+  canh_gioi: 2
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 650
+  mo_ta: Bản đồ hoàn chỉnh hợp nhất từ bốn mảnh Bích Họa Lạc Hồng, chỉ rõ huyệt đạo cất giấu bảo khố cổ
+    tu dưới gốc đa ngàn năm. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật.
+    [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi mở Lạc Hồng Tàng Bảo Đồ, linh tuyến dẫn đường lóe sáng trên cổ đồ.
+- id: item.nam_viet_son_ha_bao_do_so
+  ten: Sơn Hà Tàng Bảo Đồ (Sơ Quyển)
+  loai: khac
+  pham_cap: 3
+  canh_gioi: 1
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 220
+  mo_ta: Cuộn giấy dó cổ ghi lại tọa độ linh mạch ẩn tàng và cổ mộ tân thủ quanh năm vùng Nam Việt. Dùng
+    lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi trải cuộn Sơn Hà Tàng Bảo Đồ (Sơ Quyển), đạo văn định vị khẽ xoay chuyển.
+- id: item.nam_viet_son_ha_bao_do_trung
+  ten: Sơn Hà Tàng Bảo Đồ (Trung Quyển)
+  loai: khac
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 1500
+  mo_ta: Tấm bản đồ bằng da giao long đánh dấu động phủ tiền nhân thời Kết Đan–Nguyên Anh, thường có yêu
+    thú thủ hộ canh giữ. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật. [Vật
+    phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi mở Sơn Hà Tàng Bảo Đồ (Trung Quyển), linh quang giao long chỉ hướng động phủ cổ.
+- id: item.nam_viet_son_ha_bao_do_cao
+  ten: Sơn Hà Tàng Bảo Đồ (Thượng Quyển)
+  loai: khac
+  pham_cap: 7
+  canh_gioi: 5
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 12000
+  mo_ta: Ngọc giản đồ khắc tinh tú và hải lưu Biển Đông, dẫn tới di tích Hóa Thần kỳ cùng Hộ Bảo Yêu Tướng
+    hung hãn. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật. [Vật phẩm Mod
+    Nam Việt]
+  dung:
+  - say:
+      text: Ngươi rót linh lực vào Sơn Hà Tàng Bảo Đồ (Thượng Quyển), tinh đồ Biển Đông bừng sáng.
+- id: item.nam_viet_son_ha_bao_do_hoan_chinh
+  ten: Sơn Hà Tàng Bảo Đồ (Hoàn Chỉnh)
+  loai: khac
+  pham_cap: 6
+  canh_gioi: 4
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 4500
+  mo_ta: Bảo đồ cổ vẽ trọn non sông gấm vóc Nam Việt và các linh mạch ẩn giấu cơ duyên. Dùng lần 1 để
+    định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật cơ duyên Kết Đan–Hóa Thần. [Vật phẩm
+    Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi mở Sơn Hà Tàng Bảo Đồ (Hoàn Chỉnh), mạch núi non sông hiện rõ trước mắt.

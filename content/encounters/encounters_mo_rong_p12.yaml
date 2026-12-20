@@ -1,0 +1,651 @@
+- id: ev.nam_viet_enc_truyen_thua_bia_so
+  kind: su_kien
+  ten: Thượng Cổ Truyền Thừa Bia (Sơ Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 0
+    - 2
+  requires:
+    not_flag: nv_enc_bia_so_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Khi đào lớp đất đá tại {dia_danh}, lưỡi cuốc chạm phải một tấm Thượng Cổ
+    Truyền Thừa Bia bằng đá xanh rêu phong. Trên mặt bia khắc đồ hình vận khí nhập
+    môn còn lờ mờ linh quang.
+
+    '
+  choices:
+  - text: Đặt tay lên mặt bia cảm ngộ khẩu quyết sơ cấp
+    check:
+      chi_so: ngo_tinh
+      do_kho: 12
+    success:
+    - add_item: item.nam_viet_tq_thap_bo_nhat_sat
+    - tu_vi: 1.5
+    - stat:
+        ngo_tinh: 1
+    - flag: nv_enc_bia_so_done
+    - log: Bia đá phát sáng dịu nhẹ, ngươi lĩnh ngộ được Tàn Quyển Thập Bộ Nhất Sát!
+    failure:
+    - tu_vi: 0.8
+    - flag: nv_enc_bia_so_done
+    - log: Nét chữ trên bia quá cổ xưa, ngươi chỉ kịp ghi nhớ chút khẩu quyết sơ đẳng.
+  - text: Chép lại hoa văn bên hông bia rồi tiếp tục hành trình
+    effects:
+    - linh_thach:
+        bac: 3
+    - flag: nv_enc_bia_so_done
+    - log: Dưới chân bia đá có ít linh thạch do người xưa chôn làm lễ vật.
+- id: ev.nam_viet_enc_truyen_thua_bia_trung
+  kind: su_kien
+  ten: Thượng Cổ Truyền Thừa Bia (Trung Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    canh_gioi: '>= 3'
+    not_flag: nv_enc_bia_trung_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Từ hố khai quật tại {dia_danh} trồi lên một tấm Thượng Cổ Truyền Thừa Bia
+    cao hơn một trượng, từng dòng kiếm ý sắc bén như muốn cắt rách tầng mây.
+
+    '
+  choices:
+  - text: Dùng thần thức đối chiếu kiếm ý khắc trên bia đá
+    check:
+      chi_so: than_thuc
+      do_kho: 17
+    success:
+    - add_item: item.nam_viet_tq_hong_linh_kiem_y
+    - add_item: item.nam_viet_hong_linh_co_do
+    - tu_vi: 3.5
+    - flag: nv_enc_bia_trung_done
+    - log: Ngươi thu nhận Tàn Quyển Hồng Lĩnh Kiếm Ý cùng Hồng Lĩnh Cổ Đồ từ khe bia!
+    failure:
+    - injury: 1
+    - tu_vi: 1.5
+    - flag: nv_enc_bia_trung_done
+    - log: Kiếm ý trên bia phản chấn khiến ngươi lùi lại ba bước, song cũng mở mang
+        tầm mắt.
+  - text: Tĩnh tọa dưới chân bia một canh giờ rồi cáo lui
+    effects:
+    - tu_vi: 1.8
+    - flag: nv_enc_bia_trung_done
+    - log: Linh khí quanh cổ bia giúp chân nguyên ngươi thêm phần tinh thuần.
+- id: ev.nam_viet_enc_truyen_thua_bia_cao
+  kind: su_kien
+  ten: Thượng Cổ Truyền Thừa Bia (Thượng Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_enc_bia_cao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Giữa vùng long mạch tại {dia_danh}, một tấm Thượng Cổ Truyền Thừa Bia bằng
+    huyền ngọc tự động bay lên khỏi mặt đất, tỏa ra đạo âm vang vọng cả trời đất.
+
+    '
+  choices:
+  - text: Toàn lực câu thông đạo văn thượng cổ trên bia huyền ngọc
+    check:
+      chi_so: dao_tam
+      do_kho: 22
+    success:
+    - add_item: item.nam_viet_tq_nam_hai_long_ngam
+    - add_item: item.nam_viet_thuong_co_bi_do
+    - tu_vi: 8.5
+    - flag: nv_enc_bia_cao_done
+    - log: Đạo văn hóa thành lưu quang nhập vào thức hải, để lại Thượng Cổ Bí Đồ và
+        Tàn Quyển Nam Hải Long Ngâm!
+    failure:
+    - injury: 1
+    - tu_vi: 4.0
+    - flag: nv_enc_bia_cao_done
+    - log: Uy áp đại năng quá nặng khiến thần thức ngươi dao động, đành thu hồi tâm
+        thần.
+  - text: Khắc dấu ấn bái tạ tiền nhân rồi rời khỏi cổ địa
+    effects:
+    - stat:
+        dao_tam: 2
+    - tu_vi: 4.5
+    - flag: nv_enc_bia_cao_done
+    - log: Giữ tâm bình tĩnh trước bảo vật giúp đạo tâm ngươi càng thêm kiên cố.
+- id: ev.nam_viet_enc_di_duoc_vien_so
+  kind: su_kien
+  ten: Linh Thảo Dị Dược Viên (Sơ Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 0
+    - 2
+  requires:
+    not_flag: nv_enc_duoc_vien_so_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Đào sâu xuống lớp đất mùn tại {dia_danh}, ngươi bất ngờ mở ra một hốc đá
+    kín gió nơi mọc đầy linh thảo tỏa hương thanh mát.
+
+    '
+  choices:
+  - text: Cẩn thận thu hái Huyết Ngọc Linh Chi ở giữa hốc đá
+    effects:
+    - add_item: item.nam_viet_ld_huyet_ngoc_linh_chi
+    - tu_vi: 1.2
+    - flag: nv_enc_duoc_vien_so_done
+    - log: Ngươi thu hoạch được một đóa Huyết Ngọc Linh Chi tươi tốt!
+  - text: Nhặt ít thảo dược bên ngoài và giữ lại gốc mẹ
+    effects:
+    - linh_thach:
+        bac: 4
+    - stat:
+        khi_van: 1
+    - flag: nv_enc_duoc_vien_so_done
+    - log: Giữ lại mạch sinh trưởng của dị dược viên khiến khí vận ngươi thêm vượng.
+- id: ev.nam_viet_enc_di_duoc_vien_trung
+  kind: su_kien
+  ten: Linh Thảo Dị Dược Viên (Trung Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    canh_gioi: '>= 3'
+    not_flag: nv_enc_duoc_vien_trung_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Sau phiến đá rêu phong tại {dia_danh} ẩn giấu một mảnh Linh Thảo Dị Dược
+    Viên được nuôi dưỡng bằng tụ linh trận cổ xưa, hương thuốc nồng nàn xộc thẳng
+    vào đan điền.
+
+    '
+  choices:
+  - text: Thu hái Tử Sâm Ngàn Năm và gom linh dịch trong bồn đá
+    effects:
+    - add_item: item.nam_viet_ld_tu_sam_ngan_nam
+    - add_item: item.nam_viet_tra_thach_thuy
+    - tu_vi: 3.0
+    - flag: nv_enc_duoc_vien_trung_done
+    - log: Ngươi thu được Tử Sâm Ngàn Năm cùng Trà Thạch Thủy quý giá!
+  - text: Hít thở dược khí điều tức kinh mạch rồi rời đi
+    effects:
+    - tu_vi: 2.2
+    - stat:
+        can_cot: 2
+    - flag: nv_enc_duoc_vien_trung_done
+    - log: Dược khí thuần hậu giúp căn cốt ngươi thêm phần dẻo dai.
+- id: ev.nam_viet_enc_di_duoc_vien_cao
+  kind: su_kien
+  ten: Linh Thảo Dị Dược Viên (Thượng Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_enc_duoc_vien_cao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Dưới khe nứt linh mạch tại {dia_danh}, một khu Linh Thảo Dị Dược Viên thượng
+    cổ đang được sương mù ngũ sắc bao bọc, bên trong tỏa ra tiên khí dạt dào.
+
+    '
+  choices:
+  - text: Dùng ngọc hộp thu hái Tử Sâm Ngàn Năm và Thiên Cơ Bí Hạp ẩn dưới gốc sâm
+    effects:
+    - add_item: item.nam_viet_ld_tu_sam_ngan_nam
+    - add_item: item.nam_viet_thien_co_bi_hap
+    - tu_vi: 7.0
+    - flag: nv_enc_duoc_vien_cao_done
+    - log: Ngươi thu trọn Tử Sâm Ngàn Năm cùng chiếc Thiên Cơ Bí Hạp chôn dưới rễ
+        cổ!
+  - text: Điều tức hấp thu tiên linh khí quanh vườn thuốc
+    effects:
+    - tu_vi: 6.5
+    - stat:
+        dao_tam: 2
+    - flag: nv_enc_duoc_vien_cao_done
+    - log: Tiên khí thanh lọc thần hồn, giúp tu vi ngươi tiến thêm một bước vững chắc.
+- id: ev.nam_viet_enc_hac_thi_bat_ngo_so
+  kind: su_kien
+  ten: Hắc Thị Thương Nhân Bất Ngờ (Sơ Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - thon
+    - tran
+    canh_gioi:
+    - 0
+    - 2
+  requires:
+    not_flag: nv_enc_hac_thi_so_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Đang lần theo bản đồ tại {dia_danh}, một lão thương nhân đội nón lá rách
+    bỗng từ sau lùm cây bước ra, khẽ cười bảo có món hàng lạ muốn đổi lấy chút linh
+    thạch đi đường.
+
+    '
+  choices:
+  - text: Bỏ ít linh thạch đổi lấy Tàn Đồ Phàm Phẩm và Tàn Phiến Tây Nguyên
+    requires:
+      linh_thach: 20
+    effects:
+    - linh_thach:
+        so: -20
+    - add_item: item.nam_viet_tan_do_pham_pham
+    - add_item: item.nam_viet_tan_phien_tay_nguyen
+    - flag: nv_enc_hac_thi_so_done
+    - log: Giao dịch hoàn tất, thương nhân bí ẩn chắp tay rồi biến mất vào màn sương.
+  - text: Từ chối khéo và giữ cảnh giác rời đi
+    effects:
+    - stat:
+        khi_van: 1
+    - flag: nv_enc_hac_thi_so_done
+    - log: Ngươi cẩn trọng giữ lấy hành trang, không ham đồ lạ giữa đường vắng.
+- id: ev.nam_viet_enc_hac_thi_bat_ngo_trung
+  kind: su_kien
+  ten: Hắc Thị Thương Nhân Bất Ngờ (Trung Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - tran
+    - phuong_thi
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    canh_gioi: '>= 3'
+    not_flag: nv_enc_hac_thi_trung_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Giữa ngã ba đường vắng tại {dia_danh}, một gã Hắc Thị Thương Nhân mặc áo
+    choàng đen mở chiếc rương gỗ trầm, bên trong lấp lánh phôi kiếm và cổ đồ hiếm
+    có.
+
+    '
+  choices:
+  - text: Xuất linh thạch mua lại Huyền Thiết Phôi Kiếm và Hải Đồ Nam Hải
+    requires:
+      linh_thach: 80
+    effects:
+    - linh_thach:
+        so: -80
+    - add_item: item.nam_viet_huyen_thiet_phoi_kiem
+    - add_item: item.nam_viet_hai_do_nam_hai
+    - flag: nv_enc_hac_thi_trung_done
+    - log: Hắc Thị Thương Nhân gật đầu hài lòng, trao cho ngươi phôi kiếm và hải đồ!
+  - text: Không giao dịch, chỉ hỏi thăm tin tức giang hồ rồi cáo biệt
+    effects:
+    - tu_vi: 1.5
+    - flag: nv_enc_hac_thi_trung_done
+    - log: Nghe được vài tin tức hữu ích về các bí cảnh sắp mở, ngươi tiếp tục lên
+        đường.
+- id: ev.nam_viet_enc_hac_thi_bat_ngo_cao
+  kind: su_kien
+  ten: Hắc Thị Thương Nhân Bất Ngờ (Thượng Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - thanh
+    - phuong_thi
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_enc_hac_thi_cao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Một chiếc xe ngựa không tiếng động dừng lại trước mặt ngươi tại {dia_danh}.
+    Người đánh xe đeo mặt nạ đồng cất giọng khàn khàn: "Khách quý có muốn đổi linh
+    thạch lấy Phôi Thần Binh Thượng Cổ không?"
+
+    '
+  choices:
+  - text: Dùng linh thạch mua lấy Phôi Thần Binh Thượng Cổ và Thượng Cổ Bí Đồ
+    requires:
+      linh_thach: 300
+    effects:
+    - linh_thach:
+        so: -300
+    - add_item: item.nam_viet_phoi_than_binh_thuong_co
+    - add_item: item.nam_viet_thuong_co_bi_do
+    - flag: nv_enc_hac_thi_cao_done
+    - log: Xe ngựa lăn bánh biến mất vào hư không, trên tay ngươi nặng trịch Phôi
+        Thần Binh Thượng Cổ!
+  - text: Lắc đầu từ chối, chắp tay tiễn khách lạ
+    effects:
+    - stat:
+        dao_tam: 1
+    - flag: nv_enc_hac_thi_cao_done
+    - log: Ngươi giữ vững bản tâm, không bị bảo vật lạ làm lung lay.
+- id: ev.nam_viet_enc_co_tran_phong_an_so
+  kind: chien_dau
+  ten: Cổ Trận Phong Ấn (Sơ Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 0
+    - 2
+  requires:
+    not_flag: nv_enc_co_tran_so_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Vừa đào trúng phiến đá tại {dia_danh}, một vòng Cổ Trận Phong Ấn bỗng phát
+    sáng nhốt chặt bốn phía, đồng thời đánh thức con Cọp Xám U Minh đang ngủ say gần
+    đó!
+
+    '
+  choices:
+  - text: Rút binh khí đánh bại yêu thú để phá vỡ mắt trận
+    effects:
+    - combat: enemy.nam_viet_cop_xam_u_minh
+      muc: thuong
+    - add_item: item.nam_viet_thien_co_bao_hap
+      if: won
+    - linh_thach:
+        bac: 5
+      if: won
+    - flag: nv_enc_co_tran_so_done
+    - log: Phá tan cổ trận, ngươi thu được Thiên Cơ Bảo Hạp chôn dưới chân cột đá!
+      if: won
+  - text: Lần theo mạch đá lùi ra ngoài trước khi trận pháp khép kín
+    effects:
+    - time: 0.01
+    - log: Ngươi nhanh chân thoát khỏi phạm vi phong ấn.
+- id: ev.nam_viet_enc_co_tran_phong_an_trung
+  kind: chien_dau
+  ten: Cổ Trận Phong Ấn (Trung Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    canh_gioi: '>= 3'
+    not_flag: nv_enc_co_tran_trung_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Ánh sáng tím từ Cổ Trận Phong Ấn tại {dia_danh} bùng lên ngút trời. Một tên
+    Phản Đồ Ám Ảnh Tông Môn vốn đang rình rập quanh trận pháp liền lao tới tranh đoạt
+    bảo vật!
+
+    '
+  choices:
+  - text: Trảm trừ kẻ phục kích và thu lấy bảo vật trong phong ấn
+    effects:
+    - combat: enemy.nam_viet_phan_do_tong_mon_hoan_thuan
+      muc: tinh_anh
+    - add_item: item.nam_viet_hong_linh_co_do
+      if: won
+    - add_item: item.nam_viet_huyen_thiet_phoi_kiem
+      if: won
+    - tu_vi: 3.5
+      if: won
+    - flag: nv_enc_co_tran_trung_done
+    - log: Đuổi sạch tà tu, ngươi thu được Hồng Lĩnh Cổ Đồ và Huyền Thiết Phôi Kiếm!
+      if: won
+  - text: Tạm lánh sang một bên chờ cổ trận tự lắng xuống
+    effects:
+    - time: 0.02
+    - log: Ngươi thu liễm khí tức, tránh giao chiến vô ích nơi cổ trận.
+- id: ev.nam_viet_enc_co_tran_phong_an_cao
+  kind: chien_dau
+  ten: Cổ Trận Phong Ấn (Thượng Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    - di_tich
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_enc_co_tran_cao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Phong ấn thượng cổ tại {dia_danh} nứt vỡ, kéo theo hư ảnh Hư Không Kiếm Ma
+    Chủ từ trong trận nhãn bước ra vung kiếm chặn đường!
+
+    '
+  choices:
+  - text: Dốc toàn lực phá tan hư ảnh Kiếm Ma Chủ, mở phong ấn
+    effects:
+    - combat: enemy.nam_viet_hu_khong_kiem_ma_chu
+      muc: tinh_anh
+    - add_item: item.nam_viet_phoi_than_binh_thuong_co
+      if: won
+    - add_item: item.nam_viet_chi_ton_thien_co_lenh
+      if: won
+    - tu_vi: 9.0
+      if: won
+    - flag: nv_enc_co_tran_cao_done
+    - log: Phong ấn mở toang, ngươi đoạt được Phôi Thần Binh Thượng Cổ và Chí Tôn
+        Thiên Cơ Lệnh!
+      if: won
+  - text: Thoái lui khỏi vùng phong ấn đang sụp đổ
+    effects:
+    - time: 0.02
+    - log: Ngươi rút lui an toàn trước khi phong ấn khép lại.
+- id: ev.nam_viet_enc_tan_hon_chi_diem_so
+  kind: su_kien
+  ten: Tàn Hồn Tiền Bối Chỉ Điểm (Sơ Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 0
+    - 2
+  requires:
+    not_flag: nv_enc_chi_diem_so_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Trong hốc cây cổ thụ tại {dia_danh}, một luồng tàn hồn ôn hòa khẽ hiện ra,
+    mỉm cười chỉ điểm cho ngươi vài chỗ sai sót trong cách vận chuyển chân nguyên.
+
+    '
+  choices:
+  - text: Chắp tay lắng nghe lời chỉ dạy của tiền bối
+    effects:
+    - tu_vi: 1.6
+    - stat:
+        ngo_tinh: 1
+        dao_tam: 1
+    - flag: nv_enc_chi_diem_so_done
+    - log: Nghe xong vài câu điểm phá, kinh mạch ngươi thông suốt hẳn lên.
+  - text: Bái tạ tiền bối rồi nhận lấy tấm Tàn Đồ Phàm Phẩm lão để lại
+    effects:
+    - add_item: item.nam_viet_tan_do_pham_pham
+    - flag: nv_enc_chi_diem_so_done
+    - log: Tàn hồn tan biến vào gió, để lại tấm Tàn Đồ Phàm Phẩm trước gốc cây.
+- id: ev.nam_viet_enc_tan_hon_chi_diem_trung
+  kind: su_kien
+  ten: Tàn Hồn Tiền Bối Chỉ Điểm (Trung Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 3
+    - 5
+  requires:
+    canh_gioi: '>= 3'
+    not_flag: nv_enc_chi_diem_trung_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Bên bờ suối vắng tại {dia_danh}, tàn hồn một vị kiếm khách thời xưa ngồi
+    trên tảng đá, nhẹ nhàng vung cành trúc vẽ ra ba đường kiếm pháp cổ truyền.
+
+    '
+  choices:
+  - text: Tập trung quan sát ba đường kiếm trúc để lĩnh ngộ kiếm ý
+    effects:
+    - add_item: item.nam_viet_tq_hong_linh_kiem_y
+    - tu_vi: 3.5
+    - stat:
+        than_phap: 2
+    - flag: nv_enc_chi_diem_trung_done
+    - log: Ba đường kiếm trúc in sâu vào tâm trí, ngươi ngộ ra Tàn Quyển Hồng Lĩnh
+        Kiếm Ý!
+  - text: Xin tiền bối chỉ điểm phương vị kho báu vùng Tây Nguyên
+    effects:
+    - add_item: item.nam_viet_tan_phien_tay_nguyen
+    - tu_vi: 2.0
+    - flag: nv_enc_chi_diem_trung_done
+    - log: Tiền bối gật đầu trao cho ngươi mảnh Tàn Phiến Tây Nguyên.
+- id: ev.nam_viet_enc_tan_hon_chi_diem_cao
+  kind: su_kien
+  ten: Tàn Hồn Tiền Bối Chỉ Điểm (Thượng Cảnh)
+  tags:
+    noi:
+    - hoang_da
+    - son_thuy
+    canh_gioi:
+    - 6
+    - 8
+  requires:
+    canh_gioi: '>= 6'
+    not_flag: nv_enc_chi_diem_cao_done
+  limits:
+    moi_run: 1
+  weight: 2
+  text: 'Trên đỉnh núi mù sương tại {dia_danh}, hư ảnh một vị Đại Năng Luyện Hư ngồi
+    đánh cờ một mình, thấy ngươi bước tới bèn ra hiệu ngồi xuống đối ẩm luận đạo.
+
+    '
+  choices:
+  - text: Ngồi xuống đánh trọn ván cờ và tiếp nhận quán đỉnh thần thức
+    effects:
+    - tu_vi: 8.0
+    - stat:
+        ngo_tinh: 3
+        than_thuc: 2
+    - add_item: item.nam_viet_thien_co_bi_hap
+    - flag: nv_enc_chi_diem_cao_done
+    - log: Ván cờ tàn cũng là lúc thần thức ngươi đột phá, bên bàn cờ còn lưu lại
+        Thiên Cơ Bí Hạp!
+  - text: Cung kính thi lễ nhận mảnh Thượng Cổ Bí Đồ rồi cáo từ
+    effects:
+    - add_item: item.nam_viet_thuong_co_bi_do
+    - tu_vi: 5.0
+    - flag: nv_enc_chi_diem_cao_done
+    - log: Đại năng khẽ cười phất tay, tấm Thượng Cổ Bí Đồ bay vào tay ngươi.
+- id: ev.nam_viet_enc_ho_tong_tieu_xa
+  kind: chien_dau
+  ten: Hộ Tống Tiêu Xa — Vượt Đèo Hiểm
+  tags:
+    noi:
+    - hoang_da
+    - quan_ai
+    - son_thuy
+    canh_gioi:
+    - 0
+    - 4
+  weight: 2
+  text: 'Nhận lời ủy thác của Thiên Cơ Lão Nhân, ngươi đang hộ tống đoàn tiêu xa chở
+    dược liệu quý qua đoạn đèo vắng tại {dia_danh}. Bỗng từ hai bên sườn núi có nhóm
+    Lính Tuần Đạo Tặc lao xuống chặn đường cướp tiêu!
+
+    '
+  choices:
+  - text: Đánh tan lũ đạo tặc, bảo vệ tiêu xa đến trạm an toàn
+    effects:
+    - combat: enemy.nam_viet_linh_tuan_dao_tac
+      muc: thuong
+    - add_item: item.nam_viet_thien_co_lenh
+      if: won
+    - add_item: item.nam_viet_thien_co_bao_hap
+      if: won
+    - linh_thach:
+        bac: 6
+      if: won
+    - log: Đạo tặc bỏ chạy tán loạn, tiêu sư cảm tạ trao ngươi Thiên Cơ Bảo Hạp và
+        Thiên Cơ Lệnh!
+      if: won
+  - text: Dùng lời lẽ uy hiếp rồi dẫn tiêu xa đi đường vòng tránh đụng độ
+    effects:
+    - time: 0.02
+    - log: Ngươi chọn đường vòng an toàn, giữ trọn hàng hóa tuy có mất thêm ít ngày.
+- id: ev.nam_viet_enc_giai_vay_thuong_doi
+  kind: chien_dau
+  ten: Giải Vây Thương Đội Bị Phục Kích
+  tags:
+    noi:
+    - hoang_da
+    - tran
+    - son_thuy
+    canh_gioi:
+    - 2
+    - 6
+  weight: 2
+  text: 'Tiếng kêu cứu vang lên từ khúc cua đường rừng tại {dia_danh}. Một thương
+    đội đang bị Hải Tặc Thuyền Nan lên bờ vây khốn, hàng hóa ngổn ngang khắp lối.
+
+    '
+  choices:
+  - text: Rút binh khí lao vào giải vây cho thương đội
+    effects:
+    - combat: enemy.nam_viet_hai_tac_thuyen_nan
+      muc: thuong
+    - add_item: item.nam_viet_thien_co_lenh
+      if: won
+    - add_item: item.nam_viet_tan_do_pham_pham
+      if: won
+    - linh_thach:
+        bac: 8
+        cap: 2
+      if: won
+    - log: Giải vây thành công, chủ thương đội hậu tạ Thiên Cơ Lệnh và một tấm Tàn
+        Đồ Phàm Phẩm!
+      if: won
+  - text: Quan sát tình hình từ xa rồi lặng lẽ rời đi
+    effects:
+    - time: 0.01
+    - log: Ngươi không muốn dính vào ân oán thương lộ, lặng lẽ rẽ sang lối khác.

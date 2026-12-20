@@ -1,0 +1,214 @@
+# Mở rộng 8 NPC Biên Viễn & Dịch Trạm vùng xa trên Đại Map (chuẩn enum v0.3.3)
+- id: npc.nam_viet_npc_hoang_sa_thuyen_chu
+  ten: Đỗ Hải Triều
+  loai: cao_nhan
+  goi: Thuyền Chủ Vạn Lý Thạch Sàng
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 7
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 480
+  - 720
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 5
+  kieu: tan_tu
+  dich: enemy.hai_diem_la
+  que_id: dd.hoang_sa
+  tinh: Lão thuyền chủ lái chiến thuyền gỗ thiết mộc tuần tra quanh quần đảo Hoàng Sa, thông hiểu mọi luồng nước xoáy và rạn san hô hiểm trở.
+  muon: Giao tận tay mật thư hải phòng cho các đảo chủ Nam Hải và thu thập Thái Cổ Thạch Tinh.
+  loi_gap: Lão thuyền chủ đứng vững chãi trên boong tàu giữa sóng cao hai trượng, cất giọng vang dội. "Biển Hoàng Sa không dung kẻ nhát gan! Ngươi mang Thiên Cơ Lệnh ra tận đây là để đưa thư hay tìm bảo vật?"
+  bi_mat: Dưới khoang tàu của lão cất giữ hải đồ cổ vẽ đường xuống Giao Long Thủy Cung.
+
+- id: npc.nam_viet_npc_truong_sa_long_su
+  ten: Lâm Long Sứ
+  loai: cao_nhan
+  goi: Thủ Hộ Sứ Trường Sa
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 6
+  - 8
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 820
+  - 1200
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 4
+    trong_loi: 2
+  nghe: tran_phap
+  kieu: phap
+  dich: enemy.chu_thien_chan_quan
+  que_id: dd.truong_sa
+  tinh: Đại năng Luyện Hư – Đại Thừa canh giữ long mạch ngoài đảo Trường Sa, áo bào xanh biếc lúc nào cũng thoảng mùi gió biển và lôi khí.
+  muon: Tìm người đủ bản lĩnh trấn áp Thái Cổ Long Vương khi thủy triều biến động.
+  loi_gap: Ánh mắt vị trưởng giả sâu thẳm như đáy đại dương, khẽ gật đầu khi thấy ngươi bước lên đảo. "Đi tới được tận Trường Sa này, hẳn đạo tâm của ngươi cũng đã qua trăm lần tôi luyện."
+  bi_mat: Ông là truyền nhân cuối cùng giữ ấn tín mở cửa Hải Nhãn Trường Sa.
+
+- id: npc.nam_viet_npc_bach_long_vi_lao
+  ten: Bùi Ngư Ông
+  loai: cao_nhan
+  goi: Ẩn Sĩ Bạch Long Vĩ
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 5
+  - 7
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 540
+  - 780
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 5
+  kieu: tan_tu
+  dich: enemy.phuc_hai_dao_chu
+  que_id: dd.bach_long_vi_xich_co_dia
+  tinh: Lão ngư ông sống một mình trên mỏm đá đỏ đảo Bạch Long Vĩ, ngày ngày thả cần câu bằng tơ giao nhân chờ cá lớn cắn câu.
+  muon: Đổi một vò rượu ngon đất liền lấy tin tức về Long Châu Bạch Long Vĩ.
+  loi_gap: Lão ngư ông giật nhẹ cần trúc, cười khà khà nhìn ngươi từ đầu tới chân. "Ngoài này gió bấc thổi quanh năm, hiếm khi thấy bóng người từ đất liền ra thăm lão già này."
+  bi_mat: Chiếc giỏ tre bên cạnh lão đựng toàn linh ngư ngàn năm chỉ xuất hiện lúc bão biển.
+
+- id: npc.nam_viet_npc_phu_quy_hai_khach
+  ten: Trần Hải Khách
+  loai: cao_nhan
+  goi: Thương Nhân Đảo Phú Quý
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 4
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 260
+  - 420
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 1
+  kieu: tan_tu
+  dich: enemy.thuong_minh_khach_khanh
+  que_id: dd.bien_phu_quy_ngoai
+  tinh: Thương nhân lênh đênh giữa tuyến biển Phú Quý – Hoài Phố, chuyên thu mua đặc sản hải đảo và bán tin tức về các hải tặc ẩn náu.
+  muon: Kết nối lại tuyến thuyền buôn bị đám hải phỉ Phú Quý quấy nhiễu suốt nhiều năm.
+  loi_gap: Gã thương nhân vỗ nhẹ lên hòm gỗ bọc đồng, mắt liếc nhanh ra mặt biển. "Hàng hóa ngoài đảo không thiếu thứ gì quý, chỉ thiếu người đủ gan hộ tống về đất liền thôi!"
+  bi_mat: Hắn từng là tiêu đầu của Cửu Long Tiêu Cục trước khi ra khơi lập nghiệp riêng.
+
+- id: npc.nam_viet_npc_ba_be_thuy_si
+  ten: Nông Thủy Sĩ
+  loai: cao_nhan
+  goi: Tán Tu Hồ Ba Bể
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 2
+  - 4
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 160
+  - 280
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 5
+  kieu: phap
+  dich: enemy.van_du_chan_quan
+  que_id: dd.bi_canh_ho_ba_be
+  tinh: Tu sĩ người Tày ẩn tu bên vách đá vôi hồ Ba Bể, thường gảy đàn tính trên chiếc bè nứa giữa làn sương sớm mặt hồ.
+  muon: Dọn sạch lũ thủy yêu quấy phá ngư dân quanh hồ và giữ gìn linh mạch phương Bắc.
+  loi_gap: Tiếng đàn tính ngân vang giữa núi rừng xanh thẳm, vị tu sĩ áo chàm mỉm cười vẫy tay mời ngươi lên bè. "Nước hồ Ba Bể trong vắt nhưng dưới đáy ẩn nhiều quái vật lắm, đạo hữu đi thuyền nhớ cẩn thận."
+  bi_mat: Ông nắm giữ lối vào bí cảnh ngầm dưới đáy động Puông.
+
+- id: npc.nam_viet_npc_tuyen_quang_son_nhan
+  ten: Ma Sơn Nhân
+  loai: cao_nhan
+  goi: Tiều Phu Rừng Tuyên Quang
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 2
+  - 5
+  tieu_canh_gioi:
+  - 0
+  - 3
+  tuoi:
+  - 210
+  - 360
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+    trong_loi: 1
+  kieu: the_tu
+  dich: enemy.moc_ton_co_thu
+  que_id: dd.tuyen_quang_linh_cac
+  tinh: Lão tiều phu vác rìu sắt đi khắp rừng già Tuyên Quang, thân thể rắn rỏi như gỗ nghiến ngàn năm, chuyên săn tìm linh thảo trên vách núi cao.
+  muon: Truyền lại cách nhận biết cây thuốc quý và đối phó mộc tinh trong rừng sâu.
+  loi_gap: Lão tiều phu hạ bó củi xuống gốc đa, lau mồ hôi rồi cười sảng khoái. "Rừng Tuyên Quang rộng lắm, đi không quen đường là lạc vào ổ Mộc Tinh ngay. Cần lão chỉ lối hay cần hỏi tin gì?"
+  bi_mat: Lưỡi rìu cùn lão mang theo thực chất rèn từ Thiên Ngoại Huyền Thiết.
+
+- id: npc.nam_viet_npc_ba_den_dao_nhan
+  ten: Huỳnh Đạo Nhân
+  loai: cao_nhan
+  goi: Đạo Sĩ Đỉnh Bà Đen
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 4
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 390
+  - 580
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 5
+  nghe: luyen_dan
+  kieu: phap
+  dich: enemy.huyen_hoang_chan_quan
+  que_id: dd.nui_ba_den
+  tinh: Đạo nhân áo nâu dựng am nhỏ trên đỉnh núi Bà Đen quanh năm mây phủ, chuyên luyện đan giải độc và canh chừng tà tu ẩn náu trong hang đá.
+  muon: Thanh trừ đám tà tu núi Bà Đen để giữ bình yên cho khách hành hương phương Nam.
+  loi_gap: Khói hương trầm bảng lảng trước cửa am đá, vị đạo nhân khẽ phất trần chào ngươi. "Lên tới đỉnh núi này là đã thoát khỏi bụi trần rồi, nhưng dưới chân núi vẫn còn nhiều kẻ tâm thuật bất chính lắm."
+  bi_mat: Dưới nền am của lão có một mạch suối ngầm dẫn linh khí từ Thất Sơn sang.
+
+- id: npc.nam_viet_npc_hon_khoai_thuy_thu
+  ten: Nguyễn Hải Thủ
+  loai: cao_nhan
+  goi: Đảo Thủ Hòn Khoai
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 3
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 280
+  - 450
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 2
+  kieu: the_tu
+  dich: enemy.hai_diem_la
+  que_id: dd.dao_hon_khoai
+  tinh: Lão tướng già giữ chòi canh cực Nam trên đảo Hòn Khoai, mắt tinh như chim ưng, nhìn một lượt qua mặt biển là biết thuyền buôn hay thuyền giặc.
+  muon: Nhờ tu sĩ giang hồ tiêu diệt tên Ma Tu đang lẩn trốn quanh vùng biển Cà Mau – Hòn Khoai.
+  loi_gap: Lão tướng chống trường đao đứng trên mỏm đá nhìn xuống bến thuyền, giọng khàn đặc. "Đảo Hòn Khoai là cửa ngõ cuối cùng trước khi ra biển lớn. Có lệnh bài của Dã Lão thì vào đây uống chén nước mưa!"
+  bi_mat: Lão giữ chiếc trống đồng nhỏ dùng báo hiệu cho toàn bộ thuyền tuần tra phương Nam.

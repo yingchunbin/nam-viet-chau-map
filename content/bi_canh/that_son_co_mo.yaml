@@ -1,0 +1,320 @@
+- id: ban_do_mau.nam_viet_that_son
+  land: '#d9d5cc'
+  heightInk:
+  - 74
+  - 68
+  - 62
+  - 0.26
+  biomeWash: 0.22
+  outside:
+    kind: paper
+    color: '#e5e0d4'
+  void: ink
+  reliefFilter: sepia(0.24) contrast(1.06)
+  paperGrain: 0.32
+  ink:
+  - 66
+  - 60
+  - 54
+  shore: rgba(66,60,54,0.9)
+  water:
+    fill: '#cfd4d8'
+    edge: rgba(66,60,54,0.85)
+  sketch:
+    woods: 0.22
+    contours: 0.52
+    river: 1
+    cliffs: 0.65
+  script: nam_viet_that_son
+- id: ban_do.nam_viet_that_son
+  ten: Thất Sơn Cổ Mộ
+  dat:
+    hinh: thung_lung
+  bang_tra: lang_mo
+  ho: false
+  song: 1
+  phong_cach: nam_viet_that_son
+- id: bc.khuon.nam_viet_that_son
+  ten: Thất Sơn Cổ Mộ
+  loai: ev.nam_viet_that_son_cua
+  ban_do: ban_do.nam_viet_that_son
+  so_khu:
+  - 10
+  - 13
+  han_ngay: 32
+  ty_le: 1
+  kieu_khu:
+    cam: 3
+    thu: 3
+    dien: 2
+  hieu_ung:
+    ap_che: 2
+    cam_bay: 2
+    rut_mau: 1.5
+  thoat: cua_ra
+  loi: ev.nam_viet_that_son_loi
+  luat: phong_tui
+  dac_trung: mo_sup
+  nguoi:
+  - 2
+  - 3
+  loi_choi:
+    cam:
+      pha_co_quan: 0.35
+  dia_danh:
+    cua:
+    - Bắc Đẩu Thạch Môn
+    - Thất Sơn Mộ Khẩu
+    - Âm Phong Quan
+    cam:
+    - Thất Tinh Phá Giáp Đạo
+    - Huyền Âm Trận
+    - Cửu Khúc Mộ Đạo
+    thu:
+    - Thi Khôi Lỗi Thất
+    - Âm Linh Quật
+    - Tâm Ma Huyệt
+    dien:
+    - Chính Tẩm Cổ Điện
+    - Bích Họa Minh Thất
+    duoc:
+    - U Lan Âm Viên
+    - Thạch Quan Thảo Phố
+    duong:
+    - Thạch Tượng Trường Lang
+    - Linh Đăng Lộ
+    dan:
+    - Thủ Mộ Xá
+    - Đạo Mộ Cổ Trại
+    loi:
+    - Thất Tinh Huyền Cung
+    - Cổ Mộ Tâm Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.nam_viet_tp_tran_ngu_hanh_son
+      '2':
+      - item.nam_viet_dd_phu_cuu_thien_loi_van
+      '3':
+      - item.nam_viet_dp_hop_the_bao_dan
+      - item.nam_viet_ld_that_son_u_lan
+    kha_nghi: 5
+    bia:
+      so: 3
+      ten:
+      - Thất Tinh Mộ Bi
+      - Thủ Mộ Minh Văn
+      - Âm Dương Thạch Ký
+      loi:
+      - 'Bia đá đầu mộ: "Bảy ngọn núi ứng bảy sao, sao thứ tư ẩn giữ chìa khóa huyền
+        cung."'
+      - 'Chữ khắc ngược trên quan tài đá: "Kẻ tham tài chết dưới tên bay, kẻ tĩnh
+        tâm thấy cửa sinh."'
+      - 'Lời thề của đạo sĩ giữ mộ: "Chỉ người phá được tâm ma mới xứng lấy đan phương."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Thiên Xu Đài
+      - Ngọc Hành Đài
+      - Dao Quang Đài
+    thu_ve: enemy.nam_viet_hu_khong_tam_ma
+    loi_mo: Bảy ngọn linh đăng đồng loạt bùng sáng, nắp quan tài ngọc tự động trượt
+      mở.
+- id: ev.nam_viet_that_son_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: Thất Sơn Cổ Mộ
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+    - 8
+    the_luc:
+    - gia_dinh
+  requires:
+    dia_danh: dd.bi_canh_that_son_co_mo
+    canh_gioi: '>= 5'
+  limits:
+    hoi_chieu_nam: 7
+  text: 'Dưới chân bảy ngọn núi đá Thất Sơn, bảy khối cự thạch xếp theo thế Bắc Đẩu
+    bỗng đồng loạt rung chuyển, mở ra hành lang đá ngầm dẫn xuống Thất Sơn Cổ Mộ.
+    Khí tức trận pháp cổ xưa cùng âm hàn chi khí phả ra lạnh buốt sống lưng.
+
+    '
+  choices:
+  - text: Bước xuống bậc đá cổ tiến vào Thất Sơn Cổ Mộ
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_that_son
+  - text: Ghi nhớ trận đồ ngoài cửa mộ rồi tạm lùi
+    effects: []
+- id: ev.nam_viet_that_son_cam
+  kind: su_kien
+  weight: 0
+  ten: Mộ Đạo Thất Tinh Phá Giáp
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_that_son
+  text: 'Hành lang đá sâu hun hút khắc đầy phù chú trấn tà. Mỗi khi bước chân giẫm
+    lệch phiến đá, mũi tên kim khí từ hai bên vách tường lại bắn ra tua tủa như mưa.
+
+    '
+  choices:
+  - text: Tính toán phương vị Thất Tinh để lách qua cạm bẫy
+    check:
+      chi_so: ngo_tinh
+      do_kho: 26
+    success:
+    - tu_vi: 90
+    - stat:
+        ngo_tinh: 2
+    - log: Ngươi bước chuẩn xác theo thất tinh bộ pháp, toàn bộ cơ quan ngầm đều im
+        lìm.
+    failure:
+    - injury: 1
+    - time: 0.03
+    - log: Một phiến đá sụt xuống kích hoạt tiễn trận khiến ngươi bị thương nhẹ.
+  - text: Dùng Ngũ Hành Sơn Trận Bàn định trụ linh mạch hành lang
+    requires:
+      co_item: item.nam_viet_tp_tran_ngu_hanh_son
+    effects:
+    - tu_vi: 110
+    - stat:
+        dao_tam: 1
+    - log: Trận bàn phát sáng trấn áp toàn bộ cơ quan, ngươi đường hoàng tiến bước.
+  - text: Ném đá dò đường, thận trọng men theo mép tường vượt qua
+    effects:
+    - time: 0.03
+    - log: Ngươi dùng đá thử cơ quan từng bước một, bình an đi hết hành lang.
+- id: ev.nam_viet_that_son_thu
+  kind: su_kien
+  weight: 0
+  ten: Âm Thú Giữ Hành Lang Cổ Mộ
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_that_son
+  vars:
+    thu:
+      from: enemy
+      loai: yeu_thu
+      canh_gioi:
+      - 5
+      - 7
+      theo_dia_hinh: false
+  text: 'Giữa ngã ba mộ đạo tối om, đôi mắt đỏ rực của {thu} bỗng sáng rực lên. Bị
+    giam cầm trong cổ mộ hàng trăm năm khiến sát khí trên thân nó nặng nề hơn hẳn
+    đồng loại bên ngoài.
+
+    '
+  choices:
+  - text: Tiêu diệt {thu} mở đường tiến sâu vào cổ mộ
+    effects:
+    - combat: '{thu}'
+      muc: thuong
+    - tu_vi: 100
+      if: won
+    - linh_thach:
+        bac: 3
+      if: won
+    - log: '{thu} gục xuống hóa thành tro bụi, lộ ra rương đá chứa linh thạch.'
+      if: won
+    - injury: 1
+      if: lost
+    - log: Sát khí cổ mộ áp chế khiến ngươi bất lợi, đành rút nhanh về hành lang trước.
+      if: lost
+  - text: Lợi dụng bóng tối ẩn thân lướt qua
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_that_son_dien
+  kind: su_kien
+  weight: 0
+  ten: Tế Đàn Cổ Mộ Thất Sơn
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - dien
+    bi_canh:
+    - nam_viet_that_son
+  text: 'Bên trong một gian thạch điện phụ có đặt bảy ngọn đèn dầu bằng đồng xanh
+    chưa từng tắt suốt ngàn năm. Trên án đá giữa điện lưu lại một lá Cửu Thiên Lôi
+    Văn Phù cùng vài viên linh thạch thượng phẩm.
+
+    '
+  choices:
+  - text: Thu lấy Cửu Thiên Lôi Văn Phù và linh thạch trên án
+    effects:
+    - add_item: item.nam_viet_tp_phu_do_duong_nam_quan
+    - linh_thach:
+        bac: 3
+    - log: Ngươi thu hồi lôi phù cổ xưa cùng linh thạch, bảy ngọn đèn đồng dần dịu
+        xuống.
+  - text: Ngồi thiền bên đèn đồng lĩnh hội trận ý Thất Sơn
+    effects:
+    - tu_vi: 120
+    - stat:
+        than_thuc: 2
+        ngo_tinh: 2
+    - log: Ánh lửa ngàn năm soi rọi thức hải, ngộ tính và thần thức ngươi đều tinh
+        tiến.
+- id: ev.nam_viet_that_son_loi
+  kind: su_kien
+  weight: 0
+  ten: Chính Điện Thất Tinh Chủ Mộ
+  tags:
+    noi:
+    - bi_canh
+  text: 'Tại trung tâm Thất Sơn Cổ Mộ sừng sững cỗ quan tài đá khắc bảy ngôi sao Bắc
+    Đẩu. Vừa bước lên bậc thềm, Hư Không Tâm Ma ngưng tụ từ chấp niệm của chủ mộ ngàn
+    năm bỗng gầm thét lao tới đoạt xá!
+
+    '
+  choices:
+  - text: Trấn áp Hư Không Tâm Ma, đoạt lấy truyền thừa chủ mộ
+    effects:
+    - combat: enemy.nam_viet_hu_khong_tam_ma
+      muc: tinh_anh
+    - add_item: item.nam_viet_tp_tran_ngu_hanh_son
+      if: won
+    - add_item: item.nam_viet_dp_truong_sinh_thao_dan
+      if: won
+    - tu_vi: 13
+      if: won
+    - stat:
+        than_thuc: 3
+        ngo_tinh: 3
+      if: won
+    - log: Tâm ma tan biến thành đạo vận thuần khiết, ngươi thu được Ngũ Hành Sơn
+        Trận Bàn và Hợp Thể Bảo Đan!
+      if: won
+    - injury: 1
+      if: lost
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+      if: lost
+    - log: Tâm ma chấn động thần thức khiến ngươi buộc phải phá giới rút khỏi cổ mộ.
+      if: lost
+  - text: Kính cẩn bái vọng chủ mộ rồi rời khỏi mật điện
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi không quấy rầy giấc ngủ ngàn năm của tiền nhân, bình tĩnh rời khỏi
+        Thất Sơn Cổ Mộ.

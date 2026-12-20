@@ -1,0 +1,190 @@
+- id: npc.nam_viet_luyen_hu_an_si_bac_bo
+  loai: qua_duong
+  goi: ẩn sĩ Luyện Hư đất Bắc
+  que_id: dd.tan_vien
+  tuoi:
+  - 1200
+  - 3200
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 2
+    hiem: 1
+  dich: enemy.nam_viet_huyet_sat_ma_tu_bac_cuong
+  canh_gioi:
+  - 6
+  - 6
+  pham_chat: kha
+  the_luc:
+    tan_tu: 4
+    tong_mon: 1
+- id: npc.nam_viet_kiem_tien_hoanh_son
+  loai: qua_duong
+  goi: kiếm tiên Hoành Sơn
+  que_id: dd.yen_tu
+  tuoi:
+  - 2500
+  - 6500
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 1
+  dich: enemy.nam_viet_kiem_ma_co_than_hoanh_son
+  canh_gioi:
+  - 7
+  - 7
+  pham_chat: thien_tai
+  the_luc:
+    tan_tu: 3
+    tong_mon: 2
+- id: npc.nam_viet_dai_thua_tan_tu_thang_long
+  loai: qua_duong
+  goi: tán tu Đại Thừa thành Thăng Long
+  que_id: dd.thang_long
+  tuoi:
+  - 6000
+  - 14000
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 1
+    hiem: 1
+  dich: enemy.nam_viet_tan_tien_sa_doa_bach_dang
+  canh_gioi:
+  - 8
+  - 8
+  pham_chat: thien_kieu
+  the_luc:
+    tan_tu: 4
+    tai_cho: 1
+- id: npc.nam_viet_hoai_pho_van_ly_khach
+  loai: qua_duong
+  goi: vạn lý khách thương cảng Hoài Phố
+  que_id: dd.hoai_pho
+  tuoi:
+  - 1400
+  - 4800
+  tam_tinh:
+    trong_loi: 3
+    trong_nghia: 1
+    hiem: 1
+  dich: enemy.nam_viet_sa_doa_tang_lu_hai_van
+  canh_gioi:
+  - 6
+  - 7
+  pham_chat: kha
+  the_luc:
+    tan_tu: 3
+    gia_toc: 2
+- id: npc.nam_viet_hanh_gia_van_hai_deo
+  loai: qua_duong
+  goi: hành giả Vân Hải đèo Hải Vân
+  que_id: dd.hai_van
+  tuoi:
+  - 1500
+  - 5000
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 1
+  dich: enemy.nam_viet_sa_doa_tang_lu_hai_van
+  canh_gioi:
+  - 6
+  - 7
+  pham_chat: thien_tai
+  the_luc:
+    tong_mon: 3
+    tan_tu: 2
+- id: npc.nam_viet_dai_ngan_vu_su
+  loai: qua_duong
+  goi: cổ vu sư đại ngàn Tây Nguyên
+  que_id: dd.chu_yang_sin
+  tuoi:
+  - 1600
+  - 5500
+  tam_tinh:
+    hiem: 2
+    trong_loi: 2
+    trong_nghia: 1
+  dich: enemy.nam_viet_huyet_vu_ma_su_tay_nguyen
+  canh_gioi:
+  - 6
+  - 7
+  pham_chat: kha
+  the_luc:
+    tai_cho: 3
+    tan_tu: 2
+- id: npc.nam_viet_that_son_co_mo_hanh_gia
+  loai: qua_duong
+  goi: hành giả cổ mộ Thất Sơn
+  que_id: dd.that_son
+  tuoi:
+  - 1800
+  - 5200
+  tam_tinh:
+    hiem: 2
+    trong_nghia: 2
+    trong_loi: 1
+  dich: enemy.nam_viet_ta_tu_huyen_am_that_son
+  canh_gioi:
+  - 6
+  - 7
+  pham_chat: kha
+  the_luc:
+    tan_tu: 3
+    gia_toc: 1
+    tong_mon: 1
+- id: npc.nam_viet_u_minh_ma_tu_do_kiep
+  loai: qua_duong
+  goi: ma tu U Minh chờ độ kiếp
+  que_id: dd.u_minh
+  tuoi:
+  - 7000
+  - 15000
+  tam_tinh:
+    hiem: 3
+    trong_loi: 2
+  dich: enemy.nam_viet_u_minh_ma_ton_dai_thua
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 8
+  - 8
+  pham_chat: thien_tai
+  the_luc:
+    tong_mon_ma: 3
+    tan_tu: 2
+- id: npc.nam_viet_hai_thuong_hoang_sa
+  loai: qua_duong
+  goi: hải thương Luyện Hư vùng Hoàng Sa
+  que_id: dd.hoang_sa
+  tuoi:
+  - 1100
+  - 3000
+  tam_tinh:
+    trong_loi: 3
+    hiem: 1
+    trong_nghia: 1
+  dich: enemy.nam_viet_hai_tac_luyen_hu_bien_dong
+  canh_gioi:
+  - 6
+  - 6
+  pham_chat: kha
+  the_luc:
+    tan_tu: 3
+    tai_cho: 2
+- id: npc.nam_viet_truong_sa_hai_tien
+  loai: qua_duong
+  goi: hải tiên Đại Thừa ngoài Trường Sa
+  que_id: dd.truong_sa
+  tuoi:
+  - 4500
+  - 13000
+  tam_tinh:
+    trong_nghia: 2
+    trong_loi: 2
+    hiem: 1
+  dich: enemy.nam_viet_thai_co_kiem_ton_ta_dao
+  canh_gioi:
+  - 7
+  - 8
+  pham_chat: thien_kieu
+  the_luc:
+    tan_tu: 3
+    tong_mon: 2

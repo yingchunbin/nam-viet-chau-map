@@ -1,0 +1,224 @@
+- id: item.nam_viet_ds_com_lang_vong
+  ten: Cốm Làng Vòng
+  loai: dac_san
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - moc
+  dung:
+  - tu_vi: 3
+  - heal: 1
+  gia: 65
+  mo_ta: Hạt nếp non xanh ngọc gói trong lá sen thơm dịu đất Kinh Kỳ, dẻo thơm thanh khiết, giúp tu sĩ sơ kỳ dưỡng khí an thần sau mỗi buổi luyện công. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_tra_sen_ho_tay
+  ten: Trà Sen Hồ Tây
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - thuy
+  - moc
+  dung:
+  - stat:
+      dao_tam: 2
+      ngo_tinh: 1
+  - tu_luyen:
+      nam: 0.4
+      he_so: 1.2
+  gia: 320
+  mo_ta: Trà ướp trong nhụy sen bách diệp hái lúc tinh mơ trên mặt Hồ Tây, uống một chén khiến thần trí thanh minh, ngộ đạo thông suốt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_ruou_lang_van
+  ten: Rượu Làng Vân
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - hoa
+  - thuy
+  dung:
+  - stat:
+      can_cot: 2
+      khi_van: 1
+  gia: 240
+  mo_ta: Danh tửu ủ bằng men thuốc bắc cổ truyền vùng Kinh Bắc, vị êm mà hậu cay nồng, uống vào khí huyết sục sôi, tráng kiện gân cốt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_mat_ong_rung_u_minh
+  ten: Mật Ong Rừng U Minh
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - moc
+  - hoa
+  dung:
+  - heal: 2
+  - heal_breakthrough_scar: 2
+  gia: 290
+  mo_ta: Mật ong hoa tràm vàng óng kết tinh giữa rừng rậm U Minh, vị ngọt thanh mang linh khí thảo mộc, chuyên dùng điều hòa nội thương và làm dịu kinh mạch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_ruou_bau_da
+  ten: Rượu Bàu Đá
+  loai: dac_san
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - hoa
+  - kim
+  dung:
+  - stat:
+      can_cot: 3
+  - tu_luyen:
+      nam: 0.6
+      he_so: 1.35
+  gia: 680
+  mo_ta: Rượu chưng cất từ mạch nước ngầm Bàu Đá đất Bình Định, nồng độ hỏa linh khí cực cao, giúp thể tu và kiếm tu kích phát tiềm lực kinh mạch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_que_tra_my
+  ten: Quế Trà My Ngàn Năm
+  loai: dac_san
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - hoa
+  - moc
+  dung:
+  - heal: 3
+  - tu_vi: 8
+  gia: 820
+  mo_ta: Vỏ quế cổ thụ mọc trên đỉnh núi Trà My, mùi thơm cay ấm xua tan hàn khí, dùng luyện đan hay ngậm trực tiếp đều đại bổ nguyên dương. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_yen_sao_cu_lao_cham
+  ten: Yến Sào Cù Lao Chàm
+  loai: dac_san
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - phong
+  dung:
+  - heal: 4
+  - heal_breakthrough_scar: 2
+  - tho_nguyen: 40
+  gia: 2600
+  mo_ta: Tổ yến huyết kết trên vách đá cheo leo ngoài khơi Cù Lao Chàm, hấp thụ tinh hoa gió biển, bồi bổ nguyên khí và kéo dài thọ nguyên. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_sen_thap_muoi
+  ten: Liên Hoa Tháp Mười
+  loai: dac_san
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - moc
+  dung:
+  - stat:
+      dao_tam: 4
+      tam_ma: -4
+  - tu_vi: 12
+  gia: 2100
+  mo_ta: Đài sen hồng cổ thụ nở giữa đồng nước Đồng Tháp Mười, thanh lọc tạp niệm nơi thức hải và bồi tụ thủy linh khí tinh thuần. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_ngoc_trai_phu_quoc
+  ten: Ngọc Trai Phú Quốc
+  loai: dac_san
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - kim
+  dung:
+  - stat:
+      than_phap: 3
+      khi_van: 3
+  gia: 3200
+  mo_ta: Viên minh châu ánh hồng kết tụ dưới đáy biển Phú Quốc suốt trăm năm, mang theo thủy khí ôn hòa giúp thân pháp linh hoạt và tăng phúc duyên. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_tram_huong_khanh_hoa
+  ten: Trầm Hương Khánh Hòa
+  loai: dac_san
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  - am
+  dung:
+  - stat:
+      than_thuc: 4
+      dao_tam: 4
+      tam_ma: -6
+  gia: 7200
+  mo_ta: Kỳ nam thượng hạng kết tụ từ thân gió bầu bị thiên lôi đánh trúng ở rừng Khánh Hòa, đốt một mảnh nhỏ đủ trấn áp tâm ma và khai mở thần thức Nguyên Anh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_sam_ngoc_linh_dai_ngan
+  ten: Sâm Ngọc Linh Đại Ngàn
+  loai: dac_san
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  - tho
+  dung:
+  - tho_nguyen: 220
+  - heal_cell: 2
+  - stat:
+      can_cot: 5
+      dao_tam: 3
+  gia: 22000
+  mo_ta: Thần thảo mọc ẩn dưới tán rừng già đỉnh Ngọc Linh cao ngất mây xanh, sinh cơ bàng bạc giúp tu sĩ Hóa Thần tái tạo căn cốt và tăng mạnh thọ nguyên. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_huyen_moc_tra_tay_nguyen
+  ten: Huyền Mộc Trà Tây Nguyên
+  loai: dac_san
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - moc
+  - loi
+  dung:
+  - tu_luyen:
+      nam: 2.0
+      he_so: 1.55
+  - stat:
+      than_thuc: 5
+      ngo_tinh: 4
+  gia: 47500
+  mo_ta: Lá trà cổ thụ ngàn năm hấp thụ lôi khí trên cao nguyên bazan, giúp tu sĩ Luyện Hư giữ thần thức tỉnh táo giữa hư không loạn lưu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_san_ho_huyet_hoang_sa
+  ten: San Hô Huyết Hoàng Sa
+  loai: dac_san
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - thuy
+  - hoa
+  dung:
+  - stat:
+      can_cot: 6
+      khi_van: 4
+  - tho_nguyen: 260
+  gia: 57500
+  mo_ta: Nhánh san hô đỏ thẫm như huyết ngưng tụ ở rãnh sâu Hoàng Sa, dung hòa thủy hỏa linh khí để cường hóa nhục thân bậc Luyện Hư. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_long_dien_huong_truong_sa
+  ten: Long Diên Hương Trường Sa
+  loai: dac_san
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - thuy
+  - am
+  dung:
+  - stat:
+      than_thuc: 8
+      dao_tam: 8
+      tam_ma: -10
+  - tu_vi: 3
+  gia: 80000
+  mo_ta: Linh vật do kình ngư thượng cổ vùng Trường Sa lưu lại giữa biển khơi, hương thơm thấm thấu nguyên thần, trợ lực cực lớn cho bậc Hợp Thể. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_ngoc_tuy_con_lon
+  ten: Ngọc Tủy Côn Lôn
+  loai: dac_san
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - thuy
+  - tho
+  dung:
+  - tho_nguyen: 600
+  - stat:
+      can_cot: 10
+      dao_tam: 10
+      khi_van: 8
+  - heal_cell: 3
+  gia: 281000
+  mo_ta: Tinh túy địa mạch tích tụ vạn năm dưới đáy ngục Côn Lôn, trong suốt như băng ngọc, là chí bảo bổ sung thọ nguyên và căn cơ cho đại năng Đại Thừa. [Vật phẩm Mod Nam Việt]

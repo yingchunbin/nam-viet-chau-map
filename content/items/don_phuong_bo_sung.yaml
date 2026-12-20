@@ -1,0 +1,192 @@
+- id: item.nam_viet_bm_hong_bang_than_dinh_phuong
+  ten: Hồng Bàng Thần Đỉnh đồ phổ
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 0
+  day: dp.nam_viet_bm_hong_bang_than_dinh
+  gia: 80
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Hồng Bàng Thần Đỉnh, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_thanh_long_truc_kiem_phuong
+  ten: Thanh Long Trúc Kiếm đồ phổ
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 0
+  day: dp.nam_viet_bm_thanh_long_truc_kiem
+  gia: 80
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Thanh Long Trúc Kiếm, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_lac_long_giao_kinh_phuong
+  ten: Lạc Long Giao Kính đồ phổ
+  loai: don_phuong
+  pham_cap: 3
+  canh_gioi: 1
+  day: dp.nam_viet_bm_lac_long_giao_kinh
+  gia: 256
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Lạc Long Giao Kính, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_tan_vien_bach_ngoc_but_phuong
+  ten: Tản Viên Bạch Ngọc Bút đồ phổ
+  loai: don_phuong
+  pham_cap: 3
+  canh_gioi: 1
+  day: dp.nam_viet_bm_tan_vien_bach_ngoc_but
+  gia: 272
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Tản Viên Bạch Ngọc Bút, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_dong_son_loi_co_phuong
+  ten: Đông Sơn Lôi Cổ đồ phổ
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_bm_dong_son_loi_co
+  gia: 784
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Đông Sơn Lôi Cổ, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phu_dong_thiet_tien_phuong
+  ten: Phù Đổng Thiết Tiên đồ phổ
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_bm_phu_dong_thiet_tien
+  gia: 768
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Phù Đổng Thiết Tiên, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_linh_quy_tran_hai_an_phuong
+  ten: Linh Quy Trấn Hải Ấn đồ phổ
+  loai: don_phuong
+  pham_cap: 5
+  canh_gioi: 3
+  day: dp.nam_viet_bm_linh_quy_tran_hai_an
+  gia: 2560
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Linh Quy Trấn Hải Ấn, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_cuu_long_dinh_thuy_chau_phuong
+  ten: Cửu Long Định Thủy Châu đồ phổ
+  loai: don_phuong
+  pham_cap: 5
+  canh_gioi: 3
+  day: dp.nam_viet_bm_cuu_long_dinh_thuy_chau
+  gia: 2480
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Cửu Long Định Thủy Châu, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_van_xuan_huyen_bang_kiem_phuong
+  ten: Vạn Xuân Huyền Băng Kiếm đồ phổ
+  loai: don_phuong
+  pham_cap: 6
+  canh_gioi: 4
+  day: dp.nam_viet_bm_van_xuan_huyen_bang_kiem
+  gia: 6800
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Vạn Xuân Huyền Băng Kiếm, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phoi_huyet_ngoc_kiem_thai_phuong
+  ten: Huyết Ngọc Kiếm Thai đồ phổ
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_bm_phoi_huyet_ngoc_kiem_thai
+  gia: 704
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Huyết Ngọc Kiếm Thai, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_hoa_lu_chinh_khi_kiem_phuong
+  ten: Hoa Lư Chính Khí Kiếm đồ phổ
+  loai: don_phuong
+  pham_cap: 10
+  canh_gioi: 6
+  day: dp.nam_viet_bm_hoa_lu_chinh_khi_kiem
+  gia: 72000
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Hoa Lư Chính Khí Kiếm, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_thang_long_ngu_nhac_dinh_phuong
+  ten: Thăng Long Ngũ Nhạc Đỉnh đồ phổ
+  loai: don_phuong
+  pham_cap: 11
+  canh_gioi: 7
+  day: dp.nam_viet_bm_thang_long_ngu_nhac_dinh
+  gia: 176666
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Thăng Long Ngũ Nhạc Đỉnh, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_lac_viet_cuu_chau_kiem_phuong
+  ten: Lạc Việt Cửu Châu Kiếm đồ phổ
+  loai: don_phuong
+  pham_cap: 12
+  canh_gioi: 8
+  day: dp.nam_viet_bm_lac_viet_cuu_chau_kiem
+  gia: 338400
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Lạc Việt Cửu Châu Kiếm, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_hung_vuong_bat_quai_an_phuong
+  ten: Hùng Vương Bát Quái Ấn đồ phổ
+  loai: don_phuong
+  pham_cap: 12
+  canh_gioi: 8
+  day: dp.nam_viet_bm_hung_vuong_bat_quai_an
+  gia: 326400
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp rèn đúc Hùng Vương Bát Quái Ấn, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_song_bo_hoan_phuong
+  ten: Song Bổ Hoàn Phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 1
+  day: dp.nam_viet_song_bo_hoan
+  gia: 120
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Song Bổ Hoàn phương, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hoi_nguyen_tan_phuong
+  ten: Hồi Nguyên Tán Phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 1
+  day: dp.nam_viet_hoi_nguyen_tan
+  gia: 120
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Hồi Nguyên Tán phương, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_xa_dam_hoan_phuong
+  ten: Xà Đảm Hoàn phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 0
+  day: dp.nam_viet_xa_dam_hoan
+  gia: 80
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Xà Đảm Hoàn, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_nghich_menh_dan_phuong
+  ten: Nghịch Mệnh Đan Phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 1
+  day: dp.nam_viet_nghich_menh_dan
+  gia: 120
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Nghịch Mệnh Đan phương, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_thiet_huyet_tan_phuong
+  ten: Thiết Huyết Tán phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 0
+  day: dp.nam_viet_thiet_huyet_tan
+  gia: 80
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Thiết Huyết Tán, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_huyen_giap_cao_phuong
+  ten: Huyền Giáp Cao phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 0
+  day: dp.nam_viet_huyen_giap_cao
+  gia: 80
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Huyền Giáp Cao, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_co_co_dan_phuong
+  ten: Cố Cơ Đan Phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 1
+  day: dp.nam_viet_co_co_dan
+  gia: 120
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Cố Cơ Đan phương, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hoa_hu_dan_phuong
+  ten: Hóa Hư Đan phương
+  loai: don_phuong
+  pham_cap: 7
+  canh_gioi: 5
+  day: dp.nam_viet_hoa_hu_dan
+  gia: 28000
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Hóa Hư Đan, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hop_dao_linh_dan_phuong
+  ten: Hợp Đạo Linh Đan phương
+  loai: don_phuong
+  pham_cap: 10
+  canh_gioi: 6
+  day: dp.nam_viet_hop_dao_linh_dan
+  gia: 85000
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Hợp Đạo Linh Đan, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_cuu_chuyen_tien_dan_phuong
+  ten: Cửu Chuyển Tiên Đan phương
+  loai: don_phuong
+  pham_cap: 11
+  canh_gioi: 7
+  day: dp.nam_viet_cuu_chuyen_tien_dan
+  gia: 220000
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Cửu Chuyển Tiên Đan, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]

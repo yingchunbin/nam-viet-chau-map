@@ -1,0 +1,52 @@
+[
+  {
+    "id": "dai_viet",
+    "ten": "Đại Việt Cổ Quốc",
+    "ten_han": "大越古國",
+    "mo_ta": "Bắc Bộ và Thanh Hoa địa linh nhân kiệt, trung tâm văn hiến Thăng Long – Cổ Loa, núi Tản Viên và Yên Tử linh sơn.",
+    "nhan": [
+      925,
+      438
+    ]
+  },
+  {
+    "id": "hoan_thuan",
+    "ten": "Hoan Châu Thuận Hóa",
+    "ten_han": "歡州順化",
+    "mo_ta": "Dải đất miền Trung từ Hoan Châu đến Thuận Quảng, nơi có kinh thành Phú Xuân, Hoài Phố thương cảng và Ngũ Hành Sơn.",
+    "nhan": [
+      1217,
+      1505
+    ]
+  },
+  {
+    "id": "tay_nguyen",
+    "ten": "Đại Ngàn Tây Nguyên",
+    "ten_han": "大千西原",
+    "mo_ta": "Cao nguyên hùng vĩ trùng điệp đại ngàn, linh khí dày đặc, yêu thú hoành hành, ẩn giấu cổ tông và bí cảnh thượng cổ.",
+    "nhan": [
+      1450,
+      2345
+    ]
+  },
+  {
+    "id": "gia_dinh",
+    "ten": "Gia Định Cửu Long",
+    "ten_han": "嘉定九龍",
+    "mo_ta": "Vùng đất phương Nam trù phú với Gia Định thành, chín nhánh Cửu Long Giang, rừng U Minh và Thất Sơn huyền bí.",
+    "nhan": [
+      1017,
+      3115
+    ]
+  },
+  {
+    "id": "nam_hai",
+    "ten": "Nam Hải Hải Đảo",
+    "ten_han": "南海海島",
+    "mo_ta": "Quần đảo tiền tiêu giữa Biển Đông bao la: Phú Quốc, Côn Lôn, Vạn Lý Thạch Sàng Hoàng Sa và Nam Hải Long Cung Trường Sa.",
+    "nhan": [
+      2100,
+      2310
+    ]
+  }
+]

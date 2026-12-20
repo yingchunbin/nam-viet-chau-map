@@ -1,0 +1,746 @@
+id: nam_viet
+name: Nam Việt Tu Tiên
+version: 1.0.0
+api_version: 1
+author: Nam Việt Modding
+description: |
+  Bản đồ Nam Việt Châu từ Ải Nam Quan tới Cà Mau, Hoàng Sa, Trường Sa;
+  bổ sung 3 đại cảnh giới (Luyện Hư, Hợp Thể, Đại Thừa), 3 phẩm cấp (Hư phẩm, Đạo phẩm, Thượng Tiên phẩm),
+  công pháp, pháp khí, đan dược, yêu thú và chuỗi sự kiện Thiên Kiếp Đại Thừa.
+
+realms:
+  - id: luyen_hu
+    ten: Luyện Hư
+    thoNguyen: 4500
+    tuViMoiTieu: 12000
+    tiLeDotPha: 0.06
+    namXungKich: 25
+    mocBeQuan: [50, 200, 500, 1000, 2000]
+    tocDoDiLai: 45
+    tamDiLai: 600
+    cachDi: Phá không độn
+    yeuDan: item.nam_viet_yeu_dan_6
+  - id: hop_the
+    ten: Hợp Thể
+    thoNguyen: 9000
+    tuViMoiTieu: 32000
+    tiLeDotPha: 0.04
+    namXungKich: 50
+    mocBeQuan: [100, 400, 1000, 2000, 4000]
+    tocDoDiLai: 80
+    tamDiLai: 850
+    cachDi: Xé rách hư không
+    yeuDan: item.nam_viet_yeu_dan_7
+  - id: dai_thua
+    ten: Đại Thừa
+    thoNguyen: 18000
+    tuViMoiTieu: 80000
+    tiLeDotPha: 0.03
+    namXungKich: 100
+    mocBeQuan: [200, 800, 2000, 5000, 10000]
+    tocDoDiLai: 140
+    tamDiLai: 1200
+    cachDi: Ngự đạo nhi hành
+    yeuDan: item.nam_viet_yeu_dan_8
+
+grades:
+  - id: hu_pham
+    ten: Hư phẩm
+    mau: "#5b8fb9"
+    canhGioi: 6
+    heSo: 9
+    hoiPhanTram: 0.6
+    gia: [25000, 90000]
+    namLinhNgo: 30
+    batchYears: 3
+    rarity: 2
+  - id: dao_pham
+    ten: Đạo phẩm
+    mau: "#9b5de5"
+    canhGioi: 7
+    heSo: 14
+    hoiPhanTram: 0.7
+    gia: [80000, 250000]
+    namLinhNgo: 50
+    batchYears: 4
+    rarity: 3
+  - id: tien_pham
+    ten: Thượng Tiên phẩm
+    mau: "#f4a261"
+    canhGioi: 8
+    heSo: 22
+    hoiPhanTram: 0.8
+    gia: [220000, 700000]
+    namLinhNgo: 80
+    batchYears: 5
+    rarity: 4
+
+map:
+  base: map
+  seaBorderX: null
+  seaRoutes:
+    do_son_cat_ba:
+      ten: Đồ Sơn ↔ Đảo Cát Bà (Kết Đan)
+      ben: [dd.phuong_thi_do_son, dd.dao_cat_ba]
+      minRealm: 3
+      ltCost: 50
+    ha_tien_phu_quoc:
+      ten: Hà Tiên ↔ Phú Quốc (Nguyên Anh–Hóa Thần)
+      ben: [dd.ha_tien, dd.dao_phu_quoc]
+      minRealm: 4
+      ltCost: 120
+    hoai_pho_hoang_sa:
+      ten: Hoài Phố ↔ Hoàng Sa (Luyện Hư)
+      ben: [dd.hoai_pho, dd.hoang_sa]
+      minRealm: 6
+      ltCost: 650
+    gia_dinh_con_lon:
+      ten: Gia Định ↔ Côn Lôn (Luyện Hư)
+      ben: [dd.gia_dinh, dd.dao_con_lon]
+      minRealm: 6
+      ltCost: 650
+    gia_dinh_truong_sa:
+      ten: Gia Định ↔ Trường Sa (Đại Thừa)
+      ben: [dd.gia_dinh, dd.truong_sa]
+      minRealm: 8
+      ltCost: 1500
+    hoang_sa_truong_sa:
+      ten: Hoàng Sa ↔ Trường Sa (Hợp Thể–Đại Thừa)
+      ben: [dd.hoang_sa, dd.truong_sa]
+      minRealm: 7
+      ltCost: 1100
+    hoai_pho_ly_son:
+      ten: Hoài Phố ↔ Đảo Lý Sơn (Hóa Thần–Luyện Hư)
+      ben: [dd.hoai_pho, dd.dao_ly_son]
+      minRealm: 5
+      ltCost: 260
+    quy_nhon_truong_sa:
+      ten: Quy Nhơn ↔ Trường Sa (Hợp Thể–Đại Thừa)
+      ben: [dd.vinh_quy_nhon, dd.truong_sa]
+      minRealm: 7
+      ltCost: 1200
+    phu_quoc_tho_chu:
+      ten: Phú Quốc ↔ Đảo Thổ Chu (Hóa Thần)
+      ben: [dd.dao_phu_quoc, dd.dao_tho_chu]
+      minRealm: 5
+      ltCost: 220
+    nghe_tinh_quang_binh:
+      ten: Vùng Biển Nghệ Tĩnh ↔ Hải Vực Quảng Bình (Luyện Hư)
+      ben: [dd.vung_bien_nghe_tinh, dd.hai_vuc_quang_binh]
+      minRealm: 6
+      ltCost: 420
+    quang_binh_cua_tung:
+      ten: Hải Vực Quảng Bình ↔ Vùng Xoáy Cửa Tùng (Luyện Hư–Hợp Thể)
+      ben: [dd.hai_vuc_quang_binh, dd.vung_xoay_cua_tung]
+      minRealm: 6
+      ltCost: 500
+    cua_tung_hoang_sa:
+      ten: Vùng Xoáy Cửa Tùng ↔ Hải Trình Hoài Phố–Hoàng Sa (Luyện Hư)
+      ben: [dd.vung_xoay_cua_tung, dd.hai_trinh_hoai_pho_hoang_sa_1]
+      minRealm: 6
+      ltCost: 700
+
+balance:
+  combat.ENEMY_BASE_STAT.6: 24
+  combat.ENEMY_BASE_STAT.7: 30
+  combat.ENEMY_BASE_STAT.8: 32
+  cultivation.DAN_DIEN.6: 26
+  cultivation.DAN_DIEN.7: 42
+  cultivation.DAN_DIEN.8: 68
+  breakthrough.REALM_BREAKTHROUGH_BASE.6: 0.06
+  breakthrough.REALM_BREAKTHROUGH_BASE.7: 0.04
+  breakthrough.REALM_BREAKTHROUGH_BASE.8: 0.03
+  # Index 0-based (9, 10, 11) tương ứng với phẩm 10, 11, 12 (hu_pham, dao_pham, tien_pham);
+  # không đụng vào index 8 của phẩm 9 (PHAM_RESERVED cho bản 0.4).
+  economy.STOCK_BY_GRADE.9: 1
+  economy.STOCK_BY_GRADE.10: 1
+  economy.STOCK_BY_GRADE.11: 1
+  cultivation.LINH_LUC_CHUAN.6: 85
+  cultivation.LINH_LUC_CHUAN.7: 145
+  cultivation.LINH_LUC_CHUAN.8: 245
+  cultivation.REALM_CULTIVATION_PER_STAGE.6: 12000
+  cultivation.REALM_CULTIVATION_PER_STAGE.7: 32000
+  cultivation.REALM_CULTIVATION_PER_STAGE.8: 80000
+  cultivation.QI_SENSE_BY_REALM.6: 26
+  cultivation.QI_SENSE_BY_REALM.7: 42
+  cultivation.QI_SENSE_BY_REALM.8: 68
+  cultivation.EXPERIENCE_CAP.6: 40
+  cultivation.EXPERIENCE_CAP.7: 60
+  cultivation.EXPERIENCE_CAP.8: 90
+  combat.ENEMY_PIECE_FACTOR_BY_REALM.6: 1.28
+  combat.ENEMY_PIECE_FACTOR_BY_REALM.7: 1.48
+  combat.ENEMY_PIECE_FACTOR_BY_REALM.8: 1.5
+  combat.ENEMY_GRID_REALM_FACTOR.6: 0.44
+  combat.ENEMY_GRID_REALM_FACTOR.7: 0.45
+  combat.ENEMY_GRID_REALM_FACTOR.8: 0.42
+  combat.ENEMY_SKILL_GEAR_BY_REALM.6: 2
+  combat.ENEMY_SKILL_GEAR_BY_REALM.7: 2
+  combat.ENEMY_SKILL_GEAR_BY_REALM.8: 2
+  familiar.FAMILIAR_FEED_PRICE.6: 11000
+  familiar.FAMILIAR_FEED_PRICE.7: 32000
+  familiar.FAMILIAR_FEED_PRICE.8: 90000
+  familiar.FAMILIAR_FEED_STONE.6: 1.5
+  familiar.FAMILIAR_FEED_STONE.7: 1.75
+  familiar.FAMILIAR_FEED_STONE.8: 2.0
+  familiar.FAMILIAR_REVIVE_STONE.6: 36000
+  familiar.FAMILIAR_REVIVE_STONE.7: 108000
+  familiar.FAMILIAR_REVIVE_STONE.8: 320000
+  familiar.NPC_SENSE_BY_REALM.6: 36
+  familiar.NPC_SENSE_BY_REALM.7: 44
+  familiar.NPC_SENSE_BY_REALM.8: 54
+  travel.REALM_TRAVEL_SPEED.6: 45
+  travel.REALM_TRAVEL_SPEED.7: 80
+  travel.REALM_TRAVEL_SPEED.8: 140
+  economy.HE_SO_CONG_HIEN.6: 20
+  economy.HE_SO_CONG_HIEN.7: 28
+  economy.HE_SO_CONG_HIEN.8: 40
+  social.NPC_MISHAP_DEATH.6: 0.015
+  social.NPC_MISHAP_DEATH.7: 0.012
+  social.NPC_MISHAP_DEATH.8: 0.01
+
+script: main.js
+
+overrides:
+  - chain.lac_dao_thanh
+  - dac_trung.cho_phien
+  - dac_trung.dien_trang
+  - dac_trung.duoc_thon
+  - dac_trung.hoc_duong
+  - dac_trung.lang_chai
+  - dac_trung.lang_san
+  - dac_trung.lo_ren
+  - dac_trung.mieu_tho
+  - dac_trung.mo_quang
+  - dac_trung.song_bac
+  - dac_trung.tra_trang
+  - dac_trung.tran_bien
+  - dac_trung.tuu_phuong
+  - enemy.chuong_mon
+  - enemy.truong_lao
+  - ev.bc_bo_khoai_doi_le
+  - ev.bc_co_trong_tra
+  - ev.bc_gac_cong_dem_tuyet
+  - ev.bc_giao_hang_van_bao
+  - ev.bc_gioi_nghiem_luong
+  - ev.bc_khe_uoc_gia
+  - ev.bc_khe_uoc_van_bao
+  - ev.bc_luong_quan_thi
+  - ev.bc_minh_cho_bang
+  - ev.bc_thinh_cang_thi
+  - ev.bc_thinh_thuong_hoi
+  - ev.bc_tl_cg_bien_ai_cau_vien
+  - ev.bc_tl_cg_trieu_dinh_moi
+  - ev.bc_ung_kiem_phoi
+  - ev.bc_ung_te_khi
+  - ev.bc_ung_van_phong
+  - ev.bc_viem_cho_thao
+  - ev.ben_lac_khu
+  - ev.ben_ngao_duong
+  - ev.ben_vinh_trieu
+  - ev.bq_tt_bo_khoai_kham
+  - ev.bq_tt_linh_don_kham
+  - ev.cong_pha_dai_tong
+  - ev.cong_pha_son_mon
+  - ev.cong_pha_tong_mon
+  - ev.cung_duong_dao_quan
+  - ev.cung_duong_mieu_xa
+  - ev.cx_bia_kim_cuong
+  - ev.cx_bia_vong_hai
+  - ev.cx_lao_binh_ke_chuyen
+  - ev.cx_ngu_dan_dem_trieu
+  - ev.cx_ngu_to_tu
+  - ev.cx_so_tran_huyet_sat
+  - ev.dai_han_cuc_quang
+  - ev.dai_han_dai_canh
+  - ev.dai_han_thu_doi
+  - ev.dang_hoi_den_nguoc_dong
+  - ev.dang_hoi_khe_uoc
+  - ev.dc_bo_khoai_bat_nham
+  - ev.dc_co_trung_giang
+  - ev.dc_nghi_gian_te
+  - ev.dc_tram_thu_phi
+  - ev.di_bao_bang_hon_trung
+  - ev.di_bao_dan_coc
+  - ev.di_bao_hon_thap
+  - ev.di_bao_kiem_dai
+  - ev.di_bao_kiem_trach
+  - ev.di_bao_kim_dao_dien
+  - ev.di_bao_lan_dai
+  - ev.di_bao_tan_phong
+  - ev.di_bao_tien_van_dien
+  - ev.di_bao_tuyen_phong
+  - ev.di_bao_u_dien
+  - ev.di_bao_u_hon_dien
+  - ev.di_bao_van_dan_trung
+  - ev.di_bao_van_son
+  - ev.di_bao_xich_trung
+  - ev.di_bao_yeu_phong_mo
+  - ev.gia_toc_luong_ra_ai
+  - ev.gia_toc_minh_thu_phuong_nam
+  - ev.gia_toc_thinh_khe_uoc
+  - ev.gia_toc_ung_chao_loang
+  - ev.gia_toc_viem_than_tu_duong
+  - ev.hd_dao_chim_non_tren_ghenh
+  - ev.hd_ho_bia_tren_mai_rua
+  - ev.hd_ho_dan_dem_tren_nuoc
+  - ev.hd_rung_hac_mua_trang
+  - ev.hd_son_nui_don_dem
+  - ev.hoang_thanh_cau_mua
+  - ev.hoang_thanh_thu_cung_phung
+  - ev.hoc_duong_ban_de
+  - ev.hoc_duong_tang_thu
+  - ev.kdn_luong_dao_binh
+  - ev.kdn_thinh_ap_tieu
+  - ev.kdn_ung_bo_khoai_duoi
+  - ev.kdn_viem_thay_cung_nuoi_co
+  - ev.kinh_thinh_van_bao_khach_khanh
+  - ev.kinh_ung_the_gia_chon_phe
+  - ev.kn_ht_hoa_dam
+  - ev.kn_ht_huyet_te
+  - ev.kn_ht_xa_than
+  - ev.kn_ht_xac_truong_lao
+  - ev.kn_kd_mieu_xa
+  - ev.kn_kd_so_huyet
+  - ev.kn_kd_thuyen_dam
+  - ev.kn_na_huyet_tran
+  - ev.kn_na_lao_to
+  - ev.kn_na_to_kiem
+  - ev.kn_na_trieu_khu
+  - ev.kn_na_xa_nuong
+  - ev.lac_dao_mat_dam
+  - ev.lac_dao_thu_ben_kia
+  - ev.lb_dao_gia_quan_ai
+  - ev.ld_dan_ha_chan_cho
+  - ev.luong_chuong_ngan_chung
+  - ev.luong_den_do
+  - ev.luong_doi_dau_yeu
+  - ev.luong_le_te_quan
+  - ev.luong_ngoai_quan_ai
+  - ev.luong_trung_binh
+  - ev.mieu_tho_den_do
+  - ev.mieu_tho_thap_huong
+  - ev.mieu_tho_the_cau_khan
+  - ev.mieu_tho_tuong_nut
+  - ev.mieu_tho_xa_nuong
+  - ev.minh_bang_do_tham
+  - ev.minh_cau_ca_lo_bang
+  - ev.minh_chung_lo
+  - ev.minh_dai_canh
+  - ev.minh_dong_da_do
+  - ev.minh_khach_dong_cung
+  - ev.minh_khach_ke_thu
+  - ev.minh_lao_pha_bang
+  - ev.minh_linh_nho_nha
+  - ev.minh_luat_khach
+  - ev.minh_mieu_huyen_vu
+  - ev.minh_ngan_hac_tram_tran
+  - ev.minh_on_khong_qua_dem
+  - ev.minh_ro_tien_co
+  - ev.minh_rua_mac_can
+  - ev.minh_sinh_le_da_thu
+  - ev.minh_tam_bang
+  - ev.minh_tre_tap_giao
+  - ev.minh_tuan_bien
+  - ev.minh_vach_bang_lo_dien
+  - ev.minh_xe_tiep_te
+  - ev.mua_tin_dai_yeu
+  - ev.mua_tin_khe_uoc
+  - ev.mua_tin_que_mieu
+  - ev.mua_tin_xac_bang
+  - ev.nl_trung_co_su_doi_ruong
+  - ev.pn_quan_thu_thue
+  - ev.ruoc_than_cam_hoi
+  - ev.ruoc_than_kieu_nang
+  - ev.ruoc_than_ran_trang
+  - ev.ta_tu_long_tu
+  - ev.te_quan_linh_ve_an_co
+  - ev.te_quan_ten_khong_doc
+  - ev.te_quan_thieu_do_cung
+  - ev.than_thu_lan_dau_chan
+  - ev.than_thu_long_vay_luoi
+  - ev.than_thu_phuong_ngo_dong
+  - ev.than_thu_vu_da_lan
+  - ev.than_thu_vu_lai_do
+  - ev.thi_xac_than_lang
+  - ev.thinh_ban_tin
+  - ev.thinh_hai_than
+  - ev.thinh_hang_lau
+  - ev.thinh_khe_uoc
+  - ev.thinh_phong_tieu_an_cuoc
+  - ev.thinh_tien_mang
+  - ev.thinh_van_bao_cho_vay
+  - ev.tien_khoa_thi
+  - ev.tn_bo_khoai_bang_truy_na
+  - ev.tn_co_su_mieu
+  - ev.tn_ho_ve_thuong_hoi
+  - ev.tn_linh_don_ai_quan
+  - ev.tn_nuoc_truy_na
+  - ev.tp_me_tran_chan_duong
+  - ev.tran_bien_lua_hieu
+  - ev.tran_bien_quan_nhu
+  - ev.tru_ma_mieu_chuc_go_chuong
+  - ev.tt_bat_cuop_phu_nha
+  - ev.tt_bat_cuop_van_bao
+  - ev.tt_ho_tong_dich_tram
+  - ev.tt_ho_tong_tuan_bien
+  - ev.tt_ho_tong_van_bao
+  - ev.tt_ta_vat_chua
+  - ev.tt_thi_tu_dao_mo
+  - ev.tt_tru_yeu_lang_bay
+  - ev.tt_tru_yeu_tuyet_bang
+  - ev.tt_tru_yeu_xa_mieu
+  - ev.tt_truy_na_huyet_lenh
+  - ev.ung_cuu_hac
+  - ev.ung_luat_phu_thanh
+  - ev.ung_ngu_dan_vot_do
+  - ev.ung_thu_sinh
+  - ev.ung_to_mieu
+  - ev.ung_tu_bai
+  - ev.van_bao_phan_hoi
+  - ev.van_bao_phan_hoi_ngoai
+  - ev.viem_khat_thuc
+  - ev.viem_luc_soat_ta_vat
+  - ev.viem_mieu_than
+  - ev.viem_rung_thuoc
+  - ev.viem_ruoc_than
+  - ev.viem_su_tru_ta
+  - ev.vong_to_kiem_gay
+  - ev.vong_to_thich_khach
+  - ev.vong_to_truong_lao
+  - ev.vt_ht_chu_khao
+  - ev.vt_ht_so_khach_minh
+  - ev.vt_ht_xa_than
+  - ev.vt_tc_giam_khao
+  - ev.xt_dong_doi_dao_binh
+  - ev.xt_hop_niem_sap
+  - ev.xt_khe_uoc_dan_ha
+  - ev.xt_khoi_hieu_la
+  - ev.xt_lua_dai_tat
+  - ev.xt_mo_dung_doi_an
+  - ev.xt_mo_ong_duoi_tuyet
+  - ev.xt_so_bach_an
+  - ev.xt_so_binh_goi_ten
+  - ev.xt_trieu_binh_cu
+  - ev.xt_truy_con_tin
+  - ev.xt_tu_bai_lac_de
+  - ev.xt_xa_toc_doi_an
+  - haven.lac_khu
+  - haven.thien_du
+  - haven.thuy_cung
+  - haven.trieu_tieu
+  - item.am_diem_han_thi_chuong
+  - item.an_khoi_dot_sat
+  - item.au_duong_huong_hoa_kinh
+  - item.au_duong_linh_xa_thu
+  - item.bach_an_khoi_kinh
+  - item.bach_dao_khoi_lo
+  - item.bach_long_tran_quan_quyet
+  - item.bach_mai_han_huong_quyet
+  - item.bach_mai_khon_tran_ban
+  - item.bach_mai_tran_tam_quyet
+  - item.bach_nguyet_cam
+  - item.bach_nguyet_toai_am
+  - item.bach_thao_huong_nang
+  - item.bach_thu_huyet_chau
+  - item.bach_tuyet_kiem
+  - item.bang_nguyen_co_tien
+  - item.bang_tam_ti
+  - item.bich_lien_ho_phap
+  - item.bich_lien_toa
+  - item.bich_ngoc_ngung_doc_chi
+  - item.bich_ngoc_phu_but
+  - item.bich_truc_bi_giap
+  - item.bich_truc_phan_chan
+  - item.canh_trieu_ngan_chung
+  - item.chu_gia_xich_tuoc_chi
+  - item.chung_tinh_cung_nguyet
+  - item.co_lan_ngoc_tieu
+  - item.co_lan_tinh_tam_kinh
+  - item.co_long_hoa_huyet_kinh
+  - item.cong_ton_thiet_moc_thuan
+  - item.cot_lao_khon_hon
+  - item.cuu_cot_cau_hon
+  - item.cuu_cot_duong_hon_kinh
+  - item.cuu_cot_hon_co
+  - item.cuu_do_hac_thach_khai
+  - item.cuu_mai_ho_son_ky
+  - item.cuu_mai_tinh_toa_quyet
+  - item.dan_ha_bat_diet_kinh
+  - item.dan_ha_cuu_chuyen_kinh
+  - item.dan_ha_liet_diem_quyet
+  - item.dan_hoa_chi
+  - item.dang_cot_huyet_kinh
+  - item.dich_thi_loc_giac_cung
+  - item.doan_kim_liet_thu
+  - item.doan_mai_te_kich
+  - item.doan_mai_thu_linh
+  - item.doan_sinh_huyet_dao
+  - item.doan_thi_dan_khe_quyet
+  - item.doc_co_co_hanh_quyet
+  - item.doc_co_co_hong_kiem
+  - item.dong_phuong_han_nguyet_chi
+  - item.dong_phuong_ngung_suong_quyet
+  - item.gia_cat_bat_tran_ban
+  - item.gia_cat_vu_phien
+  - item.giao_huyet_doc_trao
+  - item.giao_tieu_sa
+  - item.ha_hau_lac_nhan_dao
+  - item.ha_hau_thu_tho_quyet
+  - item.ha_tien_dan_lo
+  - item.ha_tien_te_the_kinh
+  - item.hac_anh_phan_khong
+  - item.hac_van_duong_thu_kinh
+  - item.hac_van_toa_xa_lien
+  - item.hai_ngan_tran_phu
+  - item.han_chung_thiet_cot_cong
+  - item.han_chung_trao
+  - item.han_mai_tich_han_phu
+  - item.hien_vien_co_kiem_tue
+  - item.hien_vien_tran_nhac_kiem
+  - item.hoa_diep_dang
+  - item.hoa_duyen_kim_bat
+  - item.hoa_thien_ti_ba
+  - item.hoang_phu_le_phap_chuong
+  - item.hoang_phu_tran_quoc_dinh
+  - item.hoi_lo_luyen_doc_quyet
+  - item.hong_tran_dao_tam_kinh
+  - item.huyen_giap_cao
+  - item.huyen_vu_doi_son_quyen
+  - item.huyen_vu_thoai_giap
+  - item.huyen_vu_tran_hai_kinh
+  - item.huyet_dang_toa_cot
+  - item.huyet_luong_tran_quan_ky
+  - item.huyet_nguc_cot_dao
+  - item.huyet_sat_phan_thien_cong
+  - item.huyet_tran_phong_quan
+  - item.kim_cuong_bat_hoai_than
+  - item.kim_cuong_hang_ma_chuong
+  - item.kim_dao_doat_am
+  - item.kim_dao_hien_linh
+  - item.kim_dao_khu_khoi_lenh
+  - item.kim_dao_muc_thu_kinh
+  - item.kim_dao_thien_tam_kinh
+  - item.kim_dao_thien_truong
+  - item.kim_suong_luyen_khi_kinh
+  - item.kim_suong_pha_thuan_chuy
+  - item.kim_tuyet_thien_kinh
+  - item.kim_vu_sa_giap
+  - item.kinh_loi_kiem
+  - item.ky_nam_tram
+  - item.lac_thien_bat_dong_than
+  - item.lac_thien_doan_cot_kinh
+  - item.lau_gia_truc_lung
+  - item.le_tinh_hoa_lo_kinh
+  - item.le_tinh_ngoc_khue
+  - item.lenh_ho_an_duong_quyet
+  - item.lenh_ho_xich_huyet_dang
+  - item.lien_hoa_phi_hoan
+  - item.liet_an_nhan
+  - item.liet_an_tang_phong_quyet
+  - item.liet_duong_dang_du
+  - item.liet_lang_te_phe
+  - item.lieu_thi_phat_lieu_thu
+  - item.linh_kiem_dan_tam_kinh
+  - item.linh_van_dan_binh
+  - item.linh_van_ngung_dan_quyet
+  - item.loi_vu_xuyen_van
+  - item.long_boi_trong_kiem
+  - item.long_mach_duong_dan_kinh
+  - item.luu_lien_doan_giap
+  - item.luu_van_kiem_phap
+  - item.ly_thi_thu_huong_quyet
+  - item.ma_ho_doat_huyet_trao
+  - item.ma_ho_thon_sat_kinh
+  - item.ma_thi_truy_phong_tien
+  - item.mai_hoa_bao_phu
+  - item.me_tung_toa_co_tran
+  - item.mi_anh_toa_tam_dao
+  - item.mo_dung_pha_quan_kiem
+  - item.mo_dung_thanh_phong_kiem
+  - item.mong_ti_khoi_tuyen
+  - item.nam_cung_chi_thuy_kinh
+  - item.nam_cung_hoa_phong_thu
+  - item.ngan_ha_dao_quyen
+  - item.ngan_hac_kiem
+  - item.ngan_hac_phi_tien_kinh
+  - item.ngan_mong_khoi_kinh
+  - item.ngan_thien_chan_phach
+  - item.ngao_duong_han_trieu_chuong
+  - item.nghich_trieu_quyen
+  - item.ngoc_phu_phong_cam
+  - item.ngoc_toai_doc_bao
+  - item.ngu_gia_dang_bai
+  - item.ngu_to_te_dinh
+  - item.nguy_thi_pha_ta_kinh
+  - item.pham_am_chan_ma_cong
+  - item.phe_than_huyet_chuong
+  - item.phuc_ma_kim_cuong_quyen
+  - item.phuong_duc_doat_khi
+  - item.phuong_duc_kiem_tam_kinh
+  - item.phuong_linh_kiem
+  - item.phuong_thi_duc_hoa_cong
+  - item.phuong_vu_thien_phuong
+  - item.phuong_vu_tran_ky
+  - item.quy_tinh_dang
+  - item.quy_tinh_phe_hon
+  - item.quy_xa_trien_thu
+  - item.tam_hoi_chung_kiem
+  - item.tan_an_tang_co_kinh
+  - item.tan_an_tran_ky
+  - item.tan_duong_kiem
+  - item.tao_gia_nga_hot
+  - item.thai_chung_an_tinh_quyet
+  - item.thai_chung_doat_tinh
+  - item.thai_duong_doan_kim_kinh
+  - item.thai_duong_kim_luan
+  - item.thai_mai_toa_lien
+  - item.than_ha_thu_giap
+  - item.than_ha_xung_tran_hong
+  - item.thanh_ngoc_tinh_phu
+  - item.thanh_nguyet_doan_moc_quyet
+  - item.thanh_nguyet_toa
+  - item.thanh_van_duong_kiem_kinh
+  - item.thanh_van_kiem_phoi
+  - item.thanh_van_to_kiem
+  - item.thanh_van_van_kiem_quyet
+  - item.thau_thien_huyet_thu
+  - item.thich_khong_thien_dinh
+  - item.thich_khong_thien_truong
+  - item.thich_khong_xa_loi
+  - item.thien_ha_dao_huyen_kinh
+  - item.thien_ha_kiem
+  - item.thien_long_duoc_dinh
+  - item.thien_ngoc_doc_ho
+  - item.thien_ngoc_han_tuy_kinh
+  - item.thien_nhi_khoi_hach
+  - item.thiet_huyet_tan
+  - item.thiet_khoi_thu_quan
+  - item.thiet_thu_than
+  - item.thiet_thuoc_bi
+  - item.thuong_quan_phong_dang_quyet
+  - item.thuong_quan_xa_tac_an
+  - item.thuy_ha_ho_tam_kinh
+  - item.thuy_ha_luyen_than_kinh
+  - item.thuy_hac_cam_tam_kinh
+  - item.thuy_hac_cuu_am_tieu
+  - item.thuy_hac_kinh_khong
+  - item.thuy_hoa_giao_kiem
+  - item.tich_long_chan_hong
+  - item.tich_long_ngu_lang_kinh
+  - item.tien_dan_ho_menh_quyet
+  - item.tien_dan_luyen_the_kinh
+  - item.tien_dao_khoi_hach_lo
+  - item.tien_dao_khoi_tam_kinh
+  - item.tien_ngoc_phu_kinh
+  - item.tien_phach_phu_but
+  - item.tien_phach_tran_hon_phu
+  - item.tinh_phuong_ho_tran
+  - item.tinh_ta_dan_kiem
+  - item.toa_lang_kim_hoan
+  - item.tran_ai_kiem_tran
+  - item.trieu_am_toai_thach_quyen
+  - item.trieu_khu_co_giap
+  - item.trieu_khu_khoi_hach
+  - item.truong_ton_thu_chuyet_kinh
+  - item.tu_cot_doc_cham
+  - item.tu_cot_thuc_giap_cong
+  - item.tu_huyen_me_tran
+  - item.tu_huyen_tran_ky
+  - item.tu_khong_thanh_chuyen
+  - item.tu_kim_lien_dinh
+  - item.tu_lien_dan_tam_kinh
+  - item.tu_lien_hoa_doc_thu
+  - item.tu_ma_kim_toan_ban
+  - item.tu_ma_tu_tai_quyet
+  - item.tung_yen_mac
+  - item.tuy_hoa_doat_hon_dao
+  - item.tuyet_dao_bang_hoa_kinh
+  - item.tuyet_dao_phong_son_tran
+  - item.tuyet_lac_mai_kiem
+  - item.tuyet_lien_thien_truong
+  - item.u_chung_khu_thi_lenh
+  - item.u_chung_tran_thi_quyet
+  - item.uyen_uong_song_dao
+  - item.van_bang_thi_quan
+  - item.van_bao_tieu_hoan
+  - item.van_dao_phuc_ma_chuong
+  - item.van_dao_thu_doat
+  - item.van_dao_thu_lung
+  - item.van_hai_kiem_tran
+  - item.van_khoi_trieu_tong
+  - item.van_tinh_phu_vu
+  - item.van_vu_tay_cot_kinh
+  - item.van_vu_thoa_y
+  - item.vinh_trieu_kiem
+  - item.vong_hai_kiem_dien
+  - item.vu_van_ho_phu
+  - item.vu_van_thiet_ky_thuong
+  - item.vu_yen_xung_tran
+  - item.xa_cot_huyet_truong
+  - item.xa_dam_hoan
+  - item.xich_mong_phu_kinh
+  - item.yen_tran_thu_linh
+  - npc.a_man
+  - npc.am_cuu_u
+  - npc.bang_that
+  - npc.co_tan
+  - npc.do_thap_tam_nuong
+  - npc.doc_co_anh
+  - npc.ha_hau_nhu
+  - npc.ha_thanh_y
+  - npc.ha_tram
+  - npc.hach_lien_ho
+  - npc.han_thu_thanh
+  - npc.hua_tieu_an
+  - npc.hue_chan
+  - npc.hue_nghiem
+  - npc.kieu_vien_son
+  - npc.le_vo_thuong
+  - npc.lenh_ho_dat
+  - npc.lieu_tran
+  - npc.luc_tung_nien
+  - npc.minh_do
+  - npc.minh_phap
+  - npc.mo_dung_triet
+  - npc.nam_cung_linh
+  - npc.on_nhu_ngoc
+  - npc.pho_thanh_nghi
+  - npc.phu_son_lao_nhan
+  - npc.phung_tu_uyen
+  - npc.tan_mac
+  - npc.thac_bat_kinh
+  - npc.thac_bat_suong
+  - npc.thac_bat_thuong_hai
+  - npc.thach_kien
+  - npc.tham_kinh_loi
+  - npc.than_do_hoang
+  - npc.tong_ban_ha
+  - npc.tu_ma_lan
+  - npc.uy_tri_han
+  - npc.vien_giac
+  - npc.yen_bac_quy
+  - origin.con_buon
+  - origin.con_chau_tuan_bien
+  - origin.con_nuoi_mieu_than
+  - origin.con_quan_tu
+  - origin.con_tin_huyet_sat
+  - origin.hoc_do_dan_phong
+  - origin.linh_quan_ai
+  - origin.nguoi_giu_dai
+  - origin.thu_sinh_rot_khoa
+  - origin.tieu_sa_di
+  - the_luc.toc.bang
+  - the_luc.toc.giao
+  - the_luc.toc.hat
+  - the_luc.toc.ho
+  - the_luc.toc.ho_cop
+  - the_luc.toc.hung
+  - the_luc.toc.lang
+  - the_luc.toc.vien
+  - the_luc.toc.xa
+  - world.dai_han
+  - world.dang_hoi_luu_lien
+  - world.le_te_quan
+  - world.ruoc_than
+  - world.trieu_khu
+  - world.ung_vong_to

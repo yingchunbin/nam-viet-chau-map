@@ -1,0 +1,295 @@
+- id: ban_do_mau.nam_viet_u_minh
+  land: '#c6cfb8'
+  heightInk:
+  - 48
+  - 56
+  - 44
+  - 0.28
+  biomeWash: 0.32
+  outside:
+    kind: paper
+    color: '#d5dacb'
+  void: ink
+  reliefFilter: saturate(0.82) contrast(1.05)
+  paperGrain: 0.26
+  ink:
+  - 52
+  - 58
+  - 46
+  shore: rgba(52,58,46,0.9)
+  water:
+    fill: '#b6c2aa'
+    edge: rgba(52,58,46,0.85)
+  script: nam_viet_u_minh
+- id: ban_do.nam_viet_u_minh
+  ten: U Minh Độc Lâm
+  dat:
+    hinh: luc_dia
+  bang_tra: thu_coc
+  ho: true
+  song: 3
+  phong_cach: nam_viet_u_minh
+- id: bc.khuon.nam_viet_u_minh
+  ten: U Minh Độc Lâm
+  loai: ev.nam_viet_u_minh_cua
+  ban_do: ban_do.nam_viet_u_minh
+  so_khu:
+  - 8
+  - 12
+  han_ngay: 28
+  ty_le: 1
+  kieu_khu:
+    duoc: 3
+    thu: 3
+    cam: 1
+  thoat: cua_ra
+  loi: ev.nam_viet_u_minh_loi
+  luat: khi_khong_hoi
+  dac_trung: duoc_chin
+  nguoi:
+  - 2
+  - 3
+  hieu_ung:
+    hoa_doc: 2
+    rut_mau: 1.5
+    cam_bay: 1.5
+  dia_danh:
+    cua:
+    - Chướng Khí Lâm Khẩu
+    - Tràm Đen Môn
+    - Độc Vụ Quan
+    duoc:
+    - Huyết Tràm Dược Phố
+    - Độc Thảo Đầm
+    - Giải Độc Tuyền
+    thu:
+    - Mãng Xà Độc Đàm
+    - Cổ Trùng Sào
+    - Hồ Yêu Lâm
+    cam:
+    - Vạn Độc Mê Chướng Trận
+    - Cổ Độc Cấm Địa
+    dien:
+    - Độc Tông Phế Điện
+    - Luyện Cổ Thất
+    duong:
+    - Bùn Lầy Ám Đạo
+    - Tràm Cổ Kiều
+    dan:
+    - Dược Sư Độc Xá
+    - Thợ Săn Cổ Trại
+    loi:
+    - Độc Long Tâm Đàm
+    - Thiên Xà Cổ Đàn
+  co_duyen:
+    noi: an
+    vat:
+      '1':
+      - item.hoi_xuan_dan
+      '2':
+      - item.nam_viet_ong_tre_doc_tram
+      '3':
+      - item.nam_viet_km_u_minh_van_co_quyet
+      - item.nam_viet_ld_u_minh_huyet_tram
+    kha_nghi: 4
+    bia:
+      so: 3
+      ten:
+      - Vạn Độc Bi
+      - Huyết Tràm Ký
+      - Độc Tông Cổ Lục
+      loi:
+      - 'Bia gỗ tràm đen: "Nơi cây cỏ héo úa nhất chưa chắc độc, nơi hoa sặc sỡ mới
+        giấu tử khí."'
+      - 'Dòng chữ khắc trên mai rùa: "Độc cực sinh linh, lấy độc trị độc mới tìm thấy
+        bảo đàm."'
+      - 'Lời ghi chép của Độc Sư: "Theo bầy đom đóm xanh lúc sương xuống sẽ thoát
+        mê chướng."'
+    an_dai:
+      so: 3
+      can: 2
+      ten:
+      - Thanh Độc Đài
+      - Huyết Tràm Đài
+      - Cổ Vương Đài
+    thu_ve: enemy.nam_viet_cuu_vi_ho_ho_tay
+    loi_mo: Chướng khí xanh thẫm tản đi, giữa đầm tràm hiện ra hộp ngọc chống độc
+      chứa chân truyền.
+- id: ev.nam_viet_u_minh_cua
+  kind: bi_canh
+  tien_ich: true
+  nhom: tham_hiem
+  dia_diem: true
+  ten: U Minh Độc Lâm
+  tags:
+    noi:
+    - hoang_da
+    - bi_canh
+    canh_gioi:
+    - 3
+    - 5
+    the_luc:
+    - gia_dinh
+  limits:
+    hoi_chieu_nam: 7
+  text: 'Giữa rừng tràm U Minh âm u mù sương, nước đầm đen thẫm bỗng tách ra một lối
+    đi rải đầy rêu phát sáng. Làn chướng khí tím nhạt quẩn quanh thân cây cổ thụ báo
+    hiệu đây là cấm địa của các loài độc trùng và dị thảo ngàn năm.
+
+    '
+  choices:
+  - text: Vận chuyển linh lực hộ thể, bước vào U Minh Độc Lâm
+    effects:
+    - vao_bi_canh:
+        khuon: bc.khuon.nam_viet_u_minh
+  - text: Đứng ngoài quan sát chướng khí rồi rút lui
+    effects: []
+- id: ev.nam_viet_u_minh_duoc
+  kind: su_kien
+  weight: 0
+  ten: Đầm Lầy Độc Thảo
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - duoc
+    bi_canh:
+    - nam_viet_u_minh
+  vars:
+    thao:
+      from: item
+      loai: linh_duoc
+      canh_gioi:
+      - 0
+      - 1
+  text: 'Ven bờ đầm nước đen ngòm mọc lên một khóm {thao} ánh tím tuyệt đẹp, nhưng
+    xung quanh bao phủ một tầng độc vụ mỏng.
+
+    '
+  choices:
+  - text: Vận căn cốt kháng độc, thu hái {thao}
+    check:
+      chi_so: can_cot
+      do_kho: 15
+    success:
+    - add_item: '{thao}'
+    - add_item: item.hoi_xuan_dan
+    - tu_vi: 18
+    - log: Nhờ thể phách cường tráng, ngươi bình an hái được {thao} cùng một viên
+        Hồi Xuân Đan kết tinh bên rễ.
+    failure:
+    - injury: 1
+    - add_item: '{thao}'
+    - log: Chướng khí xâm nhập kinh mạch khiến ngươi hơi choáng váng, nhưng vẫn hái
+        được {thao}.
+  - text: Bỏ qua khóm thảo dược nguy hiểm này
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_u_minh_thu
+  kind: su_kien
+  weight: 0
+  ten: Mãng Xà Phục Kích
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - thu
+    bi_canh:
+    - nam_viet_u_minh
+  text: 'Từ trên tán cây tràm rậm rạp, một con Mãng Xà U Minh to bằng cột đình bất
+    ngờ lao xuống, nọc độc nhỏ xuống mặt bùn xèo xèo bốc khói!
+
+    '
+  choices:
+  - text: Nghênh chiến Mãng Xà U Minh
+    effects:
+    - combat: enemy.nam_viet_mang_xa_u_minh
+      muc: thuong
+    - tu_vi: 24
+      if: won
+    - linh_thach:
+        bac: 2.5
+      if: won
+    - log: Ngươi chém gục Mãng Xà U Minh, thu dọn chiến lợi phẩm trong đầm lầy.
+      if: won
+  - text: Dùng thân pháp thoát khỏi vòng vây
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_u_minh_cam
+  kind: su_kien
+  weight: 0
+  ten: Tàn Tích Cổ Độc Sư
+  tags:
+    noi:
+    - bi_canh
+    khu_bi_canh:
+    - cam
+    bi_canh:
+    - nam_viet_u_minh
+  text: 'Ẩn sau bụi rậm là túp lều đá của một vị Độc Sư tiền bối, trên bàn đá còn
+    lưu lại một ống tre chạm khắc tinh xảo và quyển bí kíp bọc da rắn.
+
+    '
+  choices:
+  - text: Dùng thần thức giải trừ độc cấm trên bàn đá
+    check:
+      chi_so: than_thuc
+      do_kho: 18
+    success:
+    - add_item: item.nam_viet_u_minh_doc_chuong_quyet
+    - add_item: item.nam_viet_ong_tre_doc_tram
+    - stat:
+        ngo_tinh: 2
+    - log: Độc cấm tan rã, ngươi thu được U Minh Độc Chướng Quyết và Ống Tre Độc Trâm!
+    failure:
+    - injury: 1
+    - log: Khói độc bùng lên khiến ngươi vội vàng lùi lại.
+  - text: Rời khỏi túp lều đá
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+- id: ev.nam_viet_u_minh_loi
+  kind: su_kien
+  weight: 0
+  ten: Độc Vương Tế Đàn
+  tags:
+    noi:
+    - bi_canh
+  text: 'Trung tâm U Minh Độc Lâm là một hòn đảo nhỏ nổi giữa đầm lầy ngũ sắc, nơi
+    ngự trị của một con Cửu Vĩ Hồ Hồ Tây tu luyện ngàn năm hấp thu linh khí đầm lầy.
+    Phía sau nó là cây U Minh Thiên Xà Trượng cắm sâu trên bệ đá phát ra hắc quang
+    rợn người.
+
+    '
+  choices:
+  - text: Quyết chiến đoạt lấy chí bảo U Minh Độc Lâm
+    effects:
+    - combat: enemy.nam_viet_cuu_vi_ho_ho_tay
+      muc: boss
+    - add_item: item.nam_viet_dd_pk_doc_nhan_co_binh
+      if: won
+    - add_item: item.nam_viet_dd_cp_co_doc_tam_kinh
+      if: won
+    - linh_thach:
+        bac: 4
+      if: won
+    - tu_vi: 50
+      if: won
+    - stat:
+        than_thuc: 2
+        dao_tam: 2
+      if: won
+    - log: Yêu thú đầu lĩnh bị khuất phục, ngươi rút lấy U Minh Thiên Xà Trượng và
+        công pháp trấn lâm!
+      if: won
+  - text: Không đối đầu trực diện, lặng lẽ lui ra
+    effects:
+    - ngay_bi_canh:
+        ngay: 0
+        xong: false
+    - log: Ngươi thu hồi linh lực, nhẹ nhàng rút khỏi vùng lõi độc lâm.

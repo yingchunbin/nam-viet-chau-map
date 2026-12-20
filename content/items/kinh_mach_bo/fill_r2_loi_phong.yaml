@@ -1,0 +1,1417 @@
+- id: item.nam_viet_km_r2c_01
+  ten: Tử Tiêu Lôi Kích Quyết
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh:
+  - XXX
+  - XXX
+  - X..
+  tag:
+  - loi_phap
+  - km_cg6
+  gia: 51000
+  chieu:
+    ten: Tử Tiêu Phá Không Lôi
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: sunder
+      turns: 2
+      chance: 0.75
+      ratio: 0.12
+    uy: 0.84
+    phi: 54
+  bi_dong:
+    chi_so:
+      than_phap: 7
+      dao_tam: 4
+    toc_do: 1.76
+  mo_ta: Tử Tiêu Lôi Kích Quyết là chiếc bảo đỉnh dành cho cảnh giới phá vỡ hư không, mang theo uy áp thiên kiếp khiến vạn vật phải cúi đầu, tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh. Vận chuyển chiêu thức Tử Tiêu Phá Không Lôi, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_02
+  ten: Cửu Tiêu Lôi Cổ
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh: &id001
+  - XX
+  - X.
+  tag:
+  - loi_phap
+  - trong_binh
+  - km_cg6
+  gia: 45000
+  chieu:
+    ten: Chấn Nhạc Kinh Lôi Âm
+    hoi: 0
+    dang: cong
+    scope: spread
+    effects:
+    - kind: slow
+      turns: 1
+      chance: 0.75
+    uy: 0.57
+    phi: 43
+  bi_dong:
+    chi_so:
+      can_cot: 2
+      than_thuc: 2
+    toc_do: 0.68
+  mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Cửu Tiêu Lôi Cổ, tiếng nổ kinh thiên động địa của lôi đình vạn quân liền bừng phát dữ dội. Vận chuyển chiêu thức Chấn Nhạc Kinh Lôi Âm, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_03
+  ten: Thái Ất Huyền Lôi Tâm Kinh
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh: &id004
+  - XX
+  - XX
+  tag:
+  - loi_phap
+  - dao_phap
+  - km_cg6
+  gia: 47000
+  linh_luc: 9.54
+  bi_dong:
+    chi_so:
+      ngo_tinh: 3
+      dao_tam: 2
+    khi_huyet: 0.064
+    toc_do: 1.04
+  mo_ta: Ẩn chứa tiếng nổ kinh thiên động địa của lôi đình vạn quân, chiếc bảo đỉnh Thái Ất Huyền Lôi Tâm Kinh giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với bậc Luyện Hư. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_04
+  ten: Ngũ Lôi Phiên Thiên Ấn
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh: &id005
+  - XXX
+  - .X.
+  tag:
+  - loi_phap
+  - km_cg6
+  gia: 49000
+  linh_luc: 6
+  bi_dong:
+    chi_so:
+      dao_tam: 2
+      than_thuc: 1
+    toc_do: 0.45
+  mo_ta: Ẩn chứa uy áp thiên kiếp khiến vạn vật phải cúi đầu, chiếc bảo đỉnh Ngũ Lôi Phiên Thiên Ấn tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_05
+  ten: Huyền Thiên Lôi Ngục Trận
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh:
+  - XXX
+  - XX.
+  tag:
+  - loi_phap
+  - tran_phap
+  - km_cg6
+  gia: 51000
+  chieu:
+    ten: Lôi Ngục Tỏa Thân
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.78
+    uy: 0.96
+    phi: 48
+  bi_dong:
+    chi_so:
+      dao_tam: 5
+      than_thuc: 2
+    toc_do: 1.19
+  mo_ta: Huyền Thiên Lôi Ngục Trận là chiếc bảo đỉnh dành cho bậc Luyện Hư, mang theo từng tia tử điện ngoằn ngoèo xé rách tầng mây, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Mỗi khi tung ra Lôi Ngục Tỏa Thân, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_06
+  ten: Lôi Trì Cửu Chuyển Đỉnh
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh: &id002
+  - XXX
+  - XXX
+  - XXX
+  tag:
+  - loi_phap
+  - km_cg6
+  gia: 57000
+  chieu:
+    ten: Lôi Quang Hộ Chủ
+    hoi: 1
+    dang: thu
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: reflect
+      turns: 2
+      chance: 1.0
+      ratio: 0.25
+    uy: 1.15
+    phi: 54
+  bi_dong:
+    chi_so:
+      can_cot: 6
+      dao_tam: 5
+    ho_the: 0.032
+  mo_ta: Lúc kích phát Lôi Quang Hộ Chủ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ tiếng sấm rền vang vọng từ chín tầng trời cao cùng sự tinh diệu của Lôi Trì Cửu Chuyển Đỉnh mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_07
+  ten: Cửu Thiên Lôi Đình Tổng Cương
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh: &id007
+  - XXXXX
+  - XXXXX
+  tag:
+  - loi_phap
+  - dao_phap
+  - km_cg6
+  gia: 60000
+  linh_luc: 9.9
+  bi_dong:
+    chi_so:
+      dao_tam: 5
+      khi_van: 3
+    khi_huyet: 0.104
+    toc_do: 1.24
+  mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Cửu Thiên Lôi Đình Tổng Cương, hào quang thần lôi thanh tẩy mọi uế khí trần gian liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_08
+  ten: Thiên Kiếp Lôi Châu Đồ
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  hinh: &id008
+  - XXXX
+  - XXXX
+  - XX..
+  tag:
+  - loi_phap
+  - km_cg6
+  gia: 62000
+  linh_luc: 6
+  bi_dong:
+    chi_so:
+      than_phap: 3
+      dao_tam: 2
+    khi_huyet: 0.068
+    toc_do: 0.23
+  mo_ta: Ẩn chứa hào quang thần lôi thanh tẩy mọi uế khí trần gian, chiếc bảo đỉnh Thiên Kiếp Lôi Châu Đồ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với cường giả Luyện Hư. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_09
+  ten: Thái Thanh Thần Lôi Chỉ
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh:
+  - X
+  - X
+  - X
+  tag:
+  - loi_phap
+  - km_cg7
+  gia: 140000
+  chieu:
+    ten: Thái Thanh Lôi Chỉ
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      chance: 0.78
+      ratio: 0.22
+    uy: 0.75
+    phi: 73
+  bi_dong:
+    chi_so:
+      than_phap: 3
+      dao_tam: 3
+    toc_do: 1.05
+  mo_ta: Vận chuyển chiêu thức Thái Thanh Lôi Chỉ, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ tiếng nổ kinh thiên động địa của lôi đình vạn quân cùng sự tinh diệu của Thái Thanh Thần Lôi Chỉ mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_10
+  ten: Tử Điện Lôi Xà Tiên
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh: *id001
+  tag:
+  - loi_phap
+  - kiem
+  - km_cg7
+  gia: 145000
+  chieu:
+    ten: Lôi Xà Quấn Thân
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 0.96
+    phi: 73
+  bi_dong:
+    chi_so:
+      than_phap: 3
+      than_thuc: 3
+    toc_do: 1.05
+  mo_ta: Mỗi khi tung ra Lôi Xà Quấn Thân, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ tiếng sấm rền vang vọng từ chín tầng trời cao cùng sự tinh diệu của Tử Điện Lôi Xà Tiên mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_11
+  ten: Đô Thiên Thần Lôi Tâm Quyết
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh:
+  - XXX
+  - XXX
+  tag:
+  - loi_phap
+  - dao_phap
+  - km_cg7
+  gia: 150000
+  linh_luc: 15.12
+  bi_dong:
+    chi_so:
+      ngo_tinh: 8
+      dao_tam: 6
+    khi_huyet: 0.134
+    toc_do: 1.9
+  mo_ta: Từng đường nét trên Đô Thiên Thần Lôi Tâm Quyết đều phảng phất hào quang thần lôi thanh tẩy mọi uế khí trần gian, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_12
+  ten: Lôi Công Chấn Nhạc Chùy
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh:
+  - XXX
+  - XXX
+  tag:
+  - loi_phap
+  - trong_binh
+  - km_cg7
+  gia: 153000
+  linh_luc: 9
+  bi_dong:
+    chi_so:
+      can_cot: 5
+      dao_tam: 3
+    toc_do: 0.61
+  mo_ta: Từng đường nét trên Lôi Công Chấn Nhạc Chùy đều phảng phất tiếng nổ kinh thiên động địa của lôi đình vạn quân, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_13
+  ten: Cửu Tiêu Lôi Bạo Kiếm Điển
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh:
+  - XXX
+  - X.X
+  - XX.
+  tag:
+  - loi_phap
+  - kiem
+  - km_cg7
+  gia: 163000
+  chieu:
+    ten: Cửu Tiêu Lôi Bạo Trảm
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 2
+      chance: 0.75
+      ratio: 0.14
+    uy: 0.5
+    phi: 91
+  bi_dong:
+    chi_so:
+      than_phap: 10
+      than_thuc: 6
+    toc_do: 2.74
+  mo_ta: Ẩn chứa uy áp thiên kiếp khiến vạn vật phải cúi đầu, bộ kiếm quyết Cửu Tiêu Lôi Bạo Kiếm Điển chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với bậc Hợp Thể. Vận chuyển chiêu thức Cửu Tiêu Lôi Bạo Trảm, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_14
+  ten: Vạn Lôi Tụ Linh Đỉnh
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh: &id006
+  - XXX
+  - XXX
+  tag:
+  - loi_phap
+  - km_cg7
+  gia: 165000
+  chieu:
+    ten: Vạn Lôi Qui Nguyên
+    hoi: 1
+    dang: hoi_phuc
+    scope: self
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.25
+    uy: 1.11
+    phi: 89
+  bi_dong:
+    chi_so:
+      can_cot: 6
+      dao_tam: 4
+    khi_huyet: 0.095
+  mo_ta: Từng đường nét trên Vạn Lôi Tụ Linh Đỉnh đều phảng phất luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_15
+  ten: Hỗn Nguyên Thiên Lôi Trận Đồ
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh: *id002
+  tag:
+  - loi_phap
+  - tran_phap
+  - km_cg7
+  gia: 175000
+  chieu:
+    ten: Thiên Lôi Phá Giới
+    hoi: 2
+    dang: cong
+    scope: spread
+    effects:
+    - kind: charge
+      turns: 2
+      chance: 1.0
+      ratio: 0.45
+    uy: 0.72
+    phi: 91
+  bi_dong:
+    chi_so:
+      dao_tam: 13
+      ngo_tinh: 8
+    toc_do: 3.53
+  mo_ta: Từng đường nét trên Hỗn Nguyên Thiên Lôi Trận Đồ đều phảng phất tia chớp xanh tím mang theo sức mạnh phá hủy, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_16
+  ten: Thái Sơ Thần Lôi Đạo Tàng
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh: &id003
+  - XXXX
+  - XXXX
+  - XXXX
+  tag:
+  - loi_phap
+  - dao_phap
+  - km_cg7
+  gia: 193000
+  linh_luc: 15.68
+  bi_dong:
+    chi_so:
+      dao_tam: 8
+      ngo_tinh: 6
+    khi_huyet: 0.14
+    toc_do: 1.92
+  mo_ta: Ẩn chứa uy áp thiên kiếp khiến vạn vật phải cúi đầu, chiếc bảo đỉnh Thái Sơ Thần Lôi Đạo Tàng tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_17
+  ten: Cửu Châu Chấn Lôi Phiên
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - loi
+  hinh: *id003
+  tag:
+  - loi_phap
+  - km_cg7
+  gia: 200000
+  linh_luc: 8.92
+  bi_dong:
+    chi_so:
+      dao_tam: 5
+      khi_van: 4
+    ho_the: 0.05
+    toc_do: 0.41
+  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hào quang thần lôi thanh tẩy mọi uế khí trần gian cùng sự tinh diệu của Cửu Châu Chấn Lôi Phiên mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_18
+  ten: Thiên Kiếp Đoạn Hồn Chỉ
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh:
+  - XX
+  - X.
+  tag:
+  - loi_phap
+  - km_cg8
+  gia: 370000
+  chieu:
+    ten: Đoạn Hồn Tử Lôi
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: decay
+      turns: 2
+      chance: 0.8
+      ratio: 0.25
+    uy: 0.75
+    phi: 116
+  bi_dong:
+    chi_so:
+      than_phap: 5
+      dao_tam: 4
+    toc_do: 1.62
+  mo_ta: Ẩn chứa tia chớp xanh tím mang theo sức mạnh phá hủy, bí pháp Thiên Kiếp Đoạn Hồn Chỉ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với bậc Đại Thừa. Vận chuyển chiêu thức Đoạn Hồn Tử Lôi, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_19
+  ten: Huyền Thiên Lôi Linh Kính
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id001
+  tag:
+  - loi_phap
+  - km_cg8
+  gia: 380000
+  chieu:
+    ten: Lôi Kính Phản Chiếu
+    hoi: 3
+    dang: thu
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 1.0
+      ratio: 0.3
+    uy: 1.04
+    phi: 123
+  bi_dong:
+    chi_so:
+      can_cot: 3
+      dao_tam: 3
+    ho_the: 0.055
+  mo_ta: Không chỉ dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, Huyền Thiên Lôi Linh Kính còn gợi lên từng tia tử điện ngoằn ngoèo xé rách tầng mây khiến người chứng kiến phải kinh ngạc. Lúc kích phát Lôi Kính Phản Chiếu, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_20
+  ten: Hỗn Độn Thần Lôi Chân Kinh
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id004
+  tag:
+  - loi_phap
+  - dao_phap
+  - km_cg8
+  gia: 390000
+  linh_luc: 23.76
+  bi_dong:
+    chi_so:
+      dao_tam: 7
+      ngo_tinh: 5
+    khi_huyet: 0.104
+    toc_do: 2.55
+  mo_ta: Ẩn chứa tiếng nổ kinh thiên động địa của lôi đình vạn quân, chiếc bảo đỉnh Hỗn Độn Thần Lôi Chân Kinh tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_21
+  ten: Tử Tiêu Lôi Ngục Chung
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id005
+  tag:
+  - loi_phap
+  - trong_binh
+  - km_cg8
+  gia: 395000
+  linh_luc: 14
+  bi_dong:
+    chi_so:
+      dao_tam: 4
+      than_thuc: 3
+    khi_huyet: 0.104
+    toc_do: 1.06
+  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ lôi quang chói lòa lóe sáng trong chớp mắt cùng sự tinh diệu của Tử Tiêu Lôi Ngục Chung mà tu sĩ Phá Hư kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_22
+  ten: Cửu Tiêu Thần Lôi Trảm Pháp
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: &id010
+  - .X.
+  - XXX
+  - .X.
+  tag:
+  - loi_phap
+  - kiem
+  - km_cg8
+  gia: 405000
+  chieu:
+    ten: Thần Lôi Tề Phát
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      chance: 0.8
+      ratio: 0.28
+    uy: 0.45
+    phi: 116
+  bi_dong:
+    chi_so:
+      than_phap: 9
+      than_thuc: 7
+    toc_do: 2.86
+  mo_ta: Ẩn chứa tia chớp xanh tím mang theo sức mạnh phá hủy, chiếc bảo đỉnh Cửu Tiêu Thần Lôi Trảm Pháp chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Thần Lôi Tề Phát, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_23
+  ten: Thái Cổ Lôi Đế Kích
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id006
+  tag:
+  - loi_phap
+  - trong_binh
+  - km_cg8
+  gia: 420000
+  chieu:
+    ten: Lôi Đế Định Thân
+    hoi: 3
+    dang: khong_che
+    scope: single
+    controlTurns: 2
+    controlChance: 0.8
+    uy: 1.28
+    phi: 149
+  bi_dong:
+    chi_so:
+      can_cot: 12
+      than_phap: 9
+    toc_do: 3.63
+  mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Thái Cổ Lôi Đế Kích, hào quang thần lôi thanh tẩy mọi uế khí trần gian liền bừng phát dữ dội. Mỗi khi tung ra Lôi Đế Định Thân, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_24
+  ten: Vô Thượng Thiên Kiếp Đồ
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id002
+  tag:
+  - loi_phap
+  - tran_phap
+  - km_cg8
+  gia: 440000
+  chieu:
+    ten: Thiên Kiếp Tẩy Tủy
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 1.0
+    uy: 1.15
+    phi: 128
+  bi_dong:
+    chi_so:
+      dao_tam: 15
+      khi_van: 9
+    khi_huyet: 0.206
+  mo_ta: Ẩn chứa lôi quang chói lòa lóe sáng trong chớp mắt, bức đạo đồ Vô Thượng Thiên Kiếp Đồ mượn quy luật trận pháp để khống chế cục diện chiến trường, đặc biệt phù hợp với bậc Đại Thừa. Khi thi triển Thiên Kiếp Tẩy Tủy, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_25
+  ten: Đại Đạo Lôi Nguyên Tổng Quyển
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: &id009
+  - XXXX
+  - XXXX
+  - XXX.
+  tag:
+  - loi_phap
+  - dao_phap
+  - km_cg8
+  gia: 460000
+  linh_luc: 24.64
+  bi_dong:
+    chi_so:
+      ngo_tinh: 13
+      dao_tam: 10
+    khi_huyet: 0.201
+    toc_do: 3.02
+  mo_ta: Từng đường nét trên Đại Đạo Lôi Nguyên Tổng Quyển đều phảng phất hào quang thần lôi thanh tẩy mọi uế khí trần gian, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_26
+  ten: Huyền Hoàng Lôi Trì Ấn
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id003
+  tag:
+  - loi_phap
+  - km_cg8
+  gia: 480000
+  linh_luc: 14.01
+  bi_dong:
+    chi_so:
+      dao_tam: 8
+      can_cot: 7
+    ho_the: 0.08
+    toc_do: 0.66
+  mo_ta: Không chỉ tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, Huyền Hoàng Lôi Trì Ấn còn gợi lên lôi quang chói lòa lóe sáng trong chớp mắt khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_27
+  ten: Cửu Thiên Thần Lôi Bảo Tháp
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - loi
+  hinh: *id003
+  tag:
+  - loi_phap
+  - km_cg8
+  gia: 500000
+  chieu:
+    ten: Lôi Tháp Trấn Ma
+    hoi: 0
+    dang: cong
+    scope: spread
+    effects:
+    - kind: empower
+      turns: 2
+      chance: 0.9
+      ratio: 0.25
+    uy: 0.6
+    phi: 155
+  bi_dong:
+    chi_so:
+      dao_tam: 24
+      than_thuc: 18
+    toc_do: 7.26
+  mo_ta: Ẩn chứa tiếng sấm rền vang vọng từ chín tầng trời cao, chiếc bảo đỉnh Cửu Thiên Thần Lôi Bảo Tháp giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Lôi Tháp Trấn Ma, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_28
+  ten: Thanh Phong Trảm Nguyệt Quyết
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh:
+  - .X.
+  - XXX
+  - .X.
+  tag:
+  - phong_phap
+  - kiem
+  - km_cg6
+  gia: 42000
+  chieu:
+    ten: Thanh Phong Đoạn Ảnh
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: bleed
+      turns: 2
+      chance: 0.75
+      ratio: 0.14
+    uy: 0.78
+    phi: 49
+  bi_dong:
+    chi_so:
+      than_phap: 5
+      than_thuc: 2
+    toc_do: 1.19
+  mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Thanh Phong Trảm Nguyệt Quyết còn gợi lên thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Thanh Phong Đoạn Ảnh, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, xé toạc phòng tuyến khiến đối phương tổn thương huyết mạch nặng nề. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_29
+  ten: Lăng Ba Phất Trần
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh: *id001
+  tag:
+  - phong_phap
+  - km_cg6
+  gia: 45000
+  chieu:
+    ten: Ngự Phong Hoán Vũ
+    hoi: 2
+    dang: thu
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: haste
+      turns: 2
+      chance: 1.0
+    uy: 1.04
+    phi: 43
+  bi_dong:
+    chi_so:
+      than_phap: 2
+      dao_tam: 2
+    toc_do: 0.68
+  mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Lăng Ba Phất Trần, làn gió thanh nhẹ lướt qua không để lại dấu vết liền bừng phát dữ dội. Lúc kích phát Ngự Phong Hoán Vũ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_30
+  ten: Cửu Thiên Thanh Phong Tâm Kinh
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh: *id004
+  tag:
+  - phong_phap
+  - dao_phap
+  - km_cg6
+  gia: 47000
+  linh_luc: 9.54
+  bi_dong:
+    chi_so:
+      than_phap: 3
+      ngo_tinh: 2
+    khi_huyet: 0.064
+    toc_do: 1.04
+  mo_ta: Cửu Thiên Thanh Phong Tâm Kinh là quyển chân kinh dành cho cảnh giới phá vỡ hư không, mang theo thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_31
+  ten: Bát Quái Phong Ấn Phiến
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh: *id005
+  tag:
+  - phong_phap
+  - km_cg6
+  gia: 49000
+  linh_luc: 6
+  bi_dong:
+    chi_so:
+      than_phap: 2
+      khi_van: 1
+    toc_do: 0.45
+  mo_ta: Không chỉ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, Bát Quái Phong Ấn Phiến còn gợi lên tiếng gió rít lạnh lẽo bên tai như lời cảnh báo khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_32
+  ten: Cuồng Phong Bạo Vũ Trận
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh:
+  - XXX
+  - X.X
+  - XX.
+  tag:
+  - phong_phap
+  - tran_phap
+  - km_cg6
+  gia: 51000
+  chieu:
+    ten: Phong Toàn Tỏa Hồn
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.78
+    uy: 1.07
+    phi: 54
+  bi_dong:
+    chi_so:
+      than_phap: 7
+      dao_tam: 4
+    toc_do: 1.76
+  mo_ta: Ẩn chứa làn gió thanh nhẹ lướt qua không để lại dấu vết, bí pháp Cuồng Phong Bạo Vũ Trận bày binh bố trận ngay trong từng đường vận chuyển linh lực, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Mỗi khi tung ra Phong Toàn Tỏa Hồn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_33
+  ten: Thiên Phong Thanh Tịnh Bình
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh: *id002
+  tag:
+  - phong_phap
+  - km_cg6
+  gia: 57000
+  chieu:
+    ten: Thanh Phong Phất Thể
+    hoi: 1
+    dang: hoi_phuc
+    scope: self
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.22
+    uy: 1.15
+    phi: 54
+  bi_dong:
+    chi_so:
+      can_cot: 5
+      than_phap: 4
+    khi_huyet: 0.104
+  mo_ta: Không chỉ tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, Thiên Phong Thanh Tịnh Bình còn gợi lên tiếng gió rít lạnh lẽo bên tai như lời cảnh báo khiến người chứng kiến phải kinh ngạc. Khi thi triển Thanh Phong Phất Thể, dòng sinh khí ấm áp liền thu liễm vào nội tại để bảo toàn bản tôn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_34
+  ten: Hạo Thiên Ngự Phong Tổng Quyết
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh: *id007
+  tag:
+  - phong_phap
+  - dao_phap
+  - km_cg6
+  gia: 60000
+  linh_luc: 9.9
+  bi_dong:
+    chi_so:
+      than_phap: 5
+      dao_tam: 3
+    khi_huyet: 0.104
+    toc_do: 1.24
+  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ làn gió thanh nhẹ lướt qua không để lại dấu vết cùng sự tinh diệu của Hạo Thiên Ngự Phong Tổng Quyết mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_35
+  ten: Thiên Bằng Phá Không Dực
+  loai: phap_khi
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - phong
+  hinh: *id008
+  tag:
+  - phong_phap
+  - km_cg6
+  gia: 62000
+  linh_luc: 6
+  bi_dong:
+    chi_so:
+      than_phap: 5
+      khi_van: 1
+    toc_do: 0.3
+  mo_ta: Không chỉ dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, Thiên Bằng Phá Không Dực còn gợi lên vòng xoáy khí lưu xoay chuyển khôn lường khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_36
+  ten: Vô Ảnh Tật Phong Kiếm Quyết
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh:
+  - XXXX
+  - .XX.
+  tag:
+  - phong_phap
+  - kiem
+  - km_cg7
+  gia: 140000
+  chieu:
+    ten: Vô Ảnh Đoạt Mệnh
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: sunder
+      turns: 2
+      chance: 0.78
+      ratio: 0.14
+    uy: 0.8
+    phi: 88
+  bi_dong:
+    chi_so:
+      than_phap: 9
+      than_thuc: 5
+    toc_do: 2.35
+  mo_ta: Ẩn chứa bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, bộ kiếm quyết Vô Ảnh Tật Phong Kiếm Quyết rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Vận chuyển chiêu thức Vô Ảnh Đoạt Mệnh, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_37
+  ten: Cửu Tiêu Phá Phong Đao
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh: *id001
+  tag:
+  - phong_phap
+  - dao
+  - km_cg7
+  gia: 145000
+  chieu:
+    ten: Phá Phong Cuồng Trảm
+    hoi: 0
+    dang: cong
+    scope: spread
+    effects:
+    - kind: bleed
+      turns: 2
+      chance: 0.75
+      ratio: 0.15
+    uy: 0.58
+    phi: 73
+  bi_dong:
+    chi_so:
+      than_phap: 4
+      can_cot: 2
+    toc_do: 1.05
+  mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Cửu Tiêu Phá Phong Đao, bão tố bất ngờ nổi lên từ nơi đầu ngọn gió liền bừng phát dữ dội. Vận chuyển chiêu thức Phá Phong Cuồng Trảm, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, xé toạc phòng tuyến khiến đối phương tổn thương huyết mạch nặng nề. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_38
+  ten: Thái Hư Ngự Phong Tâm Pháp
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh: *id005
+  tag:
+  - phong_phap
+  - dao_phap
+  - km_cg7
+  gia: 150000
+  linh_luc: 15.12
+  bi_dong:
+    chi_so:
+      than_phap: 4
+      ngo_tinh: 4
+    khi_huyet: 0.08
+    toc_do: 1.62
+  mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Thái Hư Ngự Phong Tâm Pháp, những lưỡi phong nhận vô hình cắt rách không khí liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_39
+  ten: Bát Phong Định Hải Châu
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh:
+  - XXX
+  - X.X
+  - XX.
+  tag:
+  - phong_phap
+  - km_cg7
+  gia: 155000
+  linh_luc: 9
+  bi_dong:
+    chi_so:
+      than_phap: 6
+      dao_tam: 3
+    toc_do: 0.58
+  mo_ta: Bát Phong Định Hải Châu là viên linh châu dành cho bậc Hợp Thể, mang theo những lưỡi phong nhận vô hình cắt rách không khí, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_40
+  ten: Thanh Phong Tỏa Hư Phù Điển
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh: *id006
+  tag:
+  - phong_phap
+  - phu
+  - km_cg7
+  gia: 163000
+  chieu:
+    ten: Thanh Phong Tỏa Giới
+    hoi: 1
+    dang: khong_che
+    scope: single
+    controlTurns: 1
+    controlChance: 0.8
+    uy: 1.03
+    phi: 89
+  bi_dong:
+    chi_so:
+      dao_tam: 8
+      than_phap: 6
+    toc_do: 2.35
+  mo_ta: Không chỉ tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, Thanh Phong Tỏa Hư Phù Điển còn gợi lên thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Thanh Phong Tỏa Giới, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_41
+  ten: Cửu Chuyển Phong Linh Đỉnh
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh:
+  - XXXX
+  - XXXX
+  tag:
+  - phong_phap
+  - km_cg7
+  gia: 173000
+  chieu:
+    ten: Phong Linh Hộ Thể
+    hoi: 1
+    dang: thu
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: afterimage
+      turns: 1
+      chance: 1.0
+      ratio: 0.4
+    uy: 1.15
+    phi: 92
+  bi_dong:
+    chi_so:
+      than_phap: 9
+      can_cot: 7
+    ho_the: 0.041
+  mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Cửu Chuyển Phong Linh Đỉnh, làn gió thanh nhẹ lướt qua không để lại dấu vết liền bừng phát dữ dội. Lúc kích phát Phong Linh Hộ Thể, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_42
+  ten: Vạn Lý Cuồng Phong Kiếm Đồ
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh: *id007
+  tag:
+  - phong_phap
+  - kiem
+  - km_cg7
+  gia: 183000
+  chieu:
+    ten: Cuồng Phong Tịch Quyển
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: slow
+      turns: 1
+      chance: 0.8
+    uy: 0.49
+    phi: 91
+  bi_dong:
+    chi_so:
+      than_phap: 14
+      than_thuc: 10
+    toc_do: 3.92
+  mo_ta: Vạn Lý Cuồng Phong Kiếm Đồ là bộ kiếm quyết dành cho đại năng Hợp Thể, mang theo tiếng gió rít lạnh lẽo bên tai như lời cảnh báo, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Vận chuyển chiêu thức Cuồng Phong Tịch Quyển, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_43
+  ten: Thiên Phong Vô Cực Tổng Kinh
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh: *id009
+  tag:
+  - phong_phap
+  - dao_phap
+  - km_cg7
+  gia: 193000
+  linh_luc: 15.68
+  bi_dong:
+    chi_so:
+      than_phap: 8
+      dao_tam: 6
+    khi_huyet: 0.139
+    toc_do: 1.92
+  mo_ta: Thiên Phong Vô Cực Tổng Kinh là quyển chân kinh dành cho bậc Hợp Thể, mang theo vòng xoáy khí lưu xoay chuyển khôn lường, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_44
+  ten: Bạch Hổ Ngự Phong Chiến Bào
+  loai: phap_khi
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - phong
+  hinh: *id009
+  tag:
+  - phong_phap
+  - km_cg7
+  gia: 200000
+  linh_luc: 9
+  bi_dong:
+    chi_so:
+      can_cot: 5
+      than_phap: 5
+    ho_the: 0.04
+    toc_do: 0.43
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bạch Hổ Ngự Phong Chiến Bào, cơn cuồng phong gào thét cuốn phăng mây mù liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_45
+  ten: Phá Không Tật Phong Chỉ
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh:
+  - .X.
+  - XXX
+  - .X.
+  tag:
+  - phong_phap
+  - km_cg8
+  gia: 370000
+  chieu:
+    ten: Phá Không Phong Nhận
+    hoi: 0
+    dang: cong
+    scope: single
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      chance: 0.8
+      ratio: 0.3
+    uy: 0.74
+    phi: 114
+  bi_dong:
+    chi_so:
+      than_phap: 10
+      than_thuc: 6
+    toc_do: 2.86
+  mo_ta: Phá Không Tật Phong Chỉ là bí pháp dành cho tu sĩ Phá Hư kỳ, mang theo vòng xoáy khí lưu xoay chuyển khôn lường, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Vận chuyển chiêu thức Phá Không Phong Nhận, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_46
+  ten: Thanh Loan Ngự Phong Địch
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id001
+  tag:
+  - phong_phap
+  - km_cg8
+  gia: 382000
+  chieu:
+    ten: Thanh Loan Hồi Xuân
+    hoi: 1
+    dang: hoi_phuc
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 2
+      chance: 1.0
+      ratio: 0.28
+    uy: 1.04
+    phi: 123
+  bi_dong:
+    chi_so:
+      than_phap: 5
+      dao_tam: 4
+    toc_do: 1.62
+  mo_ta: Không chỉ dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, Thanh Loan Ngự Phong Địch còn gợi lên luồng khí thanh thoát nâng bước chân nhẹ tựa lông hồng khiến người chứng kiến phải kinh ngạc. Khi thi triển Thanh Loan Hồi Xuân, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_47
+  ten: Thái Cổ Thanh Phong Chân Kinh
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id004
+  tag:
+  - phong_phap
+  - dao_phap
+  - km_cg8
+  gia: 392000
+  linh_luc: 23.76
+  bi_dong:
+    chi_so:
+      than_phap: 7
+      ngo_tinh: 5
+    khi_huyet: 0.104
+    toc_do: 2.55
+  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ những lưỡi phong nhận vô hình cắt rách không khí cùng sự tinh diệu của Thái Cổ Thanh Phong Chân Kinh mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_48
+  ten: Cửu Tiêu Phong Đế Ấn
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id010
+  tag:
+  - phong_phap
+  - km_cg8
+  gia: 402000
+  linh_luc: 14
+  bi_dong:
+    chi_so:
+      than_phap: 5
+      khi_van: 4
+    khi_huyet: 0.138
+    toc_do: 0.96
+  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Cửu Tiêu Phong Đế Ấn mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_49
+  ten: Vô Thượng Cuồng Phong Kiếm Vực
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id006
+  tag:
+  - phong_phap
+  - kiem
+  - km_cg8
+  gia: 415000
+  chieu:
+    ten: Phong Vực Tề Trảm
+    hoi: 0
+    dang: cong
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 2
+      chance: 0.8
+      ratio: 0.15
+    uy: 0.48
+    phi: 123
+  bi_dong:
+    chi_so:
+      than_phap: 12
+      than_thuc: 9
+    toc_do: 3.63
+  mo_ta: Vô Thượng Cuồng Phong Kiếm Vực là bộ kiếm quyết dành cho tu sĩ Phá Hư kỳ, mang theo bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, chứa đựng kiếm ý sắc bén chém ngang trời đất. Vận chuyển chiêu thức Phong Vực Tề Trảm, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_50
+  ten: Hỗn Độn Phong Bạo Luân
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id002
+  tag:
+  - phong_phap
+  - am_khi
+  - km_cg8
+  gia: 435000
+  chieu:
+    ten: Phong Bạo Cấm Cố
+    hoi: 3
+    dang: khong_che
+    scope: single
+    controlTurns: 2
+    controlChance: 0.8
+    uy: 1.32
+    phi: 154
+  bi_dong:
+    chi_so:
+      than_phap: 18
+      dao_tam: 13
+    toc_do: 5.44
+  mo_ta: Không chỉ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, Hỗn Độn Phong Bạo Luân còn gợi lên cơn cuồng phong gào thét cuốn phăng mây mù khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Phong Bạo Cấm Cố, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_51
+  ten: Thiên Ngoại Phi Tiên Phong Đạo Đồ
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id009
+  tag:
+  - phong_phap
+  - tran_phap
+  - km_cg8
+  gia: 455000
+  chieu:
+    ten: Phi Tiên Ngự Phong Thuẫn
+    hoi: 3
+    dang: thu
+    scope: self
+    shieldTurns: 2
+    effects:
+    - kind: endure
+      turns: 2
+      chance: 1.0
+      ratio: 0.32
+    uy: 1.15
+    phi: 128
+  bi_dong:
+    chi_so:
+      than_phap: 21
+      can_cot: 14
+    ho_the: 0.074
+  mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Thiên Ngoại Phi Tiên Phong Đạo Đồ, cơn cuồng phong gào thét cuốn phăng mây mù liền bừng phát dữ dội. Lúc kích phát Phi Tiên Ngự Phong Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_52
+  ten: Đại Đạo Phong Nguyên Tổng Quyển
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id009
+  tag:
+  - phong_phap
+  - dao_phap
+  - km_cg8
+  gia: 475000
+  linh_luc: 24.64
+  bi_dong:
+    chi_so:
+      than_phap: 13
+      dao_tam: 10
+    khi_huyet: 0.201
+    toc_do: 3.02
+  mo_ta: Đại Đạo Phong Nguyên Tổng Quyển là cuốn ngọc quyển dành cho tu sĩ Phá Hư kỳ, mang theo vòng xoáy khí lưu xoay chuyển khôn lường, tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_km_r2c_53
+  ten: Cửu Thiên Côn Bằng Dực
+  loai: phap_khi
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - phong
+  hinh: *id003
+  tag:
+  - phong_phap
+  - km_cg8
+  gia: 495000
+  linh_luc: 14.01
+  bi_dong:
+    chi_so:
+      than_phap: 9
+      can_cot: 7
+    ho_the: 0.06
+    toc_do: 0.68
+  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Cửu Thiên Côn Bằng Dực mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]

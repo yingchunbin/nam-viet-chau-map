@@ -1,0 +1,282 @@
+- id: item.nam_viet_dm_mt_hoa_lu_long_quyen
+  ten: Hoa Lư Long Quyền Phổ
+  loai: cong_phap
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB.
+  - .AB
+  - .A.
+  tag:
+  - the
+  chieu:
+    ten: Hoa Lư Long Trảo Kích
+    dang: cong
+    hoi: 2
+    he: tho
+    scope: single
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.14
+      chance: 0.75
+    uy: 0.96
+    phi: 9
+  bi_dong:
+    toc_do: 0.48
+    ho_the: 0.027
+    khi_huyet: 0.033
+    chi_so:
+      can_cot: 2
+      dao_tam: 1
+  gia: 2750
+  mo_ta: Mật tịch cổ truyền nơi cố đô Hoa Lư, lấy thế rồng cuộn đá núi làm gốc, quyền kình nặng tựa Thái Sơn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_tq_hoa_lu_long_quyen
+  ten: 'Tàn Quyển: Hoa Lư Long Quyền Phổ'
+  loai: nguyen_lieu
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 1100
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Hoa Lư Long Quyền Phổ, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_mt_u_minh_doc_kinh
+  ten: U Minh Độc Chướng Kinh
+  loai: cong_phap
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  - am
+  hinh:
+  - AB.
+  - BA.
+  - .AB
+  tag:
+  - am_khi
+  - co
+  chieu:
+    ten: U Minh Độc Chướng Phá
+    dang: cong
+    hoi: 2
+    he: moc
+    scope: spread
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.2
+      chance: 0.8
+    uy: 0.68
+    phi: 17
+  bi_dong:
+    toc_do: 0.66
+    ho_the: 0.034
+    khi_huyet: 0.041
+    chi_so:
+      than_phap: 3
+      than_thuc: 1
+  gia: 6900
+  mo_ta: Tâm pháp cổ sư vùng Rừng Sác U Minh, luyện hóa chướng khí đầm lầy thành ám khí vô ảnh. [Vật phẩm Mod Nam Việt]
+  vu_khi: am_khi
+- id: item.nam_viet_dm_tq_u_minh_doc_kinh
+  ten: 'Tàn Quyển: U Minh Độc Chướng Kinh'
+  loai: nguyen_lieu
+  pham_cap: 6
+  canh_gioi: 4
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 3000
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của U Minh Độc Chướng Kinh, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_mt_lang_biang_tuyet_kiem
+  ten: Lang Biang Tuyết Lĩnh Kiếm Quyết
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - bang
+  - phong
+  hinh:
+  - A.B.
+  - ABAB
+  - .AB.
+  tag:
+  - kiem
+  chieu:
+    ten: Lang Biang Tuyết Phong Kiếm
+    dang: cong
+    hoi: 2
+    he: bang
+    scope: spread
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    uy: 0.71
+    phi: 40
+  bi_dong:
+    toc_do: 1.08
+    ho_the: 0.054
+    khi_huyet: 0.063
+    chi_so:
+      than_phap: 5
+      than_thuc: 3
+  gia: 64000
+  mo_ta: Kiếm quyết lưu truyền trên đỉnh Lang Biang tuyết phủ, kiếm khí lạnh buốt cuốn theo gió đại ngàn. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_dm_tq_lang_biang_tuyet_kiem
+  ten: 'Tàn Quyển: Lang Biang Tuyết Lĩnh Kiếm Quyết'
+  loai: nguyen_lieu
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 25600
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Lang Biang Tuyết Lĩnh Kiếm Quyết, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_mt_truong_son_loi_dao
+  ten: Trường Sơn Lôi Đình Đao Lục
+  loai: cong_phap
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - loi
+  - hoa
+  hinh:
+  - ABAB
+  - .AB.
+  - B.A.
+  tag:
+  - dao
+  chieu:
+    ten: Trường Sơn Lôi Đình Đao
+    dang: cong
+    hoi: 3
+    he: loi
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.22
+      chance: 0.8
+    uy: 0.99
+    phi: 49
+  bi_dong:
+    toc_do: 1.08
+    ho_the: 0.053
+    khi_huyet: 0.07
+    chi_so:
+      can_cot: 5
+      than_phap: 2
+  gia: 66000
+  mo_ta: Đao lục mô phỏng tiếng sấm dãy Trường Sơn mùa giông bão, một đao chém xuống lôi hỏa bùng nổ. [Vật phẩm Mod Nam Việt]
+  vu_khi: dao
+- id: item.nam_viet_dm_tq_truong_son_loi_dao
+  ten: 'Tàn Quyển: Trường Sơn Lôi Đình Đao Lục'
+  loai: nguyen_lieu
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 26400
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Trường Sơn Lôi Đình Đao Lục, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_mt_hoang_sa_thach_tran
+  ten: Hoàng Sa Thạch Sàng Trận Đồ
+  loai: cong_phap
+  pham_cap: dao_pham
+  canh_gioi: 7
+  he:
+  - thuy
+  - tho
+  hinh:
+  - ABAB
+  - BABA
+  - .AB.
+  tag:
+  - tran
+  chieu:
+    ten: Hoàng Sa Thạch Sàng Trận
+    dang: khong_che
+    hoi: 3
+    he: thuy
+    controlTurns: 1
+    controlChance: 0.82
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    uy: 0.96
+    phi: 84
+  bi_dong:
+    toc_do: 1.68
+    ho_the: 0.08
+    khi_huyet: 0.09
+    chi_so:
+      ngo_tinh: 7
+      than_thuc: 5
+  gia: 160000
+  mo_ta: Trận đồ thượng cổ ghi chép thế đá ngầm Vạn Lý Thạch Sàng ngoài Hoàng Sa, bố trận vây khốn cường địch giữa biển khơi. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_tq_hoang_sa_thach_tran
+  ten: 'Tàn Quyển: Hoàng Sa Thạch Sàng Trận Đồ'
+  loai: nguyen_lieu
+  pham_cap: dao_pham
+  canh_gioi: 7
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 80000
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Hoàng Sa Thạch Sàng Trận Đồ, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_dm_mt_thien_co_van_tuong
+  ten: Thiên Cơ Vạn Tượng Chân Kinh
+  loai: cong_phap
+  pham_cap: tien_pham
+  canh_gioi: 8
+  he:
+  - kim
+  - loi
+  hinh:
+  - ABAB
+  - BABA
+  - ABAB
+  tag:
+  - kiem
+  chieu:
+    ten: Thiên Cơ Vạn Tượng Quyển
+    dang: cong
+    hoi: 3
+    he: kim
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    uy: 0.62
+    phi: 142
+  bi_dong:
+    toc_do: 2.64
+    ho_the: 0.09
+    khi_huyet: 0.1
+    chi_so:
+      ngo_tinh: 10
+      dao_tam: 8
+  gia: 440000
+  mo_ta: Chân kinh tối cao của Thiên Cơ Các, dung hợp tinh hoa sơn hà Nam Việt, một chiêu phát ra vạn tượng quy phục. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_dm_tq_thien_co_van_tuong
+  ten: 'Tàn Quyển: Thiên Cơ Vạn Tượng Chân Kinh'
+  loai: nguyen_lieu
+  pham_cap: tien_pham
+  canh_gioi: 8
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 220000
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Thiên Cơ Vạn Tượng Chân Kinh, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]

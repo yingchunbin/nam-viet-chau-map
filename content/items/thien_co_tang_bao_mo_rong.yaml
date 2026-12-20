@@ -1,0 +1,203 @@
+- id: item.nam_viet_tan_do_pham_pham
+  ten: Tàn Đồ Phàm Phẩm
+  loai: khac
+  pham_cap: 2
+  canh_gioi: 0
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 65
+  mo_ta: Mảnh giấy bản ố vàng ghi chép lối mòn và hầm giấu đồ của tán tu phàm cảnh vùng thôn dã. Dùng
+    lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi mở Tàn Đồ Phàm Phẩm, dấu mực cổ dẫn lối tới hầm giấu đồ vùng thôn dã.
+- id: item.nam_viet_thuong_co_bi_do
+  ten: Thượng Cổ Bí Đồ
+  loai: khac
+  pham_cap: dao_pham
+  canh_gioi: 7
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 120000
+  mo_ta: Ngọc phiến khắc đạo văn thượng cổ, chỉ rõ tọa độ động phủ Hợp Thể–Đại Thừa ẩn sâu dưới lòng đất
+    hoặc đáy biển Nam Hải. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật.
+    [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi kích hoạt Thượng Cổ Bí Đồ, đạo văn thượng cổ sáng rực soi chiếu tọa độ bí cảnh.
+- id: item.nam_viet_tan_phien_tay_nguyen
+  ten: Tàn Phiến Tây Nguyên
+  loai: khac
+  pham_cap: 4
+  canh_gioi: 2
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 420
+  mo_ta: Mảnh vỏ cây Kơ-nia khắc ký hiệu cổ sư Đại Ngàn Tây Nguyên, dẫn đường tới những kho báu ẩn giấu
+    dưới tán rừng già. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật. [Vật
+    phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi soi Tàn Phiến Tây Nguyên, ký hiệu cổ sư Đại Ngàn chỉ thẳng hướng kho báu.
+- id: item.nam_viet_hai_do_nam_hai
+  ten: Hải Đồ Nam Hải
+  loai: khac
+  pham_cap: 6
+  canh_gioi: 4
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 4800
+  mo_ta: Tấm hải đồ vẽ bằng mực giao long trên da cá mập cổ, đánh dấu các rạn san hô và Hải Nhãn cất giấu
+    bảo vật ngoài khơi Nam Hải. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai
+    quật. [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi mở Hải Đồ Nam Hải, vệt mực giao long vạch tuyến hải lưu tới rạn san hô.
+- id: item.nam_viet_hong_linh_co_do
+  ten: Hồng Lĩnh Cổ Đồ
+  loai: khac
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - chi_khai_bao
+  - tang_bao_do
+  gia: 1650
+  mo_ta: Cuộn lụa cổ lưu truyền từ vùng Hoan Châu Thuận Hóa, ghi lại vị trí chín mươi chín ngọn núi Hồng
+    Lĩnh có linh mạch ẩn tàng. Dùng lần 1 để định vị & dẫn đường; tới đúng tọa độ dùng lần 2 để khai quật.
+    [Vật phẩm Mod Nam Việt]
+  dung:
+  - say:
+      text: Ngươi trải Hồng Lĩnh Cổ Đồ, hình thế chín mươi chín ngọn núi hiện lên linh quang.
+- id: item.nam_viet_chi_ton_thien_co_lenh
+  ten: Chí Tôn Thiên Cơ Lệnh
+  loai: lenh_bai
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - chi_khai_bao
+  - thien_co
+  dung:
+  - khi_van: 5
+  - dao_tam: 3
+  - tu_vi: 15
+  - say:
+      text: Tử ngọc lệnh bài phát ra hào quang chín tầng, thiên cơ vận chuyển khiến đạo tâm kiên định,
+        khí vận tăng tiến vượt bậc.
+  gia: 55000
+  mo_ta: Lệnh bài tử ngọc tối cao trao cho tu sĩ hoàn thành mốc một trăm lượt ủy thác Thiên Cơ Lão Nhân.
+    Có thể giữ làm tín vật uy danh khắp năm vùng Nam Việt, hoặc kích hoạt trực tiếp để tăng tiến đạo tâm,
+    khí vận và tu vi. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phoi_than_binh_thuong_co
+  ten: Phôi Thần Binh Thượng Cổ
+  loai: nguyen_lieu
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - luyen_khi
+  gia: 42000
+  mo_ta: Phôi binh khí đúc từ tinh thiết thiên ngoại và đồng cổ Đông Sơn, mang tới Xích Thiết Lão Tổ có
+    thể rèn thành Thần Binh Trấn Phái. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_huyen_thiet_phoi_kiem
+  ten: Huyền Thiết Phôi Kiếm
+  loai: nguyen_lieu
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - luyen_khi
+  - kiem
+  gia: 1800
+  mo_ta: Thanh phôi kiếm bằng huyền thiết đen nhánh chưa khai phong, ẩn chứa hàn khí sắc bén, thích hợp
+    cho kiếm tu tôi luyện bản mệnh kiếm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_hong_linh_kiem_y
+  ten: 'Tàn Quyển: Hồng Lĩnh Kiếm Ý'
+  loai: nguyen_lieu
+  pham_cap: 5
+  canh_gioi: 3
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 1400
+  mo_ta: Mảnh ngọc giản ghi chép tâm đắc kiếm đạo của tiền nhân Hồng Lĩnh Kiếm Các, dùng để lĩnh ngộ mật
+    tịch Kiếm Tông. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tq_nam_hai_long_ngam
+  ten: 'Tàn Quyển: Nam Hải Long Ngâm'
+  loai: nguyen_lieu
+  pham_cap: 7
+  canh_gioi: 5
+  tag:
+  - mat_tich
+  - tan_quyen
+  gia: 11000
+  mo_ta: Trang tàn quyển khắc âm luật thủy triều Biển Đông, giúp tu sĩ hệ Âm Luật hoặc Thủy đạo lĩnh hội
+    tầng sâu tâm pháp. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ld_huyet_ngoc_linh_chi
+  ten: Huyết Ngọc Linh Chi
+  loai: linh_duoc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - hoa
+  dung:
+  - tu_vi: 1.5
+  - stat:
+      can_cot: 2
+  gia: 680
+  mo_ta: Nấm linh chi đỏ thẫm như huyết ngọc mọc trong khe đá ẩm, ăn vào giúp cường hóa căn cốt và bổ
+    sung tu vi tinh thuần. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ld_tu_sam_ngan_nam
+  ten: Tử Sâm Ngàn Năm
+  loai: linh_duoc
+  pham_cap: 7
+  canh_gioi: 5
+  he:
+  - moc
+  - tho
+  dung:
+  - tu_vi: 2.5
+  - stat:
+      dao_tam: 3
+  gia: 15000
+  mo_ta: Củ tử sâm nghìn năm tuổi hấp thu tinh hoa đại ngàn, dùng trực tiếp giúp tĩnh lặng đạo tâm và
+    tăng tiến tu vi Hóa Thần. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_thien_co_bao_hap
+  ten: Thiên Cơ Bảo Hạp
+  loai: khac
+  pham_cap: 4
+  canh_gioi: 2
+  tag:
+  - chi_khai_bao
+  - thien_co
+  dung:
+  - linh_thach: 350
+  - tu_vi: 1.5
+  - add_item: item.nam_viet_son_ha_bao_do_so
+  - say:
+      text: Ngươi giải khai khóa gỗ trắc của Thiên Cơ Bảo Hạp, thu được 350 Linh Thạch, chút tinh hoa
+        tu vi và một cuộn Sơn Hà Tàng Bảo Đồ (Sơ Quyển).
+  gia: 550
+  mo_ta: Chiếc hộp gỗ trắc chạm khắc hoa văn dân gian do Mục Dã Lão Nhân trao tặng khi đạt mốc ủy thác.
+    Mở trực tiếp từ túi đồ để nhận Linh Thạch, tu vi cùng Sơn Hà Tàng Bảo Đồ (Sơ Quyển). [Vật phẩm Mod
+    Nam Việt]
+- id: item.nam_viet_thien_co_bi_hap
+  ten: Thiên Cơ Bí Hạp
+  loai: khac
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - chi_khai_bao
+  - thien_co
+  dung:
+  - linh_thach: 12000
+  - tu_vi: 25
+  - add_item: item.nam_viet_son_ha_bao_do_hoan_chinh
+  - say:
+      text: Cơ quan bát quái trên Thiên Cơ Bí Hạp tách mở, hiện ra 12.000 Linh Thạch, tinh túy tu vi Luyện
+        Hư và một bức Sơn Hà Tàng Bảo Đồ (Hoàn Chỉnh).
+  gia: 48000
+  mo_ta: Bảo hạp cơ quan bát quái chứa đầy tinh hoa bảo vật của Thiên Cơ Các. Mở trực tiếp từ túi đồ để
+    nhận 12.000 Linh Thạch, tu vi cùng Sơn Hà Tàng Bảo Đồ (Hoàn Chỉnh). [Vật phẩm Mod Nam Việt]

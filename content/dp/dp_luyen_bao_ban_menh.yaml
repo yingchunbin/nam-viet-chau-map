@@ -1,0 +1,176 @@
+- id: dp.nam_viet_bm_hong_bang_than_dinh
+  ten: Hồng Bàng Thần Đỉnh đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_hong_bang_than_dinh
+  chu:
+  - id: item.thanh_dong_khau
+    so: 1
+  - id: item.thiet_khoang
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 11
+  mo_ta: Nung đồng thanh cùng thiết khoáng trên lửa văn, khắc văn chim Lạc quanh thân đỉnh để tụ thổ khí hộ thân.
+- id: dp.nam_viet_bm_thanh_long_truc_kiem
+  ten: Thanh Long Trúc Kiếm đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_thanh_long_truc_kiem
+  chu:
+  - id: item.phoi_dao_moc
+    so: 1
+  - id: item.thanh_dang_can
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 9
+  mo_ta: Lấy phôi mộc kết hợp thanh đằng cân, hong lửa nhẹ ba ngày cho mộc khí thông suốt từ chuôi tới mũi kiếm.
+- id: dp.nam_viet_bm_lac_long_giao_kinh
+  ten: Lạc Long Giao Kính đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_lac_long_giao_kinh
+  chu:
+  - id: item.co_dong_tinh
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 43
+  mo_ta: Mài tinh đồng cổ thành mặt kính phẳng lặng, dẫn thủy linh khí khắc trận văn giao long ở mặt lưng.
+- id: dp.nam_viet_bm_tan_vien_bach_ngoc_but
+  ten: Tản Viên Bạch Ngọc Bút đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_tan_vien_bach_ngoc_but
+  chu:
+  - id: item.phoi_thanh_ngoc
+    so: 1
+  - id: item.hac_vu
+    so: 1
+  nguon: pho_bien
+  hoa: van
+  linh_thach: 24
+  mo_ta: Chuốt phôi thanh ngọc làm thân bút, kết lông hạc già làm ngòi, dùng lửa văn ôn dưỡng cho linh khí không tán.
+- id: dp.nam_viet_bm_dong_son_loi_co
+  ten: Đông Sơn Lôi Cổ đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_dong_son_loi_co
+  chu:
+  - id: item.loi_linh_chau
+    so: 1
+  phu:
+  - loai: nguyen_lieu
+    he:
+    - kim
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 105
+  mo_ta: Lấy tinh kim đúc mặt trống, niêm phong Lôi Linh Châu vào lòng trống bằng lửa vũ để giữ trọn tiếng sấm.
+- id: dp.nam_viet_bm_phu_dong_thiet_tien
+  ten: Phù Đổng Thiết Tiên đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_phu_dong_thiet_tien
+  chu:
+  - id: item.tu_kim
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 148
+  mo_ta: Đập rèn tử kim qua trăm lần lửa vũ, giữ nguyên sức nặng ngàn cân và hỏa tính cuồng bạo trong từng đốt roi.
+- id: dp.nam_viet_bm_linh_quy_tran_hai_an
+  ten: Linh Quy Trấn Hải Ấn đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_linh_quy_tran_hai_an
+  chu:
+  - id: item.huyen_quy_long_giap
+    so: 1
+  nguon: tong_mon
+  hoa: van
+  linh_thach: 452
+  mo_ta: Khắc ấn văn trấn hải lên giáp rùa huyền quy, nung chậm trong lửa văn bảy tuần để thủy thổ giao hòa.
+- id: dp.nam_viet_bm_cuu_long_dinh_thuy_chau
+  ten: Cửu Long Định Thủy Châu đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_cuu_long_dinh_thuy_chau
+  chu:
+  - id: item.han_dong_huyen_tinh
+    so: 1
+  nguon: tong_mon
+  hoa: van
+  linh_thach: 444
+  mo_ta: Gọt giũa hàn tinh thành viên châu tròn trịa, dẫn linh khí Cửu Long nhập vào tâm châu để định thủy thanh tâm.
+- id: dp.nam_viet_bm_van_xuan_huyen_bang_kiem
+  ten: Vạn Xuân Huyền Băng Kiếm đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_van_xuan_huyen_bang_kiem
+  chu:
+  - id: item.bang_tuy_chi
+    so: 1
+  - id: item.tu_kim
+    so: 1
+  nguon: co
+  hoa: vu
+  linh_thach: 890
+  mo_ta: Cổ đồ thất truyền dùng Băng Tủy Chi dung luyện cùng tử kim, tôi kiếm bằng lửa vũ rồi ngâm trong hàn tuyền.
+- id: dp.nam_viet_bm_phoi_huyet_ngoc_kiem_thai
+  ten: Huyết Ngọc Kiếm Thai đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_phoi_huyet_ngoc_kiem_thai
+  chu:
+  - id: item.xich_kim_dich
+    so: 1
+  nguon: pho_bien
+  hoa: vu
+  linh_thach: 95
+  mo_ta: Đổ xích kim dịch vào khuôn kiếm thô, không khai phong mà giữ nguyên phôi thai linh văn để bản mệnh dễ dàng thôn phệ.
+- id: dp.nam_viet_bm_hoa_lu_chinh_khi_kiem
+  ten: Hoa Lư Chính Khí Kiếm đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_hoa_lu_chinh_khi_kiem
+  chu:
+  - id: item.nam_viet_nl_hu_khong_huyen_thiet
+    so: 1
+  nguon: tong_mon
+  hoa: vu
+  linh_thach: 5000
+  mo_ta: Rèn Thái Bạch Huyền Thiết trên lửa vũ suốt chín tuần, dẫn thiên lôi tôi kiếm để ngưng tụ chính khí sơn hà Hoa Lư.
+- id: dp.nam_viet_bm_thang_long_ngu_nhac_dinh
+  ten: Thăng Long Ngũ Nhạc Đỉnh đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_thang_long_ngu_nhac_dinh
+  chu:
+  - id: item.nam_viet_nl_hoang_lien_tinh_ngoc
+    so: 1
+  - id: item.nam_viet_nl_tay_nguyen_xich_dong
+    so: 1
+  nguon: tong_mon
+  hoa: van
+  linh_thach: 29000
+  mo_ta: Dung luyện Hoàng Liên Tinh Ngọc cùng Tây Nguyên Xích Đồng bằng lửa văn, khắc trận Ngũ Nhạc để thành bảo đỉnh hộ thân
+    cảnh giới Hợp Thể.
+- id: dp.nam_viet_bm_lac_viet_cuu_chau_kiem
+  ten: Lạc Việt Cửu Châu Kiếm đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_lac_viet_cuu_chau_kiem
+  chu:
+  - id: item.nam_viet_nl_cuu_thien_huyen_loi_ngoc
+    so: 1
+  - id: item.nam_viet_nl_hu_khong_huyen_thiet
+    so: 1
+  nguon: co
+  hoa: vu
+  linh_thach: 106420
+  mo_ta: Cổ đồ thất truyền kết hợp Cửu Thiên Huyền Lôi Ngọc với huyền thiết, tôi luyện qua lửa vũ để đúc thành thần kiếm Thượng
+    Tiên phẩm.
+- id: dp.nam_viet_bm_hung_vuong_bat_quai_an
+  ten: Hùng Vương Bát Quái Ấn đồ phổ
+  nghe: luyen_bao
+  ra: item.nam_viet_bm_hung_vuong_bat_quai_an
+  chu:
+  - id: item.nam_viet_nl_hoang_sa_long_cot_thach
+    so: 1
+  - id: item.nam_viet_nl_tay_nguyen_xich_dong
+    so: 1
+  nguon: co
+  hoa: van
+  linh_thach: 88320
+  mo_ta: Đẽo Hoàng Sa Long Cốt Thạch làm thân ấn, khảm xích đồng khắc bát quái cổ văn bằng lửa văn để thành bảo ấn dưỡng đạo
+    tâm.

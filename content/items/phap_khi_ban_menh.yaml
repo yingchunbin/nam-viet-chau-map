@@ -1,0 +1,697 @@
+- id: item.nam_viet_bm_hong_bang_than_dinh
+  ten: Hồng Bàng Thần Đỉnh
+  loai: phap_khi
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - tho
+  hinh:
+  - XX
+  gia: 95
+  linh_luc: 0.65
+  bi_dong:
+    khi_huyet: 0.023
+  mo_ta: Tiểu đỉnh đồng cổ khắc văn chim Lạc thời Hồng Bàng, tụ thổ khí trầm ổn hộ thân, thích hợp làm gốc bản mệnh cho tu sĩ mới bước vào đạo đồ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_thanh_long_truc_kiem
+  ten: Thanh Long Trúc Kiếm
+  loai: phap_khi
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - moc
+  hinh:
+  - X
+  - X
+  tag:
+  - kiem
+  gia: 90
+  chieu:
+    ten: Thanh Long Tước Ảnh
+    dang: cong
+    uy: 0.8
+    phi: 1
+    hoi: 0
+    scope: single
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.15
+      chance: 0.6
+  mo_ta: Thanh kiếm đẽo từ ngọn trúc xanh trăm năm nơi rừng già Giao Chỉ, thân kiếm mềm dẻo mà sắc bén, chém ra mang theo kiếm khí cắt rách kinh mạch. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_bm_lac_long_giao_kinh
+  ten: Lạc Long Giao Kính
+  loai: phap_khi
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - thuy
+  - kim
+  hinh:
+  - AB
+  - .B
+  gia: 320
+  chieu:
+    ten: Giao Kính Hộ Thủy
+    dang: thu
+    uy: 1.0
+    phi: 2
+    hoi: 1
+    shieldTurns: 1
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.2
+      chance: 1
+      scope: self
+  mo_ta: Mặt kính đồng cổ trục lên từ đáy Nam Hải, viền khắc giao long quấn sóng. Khi thôi động hóa thành thủy thuẫn hộ thể và gia tốc thân pháp. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_tan_vien_bach_ngoc_but
+  ten: Tản Viên Bạch Ngọc Bút
+  loai: phap_khi
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - tho
+  - moc
+  hinh:
+  - A.
+  - AB
+  gia: 340
+  linh_luc: 1.15
+  bi_dong:
+    dot_pha: 0.02
+    chi_so:
+      ngo_tinh: 1
+      dao_tam: 1
+  mo_ta: Cây bút ngọc trắng tạc từ đá thiêng đỉnh Tản Viên, đầu bút tụ linh khí sơn nhạc giúp định tâm ngộ đạo, thông suốt bình cảnh. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.tan_vien_son_phai
+- id: item.nam_viet_bm_dong_son_loi_co
+  ten: Đông Sơn Lôi Cổ
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - loi
+  - kim
+  hinh:
+  - AB
+  - BA
+  gia: 1200
+  chieu:
+    ten: Lôi Cổ Chấn Thiên
+    dang: cong
+    uy: 0.64
+    phi: 5
+    hoi: 1
+    scope: spread
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.7
+  mo_ta: Trống đồng Đông Sơn đúc bằng tinh kim dẫn thiên lôi, mỗi hồi trống vang lên làm rúng động thần hồn và phá vỡ hộ giáp quần địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phu_dong_thiet_tien
+  ten: Phù Đổng Thiết Tiên
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - hoa
+  - kim
+  hinh:
+  - A
+  - A
+  - B
+  tag:
+  - the
+  gia: 1200
+  chieu:
+    ten: Xích Hỏa Phá Trận
+    dang: cong
+    uy: 0.85
+    phi: 5
+    hoi: 1
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.18
+      chance: 0.75
+  mo_ta: Roi sắt rèn theo cổ pháp làng Gióng, thân roi nặng tựa thiết sơn, vung lên bùng phát liệt hỏa thiêu đốt kẻ địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_truc_lam_tinh_tam_tran
+  ten: Trúc Lâm Tĩnh Tâm Trần
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - phong
+  hinh:
+  - XX
+  - .X
+  - .X
+  gia: 920
+  chieu:
+    ten: Thanh Phong Tịnh Khí
+    dang: hoi_phuc
+    uy: 1.0
+    phi: 5
+    hoi: 2
+    scope: allies
+    effects:
+    - kind: regen
+      scope: allies
+      turns: 2
+      ratio: 0.25
+      chance: 1
+  mo_ta: Phất trần tơ mây của thiền sư Yên Tử, phẩy nhẹ một cái liền cuốn sạch trọc khí, đưa thanh phong hồi phục sinh cơ cho đồng đạo. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.truc_lam_co_tu
+- id: item.nam_viet_bm_linh_quy_tran_hai_an
+  ten: Linh Quy Trấn Hải Ấn
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - tho
+  hinh:
+  - AA
+  - BB
+  gia: 3800
+  chieu:
+    ten: Linh Quy Định Hải
+    dang: khong_che
+    uy: 1.1
+    phi: 9
+    hoi: 2
+    scope: single
+    controlChance: 0.75
+    controlTurns: 1
+    effects: []
+  mo_ta: Bảo ấn ngọc bích khắc hình Thần Quy Hoàn Kiếm, ném ra hóa thành trọng ấn trấn áp thủy mạch, khiến đối thủ nhất thời không thể động đậy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_bach_viet_thanh_phong_phien
+  ten: Bách Việt Thanh Phong Phiến
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - phong
+  - moc
+  - loi
+  hinh:
+  - AB
+  - .C
+  - BA
+  gia: 3400
+  chieu:
+    ten: Phong Lôi Quyển Địa
+    dang: cong
+    uy: 0.56
+    phi: 9
+    hoi: 2
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.65
+  mo_ta: Quạt lông chim lạc kết hợp mộc lôi linh cốt, một cái phẩy quạt cuốn lên cuồng phong kèm lôi đình quét ngang toàn bộ đối địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_cuu_long_dinh_thuy_chau
+  ten: Cửu Long Định Thủy Châu
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - bang
+  hinh:
+  - .A
+  - AB
+  - B.
+  gia: 3600
+  linh_luc: 2.6
+  bi_dong:
+    khi_huyet: 0.05
+    khang_tam_ma: 0.04
+    chi_so:
+      than_thuc: 2
+  mo_ta: Minh châu ngưng tụ tinh hoa chín nhánh sông rồng phương Nam, đeo bên mình khiến khí huyết sung mãn, thần thức thanh minh như nước hồ thu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_au_co_ngu_sac_linh_cam
+  ten: Âu Cơ Ngũ Sắc Linh Cầm
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  - hoa
+  - phong
+  hinh:
+  - AB
+  - BC
+  - C.
+  gia: 8200
+  chieu:
+    ten: Phượng Minh Bách Thảo
+    dang: cong
+    uy: 0.54
+    phi: 16
+    hoi: 2
+    scope: all
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.18
+      chance: 0.7
+  mo_ta: Cổ cầm gỗ ngô đồng năm dây tơ tiên, mỗi khúc đàn tấu lên hóa thành hỏa phong lan tràn khắp trận địa, thiêu rụi linh lực quần địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_van_xuan_huyen_bang_kiem
+  ten: Vạn Xuân Huyền Băng Kiếm
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - bang
+  - kim
+  hinh:
+  - A.
+  - AA
+  - .B
+  - .B
+  tag:
+  - kiem
+  gia: 8500
+  chieu:
+    ten: Sương Hàn Trảm Tuyệt
+    dang: cong
+    uy: 0.85
+    phi: 16
+    hoi: 1
+    scope: single
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.75
+  mo_ta: Tiên kiếm rèn từ hàn tinh ngàn năm và canh kim Nam Việt, lưỡi kiếm tỏa hàn khí thấu xương, chém ra khiến địch nhân trì trệ kinh mạch. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_bm_phoi_chu_sa_hoa_linh
+  ten: Chu Sa Hỏa Linh Phôi
+  loai: phap_khi
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - hoa
+  hinh:
+  - X
+  gia: 75
+  chieu:
+    ten: Chu Sa Hỏa Diễm
+    dang: cong
+    uy: 0.8
+    phi: 1
+    hoi: 0
+    scope: single
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.15
+      chance: 0.6
+  mo_ta: Phôi pháp khí đúc từ chu sa và hỏa tinh thô, văn lộ hỏa hệ thuần khiết dễ dàng bị bản mệnh pháp bảo thôn phệ để ngộ văn Thiêu Đốt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phoi_son_cuoc_doc_cham
+  ten: Sơn Cước Độc Châm Phôi
+  loai: phap_khi
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - moc
+  hinh:
+  - XX
+  gia: 240
+  chieu:
+    ten: Chướng Độc Ngân Châm
+    dang: cong
+    uy: 0.8
+    phi: 2
+    hoi: 0
+    scope: single
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.18
+      chance: 0.6
+  mo_ta: Mũi châm tôi chướng khí rừng sâu, linh văn bên trong chứa sẵn độc tính cô đọng, thường được tu sĩ dùng làm phôi bồi dưỡng văn Độc cho bản mệnh. [Vật phẩm Mod Nam Việt]
+  vu_khi: am_khi
+- id: item.nam_viet_bm_phoi_linh_thach_ho_tam
+  ten: Linh Thạch Hộ Tâm Phôi
+  loai: phap_khi
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - tho
+  hinh:
+  - XX
+  gia: 260
+  linh_luc: 1.15
+  bi_dong:
+    ho_the: 0.02
+    chi_so:
+      can_cot: 1
+  mo_ta: Mảnh ngọc phôi khắc sẵn đạo văn Hộ Thể và Luyện Cốt, cấu trúc lỏng lẻo để bản mệnh bảo vật dễ dàng hấp thu tinh hoa nội tại. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phoi_han_hai_bang_tinh
+  ten: Hàn Hải Băng Tinh Phôi
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - bang
+  hinh:
+  - XX
+  - X.
+  gia: 820
+  chieu:
+    ten: Hàn Triều Tán Băng
+    dang: cong
+    uy: 0.64
+    phi: 5
+    hoi: 1
+    scope: spread
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.7
+  mo_ta: Phôi băng tinh kết thành từ dòng hàn lưu đáy biển, ẩn chứa văn Hàn Khí và Phân Ảnh, rất hợp làm lương thực bồi dưỡng bản mệnh Địa phẩm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phoi_huyet_ngoc_kiem_thai
+  ten: Huyết Ngọc Kiếm Thai
+  loai: phap_khi
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - kim
+  hinh:
+  - X
+  - X
+  - X
+  tag:
+  - kiem
+  gia: 880
+  chieu:
+    ten: Huyết Kiếm Phá Không
+    dang: cong
+    uy: 0.85
+    phi: 5
+    hoi: 1
+    scope: single
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.18
+      chance: 0.7
+  mo_ta: Kiếm phôi chưa khai phong đúc từ huyết ngọc và tinh thiết, mang đậm kiếm ý sát phạt giúp bản mệnh dễ ngộ văn Liệt, Phá Giáp và Huyết. [Vật phẩm Mod Nam Việt]
+  vu_khi: kiem
+- id: item.nam_viet_bm_phoi_thien_dao_uan_linh
+  ten: Thiên Đạo Uẩn Linh Phôi
+  loai: phap_khi
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - kim
+  hinh:
+  - XX
+  - X.
+  - X.
+  gia: 2900
+  linh_luc: 2.6
+  bi_dong:
+    chi_so:
+      than_thuc: 3
+      dao_tam: 2
+      khi_van: 2
+  mo_ta: Phôi bảo vật Thiên phẩm ngưng kết tinh thuần linh văn nội tại, chuyên dùng cho bản mệnh pháp bảo thôn phệ để xung kích văn cấp cao. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_hoa_lu_chinh_khi_kiem
+  ten: Hoa Lư Chính Khí Kiếm
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - kim
+  - loi
+  hinh:
+  - AB
+  - .A
+  - AB
+  - .B
+  tag:
+  - kiem
+  gia: 90000
+  chieu:
+    ten: Lôi Đình Trảm Tà
+    dang: cong
+    uy: 0.84
+    phi: 49
+    hoi: 1
+    scope: single
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+  mo_ta: Tiên kiếm đúc từ huyền thiết Hoa Lư dẫn thiên lôi, kiếm khí lẫm liệt mang chính khí sơn hà, một trảm đủ phá nát hộ thể cường địch cảnh giới Luyện Hư. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.trang_an_nhat_kiem_tong
+  vu_khi: kiem
+- id: item.nam_viet_bm_bach_ma_van_hai_chung
+  ten: Bạch Mã Vân Hải Chung
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - tho
+  - phong
+  hinh:
+  - AA
+  - AB
+  - .B
+  gia: 72000
+  linh_luc: 6.4
+  bi_dong:
+    ho_the: 0.04
+    khi_huyet: 0.06
+    chi_so:
+      can_cot: 2
+      dao_tam: 2
+  mo_ta: Cổ chung linh bảo trấn giữ đền Bạch Mã giữa biển mây, tiếng chuông trầm hùng ngưng tụ linh khí hộ thể và dưỡng vững căn cơ tu sĩ. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.bach_ma_van_tong
+- id: item.nam_viet_bm_thang_long_ngu_nhac_dinh
+  ten: Thăng Long Ngũ Nhạc Đỉnh
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - tho
+  - hoa
+  - kim
+  hinh:
+  - AB.
+  - ABC
+  - .BC
+  gia: 250000
+  chieu:
+    ten: Ngũ Nhạc Trấn Càn Khôn
+    dang: thu
+    uy: 1.04
+    phi: 83
+    hoi: 3
+    shieldTurns: 2
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.2
+      chance: 1
+    - kind: regen
+      turns: 2
+      ratio: 0.2
+      chance: 1
+      scope: self
+  mo_ta: Đạo đỉnh ba chân khắc họa ngũ nhạc đất Thăng Long, tế lên hóa thành hỏa thổ kim thành bất hoại hộ trì chân thân giữa kiếp nạn Hợp Thể. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    minTargets: 2
+    do: effect
+    to: self
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.7
+- id: item.nam_viet_bm_con_lon_huyen_hai_kinh
+  ten: Côn Lôn Huyền Hải Kính
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - thuy
+  - bang
+  - am
+  hinh:
+  - AB
+  - BC
+  - CA
+  gia: 84000
+  chieu:
+    ten: Hải Ngục Đoạt Hồn Quang
+    dang: khong_che
+    uy: 0.86
+    phi: 83
+    hoi: 2
+    scope: single
+    controlChance: 0.8
+    controlTurns: 1
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.14
+      chance: 0.8
+  mo_ta: Bảo kính lấy từ đáy biển Côn Lôn, mặt gương phản chiếu u quang hàn hải khiến thần hồn địch nhân đông cứng trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.con_lon_thuy_kiem_tong
+  vu_khi: trong_binh
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: slow
+      turns: 1
+      chance: 0.6
+- id: item.nam_viet_bm_lac_viet_cuu_chau_kiem
+  ten: Lạc Việt Cửu Châu Kiếm
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - kim
+  - loi
+  - phong
+  hinh:
+  - A.
+  - AB
+  - BC
+  - .C
+  - A.
+  tag:
+  - kiem
+  gia: 423000
+  chieu:
+    ten: Cửu Châu Khai Thiên Kiếm
+    dang: cong
+    uy: 0.56
+    phi: 143
+    hoi: 2
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+  mo_ta: Thượng Tiên thần kiếm tụ hội linh khí cửu châu Lạc Việt, một kiếm vung ra phong lôi cuộn trào quét sạch toàn bộ đối thủ trước thiên kiếp Đại Thừa. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.thang_long_thanh_cac
+  vu_khi: kiem
+- id: item.nam_viet_bm_hung_vuong_bat_quai_an
+  ten: Hùng Vương Bát Quái Ấn
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - tho
+  - thuy
+  - hoa
+  hinh:
+  - ABA
+  - BCB
+  - C.C
+  gia: 408000
+  linh_luc: 15.4
+  bi_dong:
+    ho_the: 0.08
+    khi_huyet: 0.12
+    dot_pha: 0.04
+    chi_so:
+      dao_tam: 5
+      than_thuc: 4
+      can_cot: 3
+  mo_ta: Bảo ấn truyền thừa từ thời Hùng Vương khắc bát quái cổ văn, đeo làm bản mệnh giúp đạo tâm vững như bàn thạch và tăng mạnh cơ duyên độ kiếp. [Vật phẩm Mod Nam Việt]
+  thuoc: dd.hung_vuong_xich_tien_phu
+- id: item.nam_viet_bm_phoi_thai_at_loi_van
+  ten: Thái Ất Lôi Văn Phôi
+  loai: phap_khi
+  pham_cap: 10
+  canh_gioi: 6
+  he:
+  - loi
+  - phong
+  hinh:
+  - AB
+  - A.
+  - B.
+  gia: 65500
+  chieu:
+    ten: Tán Lôi Xung Mạch
+    dang: cong
+    uy: 0.62
+    phi: 48
+    hoi: 1
+    scope: spread
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.75
+  mo_ta: Phôi pháp khí ngưng tụ lôi văn chưa thành hình, văn lộ thô sơ dễ bị bản mệnh pháp bảo thôn phệ để ngộ hoặc bồi dưỡng văn Cửu Long, Thiên Long và Phá Giáp. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phoi_huyen_hoang_ho_tam
+  ten: Huyền Hoàng Hộ Tâm Phôi
+  loai: phap_khi
+  pham_cap: 11
+  canh_gioi: 7
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB
+  - BA
+  gia: 80000
+  linh_luc: 9.8
+  bi_dong:
+    ho_the: 0.06
+    khi_huyet: 0.08
+    chi_so:
+      can_cot: 4
+      khi_van: 4
+  mo_ta: Phôi bảo vật Đạo phẩm kết tinh từ huyền hoàng thổ khí, chuyên dùng làm lương thực thôn phệ để xung kích các văn nội tại cao tầng như Lạc Hồng và Linh Sơn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_bm_phoi_hong_mong_dao_thai
+  ten: Hồng Mông Đạo Thai Phôi
+  loai: phap_khi
+  pham_cap: 12
+  canh_gioi: 8
+  he:
+  - kim
+  - moc
+  - thuy
+  hinh:
+  - AB.
+  - BC.
+  - .CA
+  tag:
+  - kiem
+  gia: 383000
+  chieu:
+    ten: Đạo Thai Trảm Linh
+    dang: cong
+    uy: 0.78
+    phi: 136
+    hoi: 1
+    scope: single
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.2
+      chance: 0.8
+  mo_ta: Kiếm phôi Thượng Tiên phẩm hàm chứa đạo vận nguyên sơ chưa định hình, là cực phẩm lương thực để bản mệnh pháp bảo thôn phệ đột phá văn cấp tám. [Vật phẩm Mod Nam Việt]

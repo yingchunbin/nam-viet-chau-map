@@ -1,0 +1,2496 @@
+- id: ev.nam_viet_hk_kiem_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bạch Đằng Kiếm Ma'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Bạch Đằng
+    Kiếm Ma (Hàn Giang Đoạn Thủy) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm phân
+    cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bạch Đằng Kiếm Ma
+    effects:
+    - combat: enemy.nam_viet_hk_kiem_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bạch Đằng Kiếm Ma bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bạch Đằng Kiếm Ma, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kiem_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tản Lĩnh Cô Hồng Lão Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Tản Lĩnh
+    Cô Hồng Lão Nhân (Vân Đỉnh Nhất Kiếm) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tản Lĩnh Cô Hồng Lão Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_kiem_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tản Lĩnh Cô Hồng Lão Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tản Lĩnh Cô Hồng Lão Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kiem_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Lam Sơn Lạc Ảnh Kiếm Tôn'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Lam Sơn
+    Lạc Ảnh Kiếm Tôn (Bách Bộ Phi Sương) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Lam Sơn Lạc Ảnh Kiếm Tôn
+    effects:
+    - combat: enemy.nam_viet_hk_kiem_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Lam Sơn Lạc Ảnh Kiếm Tôn bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Lam Sơn Lạc Ảnh Kiếm Tôn, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kiem_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Đông A Trảm Long Đạo Quân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Đông A
+    Trảm Long Đạo Quân (Thiên Địa Nhất Trảm) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Đông A Trảm Long Đạo Quân
+    effects:
+    - combat: enemy.nam_viet_hk_kiem_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Đông A Trảm Long Đạo Quân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Đông A Trảm Long Đạo Quân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_the_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Trường Sơn Man Hoang Cự Tượng'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Trường
+    Sơn Man Hoang Cự Tượng (Bạt Sơn Hám Nhạc) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Trường Sơn Man Hoang Cự Tượng
+    effects:
+    - combat: enemy.nam_viet_hk_the_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Trường Sơn Man Hoang Cự Tượng bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Trường Sơn Man Hoang Cự Tượng, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_the_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hùng Lĩnh Thiết Cốt Kim Cương'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Hùng Lĩnh
+    Thiết Cốt Kim Cương (Bất Hoại Huyền Thân) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hùng Lĩnh Thiết Cốt Kim Cương
+    effects:
+    - combat: enemy.nam_viet_hk_the_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hùng Lĩnh Thiết Cốt Kim Cương bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hùng Lĩnh Thiết Cốt Kim Cương, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_the_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bạch Hạc Lực Sĩ Hồng Hoang'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Bạch Hạc
+    Lực Sĩ Hồng Hoang (Bàn Thạch Phá Không) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bạch Hạc Lực Sĩ Hồng Hoang
+    effects:
+    - combat: enemy.nam_viet_hk_the_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bạch Hạc Lực Sĩ Hồng Hoang bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bạch Hạc Lực Sĩ Hồng Hoang, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_the_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Lạc Hồng Thái Cổ Chiến Thần'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Lạc Hồng
+    Thái Cổ Chiến Thần (Vạn Kiếp Bất Diệt) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Lạc Hồng Thái Cổ Chiến Thần
+    effects:
+    - combat: enemy.nam_viet_hk_the_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Lạc Hồng Thái Cổ Chiến Thần bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Lạc Hồng Thái Cổ Chiến Thần, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phat_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Yên Tử Kim Thân Cổ Tăng'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Yên Tử
+    Kim Thân Cổ Tăng (Phạn Âm Phục Ma) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Yên Tử Kim Thân Cổ Tăng
+    effects:
+    - combat: enemy.nam_viet_hk_phat_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Yên Tử Kim Thân Cổ Tăng bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Yên Tử Kim Thân Cổ Tăng, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phat_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Chùa Dâu Bạch Liên Tôn Giả'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Chùa Dâu
+    Bạch Liên Tôn Giả (Từ Bi Hàng Yêu) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Chùa Dâu Bạch Liên Tôn Giả
+    effects:
+    - combat: enemy.nam_viet_hk_phat_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Chùa Dâu Bạch Liên Tôn Giả bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Chùa Dâu Bạch Liên Tôn Giả, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phat_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tây Thiên Vô Lượng Thiền Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Tây Thiên
+    Vô Lượng Thiền Sư (Kim Cang Bất Động) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tây Thiên Vô Lượng Thiền Sư
+    effects:
+    - combat: enemy.nam_viet_hk_phat_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tây Thiên Vô Lượng Thiền Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tây Thiên Vô Lượng Thiền Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phat_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Phật Tích Già Lam La Hán'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Phật Tích
+    Già Lam La Hán (Phổ Độ Cửu Châu) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Phật Tích Già Lam La Hán
+    effects:
+    - combat: enemy.nam_viet_hk_phat_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Phật Tích Già Lam La Hán bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Phật Tích Già Lam La Hán, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Nhị Hà Bích Ngọc Cầm Tiên'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Nhị Hà
+    Bích Ngọc Cầm Tiên (Thanh Âm Đoạt Phách) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Nhị Hà Bích Ngọc Cầm Tiên
+    effects:
+    - combat: enemy.nam_viet_hk_am_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Nhị Hà Bích Ngọc Cầm Tiên bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Nhị Hà Bích Ngọc Cầm Tiên, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Côn Sơn Thiết Địch Ẩn Sĩ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Côn Sơn
+    Thiết Địch Ẩn Sĩ (Vân Tiêu Nhất Khúc) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Côn Sơn Thiết Địch Ẩn Sĩ
+    effects:
+    - combat: enemy.nam_viet_hk_am_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Côn Sơn Thiết Địch Ẩn Sĩ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Côn Sơn Thiết Địch Ẩn Sĩ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tây Nguyên Đồng La Thần Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Tây Nguyên
+    Đồng La Thần Sư (Chấn Hồn Bách Lĩnh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tây Nguyên Đồng La Thần Sư
+    effects:
+    - combat: enemy.nam_viet_hk_am_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tây Nguyên Đồng La Thần Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tây Nguyên Đồng La Thần Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hương Giang Nguyệt Huyền Đạo Chủ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Hương
+    Giang Nguyệt Huyền Đạo Chủ (Thiên Lại Vô Song) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên
+    đến luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hương Giang Nguyệt Huyền Đạo Chủ
+    effects:
+    - combat: enemy.nam_viet_hk_am_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hương Giang Nguyệt Huyền Đạo Chủ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hương Giang Nguyệt Huyền Đạo Chủ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_nho_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thăng Long Bạch Y Văn Thánh'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Thăng
+    Long Bạch Y Văn Thánh (Hạo Nhiên Chính Khí) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thăng Long Bạch Y Văn Thánh
+    effects:
+    - combat: enemy.nam_viet_hk_nho_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thăng Long Bạch Y Văn Thánh bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thăng Long Bạch Y Văn Thánh, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_nho_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Văn Miếu Thái Bạch Phu Tử'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Văn Miếu
+    Thái Bạch Phu Tử (Xuân Thu Định Luận) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Văn Miếu Thái Bạch Phu Tử
+    effects:
+    - combat: enemy.nam_viet_hk_nho_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Văn Miếu Thái Bạch Phu Tử bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Văn Miếu Thái Bạch Phu Tử, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_nho_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Lam Hồng Thanh Tâm Quốc Sĩ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Lam Hồng
+    Thanh Tâm Quốc Sĩ (Bút Lạc Kinh Thiên) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Lam Hồng Thanh Tâm Quốc Sĩ
+    effects:
+    - combat: enemy.nam_viet_hk_nho_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Lam Hồng Thanh Tâm Quốc Sĩ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Lam Hồng Thanh Tâm Quốc Sĩ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_nho_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thiên Trường Hạo Khí Đại Nho'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thiên
+    Trường Hạo Khí Đại Nho (Ngôn Xuất Pháp Tùy) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thiên Trường Hạo Khí Đại Nho
+    effects:
+    - combat: enemy.nam_viet_hk_nho_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thiên Trường Hạo Khí Đại Nho bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thiên Trường Hạo Khí Đại Nho, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_sat_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Dạ Xoa Ảnh Sát Nam Quan'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Dạ Xoa
+    Ảnh Sát Nam Quan (Nhất Kích Tất Sát) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Dạ Xoa Ảnh Sát Nam Quan
+    effects:
+    - combat: enemy.nam_viet_hk_am_sat_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Dạ Xoa Ảnh Sát Nam Quan bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Dạ Xoa Ảnh Sát Nam Quan, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_sat_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hắc Thủy U Minh Thích Khách'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Hắc Thủy
+    U Minh Thích Khách (Vô Ảnh Đoạt Mệnh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hắc Thủy U Minh Thích Khách
+    effects:
+    - combat: enemy.nam_viet_hk_am_sat_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hắc Thủy U Minh Thích Khách bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hắc Thủy U Minh Thích Khách, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_sat_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bát Tràng Huyết Nhẫn Vô Thường'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Bát Tràng
+    Huyết Nhẫn Vô Thường (Tâm Vô Khả Tầm) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bát Tràng Huyết Nhẫn Vô Thường
+    effects:
+    - combat: enemy.nam_viet_hk_am_sat_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bát Tràng Huyết Nhẫn Vô Thường bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bát Tràng Huyết Nhẫn Vô Thường, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_sat_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Vân Hải Tàng Hình Quỷ Sứ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Vân Hải
+    Tàng Hình Quỷ Sứ (Hư Không Đoạn Hầu) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Vân Hải Tàng Hình Quỷ Sứ
+    effects:
+    - combat: enemy.nam_viet_hk_am_sat_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Vân Hải Tàng Hình Quỷ Sứ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Vân Hải Tàng Hình Quỷ Sứ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hoa_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Xích Diễm Lão Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Xích Diễm
+    Lão Tổ (Phần Thiên Liệt Nhật) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm phân
+    cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Xích Diễm Lão Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_hoa_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Xích Diễm Lão Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Xích Diễm Lão Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hoa_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Chiêm Thành Hỏa Phượng Thánh Cô'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Chiêm
+    Thành Hỏa Phượng Thánh Cô (Nam Minh Ly Hỏa) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Chiêm Thành Hỏa Phượng Thánh Cô
+    effects:
+    - combat: enemy.nam_viet_hk_hoa_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Chiêm Thành Hỏa Phượng Thánh Cô bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Chiêm Thành Hỏa Phượng Thánh Cô, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hoa_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Chư Đăng Ya Dung Nham Đạo Quân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Chư Đăng
+    Ya Dung Nham Đạo Quân (Địa Tâm Bạo Viêm) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Chư Đăng Ya Dung Nham Đạo Quân
+    effects:
+    - combat: enemy.nam_viet_hk_hoa_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Chư Đăng Ya Dung Nham Đạo Quân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Chư Đăng Ya Dung Nham Đạo Quân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hoa_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Dương Chân Hỏa Cổ Tôn'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Dương
+    Chân Hỏa Cổ Tôn (Tam Muội Diệt Thế) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Dương Chân Hỏa Cổ Tôn
+    effects:
+    - combat: enemy.nam_viet_hk_hoa_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Dương Chân Hỏa Cổ Tôn bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Dương Chân Hỏa Cổ Tôn, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_loi_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hồng Lĩnh Lôi Công'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Hồng Lĩnh
+    Lôi Công (Cửu Thiên Thần Phạt) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm phân
+    cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hồng Lĩnh Lôi Công
+    effects:
+    - combat: enemy.nam_viet_hk_loi_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hồng Lĩnh Lôi Công bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hồng Lĩnh Lôi Công, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_loi_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Nam Hải Tử Tiêu Lôi Mẫu'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Nam Hải
+    Tử Tiêu Lôi Mẫu (Vạn Điện Quy Tông) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Nam Hải Tử Tiêu Lôi Mẫu
+    effects:
+    - combat: enemy.nam_viet_hk_loi_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Nam Hải Tử Tiêu Lôi Mẫu bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Nam Hải Tử Tiêu Lôi Mẫu, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_loi_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Ba Vì Chấn Thiên Đạo Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Ba Vì Chấn
+    Thiên Đạo Tổ (Lôi Ngục Tỏa Không) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Ba Vì Chấn Thiên Đạo Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_loi_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Ba Vì Chấn Thiên Đạo Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Ba Vì Chấn Thiên Đạo Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_loi_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thiên Lôi Trì Huyền Sát Quân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thiên
+    Lôi Trì Huyền Sát Quân (Đoạn Thiên Nhất Kích) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên
+    đến luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thiên Lôi Trì Huyền Sát Quân
+    effects:
+    - combat: enemy.nam_viet_hk_loi_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thiên Lôi Trì Huyền Sát Quân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thiên Lôi Trì Huyền Sát Quân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_bang_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Mẫu Sơn Huyền Băng Tiên Tử'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Mẫu Sơn
+    Huyền Băng Tiên Tử (Vạn Lý Băng Phong) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Mẫu Sơn Huyền Băng Tiên Tử
+    effects:
+    - combat: enemy.nam_viet_hk_bang_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Mẫu Sơn Huyền Băng Tiên Tử bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Mẫu Sơn Huyền Băng Tiên Tử, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_bang_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Phan Xi Păng Băng Phách Lão Quái'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Phan Xi
+    Păng Băng Phách Lão Quái (Hàn Tuyết Già Thiên) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên
+    đến luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Phan Xi Păng Băng Phách Lão Quái
+    effects:
+    - combat: enemy.nam_viet_hk_bang_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Phan Xi Păng Băng Phách Lão Quái bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Phan Xi Păng Băng Phách Lão Quái, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_bang_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bắc Hải Bạch Tuyết Cung Chủ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Bắc Hải
+    Bạch Tuyết Cung Chủ (Tuyết Ngọc Vô Tình) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bắc Hải Bạch Tuyết Cung Chủ
+    effects:
+    - combat: enemy.nam_viet_hk_bang_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bắc Hải Bạch Tuyết Cung Chủ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bắc Hải Bạch Tuyết Cung Chủ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_bang_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Cổ Hàn Đàm Băng Đế'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Cổ
+    Hàn Đàm Băng Đế (Đống Tuyệt Càn Khôn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Cổ Hàn Đàm Băng Đế
+    effects:
+    - combat: enemy.nam_viet_hk_bang_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Cổ Hàn Đàm Băng Đế bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Cổ Hàn Đàm Băng Đế, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kim_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Cổ Loa Đồng Cổ Đại Tướng'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Cổ Loa
+    Đồng Cổ Đại Tướng (Canh Kim Phá Giáp) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Cổ Loa Đồng Cổ Đại Tướng
+    effects:
+    - combat: enemy.nam_viet_hk_kim_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Cổ Loa Đồng Cổ Đại Tướng bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Cổ Loa Đồng Cổ Đại Tướng, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kim_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tĩnh Gia Bạch Hổ Kim Tôn'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Tĩnh Gia
+    Bạch Hổ Kim Tôn (Sát Phạt Vô Song) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tĩnh Gia Bạch Hổ Kim Tôn
+    effects:
+    - combat: enemy.nam_viet_hk_kim_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tĩnh Gia Bạch Hổ Kim Tôn bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tĩnh Gia Bạch Hổ Kim Tôn, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kim_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Nguyên Huyền Thiết Đạo Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Thái Nguyên
+    Huyền Thiết Đạo Nhân (Vạn Binh Quy Phục) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Nguyên Huyền Thiết Đạo Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_kim_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Nguyên Huyền Thiết Đạo Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Nguyên Huyền Thiết Đạo Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_kim_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Đông Sơn Thần Binh Đế Quân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Đông Sơn
+    Thần Binh Đế Quân (Hoàng Kim Bất Hoại) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Đông Sơn Thần Binh Đế Quân
+    effects:
+    - combat: enemy.nam_viet_hk_kim_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Đông Sơn Thần Binh Đế Quân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Đông Sơn Thần Binh Đế Quân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_moc_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Cúc Phương Vạn Cổ Thụ Ông'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Cúc Phương
+    Vạn Cổ Thụ Ông (Thanh Mộc Trường Sinh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Cúc Phương Vạn Cổ Thụ Ông
+    effects:
+    - combat: enemy.nam_viet_hk_moc_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Cúc Phương Vạn Cổ Thụ Ông bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Cúc Phương Vạn Cổ Thụ Ông, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_moc_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Đại Ngàn Linh Mộc Thánh Nữ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Đại Ngàn
+    Linh Mộc Thánh Nữ (Bàn Căn Tỏa Địa) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Đại Ngàn Linh Mộc Thánh Nữ
+    effects:
+    - combat: enemy.nam_viet_hk_moc_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Đại Ngàn Linh Mộc Thánh Nữ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Đại Ngàn Linh Mộc Thánh Nữ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_moc_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: U Minh Cổ Đằng Lão Yêu'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! U Minh
+    Cổ Đằng Lão Yêu (Thôn Linh Hóa Mộc) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến U Minh Cổ Đằng Lão Yêu
+    effects:
+    - combat: enemy.nam_viet_hk_moc_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với U Minh Cổ Đằng Lão Yêu bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của U Minh Cổ Đằng Lão Yêu, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_moc_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Trường Sơn Thái Sơ Đạo Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Trường
+    Sơn Thái Sơ Đạo Tổ (Sinh Sinh Bất Tức) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Trường Sơn Thái Sơ Đạo Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_moc_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Trường Sơn Thái Sơ Đạo Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Trường Sơn Thái Sơ Đạo Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tho_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tản Viên Bàn Thạch Tôn Giả'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Tản Viên
+    Bàn Thạch Tôn Giả (Trấn Nhạc Ngưng Sơn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tản Viên Bàn Thạch Tôn Giả
+    effects:
+    - combat: enemy.nam_viet_hk_tho_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tản Viên Bàn Thạch Tôn Giả bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tản Viên Bàn Thạch Tôn Giả, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tho_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hòa Bình Hậu Thổ Nương Nương'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Hòa Bình
+    Hậu Thổ Nương Nương (Đại Địa Cửu Trọng) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hòa Bình Hậu Thổ Nương Nương
+    effects:
+    - combat: enemy.nam_viet_hk_tho_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hòa Bình Hậu Thổ Nương Nương bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hòa Bình Hậu Thổ Nương Nương, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tho_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Ngũ Hành Sơn Thạch Linh Tổ Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Ngũ Hành
+    Sơn Thạch Linh Tổ Sư (Bất Động Như Sơn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Ngũ Hành Sơn Thạch Linh Tổ Sư
+    effects:
+    - combat: enemy.nam_viet_hk_tho_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Ngũ Hành Sơn Thạch Linh Tổ Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Ngũ Hành Sơn Thạch Linh Tổ Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tho_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hoàng Long Khôn Nguyên Đạo Quân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Hoàng
+    Long Khôn Nguyên Đạo Quân (Bối Sơn Trấn Hải) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hoàng Long Khôn Nguyên Đạo Quân
+    effects:
+    - combat: enemy.nam_viet_hk_tho_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hoàng Long Khôn Nguyên Đạo Quân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hoàng Long Khôn Nguyên Đạo Quân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phong_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hoành Sơn Cuồng Phong Lão Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Hoành
+    Sơn Cuồng Phong Lão Nhân (Ngự Phong Phá Không) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên
+    đến luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hoành Sơn Cuồng Phong Lão Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_phong_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hoành Sơn Cuồng Phong Lão Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hoành Sơn Cuồng Phong Lão Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phong_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hải Vân Thanh Vũ Tiên Cô'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Hải Vân
+    Thanh Vũ Tiên Cô (Phiêu Diêu Vạn Lý) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hải Vân Thanh Vũ Tiên Cô
+    effects:
+    - combat: enemy.nam_viet_hk_phong_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hải Vân Thanh Vũ Tiên Cô bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hải Vân Thanh Vũ Tiên Cô, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phong_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bạch Mã Bát Phong Tán Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Bạch Mã
+    Bát Phong Tán Nhân (Cuồng Tiêu Quyển Địa) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bạch Mã Bát Phong Tán Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_phong_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bạch Mã Bát Phong Tán Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bạch Mã Bát Phong Tán Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phong_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Cửu Tiêu Phù Diêu Thánh Chủ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Cửu Tiêu
+    Phù Diêu Thánh Chủ (Phong Ảnh Vô Tung) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Cửu Tiêu Phù Diêu Thánh Chủ
+    effects:
+    - combat: enemy.nam_viet_hk_phong_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Cửu Tiêu Phù Diêu Thánh Chủ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Cửu Tiêu Phù Diêu Thánh Chủ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_phap_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hoa Lư U Minh Huyền Cơ Tử'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Hoa Lư
+    U Minh Huyền Cơ Tử (Ảo Ảnh Mê Tung) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hoa Lư U Minh Huyền Cơ Tử
+    effects:
+    - combat: enemy.nam_viet_hk_am_phap_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hoa Lư U Minh Huyền Cơ Tử bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hoa Lư U Minh Huyền Cơ Tử, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_phap_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thất Sơn Dạ Nguyệt Cô Hồn'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Thất Sơn
+    Dạ Nguyệt Cô Hồn (Huyền Âm Đoạt Thức) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thất Sơn Dạ Nguyệt Cô Hồn
+    effects:
+    - combat: enemy.nam_viet_hk_am_phap_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thất Sơn Dạ Nguyệt Cô Hồn bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thất Sơn Dạ Nguyệt Cô Hồn, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_phap_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hoàng Tuyền Minh Hải Tôn Giả'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Hoàng Tuyền
+    Minh Hải Tôn Giả (Vĩnh Dạ Vô Biên) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hoàng Tuyền Minh Hải Tôn Giả
+    effects:
+    - combat: enemy.nam_viet_hk_am_phap_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hoàng Tuyền Minh Hải Tôn Giả bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hoàng Tuyền Minh Hải Tôn Giả, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_am_phap_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Âm Hư Vô Đạo Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Âm
+    Hư Vô Đạo Tổ (Mạt Thế Ám Vực) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm phân
+    cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Âm Hư Vô Đạo Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_am_phap_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Âm Hư Vô Đạo Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Âm Hư Vô Đạo Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_dan_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Vạn Dược Viên Hồng Lô Lão Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Vạn Dược
+    Viên Hồng Lô Lão Tổ (Cửu Chuyển Hoàn Hồn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Vạn Dược Viên Hồng Lô Lão Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_dan_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Vạn Dược Viên Hồng Lô Lão Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Vạn Dược Viên Hồng Lô Lão Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_dan_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tam Đảo Bách Thảo Tiên Cô'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Tam Đảo
+    Bách Thảo Tiên Cô (Dược Hương Mê Thần) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tam Đảo Bách Thảo Tiên Cô
+    effects:
+    - combat: enemy.nam_viet_hk_dan_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tam Đảo Bách Thảo Tiên Cô bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tam Đảo Bách Thảo Tiên Cô, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_dan_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Đỉnh Sơn Huyền Đan Đại Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Đỉnh Sơn
+    Huyền Đan Đại Sư (Luyện Nhật Dung Tinh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Đỉnh Sơn Huyền Đan Đại Sư
+    effects:
+    - combat: enemy.nam_viet_hk_dan_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Đỉnh Sơn Huyền Đan Đại Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Đỉnh Sơn Huyền Đan Đại Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_dan_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thần Nông Cốc Đan Đế'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thần Nông
+    Cốc Đan Đế (Vạn Đan Triều Tông) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thần Nông Cốc Đan Đế
+    effects:
+    - combat: enemy.nam_viet_hk_dan_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thần Nông Cốc Đan Đế bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thần Nông Cốc Đan Đế, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khi_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Đông Triều Thần Lô Chú Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Đông Triều
+    Thần Lô Chú Sư (Thiên Công Luyện Bảo) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Đông Triều Thần Lô Chú Sư
+    effects:
+    - combat: enemy.nam_viet_hk_khi_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Đông Triều Thần Lô Chú Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Đông Triều Thần Lô Chú Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khi_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Phù Đổng Thiết Chùy Lão Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Phù Đổng
+    Thiết Chùy Lão Tổ (Chú Kiếm Đoạn Nhạc) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Phù Đổng Thiết Chùy Lão Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_khi_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Phù Đổng Thiết Chùy Lão Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Phù Đổng Thiết Chùy Lão Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khi_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Ngũ Hành Đỉnh Xích Đồng Tử'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Ngũ Hành
+    Đỉnh Xích Đồng Tử (Luyện Khí Thông Thần) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Ngũ Hành Đỉnh Xích Đồng Tử
+    effects:
+    - combat: enemy.nam_viet_hk_khi_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Ngũ Hành Đỉnh Xích Đồng Tử bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Ngũ Hành Đỉnh Xích Đồng Tử, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khi_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Cổ Thần Binh Tông Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Cổ
+    Thần Binh Tông Sư (Vạn Bảo Quy Nhất) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Cổ Thần Binh Tông Sư
+    effects:
+    - combat: enemy.nam_viet_hk_khi_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Cổ Thần Binh Tông Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Cổ Thần Binh Tông Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phu_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Độc Cước Linh Phù Đại Pháp Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Độc Cước
+    Linh Phù Đại Pháp Sư (Nhất Phù Trấn Yêu) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Độc Cước Linh Phù Đại Pháp Sư
+    effects:
+    - combat: enemy.nam_viet_hk_phu_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Độc Cước Linh Phù Đại Pháp Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Độc Cước Linh Phù Đại Pháp Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phu_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thất Sơn Chu Sa Thánh Nữ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Thất Sơn
+    Chu Sa Thánh Nữ (Cửu Linh Hộ Mệnh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thất Sơn Chu Sa Thánh Nữ
+    effects:
+    - combat: enemy.nam_viet_hk_phu_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thất Sơn Chu Sa Thánh Nữ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thất Sơn Chu Sa Thánh Nữ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phu_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Lạng Sơn Thái Ất Đạo Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Lạng Sơn
+    Thái Ất Đạo Nhân (Thiên Phù Giáng Ma) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Lạng Sơn Thái Ất Đạo Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_phu_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Lạng Sơn Thái Ất Đạo Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Lạng Sơn Thái Ất Đạo Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_phu_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Huyền Thiên Thần Phù Lão Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Huyền
+    Thiên Thần Phù Lão Tổ (Phù Lục Thông Thiên) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Huyền Thiên Thần Phù Lão Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_phu_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Huyền Thiên Thần Phù Lão Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Huyền Thiên Thần Phù Lão Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tran_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bạch Đằng Cửu Khúc Tông Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Bạch Đằng
+    Cửu Khúc Tông Sư (Bố Trận Tỏa Long) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bạch Đằng Cửu Khúc Tông Sư
+    effects:
+    - combat: enemy.nam_viet_hk_tran_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bạch Đằng Cửu Khúc Tông Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bạch Đằng Cửu Khúc Tông Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tran_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thiên Cơ Các Bát Quái Tiên Ông'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Thiên
+    Cơ Các Bát Quái Tiên Ông (Tinh Đấu Chuyển Di) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên
+    đến luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thiên Cơ Các Bát Quái Tiên Ông
+    effects:
+    - combat: enemy.nam_viet_hk_tran_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thiên Cơ Các Bát Quái Tiên Ông bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thiên Cơ Các Bát Quái Tiên Ông, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tran_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Vương Lăng Huyền Giáp Trận Chủ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Vương Lăng
+    Huyền Giáp Trận Chủ (Thiên La Địa Võng) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Vương Lăng Huyền Giáp Trận Chủ
+    effects:
+    - combat: enemy.nam_viet_hk_tran_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Vương Lăng Huyền Giáp Trận Chủ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Vương Lăng Huyền Giáp Trận Chủ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_tran_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Cực Âm Dương Trận Đế'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Cực
+    Âm Dương Trận Đế (Trận Nhãn Vô Khuyết) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Cực Âm Dương Trận Đế
+    effects:
+    - combat: enemy.nam_viet_hk_tran_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Cực Âm Dương Trận Đế bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Cực Âm Dương Trận Đế, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ngu_thu_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Rừng Sác Vạn Thú Lão Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Rừng Sác
+    Vạn Thú Lão Nhân (Bách Thú Triều Hoàng) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Rừng Sác Vạn Thú Lão Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_ngu_thu_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Rừng Sác Vạn Thú Lão Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Rừng Sác Vạn Thú Lão Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ngu_thu_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tây Nguyên Bạch Tượng Thánh Nữ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Tây Nguyên
+    Bạch Tượng Thánh Nữ (Ngự Linh Chấn Sơn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tây Nguyên Bạch Tượng Thánh Nữ
+    effects:
+    - combat: enemy.nam_viet_hk_ngu_thu_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tây Nguyên Bạch Tượng Thánh Nữ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tây Nguyên Bạch Tượng Thánh Nữ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ngu_thu_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: U Minh Huyền Giao Thuần Thú Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! U Minh
+    Huyền Giao Thuần Thú Sư (Long Hổ Tùy Hành) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến U Minh Huyền Giao Thuần Thú Sư
+    effects:
+    - combat: enemy.nam_viet_hk_ngu_thu_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với U Minh Huyền Giao Thuần Thú Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của U Minh Huyền Giao Thuần Thú Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ngu_thu_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hồng Hoang Vạn Yêu Thống Soái'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Hồng Hoang
+    Vạn Yêu Thống Soái (Thần Thú Cộng Minh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hồng Hoang Vạn Yêu Thống Soái
+    effects:
+    - combat: enemy.nam_viet_hk_ngu_thu_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hồng Hoang Vạn Yêu Thống Soái bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hồng Hoang Vạn Yêu Thống Soái, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khoi_loi_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Cổ Loa Bách Cơ Công Tượng'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Cổ Loa
+    Bách Cơ Công Tượng (Thiên Cơ Bất Tử) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Cổ Loa Bách Cơ Công Tượng
+    effects:
+    - combat: enemy.nam_viet_hk_khoi_loi_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Cổ Loa Bách Cơ Công Tượng bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Cổ Loa Bách Cơ Công Tượng, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khoi_loi_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thiên Quan Mộc Ngẫu Tiên Cô'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Thiên
+    Quan Mộc Ngẫu Tiên Cô (Khôi Ti Khống Hồn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thiên Quan Mộc Ngẫu Tiên Cô
+    effects:
+    - combat: enemy.nam_viet_hk_khoi_loi_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thiên Quan Mộc Ngẫu Tiên Cô bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thiên Quan Mộc Ngẫu Tiên Cô, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khoi_loi_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Lạc Việt Đồng Nhân Đại Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Lạc Việt
+    Đồng Nhân Đại Sư (Vạn Cổ Cơ Quan) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Lạc Việt Đồng Nhân Đại Sư
+    effects:
+    - combat: enemy.nam_viet_hk_khoi_loi_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Lạc Việt Đồng Nhân Đại Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Lạc Việt Đồng Nhân Đại Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_khoi_loi_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thượng Cổ Chiến Khôi Đế Tôn'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thượng
+    Cổ Chiến Khôi Đế Tôn (Bất Hoại Thần Ngẫu) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thượng Cổ Chiến Khôi Đế Tôn
+    effects:
+    - combat: enemy.nam_viet_hk_khoi_loi_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thượng Cổ Chiến Khôi Đế Tôn bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thượng Cổ Chiến Khôi Đế Tôn, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hắc Thủy Ma Tôn'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Hắc Thủy
+    Ma Tôn (Vạn Ma Triều Bái) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm phân cao
+    thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hắc Thủy Ma Tôn
+    effects:
+    - combat: enemy.nam_viet_hk_ma_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hắc Thủy Ma Tôn bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hắc Thủy Ma Tôn, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bạch Hạc Huyết Sát Ma Nữ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Bạch Hạc
+    Huyết Sát Ma Nữ (Phá Giới Nhập Ma) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bạch Hạc Huyết Sát Ma Nữ
+    effects:
+    - combat: enemy.nam_viet_hk_ma_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bạch Hạc Huyết Sát Ma Nữ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bạch Hạc Huyết Sát Ma Nữ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: U Châu Thôn Thiên Lão Ma'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! U Châu
+    Thôn Thiên Lão Ma (Ma Uy Nhiếp Thế) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến U Châu Thôn Thiên Lão Ma
+    effects:
+    - combat: enemy.nam_viet_hk_ma_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với U Châu Thôn Thiên Lão Ma bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của U Châu Thôn Thiên Lão Ma, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Cổ Cửu U Ma Đế'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Cổ
+    Cửu U Ma Đế (Hỗn Độn Diệt Đạo) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm phân
+    cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Cổ Cửu U Ma Đế
+    effects:
+    - combat: enemy.nam_viet_hk_ma_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Cổ Cửu U Ma Đế bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Cổ Cửu U Ma Đế, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_thi_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hạn Bạt Cổ Mộ Thi Vương'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Hạn Bạt
+    Cổ Mộ Thi Vương (Bất Hủ Kim Thi) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hạn Bạt Cổ Mộ Thi Vương
+    effects:
+    - combat: enemy.nam_viet_hk_thi_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hạn Bạt Cổ Mộ Thi Vương bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hạn Bạt Cổ Mộ Thi Vương, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_thi_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Ngân Sơn Bạch Cốt Phu Nhân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Ngân Sơn
+    Bạch Cốt Phu Nhân (Hàn Thi Thực Cốt) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Ngân Sơn Bạch Cốt Phu Nhân
+    effects:
+    - combat: enemy.nam_viet_hk_thi_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Ngân Sơn Bạch Cốt Phu Nhân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Ngân Sơn Bạch Cốt Phu Nhân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_thi_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Vương Lăng Thiết Giáp Cương Thi'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Vương Lăng
+    Thiết Giáp Cương Thi (Vạn Niên Bất Hủ) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Vương Lăng Thiết Giáp Cương Thi
+    effects:
+    - combat: enemy.nam_viet_hk_thi_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Vương Lăng Thiết Giáp Cương Thi bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Vương Lăng Thiết Giáp Cương Thi, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_thi_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hoàng Tuyền Huyền Âm Thi Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Hoàng
+    Tuyền Huyền Âm Thi Tổ (Chúa Tể Tử Vong) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hoàng Tuyền Huyền Âm Thi Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_thi_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hoàng Tuyền Huyền Âm Thi Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hoàng Tuyền Huyền Âm Thi Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_quy_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Bách Quỷ Dạ Hành Quỷ Vương'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Bách Quỷ
+    Dạ Hành Quỷ Vương (Vạn Oán Triền Thân) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Bách Quỷ Dạ Hành Quỷ Vương
+    effects:
+    - combat: enemy.nam_viet_hk_quy_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Bách Quỷ Dạ Hành Quỷ Vương bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Bách Quỷ Dạ Hành Quỷ Vương, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_quy_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Quỷ Môn Quan Bạch Y U Linh'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Quỷ Môn
+    Quan Bạch Y U Linh (Đoạt Hồn Nhiếp Phách) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Quỷ Môn Quan Bạch Y U Linh
+    effects:
+    - combat: enemy.nam_viet_hk_quy_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Quỷ Môn Quan Bạch Y U Linh bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Quỷ Môn Quan Bạch Y U Linh, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_quy_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Diêm La Điện Phán Quan Lão Quái'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Diêm La
+    Điện Phán Quan Lão Quái (Sinh Tử Bất Dung) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Diêm La Điện Phán Quan Lão Quái
+    effects:
+    - combat: enemy.nam_viet_hk_quy_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Diêm La Điện Phán Quan Lão Quái bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Diêm La Điện Phán Quan Lão Quái, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_quy_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: U Minh Quỷ Đế Vô Thường'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! U Minh
+    Quỷ Đế Vô Thường (Bách Quỷ Phục Tùng) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến U Minh Quỷ Đế Vô Thường
+    effects:
+    - combat: enemy.nam_viet_hk_quy_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với U Minh Quỷ Đế Vô Thường bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của U Minh Quỷ Đế Vô Thường, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_doc_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Rừng U Minh Vạn Độc Lão Quái'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Rừng U
+    Minh Vạn Độc Lão Quái (Ngũ Độc Xâm Tâm) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Rừng U Minh Vạn Độc Lão Quái
+    effects:
+    - combat: enemy.nam_viet_hk_doc_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Rừng U Minh Vạn Độc Lão Quái bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Rừng U Minh Vạn Độc Lão Quái, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_doc_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thập Vạn Đại Sơn Cổ Thần Nữ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Thập Vạn
+    Đại Sơn Cổ Thần Nữ (Thiên Tằm Phệ Cốt) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thập Vạn Đại Sơn Cổ Thần Nữ
+    effects:
+    - combat: enemy.nam_viet_hk_doc_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thập Vạn Đại Sơn Cổ Thần Nữ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thập Vạn Đại Sơn Cổ Thần Nữ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_doc_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Chướng Khí Cốc Hắc Mãng Độc Sư'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Chướng
+    Khí Cốc Hắc Mãng Độc Sư (Mạn Thiên Độc Vụ) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Chướng Khí Cốc Hắc Mãng Độc Sư
+    effects:
+    - combat: enemy.nam_viet_hk_doc_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Chướng Khí Cốc Hắc Mãng Độc Sư bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Chướng Khí Cốc Hắc Mãng Độc Sư, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_doc_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Cổ Thực Kim Cổ Đế'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Cổ
+    Thực Kim Cổ Đế (Vạn Độc Bất Xâm) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Cổ Thực Kim Cổ Đế
+    effects:
+    - combat: enemy.nam_viet_hk_doc_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Cổ Thực Kim Cổ Đế bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Cổ Thực Kim Cổ Đế, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hop_hoan_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Đào Hoa Đảo Mị Ảnh Tiên Cô'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Đào Hoa
+    Đảo Mị Ảnh Tiên Cô (Khuynh Thành Đoạt Phách) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Đào Hoa Đảo Mị Ảnh Tiên Cô
+    effects:
+    - combat: enemy.nam_viet_hk_hop_hoan_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Đào Hoa Đảo Mị Ảnh Tiên Cô bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Đào Hoa Đảo Mị Ảnh Tiên Cô, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hop_hoan_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hồ Điệp Cốc Hồng Tụ Cung Chủ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Hồ Điệp
+    Cốc Hồng Tụ Cung Chủ (Thiên Ma Mị Vũ) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hồ Điệp Cốc Hồng Tụ Cung Chủ
+    effects:
+    - combat: enemy.nam_viet_hk_hop_hoan_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hồ Điệp Cốc Hồng Tụ Cung Chủ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hồ Điệp Cốc Hồng Tụ Cung Chủ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hop_hoan_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Tương Tư Lĩnh Phong Lưu Ma Quân'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Tương Tư
+    Lĩnh Phong Lưu Ma Quân (Vạn Hoa Đoạt Nguyên) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến
+    luận kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Tương Tư Lĩnh Phong Lưu Ma Quân
+    effects:
+    - combat: enemy.nam_viet_hk_hop_hoan_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Tương Tư Lĩnh Phong Lưu Ma Quân bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Tương Tư Lĩnh Phong Lưu Ma Quân, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_hop_hoan_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Cửu Vĩ Huyễn Mộng Thánh Nữ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Cửu Vĩ
+    Huyễn Mộng Thánh Nữ (Mộng Điệp Mê Hồn) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Cửu Vĩ Huyễn Mộng Thánh Nữ
+    effects:
+    - combat: enemy.nam_viet_hk_hop_hoan_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Cửu Vĩ Huyễn Mộng Thánh Nữ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Cửu Vĩ Huyễn Mộng Thánh Nữ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_huyet_cg5
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Huyết Hải Lão Tổ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 5
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hóa Thần bỗng giáng xuống như núi đè! Huyết
+    Hải Lão Tổ (Thôn Thiên Phệ Huyết) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Huyết Hải Lão Tổ
+    effects:
+    - combat: enemy.nam_viet_hk_ma_huyet_cg5
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Huyết Hải Lão Tổ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Huyết Hải Lão Tổ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_huyet_cg6
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Xích Luyện Huyết Sát Ma Cơ'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 6
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Luyện Hư bỗng giáng xuống như núi đè! Xích Luyện
+    Huyết Sát Ma Cơ (Huyết Vũ Phiêu Linh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Xích Luyện Huyết Sát Ma Cơ
+    effects:
+    - combat: enemy.nam_viet_hk_ma_huyet_cg6
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Xích Luyện Huyết Sát Ma Cơ bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Xích Luyện Huyết Sát Ma Cơ, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_huyet_cg7
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Hoan Thuận Huyết Trì Tà Vương'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 7
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Hợp Thể bỗng giáng xuống như núi đè! Hoan Thuận
+    Huyết Trì Tà Vương (Huyết Tế Tái Sinh) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận
+    kiếm phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Hoan Thuận Huyết Trì Tà Vương
+    effects:
+    - combat: enemy.nam_viet_hk_ma_huyet_cg7
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Hoan Thuận Huyết Trì Tà Vương bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Hoan Thuận Huyết Trì Tà Vương, chờ thời cơ quay lại.
+- id: ev.nam_viet_hk_ma_huyet_cg8
+  kind: chien_dau
+  ten: 'Thủ Lĩnh Hoàng Kim: Thái Cổ Tu La Huyết Đế'
+  tags:
+    noi:
+    - di_tich
+    - bi_canh
+    canh_gioi:
+    - 8
+  requires:
+    flag: nam_viet_hk_spawn_only
+  weight: 0
+  text: Giữa tầng sương mù linh khí cuồn cuộn tại {dia_danh}, một luồng uy áp Đại Thừa bỗng giáng xuống như núi đè! Thái Cổ
+    Tu La Huyết Đế (Huyết Hải Vô Biên) hiện thân chặn ngang lối đi, ánh mắt lạnh lẽo như đang chờ kẻ hữu duyên đến luận kiếm
+    phân cao thấp.
+  choices:
+  - text: Xuất thủ khiêu chiến Thái Cổ Tu La Huyết Đế
+    effects:
+    - combat: enemy.nam_viet_hk_ma_huyet_cg8
+      muc: boss
+    - log: Khí thế kinh thiên động địa, trận chiến sinh tử với Thái Cổ Tu La Huyết Đế bùng nổ!
+  - text: Thu liễm khí tức, tạm lánh mũi nhọn
+    effects:
+    - log: Ngươi thu liễm khí tức rút lui khỏi phạm vi uy áp của Thái Cổ Tu La Huyết Đế, chờ thời cơ quay lại.

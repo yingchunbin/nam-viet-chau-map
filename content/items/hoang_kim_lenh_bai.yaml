@@ -1,0 +1,44 @@
+- id: item.nam_viet_hk_lenh_cg5
+  ten: Hoàng Kim Hóa Thần Lệnh
+  loai: lenh_bai
+  pham_cap: 7
+  canh_gioi: 5
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  gia: 24000
+  mo_ta: Lệnh bài vàng ròng khắc đồ án chim Lạc và ấn Hóa Thần, minh chứng đã từng hạ gục Boss Hoàng Kim Hóa Thần Kỳ tại Nam
+    Việt. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hk_lenh_cg6
+  ten: Hoàng Kim Luyện Hư Lệnh
+  loai: lenh_bai
+  pham_cap: hu_pham
+  canh_gioi: 6
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  gia: 75000
+  mo_ta: Lệnh bài tử kim khắc phù văn Luyện Hư, tỏa uy áp linh hư, minh chứng chiến tích trảm Boss Hoàng Kim Luyện Hư Kỳ.
+    [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hk_lenh_cg7
+  ten: Hoàng Kim Hợp Thể Lệnh
+  loai: lenh_bai
+  pham_cap: dao_pham
+  canh_gioi: 7
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  gia: 210000
+  mo_ta: Đạo lệnh bằng huyền kim luyện chế, khắc ấn Hợp Thể đại năng, chứng nhận đã vượt qua kiếp nạn Boss Hoàng Kim Hợp Thể
+    Kỳ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hk_lenh_cg8
+  ten: Hoàng Kim Đại Thừa Lệnh
+  loai: lenh_bai
+  pham_cap: tien_pham
+  canh_gioi: 8
+  tag:
+  - chi_khai_bao
+  - hoang_kim
+  gia: 580000
+  mo_ta: Tiên lệnh tối cao tỏa kim quang vạn trượng, biểu tượng vinh quang tuyệt đối dành cho tu sĩ chinh phục Boss Hoàng
+    Kim Đại Thừa Kỳ. [Vật phẩm Mod Nam Việt]

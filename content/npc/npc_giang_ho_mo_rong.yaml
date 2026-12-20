@@ -1,0 +1,213 @@
+# Mở rộng 8 NPC giang hồ & dịch trạm vùng xa phủ 5 vùng (chuẩn enum v0.3.3)
+- id: npc.nam_viet_dich_tram_chi_lang
+  ten: Lý Trấn Biên
+  loai: cao_nhan
+  goi: Dịch Thừa Ải Chi Lăng
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 0
+  - 2
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 65
+  - 95
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 5
+  kieu: the_tu
+  dich: enemy.tran_quan_tuong
+  que_id: dd.ai_chi_lang
+  tinh: Lão dịch thừa giữ trạm ngựa dưới vách đá Ải Chi Lăng, quen mặt mọi tiêu sư và quân báo qua lại biên ải Bắc Bộ.
+  muon: Chuyển kịp mọi mật thư biên thùy trước khi gió bấc thổi tràn qua cửa ải.
+  loi_gap: Lão lính già buộc lại dây cương con ngựa ô, ngẩng đầu nhìn lên vách đá sừng sững. "Qua Ải Chi Lăng thì giữ chặt tay kiếm, gió núi ở đây chẳng kiêng nể ai đâu. Có mật thư cần chuyển hay muốn hỏi tin giặc cỏ?"
+  bi_mat: Trong ống trúc đeo bên hông lão luôn giữ bản đồ các đường mòn bí mật quanh Ải Chi Lăng.
+
+- id: npc.nam_viet_nam_quan_lao_binh
+  ten: Phạm Lão Binh
+  loai: cao_nhan
+  goi: Thủ Vệ Ải Nam Quan
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 1
+  - 3
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 80
+  - 130
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 1
+  kieu: the_tu
+  dich: enemy.bien_uy
+  que_id: dd.ai_nam_quan
+  tinh: Lão binh già từng trải trăm trận nơi cực Bắc Ải Nam Quan, trên mặt hằn vết sẹo đao, giọng nói sang sảng như chuông đồng.
+  muon: Tìm kiếm hậu bối gan dạ giúp tuần tra và tiếp tế Quân Lương Đan cho đồn biên.
+  loi_gap: Lão gõ chuôi trường thương xuống nền đá xám, mắt không rời đường chân trời phương Bắc. "Đất biên ải không dành cho kẻ yếu bóng vía. Ngươi mang lệnh bài của Dã Lão tới đây hẳn là có việc trọng?"
+  bi_mat: Dưới tấm phản gỗ nơi chòi canh của lão giấu một thanh trường đao từng chém rụng cờ địch năm xưa.
+
+- id: npc.nam_viet_cat_ba_hai_su
+  ten: Ngô Hải Sứ
+  loai: cao_nhan
+  goi: Thuyền Trưởng Cát Bà
+  gioi_tinh: nam
+  ngoi: hắn
+  canh_gioi:
+  - 2
+  - 4
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 120
+  - 200
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 4
+    trong_loi: 2
+  kieu: tan_tu
+  dich: enemy.phuc_chu_khach
+  que_id: dd.dao_cat_ba
+  tinh: Thuyền trưởng dày dạn sóng gió ngoài đảo Cát Bà, chuyên lái thuyền buồm lớn vượt tuyến hải trình nối Bắc Bộ với Hoàng Sa.
+  muon: Dẹp sạch đám hải khấu quanh vịnh để mở thông tuyến buôn bán đặc sản biển.
+  loi_gap: Gã thuyền trưởng khoác áo tơi lá gồi đứng trên mũi thuyền gỗ lim, cười vang át tiếng sóng. "Muốn ra khơi hay gửi hàng về đất liền? Biển Đông hôm nay gió thuận, nhưng gặp giao nhân thì tự liệu lấy thân nhé!"
+  bi_mat: Hắn nắm trong tay hải đồ ghi rõ vị trí các bãi ngư nhân Thiên Dữ.
+
+- id: npc.nam_viet_con_lon_an_si
+  ten: Trần Ẩn Sĩ
+  loai: cao_nhan
+  goi: Đảo Chủ Côn Lôn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 4
+  - 6
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 450
+  - 680
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+  nghe: tran_phap
+  kieu: phap
+  dich: enemy.chu_thien_chan_quan
+  que_id: dd.dao_con_lon
+  tinh: Cao nhân ẩn cư trên đỉnh núi đá đảo Côn Lôn, quanh năm nghiên cứu thủy triều và trận pháp cổ xưa ngoài Biển Đông.
+  muon: Giải mã nốt những mảnh bia đá cổ dạt vào bờ cát đảo Côn Lôn sau mỗi cơn bão lớn.
+  loi_gap: Ông lão áo xanh ngồi xếp bằng trên phiến đá nhẵn bóng, trước mặt bày la liệt vỏ sò khắc quẻ bát quái. "Người từ đất liền vượt ngàn dặm sóng dữ tới đây, hẳn không chỉ để ngắm cảnh biển?"
+  bi_mat: Lão biết thời khắc chính xác Vực Sâu Đá Vách ngoài khơi Nam Hải mở cửa.
+
+- id: npc.nam_viet_buon_don_tuong_su
+  ten: Ama Khăm
+  loai: cao_nhan
+  goi: Thuần Tượng Sư Bản Đôn
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 1
+  - 4
+  tieu_canh_gioi:
+  - 0
+  - 3
+  tuoi:
+  - 140
+  - 240
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 5
+  kieu: ngu_thu
+  dich: enemy.ngu_thu_su
+  que_id: dd.thon_buon_don
+  tinh: Già làng lừng danh xứ Bản Đôn bên sông Sêrêpốk, cả đời thuần dưỡng voi rừng và thông hiểu tập tính mọi loài dị thú Tây Nguyên.
+  muon: Ngăn chặn đám săn trộm tàn sát linh thú đại ngàn và truyền lại phép ngự thú chân chính.
+  loi_gap: Lão già da nâu bóng quấn khăn thổ cẩm đang vỗ về chú voi con bên bờ sông, ngước nhìn ngươi hiền hậu. "Rừng già có luật của rừng già. Biết tôn trọng vạn vật thì đại ngàn sẽ che chở cho ngươi."
+  bi_mat: Lão giữ chiếc tù và ngà cổ có thể triệu hồi đàn voi đá bảo vệ bản làng.
+
+- id: npc.nam_viet_ea_sup_co_nhan
+  ten: Y Blư
+  loai: cao_nhan
+  goi: Thủ Mộ Ea Súp
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 2
+  - 5
+  tieu_canh_gioi:
+  - 0
+  - 2
+  tuoi:
+  - 190
+  - 320
+  pham_chat: kha
+  tam_tinh:
+    trong_nghia: 4
+    hiem: 2
+  kieu: phap
+  dich: enemy.co_su
+  que_id: dd.trang_ea_sup_huyen
+  tinh: Người giữ tháp cổ và các khu mộ tiền nhân vùng Ea Súp, am hiểu cổ trận đá dựng và cách hóa giải oán khí rừng sâu.
+  muon: Tìm người có tâm trong sáng giúp thanh tẩy tà khí đang rò rỉ từ cổ mộ Ea Súp.
+  loi_gap: Dưới bóng cây kơ nia cổ thụ, người đàn ông mặc áo vỏ cây khẽ nâng cây nỏ gỗ. "Đất này chôn giấu nhiều bí mật của tiền nhân lắm. Bước chân vào mà lòng tham nổi lên, Thổ Khôi dưới đất sẽ không tha cho ngươi đâu."
+  bi_mat: Lão nắm giữ chìa khóa đá mở tầng ngầm của cổ tháp Ea Súp.
+
+- id: npc.nam_viet_ca_mau_ngu_phu
+  ten: Chín Hậu
+  loai: cao_nhan
+  goi: Lái Đò Mũi Cà Mau
+  gioi_tinh: nam
+  ngoi: lão
+  canh_gioi:
+  - 0
+  - 2
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 60
+  - 90
+  pham_chat: pham
+  tam_tinh:
+    trong_nghia: 5
+  kieu: tan_tu
+  dich: enemy.thuy_trai_dau_muc
+  que_id: dd.phuong_thi_ca_mau
+  tinh: Lão lái đò chất phác vùng đất mũi Cà Mau, thuộc từng con rạch nhỏ giữa rừng đước bạt ngàn, hay giúp người lạc đường tìm lối ra biển.
+  muon: Gom đủ đặc sản phương Nam gửi ghe hàng lên tận kinh thành đổi lấy thuốc bổ cho bà con xóm chài.
+  loi_gap: Lão ngư phủ chống sào ghe dừng lại bên bến nước rợp bóng đước, cười ha hả. "Xuống tới tận đất mũi này rồi hả cậu? Vô làm chén trà nóng rồi kể lão nghe chuyện ngoài chợ nổi coi!"
+  bi_mat: Trên mũi xuồng ba lá của lão từng chở qua không ít cao nhân ẩn tích nơi rừng U Minh.
+
+- id: npc.nam_viet_tra_kieu_co_su
+  ten: Vương Cổ Sư
+  loai: cao_nhan
+  goi: Văn Sĩ Thành Trà Kiệu
+  gioi_tinh: nam
+  ngoi: ông
+  canh_gioi:
+  - 2
+  - 5
+  tieu_canh_gioi:
+  - 1
+  - 3
+  tuoi:
+  - 220
+  - 360
+  pham_chat: thien_kieu
+  tam_tinh:
+    trong_nghia: 3
+    trong_loi: 2
+  kieu: nho
+  dich: enemy.van_si_lan_dinh
+  que_id: dd.thanh_tra_kieu
+  tinh: Học giả chuyên khảo cứu bia ký cổ Chăm Pa và tàn tích thành cổ Trà Kiệu, thông hiểu văn tự thượng cổ vùng Hoan Châu Thuận Hóa.
+  muon: Chép lại toàn bộ văn bia cổ trước khi mưa gió và oán linh làm mờ hết nét chữ.
+  loi_gap: Ông đồ mặc áo dài thâm đứng bên bức tường gạch cổ phủ đầy dây leo, tay cầm giấy bản dập chữ. "Mỗi viên gạch ở Trà Kiệu đều ghi dấu một triều đại đã qua. Ngươi tới đây tầm bảo, hay tới đọc cổ sử?"
+  bi_mat: Ông đã giải mã được một phần vị trí các kho báu cổ chôn dọc thung lũng Hoan Thuận.

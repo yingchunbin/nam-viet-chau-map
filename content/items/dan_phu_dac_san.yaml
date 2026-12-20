@@ -1,0 +1,583 @@
+- id: item.nam_viet_tan_vien_bo_khi_hoan
+  ten: Tản Viên Bổ Khí Hoàn
+  loai: dan_duoc
+  pham_cap: 1
+  canh_gioi: 0
+  he:
+  - tho
+  - moc
+  dung:
+  - heal: 1
+  - tu_vi: 2
+  gia: 25
+  icon: nv_icon_010.webp
+  mo_ta: Viên hoàn nhỏ bằng hạt đậu xanh luyện từ rễ cỏ mật và sâm núi Tản Viên, giúp tu sĩ Luyện Khí
+    bổ sung chân khí sau buổi luyện công. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_tan_vien_bo_khi_hoan_phuong
+  ten: Tản Viên Bổ Khí Hoàn phương
+  loai: don_phuong
+  pham_cap: 1
+  canh_gioi: 0
+  day: dp.nam_viet_tan_vien_bo_khi_hoan
+  gia: 15
+  icon: nv_icon_011.webp
+  mo_ta: Tờ giấy bản chép tay phép nấu thuốc Tản Viên bằng lửa nhỏ, chữ viết chân phương dễ hiểu cho người
+    mới nhập đạo. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_quan_luong_dan
+  ten: Quân Lương Đan
+  loai: dan_duoc
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - tho
+  - hoa
+  dung:
+  - heal: 2
+  - stat:
+      can_cot: 1
+  gia: 65
+  icon: nv_icon_012.webp
+  mo_ta: Đan dược chế riêng cho binh sĩ trấn ải biên thùy, ăn một viên đủ no ấm ba ngày, hồi phục thể
+    lực và cầm máu tức thì. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_quan_luong_dan_phuong
+  ten: Quân Lương Đan phương
+  loai: don_phuong
+  pham_cap: 2
+  canh_gioi: 0
+  day: dp.nam_viet_quan_luong_dan
+  gia: 55
+  icon: nv_icon_013.webp
+  mo_ta: Mộc bản khắc phương chế Quân Lương Đan của quân doanh Đại Việt, chú trọng cách sao gạo nếp với
+    sơn sâm để giữ bền dược lực. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_huyet_lien_tay_tuy_dan
+  ten: Huyết Liên Tẩy Tủy Đan
+  loai: dan_duoc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - moc
+  - thuy
+  dung:
+  - heal: 2
+  - heal_breakthrough_scar: 2
+  - tu_vi: 4
+  gia: 280
+  icon: nv_icon_014.webp
+  mo_ta: Linh đan đỏ thắm ngưng tụ từ huyết liên vùng Đồng Tháp Mười, gột rửa tạp chất trong kinh mạch
+    và làm dịu vết sẹo đột phá. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_huyet_lien_tay_tuy_dan_phuong
+  ten: Huyết Liên Tẩy Tủy Đan phương
+  loai: don_phuong
+  pham_cap: 3
+  canh_gioi: 1
+  day: dp.nam_viet_huyet_lien_tay_tuy_dan
+  gia: 220
+  icon: nv_icon_015.webp
+  mo_ta: Thẻ tre ghi chép phép dùng sương sớm rửa cánh huyết liên trước khi hạ đỉnh, tránh dược tính quá
+    gắt làm tổn thương đan điền. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ngu_co_giai_chuong_hoan
+  ten: Ngũ Cổ Giải Chướng Hoàn
+  loai: dan_duoc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - tho
+  dung:
+  - heal: 3
+  - heal_cell: 1
+  tran:
+    thuong_the: 2
+  gia: 520
+  icon: nv_icon_016.webp
+  mo_ta: Bí dược của Tây Nguyên Vu Cổ Bộ, lấy độc công độc để hóa giải chướng khí rừng già và phục hồi
+    kinh mạch bị ăn mòn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ngu_co_giai_chuong_hoan_phuong
+  ten: Ngũ Cổ Giải Chướng Hoàn phương
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_ngu_co_giai_chuong_hoan
+  gia: 420
+  icon: nv_icon_017.webp
+  mo_ta: Mảnh da thú vẽ đồ hình phối ngũ năm vị thảo dược đại ngàn cùng dịch cổ trùng, lưu truyền trong
+    các bộ tộc Tây Nguyên. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_cuu_long_duong_mach_dan
+  ten: Cửu Long Dưỡng Mạch Đan
+  loai: dan_duoc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - thuy
+  - moc
+  dung:
+  - tu_vi: 5
+  - duong_pham:
+      canh_gioi: 2
+      nam: 3
+  gia: 880
+  icon: nv_icon_018.webp
+  mo_ta: Đan dược trân quý của Cửu Long Tiêu Cục dành cho tiêu sư đường dài, giúp nuôi dưỡng kinh mạch
+    bền bỉ qua nhiều tháng lênh đênh sông nước. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_cuu_long_duong_mach_dan_phuong
+  ten: Cửu Long Dưỡng Mạch Đan phương
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_cuu_long_duong_mach_dan
+  gia: 680
+  icon: nv_icon_019.webp
+  mo_ta: Cuộn giấy lụa ghi phép luyện đan bằng nước sông Cửu Long mùa nước nổi, giúp dược khí chảy êm
+    đềm như dòng sông lớn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ngo_dao_thanh_tam_tra
+  ten: Ngộ Đạo Thanh Tâm Trà
+  loai: dan_duoc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - moc
+  - thuy
+  dung:
+  - stat:
+      ngo_tinh: 2
+      dao_tam: 2
+  gia: 320
+  icon: nv_icon_027.webp
+  mo_ta: Trà đan viên ép từ lá chè cổ thụ và thanh tâm thảo, pha nước sôi uống vào khiến thần trí tĩnh
+    lặng như mặt hồ thu. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ngo_dao_thanh_tam_tra_phuong
+  ten: Ngộ Đạo Thanh Tâm Trà phương
+  loai: don_phuong
+  pham_cap: 3
+  canh_gioi: 1
+  day: dp.nam_viet_ngo_dao_thanh_tam_tra
+  gia: 240
+  icon: nv_icon_021.webp
+  mo_ta: Quyển trà kinh cũ chép cách sao chè cùng thảo dược bằng lửa văn, giữ trọn hương thanh khiết trợ
+    giúp tham ngộ tâm pháp. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_yen_tu_trieu_suong_dan
+  ten: Yên Tử Triều Sương Đan
+  loai: dan_duoc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - phong
+  - thuy
+  dung:
+  - stat:
+      ngo_tinh: 3
+      dao_tam: 3
+  gia: 760
+  icon: nv_icon_022.webp
+  mo_ta: Đan dược luyện từ sương sớm đỉnh Yên Tử và tịnh huyết liên, giúp tu sĩ Trúc Cơ mở mang linh đài
+    trước khi lĩnh ngộ mật tịch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_yen_tu_trieu_suong_dan_phuong
+  ten: Yên Tử Triều Sương Đan phương
+  loai: don_phuong
+  pham_cap: 4
+  canh_gioi: 2
+  day: dp.nam_viet_yen_tu_trieu_suong_dan
+  gia: 580
+  icon: nv_icon_023.webp
+  mo_ta: Thẻ ngọc xanh khắc phép tụ sương giờ Dần trên đỉnh Yên Tử để làm dẫn tử cho đan dược ngộ đạo.
+    [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hong_linh_kiem_y_dan
+  ten: Hồng Lĩnh Kiếm Ý Đan
+  loai: dan_duoc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - kim
+  - phong
+  dung:
+  - stat:
+      ngo_tinh: 4
+      linh_man: 2
+  gia: 2200
+  icon: nv_icon_015.webp
+  mo_ta: Bí đan của Hồng Lĩnh Kiếm Các, nuốt vào trước khi đọc kiếm phổ giúp ý niệm sắc bén, dễ dàng bắt
+    được đường kiếm thất truyền. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_hong_linh_kiem_y_dan_phuong
+  ten: Hồng Lĩnh Kiếm Ý Đan phương
+  loai: don_phuong
+  pham_cap: 5
+  canh_gioi: 3
+  day: dp.nam_viet_hong_linh_kiem_y_dan
+  gia: 1750
+  icon: nv_icon_025.webp
+  mo_ta: Mảnh đồng khắc khẩu quyết ngưng tụ kim khí Hồng Lĩnh vào đan lò, người không thông hiểu kiếm
+    lý khó lòng luyện thành. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_that_son_hoa_pham_hoan
+  ten: Thất Sơn Hóa Phàm Hoàn
+  loai: dan_duoc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - tho
+  - am
+  dung:
+  - stat:
+      dao_tam: 5
+      ngo_tinh: 3
+  gia: 2800
+  icon: nv_icon_026.webp
+  mo_ta: Viên hoàn xám tro không mùi vị, tương truyền do ẩn sĩ Thất Sơn chế ra để tu sĩ lắng đọng tâm
+    ma, ngộ ra đại đạo nơi phàm trần. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_that_son_hoa_pham_hoan_phuong
+  ten: Thất Sơn Hóa Phàm Hoàn phương
+  loai: don_phuong
+  pham_cap: 5
+  canh_gioi: 3
+  day: dp.nam_viet_that_son_hoa_pham_hoan
+  gia: 2100
+  icon: nv_icon_027.webp
+  mo_ta: Cuộn lá buông khắc cổ tự ghi phép dùng tro trầm và băng phách liên luyện thành viên hoàn tĩnh
+    tâm. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_nam_hai_tinh_than_dan
+  ten: Nam Hải Tỉnh Thần Đan
+  loai: dan_duoc
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - thuy
+  - loi
+  dung:
+  - stat:
+      ngo_tinh: 5
+      dao_tam: 5
+  gia: 5400
+  icon: nv_icon_028.webp
+  mo_ta: Thượng phẩm ngộ đạo đan luyện từ hải thảo đáy sâu và tuyết liên, giúp thần thức trong suốt như
+    ngọc lưu ly giữa cơn sóng dữ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_nam_hai_tinh_than_dan_phuong
+  ten: Nam Hải Tỉnh Thần Đan phương
+  loai: don_phuong
+  pham_cap: 6
+  canh_gioi: 4
+  day: dp.nam_viet_nam_hai_tinh_than_dan
+  gia: 4200
+  icon: nv_icon_029.webp
+  mo_ta: Ngọc giản vỏ sò ghi bí thuật điều hòa thủy hỏa tương tế khi luyện đan ngoài khơi Nam Hải. [Vật
+    phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_lac_hong_ho_than
+  ten: Lạc Hồng Hộ Thân Phù
+  loai: phu_luc
+  pham_cap: 1
+  canh_gioi: 0
+  he:
+  - tho
+  tran:
+    thuan: 0.18
+  gia: 20
+  icon: nv_icon_050.webp
+  mo_ta: Giấy dó vàng vẽ chu sa hình chim lạc, đốt lên tạo lớp hộ thuẫn mỏng chắn đòn đánh cho người mới
+    bước chân vào giang hồ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_chuoc_hoa_pha_chuong
+  ten: Chước Hỏa Phá Chướng Phù
+  loai: phu_luc
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - hoa
+  tran:
+    chieu:
+      uy: 2.5
+  gia: 42
+  icon: nv_icon_051.webp
+  mo_ta: Phù lục vẽ nét lửa xoáy, ném ra hóa thành luồng hỏa diễm thiêu rụi sương độc và đẩy lùi yêu thú
+    tầng thấp. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_than_hanh_do_thuy
+  ten: Thần Hành Độ Thủy Phù
+  loai: phu_luc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - phong
+  - thuy
+  dung:
+  - tranh_hiem: 18
+  gia: 150
+  icon: nv_icon_052.webp
+  mo_ta: Phù lục quen dùng của tiêu sư Cửu Long Tiêu Cục, dán vào gót giày giúp thân nhẹ như én, lướt
+    nhanh qua đầm lầy hiểm địa. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_hong_linh_kiem_khi
+  ten: Hồng Lĩnh Kiếm Khí Phù
+  loai: phu_luc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - kim
+  tran:
+    chieu:
+      uy: 1.05
+  gia: 210
+  icon: nv_icon_053.webp
+  mo_ta: Phong ấn một luồng kiếm khí của đệ tử Hồng Lĩnh, kích hoạt liền chém ra tia sáng trắng sắc bén
+    phá nát hộ thể đối thủ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_bat_quai_dinh_than
+  ten: Bát Quái Định Thân Phù
+  loai: phu_luc
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - tho
+  tran:
+    khong_che: 1
+  gia: 240
+  icon: nv_icon_054.webp
+  mo_ta: Vẽ tám quẻ Cổ Loa trên thẻ trúc mỏng, tung ra khiến yêu thú bị trọng lực đè nặng, nhất thời không
+    thể cử động. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_ngu_co_ti_doc
+  ten: Ngũ Cổ Tị Độc Phù
+  loai: phu_luc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - tho
+  tran:
+    thuan: 0.25
+  gia: 480
+  icon: nv_icon_055.webp
+  mo_ta: Phù lục tẩm bột trầm hương và thảo dược Tây Nguyên, phát ra màn sương xanh bảo vệ thân thể giữa
+    rừng sâu độc chướng. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_truong_son_dan_loi
+  ten: Trường Sơn Dẫn Lôi Phù
+  loai: phu_luc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - loi
+  tran:
+    chieu:
+      uy: 1.12
+  gia: 620
+  icon: nv_icon_056.webp
+  mo_ta: Phù giấy bạc hấp thụ thiên lôi tại Thung Lũng Đá Nhảy, ném ra gọi một tia sét giáng thẳng xuống
+    phá hủy trận pháp địch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_thien_co_tam_bao
+  ten: Thiên Cơ Tầm Bảo Phù
+  loai: phu_luc
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - phong
+  dung:
+  - do_duong: 3
+  gia: 540
+  icon: nv_icon_057.webp
+  mo_ta: Phù lục vẽ theo chỉ dẫn của Mặc Bút Tiên Sinh, đốt lên hóa thành đốm sáng dẫn lối tìm mạch linh
+    khí và dấu vết tàn đồ. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_bach_dang_tran_thuy
+  ten: Bạch Đằng Trấn Thủy Phù
+  loai: phu_luc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - thuy
+  - moc
+  tran:
+    thuan: 0.3
+  gia: 1450
+  icon: nv_icon_058.webp
+  mo_ta: Khắc hình cọc gỗ Bạch Đằng trên mảnh ngọc xanh, kích hoạt liền dựng lên thủy mạc kiên cố chống
+    đỡ công kích Kết Đan. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_huyen_thiet_pha_tran
+  ten: Huyền Thiết Phá Trận Phù
+  loai: phu_luc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - kim
+  - hoa
+  tran:
+    chieu:
+      uy: 1.18
+  gia: 1850
+  icon: nv_icon_059.webp
+  mo_ta: Do Xích Thiết Lão Tổ khắc trận văn lên lá thép mỏng, chuyên dùng đánh vỡ kết giới cổ tháp và
+    phá giáp hộ thân. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_tam_thanh_tru_ta
+  ten: Tam Thanh Trừ Tà Phù
+  loai: phu_luc
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - hoa
+  - loi
+  tran:
+    bao_phat: 1
+  gia: 2100
+  icon: nv_icon_060.webp
+  mo_ta: Đạo phù chính tông vẽ bằng chu sa trộn bột vàng, gặp tà tu hay oán linh liền bùng nổ dương khí
+    bạo phát sát thương. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_phu_thai_co_kim_cang
+  ten: Thái Cổ Kim Cang Hộ Phù
+  loai: phu_luc
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - kim
+  - tho
+  tran:
+    thuan: 0.38
+  gia: 4800
+  icon: nv_icon_061.webp
+  mo_ta: Bảo phù thượng phẩm của Đại Việt Hộ Quốc Minh, kích hoạt liền hiện kim chung hư ảnh hộ thân vững
+    như bàn thạch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_ca_phe_co_thu_tay_nguyen
+  ten: Cà Phê Cổ Thụ Tây Nguyên
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - moc
+  - hoa
+  dung:
+  - stat:
+      ngo_tinh: 1
+      linh_man: 1
+  - heal: 1
+  gia: 180
+  icon: nv_icon_070.webp
+  mo_ta: Hạt quả đỏ thẫm hái từ cây cổ thụ trên đất đỏ đại ngàn, rang vừa lửa rồi pha uống giúp tinh thần
+    phấn chấn, xua tan mệt mỏi đường xa. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_sam_ngoc_linh_ngan_nam
+  ten: Sâm Ngọc Linh Ngàn Năm
+  loai: dac_san
+  pham_cap: 5
+  canh_gioi: 3
+  he:
+  - moc
+  - tho
+  dung:
+  - heal: 4
+  - heal_breakthrough_scar: 3
+  - tho_nguyen: 35
+  gia: 2800
+  icon: nv_icon_071.webp
+  mo_ta: Quốc bảo linh thảo mọc dưới tán rừng già đỉnh Ngọc Linh, củ sâm nhiều đốt chứa tinh hoa đại ngàn
+    giúp đại bổ nguyên khí và kéo dài thọ nguyên. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_chau_sa_hong_linh
+  ten: Châu Sa Hồng Lĩnh
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - hoa
+  - tho
+  dung:
+  - stat:
+      can_cot: 1
+      dao_tam: 1
+  gia: 195
+  icon: nv_icon_072.webp
+  mo_ta: Khoáng thạch đỏ rực khai thác từ khe đá núi Hồng Lĩnh, vừa dùng nghiền mực vẽ phù lục vừa giúp
+    tu sĩ điều hòa hỏa khí trong kinh mạch. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_tram_huong_thien_an
+  ten: Trầm Hương Thiên Ấn
+  loai: dac_san
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - moc
+  - hoa
+  dung:
+  - stat:
+      dao_tam: 3
+      ngo_tinh: 1
+  gia: 650
+  icon: nv_icon_073.webp
+  mo_ta: Gỗ trầm kết hương trăm năm nơi rừng núi Hoan Thuận, đốt một mảnh nhỏ khi tọa thiền giúp an thần
+    định phách, tránh tẩu hỏa nhập ma. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_mat_ong_rung_tram
+  ten: Mật Ong Rừng Tràm
+  loai: dac_san
+  pham_cap: 2
+  canh_gioi: 0
+  he:
+  - moc
+  dung:
+  - heal: 2
+  gia: 55
+  icon: nv_icon_074.webp
+  mo_ta: Mật ong vàng óng thơm dịu hoa tràm đất Gia Định, uống với nước ấm giúp bồi bổ khí huyết và giải
+    nhẹ chướng khí đầm lầy. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_banh_pia_sen_vang
+  ten: Bánh Pía Sen Vàng Sóc Trăng
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - tho
+  - moc
+  dung:
+  - tu_vi: 3
+  - heal: 1
+  gia: 140
+  icon: nv_icon_075.webp
+  mo_ta: Bánh ngàn lớp nhân hạt sen vàng ướp hương sầu riêng chín cây vùng sông Hậu, ngọt bùi đậm đà giúp
+    tu sĩ sơ kỳ mau chóng hồi phục thể lực. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_tra_la_voi_ben_do
+  ten: Trà Lá Vối Bến Đò
+  loai: dac_san
+  pham_cap: 1
+  canh_gioi: 0
+  he:
+  - moc
+  - thuy
+  dung:
+  - heal: 1
+  - stat:
+      dao_tam: 1
+  gia: 22
+  icon: nv_icon_076.webp
+  mo_ta: Thứ trà dân dã Mục Dã Lão Nhân thường đãi khách qua đò Nhị Hà, vị chát nhẹ hậu ngọt giúp giải
+    nhiệt và giữ lòng thanh thản. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_ruou_nep_cai_hoa_vang
+  ten: Rượu Nếp Cái Hoa Vàng
+  loai: dac_san
+  pham_cap: 4
+  canh_gioi: 2
+  he:
+  - hoa
+  - tho
+  dung:
+  - stat:
+      can_cot: 2
+      khi_van: 2
+  gia: 540
+  icon: nv_icon_077.webp
+  mo_ta: Danh tửu ủ từ gạo nếp cái hoa vàng đồng bằng Bắc Bộ và men lá cổ truyền, thơm nồng êm dịu, rất
+    được các kiếm khách giang hồ ưa chuộng. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_hai_sam_con_lon
+  ten: Hải Sâm Đảo Côn Lôn
+  loai: dac_san
+  pham_cap: hu_pham
+  canh_gioi: 6
+  he:
+  - thuy
+  dung:
+  - heal: 3
+  - stat:
+      linh_man: 2
+  gia: 45000
+  icon: nv_icon_078.webp
+  mo_ta: Hải sâm đen quý hiếm sinh trưởng nơi rạn đá ngầm đảo Côn Lôn, hấp thụ thủy linh khí Biển Đông
+    giúp bồi bổ tinh huyết và tăng cường linh mẫn. [Vật phẩm Mod Nam Việt]
+- id: item.nam_viet_ds_muoi_bien_sa_huynh
+  ten: Muối Biển Sa Huỳnh Kết Tinh
+  loai: dac_san
+  pham_cap: 3
+  canh_gioi: 1
+  he:
+  - thuy
+  - kim
+  dung:
+  - stat:
+      can_cot: 2
+  - heal: 1
+  gia: 210
+  icon: nv_icon_079.webp
+  mo_ta: Hạt muối trắng tinh kết tinh dưới nắng gió Biển Đông, chứa thủy kim linh khí tinh thuần giúp
+    rèn luyện gân cốt và khử trừ hàn thấp. [Vật phẩm Mod Nam Việt]
