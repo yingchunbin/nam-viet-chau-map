@@ -1,6 +1,6 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.0.0
+version: 1.0.1
 api_version: 1
 author: Nam Việt Modding
 description: |
@@ -13,7 +13,7 @@ realms:
     ten: Luyện Hư
     thoNguyen: 4500
     tuViMoiTieu: 12000
-    tiLeDotPha: 0.06
+    tiLeDotPha: 0.04
     namXungKich: 25
     mocBeQuan: [50, 200, 500, 1000, 2000]
     tocDoDiLai: 45
@@ -24,7 +24,7 @@ realms:
     ten: Hợp Thể
     thoNguyen: 9000
     tuViMoiTieu: 32000
-    tiLeDotPha: 0.04
+    tiLeDotPha: 0.03
     namXungKich: 50
     mocBeQuan: [100, 400, 1000, 2000, 4000]
     tocDoDiLai: 80
@@ -35,7 +35,7 @@ realms:
     ten: Đại Thừa
     thoNguyen: 18000
     tuViMoiTieu: 80000
-    tiLeDotPha: 0.03
+    tiLeDotPha: 0.02
     namXungKich: 100
     mocBeQuan: [200, 800, 2000, 5000, 10000]
     tocDoDiLai: 140
@@ -141,15 +141,15 @@ map:
       ltCost: 700
 
 balance:
-  combat.ENEMY_BASE_STAT.6: 24
-  combat.ENEMY_BASE_STAT.7: 30
-  combat.ENEMY_BASE_STAT.8: 32
+  combat.ENEMY_BASE_STAT.6: 32
+  combat.ENEMY_BASE_STAT.7: 37
+  combat.ENEMY_BASE_STAT.8: 42
   cultivation.DAN_DIEN.6: 26
   cultivation.DAN_DIEN.7: 42
   cultivation.DAN_DIEN.8: 68
-  breakthrough.REALM_BREAKTHROUGH_BASE.6: 0.06
-  breakthrough.REALM_BREAKTHROUGH_BASE.7: 0.04
-  breakthrough.REALM_BREAKTHROUGH_BASE.8: 0.03
+  breakthrough.REALM_BREAKTHROUGH_BASE.6: 0.04
+  breakthrough.REALM_BREAKTHROUGH_BASE.7: 0.03
+  breakthrough.REALM_BREAKTHROUGH_BASE.8: 0.02
   # Index 0-based (9, 10, 11) tương ứng với phẩm 10, 11, 12 (hu_pham, dao_pham, tien_pham);
   # không đụng vào index 8 của phẩm 9 (PHAM_RESERVED cho bản 0.4).
   economy.STOCK_BY_GRADE.9: 1
@@ -161,21 +161,21 @@ balance:
   cultivation.REALM_CULTIVATION_PER_STAGE.6: 12000
   cultivation.REALM_CULTIVATION_PER_STAGE.7: 32000
   cultivation.REALM_CULTIVATION_PER_STAGE.8: 80000
-  cultivation.QI_SENSE_BY_REALM.6: 26
-  cultivation.QI_SENSE_BY_REALM.7: 42
-  cultivation.QI_SENSE_BY_REALM.8: 68
+  cultivation.QI_SENSE_BY_REALM.6: 1.75
+  cultivation.QI_SENSE_BY_REALM.7: 2.0
+  cultivation.QI_SENSE_BY_REALM.8: 2.25
   cultivation.EXPERIENCE_CAP.6: 40
   cultivation.EXPERIENCE_CAP.7: 60
   cultivation.EXPERIENCE_CAP.8: 90
-  combat.ENEMY_PIECE_FACTOR_BY_REALM.6: 1.28
-  combat.ENEMY_PIECE_FACTOR_BY_REALM.7: 1.48
-  combat.ENEMY_PIECE_FACTOR_BY_REALM.8: 1.5
-  combat.ENEMY_GRID_REALM_FACTOR.6: 0.44
-  combat.ENEMY_GRID_REALM_FACTOR.7: 0.45
-  combat.ENEMY_GRID_REALM_FACTOR.8: 0.42
-  combat.ENEMY_SKILL_GEAR_BY_REALM.6: 2
-  combat.ENEMY_SKILL_GEAR_BY_REALM.7: 2
-  combat.ENEMY_SKILL_GEAR_BY_REALM.8: 2
+  combat.ENEMY_PIECE_FACTOR_BY_REALM.6: 2.2
+  combat.ENEMY_PIECE_FACTOR_BY_REALM.7: 2.5
+  combat.ENEMY_PIECE_FACTOR_BY_REALM.8: 2.8
+  combat.ENEMY_GRID_REALM_FACTOR.6: 1.12
+  combat.ENEMY_GRID_REALM_FACTOR.7: 1.20
+  combat.ENEMY_GRID_REALM_FACTOR.8: 1.28
+  combat.ENEMY_SKILL_GEAR_BY_REALM.6: 3
+  combat.ENEMY_SKILL_GEAR_BY_REALM.7: 3
+  combat.ENEMY_SKILL_GEAR_BY_REALM.8: 4
   familiar.FAMILIAR_FEED_PRICE.6: 11000
   familiar.FAMILIAR_FEED_PRICE.7: 32000
   familiar.FAMILIAR_FEED_PRICE.8: 90000

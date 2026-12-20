@@ -134,9 +134,20 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'Bản cập nhật mới nhất',
+      version: 'v1.0.1',
       date: '',
       open: true,
+      items: [
+        'Tối ưu cân bằng toàn diện từ Phàm Nhân đến Đại Thừa, chỉnh mượt sức mạnh yêu thú và thủ lĩnh ở 3 đại cảnh giới mới (Luyện Hư, Hợp Thể, Đại Thừa).',
+        'Điều chỉnh tỷ lệ đột phá 3 đại cảnh giới mới thành 4% / 3% / 2%, đồng thời cân đối lại đan phương và đan đột phá.',
+        'Đóng chênh lệch mua – bán bất hợp lý giữa các vùng miền và Hắc Thị, vẫn giữ đặc trưng sản vật từng nơi.',
+        'Đồng bộ lại phần thưởng Thiên Cơ Lệnh, Cửu Trùng Huyền Tháp và giá trị ghép mảnh Sơn Hà Tàng Bảo Đồ.',
+      ],
+    },
+    {
+      version: 'v1.0.0',
+      date: '',
+      open: false,
       items: [
         'Tích hợp trọn vẹn Mục Dã Lão Nhân, Cửu Trùng Huyền Tháp và Sơn Hà Tàng Bảo Đồ theo giao diện gốc của game.',
         'Bổ sung thanh tiến độ nhiệm vụ ngay trên bản đồ, bấm vào để xem nhanh chi tiết và hướng dẫn.',
@@ -375,7 +386,7 @@
         addBullets(body, [
           {
             label: '3 đại cảnh giới mới: ',
-            text: 'mở rộng con đường tu tiên qua Luyện Hư (phá không độn, thọ 4.500 năm, tỷ lệ đột phá 6%), Hợp Thể (xé rách hư không, thọ 9.000 năm, tỷ lệ đột phá 4%) và Đại Thừa (ngự đạo nhi hành, thọ 18.000 năm, tỷ lệ đột phá 3%), đi kèm trọn bộ công pháp, pháp khí, đan dược, bí cảnh và thử thách tương ứng.',
+            text: 'mở rộng con đường tu tiên qua Luyện Hư (phá không độn, thọ 4.500 năm, tỷ lệ đột phá 4%), Hợp Thể (xé rách hư không, thọ 9.000 năm, tỷ lệ đột phá 3%) và Đại Thừa (ngự đạo nhi hành, thọ 18.000 năm, tỷ lệ đột phá 2%), đi kèm trọn bộ công pháp, pháp khí, đan dược, bí cảnh và thử thách tương ứng.',
           },
           {
             label: 'Mục Dã Lão Nhân (Thiên Cơ Lệnh): ',
@@ -1648,7 +1659,7 @@ const NAM_VIET_QUOC_MAP = [
     oldId: 'quoc.thinh',
     newId: 'quoc.gia_dinh',
     defaults: {
-      gia_mua: { dan_duoc: 0.7 },
+      gia_mua: { dan_duoc: 0.9 },
       phi_phuong_thi: 0.1,
     },
     vao_dat: [
@@ -1661,7 +1672,7 @@ const NAM_VIET_QUOC_MAP = [
     newId: 'quoc.tay_nguyen',
     defaults: {
       gia_mua: { dan_duoc: 1.2, cong_phap: 1.1, linh_duoc: 1.2 },
-      gia_ban: { yeu_tai: 1.5 },
+      gia_ban: { yeu_tai: 1.2 },
     },
     vao_dat: [
       'Vào đất Tây Nguyên. Cờ đen của quan ải phần phật trên gò đất đỏ, lính gác nhìn ngươi như nhìn một thanh đao chưa biết sắc hay cùn. Ở đây yêu tài bán được giá, ngoài thành thì không ai hỏi chuyện sống chết.',
@@ -1672,7 +1683,7 @@ const NAM_VIET_QUOC_MAP = [
     oldId: 'quoc.viem',
     newId: 'quoc.hoan_thuan',
     defaults: {
-      gia_mua: { phap_khi: 1.3, linh_duoc: 0.7 },
+      gia_mua: { phap_khi: 1.3, linh_duoc: 0.95 },
       gia_ban: { yeu_tai: 0.8 },
     },
     vao_dat: [
@@ -1890,18 +1901,18 @@ const TRACK_C_CONFIG = {
       { id: 'shop_thien_co_lenh', itemId: 'item.nam_viet_thien_co_lenh', linhThach: 0, name: 'Thiên Cơ Lệnh', cost: 3, qty: 1, minFloor: 1 },
       { id: 'shop_ngo_dao_tra', itemId: 'item.nam_viet_ngo_dao_thanh_tam_tra', linhThach: 0, name: 'Ngộ Đạo Thanh Tâm Trà', cost: 5, qty: 1, minFloor: 1 },
       { id: 'shop_son_ha_so', itemId: 'item.nam_viet_son_ha_bao_do_so', linhThach: 0, name: 'Sơn Hà Tàng Bảo Đồ (Sơ Quyển)', cost: 6, qty: 1, minFloor: 5 },
-      { id: 'shop_linh_thach', itemId: null, linhThach: 8000, name: 'Túi 8.000 Linh Thạch', cost: 10, qty: 1, minFloor: 10 },
+      { id: 'shop_linh_thach', itemId: null, linhThach: 0, dynamicLt: true, name: 'Túi Linh Thạch (theo cảnh giới)', cost: 10, qty: 1, minFloor: 10, limitPerRun: 5 },
       { id: 'shop_thien_co_bao_hap', itemId: 'item.nam_viet_thien_co_bao_hap', linhThach: 0, name: 'Thiên Cơ Bảo Hạp', cost: 12, qty: 1, minFloor: 10 },
       { id: 'shop_hong_linh_dan', itemId: 'item.nam_viet_hong_linh_kiem_y_dan', linhThach: 0, name: 'Hồng Lĩnh Kiếm Ý Đan', cost: 15, qty: 1, minFloor: 10, limitPerRun: 3 },
       { id: 'shop_son_ha_trung', itemId: 'item.nam_viet_son_ha_bao_do_trung', linhThach: 0, name: 'Sơn Hà Tàng Bảo Đồ (Trung Quyển)', cost: 18, qty: 1, minFloor: 15 },
       { id: 'shop_nguyen_anh_dan', itemId: 'item.nam_viet_nguyen_anh_tu_tinh_dan', linhThach: 0, name: 'Nguyên Anh Tụ Tinh Đan', cost: 22, qty: 1, minFloor: 15, limitPerRun: 3 },
-      { id: 'shop_bach_ngoc_an', itemId: 'item.nam_viet_tb_bach_ngoc_tinh_the', linhThach: 0, name: 'Bạch Ngọc Tịnh Thế Ấn', cost: 65, qty: 1, minFloor: 20, limitPerRun: 1 },
+      { id: 'shop_bach_ngoc_an', itemId: 'item.nam_viet_tb_bach_ngoc_tinh_the', linhThach: 0, name: 'Bạch Ngọc Tịnh Thế Ấn', cost: 65, qty: 1, minFloor: 30, limitPerRun: 1 },
       { id: 'shop_thien_co_bi_hap', itemId: 'item.nam_viet_thien_co_bi_hap', linhThach: 0, name: 'Thiên Cơ Bí Hạp', cost: 40, qty: 1, minFloor: 25 },
       { id: 'shop_chi_ton_lenh', itemId: 'item.nam_viet_chi_ton_thien_co_lenh', linhThach: 0, name: 'Chí Tôn Thiên Cơ Lệnh', cost: 60, qty: 1, minFloor: 25, limitPerRun: 2 },
       { id: 'shop_luyen_hu_dan', itemId: 'item.nam_viet_luyen_hu_pha_gioi_dan', linhThach: 0, name: 'Luyện Hư Phá Giới Đan', cost: 55, qty: 1, minFloor: 30, limitPerRun: 2 },
-      { id: 'shop_khon_tien_pho', itemId: 'item.nam_viet_mt_khon_tien_toa_than', linhThach: 0, name: 'Khốn Tiên Tỏa Thần Trận Phổ', cost: 150, qty: 1, minFloor: 35, limitPerRun: 1 },
+      { id: 'shop_khon_tien_pho', itemId: 'item.nam_viet_mt_khon_tien_toa_than', linhThach: 0, name: 'Khốn Tiên Tỏa Thần Trận Phổ', cost: 150, qty: 1, minFloor: 45, limitPerRun: 1 },
       { id: 'shop_thuong_co_bi_do', itemId: 'item.nam_viet_thuong_co_bi_do', linhThach: 0, name: 'Thượng Cổ Bí Đồ', cost: 120, qty: 1, minFloor: 35, limitPerRun: 2 },
-      { id: 'shop_thai_co_hong_hoang', itemId: 'item.nam_viet_cb_thai_co_hong_hoang_chi_bao', linhThach: 0, name: 'Thái Cổ Hồng Hoang Chí Bảo', cost: 350, qty: 1, minFloor: 60, limitPerRun: 1 },
+      { id: 'shop_thai_co_hong_hoang', itemId: 'item.nam_viet_cb_thai_co_hong_hoang_chi_bao', linhThach: 0, name: 'Thái Cổ Hồng Hoang Chí Bảo', cost: 220, qty: 1, minFloor: 60, limitPerRun: 1 },
     ],
   },
   thienCoLenh: {
@@ -5371,8 +5382,14 @@ const generateTowerFloor = (rawFloor) => {
   const crystalBonus = isBoss ? 3 : isElite ? 1 : 0;
 
   const crystal = 1 + Math.floor((f - 1) / 10) + crystalBonus;
-  const lt = Math.round(25 * Math.pow(1.14, Math.min(f - 1, 45)) * (1 + 0.05 * Math.max(0, f - 46)) * bossLtMult);
-  const tuVi = Math.round(0.1 * Math.pow(1.18, Math.min(f - 1, 44)) * (1 + 0.04 * Math.max(0, f - 45)) * bossTvMult * 10) / 10;
+  const towerBaseLt = (typeof THIEN_CO_BASE_LT !== 'undefined' ? THIEN_CO_BASE_LT[enemyCg] : null) ?? ([10, 32, 100, 300, 750, 2000, 7500, 20000, 48000][enemyCg] ?? 10);
+  const towerTuViCap = [20, 40, 130, 800, 2000, 4000, 12000, 32000, 80000][enemyCg] ?? 20;
+  const tieuLtScale = 1 + 0.12 * (tieuCg - 1);
+  const endlessRewMult = f <= 45 ? 1 : (1 + 0.025 * (f - 45));
+  const endlessTvMult = f <= 45 ? 1 : (1 + 0.015 * (f - 45));
+  const tierTvPct = isBoss ? 0.05 : (isElite ? 0.032 : 0.02);
+  const lt = Math.round(towerBaseLt * 0.55 * tieuLtScale * bossLtMult * endlessRewMult);
+  const tuVi = Math.round(towerTuViCap * tierTvPct * endlessTvMult * 10) / 10;
 
   const tierTag = isBoss ? ' [Thủ Lĩnh]' : isElite ? ' [Tinh Anh]' : '';
   const enemyName = `Tầng ${f} · ${arch.title}${tierTag}`;
@@ -6314,9 +6331,11 @@ const createTrackCSystems = (tt) => {
     let expReward;
     if (isItemDelivery) {
       const itemGia = getItemGiaFromContent(chosen.itemId);
-      const valueMult = isRareEquipment ? 1.50 : 1.30;
-      const laborBonus = (THIEN_CO_BASE_LT[questCg] ?? THIEN_CO_BASE_LT[0]) * 0.35 * finalQty * streakScale;
-      ltReward = Math.round(itemGia * finalQty * valueMult + laborBonus);
+      const valueMult = isRareEquipment ? 1.18 : 1.10;
+      const rawLabor = (THIEN_CO_BASE_LT[questCg] ?? THIEN_CO_BASE_LT[0]) * 0.35 * finalQty * streakScale;
+      const rawProfit = itemGia * finalQty * (valueMult - 1) + rawLabor;
+      const maxProfit = (THIEN_CO_BASE_LT[questCg] ?? THIEN_CO_BASE_LT[0]) * 2.5 * Math.max(1, streakScale * 0.8);
+      ltReward = Math.round(itemGia * finalQty + Math.min(rawProfit, maxProfit));
       expReward = Math.round(tuViCap * (isRareEquipment ? 0.04 : 0.03) * streakScale * 10) / 10;
     } else if (chosen.type === 'sea_courier' || chosen.type === 'scout_landmark') {
       const destId = chosen.targetSlotId ?? chosen.hintSlotId;
@@ -6581,13 +6600,13 @@ const createTrackCSystems = (tt) => {
           canh_gioi: fDef.enemyCg,
           tieu_canh_gioi: fDef.tieuCg - 1,
           he_so_suc: {
-            khi_huyet: Number((fDef.tierMult.hp * fDef.endlessHpSp * fDef.cgHpMult).toFixed(3)),
-            sat_thuong: Number((fDef.tierMult.sp * fDef.endlessHpSp * fDef.cgSpMult).toFixed(3)),
-            phong_ngu: Number((fDef.tierMult.thu * fDef.endlessTdThu * fDef.cgGuardMult).toFixed(3)),
+            khi_huyet: Number((fDef.arch.roleHp * fDef.tierMult.hp * fDef.endlessHpSp * fDef.cgHpMult).toFixed(3)),
+            sat_thuong: Number((fDef.arch.roleSp * fDef.tierMult.sp * fDef.endlessHpSp * fDef.cgSpMult).toFixed(3)),
+            phong_ngu: Number((fDef.arch.roleThu * fDef.tierMult.thu * fDef.endlessTdThu * fDef.cgGuardMult).toFixed(3)),
           },
           he: [...fDef.arch.he],
           chieu: validSkills,
-          than_phap: 12,
+          than_phap: Math.round(10 + fDef.enemyCg * 3 + (fDef.isBoss ? 4 : (fDef.isElite ? 2 : 0))),
           mo_ta: `Thủ hộ ${fDef.name} tại Cửu Trùng Huyền Tháp Vô Tận.`,
           roi: [],
         });
@@ -6663,11 +6682,17 @@ const createTrackCSystems = (tt) => {
       if (entry.itemId) {
         addBagItem(nv, entry.itemId, entry.qty ?? 1);
       }
-      if (entry.linhThach) {
-        nv.linhThach = (nv.linhThach ?? 0) + entry.linhThach;
+      const playerCg = Math.max(0, Math.min(8, Math.floor(Number(nv.canhGioi ?? 0)) || 0));
+      const dynLt = entry.dynamicLt
+        ? Math.max(400, Math.round(((typeof THIEN_CO_BASE_LT !== 'undefined' ? THIEN_CO_BASE_LT[playerCg] : null) ?? ([10, 32, 100, 300, 750, 2000, 7500, 20000, 48000][playerCg] ?? 10)) * 1.5))
+        : 0;
+      const grantLt = dynLt || entry.linhThach || 0;
+      const displayName = entry.dynamicLt ? `Túi ${grantLt.toLocaleString('vi-VN')} Linh Thạch` : entry.name;
+      if (grantLt) {
+        nv.linhThach = (nv.linhThach ?? 0) + grantLt;
       }
       ht.shopBought[entry.id] = (ht.shopBought[entry.id] ?? 0) + 1;
-      addJournal(run, `[Huyền Tháp Bảo Khố] Đã đổi ${entry.name} với giá ${cost} Huyền Tháp Tinh Thạch.`);
+      addJournal(run, `[Huyền Tháp Bảo Khố] Đã đổi ${displayName} với giá ${cost} Huyền Tháp Tinh Thạch.`);
       return 'khong_tick';
     });
 
@@ -8215,14 +8240,15 @@ const createTrackCSystems = (tt) => {
   };
 
   tt.__nvMucDaNative = (() => {
+    const CG_NAMES = ['Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kim Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa'];
     const SHOP_ITEMS = [
-      { id: 'item.nam_viet_thien_co_bao_hap', cost: 1, label: 'Thiên Cơ Bảo Hạp' },
-      { id: 'item.nam_viet_son_ha_bao_do_so', cost: 1, label: 'Sơn Hà Tàng Bảo Đồ (Sơ)' },
-      { id: 'item.nam_viet_pha_ai_lenh', cost: 1, label: 'Phá Ải Lệnh' },
-      { id: 'item.nam_viet_son_ha_bao_do_trung', cost: 2, label: 'Sơn Hà Tàng Bảo Đồ (Trung)' },
-      { id: 'item.nam_viet_son_ha_bao_do_cao', cost: 4, label: 'Sơn Hà Tàng Bảo Đồ (Thượng)' },
-      { id: 'item.nam_viet_thien_co_bi_hap', cost: 5, label: 'Thiên Cơ Bí Hạp' },
-      { id: 'item.nam_viet_thuong_co_bi_do', cost: 8, label: 'Thượng Cổ Bí Đồ' },
+      { id: 'item.nam_viet_thien_co_bao_hap', cost: 1, minCg: 0, label: 'Thiên Cơ Bảo Hạp' },
+      { id: 'item.nam_viet_son_ha_bao_do_so', cost: 1, minCg: 0, label: 'Sơn Hà Tàng Bảo Đồ (Sơ)' },
+      { id: 'item.nam_viet_pha_ai_lenh', cost: 1, minCg: 0, label: 'Phá Ải Lệnh' },
+      { id: 'item.nam_viet_son_ha_bao_do_trung', cost: 3, minCg: 3, label: 'Sơn Hà Tàng Bảo Đồ (Trung)' },
+      { id: 'item.nam_viet_son_ha_bao_do_cao', cost: 6, minCg: 5, label: 'Sơn Hà Tàng Bảo Đồ (Thượng)' },
+      { id: 'item.nam_viet_thien_co_bi_hap', cost: 12, minCg: 6, label: 'Thiên Cơ Bí Hạp' },
+      { id: 'item.nam_viet_thuong_co_bi_do', cost: 20, minCg: 7, label: 'Thượng Cổ Bí Đồ' },
     ];
     const GRADE_IDX = { pham: 1, hoang: 2, huyen: 3, dia: 4, thien: 5, linh: 6, tien: 7, thanh: 8, than: 9 };
     const formatNativeItemToken = (env, itemId) => {
@@ -8282,6 +8308,12 @@ const createTrackCSystems = (tt) => {
         }
         const offer = SHOP_ITEMS[idx - 201];
         if (!offer) return;
+        const playerCg = Math.max(0, Math.min(8, Math.floor(Number(nv.canhGioi ?? 0)) || 0));
+        const reqCg = offer.minCg ?? 0;
+        if (playerCg < reqCg) {
+          pushTranscript(active, 'result', `Cần đạt cảnh giới ${CG_NAMES[reqCg] || `CG${reqCg}`} mới đổi được ${offer.label}.`);
+          return;
+        }
         pushTranscript(active, 'choice', `Đổi ${offer.label} (${offer.cost} Thiên Cơ Lệnh)`);
         if (tokens < offer.cost) {
           pushTranscript(active, 'result', `Không đủ Thiên Cơ Lệnh (cần ${offer.cost}, hiện có ${tokens}).`);
@@ -8972,13 +9004,20 @@ const createTrackCSystems = (tt) => {
       syncPortraitDom(true, tc, tokens);
 
       if (menu === 'shop') {
-        const shopChoices = SHOP_ITEMS.map((it, i) => ({
-          index: 201 + i,
-          text: `Đổi ${it.label} (${it.cost} thẻ)`,
-          available: tokens >= it.cost,
-          lockedReason: tokens >= it.cost ? undefined : `Cần ${it.cost} Thiên Cơ Lệnh (hiện có ${tokens})`,
-          thoat: false,
-        }));
+        const playerCg = Math.max(0, Math.min(8, Math.floor(Number(env?.run?.nhanVat?.canhGioi ?? 0)) || 0));
+        const shopChoices = SHOP_ITEMS.map((it, i) => {
+          const reqCg = it.minCg ?? 0;
+          const lockedCg = playerCg < reqCg;
+          return {
+            index: 201 + i,
+            text: `Đổi ${it.label} (${it.cost} thẻ)`,
+            available: !lockedCg && tokens >= it.cost,
+            lockedReason: lockedCg
+              ? `Cần đạt ${CG_NAMES[reqCg] || `CG${reqCg}`}`
+              : (tokens >= it.cost ? undefined : `Cần ${it.cost} Thiên Cơ Lệnh (hiện có ${tokens})`),
+            thoat: false,
+          };
+        });
         shopChoices.push({ index: 205, text: 'Quay lại', available: true, thoat: true });
         return {
           ...origView,
@@ -9162,7 +9201,13 @@ const createTrackCSystems = (tt) => {
           const soldOut = Boolean(entry.limitPerRun && bought >= entry.limitPerRun);
           const lockedFloor = highestFloor < minFloor;
           const cost = Math.max(1, Math.floor(Number(entry.cost ?? 0)) || 0);
-          const labelTok = entry.itemId ? `${(entry.qty ?? 1) > 1 ? `${entry.qty}× ` : ''}${formatTok(env, entry.itemId)}` : entry.name;
+          const playerCg = Math.max(0, Math.min(8, Math.floor(Number(nv.canhGioi ?? 0)) || 0));
+          const dynLt = entry.dynamicLt
+            ? Math.max(400, Math.round(((typeof THIEN_CO_BASE_LT !== 'undefined' ? THIEN_CO_BASE_LT[playerCg] : null) ?? ([10, 32, 100, 300, 750, 2000, 7500, 20000, 48000][playerCg] ?? 10)) * 1.5))
+            : 0;
+          const labelTok = entry.itemId
+            ? `${(entry.qty ?? 1) > 1 ? `${entry.qty}× ` : ''}${formatTok(env, entry.itemId)}`
+            : (entry.dynamicLt ? `Túi ${dynLt.toLocaleString('vi-VN')} Linh Thạch` : entry.name);
           const lockedReason = soldOut
             ? `Đã hết lượt (${entry.limitPerRun}/${entry.limitPerRun})`
             : (lockedFloor ? `Cần vượt Tầng ${minFloor}` : (crystals < cost ? `Cần ${cost} Tinh Thạch` : undefined));
