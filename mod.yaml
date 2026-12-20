@@ -1,12 +1,19 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.0.1
+version: 1.1.0
 api_version: 1
 author: Nam Việt Modding
 description: |
   Bản đồ Nam Việt Châu từ Ải Nam Quan tới Cà Mau, Hoàng Sa, Trường Sa;
   bổ sung 3 đại cảnh giới (Luyện Hư, Hợp Thể, Đại Thừa), 3 phẩm cấp (Hư phẩm, Đạo phẩm, Thượng Tiên phẩm),
   công pháp, pháp khí, đan dược, yêu thú và chuỗi sự kiện Thiên Kiếp Đại Thừa.
+
+options:
+  - key: giang_ho_online
+    label: Kênh Thế Giới (Giang Hồ)
+    type: bool
+    default: true
+    hint: Bật để trò chuyện cùng đạo hữu qua Kênh Thế Giới. Tắt nếu muốn chơi ngoại tuyến hoàn toàn.
 
 realms:
   - id: luyen_hu

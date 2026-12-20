@@ -134,9 +134,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.0.1',
+      version: 'v1.1.0',
       date: '',
       open: true,
+      items: [
+        'Ra mắt Kênh Thế Giới (Giang Hồ) kiểu võ lâm tích hợp sẵn máy chủ, mặc định bật (có thể tắt bằng công tắc trong màn cài mod).',
+        'Hỗ trợ trò chuyện thời gian thực (tối đa 30 tin gần nhất), chạm tên đạo hữu để Xem thông tin hồ sơ hoặc Nhắn mật.',
+        'Kênh Thế Giới chỉ áp dụng riêng cho bản đồ Nam Việt Tu Tiên.',
+      ],
+    },
+    {
+      version: 'v1.0.1',
+      date: '',
+      open: false,
       items: [
         'Tối ưu cân bằng toàn diện từ Phàm Nhân đến Đại Thừa, chỉnh mượt sức mạnh yêu thú và thủ lĩnh ở 3 đại cảnh giới mới (Luyện Hư, Hợp Thể, Đại Thừa).',
         'Điều chỉnh tỷ lệ đột phá 3 đại cảnh giới mới thành 4% / 3% / 2%, đồng thời cân đối lại đan phương và đan đột phá.',
@@ -156,6 +166,843 @@
       ],
     },
   ];
+
+
+  // --- Kênh Thế Giới (Giang Hồ) - Bước 1 (Client WebSocket + UI giấy cổ) ---
+  const setupGiangHoWorldChat = (tt, mod) => {
+    try {
+      if (typeof document === 'undefined' || tt?.__nvGiangHoBound) return;
+      if (mod?.options?.giang_ho_online === false) return;
+      tt.__nvGiangHoBound = true;
+
+      const MOD_ID = 'nam_viet';
+      const MAP_ID = 'nam_viet';
+      const MOD_VERSION = String(mod?.version || '1.1.0');
+      const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
+      const MAX_MESSAGES = 30;
+      const MAX_LEN = 250;
+      const RATE_LIMIT_MS = 2000;
+      const STORAGE_CID_KEY = 'nv_giang_ho_cid';
+
+      const isNamVietActive = () => {
+        if (mod?.id && mod.id !== MOD_ID) return false;
+        const st = safeState(tt);
+        const curMap = st?.content?.map?.id ?? st?.run?.mapId ?? st?.world?.mapId;
+        if (curMap && String(curMap) !== MAP_ID) return false;
+        return true;
+      };
+
+      const getClientId = () => {
+        try {
+          let id = localStorage.getItem(STORAGE_CID_KEY);
+          if (!id) {
+            id = 'nv_' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+            localStorage.setItem(STORAGE_CID_KEY, id);
+          }
+          return id;
+        } catch {
+          return 'nv_' + Math.random().toString(36).slice(2, 10);
+        }
+      };
+
+      const readServerUrl = () => DEFAULT_WS_URL;
+
+      const isValidWsUrl = (u) => /^wss?:\/\/[^\s]+$/i.test(String(u || '').trim());
+
+      const readPlayerSnapshot = () => {
+        const st = safeState(tt);
+        const nv = st?.run?.nhanVat;
+        const cg = Number(nv?.canhGioi ?? 0);
+        const realm = (typeof getRealmName === 'function' ? getRealmName(tt, cg) : '') || `CG ${cg}`;
+        const name = String(nv?.ten || nv?.name || 'Đạo Hữu').trim().slice(0, 32) || 'Đạo Hữu';
+        const fmtPair = (cur, max) => {
+          if (typeof cur === 'number' && typeof max === 'number') return `${Math.round(cur)} / ${Math.round(max)}`;
+          if (typeof cur === 'number') return String(Math.round(cur));
+          if (typeof max === 'number') return String(Math.round(max));
+          return '—';
+        };
+        const kmArr = Array.isArray(nv?.kinhMach?.trangThai) ? nv.kinhMach.trangThai : [];
+        const kmOpen = kmArr.filter((s) => s === 'thong').length;
+        const nguLinhCount = Array.isArray(nv?.nguLinh)
+          ? nv.nguLinh.length
+          : (nv?.nguLinh && typeof nv.nguLinh === 'object' ? Object.keys(nv.nguLinh).length : 0);
+        const chieuCount = Array.isArray(nv?.chieuThuc)
+          ? nv.chieuThuc.length
+          : (nv?.chieuThuc && typeof nv.chieuThuc === 'object' ? Object.keys(nv.chieuThuc).length : 0);
+        const statVal = (k1, k2) => {
+          const v = nv?.[k1] ?? nv?.chiSo?.[k1] ?? (k2 ? (nv?.[k2] ?? nv?.chiSo?.[k2]) : undefined);
+          return typeof v === 'number' ? String(Math.round(v)) : (typeof v === 'string' && v ? v : '—');
+        };
+        return {
+          id: getClientId(),
+          name,
+          realm,
+          stats: {
+            realm,
+            khiHuyet: fmtPair(nv?.khiHuyet, nv?.khiHuyetToiDa ?? nv?.chiSo?.khiHuyet),
+            phapLuc: fmtPair(nv?.phapLuc, nv?.phapLucToiDa ?? nv?.chiSo?.phapLuc),
+            tocDo: statVal('tocDo', 'thanPhap'),
+            hoThe: statVal('hoThe'),
+            linhLuc: fmtPair(nv?.linhLuc, nv?.linhLucToiDa ?? nv?.chiSo?.linhLuc),
+            chieuThuc: chieuCount > 0 ? `${chieuCount} thức` : '—',
+            kinhMach: kmArr.length > 0 ? `${kmOpen}/${kmArr.length} huyệt thông` : '—',
+            nguLinh: nguLinhCount > 0 ? `${nguLinhCount} linh thú` : '—',
+          },
+        };
+      };
+
+      const ensureStyle = () => {
+        if (document.getElementById('nv-gh-style')) return;
+        const st = document.createElement('style');
+        st.id = 'nv-gh-style';
+        st.textContent = `
+          #nv-gh-btn {
+            position: fixed;
+            left: 12px;
+            bottom: 16px;
+            z-index: 6;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 11px;
+            border-radius: 6px;
+            border: 1px solid #b8a484;
+            background: rgba(245, 239, 226, 0.95);
+            color: #5c2a1e;
+            font-size: 12.5px;
+            font-weight: 600;
+            box-shadow: 0 2px 6px rgba(42, 24, 12, 0.16);
+            cursor: pointer;
+            pointer-events: auto !important;
+          }
+          #nv-gh-btn:active { background: rgba(235, 224, 202, 0.98); }
+          .nv-gh-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #9b8b74;
+            flex: 0 0 auto;
+          }
+          .nv-gh-dot.online { background: #3f7a4c; }
+          #nv-gh-panel {
+            position: fixed;
+            left: 12px;
+            bottom: 54px;
+            z-index: 25;
+            width: min(360px, calc(100vw - 24px));
+            height: min(410px, calc(100dvh - 132px));
+            display: none;
+            flex-direction: column;
+            box-sizing: border-box;
+            background: var(--giay, #f5efe0);
+            border: 1px solid #a99270;
+            border-radius: 8px;
+            box-shadow: 0 6px 20px rgba(34, 20, 10, 0.28);
+            color: #3d2b1a;
+            overflow: hidden;
+            pointer-events: auto !important;
+          }
+          #nv-gh-panel.open { display: flex; }
+          @media (max-width: 899px) {
+            #nv-gh-btn { bottom: 66px; }
+            #nv-gh-panel { bottom: 104px; height: min(380px, calc(100dvh - 168px)); }
+          }
+          .nv-gh-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            padding: 7px 10px;
+            border-bottom: 1px solid #c9b595;
+            background: rgba(232, 219, 194, 0.65);
+            flex: 0 0 auto;
+          }
+          .nv-gh-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #7d241c;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+          .nv-gh-head-actions {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            flex: 0 0 auto;
+          }
+          .nv-gh-badge {
+            font-size: 11px;
+            color: #5c4630;
+            padding: 2px 6px;
+            border: 1px solid #c8b392;
+            border-radius: 999px;
+            background: rgba(255, 252, 244, 0.75);
+            white-space: nowrap;
+          }
+          .nv-gh-icon-btn {
+            border: 1px solid #c2ab86;
+            background: rgba(255, 251, 242, 0.85);
+            color: #5c2a1e;
+            border-radius: 4px;
+            width: 24px;
+            height: 24px;
+            line-height: 1;
+            font-size: 13px;
+            cursor: pointer;
+            padding: 0;
+          }
+          .nv-gh-status {
+            padding: 4px 10px;
+            font-size: 11.5px;
+            color: #6d5840;
+            border-bottom: 1px solid #e0d3bc;
+            background: rgba(249, 244, 233, 0.9);
+            flex: 0 0 auto;
+          }
+          .nv-gh-list {
+            flex: 1 1 auto;
+            min-height: 0;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 8px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            -webkit-overflow-scrolling: touch;
+          }
+          .nv-gh-msg {
+            font-size: 12.5px;
+            line-height: 1.38;
+            word-break: break-word;
+          }
+          .nv-gh-msg.whisper {
+            background: rgba(125, 36, 28, 0.06);
+            padding: 3px 6px;
+            border-radius: 4px;
+            border-left: 2px solid #9e3d33;
+          }
+          .nv-gh-msg.sys {
+            font-size: 11.5px;
+            color: #77634d;
+            font-style: italic;
+          }
+          .nv-gh-realm {
+            color: #8a5e2f;
+            font-weight: 600;
+            margin-right: 4px;
+          }
+          .nv-gh-sender {
+            color: #7d241c;
+            font-weight: 700;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0 4px 0 0;
+            font: inherit;
+            cursor: pointer;
+            text-decoration: underline dotted rgba(125, 36, 28, 0.45);
+          }
+          .nv-gh-foot {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 9px;
+            border-top: 1px solid #c9b595;
+            background: rgba(236, 226, 206, 0.72);
+            flex: 0 0 auto;
+          }
+          .nv-gh-foot input {
+            flex: 1 1 auto;
+            min-width: 0;
+            padding: 6px 8px;
+            border: 1px solid #b8a484;
+            border-radius: 4px;
+            background: #fffdf7;
+            color: #3d2b1a;
+            font-size: 12.5px;
+          }
+          .nv-gh-send {
+            flex: 0 0 auto;
+            padding: 6px 11px;
+            border: 1px solid #6b1f18;
+            border-radius: 4px;
+            background: #7d241c;
+            color: #fdf8ee;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+          }
+          .nv-gh-send:disabled { opacity: 0.55; cursor: not-allowed; }
+          .nv-gh-note {
+            font-size: 11px;
+            color: #8a2c22;
+            padding: 2px 10px 4px;
+            background: rgba(236, 226, 206, 0.72);
+            display: none;
+          }
+          .nv-gh-note.show { display: block; }
+          #nv-gh-menu {
+            position: fixed;
+            z-index: 40;
+            min-width: 158px;
+            display: none;
+            flex-direction: column;
+            background: var(--giay, #f5efe0);
+            border: 1px solid #a08968;
+            border-radius: 6px;
+            box-shadow: 0 4px 14px rgba(34, 20, 10, 0.25);
+            overflow: hidden;
+          }
+          #nv-gh-menu.open { display: flex; }
+          .nv-gh-menu-head {
+            padding: 5px 10px;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #7d241c;
+            background: rgba(232, 219, 194, 0.75);
+            border-bottom: 1px solid #d5c4a6;
+          }
+          .nv-gh-menu-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 7px 10px;
+            border: none;
+            background: transparent;
+            color: #3d2b1a;
+            font-size: 12.5px;
+            text-align: left;
+            cursor: pointer;
+          }
+          .nv-gh-menu-item:hover { background: rgba(125, 36, 28, 0.09); }
+          .nv-gh-menu-item:disabled {
+            color: #8e7e69;
+            cursor: default;
+          }
+          .nv-gh-soon {
+            font-size: 10.5px;
+            color: #9b8b74;
+            font-style: italic;
+          }
+          #nv-gh-inspect {
+            position: fixed;
+            inset: 0;
+            z-index: 45;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            background: rgba(34, 20, 10, 0.36);
+          }
+          #nv-gh-inspect.open { display: flex; }
+          .nv-gh-inspect-card {
+            width: min(320px, 100%);
+            background: var(--giay, #f5efe0);
+            border: 1px solid #a08968;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(24, 14, 6, 0.34);
+            color: #3d2b1a;
+            overflow: hidden;
+          }
+          .nv-gh-inspect-body {
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 12.5px;
+          }
+          .nv-gh-stat-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            border-bottom: 1px dashed #d8c8ad;
+            padding-bottom: 3px;
+          }
+          .nv-gh-stat-row:last-child { border-bottom: none; }
+        `;
+        document.head.appendChild(st);
+      };
+
+      ensureStyle();
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.id = 'nv-gh-btn';
+      btn.setAttribute('aria-label', 'Mở Kênh Thế Giới Giang Hồ');
+      const dot = document.createElement('span');
+      dot.className = 'nv-gh-dot';
+      const btnText = document.createElement('span');
+      btnText.textContent = 'Giang Hồ';
+      btn.appendChild(dot);
+      btn.appendChild(btnText);
+
+      const panel = document.createElement('div');
+      panel.id = 'nv-gh-panel';
+      panel.setAttribute('role', 'dialog');
+      panel.setAttribute('aria-label', 'Kênh Thế Giới Giang Hồ');
+
+      const head = document.createElement('div');
+      head.className = 'nv-gh-head';
+      const title = document.createElement('div');
+      title.className = 'nv-gh-title';
+      title.textContent = 'Kênh Thế Giới · Giang Hồ';
+      const headActs = document.createElement('div');
+      headActs.className = 'nv-gh-head-actions';
+      const badge = document.createElement('span');
+      badge.className = 'nv-gh-badge';
+      badge.textContent = 'Chưa kết nối';
+      const closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'nv-gh-icon-btn';
+      closeBtn.title = 'Đóng';
+      closeBtn.textContent = '×';
+      headActs.appendChild(badge);
+      headActs.appendChild(closeBtn);
+      head.appendChild(title);
+      head.appendChild(headActs);
+
+      const statusBar = document.createElement('div');
+      statusBar.className = 'nv-gh-status';
+      statusBar.textContent = 'Chưa kết nối máy chủ';
+
+      const list = document.createElement('div');
+      list.className = 'nv-gh-list';
+
+      const noteBar = document.createElement('div');
+      noteBar.className = 'nv-gh-note';
+
+      const foot = document.createElement('div');
+      foot.className = 'nv-gh-foot';
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.maxLength = MAX_LEN;
+      input.placeholder = 'Nhập lời truyền âm (tối đa 250 ký tự)…';
+      const sendBtn = document.createElement('button');
+      sendBtn.type = 'button';
+      sendBtn.className = 'nv-gh-send';
+      sendBtn.textContent = 'Gửi';
+      foot.appendChild(input);
+      foot.appendChild(sendBtn);
+
+      panel.appendChild(head);
+      panel.appendChild(statusBar);
+      panel.appendChild(list);
+      panel.appendChild(noteBar);
+      panel.appendChild(foot);
+
+      const menu = document.createElement('div');
+      menu.id = 'nv-gh-menu';
+
+      const inspectBackdrop = document.createElement('div');
+      inspectBackdrop.id = 'nv-gh-inspect';
+      const inspectCard = document.createElement('div');
+      inspectCard.className = 'nv-gh-inspect-card';
+      const inspectHead = document.createElement('div');
+      inspectHead.className = 'nv-gh-head';
+      const inspectTitle = document.createElement('div');
+      inspectTitle.className = 'nv-gh-title';
+      inspectTitle.textContent = 'Hồ Sơ Đạo Hữu';
+      const inspectClose = document.createElement('button');
+      inspectClose.type = 'button';
+      inspectClose.className = 'nv-gh-icon-btn';
+      inspectClose.textContent = '×';
+      inspectHead.appendChild(inspectTitle);
+      inspectHead.appendChild(inspectClose);
+      const inspectBody = document.createElement('div');
+      inspectBody.className = 'nv-gh-inspect-body';
+      inspectCard.appendChild(inspectHead);
+      inspectCard.appendChild(inspectBody);
+      inspectBackdrop.appendChild(inspectCard);
+
+      document.body.appendChild(btn);
+      document.body.appendChild(panel);
+      document.body.appendChild(menu);
+      document.body.appendChild(inspectBackdrop);
+
+      let ws = null;
+      let connected = false;
+      let lastSendAt = 0;
+      let noteTimer = null;
+      let messages = [];
+      let reconnectTimer = null;
+      let activeTarget = null;
+      let blockedByServer = false;
+
+      const showNote = (txt) => {
+        noteBar.textContent = String(txt || '');
+        noteBar.classList.toggle('show', !!txt);
+        if (noteTimer) clearTimeout(noteTimer);
+        if (txt) {
+          noteTimer = setTimeout(() => {
+            noteBar.classList.remove('show');
+          }, 2200);
+        }
+      };
+
+      const setStatus = (isOn, text, onlineCount) => {
+        connected = !!isOn;
+        dot.classList.toggle('online', connected);
+        if (connected) {
+          const cnt = typeof onlineCount === 'number' ? onlineCount : 1;
+          badge.textContent = `${cnt} trực tuyến`;
+          statusBar.textContent = text || 'Đã kết nối Kênh Thế Giới';
+        } else {
+          badge.textContent = 'Chưa kết nối';
+          statusBar.textContent = text || 'Chưa kết nối máy chủ';
+        }
+      };
+
+      const sendJson = (obj) => {
+        if (!ws || ws.readyState !== 1) return false;
+        try {
+          ws.send(JSON.stringify(obj));
+          return true;
+        } catch {
+          return false;
+        }
+      };
+
+      const closeMenu = () => {
+        menu.classList.remove('open');
+        activeTarget = null;
+      };
+
+      const openInspect = (profile) => {
+        inspectBody.textContent = '';
+        const name = String(profile?.name || 'Đạo Hữu');
+        inspectTitle.textContent = `Hồ Sơ · ${name}`;
+        const s = profile?.stats || {};
+        const rows = [
+          ['Cảnh giới', s.realm || profile?.realm || '—'],
+          ['Khí huyết', s.khiHuyet || '—'],
+          ['Pháp lực', s.phapLuc || '—'],
+          ['Tốc độ', s.tocDo || '—'],
+          ['Hộ thể', s.hoThe || '—'],
+          ['Linh lực', s.linhLuc || '—'],
+          ['Chiêu thức', s.chieuThuc || '—'],
+          ['Kinh mạch', s.kinhMach || '—'],
+          ['Ngự linh', s.nguLinh || '—'],
+        ];
+        for (const [label, val] of rows) {
+          const row = document.createElement('div');
+          row.className = 'nv-gh-stat-row';
+          const lb = document.createElement('span');
+          lb.textContent = label;
+          const vl = document.createElement('b');
+          vl.textContent = String(val);
+          row.appendChild(lb);
+          row.appendChild(vl);
+          inspectBody.appendChild(row);
+        }
+        inspectBackdrop.classList.add('open');
+      };
+
+      const openPlayerMenu = (anchorEl, msg) => {
+        const targetName = String(msg?.name || '').trim();
+        if (!targetName) return;
+        activeTarget = { id: msg?.id || '', name: targetName };
+        menu.textContent = '';
+
+        const mHead = document.createElement('div');
+        mHead.className = 'nv-gh-menu-head';
+        mHead.textContent = targetName;
+        menu.appendChild(mHead);
+
+        const mkItem = (label, disabled, onClick) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'nv-gh-menu-item';
+          const sp = document.createElement('span');
+          sp.textContent = label;
+          b.appendChild(sp);
+          if (disabled) {
+            b.disabled = true;
+            const soon = document.createElement('span');
+            soon.className = 'nv-gh-soon';
+            soon.textContent = 'Sắp ra mắt';
+            b.appendChild(soon);
+          } else {
+            b.addEventListener('click', (e) => {
+              e.stopPropagation();
+              const tgt = activeTarget;
+              closeMenu();
+              onClick(tgt);
+            });
+          }
+          menu.appendChild(b);
+        };
+
+        mkItem('Xem thông tin', false, (tgt) => {
+          if (!tgt) return;
+          if (!sendJson({ type: 'inspect_req', targetId: tgt.id, targetName: tgt.name })) {
+            showNote('Chưa kết nối máy chủ.');
+          }
+        });
+        mkItem('Nhắn mật', false, (tgt) => {
+          if (!tgt) return;
+          input.value = `@${tgt.name} `;
+          input.focus();
+        });
+        mkItem('Tỉ thí', true);
+        mkItem('Mời đội', true);
+        mkItem('Trao đổi', true);
+
+        const rect = anchorEl.getBoundingClientRect();
+        menu.classList.add('open');
+        const mw = menu.offsetWidth || 168;
+        const mh = menu.offsetHeight || 190;
+        const left = Math.max(8, Math.min(rect.left, window.innerWidth - mw - 8));
+        const top = Math.max(8, Math.min(rect.bottom + 4, window.innerHeight - mh - 8));
+        menu.style.left = `${left}px`;
+        menu.style.top = `${top}px`;
+      };
+
+      const renderMessages = () => {
+        list.textContent = '';
+        if (!messages.length) {
+          const empty = document.createElement('div');
+          empty.className = 'nv-gh-msg sys';
+          empty.textContent = connected
+            ? 'Chưa có lời truyền âm nào. Hãy mở lời trước.'
+            : 'Chưa kết nối máy chủ. Vui lòng thử lại sau.';
+          list.appendChild(empty);
+          return;
+        }
+        for (const m of messages) {
+          const row = document.createElement('div');
+          if (m.kind === 'sys') {
+            row.className = 'nv-gh-msg sys';
+            row.textContent = String(m.text || '');
+            list.appendChild(row);
+            continue;
+          }
+          row.className = m.kind === 'whisper' ? 'nv-gh-msg whisper' : 'nv-gh-msg';
+          if (m.kind === 'whisper') {
+            const tag = document.createElement('span');
+            tag.className = 'nv-gh-realm';
+            tag.textContent = m.to ? `[Mật → ${m.to}]` : '[Mật]';
+            row.appendChild(tag);
+          }
+          if (m.realm) {
+            const rl = document.createElement('span');
+            rl.className = 'nv-gh-realm';
+            rl.textContent = `[${String(m.realm)}]`;
+            row.appendChild(rl);
+          }
+          const sender = document.createElement('button');
+          sender.type = 'button';
+          sender.className = 'nv-gh-sender';
+          sender.textContent = `${String(m.name || 'Đạo Hữu')}:`;
+          sender.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openPlayerMenu(sender, m);
+          });
+          row.appendChild(sender);
+          const body = document.createElement('span');
+          body.textContent = String(m.text || '');
+          row.appendChild(body);
+          list.appendChild(row);
+        }
+        list.scrollTop = list.scrollHeight;
+      };
+
+      const pushMessage = (m) => {
+        messages.push(m);
+        if (messages.length > MAX_MESSAGES) messages = messages.slice(messages.length - MAX_MESSAGES);
+        renderMessages();
+      };
+
+      const disconnect = () => {
+        if (reconnectTimer) {
+          clearTimeout(reconnectTimer);
+          reconnectTimer = null;
+        }
+        if (ws) {
+          try { ws.onclose = null; ws.onerror = null; ws.onmessage = null; ws.close(); } catch {}
+          ws = null;
+        }
+        setStatus(false, 'Chưa kết nối máy chủ');
+      };
+
+      const connect = () => {
+        disconnect();
+        blockedByServer = false;
+        if (!isNamVietActive()) {
+          setStatus(false, 'Kênh Giang Hồ chỉ hỗ trợ bản đồ Nam Việt.');
+          renderMessages();
+          return;
+        }
+        const url = readServerUrl();
+        if (!isValidWsUrl(url)) {
+          setStatus(false, 'Chưa kết nối máy chủ');
+          renderMessages();
+          return;
+        }
+        if (typeof WebSocket === 'undefined') {
+          setStatus(false, 'Trình duyệt không hỗ trợ WebSocket');
+          return;
+        }
+        setStatus(false, 'Đang kết nối…');
+        try {
+          const sock = new WebSocket(url);
+          ws = sock;
+          sock.onopen = () => {
+            if (ws !== sock) return;
+            const snap = readPlayerSnapshot();
+            setStatus(true, 'Đã kết nối Kênh Thế Giới');
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+            renderMessages();
+          };
+          sock.onmessage = (ev) => {
+            if (ws !== sock) return;
+            let data;
+            try { data = JSON.parse(String(ev?.data || '')); } catch { return; }
+            if (!data || typeof data !== 'object') return;
+            if (data.type === 'history' && Array.isArray(data.messages)) {
+              messages = data.messages.slice(-MAX_MESSAGES);
+              renderMessages();
+            } else if (data.type === 'chat') {
+              pushMessage({
+                kind: 'chat',
+                id: data.id || data.msg?.id || '',
+                name: data.name || data.msg?.name || 'Đạo Hữu',
+                realm: data.realm || data.msg?.realm || '',
+                text: String(data.text ?? data.msg?.text ?? '').slice(0, MAX_LEN),
+              });
+            } else if (data.type === 'whisper') {
+              pushMessage({
+                kind: 'whisper',
+                id: data.id || data.msg?.id || '',
+                name: data.name || data.msg?.name || 'Đạo Hữu',
+                realm: data.realm || data.msg?.realm || '',
+                to: data.to || data.msg?.to || '',
+                text: String(data.text ?? data.msg?.text ?? '').slice(0, MAX_LEN),
+              });
+            } else if (data.type === 'online_count') {
+              const cnt = Number(data.count);
+              if (Number.isFinite(cnt) && cnt >= 0) {
+                setStatus(true, 'Đã kết nối Kênh Thế Giới', Math.round(cnt));
+              }
+            } else if (data.type === 'inspect_req') {
+              const snap = readPlayerSnapshot();
+              sendJson({
+                type: 'inspect_res',
+                reqId: data.reqId,
+                toId: data.fromId,
+                profile: { id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats },
+              });
+            } else if (data.type === 'inspect_res' && data.profile) {
+              openInspect(data.profile);
+            } else if (data.type === 'error') {
+              const code = String(data.code || '');
+              if (code === 'unsupported_mod' || /unsupported_mod/i.test(String(data.message || ''))) {
+                blockedByServer = true;
+                const msg = 'Máy chủ chỉ hỗ trợ bản đồ Nam Việt (phiên bản không tương thích hoặc khác mod).';
+                setStatus(false, msg);
+                showNote(msg);
+                try { sock.close(); } catch {}
+              } else if (data.message) {
+                showNote(String(data.message).slice(0, 120));
+              }
+            }
+          };
+          sock.onerror = () => {
+            if (ws !== sock) return;
+            setStatus(false, 'Chưa kết nối máy chủ');
+          };
+          sock.onclose = () => {
+            if (ws !== sock) return;
+            ws = null;
+            if (!blockedByServer) setStatus(false, 'Chưa kết nối máy chủ');
+            renderMessages();
+            if (!blockedByServer && panel.classList.contains('open') && isValidWsUrl(readServerUrl())) {
+              reconnectTimer = setTimeout(connect, 10000);
+            }
+          };
+        } catch {
+          ws = null;
+          setStatus(false, 'Chưa kết nối máy chủ');
+        }
+      };
+
+      const doSend = () => {
+        const raw = String(input.value || '').trim().slice(0, MAX_LEN);
+        if (!raw) return;
+        const now = Date.now();
+        if (now - lastSendAt < RATE_LIMIT_MS) {
+          showNote('Chờ 2 giây giữa mỗi lần gửi.');
+          return;
+        }
+        if (!connected) {
+          showNote('Chưa kết nối máy chủ.');
+          return;
+        }
+        const snap = readPlayerSnapshot();
+        let sent = false;
+        const mWhisper = raw.match(/^@([^\s]+)\s+(.+)$/);
+        if (mWhisper) {
+          sent = sendJson({
+            type: 'whisper',
+            id: snap.id,
+            name: snap.name,
+            realm: snap.realm,
+            to: mWhisper[1].slice(0, 32),
+            text: mWhisper[2].slice(0, MAX_LEN),
+          });
+        } else {
+          sent = sendJson({
+            type: 'chat',
+            id: snap.id,
+            name: snap.name,
+            realm: snap.realm,
+            text: raw,
+          });
+        }
+        if (sent) {
+          lastSendAt = now;
+          input.value = '';
+          showNote('');
+        } else {
+          showNote('Không gửi được tin, kiểm tra kết nối.');
+        }
+      };
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = !panel.classList.contains('open');
+        panel.classList.toggle('open', willOpen);
+        closeMenu();
+        if (willOpen) {
+          if (!connected && !ws) connect();
+          renderMessages();
+        }
+      });
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        panel.classList.remove('open');
+        closeMenu();
+      });
+      sendBtn.addEventListener('click', doSend);
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          doSend();
+        }
+      });
+      inspectClose.addEventListener('click', () => inspectBackdrop.classList.remove('open'));
+      inspectBackdrop.addEventListener('click', (e) => {
+        if (e.target === inspectBackdrop) inspectBackdrop.classList.remove('open');
+      });
+      document.addEventListener('click', () => closeMenu());
+
+      renderMessages();
+      if (isValidWsUrl(readServerUrl())) connect();
+    } catch {
+      // Không làm ảnh hưởng trò chơi chính nếu UI chat lỗi
+    }
+  };
 
   const setupNhanGioiModTab = (tt, mod) => {
     if (typeof document === 'undefined' || tt?.__nvNhanGioiTabBound) return;
@@ -10745,6 +11592,7 @@ const createTrackCSystems = (tt) => {
   ready(tt, mod) {
     (tt.__nvTrackC ??= createTrackCSystems(tt)).registerRuntimeAndUI(mod);
     try { setupNhanGioiModTab(tt, mod); } catch (err) { console.warn('[nam_viet] setupNhanGioiModTab error:', err); }
+    try { setupGiangHoWorldChat(tt, mod); } catch {}
     const dock = mod.ui.addDock({
       id: 'nam_viet_chau',
       title: 'Nam Việt Châu',
