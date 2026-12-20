@@ -134,9 +134,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.1.2',
+      version: 'v1.2.0',
       date: '',
       open: true,
+      items: [
+        'Mở tính năng Tỉ thí giao hữu theo lượt trong Kênh Thế Giới (Giang Hồ) — không ảnh hưởng sinh tử hay hành trang chính.',
+        'Nâng cấp Hồ Sơ đạo hữu: hiển thị đầy đủ tiểu cảnh giới, toàn bộ chiêu thức, các vật phẩm đã khảm trong Kinh mạch, Ngự linh và chiến tích tỉ thí.',
+        'Ẩn nhãn cảnh giới trên dòng trò chuyện để khung truyền âm gọn gàng; xem cảnh giới đầy đủ trong Hồ Sơ.',
+      ],
+    },
+    {
+      version: 'v1.1.2',
+      date: '',
+      open: false,
       items: [
         'Khắc phục lỗi hồ sơ đạo hữu hiển thị thiếu chỉ số khi xem thông tin trong Kênh Thế Giới (Giang Hồ).',
         'Hiển thị đầy đủ Khí huyết, Pháp lực, Tốc độ, Hộ thể, Linh lực, Chiêu thức, Kinh mạch và Ngự linh.',
@@ -197,13 +207,57 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.1.2');
+      const MOD_VERSION = String(mod?.version || '1.2.0');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
       const RATE_LIMIT_MS = 2000;
       const STORAGE_CID_KEY = 'nv_giang_ho_cid';
       const STORAGE_TAGS_KEY = 'nv_gh_tags_v1';
+      const STORAGE_DUEL_STATS_KEY = 'nv_gh_duel_stats_v1';
+      const SUB_REALM_LABELS = ['Sơ kỳ', 'Trung kỳ', 'Hậu kỳ', 'Đại viên mãn'];
+      const GRADE_SHORT = {
+        pham: 'Phàm',
+        hoang: 'Hoàng',
+        huyen: 'Huyền',
+        dia: 'Địa',
+        thien: 'Thiên',
+        tien: 'Tiên',
+        hu: 'Hư',
+        dao: 'Đạo',
+        thuong_tien: 'Thượng Tiên',
+      };
+
+      const readDuelStats = (rawName) => {
+        const key = String(rawName || '').trim();
+        if (!key) return { w: 0, l: 0 };
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_DUEL_STATS_KEY) || '{}');
+          const rec = parsed && typeof parsed === 'object' ? parsed[key] : null;
+          return {
+            w: Math.max(0, Math.floor(Number(rec?.w) || 0)),
+            l: Math.max(0, Math.floor(Number(rec?.l) || 0)),
+          };
+        } catch {
+          return { w: 0, l: 0 };
+        }
+      };
+
+      const recordDuelResult = (rawName, won) => {
+        const key = String(rawName || '').trim();
+        if (!key) return { w: 0, l: 0 };
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_DUEL_STATS_KEY) || '{}');
+          const map = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+          const cur = readDuelStats(key);
+          const next = { w: cur.w + (won ? 1 : 0), l: cur.l + (won ? 0 : 1) };
+          map[key] = next;
+          localStorage.setItem(STORAGE_DUEL_STATS_KEY, JSON.stringify(map));
+          return next;
+        } catch {
+          return { w: won ? 1 : 0, l: won ? 0 : 1 };
+        }
+      };
       const MAX_NAME_LEN = 40;
 
       const isPlaceholderName = (n) => {
@@ -311,12 +365,20 @@
 
       const isValidWsUrl = (u) => /^wss?:\/\/[^\s]+$/i.test(String(u || '').trim());
 
-      const readPlayerSnapshot = () => {
+      const readPlayerSnapshot = (includeCombat = false) => {
         const st = safeState(tt);
         const nv = st?.run?.nhanVat;
         const content = st?.content || tt?.content;
         const cg = Number(nv?.canhGioi ?? 0);
-        const realm = (typeof getRealmName === 'function' ? getRealmName(tt, cg) : '') || `CG ${cg}`;
+        const tieu = Math.max(0, Math.min(3, Math.floor(Number(nv?.tieuCanhGioi ?? 0))));
+        const shortRealm = (typeof getRealmName === 'function' ? getRealmName(tt, cg) : '') || `CG ${cg}`;
+        let fullRealm = cg === 0 ? shortRealm : `${shortRealm} ${SUB_REALM_LABELS[tieu] || ''}`.trim();
+        try {
+          const domRealmEl = document.querySelector('.hud-trang-thai .hud-danh > .chu-do:not(.hud-danh-rong)');
+          const domRealm = String(domRealmEl?.textContent || '').trim();
+          if (domRealm) fullRealm = domRealm;
+        } catch {}
+
         const rawName = readRawPlayerName(nv);
         const name = rawName ? formatTaggedName(rawName) : 'Đạo Hữu';
         const fmtNum = (n) => {
@@ -353,38 +415,54 @@
           } catch {}
         }
 
+        const numMaxHp = sheet && Number.isFinite(Number(sheet.maxHp)) ? Math.max(1, Math.round(Number(sheet.maxHp))) : 100;
+        const numCurHp = sheet && Number.isFinite(Number(sheet.hpOnEntry ?? sheet.maxHp)) ? Math.max(1, Math.round(Number(sheet.hpOnEntry ?? sheet.maxHp))) : numMaxHp;
+        const numSpell = sheet && Number.isFinite(Number(sheet.spellPower)) ? Math.max(1, Math.round(Number(sheet.spellPower))) : 20;
+        const numSpeed = sheet && Number.isFinite(Number(sheet.speed)) ? Math.max(1, Math.round(Number(sheet.speed))) : 10;
+        const numGuard = sheet && Number.isFinite(Number(sheet.guard)) ? Math.max(0, Math.min(0.75, Number(sheet.guard))) : 0;
+        const numSpTurn = sheet && Number.isFinite(Number(sheet.spiritPerTurn)) ? Math.max(0, Math.round(Number(sheet.spiritPerTurn))) : 10;
+        const numSpMax = sheet && Number.isFinite(Number(sheet.spiritMax)) ? Math.max(10, Math.round(Number(sheet.spiritMax))) : 60;
+
         const khiHuyet = sheet
-          ? fmtPair(Number(sheet.hpOnEntry ?? sheet.maxHp), Number(sheet.maxHp))
+          ? fmtPair(numCurHp, numMaxHp)
           : (hudHp || fmtPair(Number(nv?.khiHuyet), Number(nv?.khiHuyetToiDa ?? nv?.chiSo?.khiHuyet)));
-
-        const phapLuc = sheet && Number.isFinite(Number(sheet.spellPower))
-          ? fmtNum(Number(sheet.spellPower))
-          : '—';
-
-        const tocDo = sheet && Number.isFinite(Number(sheet.speed))
-          ? fmtNum(Number(sheet.speed))
-          : '—';
-
-        const hoThe = sheet && Number.isFinite(Number(sheet.guard))
-          ? `${Math.round(Number(sheet.guard) * 100)}%`
-          : '—';
-
+        const phapLuc = sheet && Number.isFinite(Number(sheet.spellPower)) ? fmtNum(Number(sheet.spellPower)) : '—';
+        const tocDo = sheet && Number.isFinite(Number(sheet.speed)) ? fmtNum(Number(sheet.speed)) : '—';
+        const hoThe = sheet && Number.isFinite(Number(sheet.guard)) ? `${Math.round(Number(sheet.guard) * 100)}%` : '—';
         const linhLuc = sheet && (Number.isFinite(Number(sheet.spiritPerTurn)) || Number.isFinite(Number(sheet.spiritMax)))
-          ? fmtPair(Number(sheet.spiritPerTurn), Number(sheet.spiritMax))
+          ? fmtPair(numSpTurn, numSpMax)
           : '—';
 
         const skillsArr = Array.isArray(sheet?.skills) ? sheet.skills : [];
-        let chieuThuc = '—';
-        if (skillsArr.length > 0) {
-          const preview = skillsArr.slice(0, 2).map((sk) => String(sk?.ten || sk?.name || '').trim()).filter(Boolean).join(', ');
-          chieuThuc = preview ? `${skillsArr.length} thức (${preview}${skillsArr.length > 2 ? '…' : ''})` : `${skillsArr.length} thức`;
-        } else {
-          chieuThuc = '0 thức';
+        const skillNames = skillsArr.map((sk) => String(sk?.ten || sk?.name || '').trim()).filter(Boolean);
+        let chieuThuc = '0 thức';
+        if (skillNames.length > 0) {
+          const shown = skillNames.slice(0, 8);
+          chieuThuc = `${skillNames.length} thức: ${shown.join(', ')}${skillNames.length > shown.length ? '…' : ''}`;
         }
 
         const kmArr = Array.isArray(nv?.kinhMach?.trangThai) ? nv.kinhMach.trangThai : [];
         const kmOpen = kmArr.filter((s) => s === 'thong').length;
         const kinhMach = kmArr.length > 0 ? `${kmOpen}/${kmArr.length} huyệt thông` : '—';
+
+        const manhArr = Array.isArray(nv?.kinhMach?.manh) ? nv.kinhMach.manh : [];
+        const seenManh = new Set();
+        const manhLabels = [];
+        for (const piece of manhArr) {
+          const itemId = String(piece?.item || '');
+          if (!itemId || seenManh.has(itemId)) continue;
+          seenManh.add(itemId);
+          const def = content?.items?.get?.(itemId);
+          const iName = String(def?.ten || '').trim();
+          if (!iName) continue;
+          const gKey = String(def?.pham_cap || '');
+          const gShort = GRADE_SHORT[gKey] || '';
+          manhLabels.push(gShort ? `${iName} (${gShort})` : iName);
+          if (manhLabels.length >= 10) break;
+        }
+        const kinhMachItems = manhLabels.length > 0
+          ? `${manhLabels.join(', ')}${seenManh.size > manhLabels.length ? '…' : ''}`
+          : 'Chưa khảm';
 
         let nguLinh = 'Chưa mang';
         try {
@@ -398,20 +476,24 @@
             if (typeof eqFn === 'function') eqPet = eqFn(st);
           }
           if (eqPet) {
-            const pName = String(eqPet.ten || eqPet.name || '').trim()
-              || String(content?.items?.get?.(eqPet.id)?.ten || '').trim()
-              || 'Linh thú';
-            nguLinh = pName;
+            const def = content?.items?.get?.(eqPet.id);
+            const pName = String(eqPet.ten || eqPet.name || def?.ten || '').trim() || 'Linh thú';
+            const gShort = GRADE_SHORT[String(def?.pham_cap || eqPet.pham_cap || '')] || '';
+            nguLinh = gShort ? `${pName} (${gShort})` : pName;
           }
         } catch {}
 
-        return {
+        const dStats = readDuelStats(rawName);
+        const duelRecord = `${dStats.w} thắng · ${dStats.l} thua`;
+
+        const result = {
           id: getClientId(),
           rawName,
           name,
-          realm,
+          realm: shortRealm,
+          fullRealm,
           stats: {
-            realm,
+            realm: fullRealm,
             khiHuyet,
             phapLuc,
             tocDo,
@@ -419,9 +501,41 @@
             linhLuc,
             chieuThuc,
             kinhMach,
+            kinhMachItems,
             nguLinh,
+            duelRecord,
           },
         };
+
+        if (includeCombat) {
+          const combatSkills = [];
+          for (const sk of skillsArr.slice(0, 8)) {
+            const sName = String(sk?.ten || sk?.name || '').trim();
+            if (!sName) continue;
+            const rawDmg = Number(sk?.uy ?? sk?.uyLuc ?? numSpell);
+            const rawCost = Number(sk?.phi ?? 10);
+            combatSkills.push({
+              name: sName.slice(0, 28),
+              dmg: Math.max(1, Math.round(Number.isFinite(rawDmg) ? rawDmg : numSpell)),
+              cost: Math.max(0, Math.round(Number.isFinite(rawCost) ? rawCost : 10)),
+            });
+          }
+          if (!combatSkills.length) {
+            combatSkills.push({ name: 'Quyền Cước', dmg: Math.max(10, Math.round(numSpell * 0.8)), cost: 0 });
+          }
+          result.combat = {
+            maxHp: numMaxHp,
+            hp: numCurHp,
+            spellPower: numSpell,
+            speed: numSpeed,
+            guard: numGuard,
+            spiritPerTurn: numSpTurn,
+            spiritMax: numSpMax,
+            skills: combatSkills,
+          };
+        }
+
+        return result;
       };
 
       const ensureStyle = () => {
@@ -726,7 +840,10 @@
           }
           #nv-gh-inspect.open { display: flex; }
           .nv-gh-inspect-card {
-            width: min(320px, 100%);
+            width: min(340px, 100%);
+            max-height: calc(100dvh - 48px);
+            display: flex;
+            flex-direction: column;
             background: var(--giay, #f5efe0);
             border: 1px solid #a08968;
             border-radius: 8px;
@@ -738,16 +855,108 @@
             padding: 10px 12px;
             display: flex;
             flex-direction: column;
-            gap: 5px;
-            font-size: 12.5px;
+            gap: 6px;
+            font-size: 12px;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
           }
           .nv-gh-stat-row {
             display: flex;
             justify-content: space-between;
+            align-items: flex-start;
             gap: 10px;
             border-bottom: 1px dashed #d8c8ad;
-            padding-bottom: 3px;
+            padding-bottom: 4px;
           }
+          .nv-gh-stat-row > span { flex: 0 0 auto; color: #6d5840; }
+          .nv-gh-stat-row > b { text-align: right; word-break: break-word; }
+          .nv-gh-invite-bar {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            padding: 6px 10px;
+            background: rgba(182, 130, 56, 0.14);
+            border-bottom: 1px solid #c9b595;
+            font-size: 11.5px;
+            color: #5c2a1e;
+            flex: 0 0 auto;
+          }
+          .nv-gh-invite-bar.show { display: flex; }
+          .nv-gh-invite-btns { display: inline-flex; gap: 4px; flex: 0 0 auto; }
+          .nv-gh-mini-btn {
+            padding: 3px 8px;
+            border-radius: 4px;
+            border: 1px solid #8a4a3a;
+            background: #7d241c;
+            color: #fdf8ee;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+          }
+          .nv-gh-mini-btn.ghost {
+            background: rgba(255, 251, 242, 0.9);
+            color: #5c2a1e;
+            border-color: #b8a484;
+          }
+          .nv-gh-duel {
+            position: absolute;
+            inset: 0;
+            z-index: 30;
+            display: none;
+            flex-direction: column;
+            background: var(--giay, #f5efe0);
+            color: #3d2b1a;
+          }
+          .nv-gh-duel.open { display: flex; }
+          .nv-gh-duel-fighters {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            padding: 8px 10px;
+            border-bottom: 1px solid #c9b595;
+            background: rgba(235, 224, 202, 0.55);
+            flex: 0 0 auto;
+          }
+          .nv-gh-fighter { font-size: 11.5px; min-width: 0; }
+          .nv-gh-fighter-name { font-weight: 700; color: #7d241c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          .nv-gh-fighter-realm { font-size: 10.5px; color: #6d5840; margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          .nv-gh-hpbar { height: 7px; border-radius: 4px; background: #dcd0ba; overflow: hidden; margin-bottom: 2px; }
+          .nv-gh-hpfill { height: 100%; background: #4a7a4c; transition: width 0.2s; }
+          .nv-gh-hpfill.enemy { background: #9b352c; }
+          .nv-gh-duel-log {
+            flex: 1 1 auto;
+            min-height: 0;
+            overflow-y: auto;
+            padding: 8px 10px;
+            font-size: 11.5px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            -webkit-overflow-scrolling: touch;
+          }
+          .nv-gh-duel-actions {
+            padding: 7px 9px;
+            border-top: 1px solid #c9b595;
+            background: rgba(236, 226, 206, 0.72);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            flex: 0 0 auto;
+          }
+          .nv-gh-duel-btn {
+            flex: 1 1 calc(50% - 4px);
+            padding: 6px 6px;
+            border-radius: 4px;
+            border: 1px solid #a08968;
+            background: #fffdf7;
+            color: #3d2b1a;
+            font-size: 11.5px;
+            font-weight: 600;
+            cursor: pointer;
+          }
+          .nv-gh-duel-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+          .nv-gh-duel-btn.danger { border-color: #9e3d33; color: #7d241c; }
           .nv-gh-stat-row:last-child { border-bottom: none; }
         `;
         document.head.appendChild(st);
@@ -827,9 +1036,53 @@
       foot.appendChild(input);
       foot.appendChild(sendBtn);
 
+      const inviteBar = document.createElement('div');
+      inviteBar.className = 'nv-gh-invite-bar';
+      const inviteText = document.createElement('span');
+      const inviteBtns = document.createElement('div');
+      inviteBtns.className = 'nv-gh-invite-btns';
+      const inviteAccept = document.createElement('button');
+      inviteAccept.type = 'button';
+      inviteAccept.className = 'nv-gh-mini-btn';
+      inviteAccept.textContent = 'Nhận lời';
+      const inviteDecline = document.createElement('button');
+      inviteDecline.type = 'button';
+      inviteDecline.className = 'nv-gh-mini-btn ghost';
+      inviteDecline.textContent = 'Từ chối';
+      inviteBtns.appendChild(inviteAccept);
+      inviteBtns.appendChild(inviteDecline);
+      inviteBar.appendChild(inviteText);
+      inviteBar.appendChild(inviteBtns);
+
+      const duelOverlay = document.createElement('div');
+      duelOverlay.className = 'nv-gh-duel';
+      const duelHead = document.createElement('div');
+      duelHead.className = 'nv-gh-head';
+      const duelTitle = document.createElement('div');
+      duelTitle.className = 'nv-gh-title';
+      duelTitle.textContent = 'Tỉ Thí Giao Hữu';
+      const duelClose = document.createElement('button');
+      duelClose.type = 'button';
+      duelClose.className = 'nv-gh-icon-btn';
+      duelClose.textContent = '×';
+      duelHead.appendChild(duelTitle);
+      duelHead.appendChild(duelClose);
+      const duelFighters = document.createElement('div');
+      duelFighters.className = 'nv-gh-duel-fighters';
+      const duelLog = document.createElement('div');
+      duelLog.className = 'nv-gh-duel-log';
+      const duelActions = document.createElement('div');
+      duelActions.className = 'nv-gh-duel-actions';
+      duelOverlay.appendChild(duelHead);
+      duelOverlay.appendChild(duelFighters);
+      duelOverlay.appendChild(duelLog);
+      duelOverlay.appendChild(duelActions);
+
       panel.appendChild(head);
       panel.appendChild(statusBar);
+      panel.appendChild(inviteBar);
       panel.appendChild(list);
+      panel.appendChild(duelOverlay);
       panel.appendChild(whisperBar);
       panel.appendChild(noteBar);
       panel.appendChild(foot);
@@ -873,6 +1126,215 @@
       let myServerId = '';
       let lastJoinedName = '';
       let whisperTarget = null;
+      let pendingInvite = null;
+      let activeDuel = null;
+
+      const addDuelLog = (txt) => {
+        if (!activeDuel) return;
+        activeDuel.log.push(String(txt || ''));
+        if (activeDuel.log.length > 40) activeDuel.log = activeDuel.log.slice(-40);
+      };
+
+      const finishDuel = (won, reasonText, sendEnd = true) => {
+        if (!activeDuel || activeDuel.ended) return;
+        activeDuel.ended = true;
+        const myRaw = readRawPlayerName(safeState(tt)?.run?.nhanVat);
+        recordDuelResult(myRaw, won);
+        addDuelLog(won ? `Chiến thắng! ${reasonText}` : `Thất bại! ${reasonText}`);
+        duelTitle.textContent = won ? 'Tỉ Thí · Chiến Thắng' : 'Tỉ Thí · Thất Bại';
+        if (sendEnd && activeDuel.oppId) {
+          sendJson({ type: 'duel_end', duelId: activeDuel.id, toId: activeDuel.oppId, reason: reasonText });
+        }
+        renderDuel();
+      };
+
+      const applyDuelAction = (isMine, action) => {
+        if (!activeDuel || activeDuel.ended || !action) return;
+        const atk = isMine ? activeDuel.me : activeDuel.opp;
+        const def = isMine ? activeDuel.opp : activeDuel.me;
+        if (action.kind === 'concede') {
+          finishDuel(!isMine, `${atk.name} nhận thua.`, false);
+          return;
+        }
+        if (action.kind === 'gather') {
+          const gain = Math.max(10, Math.round((atk.combat.spiritPerTurn || 10) * 1.5));
+          atk.spirit = Math.min(atk.combat.spiritMax, atk.spirit + gain);
+          atk.tempGuard = 0.15;
+          addDuelLog(`${atk.name} tụ khí hồi ${gain} linh lực, gia cố hộ thể.`);
+        } else if (action.kind === 'skill') {
+          const cost = Math.max(0, Math.round(Number(action.cost) || 0));
+          atk.spirit = Math.max(0, atk.spirit - cost);
+          const guardEff = Math.min(0.85, (def.combat.guard || 0) + (def.tempGuard || 0));
+          const rawDmg = Math.max(1, Math.round(Number(action.dmg) || atk.combat.spellPower || 10));
+          const dmg = Math.max(1, Math.round(rawDmg * (1 - guardEff)));
+          def.tempGuard = 0;
+          def.hp = Math.max(0, def.hp - dmg);
+          addDuelLog(`${atk.name} thi triển ${action.name || 'Chiêu thức'}, gây ${dmg} sát thương.`);
+          if (def.hp <= 0) {
+            finishDuel(isMine, `${def.name} cạn khí huyết.`, false);
+            return;
+          }
+        }
+        activeDuel.turn = isMine ? 'opp' : 'me';
+        const nextF = activeDuel.turn === 'me' ? activeDuel.me : activeDuel.opp;
+        nextF.spirit = Math.min(nextF.combat.spiritMax, nextF.spirit + (nextF.combat.spiritPerTurn || 10));
+        renderDuel();
+      };
+
+      const renderDuel = () => {
+        if (!activeDuel) {
+          duelOverlay.classList.remove('open');
+          return;
+        }
+        duelOverlay.classList.add('open');
+        duelFighters.textContent = '';
+        const mkFighterCard = (f, isEnemy) => {
+          const box = document.createElement('div');
+          box.className = 'nv-gh-fighter';
+          const nm = document.createElement('div');
+          nm.className = 'nv-gh-fighter-name';
+          appendTaggedName(nm, f.name);
+          const rl = document.createElement('div');
+          rl.className = 'nv-gh-fighter-realm';
+          rl.textContent = f.fullRealm || f.realm || '—';
+          const bar = document.createElement('div');
+          bar.className = 'nv-gh-hpbar';
+          const fill = document.createElement('div');
+          fill.className = isEnemy ? 'nv-gh-hpfill enemy' : 'nv-gh-hpfill';
+          const pct = Math.max(0, Math.min(100, Math.round((f.hp / Math.max(1, f.combat.maxHp)) * 100)));
+          fill.style.width = `${pct}%`;
+          bar.appendChild(fill);
+          const stLine = document.createElement('div');
+          stLine.textContent = `KH ${f.hp}/${f.combat.maxHp} · LL ${f.spirit}/${f.combat.spiritMax}`;
+          box.appendChild(nm);
+          box.appendChild(rl);
+          box.appendChild(bar);
+          box.appendChild(stLine);
+          return box;
+        };
+        duelFighters.appendChild(mkFighterCard(activeDuel.me, false));
+        duelFighters.appendChild(mkFighterCard(activeDuel.opp, true));
+
+        duelLog.textContent = '';
+        for (const line of activeDuel.log) {
+          const p = document.createElement('div');
+          p.textContent = line;
+          duelLog.appendChild(p);
+        }
+        duelLog.scrollTop = duelLog.scrollHeight;
+
+        duelActions.textContent = '';
+        if (activeDuel.ended) {
+          const closeB = document.createElement('button');
+          closeB.type = 'button';
+          closeB.className = 'nv-gh-duel-btn';
+          closeB.textContent = 'Rời lôi đài';
+          closeB.addEventListener('click', () => {
+            activeDuel = null;
+            renderDuel();
+          });
+          duelActions.appendChild(closeB);
+          return;
+        }
+
+        const isMyTurn = activeDuel.turn === 'me';
+        duelTitle.textContent = isMyTurn ? 'Tỉ Thí · Lượt của bạn' : 'Tỉ Thí · Lượt đối phương';
+        for (const sk of (activeDuel.me.combat.skills || []).slice(0, 4)) {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'nv-gh-duel-btn';
+          b.textContent = sk.cost > 0 ? `${sk.name} (${sk.cost} LL)` : sk.name;
+          b.disabled = !isMyTurn || activeDuel.me.spirit < sk.cost;
+          b.addEventListener('click', () => {
+            if (!activeDuel || activeDuel.turn !== 'me' || activeDuel.ended) return;
+            const action = { kind: 'skill', name: sk.name, dmg: sk.dmg, cost: sk.cost };
+            sendJson({ type: 'duel_action', duelId: activeDuel.id, toId: activeDuel.oppId, action });
+            applyDuelAction(true, action);
+          });
+          duelActions.appendChild(b);
+        }
+        const gatherB = document.createElement('button');
+        gatherB.type = 'button';
+        gatherB.className = 'nv-gh-duel-btn';
+        gatherB.textContent = 'Tụ khí';
+        gatherB.disabled = !isMyTurn;
+        gatherB.addEventListener('click', () => {
+          if (!activeDuel || activeDuel.turn !== 'me' || activeDuel.ended) return;
+          const action = { kind: 'gather' };
+          sendJson({ type: 'duel_action', duelId: activeDuel.id, toId: activeDuel.oppId, action });
+          applyDuelAction(true, action);
+        });
+        duelActions.appendChild(gatherB);
+
+        const concedeB = document.createElement('button');
+        concedeB.type = 'button';
+        concedeB.className = 'nv-gh-duel-btn danger';
+        concedeB.textContent = 'Nhận thua';
+        concedeB.addEventListener('click', () => {
+          if (!activeDuel || activeDuel.ended) return;
+          sendJson({ type: 'duel_action', duelId: activeDuel.id, toId: activeDuel.oppId, action: { kind: 'concede' } });
+          applyDuelAction(true, { kind: 'concede' });
+        });
+        duelActions.appendChild(concedeB);
+      };
+
+      const startDuel = (duelId, oppId, mySnap, oppSnap, isChallenger) => {
+        const me = {
+          name: mySnap.name || 'Đạo Hữu',
+          fullRealm: mySnap.fullRealm || mySnap.realm || '—',
+          combat: mySnap.combat,
+          hp: mySnap.combat.maxHp,
+          spirit: Math.min(mySnap.combat.spiritMax, mySnap.combat.spiritPerTurn * 2),
+          tempGuard: 0,
+        };
+        const opp = {
+          name: oppSnap.name || 'Đạo Hữu',
+          fullRealm: oppSnap.fullRealm || oppSnap.realm || '—',
+          combat: oppSnap.combat,
+          hp: oppSnap.combat.maxHp,
+          spirit: Math.min(oppSnap.combat.spiritMax, oppSnap.combat.spiritPerTurn * 2),
+          tempGuard: 0,
+        };
+        const myFirst = me.combat.speed > opp.combat.speed || (me.combat.speed === opp.combat.speed && isChallenger);
+        activeDuel = {
+          id: duelId,
+          oppId,
+          me,
+          opp,
+          turn: myFirst ? 'me' : 'opp',
+          ended: false,
+          log: [`Lôi đài khai mở: ${me.name} giao hữu cùng ${opp.name}.`, myFirst ? 'Bạn ra chiêu trước.' : `${opp.name} ra chiêu trước.`],
+        };
+        panel.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        positionPanelBelowHud();
+        renderDuel();
+      };
+
+      inviteAccept.addEventListener('click', () => {
+        if (!pendingInvite) return;
+        const inv = pendingInvite;
+        pendingInvite = null;
+        inviteBar.classList.remove('show');
+        const mySnap = readPlayerSnapshot(true);
+        sendJson({ type: 'duel_accept', duelId: inv.duelId, toId: inv.fromId, snapshot: mySnap });
+        startDuel(inv.duelId, inv.fromId, mySnap, inv.snapshot, false);
+      });
+      inviteDecline.addEventListener('click', () => {
+        if (!pendingInvite) return;
+        const inv = pendingInvite;
+        pendingInvite = null;
+        inviteBar.classList.remove('show');
+        sendJson({ type: 'duel_decline', duelId: inv.duelId, toId: inv.fromId });
+      });
+      duelClose.addEventListener('click', () => {
+        if (activeDuel && !activeDuel.ended) {
+          sendJson({ type: 'duel_action', duelId: activeDuel.id, toId: activeDuel.oppId, action: { kind: 'concede' } });
+          finishDuel(false, 'Bạn đã rời lôi đài.', true);
+        }
+        activeDuel = null;
+        renderDuel();
+      });
 
       const setWhisperTarget = (tgt) => {
         if (tgt && tgt.toId) {
@@ -940,7 +1402,7 @@
         appendTaggedName(inspectTitle, name);
         const s = profile?.stats || {};
         const rows = [
-          ['Cảnh giới', s.realm || profile?.realm || '—'],
+          ['Cảnh giới', profile?.fullRealm || s.realm || profile?.realm || '—'],
           ['Khí huyết', s.khiHuyet || '—'],
           ['Pháp lực', s.phapLuc || '—'],
           ['Tốc độ', s.tocDo || '—'],
@@ -948,7 +1410,9 @@
           ['Linh lực', s.linhLuc || '—'],
           ['Chiêu thức', s.chieuThuc || '—'],
           ['Kinh mạch', s.kinhMach || '—'],
+          ['Mảnh đã khảm', s.kinhMachItems || '—'],
           ['Ngự linh', s.nguLinh || '—'],
+          ['Chiến tích Tỉ thí', s.duelRecord || '0 thắng · 0 thua'],
         ];
         for (const [label, val] of rows) {
           const row = document.createElement('div');
@@ -1024,7 +1488,27 @@
           setWhisperTarget({ toId: tgt.fromId, name: tgt.name });
           input.focus();
         });
-        mkItem('Tỉ thí', true);
+        mkItem('Tỉ thí', false, (tgt) => {
+          if (!tgt || !tgt.fromId) {
+            showNote('Không thể mời tỉ thí đạo hữu này.');
+            return;
+          }
+          if (myServerId && tgt.fromId === myServerId) {
+            showNote('Không thể tự tỉ thí với chính mình.');
+            return;
+          }
+          if (activeDuel && !activeDuel.ended) {
+            showNote('Bạn đang ở trên lôi đài tỉ thí.');
+            return;
+          }
+          const mySnap = readPlayerSnapshot(true);
+          const duelId = 'dl_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+          if (sendJson({ type: 'duel_invite', duelId, toId: tgt.fromId, fromName: mySnap.name, snapshot: mySnap })) {
+            showNote(`Đã gửi lời mời tỉ thí tới ${tgt.name}.`);
+          } else {
+            showNote('Tạm thời chưa thông truyền âm.');
+          }
+        });
         mkItem('Mời đội', true);
         mkItem('Trao đổi', true);
 
@@ -1063,12 +1547,6 @@
             tag.className = 'nv-gh-realm';
             tag.textContent = m.to ? `[Mật → ${m.to}]` : '[Mật]';
             row.appendChild(tag);
-          }
-          if (m.realm) {
-            const rl = document.createElement('span');
-            rl.className = 'nv-gh-realm';
-            rl.textContent = `[${String(m.realm)}]`;
-            row.appendChild(rl);
           }
           const sender = document.createElement('button');
           sender.type = 'button';
@@ -1197,6 +1675,28 @@
               });
             } else if (data.type === 'inspect_res' && data.profile) {
               openInspect(data.profile);
+            } else if (data.type === 'duel_invite' && data.snapshot?.combat) {
+              if (activeDuel && !activeDuel.ended) {
+                sendJson({ type: 'duel_decline', duelId: data.duelId, toId: data.fromId });
+              } else {
+                pendingInvite = { duelId: data.duelId, fromId: data.fromId, fromName: data.fromName || data.snapshot.name, snapshot: data.snapshot };
+                inviteText.textContent = `${pendingInvite.fromName} mời tỉ thí giao hữu`;
+                inviteBar.classList.add('show');
+                if (!panel.classList.contains('open')) {
+                  panel.classList.add('open');
+                  btn.setAttribute('aria-expanded', 'true');
+                  positionPanelBelowHud();
+                }
+              }
+            } else if (data.type === 'duel_accept' && data.snapshot?.combat) {
+              const mySnap = readPlayerSnapshot(true);
+              startDuel(data.duelId, data.fromId, mySnap, data.snapshot, true);
+            } else if (data.type === 'duel_decline') {
+              showNote('Đối phương đã từ chối lời mời tỉ thí.');
+            } else if (data.type === 'duel_action' && activeDuel && data.duelId === activeDuel.id) {
+              applyDuelAction(false, data.action);
+            } else if (data.type === 'duel_end' && activeDuel && data.duelId === activeDuel.id && !activeDuel.ended) {
+              finishDuel(true, String(data.reason || 'Đối phương đã rời lôi đài.'), false);
             } else if (data.type === 'error') {
               const code = String(data.code || '');
               if (code === 'unsupported_mod' || /unsupported_mod/i.test(String(data.message || ''))) {

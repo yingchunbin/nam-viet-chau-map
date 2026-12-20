@@ -11,6 +11,13 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.2.0]
+
+### Thêm mới
+- Mở tính năng **Tỉ thí giao hữu** theo lượt trong **Kênh Thế Giới (Giang Hồ)** — không ảnh hưởng sinh tử hay hành trang chính.
+- Nâng cấp **Hồ Sơ** đạo hữu: hiển thị đầy đủ tiểu cảnh giới, toàn bộ chiêu thức, các vật phẩm đã khảm trong **Kinh mạch**, **Ngự linh** và chiến tích tỉ thí.
+- Ẩn nhãn cảnh giới trên dòng trò chuyện để khung truyền âm gọn gàng; xem cảnh giới đầy đủ trong **Hồ Sơ**.
+
 ## [1.1.2]
 
 ### Sửa lỗi
