@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Tải bản phát hành mới nhất
+    url: https://github.com/yingchunbin/nam-viet-chau-map/releases/latest
+    about: Kiểm tra xem bạn đã dùng phiên bản mới nhất của Nam Việt Tu Tiên chưa trước khi báo lỗi.

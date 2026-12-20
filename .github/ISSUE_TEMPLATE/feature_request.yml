@@ -1,0 +1,31 @@
+name: Góp ý / Đề xuất nội dung
+description: Đề xuất tính năng mới, cân bằng, nhiệm vụ, vật phẩm hoặc gói hình minh họa
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Nhóm đề xuất
+      options:
+        - Tính năng / Giao diện
+        - Cân bằng (cảnh giới, thưởng, vật phẩm)
+        - Nội dung mới (sự kiện, nhiệm vụ, địa danh)
+        - Hình ảnh / Minh họa
+        - Khác
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Mô tả ý tưởng
+      placeholder: Trình bày ngắn gọn ý tưởng của bạn và lý do nó giúp trải nghiệm Nam Việt Châu hay hơn.
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Chi tiết bổ sung (tùy chọn)
+      placeholder: Thông số gợi ý, tài liệu tham khảo hoặc ví dụ minh họa.
