@@ -226,7 +226,7 @@
     - remove_item: item.nam_viet_banh_chung_ngu_hanh
     - add_item: '{do_co}'
     - linh_thach:
-        so: 260
+        so: 100
     - log: Thương nhân xa quê thèm hương vị Tết cổ truyền, vui vẻ đổi đồ lại còn biếu
         thêm lộ phí.
   - text: Dạo quanh phố đèn lồng ngắm cảnh rồi rời đi
@@ -1869,12 +1869,12 @@
       not_flag: nam_viet_hoang_sa_mua_linh_chau_done
     effects:
     - linh_thach:
-        so: -650
-    - add_item: item.ngu_thu_lenh
+        so: -18000
+    - add_item: item.nam_viet_hu_khong_linh_chau
     - flag: nam_viet_hoang_sa_mua_linh_chau_done
     - log: Cầm viên Hư Không Linh Châu mát lạnh trong tay, ngươi cảm nhận rõ con đường
         bước vào Luyện Hư đang rộng mở!
-  - text: Đổi một viên Hóa Hư Đan lấy 150 linh thạch và ngọc trai biển sâu
+  - text: Đổi một viên Hóa Hư Đan lấy 650 linh thạch và ngọc trai biển sâu
     requires:
       co_item: item.nam_viet_hoa_hu_dan
       not_flag: nam_viet_hoang_sa_hai_tinh_phien_c1_done
@@ -1890,7 +1890,7 @@
     effects:
     - stat:
         tam_ma: -2
-    - tu_vi: 50
+    - tu_vi: 1
     - log: Tiếng sóng vỗ rì rào ngoài khơi xa làm tâm hồn ngươi khoan khoái vô cùng.
   limits:
     moi_run: 1
@@ -2017,7 +2017,7 @@
     - add_item: item.nam_viet_dp_truong_sinh_thao_dan
     - stat:
         khi_van: 3
-    - log: Thủy Tinh nghe rất vừa tai, cười lớn rồi ném tặng ngươi một viên Hợp Đạo
+    - log: Thủy Tinh nghe rất vừa tai, cười lớn rồi ném tặng ngươi một viên Hợp Thể
         Linh Đan!
     failure:
     - npc_gap: npc.nam_viet_thuy_tinh
@@ -2067,7 +2067,7 @@
     - log: Mộc Tinh hóa về hình dáng cây cổ thụ ngủ say, để lại viên Thất Giai Yêu
         Đan ngưng tụ tinh hoa ngàn năm.
       if: won
-  - text: Tặng một viên Hợp Đạo Linh Đan để hòa giải cùng linh mộc
+  - text: Tặng một viên Hợp Thể Linh Đan để hòa giải cùng linh mộc
     requires:
       co_item: item.nam_viet_hop_dao_linh_dan
       not_flag: nam_viet_moc_tinh_truong_son_c1_done

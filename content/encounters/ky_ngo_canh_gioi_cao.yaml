@@ -729,6 +729,7 @@
     - linh_thach:
         so: 7220
     - add_item: item.nam_viet_ld_thien_nam_linh_sam
+    - add_item: item.nam_viet_ld_dao_nguyen_phan_dao
     - stat:
         dao_tam: 3
     - flag: nv_knc_ngoc_linh_linh_sam_done
@@ -826,6 +827,8 @@
         so: 24935
       if: won
     - add_item: item.nam_viet_tt_trung_hoa_long_chu_dang_ya
+      if: won
+    - add_item: item.nam_viet_ld_thai_co_niet_ban_qua
       if: won
     - flag: nv_knc_chu_dang_ya_hoa_long_done
       if: won
@@ -2178,7 +2181,7 @@
         so: 18000
     - add_item: item.nam_viet_hop_dao_linh_dan
     - flag: nv_knc_nam_hai_cu_kinh_dao_hai_done
-    - log: Kết giới mở ra, ngươi tìm thấy Hợp Đạo Linh Đan cùng lượng lớn linh thạch
+    - log: Kết giới mở ra, ngươi tìm thấy Hợp Thể Linh Đan cùng lượng lớn linh thạch
         cổ.
     failure:
     - tu_vi: 25

@@ -258,12 +258,12 @@
 
     '
   choices:
-  - text: Bỏ ít linh thạch đổi lấy Tàn Đồ Phàm Phẩm và Tàn Phiến Tây Nguyên
+  - text: Bỏ 150 linh thạch đổi lấy Tàn Đồ Phàm Phẩm và Tàn Phiến Tây Nguyên
     requires:
-      linh_thach: 20
+      linh_thach: 150
     effects:
     - linh_thach:
-        so: -20
+        so: -150
     - add_item: item.nam_viet_tan_do_pham_pham
     - add_item: item.nam_viet_tan_phien_tay_nguyen
     - flag: nv_enc_hac_thi_so_done
@@ -297,12 +297,12 @@
 
     '
   choices:
-  - text: Xuất linh thạch mua lại Huyền Thiết Phôi Kiếm và Hải Đồ Nam Hải
+  - text: Xuất 2000 linh thạch mua lại Huyền Thiết Phôi Kiếm và Hải Đồ Nam Hải
     requires:
-      linh_thach: 80
+      linh_thach: 2000
     effects:
     - linh_thach:
-        so: -80
+        so: -2000
     - add_item: item.nam_viet_huyen_thiet_phoi_kiem
     - add_item: item.nam_viet_hai_do_nam_hai
     - flag: nv_enc_hac_thi_trung_done
@@ -336,12 +336,12 @@
 
     '
   choices:
-  - text: Dùng linh thạch mua lấy Phôi Thần Binh Thượng Cổ và Thượng Cổ Bí Đồ
+  - text: Dùng 45000 linh thạch mua lấy Phôi Thần Binh Thượng Cổ và Thượng Cổ Bí Đồ
     requires:
-      linh_thach: 300
+      linh_thach: 45000
     effects:
     - linh_thach:
-        so: -300
+        so: -45000
     - add_item: item.nam_viet_phoi_than_binh_thuong_co
     - add_item: item.nam_viet_thuong_co_bi_do
     - flag: nv_enc_hac_thi_cao_done
@@ -571,12 +571,12 @@
     - flag: nv_enc_chi_diem_cao_done
     - log: Ván cờ tàn cũng là lúc thần thức ngươi đột phá, bên bàn cờ còn lưu lại
         Thiên Cơ Bí Hạp!
-  - text: Cung kính thi lễ nhận mảnh Thượng Cổ Bí Đồ rồi cáo từ
+  - text: Cung kính thi lễ nhận Sơn Hà Bảo Đồ (Cao) rồi cáo từ
     effects:
-    - add_item: item.nam_viet_thuong_co_bi_do
-    - tu_vi: 5.0
+    - add_item: item.nam_viet_son_ha_bao_do_cao
+    - tu_vi: 6.0
     - flag: nv_enc_chi_diem_cao_done
-    - log: Đại năng khẽ cười phất tay, tấm Thượng Cổ Bí Đồ bay vào tay ngươi.
+    - log: Đại năng khẽ cười phất tay, tấm Sơn Hà Bảo Đồ (Cao) bay vào tay ngươi.
 - id: ev.nam_viet_enc_ho_tong_tieu_xa
   kind: chien_dau
   ten: Hộ Tống Tiêu Xa — Vượt Đèo Hiểm

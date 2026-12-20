@@ -26,7 +26,7 @@
     success:
     - tu_vi: 48
     - linh_thach:
-        so: 240
+        so: 380
     - kinh_nghiem_nghe:
         luyen_bao: 45
     - stat:
@@ -44,7 +44,7 @@
     - stat:
         khi_van: 2
     - linh_thach:
-        so: 180
+        so: 300
     - flag: nv_kn_bm_truyen_thua_co_tu_done
     - log: Tàn hồn khẽ gật đầu tiễn biệt, một hộp linh thạch trước cửa động tự động
         mở ra.
@@ -139,7 +139,7 @@
     effects:
     - tu_vi: 20
     - linh_thach:
-        so: 240
+        so: 360
     - flag: nv_kn_bm_dao_tam_cong_huong_done
     - log: Linh khí tinh thuần dưới chân thác giúp đan điền sung mãn, lại nhặt được
         ít linh thạch bị nước cuốn trôi.
@@ -556,7 +556,7 @@
     effects:
     - tu_vi: 20
     - linh_thach:
-        so: 240
+        so: 360
     - kinh_nghiem_nghe:
         luyen_bao: 30
     - stat:
