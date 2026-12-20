@@ -30,6 +30,9 @@
   tag:
   - linh_khi
   - co_vat
+  he_so_suc:
+    khi_huyet: 0.64
+    sat_thuong: 0.62
 - id: enemy.nam_viet_db_tan_vien_ho_phap_linh
   ten: Tản Viên Hộ Pháp Linh
   loai: yeu_thu

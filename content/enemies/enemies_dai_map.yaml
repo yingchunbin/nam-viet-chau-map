@@ -7,7 +7,7 @@
   chieu:
   - chieu.u_thuy_trao
   - chieu.can_xe
-  than_phap: 11
+  than_phap: 8
   dia_hinh:
   - ho_nuoc
   tags:
@@ -150,8 +150,8 @@
       ngau_nhien: 0.15
   ho_quai: ho_quai.moc_tinh
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_ta_tu_tay_ninh
   ten: Tà Tu Núi Bà Đen
   loai: tu_si
@@ -182,8 +182,8 @@
     if:
       ngau_nhien: 0.18
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_thach_tinh_hai_van
   ten: Thạch Tinh Đỉnh Hải Vân
   loai: yeu_thu
@@ -215,8 +215,8 @@
   tag:
   - khoi_loi
   he_so_suc:
-    khi_huyet: 0.8
-    sat_thuong: 0.8
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_huyet_ho_cu_lao_cham
   ten: Huyết Hồ Cù Lao Chàm
   loai: yeu_thu
@@ -258,8 +258,8 @@
   tag:
   - linh_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.92
+    sat_thuong: 0.89
 - id: enemy.nam_viet_phong_ung_mau_son
   ten: Phong Ưng Đỉnh Mẫu Sơn
   loai: yeu_thu
@@ -290,8 +290,8 @@
       ngau_nhien: 0.22
   ho_quai: ho_quai.duc_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.91
+    sat_thuong: 0.89
 - id: enemy.nam_viet_ma_tu_hon_khoai
   ten: Hải Tặc Ma Tu Hòn Khoai
   loai: tu_si
@@ -325,8 +325,8 @@
     if:
       ngau_nhien: 0.3
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_kim_giap_tuong_ngoc_linh
   ten: Kim Giáp Tượng Ngọc Linh
   loai: yeu_thu
@@ -358,8 +358,8 @@
       ngau_nhien: 0.28
   ho_quai: ho_quai.giac_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.98
+    sat_thuong: 0.95
 - id: enemy.nam_viet_huyet_sat_thong_linh_hoan_thuan
   ten: Huyết Sát Thống Lĩnh Hoan Thuận
   loai: tu_si
@@ -393,8 +393,8 @@
     if:
       ngau_nhien: 0.15
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.03
+    sat_thuong: 1.0
 - id: enemy.nam_viet_bac_hai_giao_bach_long_vi
   ten: Bắc Hải Giao Bạch Long Vĩ
   loai: yeu_thu
@@ -428,8 +428,8 @@
   tag:
   - than_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.03
+    sat_thuong: 1.0
 - id: enemy.nam_viet_oan_hon_co_thanh_hoa_lu
   ten: Cổ Tướng Oán Hồn Hoa Lư
   loai: yeu_thu
@@ -461,8 +461,8 @@
   chung: ma
   ho_quai: ho_quai.oan_linh
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.91
+    sat_thuong: 0.89
 - id: enemy.nam_viet_chu_yang_thach_vuong
   ten: Đại Ngàn Thạch Vương Chư Yang Sin
   loai: yeu_thu

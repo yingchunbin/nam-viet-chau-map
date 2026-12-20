@@ -8,7 +8,7 @@
   chieu:
   - chieu.can_xe
   - chieu.vo
-  than_phap: 13
+  than_phap: 9
   dia_hinh:
   - rung_ram
   - son_mach
@@ -38,7 +38,7 @@
   chieu:
   - chieu.doc_phan_phun
   - chieu.can_xe
-  than_phap: 12
+  than_phap: 8
   dia_hinh:
   - rung_ram
   - son_mach
@@ -114,8 +114,9 @@
   tag:
   - linh_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.05
+    sat_thuong: 0.95
+  ho_the: 0.03
 - id: enemy.nam_viet_bao_gam_dai_ngan
   ten: Báo Gấm Đại Ngàn
   loai: yeu_thu
@@ -201,8 +202,8 @@
     do_kho: 0.95
   ho_quai: ho_quai.giac_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.92
+    sat_thuong: 0.89
 - id: enemy.nam_viet_ho_mang_chua_mang_den
   ten: Hổ Mang Chúa Măng Đen
   loai: yeu_thu
@@ -231,8 +232,8 @@
     do_kho: 0.95
   ho_quai: ho_quai.doc_trung
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_loi_ung_yaly
   ten: Lôi Ưng Thác Yaly
   loai: yeu_thu
@@ -262,8 +263,8 @@
     do_kho: 1.0
   ho_quai: ho_quai.duc_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_ca_sau_pha_tam_giang
   ten: Ngạc Ngư Phá Tam Giang
   loai: yeu_thu
@@ -274,7 +275,7 @@
   chieu:
   - chieu.can_xe
   - chieu.u_thuy_trao
-  than_phap: 11
+  than_phap: 8
   dia_hinh:
   - ho_nuoc
   - dam_lay
@@ -301,9 +302,9 @@
   he:
   - thuy
   chieu:
-  - chieu.sat_chieu
+  - chieu.can_xe
   - chieu.phap_thuat
-  than_phap: 12
+  than_phap: 8
   dia_hinh:
   - bo_bien
   tags:
@@ -374,8 +375,9 @@
   chung: ma
   ho_quai: ho_quai.oan_linh
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.05
+    sat_thuong: 0.95
+  ho_the: 0.03
 - id: enemy.nam_viet_hong_linh_kiem_no
   ten: Phản Đồ Hồng Lĩnh
   loai: tu_si
@@ -453,8 +455,8 @@
   - linh_thach: 250
   - tu_vi: 2.9
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_hoa_ly_ly_son
   ten: Hỏa Ly Đảo Lý Sơn
   loai: yeu_thu
@@ -485,8 +487,8 @@
   tag:
   - linh_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_loi_long_truong_son
   ten: Lôi Giao Trường Sơn Đông
   loai: yeu_thu
@@ -519,5 +521,5 @@
   tag:
   - than_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92

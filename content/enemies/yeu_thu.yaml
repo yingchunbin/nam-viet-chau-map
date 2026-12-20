@@ -8,7 +8,7 @@
   chieu:
   - chieu.am_phong
   - chieu.oan_niem_trien_than
-  than_phap: 11
+  than_phap: 8
   dia_hinh:
   - dam_lay
   - dong_bang
@@ -52,8 +52,9 @@
   tag:
   - linh_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.05
+    sat_thuong: 0.95
+  ho_the: 0.03
 - id: enemy.nam_viet_cop_xam_u_minh
   ten: Cọp Xám U Minh
   loai: yeu_thu
@@ -114,8 +115,8 @@
   toc: xa
   ho_quai: ho_quai.doc_trung
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.92
+    sat_thuong: 0.89
 - id: enemy.nam_viet_giao_long_ha_long
   ten: Giao Long Hạ Long
   loai: yeu_thu
@@ -135,8 +136,8 @@
   mo_ta: Giao long ẩn mình giữa hàng ngàn đảo đá vịnh Hạ Long, mỗi lần quẫy đuôi tạo
     ra cột nước cao ngút trời.
   roi:
-  - linh_thach: 680
-  - tu_vi: 4.5
+  - linh_thach: 1450
+  - tu_vi: 7.8
   - roi_quy: item.nam_viet_than_kim_quy_giap
   ngu_linh:
     loai:
@@ -146,6 +147,9 @@
   ho_quai: ho_quai.long_due
   tag:
   - than_thu
+  he_so_suc:
+    khi_huyet: 1.0
+    sat_thuong: 0.95
 - id: enemy.nam_viet_voi_chin_nga_tay_nguyen
   ten: Voi Chín Ngà Tây Nguyên
   loai: yeu_thu
@@ -173,6 +177,9 @@
     - thu
     do_kho: 1.0
   ho_quai: ho_quai.giac_thu
+  he_so_suc:
+    khi_huyet: 0.64
+    sat_thuong: 0.62
 - id: enemy.nam_viet_ga_chin_cua_hung_son
   ten: Gà Chín Cựa Hùng Sơn
   loai: yeu_thu
@@ -271,10 +278,10 @@
     - thu
     do_kho: 1.0
   ai: tinh_toan
-  ho_the: 0.22
+  ho_the: 0.08
   he_so_suc:
-    khi_huyet: 1.2
-    sat_thuong: 1.32
+    khi_huyet: 0.68
+    sat_thuong: 0.7
   combo: 0.18
   toc: giao
   ho_quai: ho_quai.thuy_thu
@@ -302,6 +309,9 @@
       ngau_nhien: 0.5
   - linh_thach: 6000
   - tu_vi: 48
+  - add_item: item.nam_viet_ld_dao_nguyen_phan_dao
+    if:
+      ngau_nhien: 0.4
   ngu_linh:
     loai:
     - thu
@@ -309,8 +319,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   ho_quai: ho_quai.moc_tinh
   boss_style: sustain
   boss_trait: none
@@ -448,6 +458,9 @@
   ho_quai: ho_quai.ho_chu_thu
   tag:
   - linh_thu
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.65
 - id: enemy.nam_viet_linh_gac_nam_quan
   ten: Thủ Vệ Ải Nam Quan
   loai: tu_si
@@ -473,8 +486,8 @@
   kieu: kiem
   phai: kiem
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_ma_da_ben_song
   ten: Ma Da Bến Sông
   loai: yeu_thu
@@ -519,12 +532,16 @@
   mo_ta: Cự thú hộ sơn trấn giữ Tản Viên Linh Động từ thuở hồng hoang, da dày như
     đá núi, tiếng gầm rung chuyển cả dãy Ba Vì.
   roi:
-  - linh_thach: 680
-  - tu_vi: 4.5
+  - linh_thach: 1400
+  - tu_vi: 7.5
+  - roi_quy: item.nam_viet_km_f1_36
   toc: vien
   ho_quai: ho_quai.son_hai_di_thu
   tag:
   - di_thu
+  he_so_suc:
+    khi_huyet: 1.0
+    sat_thuong: 0.95
 - id: enemy.nam_viet_giao_long_dai_tuong
   ten: Giao Long Đại Tướng
   loai: yeu_thu
@@ -584,6 +601,9 @@
   - roi_quy: item.nam_viet_hu_khong_linh_chau
   chung: ma
   ho_quai: ho_quai.oan_linh
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.65
 - id: enemy.nam_viet_thien_kiep_loi_linh
   ten: Thiên Kiếp Lôi Linh
   loai: yeu_thu
@@ -673,6 +693,9 @@
   roi:
   - linh_thach: 20000
   - tu_vi: 135
+  - add_item: item.nam_viet_yt_phuong_hoang_niet_ban_huyet
+    if:
+      ngau_nhien: 0.45
   ngu_linh:
     loai:
     - linh_thu
@@ -702,7 +725,7 @@
   chieu:
   - chieu.u_thuy_trao
   - chieu.hoe_can_thu
-  than_phap: 10
+  than_phap: 7
   dia_hinh:
   - dam_lay
   mo_ta: Loài đỉa khổng lồ ẩn dưới lớp bùn đen đầm lầy, chuyên rình rập hút tinh huyết
@@ -728,7 +751,7 @@
   chieu:
   - chieu.toai_thach_trao
   - chieu.hoe_can_thu
-  than_phap: 13
+  than_phap: 9
   dia_hinh:
   - rung_ram
   - dong_bang
@@ -780,9 +803,9 @@
   he:
   - kim
   chieu:
-  - chieu.tan_dao_tram
+  - chieu.can_xe
   - chieu.kim_tam_phe_tam
-  than_phap: 11
+  than_phap: 8
   dia_hinh:
   - dong_bang
   - thanh_tri
@@ -959,8 +982,9 @@
   toc: thiem
   ho_quai: ho_quai.doc_trung
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.12
+    sat_thuong: 1.02
+  ho_the: 0.05
 - id: enemy.nam_viet_hai_tac_thuyen_nan
   ten: Hải Tặc Thuyền Nan
   loai: tu_si
@@ -1009,8 +1033,8 @@
     do_kho: 1.0
   ho_quai: ho_quai.thuy_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_khi_da_hai_van
   ten: Khỉ Đá Hải Vân
   loai: yeu_thu
@@ -1038,8 +1062,8 @@
   toc: vien
   ho_quai: ho_quai.giac_thu
   he_so_suc:
-    khi_huyet: 0.8
-    sat_thuong: 0.8
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_co_trung_u_minh
   ten: Cổ Trùng U Minh
   loai: yeu_thu
@@ -1067,8 +1091,8 @@
     do_kho: 1.0
   ho_quai: ho_quai.trung
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.92
+    sat_thuong: 0.89
 - id: enemy.nam_viet_thach_tinh_ngu_hanh
   ten: Thạch Tinh Ngũ Hành Sơn
   loai: yeu_thu
@@ -1091,8 +1115,8 @@
   - tu_vi: 2.8
   ho_quai: ho_quai.thach_tinh
   he_so_suc:
-    khi_huyet: 0.8
-    sat_thuong: 0.8
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_te_giac_tay_nguyen
   ten: Tê Giác Một Sừng Tây Nguyên
   loai: yeu_thu
@@ -1120,8 +1144,8 @@
     do_kho: 1.0
   ho_quai: ho_quai.giac_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_bach_tuoc_hoang_sa
   ten: Bạch Tuộc Khổng Lồ Hoàng Sa
   loai: yeu_thu
@@ -1140,13 +1164,17 @@
   mo_ta: Quái vật tám vòi khổng lồ ẩn dưới rạn san hô Hoàng Sa, chuyên quấn chìm thuyền
     buôn lạc hướng.
   roi:
-  - linh_thach: 680
-  - tu_vi: 4.6
+  - linh_thach: 1550
+  - tu_vi: 8.2
+  - roi_quy: item.nam_viet_km4_song_thuy_am_8
   ngu_linh:
     loai:
     - thu
     do_kho: 1.0
   ho_quai: ho_quai.thuy_thu
+  he_so_suc:
+    khi_huyet: 1.0
+    sat_thuong: 0.95
 - id: enemy.nam_viet_chien_binh_cham_co
   ten: Chiến Binh Champa Cổ Ảnh
   loai: yeu_thu
@@ -1171,8 +1199,8 @@
   chung: quy
   ho_quai: ho_quai.am_binh
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_da_nhan_ngoc_linh
   ten: Dã Nhân Rừng Sâu Ngọc Linh
   loai: yeu_thu
@@ -1232,10 +1260,10 @@
     - linh_thu
     do_kho: 1.0
   ai: tinh_toan
-  ho_the: 0.24
+  ho_the: 0.1
   he_so_suc:
-    khi_huyet: 1.25
-    sat_thuong: 1.3
+    khi_huyet: 0.7
+    sat_thuong: 0.68
   combo: 0.16
   ho_quai: ho_quai.long_tu
   tag:
@@ -1508,10 +1536,10 @@
   - tu_vi: 22
   - roi_quy: item.nam_viet_ld_truong_sa_hai_lien
   ai: tinh_toan
-  ho_the: 0.24
+  ho_the: 0.1
   he_so_suc:
-    khi_huyet: 1.25
-    sat_thuong: 1.32
+    khi_huyet: 0.7
+    sat_thuong: 0.72
   combo: 0.18
   phai: kiem
 - id: enemy.nam_viet_co_khoi_loi_thap_cham
@@ -1573,10 +1601,10 @@
     - linh_thu
     do_kho: 1.0
   ai: tinh_toan
-  ho_the: 0.25
+  ho_the: 0.12
   he_so_suc:
-    khi_huyet: 1.28
-    sat_thuong: 1.26
+    khi_huyet: 0.72
+    sat_thuong: 0.68
   combo: 0.2
   ho_quai: ho_quai.trung
 - id: enemy.nam_viet_huyet_vu_ma_su_tay_nguyen
@@ -1638,8 +1666,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.16
   phai: phat
@@ -1670,8 +1698,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.18
   phai: am_phap
@@ -1704,8 +1732,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.22
   toc: ung
@@ -1778,8 +1806,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.2
   ho_quai: ho_quai.trung
@@ -1854,8 +1882,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.22
   phai: kiem
@@ -1995,8 +2023,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.12
   toc: ho
@@ -2032,8 +2060,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.22
   ho_quai: ho_quai.trung
@@ -2451,8 +2479,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.thuy_quy
@@ -2485,8 +2513,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.thuy_thu
@@ -2519,8 +2547,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   tag:
@@ -2556,8 +2584,8 @@
   ai: tinh_toan
   ho_the: 0.04
   he_so_suc:
-    khi_huyet: 0.68
-    sat_thuong: 0.6
+    khi_huyet: 0.56
+    sat_thuong: 0.52
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.duc_thu
@@ -2591,8 +2619,8 @@
   ai: da_tinh
   ho_the: 0.04
   he_so_suc:
-    khi_huyet: 0.68
-    sat_thuong: 0.6
+    khi_huyet: 0.56
+    sat_thuong: 0.52
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.thach_tinh
@@ -2627,8 +2655,8 @@
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
-    khi_huyet: 0.52
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.doc_trung
@@ -2662,8 +2690,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.thach_tinh
@@ -2698,8 +2726,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   tag:
@@ -2735,8 +2763,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.thuong_co_hung_thu
@@ -2772,8 +2800,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.long_due
@@ -2810,8 +2838,8 @@
   ai: da_tinh
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.moc_tinh
@@ -2846,8 +2874,8 @@
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.5
+    khi_huyet: 0.64
+    sat_thuong: 0.6
   actions: 1
   combo: 0.1
   tag:
@@ -3024,8 +3052,8 @@
   ai: tinh_toan
   ho_the: 0.04
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.68
+    khi_huyet: 0.62
+    sat_thuong: 0.58
   actions: 1
   combo: 0.05
   ho_quai: ho_quai.thach_tinh

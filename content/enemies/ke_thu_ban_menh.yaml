@@ -29,8 +29,9 @@
   - linh_khi
   - co_vat
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.12
+    sat_thuong: 1.02
+  ho_the: 0.05
 - id: enemy.nam_viet_huyet_vu_hoan_thuan
   ten: Huyết Vu Hoan Thuận
   loai: tu_si
@@ -58,8 +59,8 @@
   - ta_tu
   phai: ma_huyet
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.92
+    sat_thuong: 0.89
 - id: enemy.nam_viet_doc_co_su_gia_dinh
   ten: Độc Cổ Sư Rừng Sác
   loai: tu_si
@@ -88,8 +89,8 @@
   - co_su
   phai: doc
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_hai_giao_doat_bao_vuong
   ten: Hải Giao Đoạt Bảo Vương
   loai: yeu_thu
@@ -120,6 +121,9 @@
   ho_quai: ho_quai.long_due
   tag:
   - than_thu
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.64
 - id: enemy.nam_viet_co_vu_chu_tay_nguyen
   ten: Cổ Vu Chủ Đại Ngàn
   loai: tu_si

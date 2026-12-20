@@ -5,9 +5,9 @@
   he:
   - tho
   chieu:
-  - chieu.sat_chieu
+  - chieu.can_xe
   - chieu.phap_thuat
-  than_phap: 12
+  than_phap: 8
   dia_hinh:
   - son_mach
   tags:
@@ -70,8 +70,8 @@
   - linh_thach: 245
   - tu_vi: 2.9
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_ho_bao_hoang_lien
   ten: Bạch Hổ Hoàng Liên Sơn
   loai: yeu_thu
@@ -101,8 +101,8 @@
     do_kho: 0.95
   ho_quai: ho_quai.bao
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.03
+    sat_thuong: 1.0
 - id: enemy.nam_viet_thuy_tac_vam_co
   ten: Thủy Tặc Vàm Cỏ
   loai: tu_si
@@ -110,9 +110,9 @@
   he:
   - thuy
   chieu:
-  - chieu.sat_chieu
+  - chieu.can_xe
   - chieu.phap_thuat
-  than_phap: 11
+  than_phap: 8
   dia_hinh:
   - ho_nuoc
   - dam_lay
@@ -181,8 +181,8 @@
     do_kho: 0.9
   ho_quai: ho_quai.doc_trung
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_ac_ba_cho_noi
   ten: Ác Bá Chợ Nổi
   loai: tu_si
@@ -207,8 +207,8 @@
   - linh_thach: 650
   - tu_vi: 5.4
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92
 - id: enemy.nam_viet_hai_khau_cat_ba
   ten: Hải Khấu Đảo Cát Bà
   loai: tu_si
@@ -286,8 +286,8 @@
   - tu_vi: 5.0
   ho_quai: ho_quai.thuy_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.91
+    sat_thuong: 0.89
 - id: enemy.nam_viet_hai_kiem_khach_con_lon
   ten: Hải Kiếm Khách Côn Lôn
   loai: tu_si
@@ -313,8 +313,8 @@
   - linh_thach: 1700
   - tu_vi: 11.5
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.03
+    sat_thuong: 1.0
 - id: enemy.nam_viet_tinh_yeu_thong_lang_biang
   ten: Thông Tinh Lang Biang
   loai: yeu_thu
@@ -365,8 +365,8 @@
   tag:
   - khoi_loi
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.88
+    sat_thuong: 0.86
 - id: enemy.nam_viet_huyet_ung_chu_dang_ya
   ten: Huyết Ưng Chư Đăng Ya
   loai: yeu_thu
@@ -396,8 +396,8 @@
     do_kho: 0.95
   ho_quai: ho_quai.duc_thu
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 1.03
+    sat_thuong: 1.0
 - id: enemy.nam_viet_luu_khau_deo_ngang
   ten: Lưu Khấu Đèo Ngang
   loai: tu_si
@@ -406,9 +406,9 @@
   - tho
   - phong
   chieu:
-  - chieu.sat_chieu
+  - chieu.can_xe
   - chieu.phap_thuat
-  than_phap: 12
+  than_phap: 8
   dia_hinh:
   - son_mach
   tags:
@@ -475,5 +475,5 @@
   tag:
   - khoi_loi
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.82
+    khi_huyet: 0.95
+    sat_thuong: 0.92

@@ -1438,6 +1438,9 @@
   - add_item: item.nam_viet_hk_pk_loi_phap_cg7_b
     if:
       ngau_nhien: 0.08
+  - add_item: item.nam_viet_hop_the_pha_gioi_than_dan
+    if:
+      ngau_nhien: 0.2
 - id: enemy.nam_viet_hk_loi_phap_cg8
   ten: Thiên Lôi Trì Huyền Sát Quân
   loai: tu_si
@@ -1484,6 +1487,9 @@
   - add_item: item.nam_viet_hk_pk_loi_phap_cg8_b
     if:
       ngau_nhien: 0.08
+  - add_item: item.nam_viet_thien_kiep_thanh_tien_dan
+    if:
+      ngau_nhien: 0.2
 - id: enemy.nam_viet_hk_bang_phap_cg5
   ten: Mẫu Sơn Huyền Băng Tiên Tử
   loai: tu_si
@@ -2734,6 +2740,9 @@
   - add_item: item.nam_viet_hk_pk_dan_cg7_b
     if:
       ngau_nhien: 0.08
+  - add_item: item.nam_viet_hop_the_pha_gioi_than_dan
+    if:
+      ngau_nhien: 0.2
 - id: enemy.nam_viet_hk_dan_cg8
   ten: Thần Nông Cốc Đan Đế
   loai: tu_si
@@ -2780,6 +2789,9 @@
   - add_item: item.nam_viet_hk_pk_dan_cg8_b
     if:
       ngau_nhien: 0.08
+  - add_item: item.nam_viet_thien_kiep_thanh_tien_dan
+    if:
+      ngau_nhien: 0.2
 - id: enemy.nam_viet_hk_khi_cg5
   ten: Đông Triều Thần Lô Chú Sư
   loai: tu_si
