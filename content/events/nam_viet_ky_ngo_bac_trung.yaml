@@ -1171,7 +1171,7 @@
     - danh_vong:
         nuoc: 2
     - linh_thach:
-        so: 260
+        so: 100
     - stat:
         khi_van: 1
     - flag: nv_hoan_thuan_ca_hue_tren_song_done
@@ -1413,7 +1413,7 @@
       do_kho: 10
     success:
     - linh_thach:
-        so: 220
+        so: 40
     - tu_vi: 3
     - stat:
         can_cot: 1
@@ -1548,7 +1548,7 @@
       do_kho: 14
     success:
     - linh_thach:
-        so: 280
+        so: 110
     - tu_vi: 5
     - stat:
         dao_tam: 1

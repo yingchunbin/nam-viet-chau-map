@@ -126,7 +126,7 @@
     - danh_vong:
         nuoc: 4
     - linh_thach:
-        so: 150
+        so: 240
     - stat:
         can_cot: 2
     - flag: nv_dt_thanh_nha_ho_da_xanh_done
@@ -141,7 +141,7 @@
     - kinh_nghiem_nghe:
         luyen_bao: 30
     - linh_thach:
-        so: 120
+        so: 200
     - flag: nv_dt_thanh_nha_ho_da_xanh_done
     - log: Nghệ thuật đẽo gọt đá xanh gợi mở cho ngươi nhiều ý tưởng mới về kết cấu
         pháp khí.
@@ -418,7 +418,7 @@
     - kinh_nghiem_nghe:
         luyen_dan: 35
     - linh_thach:
-        so: 260
+        so: 360
     - tu_vi: 4
     - stat:
         dao_tam: 1
@@ -433,7 +433,7 @@
     - danh_vong:
         nuoc: 4
     - linh_thach:
-        so: 320
+        so: 420
     - tu_vi: 5
     - stat:
         tam_ma: -2
@@ -718,7 +718,7 @@
     - danh_vong:
         nuoc: 4
     - linh_thach:
-        so: 260
+        so: 360
     - tu_vi: 4
     - stat:
         dao_tam: 1
@@ -733,7 +733,7 @@
     - danh_vong:
         nuoc: 4
     - linh_thach:
-        so: 320
+        so: 420
     - tu_vi: 5
     - stat:
         can_cot: 1
@@ -1023,7 +1023,7 @@
   - text: Đọc kỹ ghi chép phối dược giải độc chướng khí rừng U Minh
     effects:
     - linh_thach:
-        so: 120
+        so: 200
     - stat:
         ngo_tinh: 1
     - flag: nv_dt_that_son_hang_co_done
@@ -1034,7 +1034,7 @@
     - stat:
         dao_tam: 1
     - linh_thach:
-        so: 120
+        so: 200
     - flag: nv_dt_that_son_hang_co_done
     - log: Khi cúi lạy, ngươi phát hiện túi linh thạch nhỏ được tiền nhân để lại cho
         người hữu duyên.
@@ -1173,7 +1173,7 @@
         than_thuc: 2
         dao_tam: 2
     - flag: nv_dt_long_xuyen_hoa_dan_done
-    - log: Thủy hỏa giao dung thành một điểm minh quang, ngươi thu được Hợp Đạo Linh
+    - log: Thủy hỏa giao dung thành một điểm minh quang, ngươi thu được Hợp Thể Linh
         Đan và tu vi tinh tiến vượt bậc.
     failure:
     - tu_vi: 22
@@ -1298,7 +1298,7 @@
     - danh_vong:
         nuoc: 4
     - linh_thach:
-        so: 120
+        so: 200
     - flag: nv_dt_con_lon_xich_co_done
     - log: Phù chú cổ giúp ngươi thấu hiểu thêm cách khóa linh lực vào giấy bùa.
   - text: Thử bẻ một mảnh tinh thiết từ sợi xích đã gãy
@@ -1309,7 +1309,7 @@
     - danh_vong:
         nuoc: 4
     - linh_thach:
-        so: 150
+        so: 240
     - flag: nv_dt_con_lon_xich_co_done
     - log: Mảnh hàn thiết cổ chứa tinh hoa kim loại quý, bán được giá khá cao.
     failure:

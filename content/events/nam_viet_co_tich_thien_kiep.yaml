@@ -1696,6 +1696,7 @@
     - linh_thach:
         so: -60
     - add_item: item.ngu_doc_co_tam
+    - add_item: item.nam_viet_ld_thai_co_niet_ban_qua
     - stat:
         dao_tam: 1
     - flag: nv_co_tich_duoc_thao_van_nam_done

@@ -118,7 +118,7 @@
         dao_tam: 1
         can_cot: 1
     - linh_thach:
-        so: 90
+        so: 220
     - flag: nv_bm_khac_van_co_bi_done
     - log: Ý niệm thủ hộ thấm vào tâm thần, ngươi nhặt được vài khối linh thạch cổ
         dưới chân bia.
@@ -305,7 +305,7 @@
     - tu_vi: 12
       if: won
     - linh_thach:
-        so: 150
+        so: 280
       if: won
     - stat:
         than_thuc: 1

@@ -1792,7 +1792,7 @@
     effects:
     - combat: enemy.nam_viet_linh_vien_co_thu
     - linh_thach:
-        so: 150
+        so: 280
       if: won
     - tu_vi: 10
       if: won
