@@ -134,9 +134,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.5.3',
+      version: 'v1.6.0',
       date: '',
       open: true,
+      items: [
+        'Bổ sung tính năng Mời đội trong Kênh Thế Giới Giang Hồ — rủ đạo hữu khác cùng lập đội (tối đa 3 đồng hành) để sát cánh trong các trận chiến đơn.',
+        'Bổ sung tính năng Trao đổi vật phẩm và Linh thạch giữa hai đạo hữu với 2 bước xác nhận Sẵn sàng và Trao đổi, tự động khóa lại khi có chỉnh sửa.',
+      ],
+    },
+    {
+      version: 'v1.5.3',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi nút Tự (tự động giao đấu) bị ẩn trên màn hình máy tính khi vào Tỉ thí giao hữu.',
         'Mở rộng khung Hồ Sơ và lưới Kinh mạch trên máy tính cho thoáng hơn, đồng thời căn chỉnh gọn gàng hàng 4 nút hành động góc trái.',
@@ -274,7 +283,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.5.3');
+      const MOD_VERSION = String(mod?.version || '1.6.0');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -1275,6 +1284,249 @@
             color: #9b8b74;
             font-style: italic;
           }
+          .nv-gh-party-bar {
+            display: none;
+            flex-direction: column;
+            gap: 4px;
+            padding: 6px 10px;
+            background: rgba(235, 224, 200, 0.72);
+            border-bottom: 1px solid #cbb796;
+            font-size: 12px;
+            color: #3d2a1b;
+          }
+          .nv-gh-party-bar.open { display: flex; }
+          .nv-gh-party-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-weight: 700;
+            color: #7d241c;
+          }
+          .nv-gh-party-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+          }
+          .nv-gh-party-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 6px;
+            background: #faf3e3;
+            border: 1px solid #cbb796;
+            border-radius: 4px;
+            font-size: 11px;
+          }
+          .nv-gh-party-chip button {
+            border: none;
+            background: transparent;
+            color: #7d241c;
+            font-weight: 700;
+            cursor: pointer;
+            padding: 0 2px;
+            line-height: 1;
+          }
+          #nv-gh-trade {
+            position: fixed;
+            inset: 0;
+            z-index: 99998;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(28, 19, 12, 0.56);
+            padding: 10px;
+            box-sizing: border-box;
+          }
+          #nv-gh-trade.open { display: flex; }
+          .nv-gh-trade-card {
+            width: min(370px, 100%);
+            max-height: 88vh;
+            background: #f5ebd4;
+            border: 1.5px solid #8a6c44;
+            border-radius: 8px;
+            box-shadow: 0 12px 32px rgba(20, 12, 6, 0.4);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            color: #2f2014;
+            font-size: 12px;
+          }
+          .nv-gh-trade-body {
+            padding: 8px 10px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+          }
+          .nv-gh-trade-cols {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+          }
+          @media (min-width: 900px) {
+            .nv-gh-trade-card { width: min(640px, 100%); }
+            .nv-gh-trade-cols { flex-direction: row; }
+            .nv-gh-trade-col { flex: 1 1 0; }
+          }
+          .nv-gh-trade-col {
+            background: rgba(255, 250, 238, 0.78);
+            border: 1px solid #cbb796;
+            border-radius: 6px;
+            padding: 6px 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            min-height: 92px;
+          }
+          .nv-gh-trade-col-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-weight: 700;
+            color: #7d241c;
+            border-bottom: 1px dashed #d6c4a4;
+            padding-bottom: 3px;
+          }
+          .nv-gh-trade-badge {
+            font-size: 10.5px;
+            font-weight: 600;
+            padding: 1px 5px;
+            border-radius: 3px;
+            background: #e5d6ba;
+            color: #5a4228;
+          }
+          .nv-gh-trade-badge.ready {
+            background: #3f7a4c;
+            color: #f6ecd7;
+          }
+          .nv-gh-trade-items {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+          }
+          .nv-gh-trade-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 3px 5px;
+            background: #f5ebd4;
+            border: 1px solid #cbb796;
+            border-radius: 4px;
+          }
+          .nv-gh-trade-item img {
+            width: 22px;
+            height: 22px;
+            object-fit: contain;
+            flex: 0 0 auto;
+          }
+          .nv-gh-trade-item-name {
+            flex: 1 1 auto;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            font-weight: 600;
+          }
+          .nv-gh-trade-step {
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+          }
+          .nv-gh-trade-step button {
+            width: 20px;
+            height: 20px;
+            border: 1px solid #a98e68;
+            background: #faf3e3;
+            color: #4b3420;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: 700;
+            padding: 0;
+            line-height: 1;
+          }
+          .nv-gh-trade-lt {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            padding-top: 4px;
+            border-top: 1px dashed #d6c4a4;
+            font-size: 11.5px;
+          }
+          .nv-gh-trade-lt input {
+            width: 96px;
+            padding: 2px 5px;
+            border: 1px solid #a98e68;
+            border-radius: 3px;
+            background: #fffaf0;
+            color: #2f2014;
+            font-size: 11.5px;
+          }
+          .nv-gh-trade-picker {
+            background: rgba(235, 224, 200, 0.55);
+            border: 1px solid #cbb796;
+            border-radius: 6px;
+            padding: 6px 8px;
+          }
+          .nv-gh-trade-picker-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            max-height: 110px;
+            overflow-y: auto;
+            margin-top: 4px;
+          }
+          .nv-gh-trade-pick-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 6px;
+            background: #faf3e3;
+            border: 1px solid #b89d75;
+            border-radius: 4px;
+            font-size: 11px;
+            color: #2f2014;
+            cursor: pointer;
+          }
+          .nv-gh-trade-pick-btn img {
+            width: 16px;
+            height: 16px;
+            object-fit: contain;
+          }
+          .nv-gh-trade-note {
+            font-size: 11px;
+            color: #7d241c;
+            background: rgba(125, 36, 28, 0.08);
+            border: 1px solid rgba(125, 36, 28, 0.25);
+            border-radius: 4px;
+            padding: 4px 6px;
+          }
+          .nv-gh-trade-foot {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 6px;
+            padding: 8px 10px;
+            border-top: 1px solid #cbb796;
+            background: #efe2c6;
+          }
+          .nv-gh-trade-foot button {
+            padding: 5px 12px;
+            border-radius: 4px;
+            border: 1px solid #8a6c44;
+            background: #faf3e3;
+            color: #3d2a1b;
+            font-weight: 600;
+            cursor: pointer;
+          }
+          .nv-gh-trade-foot button.primary {
+            background: #7d241c;
+            color: #f6ecd7;
+            border-color: #6b1d17;
+          }
+          .nv-gh-trade-foot button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+          }
           #nv-gh-inspect {
             position: fixed;
             inset: 0;
@@ -1799,7 +2051,10 @@
       duelOverlay.appendChild(duelActions);
 
       panel.appendChild(head);
+      const partyBar = document.createElement('div');
+      partyBar.className = 'nv-gh-party-bar';
       panel.appendChild(statusBar);
+      panel.appendChild(partyBar);
       panel.appendChild(inviteBar);
       panel.appendChild(list);
       panel.appendChild(duelOverlay);
@@ -1831,8 +2086,33 @@
       inspectCard.appendChild(inspectBody);
       inspectBackdrop.appendChild(inspectCard);
 
+      const tradeBackdrop = document.createElement('div');
+      tradeBackdrop.id = 'nv-gh-trade';
+      const tradeCard = document.createElement('div');
+      tradeCard.className = 'nv-gh-trade-card';
+      const tradeHead = document.createElement('div');
+      tradeHead.className = 'nv-gh-head';
+      const tradeTitle = document.createElement('div');
+      tradeTitle.className = 'nv-gh-title';
+      tradeTitle.textContent = 'Trao đổi';
+      const tradeClose = document.createElement('button');
+      tradeClose.type = 'button';
+      tradeClose.className = 'nv-gh-icon-btn';
+      tradeClose.textContent = '×';
+      tradeHead.appendChild(tradeTitle);
+      tradeHead.appendChild(tradeClose);
+      const tradeBody = document.createElement('div');
+      tradeBody.className = 'nv-gh-trade-body';
+      const tradeFoot = document.createElement('div');
+      tradeFoot.className = 'nv-gh-trade-foot';
+      tradeCard.appendChild(tradeHead);
+      tradeCard.appendChild(tradeBody);
+      tradeCard.appendChild(tradeFoot);
+      tradeBackdrop.appendChild(tradeCard);
+
       document.body.appendChild(panel);
       document.body.appendChild(menu);
+      document.body.appendChild(tradeBackdrop);
       const itemTipBackdrop = document.createElement('div');
       itemTipBackdrop.id = 'nv-gh-item-tip';
       const itemTipCard = document.createElement('div');
@@ -2610,6 +2890,736 @@
         inspectBackdrop.classList.add('open');
       };
 
+      // === PARTY (Mời đội) & TRADE (Trao đổi) over duel_pvp_msg ===
+      const MAX_PARTY_ALLIES = 3;
+      const partyMembers = [];
+      let currentPartyId = '';
+      const committedTradeIds = new Set();
+      let activeTrade = null;
+
+      const sendRelay = (duelId, toId, payload) => {
+        if (!toId || !duelId) return false;
+        return sendJson({ type: 'duel_pvp_msg', duelId, toId, data: JSON.stringify(payload || {}) });
+      };
+
+      const buildPartyCombatSnapshot = () => {
+        const snap = readPlayerSnapshot(true);
+        const st = safeState(tt);
+        const nv = st?.run?.nhanVat || {};
+        const s = snap.stats || {};
+        const parsePair = (txt, fallbackMax) => {
+          const m = String(txt || '').match(/(\d[\d.,]*)\s*\/\s*(\d[\d.,]*)/);
+          if (m) {
+            const cur = Number(String(m[1]).replace(/[.,]/g, '')) || 0;
+            const mx = Number(String(m[2]).replace(/[.,]/g, '')) || cur || fallbackMax;
+            return [Math.max(1, cur), Math.max(1, mx)];
+          }
+          const num = Number(String(txt || '').replace(/[.,]/g, '')) || fallbackMax;
+          return [Math.max(1, num), Math.max(1, num)];
+        };
+        const [hp, hpMax] = parsePair(s.khiHuyet, 100);
+        const [ll, llMax] = parsePair(s.linhLuc, 20);
+        const spd = Math.max(1, Number(String(s.tocDo || '10').replace(/[^\d]/g, '')) || 10);
+        const hoThePct = Math.max(0, Math.min(80, Number(String(s.hoThe || '0').replace(/[^\d]/g, '')) || 0));
+        let chieu = [];
+        try {
+          const sh = readNativeSheet?.();
+          if (Array.isArray(sh?.chieu)) {
+            chieu = sh.chieu.slice(0, 6).map((c) => ({
+              id: String(c?.id || 'chieu.co_ban').slice(0, 48),
+              ten: String(c?.ten || 'Chân Nguyên Kích').slice(0, 32),
+              uy: Math.max(1, Math.round(Number(c?.uy) || 20)),
+              phi: Math.max(0, Math.round(Number(c?.phi) || 0)),
+              hoi: Math.max(0, Math.round(Number(c?.hoi) || 0)),
+              he: Array.isArray(c?.he) ? c.he.slice(0, 2).map(String) : ['vo_sac'],
+            }));
+          }
+        } catch {}
+        if (!chieu.length) {
+          chieu = [{ id: 'chieu.co_ban', ten: 'Chân Nguyên Kích', uy: Math.max(15, Math.round(hpMax * 0.12)), phi: 0, hoi: 0, he: ['vo_sac'] }];
+        }
+        return {
+          ten: String(snap.name || 'Đạo hữu').slice(0, 40),
+          canh_gioi: Number(nv.canhGioi) || 0,
+          tieu_canh_gioi: Number(nv.tieuCanhGioi) || 0,
+          fullRealm: String(snap.fullRealm || snap.realm || '').slice(0, 40),
+          khiHuyet: hp,
+          khiHuyetToiDa: hpMax,
+          linhLuc: ll,
+          linhLucToiDa: llMax,
+          thanPhap: spd,
+          hoThe: hoThePct,
+          he: Array.isArray(nv?.linhCan?.he) ? nv.linhCan.he.slice(0, 2).map(String) : ['vo_sac'],
+          chieu,
+        };
+      };
+
+      const renderPartyBar = () => {
+        partyBar.textContent = '';
+        if (!partyMembers.length) {
+          partyBar.classList.remove('open');
+          return;
+        }
+        partyBar.classList.add('open');
+        const headRow = document.createElement('div');
+        headRow.className = 'nv-gh-party-head';
+        const titleEl = document.createElement('span');
+        titleEl.textContent = `Đội hình (${partyMembers.length}/${MAX_PARTY_ALLIES})`;
+        const leaveBtn = document.createElement('button');
+        leaveBtn.type = 'button';
+        leaveBtn.className = 'nv-gh-icon-btn';
+        leaveBtn.style.fontSize = '11px';
+        leaveBtn.textContent = 'Rời đội';
+        leaveBtn.addEventListener('click', () => {
+          const pid = currentPartyId || ('pt_' + Date.now().toString(36));
+          for (const m of partyMembers) {
+            sendRelay(`party:${pid}`, m.id, { kind: 'party_leave', partyId: pid });
+          }
+          partyMembers.length = 0;
+          currentPartyId = '';
+          renderPartyBar();
+          showNote('Đã rời khỏi đội hình.');
+        });
+        headRow.appendChild(titleEl);
+        headRow.appendChild(leaveBtn);
+        partyBar.appendChild(headRow);
+
+        const listEl = document.createElement('div');
+        listEl.className = 'nv-gh-party-list';
+        for (const m of partyMembers) {
+          const chip = document.createElement('span');
+          chip.className = 'nv-gh-party-chip';
+          const lbl = document.createElement('span');
+          lbl.textContent = `${m.name}${m.realm ? ' · ' + m.realm : ''}`;
+          const kickBtn = document.createElement('button');
+          kickBtn.type = 'button';
+          kickBtn.title = 'Mời ra';
+          kickBtn.textContent = '×';
+          kickBtn.addEventListener('click', () => {
+            const pid = currentPartyId || ('pt_' + Date.now().toString(36));
+            sendRelay(`party:${pid}`, m.id, { kind: 'party_leave', partyId: pid });
+            const idx = partyMembers.findIndex((x) => x.id === m.id);
+            if (idx >= 0) partyMembers.splice(idx, 1);
+            if (!partyMembers.length) currentPartyId = '';
+            renderPartyBar();
+            showNote(`Đã mời ${m.name} rời đội.`);
+          });
+          chip.appendChild(lbl);
+          chip.appendChild(kickBtn);
+          listEl.appendChild(chip);
+        }
+        partyBar.appendChild(listEl);
+      };
+
+      const upsertPartyMember = (id, name, snapshot) => {
+        if (!id || (myServerId && id === myServerId)) return false;
+        const idx = partyMembers.findIndex((m) => m.id === id);
+        const cleanSnap = snapshot && typeof snapshot === 'object' ? snapshot : null;
+        const entry = {
+          id: String(id),
+          name: String(name || cleanSnap?.ten || 'Đạo hữu').slice(0, 40),
+          realm: String(cleanSnap?.fullRealm || '').slice(0, 40),
+          combatSnapshot: cleanSnap,
+        };
+        if (idx >= 0) {
+          partyMembers[idx] = { ...partyMembers[idx], ...entry };
+        } else {
+          if (partyMembers.length >= MAX_PARTY_ALLIES) return false;
+          partyMembers.push(entry);
+        }
+        renderPartyBar();
+        return true;
+      };
+
+      const injectPartyIntoSoloCombat = (tranArg) => {
+        const st = safeState(tt);
+        const tran = tranArg || st?.run?.tran;
+        if (!tran || tran.pvp || tran._nvPartyInjected) return 0;
+        if (!partyMembers.length) return 0;
+        if (!Array.isArray(tran.dongMinh)) tran.dongMinh = [];
+        const usedMa = new Set([
+          ...tran.dongMinh.map((u) => String(u?.ma || '')),
+          ...(Array.isArray(tran.dich) ? tran.dich.map((u) => String(u?.ma || '')) : []),
+        ]);
+        let added = 0;
+        for (const member of partyMembers) {
+          if (added >= MAX_PARTY_ALLIES) break;
+          const sid = `pvp_party:${member.id}`;
+          if (tran.dongMinh.some((u) => u?.id === sid)) continue;
+          let maIdx = 0;
+          while (usedMa.has(`nvp${maIdx}`)) maIdx++;
+          const ma = `nvp${maIdx}`;
+          usedMa.add(ma);
+          const cs = member.combatSnapshot || {};
+          const hpMax = Math.max(1, Number(cs.khiHuyetToiDa) || 100);
+          const hp = Math.max(1, Math.min(hpMax, Number(cs.khiHuyet) || hpMax));
+          const llMax = Math.max(0, Number(cs.linhLucToiDa) || 20);
+          const ll = Math.max(0, Math.min(llMax, Number(cs.linhLuc) || llMax));
+          tran.dongMinh.push({
+            ma,
+            id: sid,
+            ten: String(cs.ten || member.name || 'Đồng hành'),
+            phe: 'ta',
+            allyKind: 'summon',
+            expiresIn: 0,
+            noCapture: true,
+            canhGioi: Number(cs.canh_gioi) || 0,
+            tieuCanhGioi: Number(cs.tieu_canh_gioi) || 0,
+            khiHuyet: hp,
+            khiHuyetToiDa: hpMax,
+            khiHuyetThapNhat: hp,
+            linhLuc: ll,
+            linhLucToiDa: llMax,
+            thanPhap: Math.max(1, Number(cs.thanPhap) || 10),
+            hoThe: Math.max(0, Math.min(80, Number(cs.hoThe) || 0)),
+            hoThuan: 0,
+            nga: false,
+            statuses: [],
+            doDung: [],
+            he: Array.isArray(cs.he) && cs.he.length ? cs.he : ['vo_sac'],
+            chieu: Array.isArray(cs.chieu) && cs.chieu.length
+              ? cs.chieu
+              : [{ id: 'chieu.co_ban', ten: 'Chân Nguyên Kích', uy: Math.max(15, Math.round(hpMax * 0.12)), phi: 0, hoi: 0, he: ['vo_sac'] }],
+          });
+          added++;
+        }
+        tran._nvPartyInjected = true;
+        return added;
+      };
+
+      const showPairInviteCard = (text, onAccept, onDecline) => {
+        inviteBar.textContent = '';
+        inviteBar.classList.add('open');
+        const txt = document.createElement('span');
+        txt.textContent = text;
+        const okBtn = document.createElement('button');
+        okBtn.type = 'button';
+        okBtn.className = 'nv-gh-duel-btn primary';
+        okBtn.textContent = 'Đồng ý';
+        const noBtn = document.createElement('button');
+        noBtn.type = 'button';
+        noBtn.className = 'nv-gh-duel-btn';
+        noBtn.textContent = 'Từ chối';
+        const clearCard = () => {
+          inviteBar.classList.remove('open');
+          inviteBar.textContent = '';
+        };
+        okBtn.addEventListener('click', () => { clearCard(); onAccept(); });
+        noBtn.addEventListener('click', () => { clearCard(); onDecline(); });
+        inviteBar.appendChild(txt);
+        inviteBar.appendChild(okBtn);
+        inviteBar.appendChild(noBtn);
+      };
+
+      const handlePartyMsg = (fromId, partyId, raw) => {
+        if (!fromId || (myServerId && fromId === myServerId)) return;
+        let msg = raw;
+        if (typeof raw === 'string') {
+          try { msg = JSON.parse(raw); } catch { return; }
+        }
+        if (!msg || typeof msg !== 'object') return;
+        const kind = String(msg.kind || '');
+        if (kind === 'party_invite') {
+          const fromName = String(msg.fromName || msg.snapshot?.ten || 'Đạo hữu');
+          const realm = String(msg.snapshot?.fullRealm || '');
+          if (partyMembers.length >= MAX_PARTY_ALLIES) {
+            sendRelay(`party:${partyId}`, fromId, { kind: 'party_decline', partyId, reason: 'Đội hình đã đầy.' });
+            return;
+          }
+          showPairInviteCard(
+            `${fromName}${realm ? ' (' + realm + ')' : ''} mời ngươi lập đội.`,
+            () => {
+              const mySnap = buildPartyCombatSnapshot();
+              currentPartyId = partyId;
+              upsertPartyMember(fromId, fromName, msg.snapshot);
+              sendRelay(`party:${partyId}`, fromId, { kind: 'party_accept', partyId, fromName: mySnap.ten, snapshot: mySnap });
+              showNote(`Đã gia nhập đội hình cùng ${fromName}.`);
+            },
+            () => {
+              sendRelay(`party:${partyId}`, fromId, { kind: 'party_decline', partyId, reason: 'Đạo hữu đã từ chối.' });
+            }
+          );
+        } else if (kind === 'party_accept') {
+          currentPartyId = partyId;
+          const ok = upsertPartyMember(fromId, msg.fromName, msg.snapshot);
+          if (ok) {
+            showNote(`${msg.fromName || 'Đạo hữu'} đã gia nhập đội hình.`);
+            const mySnap = buildPartyCombatSnapshot();
+            sendRelay(`party:${partyId}`, fromId, { kind: 'party_sync', partyId, fromName: mySnap.ten, snapshot: mySnap });
+          }
+        } else if (kind === 'party_sync') {
+          if (!currentPartyId || currentPartyId === partyId) {
+            currentPartyId = partyId;
+            upsertPartyMember(fromId, msg.fromName, msg.snapshot);
+          }
+        } else if (kind === 'party_decline') {
+          showNote(String(msg.reason || 'Đạo hữu đã từ chối lời mời lập đội.'));
+        } else if (kind === 'party_leave') {
+          const idx = partyMembers.findIndex((m) => m.id === fromId);
+          if (idx >= 0) {
+            const leftName = partyMembers[idx].name;
+            partyMembers.splice(idx, 1);
+            if (!partyMembers.length) currentPartyId = '';
+            renderPartyBar();
+            showNote(`${leftName} đã rời khỏi đội hình.`);
+          }
+        }
+      };
+
+      // === 2-Phase Anti-Scam / Anti-Dupe Trade ===
+      const TRADE_EQUIP_SLOTS = ['tru_vat', 'di_hoa', 'luyen_dan', 'che_phu', 'luyen_bao', 'tran_phap', 'di_lai'];
+      const computeOfferHash = (aOffer, bOffer) => {
+        const norm = (o) => ({
+          linhThach: Math.max(0, Math.floor(Number(o?.linhThach) || 0)),
+          items: Array.isArray(o?.items)
+            ? o.items
+                .map((it) => ({ id: String(it?.id || ''), qty: Math.floor(Number(it?.qty) || 0) }))
+                .filter((it) => it.id && it.qty > 0)
+                .sort((x, y) => x.id.localeCompare(y.id))
+            : [],
+        });
+        const pairs = [
+          [String(myServerId || 'me'), norm(aOffer)],
+          [String(activeTrade?.peerId || 'peer'), norm(bOffer)],
+        ].sort((x, y) => x[0].localeCompare(y[0]));
+        return JSON.stringify(pairs);
+      };
+
+      const getTradableInventory = (nvArg, contentArg) => {
+        const st = safeState(tt);
+        const nv = nvArg || st?.run?.nhanVat;
+        const content = contentArg || tt?.content;
+        if (!nv || !nv.tuiDo || typeof nv.tuiDo !== 'object') return [];
+        const eqCount = new Map();
+        const tb = nv.trangBi && typeof nv.trangBi === 'object' ? nv.trangBi : {};
+        for (const sl of TRADE_EQUIP_SLOTS) {
+          const val = tb[sl];
+          const eid = typeof val === 'string' ? val : (val?.id || '');
+          if (eid) eqCount.set(eid, (eqCount.get(eid) || 0) + 1);
+        }
+        const refinedFireId = nv.fire?.refined ? String(nv.fire.id || '') : '';
+        const natalId = typeof nv.natal === 'string' ? nv.natal : String(nv.natal?.id || nv.natal?.item || '');
+        const out = [];
+        for (const [id, rawQty] of Object.entries(nv.tuiDo)) {
+          const qtyTotal = Math.floor(Number(rawQty) || 0);
+          if (qtyTotal <= 0) continue;
+          if (refinedFireId && id === refinedFireId) continue;
+          if (natalId && id === natalId) continue;
+          const def = content?.items?.get?.(id);
+          if (!def) continue;
+          if (String(def.loai || '') === 'nhiem_vu') continue;
+          const avail = qtyTotal - (eqCount.get(id) || 0);
+          if (avail <= 0) continue;
+          out.push({
+            id,
+            name: String(def.ten || id),
+            pham: gradeShortOf(def.pham_cap) ? `${gradeShortOf(def.pham_cap)} phẩm` : '',
+            icon: resolveIconUrl(def, id),
+            avail,
+          });
+        }
+        return out.sort((a, b) => a.name.localeCompare(b.name));
+      };
+
+      const closeTradeModal = (notifyPeer, reason) => {
+        if (notifyPeer && activeTrade) {
+          sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_cancel', tradeId: activeTrade.id, reason: reason || 'Đối phương đã hủy giao dịch.' });
+        }
+        activeTrade = null;
+        tradeBackdrop.classList.remove('open');
+      };
+
+      const commitTradeAtomic = (tradeObj, nvArg, contentArg) => {
+        if (!tradeObj || committedTradeIds.has(tradeObj.id)) return { ok: false, reason: 'already_committed' };
+        const st = safeState(tt);
+        const nv = nvArg || st?.run?.nhanVat;
+        const content = contentArg || tt?.content;
+        if (!nv || !nv.tuiDo || typeof nv.tuiDo !== 'object') return { ok: false, reason: 'no_inventory' };
+
+        const tradable = getTradableInventory(nv, content);
+        const availMap = new Map(tradable.map((x) => [x.id, x.avail]));
+        const myLt = Math.max(0, Math.floor(Number(tradeObj.myOffer?.linhThach) || 0));
+        const curLt = Math.max(0, Math.floor(Number(nv.linhThach) || 0));
+        if (myLt > curLt) return { ok: false, reason: 'Linh thạch không đủ.' };
+        for (const it of (tradeObj.myOffer?.items || [])) {
+          const qty = Math.floor(Number(it.qty) || 0);
+          if (qty <= 0 || qty > (availMap.get(it.id) || 0)) {
+            return { ok: false, reason: `Không đủ vật phẩm để giao dịch (${it.id}).` };
+          }
+        }
+
+        // Lock idempotently BEFORE mutating
+        committedTradeIds.add(tradeObj.id);
+
+        // Subtract own offer
+        for (const it of (tradeObj.myOffer?.items || [])) {
+          const qty = Math.floor(Number(it.qty) || 0);
+          const next = (Math.floor(Number(nv.tuiDo[it.id]) || 0)) - qty;
+          if (next <= 0) delete nv.tuiDo[it.id];
+          else nv.tuiDo[it.id] = next;
+        }
+        nv.linhThach = Math.max(0, curLt - myLt);
+
+        // Add peer offer (use choCat if bag full and not already present)
+        const bagCap = Number(nv.sucChuaTui) || 999;
+        for (const it of (tradeObj.peerOffer?.items || [])) {
+          const qty = Math.floor(Number(it.qty) || 0);
+          if (qty <= 0) continue;
+          const already = Object.prototype.hasOwnProperty.call(nv.tuiDo, it.id);
+          if (already || Object.keys(nv.tuiDo).length < bagCap) {
+            nv.tuiDo[it.id] = (Math.floor(Number(nv.tuiDo[it.id]) || 0)) + qty;
+          } else {
+            if (!nv.choCat || typeof nv.choCat !== 'object') nv.choCat = {};
+            nv.choCat[it.id] = (Math.floor(Number(nv.choCat[it.id]) || 0)) + qty;
+          }
+        }
+        const peerLt = Math.max(0, Math.floor(Number(tradeObj.peerOffer?.linhThach) || 0));
+        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) + peerLt);
+
+        return { ok: true, gaveLt: myLt, gotLt: peerLt, gotItems: (tradeObj.peerOffer?.items || []).length };
+      };
+
+      const renderTradeModal = () => {
+        if (!activeTrade) {
+          tradeBackdrop.classList.remove('open');
+          return;
+        }
+        tradeBackdrop.classList.add('open');
+        tradeTitle.textContent = `Trao đổi · ${activeTrade.peerName}`;
+        tradeBody.textContent = '';
+        tradeFoot.textContent = '';
+
+        const st = safeState(tt);
+        const nv = st?.run?.nhanVat || {};
+        const tradable = getTradableInventory(nv, tt?.content);
+        const tradableMap = new Map(tradable.map((x) => [x.id, x]));
+
+        const note = document.createElement('div');
+        note.className = 'nv-gh-trade-note';
+        const bothReady = activeTrade.myReady && activeTrade.peerReady;
+        note.textContent = bothReady
+          ? 'Cả hai đã sẵn sàng! Hãy kiểm tra kỹ rồi bấm Trao đổi để hoàn tất.'
+          : 'Thay đổi vật phẩm hoặc Linh thạch sẽ đặt lại trạng thái Sẵn sàng của cả hai bên.';
+        tradeBody.appendChild(note);
+
+        const cols = document.createElement('div');
+        cols.className = 'nv-gh-trade-cols';
+
+        const mkOfferCol = (title, offer, isMine, isReady) => {
+          const col = document.createElement('div');
+          col.className = 'nv-gh-trade-col';
+          const cHead = document.createElement('div');
+          cHead.className = 'nv-gh-trade-col-head';
+          const tSpan = document.createElement('span');
+          tSpan.textContent = title;
+          const badge = document.createElement('span');
+          badge.className = `nv-gh-trade-badge${isReady ? ' ready' : ''}`;
+          badge.textContent = isReady ? 'Sẵn sàng' : 'Đang chọn';
+          cHead.appendChild(tSpan);
+          cHead.appendChild(badge);
+          col.appendChild(cHead);
+
+          const itemsDiv = document.createElement('div');
+          itemsDiv.className = 'nv-gh-trade-items';
+          if (!offer.items.length) {
+            const empty = document.createElement('span');
+            empty.style.cssText = 'color:#8a7356;font-size:11px;';
+            empty.textContent = 'Chưa chọn vật phẩm';
+            itemsDiv.appendChild(empty);
+          } else {
+            for (const it of offer.items) {
+              const row = document.createElement('div');
+              row.className = 'nv-gh-trade-item';
+              const def = tt?.content?.items?.get?.(it.id);
+              const icUrl = it.icon || resolveIconUrl(def, it.id);
+              if (icUrl) {
+                const im = document.createElement('img');
+                im.src = icUrl;
+                im.alt = '';
+                row.appendChild(im);
+              }
+              const nm = document.createElement('span');
+              nm.className = 'nv-gh-trade-item-name';
+              nm.textContent = `${it.name || def?.ten || it.id} ×${it.qty}`;
+              row.appendChild(nm);
+              if (isMine) {
+                const maxAvail = tradableMap.get(it.id)?.avail || it.qty;
+                const step = document.createElement('span');
+                step.className = 'nv-gh-trade-step';
+                const btnMinus = document.createElement('button');
+                btnMinus.type = 'button';
+                btnMinus.textContent = '−';
+                btnMinus.addEventListener('click', () => {
+                  const nextQ = it.qty - 1;
+                  if (nextQ <= 0) activeTrade.myOffer.items = activeTrade.myOffer.items.filter((x) => x.id !== it.id);
+                  else it.qty = nextQ;
+                  pushTradeUpdate();
+                });
+                const btnPlus = document.createElement('button');
+                btnPlus.type = 'button';
+                btnPlus.textContent = '+';
+                btnPlus.disabled = it.qty >= maxAvail;
+                btnPlus.addEventListener('click', () => {
+                  if (it.qty < maxAvail) { it.qty += 1; pushTradeUpdate(); }
+                });
+                step.appendChild(btnMinus);
+                step.appendChild(btnPlus);
+                row.appendChild(step);
+              }
+              itemsDiv.appendChild(row);
+            }
+          }
+          col.appendChild(itemsDiv);
+
+          const ltRow = document.createElement('div');
+          ltRow.className = 'nv-gh-trade-lt';
+          const ltLbl = document.createElement('span');
+          ltLbl.textContent = 'Linh thạch';
+          ltRow.appendChild(ltLbl);
+          if (isMine) {
+            const ltIn = document.createElement('input');
+            ltIn.type = 'number';
+            ltIn.min = '0';
+            ltIn.max = String(Math.max(0, Math.floor(Number(nv.linhThach) || 0)));
+            ltIn.value = String(offer.linhThach || 0);
+            ltIn.addEventListener('change', () => {
+              const cap = Math.max(0, Math.floor(Number(nv.linhThach) || 0));
+              const v = Math.max(0, Math.min(cap, Math.floor(Number(ltIn.value) || 0)));
+              activeTrade.myOffer.linhThach = v;
+              pushTradeUpdate();
+            });
+            ltRow.appendChild(ltIn);
+          } else {
+            const ltVal = document.createElement('b');
+            ltVal.textContent = String(offer.linhThach || 0);
+            ltRow.appendChild(ltVal);
+          }
+          col.appendChild(ltRow);
+          return col;
+        };
+
+        cols.appendChild(mkOfferCol('Của ngươi', activeTrade.myOffer, true, activeTrade.myReady));
+        cols.appendChild(mkOfferCol(`Của ${activeTrade.peerName}`, activeTrade.peerOffer, false, activeTrade.peerReady));
+        tradeBody.appendChild(cols);
+
+        const picker = document.createElement('div');
+        picker.className = 'nv-gh-trade-picker';
+        const pHead = document.createElement('div');
+        pHead.style.fontWeight = '700';
+        pHead.textContent = 'Túi đồ (vật phẩm có thể trao đổi)';
+        picker.appendChild(pHead);
+        const pList = document.createElement('div');
+        pList.className = 'nv-gh-trade-picker-list';
+        if (!tradable.length) {
+          const empty = document.createElement('span');
+          empty.style.cssText = 'color:#8a7356;font-size:11px;';
+          empty.textContent = 'Không có vật phẩm nào có thể trao đổi.';
+          pList.appendChild(empty);
+        } else {
+          for (const item of tradable.slice(0, 40)) {
+            const pb = document.createElement('button');
+            pb.type = 'button';
+            pb.className = 'nv-gh-trade-pick-btn';
+            if (item.icon) {
+              const im = document.createElement('img');
+              im.src = item.icon;
+              im.alt = '';
+              pb.appendChild(im);
+            }
+            const tx = document.createElement('span');
+            tx.textContent = `${item.name} (${item.avail})`;
+            pb.appendChild(tx);
+            pb.addEventListener('click', () => {
+              if (!activeTrade) return;
+              const ex = activeTrade.myOffer.items.find((x) => x.id === item.id);
+              if (ex) {
+                if (ex.qty < item.avail) ex.qty += 1;
+              } else {
+                activeTrade.myOffer.items.push({ id: item.id, name: item.name, icon: item.icon, qty: 1 });
+              }
+              pushTradeUpdate();
+            });
+            pList.appendChild(pb);
+          }
+        }
+        picker.appendChild(pList);
+        tradeBody.appendChild(picker);
+
+        const cancelBtn = document.createElement('button');
+        cancelBtn.type = 'button';
+        cancelBtn.textContent = 'Hủy';
+        cancelBtn.addEventListener('click', () => closeTradeModal(true));
+        tradeFoot.appendChild(cancelBtn);
+
+        if (bothReady) {
+          const confirmBtn = document.createElement('button');
+          confirmBtn.type = 'button';
+          confirmBtn.className = 'primary';
+          confirmBtn.disabled = activeTrade.myConfirm;
+          confirmBtn.textContent = activeTrade.myConfirm ? 'Chờ đối phương…' : 'Trao đổi';
+          confirmBtn.addEventListener('click', () => {
+            if (!activeTrade) return;
+            activeTrade.myConfirm = true;
+            const hash = activeTrade.hash;
+            sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_confirm', tradeId: activeTrade.id, rev: activeTrade.rev, hash });
+            renderTradeModal();
+            if (activeTrade.myConfirm && activeTrade.peerConfirm) {
+              const res = commitTradeAtomic(activeTrade);
+              if (res.ok) {
+                sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_done', tradeId: activeTrade.id });
+                showNote(`Giao dịch thành công! Nhận ${res.gotItems} vật phẩm và ${res.gotLt} Linh thạch.`);
+                closeTradeModal(false);
+              } else {
+                showNote(res.reason || 'Giao dịch thất bại.');
+                closeTradeModal(true, 'Một bên không đủ vật phẩm hoặc Linh thạch.');
+              }
+            }
+          });
+          tradeFoot.appendChild(confirmBtn);
+        } else {
+          const readyBtn = document.createElement('button');
+          readyBtn.type = 'button';
+          readyBtn.className = 'primary';
+          readyBtn.textContent = activeTrade.myReady ? 'Bỏ sẵn sàng' : 'Sẵn sàng';
+          readyBtn.addEventListener('click', () => {
+            if (!activeTrade) return;
+            activeTrade.myReady = !activeTrade.myReady;
+            if (!activeTrade.myReady) activeTrade.myConfirm = false;
+            activeTrade.hash = computeOfferHash(activeTrade.myOffer, activeTrade.peerOffer);
+            sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_ready', tradeId: activeTrade.id, rev: activeTrade.rev, hash: activeTrade.hash, ready: activeTrade.myReady });
+            renderTradeModal();
+          });
+          tradeFoot.appendChild(readyBtn);
+        }
+      };
+
+      const pushTradeUpdate = () => {
+        if (!activeTrade) return;
+        activeTrade.rev += 1;
+        activeTrade.myReady = false;
+        activeTrade.peerReady = false;
+        activeTrade.myConfirm = false;
+        activeTrade.peerConfirm = false;
+        activeTrade.hash = computeOfferHash(activeTrade.myOffer, activeTrade.peerOffer);
+        sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, {
+          kind: 'trade_update',
+          tradeId: activeTrade.id,
+          rev: activeTrade.rev,
+          hash: activeTrade.hash,
+          offer: activeTrade.myOffer,
+        });
+        renderTradeModal();
+      };
+
+      const handleTradeMsg = (fromId, tradeId, raw) => {
+        if (!fromId || (myServerId && fromId === myServerId)) return;
+        let msg = raw;
+        if (typeof raw === 'string') {
+          try { msg = JSON.parse(raw); } catch { return; }
+        }
+        if (!msg || typeof msg !== 'object') return;
+        const kind = String(msg.kind || '');
+
+        if (kind === 'trade_invite') {
+          const fromName = String(msg.fromName || 'Đạo hữu');
+          if (activeTrade) {
+            sendRelay(`trade:${tradeId}`, fromId, { kind: 'trade_decline', tradeId, reason: 'Đạo hữu đang bận giao dịch khác.' });
+            return;
+          }
+          showPairInviteCard(
+            `${fromName} muốn trao đổi vật phẩm cùng ngươi.`,
+            () => {
+              const mySnap = readPlayerSnapshot();
+              activeTrade = {
+                id: tradeId,
+                peerId: fromId,
+                peerName: fromName,
+                rev: 0,
+                hash: '',
+                myOffer: { items: [], linhThach: 0 },
+                peerOffer: { items: [], linhThach: 0 },
+                myReady: false,
+                peerReady: false,
+                myConfirm: false,
+                peerConfirm: false,
+              };
+              activeTrade.hash = computeOfferHash(activeTrade.myOffer, activeTrade.peerOffer);
+              sendRelay(`trade:${tradeId}`, fromId, { kind: 'trade_accept', tradeId, fromName: mySnap.name });
+              renderTradeModal();
+            },
+            () => {
+              sendRelay(`trade:${tradeId}`, fromId, { kind: 'trade_decline', tradeId, reason: 'Đạo hữu đã từ chối trao đổi.' });
+            }
+          );
+        } else if (kind === 'trade_accept') {
+          activeTrade = {
+            id: tradeId,
+            peerId: fromId,
+            peerName: String(msg.fromName || 'Đạo hữu'),
+            rev: 0,
+            hash: '',
+            myOffer: { items: [], linhThach: 0 },
+            peerOffer: { items: [], linhThach: 0 },
+            myReady: false,
+            peerReady: false,
+            myConfirm: false,
+            peerConfirm: false,
+          };
+          activeTrade.hash = computeOfferHash(activeTrade.myOffer, activeTrade.peerOffer);
+          renderTradeModal();
+        } else if (kind === 'trade_decline') {
+          showNote(String(msg.reason || 'Đạo hữu đã từ chối trao đổi.'));
+        } else if (!activeTrade || activeTrade.id !== tradeId || activeTrade.peerId !== fromId) {
+          return;
+        } else if (kind === 'trade_update') {
+          const nextRev = Number(msg.rev) || (activeTrade.rev + 1);
+          activeTrade.rev = Math.max(activeTrade.rev + 1, nextRev);
+          activeTrade.peerOffer = {
+            linhThach: Math.max(0, Math.floor(Number(msg.offer?.linhThach) || 0)),
+            items: Array.isArray(msg.offer?.items) ? msg.offer.items.slice(0, 20) : [],
+          };
+          activeTrade.myReady = false;
+          activeTrade.peerReady = false;
+          activeTrade.myConfirm = false;
+          activeTrade.peerConfirm = false;
+          activeTrade.hash = computeOfferHash(activeTrade.myOffer, activeTrade.peerOffer);
+          renderTradeModal();
+        } else if (kind === 'trade_ready') {
+          if (Number(msg.rev) !== activeTrade.rev || String(msg.hash || '') !== activeTrade.hash) return;
+          activeTrade.peerReady = Boolean(msg.ready);
+          if (!activeTrade.peerReady) activeTrade.peerConfirm = false;
+          renderTradeModal();
+        } else if (kind === 'trade_confirm') {
+          if (Number(msg.rev) !== activeTrade.rev || String(msg.hash || '') !== activeTrade.hash) return;
+          if (!activeTrade.myReady || !activeTrade.peerReady) return;
+          activeTrade.peerConfirm = true;
+          if (activeTrade.myConfirm && activeTrade.peerConfirm) {
+            const res = commitTradeAtomic(activeTrade);
+            if (res.ok) {
+              sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_done', tradeId: activeTrade.id });
+              showNote(`Giao dịch thành công! Nhận ${res.gotItems} vật phẩm và ${res.gotLt} Linh thạch.`);
+              closeTradeModal(false);
+            } else {
+              showNote(res.reason || 'Giao dịch thất bại.');
+              closeTradeModal(true, 'Một bên không đủ vật phẩm hoặc Linh thạch.');
+            }
+          } else {
+            renderTradeModal();
+          }
+        } else if (kind === 'trade_done') {
+          if (activeTrade && !committedTradeIds.has(activeTrade.id)) {
+            const res = commitTradeAtomic(activeTrade);
+            if (res.ok) showNote(`Giao dịch thành công! Nhận ${res.gotItems} vật phẩm và ${res.gotLt} Linh thạch.`);
+          }
+          closeTradeModal(false);
+        } else if (kind === 'trade_cancel') {
+          showNote(String(msg.reason || 'Đối phương đã hủy giao dịch.'));
+          closeTradeModal(false);
+        }
+      };
+
+      tradeClose.addEventListener('click', () => closeTradeModal(true));
+
       const openPlayerMenu = (anchorEl, msg) => {
         const targetName = String(msg?.name || '').trim();
         if (!targetName) return;
@@ -2691,8 +3701,49 @@
             showNote('Tạm thời chưa thông truyền âm.');
           }
         });
-        mkItem('Mời đội', true);
-        mkItem('Trao đổi', true);
+        mkItem('Mời đội', false, (tgt) => {
+          if (!tgt || !tgt.fromId) {
+            showNote('Không thể mời đội đạo hữu này.');
+            return;
+          }
+          if (myServerId && tgt.fromId === myServerId) {
+            showNote('Không thể tự mời chính mình vào đội.');
+            return;
+          }
+          if (partyMembers.length >= MAX_PARTY_ALLIES) {
+            showNote(`Đội hình đã đạt tối đa ${MAX_PARTY_ALLIES} đồng hành.`);
+            return;
+          }
+          const mySnap = buildPartyCombatSnapshot();
+          const pid = currentPartyId || ('pt_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6));
+          currentPartyId = pid;
+          if (sendRelay(`party:${pid}`, tgt.fromId, { kind: 'party_invite', partyId: pid, fromName: mySnap.ten, snapshot: mySnap })) {
+            showNote(`Đã gửi lời mời lập đội tới ${tgt.name}.`);
+          } else {
+            showNote('Tạm thời chưa thông truyền âm.');
+          }
+        });
+        mkItem('Trao đổi', false, (tgt) => {
+          if (!tgt || !tgt.fromId) {
+            showNote('Không thể trao đổi với đạo hữu này.');
+            return;
+          }
+          if (myServerId && tgt.fromId === myServerId) {
+            showNote('Không thể tự trao đổi với chính mình.');
+            return;
+          }
+          if (activeTrade) {
+            showNote('Bạn đang có một phiên trao đổi chưa hoàn tất.');
+            return;
+          }
+          const mySnap = readPlayerSnapshot();
+          const tid = 'tr_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+          if (sendRelay(`trade:${tid}`, tgt.fromId, { kind: 'trade_invite', tradeId: tid, fromName: mySnap.name })) {
+            showNote(`Đã gửi lời mời trao đổi tới ${tgt.name}.`);
+          } else {
+            showNote('Tạm thời chưa thông truyền âm.');
+          }
+        });
 
         const rect = anchorEl.getBoundingClientRect();
         menu.classList.add('open');
@@ -2882,11 +3933,18 @@
             } else if (data.type === 'duel_action' && activeDuel && data.duelId === activeDuel.id) {
               if (myServerId && data.fromId === myServerId) return;
               applyDuelAction(false, data.action);
-            } else if (data.type === 'duel_pvp_msg' && activePvpDuelId && data.duelId === activePvpDuelId) {
+            } else if (data.type === 'duel_pvp_msg') {
               if (myServerId && data.fromId === myServerId) return;
-              if (typeof pvpMsgHandler === 'function' && data.data !== undefined && data.data !== null) {
-                const rawStr = typeof data.data === 'string' ? data.data : JSON.stringify(data.data);
-                try { pvpMsgHandler(rawStr); } catch {}
+              const did = String(data.duelId || '');
+              if (did.startsWith('party:')) {
+                handlePartyMsg(data.fromId, did.slice(6), data.data);
+              } else if (did.startsWith('trade:')) {
+                handleTradeMsg(data.fromId, did.slice(6), data.data);
+              } else if (activePvpDuelId && did === activePvpDuelId) {
+                if (typeof pvpMsgHandler === 'function' && data.data !== undefined && data.data !== null) {
+                  const rawStr = typeof data.data === 'string' ? data.data : JSON.stringify(data.data);
+                  try { pvpMsgHandler(rawStr); } catch {}
+                }
               }
             } else if (data.type === 'duel_end' && activeDuel && data.duelId === activeDuel.id && !activeDuel.ended) {
               if (myServerId && data.fromId === myServerId) return;
@@ -3252,6 +4310,7 @@
             mountButtonInHudRow();
           }
           syncPvpAutoButton();
+          injectPartyIntoSoloCombat();
           if (!lastJoinedName) {
             syncIdentityIfReady();
           }

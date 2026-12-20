@@ -11,6 +11,12 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.6.0]
+
+### Thêm mới
+- Bổ sung tính năng **Mời đội** trong Kênh Thế Giới Giang Hồ — rủ đạo hữu khác cùng lập đội (tối đa 3 đồng hành) để sát cánh trong các trận chiến đơn.
+- Bổ sung tính năng **Trao đổi** vật phẩm và Linh thạch giữa hai đạo hữu với 2 bước xác nhận **Sẵn sàng** và **Trao đổi**, tự động khóa lại khi có chỉnh sửa.
+
 ## [1.5.3]
 
 ### Thay đổi
