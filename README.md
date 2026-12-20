@@ -6,7 +6,6 @@
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
 [![Ngôn ngữ](https://img.shields.io/badge/ngôn%20ngữ-Tiếng%20Việt-f4a261?style=flat-square)](#)
 
-> **Lưu ý khi sử dụng template:** Thay toàn bộ `yingchunbin` trong file này (và trong `.github/ISSUE_TEMPLATE/config.yml`) bằng tên tài khoản GitHub của bạn một lần duy nhất trước khi đẩy lên repo.
 
 **Nam Việt Tu Tiên** (`nam_viet`) là bản mở rộng quy mô lớn đưa người chơi vào thế giới **Nam Việt Châu** trải dài từ Ải Nam Quan tới Cà Mau, Hoàng Sa và Trường Sa — mang đậm phong vị đất Việt với 5 vùng miền liền mạch (**Đại Việt Cổ Quốc**, **Hoan Châu Thuận Hóa**, **Đại Ngàn Tây Nguyên**, **Gia Định Cửu Long**, **Nam Hải Hải Đảo**) và 12 tuyến hải trình kết nối lục địa với quần đảo xa.
 
