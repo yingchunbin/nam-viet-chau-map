@@ -11,6 +11,14 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.5.3]
+
+### Thay đổi
+- Mở rộng khung Hồ Sơ và lưới Kinh mạch trên máy tính cho thoáng hơn, đồng thời căn chỉnh gọn gàng hàng 4 nút hành động góc trái.
+
+### Sửa lỗi
+- Sửa lỗi nút **Tự** (tự động giao đấu) bị ẩn trên màn hình máy tính khi vào Tỉ thí giao hữu.
+
 ## [1.5.2]
 
 ### Thay đổi

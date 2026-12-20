@@ -134,9 +134,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.5.2',
+      version: 'v1.5.3',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi nút Tự (tự động giao đấu) bị ẩn trên màn hình máy tính khi vào Tỉ thí giao hữu.',
+        'Mở rộng khung Hồ Sơ và lưới Kinh mạch trên máy tính cho thoáng hơn, đồng thời căn chỉnh gọn gàng hàng 4 nút hành động góc trái.',
+      ],
+    },
+    {
+      version: 'v1.5.2',
+      date: '',
+      open: false,
       items: [
         'Sửa hiển thị biểu tượng cho các công pháp, tâm pháp như Dẫn Khí Quyết trong lưới Kinh mạch của Hồ Sơ.',
         'Hiển thị đúng tên tiếng Việt của Xuất thân, Thể chất, Linh căn, Đạo thống và Đạo lộ trong mục Căn cơ.',
@@ -265,7 +274,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.5.2');
+      const MOD_VERSION = String(mod?.version || '1.5.3');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -985,9 +994,27 @@
             color: #7d241c !important;
           }
           #nv-pvp-auto-btn {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 4px !important;
             font-family: inherit;
             cursor: pointer;
             transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+          }
+          @media (min-width: 900px) {
+            .nv-gh-inspect-card {
+              width: min(420px, 100%) !important;
+            }
+            .nv-gh-km-board {
+              max-width: 340px !important;
+            }
+            .hud-trang-thai .hud-hanh-dong button,
+            .hud-trang-thai .hud-hanh-dong #nv-gh-btn {
+              font-size: 11.5px !important;
+              padding-left: 4px !important;
+              padding-right: 4px !important;
+            }
           }
           #nv-pvp-auto-btn[aria-pressed="true"] {
             background: #7d241c !important;
@@ -2471,7 +2498,7 @@
             board.style.aspectRatio = `${gridW} / ${gridH}`;
             const maxDim = Math.max(gridW, gridH);
             const cellPx = Math.max(20, Math.min(32, Math.floor(300 / maxDim)));
-            board.style.maxWidth = `${Math.min(316, cellPx * gridW + (gridW - 1) * 2)}px`;
+            const isDesktop = (typeof window !== 'undefined' && window.innerWidth >= 900); const targetMax = isDesktop ? 340 : 300; const dCellPx = Math.max(20, Math.min(34, Math.floor(targetMax / maxDim))); board.style.maxWidth = `${Math.min(isDesktop ? 340 : 316, dCellPx * gridW + (gridW - 1) * 2)}px`;
             for (let i = 0; i < gridCells.length; i++) {
               const cellCode = gridCells[i];
               const cell = document.createElement('div');
@@ -3192,7 +3219,7 @@
         const autoBtn = document.createElement('button');
         autoBtn.id = 'nv-pvp-auto-btn';
         autoBtn.type = 'button';
-        autoBtn.className = 'nut-nho combat-automation-gop';
+        autoBtn.className = 'nut-nho nv-pvp-auto-btn';
         autoBtn.textContent = '⚡ Tự';
         autoBtn.setAttribute('aria-label', 'Tự động giao đấu');
         autoBtn.setAttribute('aria-pressed', pvpAutoOn ? 'true' : 'false');
