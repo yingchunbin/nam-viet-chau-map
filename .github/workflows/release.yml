@@ -2,8 +2,15 @@ name: Release
 
 on:
   push:
-    tags:
-      - "v*.*.*"
+    branches:
+      - main
+    paths:
+      - "mod.yaml"
+      - "main.js"
+      - "content/**"
+      - "img/**"
+      - "map/**"
+      - "CHANGELOG.md"
   workflow_dispatch:
 
 permissions:
@@ -12,8 +19,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages-release
-  cancel-in-progress: false
+  group: "release-pages"
+  cancel-in-progress: true
 
 jobs:
   release:
@@ -39,13 +46,30 @@ jobs:
       - name: Chạy kiểm tra mod
         run: python scripts/check_mod.py
 
+      - name: Đọc version từ mod.yaml
+        id: meta
+        run: |
+          python - << 'EOF'
+          import os, yaml
+          with open("mod.yaml", "r", encoding="utf-8") as f:
+              data = yaml.safe_load(f) or {}
+          version = str(data.get("version", "")).strip()
+          if not version:
+              raise SystemExit("mod.yaml thiếu trường version")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"version={version}\n")
+          print(f"Detected version: {version}")
+          EOF
+
       - name: Đóng gói bản phát hành sạch
         run: python scripts/pack_release.py --out dist
 
-      - name: Tạo GitHub Release & đính kèm gói zip
+      - name: Tạo / cập nhật GitHub Release & đính kèm gói zip
         uses: softprops/action-gh-release@v2
-        if: startsWith(github.ref, 'refs/tags/')
         with:
+          tag_name: v${{ steps.meta.outputs.version }}
+          name: v${{ steps.meta.outputs.version }}
+          make_latest: true
           generate_release_notes: true
           files: |
             dist/nam_viet_tu_tien.zip
@@ -163,15 +187,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-
-      - name: Upload artifact dự phòng khi chạy tay (workflow_dispatch)
-        uses: actions/upload-artifact@v4
-        if: github.event_name == 'workflow_dispatch'
-        with:
-          name: nam_viet_tu_tien-release
-          path: |
-            dist/nam_viet_tu_tien.zip
-            dist/nam_viet_tu_tien.zip.sha256
 
   deploy-pages:
     name: Xuất bản lên GitHub Pages
