@@ -134,9 +134,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.5.0',
+      version: 'v1.5.1',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi hiển thị lưới Kinh mạch 9×9 trong Hồ Sơ — hiện đủ ô màu hệ, huyệt 丹 trung tâm, vị trí và biểu tượng từng món đồ đã khảm.',
+        'Bổ sung nút Tự (tự động ra chiêu) trong màn hình Tỉ thí giao hữu; không có Tốc chiến.',
+      ],
+    },
+    {
+      version: 'v1.5.0',
+      date: '',
+      open: false,
       items: [
         'Khắc phục lỗi nút Bắt đầu không sáng khi đối phương đã bấm Sẵn sàng trong lôi đài Tỉ thí giao hữu.',
         'Nâng cấp Hồ Sơ → Căn cơ với đầy đủ thông tin cơ bản, tư chất và 7 chỉ số gốc theo phong cách giấy cổ.',
@@ -245,7 +254,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.5.0');
+      const MOD_VERSION = String(mod?.version || '1.5.1');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -602,13 +611,31 @@
         const duelRecord = `${dStats.w} thắng · ${dStats.l} thua`;
 
         const chiSoSrc = nv?.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
-        const resolveIconUrl = (def) => {
-          const ic = def?.anh || def?.icon || def?.hinh;
-          if (!ic) return '';
-          const str = String(ic);
-          if (/^https?:|^data:|^\//.test(str)) return str;
+        const getBaseItemIconFn = () => {
           try {
-            if (typeof mod?.assetUrl === 'function') return mod.assetUrl(str);
+            const artEntry = globalThis.__tuTienPatch?.['hud/art/assets'];
+            if (artEntry && typeof artEntry[1] === 'function') {
+              const names = String(artEntry[0] || '').split(',').map((x) => x.trim());
+              const idx = names.indexOf('itemIcon');
+              const fn = idx >= 0 ? artEntry[1]()[idx] : null;
+              if (typeof fn === 'function') return fn;
+            }
+          } catch {}
+          return null;
+        };
+        const baseItemIconFn = getBaseItemIconFn();
+        const resolveIconUrl = (def, itemId) => {
+          if (itemId && baseItemIconFn) {
+            try {
+              const url = baseItemIconFn(String(itemId));
+              if (typeof url === 'string' && url) return url;
+            } catch {}
+          }
+          const ic = typeof def?.anh === 'string' ? def.anh : (typeof def?.icon === 'string' ? def.icon : '');
+          if (!ic) return '';
+          if (/^https?:|^data:|^\//.test(ic)) return ic;
+          try {
+            if (typeof mod?.assetUrl === 'function') return mod.assetUrl(ic);
           } catch {}
           return '';
         };
@@ -651,45 +678,108 @@
             he: he.slice(0, 20),
             heSo: Number.isFinite(Number(heSoVal)) ? String(heSoVal) : '',
             moTa: String(def?.mo_ta || '').trim().slice(0, 140),
-            icon: resolveIconUrl(def),
+            icon: resolveIconUrl(def, itemId),
             stats: itemStats.slice(0, 6),
             ...(extra || {}),
           };
         };
 
+        const DEFAULT_KM_VUNG = [
+          -1,-1, 4, 4, 4, 4, 5,-1,-1,
+          -1, 3, 3, 2, 2, 2, 3, 3,-1,
+           5, 3, 2, 1, 1, 1, 2, 3, 5,
+           4, 2, 1, 0, 0, 0, 1, 2, 4,
+           4, 2, 1, 0, 0, 0, 1, 2, 4,
+           4, 2, 1, 0, 0, 0, 1, 2, 4,
+           5, 3, 2, 1, 1, 1, 2, 3, 5,
+          -1, 3, 3, 2, 2, 2, 3, 3,-1,
+          -1,-1, 5, 4, 4, 4, 5,-1,-1,
+        ];
         let kmGrid = null;
         try {
           const kmCore = tt?.core?.['character/kinh_mach'];
-          const khuon = kmCore?.khuonCua?.(content, nv);
-          if (khuon && Number(khuon.w) === 9 && Number(khuon.h) === 9 && Array.isArray(khuon.vung)) {
-            const cells = [];
-            const gocSet = new Set(Array.isArray(nv?.kinhMach?.huyetGoc) ? nv.kinhMach.huyetGoc : []);
-            for (let i = 0; i < 81; i++) {
-              const v = khuon.vung[i];
-              if (v === undefined || v === null || v < 0) cells.push(null);
-              else if (i === khuon.danDien) cells.push('d');
-              else if (kmArr[i] === 'thong') cells.push(gocSet.has(i) ? 'o*' : 'o');
-              else cells.push(gocSet.has(i) ? 'b*' : 'b');
+          let khuon = null;
+          try { khuon = kmCore?.khuonCua?.(content, nv); } catch {}
+          const rawW = Number(khuon?.rong ?? khuon?.w);
+          const rawH = Number(khuon?.cao ?? khuon?.h);
+          const hasKhuon = khuon && rawW > 0 && rawH > 0 && Array.isArray(khuon.vung) && khuon.vung.length === rawW * rawH;
+          const gridW = hasKhuon ? rawW : 9;
+          const gridH = hasKhuon ? rawH : 9;
+          const vungArr = hasKhuon ? khuon.vung : DEFAULT_KM_VUNG;
+          const danDienIdx = hasKhuon && Number.isFinite(Number(khuon.danDien)) ? Number(khuon.danDien) : 40;
+          const totalCells = gridW * gridH;
+          const gocArr = Array.isArray(nv?.kinhMach?.huyetGoc)
+            ? nv.kinhMach.huyetGoc
+            : (hasKhuon && Array.isArray(khuon.huyet) ? khuon.huyet.flatMap((v, i) => (v ? [i] : [])) : []);
+          const gocSet = new Set(gocArr);
+          const themSet = new Set(Array.isArray(nv?.kinhMach?.huyetThem) ? nv.kinhMach.huyetThem : []);
+          const cells = [];
+          const mauOut = [];
+          const rawMau = Array.isArray(nv?.kinhMach?.mau) ? nv.kinhMach.mau : [];
+          for (let i = 0; i < totalCells; i++) {
+            const v = vungArr[i];
+            if (v === undefined || v === null || v < 0) cells.push(null);
+            else if (i === danDienIdx) cells.push('d');
+            else {
+              const isOpen = kmArr[i] === 'thong' || (!kmArr.length && v === 0);
+              const isDot = gocSet.has(i) || themSet.has(i);
+              cells.push((isOpen ? 'o' : 'b') + (isDot ? '*' : ''));
             }
-            const placed = [];
-            for (const p of manhArr.slice(0, 16)) {
-              const itemId = String(p?.item || '');
-              const oArr = Array.isArray(p?.o) ? p.o : [];
-              if (!itemId || !oArr.length) continue;
-              let minX = 9, maxX = -1, minY = 9, maxY = -1;
-              for (const idx of oArr) {
-                const cx = idx % 9;
-                const cy = Math.floor(idx / 9);
-                if (cx < minX) minX = cx;
-                if (cx > maxX) maxX = cx;
-                if (cy < minY) minY = cy;
-                if (cy > maxY) maxY = cy;
-              }
-              const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1 });
-              if (det) placed.push(det);
-            }
-            kmGrid = { cells, placed };
+            const m = rawMau[i];
+            mauOut.push(typeof m === 'string' ? m.slice(0, 8) : '');
           }
+          const calcShapeCells = (shapeArr, px, py, xoay) => {
+            if (!Array.isArray(shapeArr) || !shapeArr.length) return null;
+            let pts = [];
+            shapeArr.forEach((row, ry) => {
+              [...String(row || '')].forEach((ch, rx) => {
+                if (ch !== '.') pts.push([rx, ry]);
+              });
+            });
+            if (!pts.length) return null;
+            const rot = ((Number(xoay) || 0) % 4 + 4) % 4;
+            for (let r = 0; r < rot; r++) pts = pts.map(([a, b]) => [-b, a]);
+            const mX = Math.min(...pts.map((q) => q[0]));
+            const mY = Math.min(...pts.map((q) => q[1]));
+            const out = [];
+            for (const [a, b] of pts) {
+              const cx = (Number(px) || 0) + (a - mX);
+              const cy = (Number(py) || 0) + (b - mY);
+              if (cx < 0 || cy < 0 || cx >= gridW || cy >= gridH) return null;
+              out.push(cy * gridW + cx);
+            }
+            return out;
+          };
+          const placed = [];
+          for (const p of manhArr.slice(0, 16)) {
+            const itemId = String(p?.item || '');
+            if (!itemId) continue;
+            const def = content?.items?.get?.(itemId);
+            let oArr = null;
+            if (hasKhuon && def && typeof kmCore?.oCuaManh === 'function') {
+              try { oArr = kmCore.oCuaManh(khuon, p, def); } catch {}
+            }
+            if (!Array.isArray(oArr) || !oArr.length) {
+              if (Array.isArray(p?.o) && p.o.length) oArr = p.o;
+              else if (def?.hinh && Number.isFinite(Number(p?.x)) && Number.isFinite(Number(p?.y))) {
+                oArr = calcShapeCells(def.hinh, p.x, p.y, p.xoay);
+              }
+            }
+            if (!Array.isArray(oArr) || !oArr.length) continue;
+            let minX = gridW, maxX = -1, minY = gridH, maxY = -1;
+            for (const idx of oArr) {
+              const cx = idx % gridW;
+              const cy = Math.floor(idx / gridW);
+              if (cx < minX) minX = cx;
+              if (cx > maxX) maxX = cx;
+              if (cy < minY) minY = cy;
+              if (cy > maxY) maxY = cy;
+            }
+            if (maxX < minX || maxY < minY) continue;
+            const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1 });
+            if (det) placed.push(det);
+          }
+          kmGrid = { w: gridW, h: gridH, cells, mau: mauOut, placed };
         } catch {}
 
         const trangBiSlots = [
@@ -834,6 +924,17 @@
           #nv-gh-btn[aria-expanded="true"] {
             border-color: #7d241c !important;
             color: #7d241c !important;
+          }
+          #nv-pvp-auto-btn {
+            font-family: inherit;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+          }
+          #nv-pvp-auto-btn[aria-pressed="true"] {
+            background: #7d241c !important;
+            color: #f6ecd7 !important;
+            border-color: #d4a64a !important;
+            box-shadow: 0 0 0 1px rgba(212, 166, 74, 0.55) inset;
           }
           .nv-gh-dot {
             width: 7px;
@@ -1244,6 +1345,15 @@
             background: rgba(114, 152, 194, 0.36);
             border: 1px solid rgba(86, 118, 156, 0.55);
           }
+          .nv-gh-km-cell.open.el-kim { background: rgba(214, 189, 120, 0.38); border-color: rgba(168, 134, 52, 0.6); }
+          .nv-gh-km-cell.open.el-moc { background: rgba(118, 178, 124, 0.38); border-color: rgba(74, 128, 78, 0.6); }
+          .nv-gh-km-cell.open.el-thuy { background: rgba(108, 158, 206, 0.40); border-color: rgba(72, 116, 162, 0.6); }
+          .nv-gh-km-cell.open.el-hoa { background: rgba(212, 124, 108, 0.38); border-color: rgba(168, 78, 62, 0.6); }
+          .nv-gh-km-cell.open.el-tho { background: rgba(188, 156, 118, 0.40); border-color: rgba(142, 110, 72, 0.6); }
+          .nv-gh-km-cell.open.el-bang { background: rgba(142, 196, 214, 0.40); border-color: rgba(88, 144, 164, 0.6); }
+          .nv-gh-km-cell.open.el-loi { background: rgba(168, 132, 204, 0.38); border-color: rgba(122, 84, 158, 0.6); }
+          .nv-gh-km-cell.open.el-am { background: rgba(126, 108, 156, 0.40); border-color: rgba(88, 70, 118, 0.6); }
+          .nv-gh-km-cell.open.el-phong { background: rgba(132, 194, 178, 0.38); border-color: rgba(78, 142, 126, 0.6); }
           .nv-gh-km-cell.blocked {
             background: rgba(132, 118, 98, 0.34);
             border: 1px solid rgba(118, 104, 84, 0.45);
@@ -2272,12 +2382,30 @@
           bodyWrap.textContent = '';
           bodyWrap.appendChild(mkRow('Huyệt đạo', s.kinhMach || (rNv?.kmTotal ? `${rNv.kmOpen}/${rNv.kmTotal} huyệt thông` : '—')));
 
-          const gridData = rNv?.kmGrid;
-          if (gridData && Array.isArray(gridData.cells) && gridData.cells.length === 81) {
+          const rawGrid = rNv?.kmGrid;
+          const fallbackCells = [
+            null,null,'b','b','b','b','b',null,null,
+            null,'b','b','b','b','b','b','b',null,
+            'b','b','b','o','o','o','b','b','b',
+            'b','b','o','o','o','o','o','b','b',
+            'b','b','o','o','d','o','o','b','b',
+            'b','b','o','o','o','o','o','b','b',
+            'b','b','b','o','o','o','b','b','b',
+            null,'b','b','b','b','b','b','b',null,
+            null,null,'b','b','b','b','b',null,null,
+          ];
+          const gridW = Number(rawGrid?.w) > 0 ? Number(rawGrid.w) : 9;
+          const gridH = Number(rawGrid?.h) > 0 ? Number(rawGrid.h) : 9;
+          const hasValidGrid = rawGrid && Array.isArray(rawGrid.cells) && rawGrid.cells.length === gridW * gridH;
+          const gridCells = hasValidGrid ? rawGrid.cells : fallbackCells;
+          const gridMau = hasValidGrid && Array.isArray(rawGrid.mau) ? rawGrid.mau : [];
+          if (gridCells.length === gridW * gridH) {
             const board = document.createElement('div');
             board.className = 'nv-gh-km-board';
-            for (let i = 0; i < 81; i++) {
-              const cellCode = gridData.cells[i];
+            board.style.gridTemplateColumns = `repeat(${gridW}, 1fr)`;
+            board.style.gridTemplateRows = `repeat(${gridH}, 1fr)`;
+            for (let i = 0; i < gridCells.length; i++) {
+              const cellCode = gridCells[i];
               const cell = document.createElement('div');
               if (!cellCode) {
                 cell.className = 'nv-gh-km-cell empty';
@@ -2286,7 +2414,10 @@
                 cell.textContent = '丹';
               } else {
                 const isOpen = cellCode[0] === 'o';
-                cell.className = isOpen ? 'nv-gh-km-cell open' : 'nv-gh-km-cell blocked';
+                const elKey = String(gridMau[i] || '').replace(/[^a-z_]/gi, '');
+                cell.className = isOpen
+                  ? (`nv-gh-km-cell open${elKey ? ` el-${elKey}` : ''}`)
+                  : 'nv-gh-km-cell blocked';
                 if (cellCode.endsWith('*')) {
                   const dotEl = document.createElement('span');
                   dotEl.className = 'nv-gh-km-dot';
@@ -2295,16 +2426,16 @@
               }
               board.appendChild(cell);
             }
-            const placed = Array.isArray(gridData.placed) ? gridData.placed : [];
+            const placed = hasValidGrid && Array.isArray(rawGrid.placed) ? rawGrid.placed : [];
             for (const p of placed) {
               const btnP = document.createElement('button');
               btnP.type = 'button';
               const gNum = Number(p.gradeNum) || 1;
               btnP.className = `nv-gh-km-piece g-${Math.min(5, Math.max(1, gNum))}`;
-              btnP.style.left = `${(p.x / 9) * 100}%`;
-              btnP.style.top = `${(p.y / 9) * 100}%`;
-              btnP.style.width = `${(p.w / 9) * 100}%`;
-              btnP.style.height = `${(p.h / 9) * 100}%`;
+              btnP.style.left = `${(p.x / gridW) * 100}%`;
+              btnP.style.top = `${(p.y / gridH) * 100}%`;
+              btnP.style.width = `${(p.w / gridW) * 100}%`;
+              btnP.style.height = `${(p.h / gridH) * 100}%`;
               if (p.icon) {
                 const im = document.createElement('img');
                 im.src = String(p.icon);
@@ -2787,9 +2918,152 @@
         closeMenu();
       });
 
+      let pvpAutoOn = false;
+      let pvpAutoTimer = null;
+      let pvpAutoMicroTimer = null;
+
+      const findPvpActionBar = () => {
+        const bars = document.querySelectorAll('.tran-hanh-dong');
+        for (const el of bars) {
+          if (el.querySelector('.tran-nut-nhat-ky')) return el;
+        }
+        return null;
+      };
+
+      const isPvpCombatRunning = () => {
+        const tr = safeState(tt)?.run?.tran;
+        return Boolean(tr && tr.pvp);
+      };
+
+      const hasEndCombatBtn = (bar) => {
+        if (!bar) return false;
+        const btns = bar.querySelectorAll('button');
+        for (const b of btns) {
+          if ((b.textContent || '').includes('Đóng trận')) return true;
+        }
+        return false;
+      };
+
+      const findEndTurnBtn = (bar) => {
+        if (!bar) return null;
+        const btns = bar.querySelectorAll('button');
+        for (const b of btns) {
+          if ((b.textContent || '').includes('Kết lượt')) return b;
+        }
+        return null;
+      };
+
+      const stopPvpAuto = () => {
+        pvpAutoOn = false;
+        if (pvpAutoTimer) {
+          clearInterval(pvpAutoTimer);
+          pvpAutoTimer = null;
+        }
+        if (pvpAutoMicroTimer) {
+          clearTimeout(pvpAutoMicroTimer);
+          pvpAutoMicroTimer = null;
+        }
+        const ab = document.getElementById('nv-pvp-auto-btn');
+        if (ab) ab.setAttribute('aria-pressed', 'false');
+      };
+
+      const stepPvpAuto = () => {
+        if (!pvpAutoOn) {
+          stopPvpAuto();
+          return;
+        }
+        const bar = findPvpActionBar();
+        if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar)) {
+          stopPvpAuto();
+          return;
+        }
+        const endTurnBtn = findEndTurnBtn(bar);
+        const turnText = String(document.body?.innerText || '');
+        const isMyTurn = (endTurnBtn && !endTurnBtn.disabled) || turnText.includes('Lượt của ngươi');
+        if (!isMyTurn) return;
+
+        const openPopBtn = document.querySelector('.tran-pop button.nut-chinh.tran-pop-nut');
+        if (openPopBtn && !openPopBtn.disabled) {
+          openPopBtn.click();
+          return;
+        }
+
+        const skillBtns = Array.from(document.querySelectorAll('[data-phim-tran]')).filter(
+          (el) => !el.disabled && !el.classList.contains('bi-chan')
+        );
+        if (skillBtns.length > 0) {
+          const chosen = skillBtns[0];
+          chosen.click();
+          if (pvpAutoMicroTimer) clearTimeout(pvpAutoMicroTimer);
+          pvpAutoMicroTimer = setTimeout(() => {
+            pvpAutoMicroTimer = null;
+            if (!pvpAutoOn) return;
+            const popBtn = document.querySelector('.tran-pop button.nut-chinh.tran-pop-nut');
+            if (popBtn && !popBtn.disabled) popBtn.click();
+          }, 120);
+          return;
+        }
+
+        if (endTurnBtn && !endTurnBtn.disabled) {
+          endTurnBtn.click();
+        }
+      };
+
+      tt.__nvStopPvpAuto = stopPvpAuto;
+      const togglePvpAuto = () => {
+        if (pvpAutoOn) {
+          stopPvpAuto();
+          return;
+        }
+        const bar = findPvpActionBar();
+        if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar)) return;
+        pvpAutoOn = true;
+        const ab = document.getElementById('nv-pvp-auto-btn');
+        if (ab) ab.setAttribute('aria-pressed', 'true');
+        stepPvpAuto();
+        pvpAutoTimer = setInterval(stepPvpAuto, 800);
+      };
+
+      const syncPvpAutoButton = () => {
+        const bar = findPvpActionBar();
+        const existing = document.getElementById('nv-pvp-auto-btn');
+        if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar) || bar.querySelector('.combat-automation')) {
+          if (existing) existing.remove();
+          if (pvpAutoOn) stopPvpAuto();
+          return;
+        }
+        if (existing) {
+          if (!bar.contains(existing)) {
+            const logBtn = bar.querySelector('.tran-nut-nhat-ky');
+            if (logBtn && logBtn.parentElement === bar) logBtn.insertAdjacentElement('afterend', existing);
+            else bar.appendChild(existing);
+          }
+          existing.setAttribute('aria-pressed', pvpAutoOn ? 'true' : 'false');
+          return;
+        }
+        const autoBtn = document.createElement('button');
+        autoBtn.id = 'nv-pvp-auto-btn';
+        autoBtn.type = 'button';
+        autoBtn.className = 'nut-nho combat-automation-gop';
+        autoBtn.textContent = '⚡ Tự';
+        autoBtn.setAttribute('aria-label', 'Tự động giao đấu');
+        autoBtn.setAttribute('aria-pressed', pvpAutoOn ? 'true' : 'false');
+        autoBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          togglePvpAuto();
+        });
+        const logBtn = bar.querySelector('.tran-nut-nhat-ky');
+        if (logBtn && logBtn.parentElement === bar) {
+          logBtn.insertAdjacentElement('afterend', autoBtn);
+        } else {
+          bar.appendChild(autoBtn);
+        }
+      };
+
       mountButtonInHudRow();
+      syncPvpAutoButton();
       if (typeof MutationObserver !== 'undefined') {
-        const obsRoot = document.getElementById('hud') || document.body;
+        const obsRoot = document.body || document.getElementById('hud');
         const syncIdentityIfReady = () => {
           if (!connected) return;
           const snap = readPlayerSnapshot();
@@ -2802,6 +3076,7 @@
           if (!btn.isConnected || !btn.parentElement?.classList.contains('hud-hanh-dong')) {
             mountButtonInHudRow();
           }
+          syncPvpAutoButton();
           if (!lastJoinedName) {
             syncIdentityIfReady();
           }

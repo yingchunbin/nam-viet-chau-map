@@ -11,6 +11,14 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.5.1]
+
+### Thêm mới
+- Bổ sung nút **Tự** (tự động ra chiêu) trong màn hình Tỉ thí giao hữu; không có Tốc chiến.
+
+### Sửa lỗi
+- Sửa lỗi hiển thị lưới Kinh mạch 9×9 trong Hồ Sơ — hiện đủ ô màu hệ, huyệt **丹** trung tâm, vị trí và biểu tượng từng món đồ đã khảm.
+
 ## [1.5.0]
 
 ### Thêm mới
