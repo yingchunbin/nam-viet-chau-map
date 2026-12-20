@@ -1,13 +1,13 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.0.0-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.0.1-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
 [![Ngôn ngữ](https://img.shields.io/badge/ngôn%20ngữ-Tiếng%20Việt-f4a261?style=flat-square)](#)
 
 
-**Nam Việt Tu Tiên** (`nam_viet`) là bản mở rộng quy mô lớn đưa người chơi vào thế giới **Nam Việt Châu** trải dài từ Ải Nam Quan tới Cà Mau, Hoàng Sa và Trường Sa — mang đậm phong vị đất Việt với 5 vùng miền liền mạch (**Đại Việt Cổ Quốc**, **Hoan Châu Thuận Hóa**, **Đại Ngàn Tây Nguyên**, **Gia Định Cửu Long**, **Nam Hải Hải Đảo**) và 12 tuyến hải trình kết nối lục địa với quần đảo xa.
+**Nam Việt Tu Tiên** là bản mở rộng quy mô lớn đưa người chơi vào thế giới **Nam Việt Châu** trải dài từ Ải Nam Quan tới Cà Mau, Hoàng Sa và Trường Sa — mang đậm phong vị đất Việt với 5 vùng miền liền mạch (**Đại Việt Cổ Quốc**, **Hoan Châu Thuận Hóa**, **Đại Ngàn Tây Nguyên**, **Gia Định Cửu Long**, **Nam Hải Hải Đảo**) và 12 tuyến hải trình kết nối lục địa với quần đảo xa.
 
 ---
 
