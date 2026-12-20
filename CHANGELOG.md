@@ -11,6 +11,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.5.0]
+
+### Thêm mới
+- Nâng cấp **Hồ Sơ → Căn cơ** với đầy đủ thông tin cơ bản, tư chất và 7 chỉ số gốc theo phong cách giấy cổ.
+- Nâng cấp **Hồ Sơ → Kinh mạch** thành lưới huyệt đạo trực quan kèm dải **Trang bị** chỉ xem — chạm vào từng bảo vật để xem thẻ chi tiết.
+
+### Sửa lỗi
+- Khắc phục lỗi nút **Bắt đầu** không sáng khi đối phương đã bấm **Sẵn sàng** trong lôi đài **Tỉ thí giao hữu**.
+
 ## [1.4.1]
 
 ### Thay đổi

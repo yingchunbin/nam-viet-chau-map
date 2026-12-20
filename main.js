@@ -134,9 +134,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.4.1',
+      version: 'v1.5.0',
       date: '',
       open: true,
+      items: [
+        'Khắc phục lỗi nút Bắt đầu không sáng khi đối phương đã bấm Sẵn sàng trong lôi đài Tỉ thí giao hữu.',
+        'Nâng cấp Hồ Sơ → Căn cơ với đầy đủ thông tin cơ bản, tư chất và 7 chỉ số gốc theo phong cách giấy cổ.',
+        'Nâng cấp Hồ Sơ → Kinh mạch thành lưới huyệt đạo trực quan kèm dải Trang bị chỉ xem — chạm vào từng bảo vật để xem thẻ chi tiết.',
+      ],
+    },
+    {
+      version: 'v1.4.1',
+      date: '',
+      open: false,
       items: [
         'Mở thẳng lôi đài Tỉ thí giao hữu theo đúng màn giao chiến thủy mặc của trò chơi gốc (giữ trọn hiệu ứng chiêu thức, lượt đánh và không mất đồ hay thương thế).',
         'Tự động thu gọn khung truyền âm khi bước vào lôi đài để quan sát trọn vẹn trận đấu.',
@@ -235,7 +245,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.4.1');
+      const MOD_VERSION = String(mod?.version || '1.5.0');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -592,10 +602,123 @@
         const duelRecord = `${dStats.w} thắng · ${dStats.l} thua`;
 
         const chiSoSrc = nv?.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
+        const resolveIconUrl = (def) => {
+          const ic = def?.anh || def?.icon || def?.hinh;
+          if (!ic) return '';
+          const str = String(ic);
+          if (/^https?:|^data:|^\//.test(str)) return str;
+          try {
+            if (typeof mod?.assetUrl === 'function') return mod.assetUrl(str);
+          } catch {}
+          return '';
+        };
+        const mapDetailFromDef = (itemId, extra) => {
+          const def = content?.items?.get?.(itemId);
+          const iName = String(def?.ten || '').trim();
+          if (!iName) return null;
+          const gNum = Number(def?.pham_cap);
+          const gShort = gradeShortOf(def?.pham_cap);
+          const loai = TYPE_SHORT[String(def?.loai || '')] || String(def?.loai || 'Bảo vật');
+          const heRaw = Array.isArray(def?.he) ? def.he : (def?.he ? [def.he] : []);
+          const he = heRaw.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join(' / ');
+          const itemStats = [];
+          const linkedSkill = skillsArr.find((sk) => String(sk?.id || '').startsWith(itemId + '#') || sk?.ten === iName);
+          if (linkedSkill) {
+            if (Number.isFinite(Number(linkedSkill.uy))) itemStats.push({ label: 'Uy lực thực', value: fmtNum(Number(linkedSkill.uy)) });
+            if (Number.isFinite(Number(linkedSkill.phi))) itemStats.push({ label: 'Tiêu hao', value: `${Math.round(Number(linkedSkill.phi))} linh` });
+            if (Number.isFinite(Number(linkedSkill.hoi)) && Number(linkedSkill.hoi) > 0) itemStats.push({ label: 'Hồi chiêu', value: `${Math.round(Number(linkedSkill.hoi))} lượt` });
+          }
+          const biDong = def?.bi_dong && typeof def.bi_dong === 'object' ? def.bi_dong : null;
+          if (biDong) {
+            for (const [bk, bv] of Object.entries(biDong)) {
+              const bNum = Number(bv);
+              if (!Number.isFinite(bNum) || bNum === 0) continue;
+              const lbl = STAT_LABELS[bk] || bk;
+              const valStr = Math.abs(bNum) < 5 && (bk === 'khi_huyet' || bk === 'phap_luc' || bk === 'ho_the' || bk === 'the_uy_luc')
+                ? `${bNum > 0 ? '+' : ''}${Math.round(bNum * 100)}%`
+                : `${bNum > 0 ? '+' : ''}${bNum}`;
+              itemStats.push({ label: lbl, value: valStr });
+              if (itemStats.length >= 6) break;
+            }
+          }
+          const heSoVal = def?.he_so ?? def?.heSo;
+          return {
+            id: String(itemId).slice(0, 64),
+            name: iName.slice(0, 36),
+            pham: gShort ? `${gShort} phẩm` : '—',
+            gradeNum: Number.isFinite(gNum) ? Math.floor(gNum) : 1,
+            loai: loai.slice(0, 20),
+            he: he.slice(0, 20),
+            heSo: Number.isFinite(Number(heSoVal)) ? String(heSoVal) : '',
+            moTa: String(def?.mo_ta || '').trim().slice(0, 140),
+            icon: resolveIconUrl(def),
+            stats: itemStats.slice(0, 6),
+            ...(extra || {}),
+          };
+        };
+
+        let kmGrid = null;
+        try {
+          const kmCore = tt?.core?.['character/kinh_mach'];
+          const khuon = kmCore?.khuonCua?.(content, nv);
+          if (khuon && Number(khuon.w) === 9 && Number(khuon.h) === 9 && Array.isArray(khuon.vung)) {
+            const cells = [];
+            const gocSet = new Set(Array.isArray(nv?.kinhMach?.huyetGoc) ? nv.kinhMach.huyetGoc : []);
+            for (let i = 0; i < 81; i++) {
+              const v = khuon.vung[i];
+              if (v === undefined || v === null || v < 0) cells.push(null);
+              else if (i === khuon.danDien) cells.push('d');
+              else if (kmArr[i] === 'thong') cells.push(gocSet.has(i) ? 'o*' : 'o');
+              else cells.push(gocSet.has(i) ? 'b*' : 'b');
+            }
+            const placed = [];
+            for (const p of manhArr.slice(0, 16)) {
+              const itemId = String(p?.item || '');
+              const oArr = Array.isArray(p?.o) ? p.o : [];
+              if (!itemId || !oArr.length) continue;
+              let minX = 9, maxX = -1, minY = 9, maxY = -1;
+              for (const idx of oArr) {
+                const cx = idx % 9;
+                const cy = Math.floor(idx / 9);
+                if (cx < minX) minX = cx;
+                if (cx > maxX) maxX = cx;
+                if (cy < minY) minY = cy;
+                if (cy > maxY) maxY = cy;
+              }
+              const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1 });
+              if (det) placed.push(det);
+            }
+            kmGrid = { cells, placed };
+          }
+        } catch {}
+
+        const trangBiSlots = [
+          ['tru_vat', 'Trữ vật'],
+          ['di_hoa', 'Dị hỏa'],
+          ['luyen_dan', 'Đan lô'],
+          ['che_phu', 'Phù bút'],
+          ['luyen_bao', 'Đỉnh'],
+          ['tran_phap', 'Trận bút'],
+        ];
+        const trangBi = [];
+        const tbObj = nv?.trangBi && typeof nv.trangBi === 'object' ? nv.trangBi : {};
+        for (const [k, label] of trangBiSlots) {
+          const itemId = typeof tbObj[k] === 'string' ? tbObj[k] : (tbObj[k]?.id || '');
+          const det = itemId ? mapDetailFromDef(itemId) : null;
+          trangBi.push({ key: k, label, item: det });
+        }
+
         const remoteNv = {
           canhGioi: cg,
           tieuCanhGioi: tieu,
           fullRealm,
+          tuVi: Number.isFinite(Number(nv?.tuVi)) ? Math.round(Number(nv.tuVi) * 10) / 10 : undefined,
+          duongTu: nv?.path === 'ta' ? 'Tà đạo' : (nv?.path === 'chinh' ? 'Chính đạo' : ''),
+          daoThong: String(nv?.daoThong || ''),
+          daoLo: String(nv?.daoLo || ''),
+          xuatThan: String(nv?.xuatThan || ''),
+          linhCan: typeof nv?.linhCan === 'string' ? nv.linhCan : String(nv?.linhCan?.ten || ''),
+          theChat: typeof nv?.theChat === 'string' ? nv.theChat : String(nv?.theChat?.ten || ''),
           tuoi: Number.isFinite(Number(nv?.tuoi)) ? Math.floor(Number(nv.tuoi)) : undefined,
           thuongThe: Number.isFinite(Number(nv?.thuongThe)) ? Math.floor(Number(nv.thuongThe)) : 0,
           linhThach: Number.isFinite(Number(nv?.linhThach)) ? Math.floor(Number(nv.linhThach)) : undefined,
@@ -611,6 +734,8 @@
           kmTotal: kmArr.length,
           kmOpen,
           kmPieces: kinhMachItemDetails,
+          kmGrid,
+          trangBi,
           nguLinh,
           duelRecord,
         };
@@ -1079,6 +1204,143 @@
             border-color: #7d241c;
             color: #7d241c;
           }
+          .nv-gh-sec-title {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #7d241c;
+            border-bottom: 1px solid #cbb796;
+            padding: 6px 0 2px;
+            margin-top: 2px;
+          }
+          .nv-gh-km-board {
+            position: relative;
+            width: 100%;
+            max-width: 288px;
+            margin: 6px auto 4px;
+            aspect-ratio: 1 / 1;
+            display: grid;
+            grid-template-columns: repeat(9, 1fr);
+            grid-template-rows: repeat(9, 1fr);
+            gap: 2px;
+          }
+          .nv-gh-km-cell {
+            position: relative;
+            border-radius: 3px;
+            background: rgba(212, 198, 173, 0.45);
+            border: 1px dashed rgba(154, 134, 102, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            color: #7d241c;
+            box-sizing: border-box;
+          }
+          .nv-gh-km-cell.empty {
+            background: transparent;
+            border-color: transparent;
+            pointer-events: none;
+          }
+          .nv-gh-km-cell.open {
+            background: rgba(114, 152, 194, 0.36);
+            border: 1px solid rgba(86, 118, 156, 0.55);
+          }
+          .nv-gh-km-cell.blocked {
+            background: rgba(132, 118, 98, 0.34);
+            border: 1px solid rgba(118, 104, 84, 0.45);
+          }
+          .nv-gh-km-cell.dan {
+            background: rgba(249, 240, 224, 0.95);
+            border: 1.5px solid #9b2c22;
+            font-weight: 700;
+            font-size: 12px;
+            color: #9b2c22;
+          }
+          .nv-gh-km-dot {
+            position: absolute;
+            top: 2px;
+            right: 2px;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #e5b832;
+            border: 1px solid rgba(90, 64, 20, 0.6);
+          }
+          .nv-gh-km-piece {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            border: 1.5px solid #8a6c44;
+            background: rgba(248, 240, 222, 0.94);
+            box-shadow: 0 1px 4px rgba(34, 20, 10, 0.22);
+            cursor: pointer;
+            padding: 1px;
+            overflow: hidden;
+          }
+          .nv-gh-km-piece.g-2 { border-color: #4f8c55; background: rgba(226, 241, 224, 0.95); }
+          .nv-gh-km-piece.g-3 { border-color: #4a7db5; background: rgba(222, 235, 248, 0.95); }
+          .nv-gh-km-piece.g-4 { border-color: #8458a6; background: rgba(235, 226, 245, 0.95); }
+          .nv-gh-km-piece.g-5 { border-color: #c98632; background: rgba(250, 236, 212, 0.95); }
+          .nv-gh-km-piece img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            pointer-events: none;
+          }
+          .nv-gh-km-piece span {
+            font-size: 9px;
+            font-weight: 700;
+            color: #5c2a1e;
+            line-height: 1.05;
+            text-align: center;
+            word-break: break-word;
+          }
+          .nv-gh-tb-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 4px;
+          }
+          .nv-gh-tb-slot {
+            width: 44px;
+            height: 44px;
+            border-radius: 5px;
+            border: 1px dashed #b8a484;
+            background: rgba(235, 224, 202, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            color: #7d674d;
+            text-align: center;
+            padding: 2px;
+            cursor: default;
+            overflow: hidden;
+          }
+          .nv-gh-tb-slot.filled {
+            border-style: solid;
+            border-color: #8c6b42;
+            background: rgba(255, 250, 238, 0.94);
+            cursor: pointer;
+          }
+          .nv-gh-tb-slot img { width: 100%; height: 100%; object-fit: contain; }
+          .nv-gh-tip-head-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+          }
+          .nv-gh-tip-icon {
+            width: 46px;
+            height: 46px;
+            flex: 0 0 auto;
+            border-radius: 5px;
+            border: 1px solid #b8a484;
+            background: rgba(242, 232, 212, 0.85);
+            object-fit: contain;
+            padding: 2px;
+          }
           .nv-gh-km-grid {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1405,11 +1667,24 @@
         itemTipTitle.textContent = String(detail.name || 'Bảo vật');
         itemTipBody.textContent = '';
         const metaParts = [detail.pham, detail.loai, detail.he].filter((x) => x && x !== '—');
-        if (metaParts.length) {
-          const mt = document.createElement('div');
-          mt.className = 'nv-gh-tip-meta';
-          mt.textContent = metaParts.join(' · ');
-          itemTipBody.appendChild(mt);
+        if (detail.icon || metaParts.length) {
+          const hdr = document.createElement('div');
+          hdr.className = 'nv-gh-tip-head-row';
+          if (detail.icon) {
+            const ic = document.createElement('img');
+            ic.className = 'nv-gh-tip-icon';
+            ic.src = String(detail.icon);
+            ic.alt = String(detail.name || '');
+            ic.onerror = () => { ic.style.display = 'none'; };
+            hdr.appendChild(ic);
+          }
+          if (metaParts.length) {
+            const mt = document.createElement('div');
+            mt.className = 'nv-gh-tip-meta';
+            mt.textContent = metaParts.join(' · ');
+            hdr.appendChild(mt);
+          }
+          itemTipBody.appendChild(hdr);
         }
         if (detail.heSo) {
           const r = document.createElement('div');
@@ -1672,6 +1947,8 @@
       };
 
       let activePvpRoom = null;
+      let activePvpDuelId = '';
+      let activePvpOppId = '';
       let pvpMsgHandler = null;
       let pvpCloseHandler = null;
 
@@ -1704,7 +1981,7 @@
         try {
           const transport = {
             send(raw) {
-              sendJson({ type: 'duel_pvp_msg', duelId, toId: oppId, payload: String(raw || '') });
+              sendJson({ type: 'duel_pvp_msg', duelId, toId: oppId, data: String(raw || '') });
             },
             onMessage(cb) { pvpMsgHandler = cb; },
             onClose(cb) { pvpCloseHandler = cb; },
@@ -1712,6 +1989,8 @@
               pvpMsgHandler = null;
               pvpCloseHandler = null;
               activePvpRoom = null;
+              activePvpDuelId = '';
+              activePvpOppId = '';
             },
           };
           if (typeof pvpMod.resetPvp === 'function') pvpMod.resetPvp();
@@ -1720,6 +1999,8 @@
             ? pvpMod.startHost(game, transport, 'nam_viet')
             : pvpMod.startGuest(game, transport, 'nam_viet');
           activePvpRoom = session;
+          activePvpDuelId = duelId;
+          activePvpOppId = oppId;
           if (session && typeof session.subscribe === 'function') {
             const unsub = session.subscribe(() => {
               if (session.status !== 'het' && session.status !== 'huy') return;
@@ -1734,6 +2015,8 @@
                 }
               }
               activePvpRoom = null;
+              activePvpDuelId = '';
+              activePvpOppId = '';
               pvpMsgHandler = null;
               pvpCloseHandler = null;
             });
@@ -1915,28 +2198,72 @@
           return row;
         };
 
+        const mkSec = (title) => {
+          const t = document.createElement('div');
+          t.className = 'nv-gh-sec-title';
+          t.textContent = title;
+          return t;
+        };
+        const INJURY_LABELS = ['Lành lặn', 'Thương nhẹ', 'Thương nặng', 'Trọng thương'];
+
         const renderCanCo = () => {
           tabCanCo.classList.add('active');
           tabKm.classList.remove('active');
           bodyWrap.textContent = '';
-          const rows = [
+
+          bodyWrap.appendChild(mkSec('Cơ bản'));
+          const basicRows = [
             ['Cảnh giới', profile?.fullRealm || rNv?.fullRealm || s.realm || profile?.realm || '—'],
+            ['Tu vi', rNv?.tuVi !== undefined ? String(rNv.tuVi) : ''],
+            ['Đường tu', rNv?.duongTu || ''],
+            ['Đạo thống', rNv?.daoThong || ''],
+            ['Đạo lộ', rNv?.daoLo || ''],
+            ['Xuất thân', rNv?.xuatThan || ''],
+            ['Tuổi', rNv?.tuoi !== undefined ? String(rNv.tuoi) : ''],
             ['Khí huyết', s.khiHuyet || '—'],
             ['Pháp lực', s.phapLuc || '—'],
             ['Tốc độ', s.tocDo || '—'],
             ['Hộ thể', s.hoThe || '—'],
             ['Linh lực', s.linhLuc || '—'],
-            ['Chiêu thức', s.chieuThuc || '—'],
-            ['Ngự linh', rNv?.nguLinh || s.nguLinh || '—'],
-            ['Chiến tích Tỉ thí', rNv?.duelRecord || s.duelRecord || '0 thắng · 0 thua'],
+            ['Thương thế', rNv?.thuongThe !== undefined ? (INJURY_LABELS[rNv.thuongThe] || 'Lành lặn') : ''],
           ];
-          if (rNv?.tuoi !== undefined) rows.splice(1, 0, ['Tuổi', `${rNv.tuoi}`]);
           if (rNv?.linhThach !== undefined) {
             let ltStr = String(rNv.linhThach);
             try { ltStr = Math.floor(rNv.linhThach).toLocaleString('vi-VN'); } catch {}
-            rows.push(['Linh thạch', ltStr]);
+            basicRows.push(['Linh thạch', ltStr]);
           }
-          for (const [label, val] of rows) bodyWrap.appendChild(mkRow(label, val));
+          for (const [label, val] of basicRows) {
+            if (val !== '' && val !== undefined && val !== null) bodyWrap.appendChild(mkRow(label, val));
+          }
+
+          const tcRows = [
+            ['Linh căn', rNv?.linhCan || ''],
+            ['Thể chất', rNv?.theChat || ''],
+          ].filter(([, v]) => v);
+          if (tcRows.length) {
+            bodyWrap.appendChild(mkSec('Tư chất'));
+            for (const [label, val] of tcRows) bodyWrap.appendChild(mkRow(label, val));
+          }
+
+          const cs = rNv?.chiSo || {};
+          const csRows = [
+            ['Thần thức', cs.than_thuc],
+            ['Ngộ tính', cs.ngo_tinh],
+            ['Khí vận', cs.khi_van],
+            ['Thân pháp', cs.than_phap],
+            ['Căn cốt', cs.can_cot],
+            ['Đạo tâm', cs.dao_tam],
+            ['Tâm ma', cs.tam_ma],
+          ].filter(([, v]) => v !== undefined && v !== null && v !== '');
+          if (csRows.length) {
+            bodyWrap.appendChild(mkSec('Chỉ số'));
+            for (const [label, val] of csRows) bodyWrap.appendChild(mkRow(label, Math.round(Number(val)) || val));
+          }
+
+          bodyWrap.appendChild(mkSec('Chiêu thức & Giao đấu'));
+          bodyWrap.appendChild(mkRow('Chiêu thức', s.chieuThuc || '—'));
+          bodyWrap.appendChild(mkRow('Ngự linh', rNv?.nguLinh || s.nguLinh || '—'));
+          bodyWrap.appendChild(mkRow('Chiến tích Tỉ thí', rNv?.duelRecord || s.duelRecord || '0 thắng · 0 thua'));
         };
 
         const renderKm = () => {
@@ -1944,7 +2271,59 @@
           tabCanCo.classList.remove('active');
           bodyWrap.textContent = '';
           bodyWrap.appendChild(mkRow('Huyệt đạo', s.kinhMach || (rNv?.kmTotal ? `${rNv.kmOpen}/${rNv.kmTotal} huyệt thông` : '—')));
-          if (detailsArr.length > 0) {
+
+          const gridData = rNv?.kmGrid;
+          if (gridData && Array.isArray(gridData.cells) && gridData.cells.length === 81) {
+            const board = document.createElement('div');
+            board.className = 'nv-gh-km-board';
+            for (let i = 0; i < 81; i++) {
+              const cellCode = gridData.cells[i];
+              const cell = document.createElement('div');
+              if (!cellCode) {
+                cell.className = 'nv-gh-km-cell empty';
+              } else if (cellCode === 'd') {
+                cell.className = 'nv-gh-km-cell dan';
+                cell.textContent = '丹';
+              } else {
+                const isOpen = cellCode[0] === 'o';
+                cell.className = isOpen ? 'nv-gh-km-cell open' : 'nv-gh-km-cell blocked';
+                if (cellCode.endsWith('*')) {
+                  const dotEl = document.createElement('span');
+                  dotEl.className = 'nv-gh-km-dot';
+                  cell.appendChild(dotEl);
+                }
+              }
+              board.appendChild(cell);
+            }
+            const placed = Array.isArray(gridData.placed) ? gridData.placed : [];
+            for (const p of placed) {
+              const btnP = document.createElement('button');
+              btnP.type = 'button';
+              const gNum = Number(p.gradeNum) || 1;
+              btnP.className = `nv-gh-km-piece g-${Math.min(5, Math.max(1, gNum))}`;
+              btnP.style.left = `${(p.x / 9) * 100}%`;
+              btnP.style.top = `${(p.y / 9) * 100}%`;
+              btnP.style.width = `${(p.w / 9) * 100}%`;
+              btnP.style.height = `${(p.h / 9) * 100}%`;
+              if (p.icon) {
+                const im = document.createElement('img');
+                im.src = String(p.icon);
+                im.alt = String(p.name || '');
+                im.onerror = () => { im.remove(); const sp = document.createElement('span'); sp.textContent = String(p.name || ''); btnP.appendChild(sp); };
+                btnP.appendChild(im);
+              } else {
+                const sp = document.createElement('span');
+                sp.textContent = String(p.name || '');
+                btnP.appendChild(sp);
+              }
+              btnP.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openItemTip(p);
+              });
+              board.appendChild(btnP);
+            }
+            bodyWrap.appendChild(board);
+          } else if (detailsArr.length > 0) {
             const grid = document.createElement('div');
             grid.className = 'nv-gh-km-grid';
             for (const det of detailsArr) {
@@ -1966,6 +2345,33 @@
             bodyWrap.appendChild(grid);
           } else {
             bodyWrap.appendChild(mkRow('Mảnh đã khảm', s.kinhMachItems || 'Chưa khảm'));
+          }
+
+          if (Array.isArray(rNv?.trangBi) && rNv.trangBi.length > 0) {
+            bodyWrap.appendChild(mkSec('Trang bị'));
+            const tbRow = document.createElement('div');
+            tbRow.className = 'nv-gh-tb-row';
+            for (const slot of rNv.trangBi) {
+              const el = document.createElement(slot.item ? 'button' : 'div');
+              if (slot.item) el.type = 'button';
+              el.className = slot.item ? 'nv-gh-tb-slot filled' : 'nv-gh-tb-slot';
+              if (slot.item?.icon) {
+                const im = document.createElement('img');
+                im.src = String(slot.item.icon);
+                im.alt = String(slot.item.name || slot.label);
+                el.appendChild(im);
+              } else {
+                el.textContent = String(slot.item?.name || slot.label || '');
+              }
+              if (slot.item) {
+                el.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  openItemTip(slot.item);
+                });
+              }
+              tbRow.appendChild(el);
+            }
+            bodyWrap.appendChild(tbRow);
           }
         };
 
@@ -2250,10 +2656,11 @@
             } else if (data.type === 'duel_action' && activeDuel && data.duelId === activeDuel.id) {
               if (myServerId && data.fromId === myServerId) return;
               applyDuelAction(false, data.action);
-            } else if (data.type === 'duel_pvp_msg' && activeDuel && data.duelId === activeDuel.id) {
+            } else if (data.type === 'duel_pvp_msg' && activePvpDuelId && data.duelId === activePvpDuelId) {
               if (myServerId && data.fromId === myServerId) return;
-              if (typeof pvpMsgHandler === 'function' && typeof data.payload === 'string') {
-                try { pvpMsgHandler(data.payload); } catch {}
+              if (typeof pvpMsgHandler === 'function' && data.data !== undefined && data.data !== null) {
+                const rawStr = typeof data.data === 'string' ? data.data : JSON.stringify(data.data);
+                try { pvpMsgHandler(rawStr); } catch {}
               }
             } else if (data.type === 'duel_end' && activeDuel && data.duelId === activeDuel.id && !activeDuel.ended) {
               if (myServerId && data.fromId === myServerId) return;
