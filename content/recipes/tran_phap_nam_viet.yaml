@@ -12,7 +12,6 @@
   nguon:
   - pho_bien
   mo_ta: Khắc họa hoa văn mặt trời và chim Lạc theo bố cục Thiên – Địa – Nhân lên phôi gỗ đào, giữ trận thế vững chãi.
-
 - id: dp.nam_viet_tran_bat_quai_co_loa
   nghe: tran_phap
   ten: Bát Quái Cổ Loa Trận Đồ
@@ -27,7 +26,6 @@
   nguon:
   - pho_bien
   mo_ta: Dựng chín vòng thành xoắn ốc mô phỏng Cổ Loa thành, xoay chuyển phương vị khiến địch thủ lạc lối.
-
 - id: dp.nam_viet_tran_bach_dang_thuy
   nghe: tran_phap
   ten: Bạch Đằng Thủy Trận Đồ
@@ -47,7 +45,6 @@
   nguon:
   - pho_bien
   mo_ta: Khắc hàng cọc ngầm theo thế thủy triều lên xuống trên sông Bạch Đằng, mượn sức nước khóa chặt bước tiến kẻ địch.
-
 - id: dp.nam_viet_tran_ngu_hanh_son
   nghe: tran_phap
   ten: Ngũ Hành Sơn Trận Đồ
@@ -58,11 +55,10 @@
   - id: item.thach_tuy_phan
     so: 3
   hoa: van
-  linh_thach: 9786
+  linh_thach: 8886
   nguon:
   - pho_bien
   mo_ta: An bài năm ngọn Thủy – Hỏa – Mộc – Kim – Thổ tương sinh tương khắc trên mặt trận bàn, điều hòa linh khí hộ chủ.
-
 - id: dp.nam_viet_tran_linh_nam_tu_linh
   nghe: tran_phap
   ten: Lĩnh Nam Tụ Linh Trận Đồ
@@ -78,11 +74,10 @@
     - moc
     so: 1
   hoa: van
-  linh_thach: 13083
+  linh_thach: 11886
   nguon:
   - pho_bien
   mo_ta: Dẫn mạch linh khí đất trời phương Nam hội tụ về trung tâm trận bàn, trợ giúp tu sĩ tọa thiền luyện công.
-
 - id: dp.nam_viet_tran_van_kiep_sat
   nghe: tran_phap
   ten: Vạn Kiếp Sát Trận Đồ
@@ -93,7 +88,7 @@
   - id: item.thach_tuy_phan
     so: 4
   hoa: vu
-  linh_thach: 15248
+  linh_thach: 13848
   nguon:
   - pho_bien
   mo_ta: Khắc bảy mũi kiếm khí giao thoa trên phôi trận cổ, một khi kích phát liền tụ sát khí vạn trùng trấn áp quần ma.
