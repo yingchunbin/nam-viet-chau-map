@@ -134,9 +134,20 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.1.0',
+      version: 'v1.1.1',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi xem thông tin đạo hữu và nhắn mật trong Kênh Thế Giới (Giang Hồ).',
+        'Hỗ trợ trọn vẹn nhắn mật với tên đạo hữu có khoảng trắng và xem nhanh hồ sơ bản thân.',
+        'Chuyển nút Giang Hồ lên cùng hàng với Bế quan, Đột phá, Luyện chế để không che thanh thao tác bản đồ.',
+        'Khắc phục lỗi hiển thị nhầm tên "Đạo hữu" và thêm mã định danh #XXXX cố định bên cạnh tên để tránh trùng đạo hiệu.',
+      ],
+    },
+    {
+      version: 'v1.1.0',
+      date: '',
+      open: false,
       items: [
         'Khai mở Kênh Thế Giới (Giang Hồ) — các đạo hữu Nam Việt nay có thể truyền âm trò chuyện, xem thông tin và nhắn mật ngay trong giao diện game.',
         'Chạm vào tên đạo hữu trong khung truyền âm để Xem thông tin hồ sơ hoặc Nhắn mật.',
@@ -177,12 +188,94 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.1.0');
+      const MOD_VERSION = String(mod?.version || '1.1.1');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
       const RATE_LIMIT_MS = 2000;
       const STORAGE_CID_KEY = 'nv_giang_ho_cid';
+      const STORAGE_TAGS_KEY = 'nv_gh_tags_v1';
+      const MAX_NAME_LEN = 40;
+
+      const isPlaceholderName = (n) => {
+        const s = String(n || '').trim().toLowerCase();
+        return !s || s === 'đạo hữu' || s === 'dao huu' || s === 'vô danh' || s === 'vo danh';
+      };
+
+      const genFourDigitTag = () => {
+        try {
+          if (typeof crypto !== 'undefined' && typeof crypto.getRandomValues === 'function') {
+            const arr = new Uint32Array(1);
+            crypto.getRandomValues(arr);
+            return String(1000 + (arr[0] % 9000));
+          }
+        } catch {}
+        return String(1000 + Math.floor(Math.random() * 9000));
+      };
+
+      const getOrCreatePlayerTag = (rawName) => {
+        const key = String(rawName || '').trim();
+        if (isPlaceholderName(key)) return '';
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_TAGS_KEY) || '{}');
+          const map = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+          const existing = String(map[key] || '');
+          if (/^\d{4}$/.test(existing)) return existing;
+          const tag = genFourDigitTag();
+          map[key] = tag;
+          localStorage.setItem(STORAGE_TAGS_KEY, JSON.stringify(map));
+          return tag;
+        } catch {
+          return genFourDigitTag();
+        }
+      };
+
+      const readRawPlayerName = (nv) => {
+        const candidates = [];
+        try {
+          const domEl = document.querySelector('.hud-trang-thai .hud-danh > .ten:not(.hud-danh-rong)');
+          const domTxt = String(domEl?.textContent || '').trim();
+          if (domTxt) candidates.push(domTxt);
+        } catch {}
+        if (nv && typeof nv === 'object') {
+          if (nv.hoTen) candidates.push(String(nv.hoTen).trim());
+          if (nv.fullName) candidates.push(String(nv.fullName).trim());
+          const ho = String(nv.ho || '').trim();
+          const ten = String(nv.ten || '').trim();
+          if (ho && ten) candidates.push(ten.startsWith(ho) ? ten : `${ho} ${ten}`);
+          if (ten) candidates.push(ten);
+          if (nv.name) candidates.push(String(nv.name).trim());
+        }
+        for (const c of candidates) {
+          const clean = c.replace(/\s+/g, ' ').replace(/#\d{4}$/, '').trim();
+          if (!isPlaceholderName(clean)) return clean;
+        }
+        return '';
+      };
+
+      const formatTaggedName = (rawName) => {
+        const clean = String(rawName || '').replace(/\s+/g, ' ').replace(/#\d{4}$/, '').trim();
+        if (isPlaceholderName(clean)) return 'Đạo Hữu';
+        const tag = getOrCreatePlayerTag(clean);
+        if (!tag) return clean.slice(0, MAX_NAME_LEN);
+        const suffix = `#${tag}`;
+        const maxBase = Math.max(1, MAX_NAME_LEN - suffix.length);
+        return `${clean.slice(0, maxBase)}${suffix}`;
+      };
+
+      const appendTaggedName = (container, fullName) => {
+        const str = String(fullName || 'Đạo Hữu');
+        const m = str.match(/^(.*)(#\d{4})$/);
+        if (m && m[1]) {
+          container.appendChild(document.createTextNode(m[1]));
+          const tagEl = document.createElement('span');
+          tagEl.className = 'nv-gh-tag';
+          tagEl.textContent = m[2];
+          container.appendChild(tagEl);
+        } else {
+          container.appendChild(document.createTextNode(str));
+        }
+      };
 
       const isNamVietActive = () => {
         if (mod?.id && mod.id !== MOD_ID) return false;
@@ -214,7 +307,8 @@
         const nv = st?.run?.nhanVat;
         const cg = Number(nv?.canhGioi ?? 0);
         const realm = (typeof getRealmName === 'function' ? getRealmName(tt, cg) : '') || `CG ${cg}`;
-        const name = String(nv?.ten || nv?.name || 'Đạo Hữu').trim().slice(0, 32) || 'Đạo Hữu';
+        const rawName = readRawPlayerName(nv);
+        const name = rawName ? formatTaggedName(rawName) : 'Đạo Hữu';
         const fmtPair = (cur, max) => {
           if (typeof cur === 'number' && typeof max === 'number') return `${Math.round(cur)} / ${Math.round(max)}`;
           if (typeof cur === 'number') return String(Math.round(cur));
@@ -235,6 +329,7 @@
         };
         return {
           id: getClientId(),
+          rawName,
           name,
           realm,
           stats: {
@@ -256,41 +351,62 @@
         const st = document.createElement('style');
         st.id = 'nv-gh-style';
         st.textContent = `
+          .hud-hanh-dong.nv-gh-row {
+            display: flex !important;
+            flex-wrap: nowrap !important;
+            gap: 4px !important;
+            align-items: stretch !important;
+          }
+          .hud-hanh-dong.nv-gh-row > * {
+            flex: 1 1 0 !important;
+            min-width: 0 !important;
+          }
+          .hud-hanh-dong.nv-gh-row button {
+            width: 100% !important;
+            min-width: 0 !important;
+            padding-left: 4px !important;
+            padding-right: 4px !important;
+            white-space: nowrap !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
+            font-size: 12.5px !important;
+          }
           #nv-gh-btn {
-            position: fixed;
-            left: 12px;
-            bottom: 16px;
-            z-index: 6;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 6px 11px;
-            border-radius: 6px;
-            border: 1px solid #b8a484;
-            background: rgba(245, 239, 226, 0.95);
-            color: #5c2a1e;
-            font-size: 12.5px;
-            font-weight: 600;
-            box-shadow: 0 2px 6px rgba(42, 24, 12, 0.16);
-            cursor: pointer;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 4px !important;
+            cursor: pointer !important;
             pointer-events: auto !important;
           }
-          #nv-gh-btn:active { background: rgba(235, 224, 202, 0.98); }
+          #nv-gh-btn[aria-expanded="true"] {
+            border-color: #7d241c !important;
+            color: #7d241c !important;
+          }
           .nv-gh-dot {
-            width: 8px;
-            height: 8px;
+            width: 7px;
+            height: 7px;
             border-radius: 50%;
             background: #9b8b74;
             flex: 0 0 auto;
           }
           .nv-gh-dot.online { background: #3f7a4c; }
+          @media (max-width: 420px) {
+            .hud-hanh-dong.nv-gh-row { gap: 3px !important; }
+            .hud-hanh-dong.nv-gh-row button {
+              font-size: 11.5px !important;
+              padding-left: 2px !important;
+              padding-right: 2px !important;
+            }
+            .nv-gh-dot { width: 6px; height: 6px; }
+          }
           #nv-gh-panel {
             position: fixed;
             left: 12px;
-            bottom: 54px;
+            top: 236px;
             z-index: 25;
             width: min(360px, calc(100vw - 24px));
-            height: min(410px, calc(100dvh - 132px));
+            height: min(410px, calc(100dvh - 256px));
             display: none;
             flex-direction: column;
             box-sizing: border-box;
@@ -304,8 +420,10 @@
           }
           #nv-gh-panel.open { display: flex; }
           @media (max-width: 899px) {
-            #nv-gh-btn { bottom: 66px; }
-            #nv-gh-panel { bottom: 104px; height: min(380px, calc(100dvh - 168px)); }
+            #nv-gh-panel {
+              width: calc(100vw - 24px);
+              height: min(390px, calc(100dvh - 348px));
+            }
           }
           .nv-gh-head {
             display: flex;
@@ -392,6 +510,12 @@
             font-weight: 600;
             margin-right: 4px;
           }
+          .nv-gh-tag {
+            font-size: 0.85em;
+            font-weight: 500;
+            color: #8b7760;
+            margin-left: 1px;
+          }
           .nv-gh-sender {
             color: #7d241c;
             font-weight: 700;
@@ -434,6 +558,32 @@
             cursor: pointer;
           }
           .nv-gh-send:disabled { opacity: 0.55; cursor: not-allowed; }
+          .nv-gh-whisper-bar {
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            padding: 4px 10px;
+            font-size: 11.5px;
+            color: #7d241c;
+            background: rgba(125, 36, 28, 0.08);
+            border-top: 1px solid #d5b8ae;
+            flex: 0 0 auto;
+          }
+          .nv-gh-whisper-bar.show { display: flex; }
+          .nv-gh-whisper-clear {
+            border: 1px solid #c2ab86;
+            background: rgba(255, 251, 242, 0.9);
+            color: #7d241c;
+            border-radius: 4px;
+            width: 20px;
+            height: 20px;
+            line-height: 1;
+            font-size: 12px;
+            cursor: pointer;
+            padding: 0;
+            flex: 0 0 auto;
+          }
           .nv-gh-note {
             font-size: 11px;
             color: #8a2c22;
@@ -531,6 +681,7 @@
       btn.type = 'button';
       btn.id = 'nv-gh-btn';
       btn.setAttribute('aria-label', 'Mở Kênh Thế Giới Giang Hồ');
+      btn.setAttribute('aria-expanded', 'false');
       const dot = document.createElement('span');
       dot.className = 'nv-gh-dot';
       const btnText = document.createElement('span');
@@ -570,6 +721,18 @@
       const list = document.createElement('div');
       list.className = 'nv-gh-list';
 
+      const whisperBar = document.createElement('div');
+      whisperBar.className = 'nv-gh-whisper-bar';
+      const whisperLabel = document.createElement('span');
+      whisperLabel.textContent = '';
+      const whisperClearBtn = document.createElement('button');
+      whisperClearBtn.type = 'button';
+      whisperClearBtn.className = 'nv-gh-whisper-clear';
+      whisperClearBtn.title = 'Thoát nhắn mật';
+      whisperClearBtn.textContent = '×';
+      whisperBar.appendChild(whisperLabel);
+      whisperBar.appendChild(whisperClearBtn);
+
       const noteBar = document.createElement('div');
       noteBar.className = 'nv-gh-note';
 
@@ -589,6 +752,7 @@
       panel.appendChild(head);
       panel.appendChild(statusBar);
       panel.appendChild(list);
+      panel.appendChild(whisperBar);
       panel.appendChild(noteBar);
       panel.appendChild(foot);
 
@@ -616,7 +780,6 @@
       inspectCard.appendChild(inspectBody);
       inspectBackdrop.appendChild(inspectCard);
 
-      document.body.appendChild(btn);
       document.body.appendChild(panel);
       document.body.appendChild(menu);
       document.body.appendChild(inspectBackdrop);
@@ -629,6 +792,29 @@
       let reconnectTimer = null;
       let activeTarget = null;
       let blockedByServer = false;
+      let myServerId = '';
+      let lastJoinedName = '';
+      let whisperTarget = null;
+
+      const setWhisperTarget = (tgt) => {
+        if (tgt && tgt.toId) {
+          whisperTarget = { toId: String(tgt.toId), name: String(tgt.name || 'Đạo Hữu') };
+          whisperLabel.textContent = `Nhắn mật tới ${whisperTarget.name}`;
+          whisperBar.classList.add('show');
+          input.placeholder = `Nhắn mật tới ${whisperTarget.name}…`;
+        } else {
+          whisperTarget = null;
+          whisperLabel.textContent = '';
+          whisperBar.classList.remove('show');
+          input.placeholder = 'Nhập lời truyền âm…';
+        }
+      };
+
+      whisperClearBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setWhisperTarget(null);
+        input.focus();
+      });
 
       const showNote = (txt) => {
         noteBar.textContent = String(txt || '');
@@ -672,7 +858,8 @@
       const openInspect = (profile) => {
         inspectBody.textContent = '';
         const name = String(profile?.name || 'Đạo Hữu');
-        inspectTitle.textContent = `Hồ Sơ · ${name}`;
+        inspectTitle.textContent = 'Hồ Sơ · ';
+        appendTaggedName(inspectTitle, name);
         const s = profile?.stats || {};
         const rows = [
           ['Cảnh giới', s.realm || profile?.realm || '—'],
@@ -702,12 +889,12 @@
       const openPlayerMenu = (anchorEl, msg) => {
         const targetName = String(msg?.name || '').trim();
         if (!targetName) return;
-        activeTarget = { id: msg?.id || '', name: targetName };
+        activeTarget = { fromId: String(msg?.fromId || ''), name: targetName };
         menu.textContent = '';
 
         const mHead = document.createElement('div');
         mHead.className = 'nv-gh-menu-head';
-        mHead.textContent = targetName;
+        appendTaggedName(mHead, targetName);
         menu.appendChild(mHead);
 
         const mkItem = (label, disabled, onClick) => {
@@ -735,14 +922,28 @@
         };
 
         mkItem('Xem thông tin', false, (tgt) => {
-          if (!tgt) return;
-          if (!sendJson({ type: 'inspect_req', targetId: tgt.id, targetName: tgt.name })) {
+          if (!tgt || !tgt.fromId) {
+            showNote('Không thể xem thông tin đạo hữu này.');
+            return;
+          }
+          if (myServerId && tgt.fromId === myServerId) {
+            openInspect(readPlayerSnapshot());
+            return;
+          }
+          if (!sendJson({ type: 'inspect_req', targetId: tgt.fromId })) {
             showNote('Tạm thời chưa thông truyền âm.');
           }
         });
         mkItem('Nhắn mật', false, (tgt) => {
-          if (!tgt) return;
-          input.value = `@${tgt.name} `;
+          if (!tgt || !tgt.fromId) {
+            showNote('Không thể nhắn mật tới đạo hữu này.');
+            return;
+          }
+          if (myServerId && tgt.fromId === myServerId) {
+            showNote('Không thể tự nhắn mật cho chính mình.');
+            return;
+          }
+          setWhisperTarget({ toId: tgt.fromId, name: tgt.name });
           input.focus();
         });
         mkItem('Tỉ thí', true);
@@ -794,7 +995,8 @@
           const sender = document.createElement('button');
           sender.type = 'button';
           sender.className = 'nv-gh-sender';
-          sender.textContent = `${String(m.name || 'Đạo Hữu')}:`;
+          appendTaggedName(sender, m.name || 'Đạo Hữu');
+          sender.appendChild(document.createTextNode(':'));
           sender.addEventListener('click', (e) => {
             e.stopPropagation();
             openPlayerMenu(sender, m);
@@ -823,6 +1025,8 @@
           try { ws.onclose = null; ws.onerror = null; ws.onmessage = null; ws.close(); } catch {}
           ws = null;
         }
+        myServerId = '';
+        lastJoinedName = '';
         setStatus(false, 'Tạm chưa thông truyền âm');
       };
 
@@ -852,6 +1056,7 @@
             if (ws !== sock) return;
             const snap = readPlayerSnapshot();
             setStatus(true, 'Đã kết nối Kênh Thế Giới');
+            if (snap.rawName) lastJoinedName = snap.name;
             sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
             renderMessages();
           };
@@ -861,24 +1066,43 @@
             try { data = JSON.parse(String(ev?.data || '')); } catch { return; }
             if (!data || typeof data !== 'object') return;
             if (data.type === 'history' && Array.isArray(data.messages)) {
-              messages = data.messages.slice(-MAX_MESSAGES);
+              if (typeof data.id === 'string' && data.id) myServerId = data.id;
+              messages = data.messages.slice(-MAX_MESSAGES).map((m) => ({
+                kind: 'chat',
+                id: String(m?.id || ''),
+                fromId: String(m?.fromId || ''),
+                name: String(m?.name || 'Đạo Hữu'),
+                realm: String(m?.realm || ''),
+                text: String(m?.text ?? '').slice(0, MAX_LEN),
+                ts: m?.ts,
+              }));
+              if (Number.isFinite(Number(data.online_count)) && Number(data.online_count) >= 0) {
+                setStatus(true, 'Đã kết nối Kênh Thế Giới', Math.round(Number(data.online_count)));
+              }
               renderMessages();
             } else if (data.type === 'chat') {
+              const m = data.msg && typeof data.msg === 'object' ? data.msg : data;
               pushMessage({
                 kind: 'chat',
-                id: data.id || data.msg?.id || '',
-                name: data.name || data.msg?.name || 'Đạo Hữu',
-                realm: data.realm || data.msg?.realm || '',
-                text: String(data.text ?? data.msg?.text ?? '').slice(0, MAX_LEN),
+                id: String(m.id || ''),
+                fromId: String(m.fromId || ''),
+                name: String(m.name || 'Đạo Hữu'),
+                realm: String(m.realm || ''),
+                text: String(m.text ?? '').slice(0, MAX_LEN),
+                ts: m.ts,
               });
             } else if (data.type === 'whisper') {
+              const m = data.msg && typeof data.msg === 'object' ? data.msg : data;
               pushMessage({
                 kind: 'whisper',
-                id: data.id || data.msg?.id || '',
-                name: data.name || data.msg?.name || 'Đạo Hữu',
-                realm: data.realm || data.msg?.realm || '',
-                to: data.to || data.msg?.to || '',
-                text: String(data.text ?? data.msg?.text ?? '').slice(0, MAX_LEN),
+                id: String(m.id || ''),
+                fromId: String(m.fromId || m.id || ''),
+                name: String(m.fromName || m.name || 'Đạo Hữu'),
+                realm: String(m.fromRealm || m.realm || ''),
+                toId: String(m.toId || ''),
+                to: String(m.toName || m.to || ''),
+                text: String(m.text ?? '').slice(0, MAX_LEN),
+                ts: m.ts,
               });
             } else if (data.type === 'online_count') {
               const cnt = Number(data.count);
@@ -940,16 +1164,16 @@
           return;
         }
         const snap = readPlayerSnapshot();
+        if (snap.rawName && snap.name !== lastJoinedName) {
+          lastJoinedName = snap.name;
+          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+        }
         let sent = false;
-        const mWhisper = raw.match(/^@([^\s]+)\s+(.+)$/);
-        if (mWhisper) {
+        if (whisperTarget && whisperTarget.toId) {
           sent = sendJson({
             type: 'whisper',
-            id: snap.id,
-            name: snap.name,
-            realm: snap.realm,
-            to: mWhisper[1].slice(0, 32),
-            text: mWhisper[2].slice(0, MAX_LEN),
+            toId: whisperTarget.toId,
+            text: raw,
           });
         } else {
           sent = sendJson({
@@ -969,12 +1193,42 @@
         }
       };
 
+      const positionPanelBelowHud = () => {
+        const row = document.querySelector('.hud-hanh-dong');
+        if (!row) return;
+        const rect = row.getBoundingClientRect();
+        if (!rect || rect.bottom <= 0) return;
+        const topPx = Math.max(56, Math.min(Math.round(rect.bottom + 14), window.innerHeight - 240));
+        panel.style.top = `${topPx}px`;
+        const isMobile = window.innerWidth < 900;
+        const bottomReserve = isMobile ? 112 : 20;
+        const maxH = Math.max(180, window.innerHeight - topPx - bottomReserve);
+        panel.style.height = `${Math.min(410, maxH)}px`;
+      };
+
+      const mountButtonInHudRow = () => {
+        const rows = document.querySelectorAll('.hud-hanh-dong');
+        const row = rows[0];
+        if (!row) return;
+        row.classList.add('nv-gh-row');
+        const existing = row.querySelectorAll('#nv-gh-btn');
+        if (existing.length === 1 && existing[0] === btn) return;
+        for (const dup of existing) {
+          if (dup !== btn) dup.remove();
+        }
+        if (btn.parentNode !== row) {
+          row.appendChild(btn);
+        }
+      };
+
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const willOpen = !panel.classList.contains('open');
         panel.classList.toggle('open', willOpen);
+        btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
         closeMenu();
         if (willOpen) {
+          positionPanelBelowHud();
           if (!connected && !ws) connect();
           renderMessages();
         }
@@ -982,8 +1236,32 @@
       closeBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         panel.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
         closeMenu();
       });
+
+      mountButtonInHudRow();
+      if (typeof MutationObserver !== 'undefined') {
+        const obsRoot = document.getElementById('hud') || document.body;
+        const syncIdentityIfReady = () => {
+          if (!connected) return;
+          const snap = readPlayerSnapshot();
+          if (snap.rawName && snap.name !== lastJoinedName) {
+            lastJoinedName = snap.name;
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+          }
+        };
+        const ghObs = new MutationObserver(() => {
+          if (!btn.isConnected || !btn.parentElement?.classList.contains('hud-hanh-dong')) {
+            mountButtonInHudRow();
+          }
+          if (!lastJoinedName) {
+            syncIdentityIfReady();
+          }
+        });
+        ghObs.observe(obsRoot, { childList: true, subtree: true });
+        tt.__nvGiangHoObs = ghObs;
+      }
       sendBtn.addEventListener('click', doSend);
       input.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') {

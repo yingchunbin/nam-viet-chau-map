@@ -11,6 +11,14 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.1.1]
+
+### Sửa lỗi
+- Sửa lỗi xem thông tin đạo hữu và nhắn mật trong **Kênh Thế Giới (Giang Hồ)**.
+- Hỗ trợ trọn vẹn nhắn mật với tên đạo hữu có khoảng trắng và xem nhanh hồ sơ bản thân.
+- Chuyển nút **Giang Hồ** lên cùng hàng với **Bế quan**, **Đột phá**, **Luyện chế** để không che thanh thao tác bản đồ.
+- Khắc phục lỗi hiển thị nhầm tên "Đạo hữu" và thêm mã định danh `#XXXX` cố định bên cạnh tên để tránh trùng đạo hiệu.
+
 ## [1.1.0]
 
 ### Thêm mới
