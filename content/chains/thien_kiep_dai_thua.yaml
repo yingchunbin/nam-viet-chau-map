@@ -73,6 +73,8 @@
       muc: tinh_anh
     - add_item: item.ngu_thu_lenh
       if: won
+    - add_item: item.nam_viet_hop_the_pha_gioi_than_dan
+      if: won
     - tu_vi: 120
       if: won
     - stat:
@@ -129,6 +131,7 @@
         ngo_tinh: 3
         dao_tam: 3
     - add_item: item.nam_viet_yt_ga_chin_cua_kim_cua
+    - add_item: item.nam_viet_thien_kiep_thanh_tien_dan
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
     - log: Tiếng sấm trong thức hải lắng xuống, ngũ hành quy vị thành một vòng luân hồi rực rỡ. Thân xác và nguyên thần dung
         hợp viên mãn, mở ra đại môn Hợp Thể!
