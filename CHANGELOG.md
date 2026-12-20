@@ -11,6 +11,12 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.3.0]
+
+### Thêm mới
+- Nâng cấp **Hồ Sơ** đạo hữu: chạm trực tiếp vào từng **Mảnh đã khảm** trong **Kinh mạch** để xem nhanh phẩm cấp, hệ, thuộc tính thực tế và mô tả.
+- Cải tiến **Tỉ thí giao hữu** bám sát chỉ số thực chiến và bổ sung chế độ **Tự động** theo nhịp để vừa giao đấu vừa theo dõi trọn vẹn diễn biến.
+
 ## [1.2.0]
 
 ### Thêm mới
