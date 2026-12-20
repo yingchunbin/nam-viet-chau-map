@@ -134,9 +134,28 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.6.0',
+      version: 'v1.6.2',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi thanh lời mời Mời đội và Trao đổi không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời Tỉ thí.',
+        'Hiển thị nhãn DevPanel (khi nhân vật từng mở bảng thử nghiệm) và Cheat (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.',
+      ],
+    },
+    {
+      version: 'v1.6.1',
+      date: '',
+      open: false,
+      items: [
+        'Sửa lỗi khung Trao đổi không hiển thị danh sách vật phẩm và không thể xác nhận khi túi có đồ.',
+        'Hiển thị thêm Khí huyết của đồng đội trên thanh Đội hình, tự động từ chối lời mời trùng khi đã lập đủ đội hoặc đang ở trong đội khác.',
+        'Bổ sung kiểm tra tính hợp lệ cho vật phẩm, số lượng và Linh thạch khi giao dịch.',
+      ],
+    },
+    {
+      version: 'v1.6.0',
+      date: '',
+      open: false,
       items: [
         'Bổ sung tính năng Mời đội trong Kênh Thế Giới Giang Hồ — rủ đạo hữu khác cùng lập đội (tối đa 3 đồng hành) để sát cánh trong các trận chiến đơn.',
         'Bổ sung tính năng Trao đổi vật phẩm và Linh thạch giữa hai đạo hữu với 2 bước xác nhận Sẵn sàng và Trao đổi, tự động khóa lại khi có chỉnh sửa.',
@@ -283,7 +302,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.6.0');
+      const MOD_VERSION = String(mod?.version || '1.6.2');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -415,16 +434,35 @@
       };
 
       const appendTaggedName = (container, fullName) => {
-        const str = String(fullName || 'Đạo Hữu');
-        const m = str.match(/^(.*)(#\d{4})$/);
+        let str = String(fullName || 'Đạo Hữu').trim();
+        let badgeCode = '';
+        const bmTrail = str.match(/\s*\[(DC|D|C)\]$/);
+        if (bmTrail) {
+          badgeCode = bmTrail[1];
+          str = str.slice(0, -bmTrail[0].length).trim();
+        }
+        const m = str.match(/^(.*?)(?:\s*\[(DC|D|C)\])?(#\d{4})$/);
         if (m && m[1]) {
-          container.appendChild(document.createTextNode(m[1]));
+          if (m[2] && !badgeCode) badgeCode = m[2];
+          container.appendChild(document.createTextNode(m[1].trim()));
           const tagEl = document.createElement('span');
           tagEl.className = 'nv-gh-tag';
-          tagEl.textContent = m[2];
+          tagEl.textContent = m[3];
           container.appendChild(tagEl);
         } else {
           container.appendChild(document.createTextNode(str));
+        }
+        if (badgeCode.includes('D')) {
+          const dEl = document.createElement('span');
+          dEl.className = 'nv-gh-badge dev';
+          dEl.textContent = 'DevPanel';
+          container.appendChild(dEl);
+        }
+        if (badgeCode.includes('C')) {
+          const cEl = document.createElement('span');
+          cEl.className = 'nv-gh-badge cheat';
+          cEl.textContent = 'Cheat';
+          container.appendChild(cEl);
         }
       };
 
@@ -452,6 +490,160 @@
       const readServerUrl = () => DEFAULT_WS_URL;
 
       const isValidWsUrl = (u) => /^wss?:\/\/[^\s]+$/i.test(String(u || '').trim());
+
+      const nvGetBaseArtFns = () => {
+        try {
+          const artEntry = globalThis.__tuTienPatch?.['hud/art/assets'];
+          if (artEntry && typeof artEntry[1] === 'function') {
+            const names = String(artEntry[0] || '').split(',').map((x) => x.trim());
+            const vals = artEntry[1]();
+            const iconIdx = names.indexOf('itemIcon');
+            const artIdx = names.indexOf('itemArt');
+            return {
+              itemIcon: iconIdx >= 0 && typeof vals[iconIdx] === 'function' ? vals[iconIdx] : null,
+              itemArt: artIdx >= 0 && typeof vals[artIdx] === 'function' ? vals[artIdx] : null,
+            };
+          }
+        } catch {}
+        return { itemIcon: null, itemArt: null };
+      };
+      const resolveIconUrl = (def, itemId, contentArg) => {
+        const fns = nvGetBaseArtFns();
+        const cObj = contentArg || tt?.content;
+        const idStr = String(itemId || def?.id || '');
+        if (fns.itemArt && def) {
+          try {
+            const artObj = fns.itemArt(def, cObj);
+            if (artObj && typeof artObj.src === 'string' && artObj.src) return artObj.src;
+          } catch {}
+        }
+        if (idStr && fns.itemIcon) {
+          try {
+            const url = fns.itemIcon(idStr);
+            if (typeof url === 'string' && url) return url;
+          } catch {}
+        }
+        const ic = typeof def?.anh === 'string' ? def.anh : (typeof def?.icon === 'string' ? def.icon : '');
+        if (!ic) return '';
+        if (/^https?:|^data:|^\//.test(ic)) return ic;
+        try {
+          if (typeof mod?.assetUrl === 'function') return mod.assetUrl(ic);
+        } catch {}
+        return '';
+      };
+
+      const INTEGRITY_KEY = 'nv_gh_integrity_v1';
+      let lastTradeOrBreakthroughAt = 0;
+      const stripIntegrityMarker = (s) => String(s || '').replace(/\s*\[(DC|D|C)\]/g, '').trim();
+      const loadIntegrityMap = () => {
+        try {
+          const raw = localStorage.getItem(INTEGRITY_KEY);
+          const obj = raw ? JSON.parse(raw) : {};
+          return obj && typeof obj === 'object' ? obj : {};
+        } catch {
+          return {};
+        }
+      };
+      const saveIntegrityMap = (obj) => {
+        try { localStorage.setItem(INTEGRITY_KEY, JSON.stringify(obj)); } catch {}
+      };
+      const detectPlayerBadges = (st) => {
+        const run = st?.run;
+        const nv = run?.nhanVat;
+        if (!run || !nv) return { dev: false, cheat: false, reason: '' };
+        const dev = Boolean(run.devUsed || run.dev?.infinite || run.dev?.immortal);
+        const runKey = `${String(run.seed ?? '')}|${String(nv.ten ?? '')}|${String(nv.gioiTinh ?? '')}|${String(nv.xuatThan ?? '')}`;
+        const nam = Number(run.nam) || 0;
+        const lt = Number(nv.linhThach);
+        const cg = Number(nv.canhGioi);
+        const tcg = Number(nv.tieuCanhGioi) || 0;
+        const csSrc = nv.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
+        const statKeys = ['than_thuc', 'can_cot', 'ngo_tinh', 'khi_van', 'than_phap', 'dao_tam'];
+        const curStats = {};
+        let badValue = false;
+        for (const k of statKeys) {
+          const v = Number(csSrc[k] ?? 0);
+          if (!Number.isFinite(v) || v < 0) badValue = true;
+          curStats[k] = Number.isFinite(v) ? v : 0;
+        }
+        if (!Number.isFinite(lt) || lt < 0) badValue = true;
+        if (!Number.isFinite(cg) || cg < 0 || cg > 8) badValue = true;
+        const hpVal = Number(nv.khiHuyet);
+        if (nv.khiHuyet !== undefined && (!Number.isFinite(hpVal) || hpVal < 0)) badValue = true;
+
+        let totalBag = 0;
+        if (nv.tuiDo && typeof nv.tuiDo === 'object') {
+          for (const q of Object.values(nv.tuiDo)) {
+            const nq = Number(q) || 0;
+            if (nq > 0) totalBag += nq;
+          }
+        }
+
+        const store = loadIntegrityMap();
+        let rec = store[runKey];
+        if (!rec || typeof rec !== 'object' || (Number(rec.nam) || 0) > nam) {
+          rec = { nam, cg, tcg, lt: Number.isFinite(lt) ? lt : 0, totalBag, stats: curStats, cheat: false, reason: '' };
+        }
+        if (rec.cg !== cg || rec.tcg !== tcg) {
+          lastTradeOrBreakthroughAt = Date.now();
+        }
+        let cheat = Boolean(rec.cheat);
+        let reason = String(rec.reason || '');
+        if (!cheat && badValue) {
+          cheat = true;
+          reason = 'Chỉ số hoặc tài nguyên âm/không hợp lệ.';
+        }
+        const noActiveWindow =
+          !run.tran &&
+          !st.enc &&
+          !run.active &&
+          !run.longAction &&
+          !run.kiep &&
+          !(typeof activeTrade !== 'undefined' && activeTrade) &&
+          (Date.now() - lastTradeOrBreakthroughAt > 15000);
+        if (!cheat && rec.nam === nam && noActiveWindow) {
+          for (const k of statKeys) {
+            if (curStats[k] - (Number(rec.stats?.[k]) || 0) > 50) {
+              cheat = true;
+              reason = 'Chỉ số tăng bất thường trong cùng năm.';
+              break;
+            }
+          }
+          if (!cheat && totalBag - (Number(rec.totalBag) || 0) > 50) {
+            cheat = true;
+            reason = 'Vật phẩm túi đồ tăng bất thường trong cùng năm.';
+          }
+          if (!cheat && Number.isFinite(lt) && (lt - (Number(rec.lt) || 0) > 500000) && totalBag >= (Number(rec.totalBag) || 0)) {
+            cheat = true;
+            reason = 'Linh thạch tăng bất thường trong cùng năm.';
+          }
+        }
+        store[runKey] = {
+          nam,
+          cg,
+          tcg,
+          lt: Number.isFinite(lt) ? lt : 0,
+          totalBag,
+          stats: curStats,
+          cheat,
+          reason,
+        };
+        saveIntegrityMap(store);
+        return { dev, cheat, reason };
+      };
+      const encodeBadgeName = (baseTaggedName, badges) => {
+        const clean = stripIntegrityMarker(baseTaggedName);
+        const code = (badges?.dev ? 'D' : '') + (badges?.cheat ? 'C' : '');
+        if (!code) return clean.slice(0, 40);
+        const suffix = ` [${code}]`;
+        const maxBase = Math.max(4, 40 - suffix.length);
+        const m = clean.match(/^(.*?)(#\d{4})$/);
+        if (m && m[1]) {
+          const basePart = m[1].slice(0, Math.max(1, maxBase - m[2].length));
+          return `${basePart}${m[2]}${suffix}`;
+        }
+        return `${clean.slice(0, maxBase)}${suffix}`;
+      };
 
       const readPlayerSnapshot = (includeCombat = false) => {
         const st = safeState(tt);
@@ -640,45 +832,7 @@
         const duelRecord = `${dStats.w} thắng · ${dStats.l} thua`;
 
         const chiSoSrc = nv?.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
-        const getBaseArtFns = () => {
-          try {
-            const artEntry = globalThis.__tuTienPatch?.['hud/art/assets'];
-            if (artEntry && typeof artEntry[1] === 'function') {
-              const names = String(artEntry[0] || '').split(',').map((x) => x.trim());
-              const vals = artEntry[1]();
-              const iconIdx = names.indexOf('itemIcon');
-              const artIdx = names.indexOf('itemArt');
-              return {
-                itemIcon: iconIdx >= 0 && typeof vals[iconIdx] === 'function' ? vals[iconIdx] : null,
-                itemArt: artIdx >= 0 && typeof vals[artIdx] === 'function' ? vals[artIdx] : null,
-              };
-            }
-          } catch {}
-          return { itemIcon: null, itemArt: null };
-        };
-        const baseArtFns = getBaseArtFns();
-        const resolveIconUrl = (def, itemId) => {
-          const idStr = String(itemId || def?.id || '');
-          if (baseArtFns.itemArt && def) {
-            try {
-              const artObj = baseArtFns.itemArt(def, content);
-              if (artObj && typeof artObj.src === 'string' && artObj.src) return artObj.src;
-            } catch {}
-          }
-          if (idStr && baseArtFns.itemIcon) {
-            try {
-              const url = baseArtFns.itemIcon(idStr);
-              if (typeof url === 'string' && url) return url;
-            } catch {}
-          }
-          const ic = typeof def?.anh === 'string' ? def.anh : (typeof def?.icon === 'string' ? def.icon : '');
-          if (!ic) return '';
-          if (/^https?:|^data:|^\//.test(ic)) return ic;
-          try {
-            if (typeof mod?.assetUrl === 'function') return mod.assetUrl(ic);
-          } catch {}
-          return '';
-        };
+        // resolveIconUrl hoisted to shared scope below
         const mapDetailFromDef = (itemId, extra) => {
           const def = content?.items?.get?.(itemId);
           const iName = String(def?.ten || '').trim();
@@ -905,12 +1059,25 @@
           trangBi,
           nguLinh,
           duelRecord,
+          badges: (() => {
+            const b = detectPlayerBadges(st);
+            const arr = [];
+            if (b.dev) arr.push('DevPanel');
+            if (b.cheat) arr.push('Cheat');
+            return arr;
+          })(),
+          badgeReason: (() => {
+            const b = detectPlayerBadges(st);
+            return b.cheat ? b.reason : '';
+          })(),
         };
 
+        const myBadges = detectPlayerBadges(st);
+        const badgedName = encodeBadgeName(name, myBadges);
         const result = {
           id: getClientId(),
           rawName,
-          name,
+          name: badgedName,
           realm: shortRealm,
           fullRealm,
           remoteNv,
@@ -1157,6 +1324,28 @@
             color: #8a5e2f;
             font-weight: 600;
             margin-right: 4px;
+          }
+          .nv-gh-badge {
+            display: inline-flex;
+            align-items: center;
+            font-size: 9.5px;
+            font-weight: 700;
+            line-height: 1.1;
+            padding: 1px 4px;
+            border-radius: 3px;
+            margin-left: 4px;
+            vertical-align: middle;
+            letter-spacing: 0.02em;
+          }
+          .nv-gh-badge.dev {
+            background: rgba(184, 134, 45, 0.22);
+            color: #7c5210;
+            border: 1px solid rgba(168, 120, 36, 0.55);
+          }
+          .nv-gh-badge.cheat {
+            background: rgba(155, 36, 28, 0.18);
+            color: #8a1d16;
+            border: 1px solid rgba(155, 36, 28, 0.55);
           }
           .nv-gh-tag {
             font-size: 0.85em;
@@ -2053,9 +2242,16 @@
       panel.appendChild(head);
       const partyBar = document.createElement('div');
       partyBar.className = 'nv-gh-party-bar';
+      const trustNote = document.createElement('div');
+      trustNote.style.cssText = 'font-size:10.5px;color:#6f5b43;padding:3px 10px;background:rgba(245,235,212,0.85);border-bottom:1px solid #d6c4a4;';
+      trustNote.textContent = 'Số liệu nhân vật lưu trên máy từng đạo hữu — hãy xem Hồ Sơ trước khi tỉ thí hoặc trao đổi.';
       panel.appendChild(statusBar);
+      panel.appendChild(trustNote);
       panel.appendChild(partyBar);
+      const pairInviteBar = document.createElement('div');
+      pairInviteBar.className = 'nv-gh-invite-bar';
       panel.appendChild(inviteBar);
+      panel.appendChild(pairInviteBar);
       panel.appendChild(list);
       panel.appendChild(duelOverlay);
       panel.appendChild(whisperBar);
@@ -2692,6 +2888,10 @@
             if (!str) return '';
             return /^[a-z0-9_]+(\.[a-z0-9_]+)+$/i.test(str) || /^[a-z0-9]+_[a-z0-9_]+$/i.test(str) ? '' : str;
           };
+          if (Array.isArray(rNv?.badges) && rNv.badges.length > 0) {
+            const bTxt = rNv.badges.join(' · ') + (rNv.badgeReason ? ` (${rNv.badgeReason})` : '');
+            bodyWrap.appendChild(mkRow('Ghi nhận', bTxt));
+          }
           bodyWrap.appendChild(mkSec('Cơ bản'));
           const basicRows = [
             ['Cảnh giới', profile?.fullRealm || rNv?.fullRealm || s.realm || profile?.realm || '—'],
@@ -2990,7 +3190,7 @@
           const chip = document.createElement('span');
           chip.className = 'nv-gh-party-chip';
           const lbl = document.createElement('span');
-          lbl.textContent = `${m.name}${m.realm ? ' · ' + m.realm : ''}`;
+          const hpTxt = m.combatSnapshot?.khiHuyetToiDa ? ` · KH ${m.combatSnapshot.khiHuyet ?? m.combatSnapshot.khiHuyetToiDa}/${m.combatSnapshot.khiHuyetToiDa}` : ''; lbl.textContent = `${m.name}${m.realm ? ' · ' + m.realm : ''}${hpTxt}`;
           const kickBtn = document.createElement('button');
           kickBtn.type = 'button';
           kickBtn.title = 'Mời ra';
@@ -3088,8 +3288,13 @@
       };
 
       const showPairInviteCard = (text, onAccept, onDecline) => {
-        inviteBar.textContent = '';
-        inviteBar.classList.add('open');
+        pairInviteBar.textContent = '';
+        pairInviteBar.classList.add('show');
+        if (!panel.classList.contains('open')) {
+          panel.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          positionPanelBelowHud();
+        }
         const txt = document.createElement('span');
         txt.textContent = text;
         const okBtn = document.createElement('button');
@@ -3101,14 +3306,14 @@
         noBtn.className = 'nv-gh-duel-btn';
         noBtn.textContent = 'Từ chối';
         const clearCard = () => {
-          inviteBar.classList.remove('open');
-          inviteBar.textContent = '';
+          pairInviteBar.classList.remove('show');
+          pairInviteBar.textContent = '';
         };
         okBtn.addEventListener('click', () => { clearCard(); onAccept(); });
         noBtn.addEventListener('click', () => { clearCard(); onDecline(); });
-        inviteBar.appendChild(txt);
-        inviteBar.appendChild(okBtn);
-        inviteBar.appendChild(noBtn);
+        pairInviteBar.appendChild(txt);
+        pairInviteBar.appendChild(okBtn);
+        pairInviteBar.appendChild(noBtn);
       };
 
       const handlePartyMsg = (fromId, partyId, raw) => {
@@ -3122,8 +3327,8 @@
         if (kind === 'party_invite') {
           const fromName = String(msg.fromName || msg.snapshot?.ten || 'Đạo hữu');
           const realm = String(msg.snapshot?.fullRealm || '');
-          if (partyMembers.length >= MAX_PARTY_ALLIES) {
-            sendRelay(`party:${partyId}`, fromId, { kind: 'party_decline', partyId, reason: 'Đội hình đã đầy.' });
+          if (partyMembers.length >= MAX_PARTY_ALLIES || (partyMembers.length > 0 && currentPartyId && currentPartyId !== partyId)) {
+            sendRelay(`party:${partyId}`, fromId, { kind: 'party_decline', partyId, reason: 'Đạo hữu đang ở trong đội khác hoặc đội hình đã đầy.' });
             return;
           }
           showPairInviteCard(
@@ -3238,13 +3443,27 @@
 
         const tradable = getTradableInventory(nv, content);
         const availMap = new Map(tradable.map((x) => [x.id, x.avail]));
-        const myLt = Math.max(0, Math.floor(Number(tradeObj.myOffer?.linhThach) || 0));
+        const rawMyLt = Number(tradeObj.myOffer?.linhThach ?? 0);
+        if (!Number.isInteger(rawMyLt) || rawMyLt < 0 || rawMyLt > 1e12) {
+          return { ok: false, reason: 'Số Linh thạch không hợp lệ.' };
+        }
+        const myLt = rawMyLt;
         const curLt = Math.max(0, Math.floor(Number(nv.linhThach) || 0));
         if (myLt > curLt) return { ok: false, reason: 'Linh thạch không đủ.' };
         for (const it of (tradeObj.myOffer?.items || [])) {
-          const qty = Math.floor(Number(it.qty) || 0);
-          if (qty <= 0 || qty > (availMap.get(it.id) || 0)) {
-            return { ok: false, reason: `Không đủ vật phẩm để giao dịch (${it.id}).` };
+          const qty = Number(it?.qty);
+          if (!it?.id || !content?.items?.has?.(it.id) || !Number.isInteger(qty) || qty <= 0 || qty > 1e7 || qty > (availMap.get(it.id) || 0)) {
+            return { ok: false, reason: 'Vật phẩm hoặc số lượng không hợp lệ.' };
+          }
+        }
+        const rawPeerLt = Number(tradeObj.peerOffer?.linhThach ?? 0);
+        if (!Number.isInteger(rawPeerLt) || rawPeerLt < 0 || rawPeerLt > 1e12) {
+          return { ok: false, reason: 'Số Linh thạch của đối phương không hợp lệ.' };
+        }
+        for (const it of (tradeObj.peerOffer?.items || [])) {
+          const qty = Number(it?.qty);
+          if (!it?.id || !content?.items?.has?.(it.id) || !Number.isInteger(qty) || qty <= 0 || qty > 1e7) {
+            return { ok: false, reason: 'Vật phẩm của đối phương không hợp lệ.' };
           }
         }
 
@@ -3276,6 +3495,7 @@
         const peerLt = Math.max(0, Math.floor(Number(tradeObj.peerOffer?.linhThach) || 0));
         nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) + peerLt);
 
+        lastTradeOrBreakthroughAt = Date.now();
         return { ok: true, gaveLt: myLt, gotLt: peerLt, gotItems: (tradeObj.peerOffer?.items || []).length };
       };
 
@@ -3382,11 +3602,23 @@
             ltIn.min = '0';
             ltIn.max = String(Math.max(0, Math.floor(Number(nv.linhThach) || 0)));
             ltIn.value = String(offer.linhThach || 0);
-            ltIn.addEventListener('change', () => {
+            let ltTimer = null;
+            const applyLt = () => {
+              if (!activeTrade) return;
               const cap = Math.max(0, Math.floor(Number(nv.linhThach) || 0));
               const v = Math.max(0, Math.min(cap, Math.floor(Number(ltIn.value) || 0)));
-              activeTrade.myOffer.linhThach = v;
-              pushTradeUpdate();
+              if (v !== activeTrade.myOffer.linhThach) {
+                activeTrade.myOffer.linhThach = v;
+                pushTradeUpdate();
+              }
+            };
+            ltIn.addEventListener('input', () => {
+              if (ltTimer) clearTimeout(ltTimer);
+              ltTimer = setTimeout(applyLt, 250);
+            });
+            ltIn.addEventListener('change', () => {
+              if (ltTimer) { clearTimeout(ltTimer); ltTimer = null; }
+              applyLt();
             });
             ltRow.appendChild(ltIn);
           } else {
@@ -3416,7 +3648,7 @@
           empty.textContent = 'Không có vật phẩm nào có thể trao đổi.';
           pList.appendChild(empty);
         } else {
-          for (const item of tradable.slice(0, 40)) {
+          for (const item of tradable) {
             const pb = document.createElement('button');
             pb.type = 'button';
             pb.className = 'nv-gh-trade-pick-btn';
@@ -3969,6 +4201,8 @@
           };
           sock.onclose = () => {
             if (ws !== sock) return;
+            try { tt.__nvStopPvpAuto?.(); } catch {}
+            try { if (activeTrade) { closeTradeModal(false); showNote('Mất kết nối — giao dịch đã hủy, không trừ vật phẩm hay Linh thạch.'); } } catch {}
             ws = null;
             if (!blockedByServer) setStatus(false, 'Tạm chưa thông truyền âm');
             renderMessages();

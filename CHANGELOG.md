@@ -11,6 +11,23 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.6.2]
+
+### Thêm mới
+- Hiển thị nhãn **DevPanel** (khi nhân vật từng mở bảng thử nghiệm) và **Cheat** (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.
+
+### Sửa lỗi
+- Sửa lỗi thanh lời mời **Mời đội** và **Trao đổi** không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời **Tỉ thí**.
+
+## [1.6.1]
+
+### Thay đổi
+- Hiển thị thêm Khí huyết của đồng đội trên thanh **Đội hình**, tự động từ chối lời mời trùng khi đã lập đủ đội hoặc đang ở trong đội khác.
+- Bổ sung kiểm tra tính hợp lệ cho vật phẩm, số lượng và Linh thạch khi giao dịch.
+
+### Sửa lỗi
+- Sửa lỗi khung **Trao đổi** không hiển thị danh sách vật phẩm và không thể xác nhận khi túi có đồ.
+
 ## [1.6.0]
 
 ### Thêm mới
