@@ -134,9 +134,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.6.2',
+      version: 'v1.6.3',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi đứng trận khi vào giao tranh cùng đồng đội ở tính năng Mời đội.',
+        'Hiển thị đúng chân dung thủy mặc và hình tượng tu sĩ của đồng đội trên thanh lượt và sân đấu.',
+        'Khắc phục cảnh báo nạp dữ liệu địa điểm khi khởi động bản đồ.',
+      ],
+    },
+    {
+      version: 'v1.6.2',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi thanh lời mời Mời đội và Trao đổi không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời Tỉ thí.',
         'Hiển thị nhãn DevPanel (khi nhân vật từng mở bảng thử nghiệm) và Cheat (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.',
@@ -302,7 +312,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.6.2');
+      const MOD_VERSION = String(mod?.version || '1.6.3');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -3135,21 +3145,42 @@
             }));
           }
         } catch {}
+        const phapLucNum = Math.max(1, Math.round(Number(String(s.phapLuc || '10').replace(/[^\d.,]/g, '').replace(',', '.')) || 10));
+        const llMoiLuot = Math.max(0, Math.round(Number(nv?.linhLucMoiLuot ?? 0) * 10) / 10);
+        const normSkill = (c) => ({
+          id: String(c?.id || 'chieu.co_ban').slice(0, 48),
+          ten: String(c?.ten || 'Chân Nguyên Kích').slice(0, 32),
+          dang: String(c?.dang || 'cong'),
+          scope: String(c?.scope || 'single'),
+          effects: Array.isArray(c?.effects) ? c.effects : [],
+          uy: Math.max(1, Math.round(Number(c?.uy) || Math.max(15, Math.round(hpMax * 0.12)))),
+          phi: Math.max(0, Math.round(Number(c?.phi ?? c?.linhLuc) || 0)),
+          linhLuc: Math.max(0, Math.round(Number(c?.linhLuc ?? c?.phi) || 0)),
+          hoi: Math.max(0, Math.round(Number(c?.hoi) || 0)),
+          he: Array.isArray(c?.he) && c.he.length ? c.he.slice(0, 2).map(String) : ['vo_sac'],
+        });
+        chieu = chieu.map(normSkill);
         if (!chieu.length) {
-          chieu = [{ id: 'chieu.co_ban', ten: 'Chân Nguyên Kích', uy: Math.max(15, Math.round(hpMax * 0.12)), phi: 0, hoi: 0, he: ['vo_sac'] }];
+          chieu = [normSkill({ id: 'chieu.co_ban', ten: 'Chân Nguyên Kích', uy: Math.max(15, Math.round(hpMax * 0.12)), phi: 0, linhLuc: 0, hoi: 0, he: ['vo_sac'] })];
         }
         return {
-          ten: String(snap.name || 'Đạo hữu').slice(0, 40),
+          ten: String(stripIntegrityMarker(snap.name) || 'Đạo hữu').slice(0, 40),
           canh_gioi: Number(nv.canhGioi) || 0,
           tieu_canh_gioi: Number(nv.tieuCanhGioi) || 0,
           fullRealm: String(snap.fullRealm || snap.realm || '').slice(0, 40),
+          gioiTinh: nv?.gioiTinh === 'nu' ? 'nu' : 'nam',
+          duong: nv?.path === 'ta' ? 'ta' : (nv?.path === 'chinh' ? 'chinh' : ''),
+          school: String(nv?.daoThong || ''),
           khiHuyet: hp,
           khiHuyetToiDa: hpMax,
+          phapLuc: phapLucNum,
           linhLuc: ll,
           linhLucToiDa: llMax,
+          linhLucMoiLuot: llMoiLuot,
+          toc: spd,
           thanPhap: spd,
           hoThe: hoThePct,
-          he: Array.isArray(nv?.linhCan?.he) ? nv.linhCan.he.slice(0, 2).map(String) : ['vo_sac'],
+          he: Array.isArray(nv?.linhCan?.he) && nv.linhCan.he.length ? nv.linhCan.he.slice(0, 2).map(String) : ['vo_sac'],
           chieu,
         };
       };
@@ -3255,32 +3286,63 @@
           const hp = Math.max(1, Math.min(hpMax, Number(cs.khiHuyet) || hpMax));
           const llMax = Math.max(0, Number(cs.linhLucToiDa) || 20);
           const ll = Math.max(0, Math.min(llMax, Number(cs.linhLuc) || llMax));
-          tran.dongMinh.push({
+          const cgNum = Number(cs.canh_gioi ?? cs.canhGioi) || 0;
+          const spdNum = Math.max(1, Number(cs.toc ?? cs.thanPhap) || 10);
+          const normUnitSkill = (c) => ({
+            id: String(c?.id || 'chieu.co_ban').slice(0, 48),
+            ten: String(c?.ten || 'Chân Nguyên Kích').slice(0, 32),
+            dang: String(c?.dang || 'cong'),
+            scope: String(c?.scope || 'single'),
+            effects: Array.isArray(c?.effects) ? c.effects : [],
+            uy: Math.max(1, Math.round(Number(c?.uy) || Math.max(15, Math.round(hpMax * 0.12)))),
+            phi: Math.max(0, Math.round(Number(c?.phi ?? c?.linhLuc) || 0)),
+            linhLuc: Math.max(0, Math.round(Number(c?.linhLuc ?? c?.phi) || 0)),
+            hoi: Math.max(0, Math.round(Number(c?.hoi) || 0)),
+            he: Array.isArray(c?.he) && c.he.length ? c.he.slice(0, 2).map(String) : ['vo_sac'],
+          });
+          const rawSkills = Array.isArray(cs.chieu) && cs.chieu.length
+            ? cs.chieu.map(normUnitSkill)
+            : [normUnitSkill({ id: 'chieu.co_ban', ten: 'Chân Nguyên Kích', uy: Math.max(15, Math.round(hpMax * 0.12)), phi: 0, linhLuc: 0, hoi: 0, he: ['vo_sac'] })];
+          const unitObj = {
             ma,
             id: sid,
-            ten: String(cs.ten || member.name || 'Đồng hành'),
+            ten: String(stripIntegrityMarker(cs.ten || member.name) || 'Đồng hành'),
+            loai: 'tu_si',
+            muc: 'thuong',
+            gioiTinh: cs.gioiTinh === 'nu' ? 'nu' : 'nam',
             phe: 'ta',
             allyKind: 'summon',
             expiresIn: 0,
             noCapture: true,
-            canhGioi: Number(cs.canh_gioi) || 0,
+            canhGioi: cgNum,
+            canh_gioi: cgNum,
             tieuCanhGioi: Number(cs.tieu_canh_gioi) || 0,
             khiHuyet: hp,
             khiHuyetToiDa: hpMax,
             khiHuyetThapNhat: hp,
+            phapLuc: Math.max(1, Number(cs.phapLuc ?? cs.cong) || 10),
             linhLuc: ll,
             linhLucToiDa: llMax,
-            thanPhap: Math.max(1, Number(cs.thanPhap) || 10),
+            linhLucMoiLuot: Math.max(0, Number(cs.linhLucMoiLuot) || 0),
+            toc: spdNum,
+            thanPhap: spdNum,
             hoThe: Math.max(0, Math.min(80, Number(cs.hoThe) || 0)),
             hoThuan: 0,
+            shieldTurns: 0,
+            danLuotNay: false,
+            slowed: {},
+            controlApplied: false,
+            daDanhThuong: false,
             nga: false,
             statuses: [],
             doDung: [],
+            hoi: {},
             he: Array.isArray(cs.he) && cs.he.length ? cs.he : ['vo_sac'],
-            chieu: Array.isArray(cs.chieu) && cs.chieu.length
-              ? cs.chieu
-              : [{ id: 'chieu.co_ban', ten: 'Chân Nguyên Kích', uy: Math.max(15, Math.round(hpMax * 0.12)), phi: 0, hoi: 0, he: ['vo_sac'] }],
-          });
+            chieu: rawSkills,
+          };
+          if (cs.duong) unitObj.duong = String(cs.duong);
+          if (cs.school) unitObj.school = String(cs.school);
+          tran.dongMinh.push(unitObj);
           added++;
         }
         tran._nvPartyInjected = true;
@@ -14668,7 +14730,8 @@ const createTrackCSystems = (tt) => {
 
     mod.modify('placeActivities', ({ slot, list, value }) => {
       const arr = Array.isArray(value ?? list) ? [...(value ?? list)] : [];
-      const content = tt.content;
+      let content = null;
+      try { content = tt.content; } catch { return arr; }
       const st = safeState(tt);
       const world = getWorld(tt, st);
       if (!world || !content?.encounters || !slot) return arr;

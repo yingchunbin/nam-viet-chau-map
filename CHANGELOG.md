@@ -11,6 +11,13 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.6.3]
+
+### Sửa lỗi
+- Sửa lỗi đứng trận khi vào giao tranh cùng đồng đội ở tính năng **Mời đội**.
+- Hiển thị đúng chân dung thủy mặc và hình tượng tu sĩ của đồng đội trên thanh lượt và sân đấu.
+- Khắc phục cảnh báo nạp dữ liệu địa điểm khi khởi động bản đồ.
+
 ## [1.6.2]
 
 ### Thêm mới
