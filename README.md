@@ -1,13 +1,14 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.0.1-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.1.0-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
 [![Ngôn ngữ](https://img.shields.io/badge/ngôn%20ngữ-Tiếng%20Việt-f4a261?style=flat-square)](#)
 
+> **Lưu ý khi sử dụng template:** Thay toàn bộ `yingchunbin` trong file này (và trong `.github/ISSUE_TEMPLATE/config.yml`) bằng tên tài khoản GitHub của bạn một lần duy nhất trước khi đẩy lên repo.
 
-**Nam Việt Tu Tiên** là bản mở rộng quy mô lớn đưa người chơi vào thế giới **Nam Việt Châu** trải dài từ Ải Nam Quan tới Cà Mau, Hoàng Sa và Trường Sa — mang đậm phong vị đất Việt với 5 vùng miền liền mạch (**Đại Việt Cổ Quốc**, **Hoan Châu Thuận Hóa**, **Đại Ngàn Tây Nguyên**, **Gia Định Cửu Long**, **Nam Hải Hải Đảo**) và 12 tuyến hải trình kết nối lục địa với quần đảo xa.
+**Nam Việt Tu Tiên** (`nam_viet`) là bản mở rộng quy mô lớn đưa người chơi vào thế giới **Nam Việt Châu** trải dài từ Ải Nam Quan tới Cà Mau, Hoàng Sa và Trường Sa — mang đậm phong vị đất Việt với 5 vùng miền liền mạch (**Đại Việt Cổ Quốc**, **Hoan Châu Thuận Hóa**, **Đại Ngàn Tây Nguyên**, **Gia Định Cửu Long**, **Nam Hải Hải Đảo**) và 12 tuyến hải trình kết nối lục địa với quần đảo xa.
 
 ---
 
@@ -51,9 +52,9 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 
 | Đại cảnh giới | Thọ nguyên | Tu vi mỗi tiểu cảnh | Tỷ lệ đột phá | Năm xung kích | Tốc độ / Tầm đi lại | Cách di chuyển |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Luyện Hư** | 4.500 năm | 12.000 | 6% | 25 năm | 45 / 600 | Phá không độn |
-| **Hợp Thể** | 9.000 năm | 32.000 | 4% | 50 năm | 80 / 850 | Xé rách hư không |
-| **Đại Thừa** | 18.000 năm | 80.000 | 3% | 100 năm | 140 / 1.200 | Ngự đạo nhi hành |
+| **Luyện Hư** | 4.500 năm | 12.000 | 4% | 25 năm | 45 / 600 | Phá không độn |
+| **Hợp Thể** | 9.000 năm | 32.000 | 3% | 50 năm | 80 / 850 | Xé rách hư không |
+| **Đại Thừa** | 18.000 năm | 80.000 | 2% | 100 năm | 140 / 1.200 | Ngự đạo nhi hành |
 
 Đi kèm 3 phẩm cấp mới tương ứng:
 
@@ -73,6 +74,7 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 - Các vùng tân thủ được cân bằng an toàn, dễ tiếp cận.
 
 ### Hoạt động & Tính năng đặc sắc
+- **Kênh Thế Giới (Giang Hồ)**: Truyền âm trò chuyện cùng đạo hữu Nam Việt ngay trong giao diện game; chạm vào tên đạo hữu để xem thông tin hồ sơ hoặc nhắn mật. Có thể bật/tắt tùy ý trong phần cài đặt bản mở rộng (chỉ áp dụng cho bản đồ Nam Việt Tu Tiên).
 - **Mục Dã Lão Nhân (Thiên Cơ Lệnh)**: 207 nhiệm vụ (91 thu thập đặc sản, 48 cung ứng đan phù, 48 săn yêu, 10 dò la bí cảnh/địa danh, 5 mật thư đường biển, 5 hộ tống); 12 mốc thưởng chuỗi lớn + 2 mốc chu kỳ tăng dần theo cảnh giới; cửa hàng Đổi bảo vật (7 món); nhấn trực tiếp vào thanh tiến độ trên bản đồ để mở xem hướng dẫn ngay.
 - **Cửu Trùng Huyền Tháp**: 3 bậc (Hạ – Trung – Thượng) cùng chế độ vượt tháp vô tận, 7 hệ hộ tháp, dùng Phá Ải Lệnh (thua hoàn trả 1 lệnh), tích Tinh Thạch đổi 15 bảo vật quý ngay trong giao diện tháp.
 - **Sơn Hà Tàng Bảo Đồ**: 4 mảnh ghép chính + 3 mảnh vùng, 7 bản đồ chia 3 bậc, 90 điểm đào kho báu và 2 loại hạp bảo vật.

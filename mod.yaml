@@ -13,7 +13,7 @@ options:
     label: Kênh Thế Giới (Giang Hồ)
     type: bool
     default: true
-    hint: Bật để trò chuyện cùng đạo hữu qua Kênh Thế Giới. Tắt nếu muốn chơi ngoại tuyến hoàn toàn.
+    hint: Bật để truyền âm cùng đạo hữu qua Kênh Thế Giới. Tắt nếu muốn hành tẩu một mình.
 
 realms:
   - id: luyen_hu

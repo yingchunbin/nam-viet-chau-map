@@ -138,9 +138,9 @@
       date: '',
       open: true,
       items: [
-        'Ra mắt Kênh Thế Giới (Giang Hồ) kiểu võ lâm tích hợp sẵn máy chủ, mặc định bật (có thể tắt bằng công tắc trong màn cài mod).',
-        'Hỗ trợ trò chuyện thời gian thực (tối đa 30 tin gần nhất), chạm tên đạo hữu để Xem thông tin hồ sơ hoặc Nhắn mật.',
-        'Kênh Thế Giới chỉ áp dụng riêng cho bản đồ Nam Việt Tu Tiên.',
+        'Khai mở Kênh Thế Giới (Giang Hồ) — các đạo hữu Nam Việt nay có thể truyền âm trò chuyện, xem thông tin và nhắn mật ngay trong giao diện game.',
+        'Chạm vào tên đạo hữu trong khung truyền âm để Xem thông tin hồ sơ hoặc Nhắn mật.',
+        'Có thể bật hoặc tắt tùy ý trong phần cài đặt bản mở rộng. Chỉ áp dụng riêng cho bản đồ Nam Việt Tu Tiên.',
       ],
     },
     {
@@ -565,7 +565,7 @@
 
       const statusBar = document.createElement('div');
       statusBar.className = 'nv-gh-status';
-      statusBar.textContent = 'Chưa kết nối máy chủ';
+      statusBar.textContent = 'Tạm chưa thông truyền âm';
 
       const list = document.createElement('div');
       list.className = 'nv-gh-list';
@@ -578,7 +578,7 @@
       const input = document.createElement('input');
       input.type = 'text';
       input.maxLength = MAX_LEN;
-      input.placeholder = 'Nhập lời truyền âm (tối đa 250 ký tự)…';
+      input.placeholder = 'Nhập lời truyền âm…';
       const sendBtn = document.createElement('button');
       sendBtn.type = 'button';
       sendBtn.className = 'nv-gh-send';
@@ -650,7 +650,7 @@
           statusBar.textContent = text || 'Đã kết nối Kênh Thế Giới';
         } else {
           badge.textContent = 'Chưa kết nối';
-          statusBar.textContent = text || 'Chưa kết nối máy chủ';
+          statusBar.textContent = text || 'Tạm chưa thông truyền âm';
         }
       };
 
@@ -737,7 +737,7 @@
         mkItem('Xem thông tin', false, (tgt) => {
           if (!tgt) return;
           if (!sendJson({ type: 'inspect_req', targetId: tgt.id, targetName: tgt.name })) {
-            showNote('Chưa kết nối máy chủ.');
+            showNote('Tạm thời chưa thông truyền âm.');
           }
         });
         mkItem('Nhắn mật', false, (tgt) => {
@@ -766,7 +766,7 @@
           empty.className = 'nv-gh-msg sys';
           empty.textContent = connected
             ? 'Chưa có lời truyền âm nào. Hãy mở lời trước.'
-            : 'Chưa kết nối máy chủ. Vui lòng thử lại sau.';
+            : 'Tạm thời chưa thông truyền âm. Xin thử lại sau.';
           list.appendChild(empty);
           return;
         }
@@ -823,7 +823,7 @@
           try { ws.onclose = null; ws.onerror = null; ws.onmessage = null; ws.close(); } catch {}
           ws = null;
         }
-        setStatus(false, 'Chưa kết nối máy chủ');
+        setStatus(false, 'Tạm chưa thông truyền âm');
       };
 
       const connect = () => {
@@ -836,12 +836,12 @@
         }
         const url = readServerUrl();
         if (!isValidWsUrl(url)) {
-          setStatus(false, 'Chưa kết nối máy chủ');
+          setStatus(false, 'Tạm chưa thông truyền âm');
           renderMessages();
           return;
         }
         if (typeof WebSocket === 'undefined') {
-          setStatus(false, 'Trình duyệt không hỗ trợ WebSocket');
+          setStatus(false, 'Không thể mở truyền âm trên thiết bị này');
           return;
         }
         setStatus(false, 'Đang kết nối…');
@@ -899,7 +899,7 @@
               const code = String(data.code || '');
               if (code === 'unsupported_mod' || /unsupported_mod/i.test(String(data.message || ''))) {
                 blockedByServer = true;
-                const msg = 'Máy chủ chỉ hỗ trợ bản đồ Nam Việt (phiên bản không tương thích hoặc khác mod).';
+                const msg = 'Kênh Giang Hồ chỉ mở cho đạo hữu đang hành tẩu tại bản đồ Nam Việt Tu Tiên.';
                 setStatus(false, msg);
                 showNote(msg);
                 try { sock.close(); } catch {}
@@ -910,12 +910,12 @@
           };
           sock.onerror = () => {
             if (ws !== sock) return;
-            setStatus(false, 'Chưa kết nối máy chủ');
+            setStatus(false, 'Tạm chưa thông truyền âm');
           };
           sock.onclose = () => {
             if (ws !== sock) return;
             ws = null;
-            if (!blockedByServer) setStatus(false, 'Chưa kết nối máy chủ');
+            if (!blockedByServer) setStatus(false, 'Tạm chưa thông truyền âm');
             renderMessages();
             if (!blockedByServer && panel.classList.contains('open') && isValidWsUrl(readServerUrl())) {
               reconnectTimer = setTimeout(connect, 10000);
@@ -923,7 +923,7 @@
           };
         } catch {
           ws = null;
-          setStatus(false, 'Chưa kết nối máy chủ');
+          setStatus(false, 'Tạm chưa thông truyền âm');
         }
       };
 
@@ -932,11 +932,11 @@
         if (!raw) return;
         const now = Date.now();
         if (now - lastSendAt < RATE_LIMIT_MS) {
-          showNote('Chờ 2 giây giữa mỗi lần gửi.');
+          showNote('Linh lực truyền âm cần hồi một nhịp trước khi gửi tiếp.');
           return;
         }
         if (!connected) {
-          showNote('Chưa kết nối máy chủ.');
+          showNote('Tạm thời chưa thông truyền âm.');
           return;
         }
         const snap = readPlayerSnapshot();

@@ -11,6 +11,21 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.1.0]
+
+### Thêm mới
+- Khai mở **Kênh Thế Giới (Giang Hồ)** — các đạo hữu Nam Việt nay có thể truyền âm trò chuyện, xem thông tin và nhắn mật ngay trong giao diện game.
+- Chạm vào tên đạo hữu trong khung truyền âm để **Xem thông tin** hồ sơ hoặc **Nhắn mật**.
+- Có thể bật hoặc tắt tùy ý trong phần cài đặt bản mở rộng. Chỉ áp dụng riêng cho bản đồ **Nam Việt Tu Tiên**.
+
+## [1.0.1]
+
+### Thay đổi
+- Tối ưu cân bằng toàn diện từ **Phàm Nhân** đến **Đại Thừa**, chỉnh mượt sức mạnh yêu thú và thủ lĩnh ở 3 đại cảnh giới mới (**Luyện Hư**, **Hợp Thể**, **Đại Thừa**).
+- Điều chỉnh tỷ lệ đột phá 3 đại cảnh giới mới thành **4% / 3% / 2%**, đồng thời cân đối lại đan phương và đan đột phá.
+- Đóng chênh lệch mua – bán bất hợp lý giữa các vùng miền và **Hắc Thị**, vẫn giữ đặc trưng sản vật từng nơi.
+- Đồng bộ lại phần thưởng **Thiên Cơ Lệnh**, **Cửu Trùng Huyền Tháp** và giá trị ghép mảnh **Sơn Hà Tàng Bảo Đồ**.
+
 ## [1.0.0]
 
 ### Thêm mới
