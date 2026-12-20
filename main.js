@@ -134,9 +134,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.1.1',
+      version: 'v1.1.2',
       date: '',
       open: true,
+      items: [
+        'Khắc phục lỗi hồ sơ đạo hữu hiển thị thiếu chỉ số khi xem thông tin trong Kênh Thế Giới (Giang Hồ).',
+        'Hiển thị đầy đủ Khí huyết, Pháp lực, Tốc độ, Hộ thể, Linh lực, Chiêu thức, Kinh mạch và Ngự linh.',
+      ],
+    },
+    {
+      version: 'v1.1.1',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi xem thông tin đạo hữu và nhắn mật trong Kênh Thế Giới (Giang Hồ).',
         'Hỗ trợ trọn vẹn nhắn mật với tên đạo hữu có khoảng trắng và xem nhanh hồ sơ bản thân.',
@@ -188,7 +197,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.1.1');
+      const MOD_VERSION = String(mod?.version || '1.1.2');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -305,28 +314,97 @@
       const readPlayerSnapshot = () => {
         const st = safeState(tt);
         const nv = st?.run?.nhanVat;
+        const content = st?.content || tt?.content;
         const cg = Number(nv?.canhGioi ?? 0);
         const realm = (typeof getRealmName === 'function' ? getRealmName(tt, cg) : '') || `CG ${cg}`;
         const rawName = readRawPlayerName(nv);
         const name = rawName ? formatTaggedName(rawName) : 'Đạo Hữu';
+        const fmtNum = (n) => {
+          try { return Math.round(n).toLocaleString('vi-VN'); } catch { return String(Math.round(n)); }
+        };
         const fmtPair = (cur, max) => {
-          if (typeof cur === 'number' && typeof max === 'number') return `${Math.round(cur)} / ${Math.round(max)}`;
-          if (typeof cur === 'number') return String(Math.round(cur));
-          if (typeof max === 'number') return String(Math.round(max));
+          if (Number.isFinite(cur) && Number.isFinite(max)) return `${fmtNum(cur)} / ${fmtNum(max)}`;
+          if (Number.isFinite(cur)) return fmtNum(cur);
+          if (Number.isFinite(max)) return fmtNum(max);
           return '—';
         };
+        let sheet = null;
+        try {
+          const sheetEntry = globalThis.__tuTienPatch?.['core/combat/sheet'];
+          if (sheetEntry && typeof sheetEntry[1] === 'function' && nv && content) {
+            const exports = sheetEntry[1]();
+            const names = String(sheetEntry[0] || '').split(',').map((x) => x.trim());
+            const pIdx = names.indexOf('playerSheet');
+            const playerSheetFn = pIdx >= 0 ? exports[pIdx] : null;
+            if (typeof playerSheetFn === 'function') sheet = playerSheetFn(nv, content);
+          }
+        } catch {}
+
+        let hudHp = '';
+        if (!sheet) {
+          try {
+            const bars = document.querySelectorAll('.hud-trang-thai .hud-thanh');
+            for (const bar of bars) {
+              if (String(bar.textContent || '').includes('Khí huyết')) {
+                const nums = String(bar.textContent || '').match(/[\d.,]+\s*\/\s*[\d.,]+/);
+                if (nums && nums[0]) { hudHp = nums[0].trim(); break; }
+              }
+            }
+          } catch {}
+        }
+
+        const khiHuyet = sheet
+          ? fmtPair(Number(sheet.hpOnEntry ?? sheet.maxHp), Number(sheet.maxHp))
+          : (hudHp || fmtPair(Number(nv?.khiHuyet), Number(nv?.khiHuyetToiDa ?? nv?.chiSo?.khiHuyet)));
+
+        const phapLuc = sheet && Number.isFinite(Number(sheet.spellPower))
+          ? fmtNum(Number(sheet.spellPower))
+          : '—';
+
+        const tocDo = sheet && Number.isFinite(Number(sheet.speed))
+          ? fmtNum(Number(sheet.speed))
+          : '—';
+
+        const hoThe = sheet && Number.isFinite(Number(sheet.guard))
+          ? `${Math.round(Number(sheet.guard) * 100)}%`
+          : '—';
+
+        const linhLuc = sheet && (Number.isFinite(Number(sheet.spiritPerTurn)) || Number.isFinite(Number(sheet.spiritMax)))
+          ? fmtPair(Number(sheet.spiritPerTurn), Number(sheet.spiritMax))
+          : '—';
+
+        const skillsArr = Array.isArray(sheet?.skills) ? sheet.skills : [];
+        let chieuThuc = '—';
+        if (skillsArr.length > 0) {
+          const preview = skillsArr.slice(0, 2).map((sk) => String(sk?.ten || sk?.name || '').trim()).filter(Boolean).join(', ');
+          chieuThuc = preview ? `${skillsArr.length} thức (${preview}${skillsArr.length > 2 ? '…' : ''})` : `${skillsArr.length} thức`;
+        } else {
+          chieuThuc = '0 thức';
+        }
+
         const kmArr = Array.isArray(nv?.kinhMach?.trangThai) ? nv.kinhMach.trangThai : [];
         const kmOpen = kmArr.filter((s) => s === 'thong').length;
-        const nguLinhCount = Array.isArray(nv?.nguLinh)
-          ? nv.nguLinh.length
-          : (nv?.nguLinh && typeof nv.nguLinh === 'object' ? Object.keys(nv.nguLinh).length : 0);
-        const chieuCount = Array.isArray(nv?.chieuThuc)
-          ? nv.chieuThuc.length
-          : (nv?.chieuThuc && typeof nv.chieuThuc === 'object' ? Object.keys(nv.chieuThuc).length : 0);
-        const statVal = (k1, k2) => {
-          const v = nv?.[k1] ?? nv?.chiSo?.[k1] ?? (k2 ? (nv?.[k2] ?? nv?.chiSo?.[k2]) : undefined);
-          return typeof v === 'number' ? String(Math.round(v)) : (typeof v === 'string' && v ? v : '—');
-        };
+        const kinhMach = kmArr.length > 0 ? `${kmOpen}/${kmArr.length} huyệt thông` : '—';
+
+        let nguLinh = 'Chưa mang';
+        try {
+          const petEntry = globalThis.__tuTienPatch?.['core/familiar/pet'];
+          let eqPet = null;
+          if (petEntry && typeof petEntry[1] === 'function' && st) {
+            const exports = petEntry[1]();
+            const names = String(petEntry[0] || '').split(',').map((x) => x.trim());
+            const eqIdx = names.indexOf('equippedPet');
+            const eqFn = eqIdx >= 0 ? exports[eqIdx] : null;
+            if (typeof eqFn === 'function') eqPet = eqFn(st);
+          }
+          if (eqPet) {
+            const pName = String(eqPet.ten || eqPet.name || '').trim()
+              || String(content?.items?.get?.(eqPet.id)?.ten || '').trim()
+              || 'Linh thú';
+            nguLinh = pName;
+          }
+        } catch {}
+
         return {
           id: getClientId(),
           rawName,
@@ -334,14 +412,14 @@
           realm,
           stats: {
             realm,
-            khiHuyet: fmtPair(nv?.khiHuyet, nv?.khiHuyetToiDa ?? nv?.chiSo?.khiHuyet),
-            phapLuc: fmtPair(nv?.phapLuc, nv?.phapLucToiDa ?? nv?.chiSo?.phapLuc),
-            tocDo: statVal('tocDo', 'thanPhap'),
-            hoThe: statVal('hoThe'),
-            linhLuc: fmtPair(nv?.linhLuc, nv?.linhLucToiDa ?? nv?.chiSo?.linhLuc),
-            chieuThuc: chieuCount > 0 ? `${chieuCount} thức` : '—',
-            kinhMach: kmArr.length > 0 ? `${kmOpen}/${kmArr.length} huyệt thông` : '—',
-            nguLinh: nguLinhCount > 0 ? `${nguLinhCount} linh thú` : '—',
+            khiHuyet,
+            phapLuc,
+            tocDo,
+            hoThe,
+            linhLuc,
+            chieuThuc,
+            kinhMach,
+            nguLinh,
           },
         };
       };

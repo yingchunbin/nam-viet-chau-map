@@ -11,6 +11,12 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.1.2]
+
+### Sửa lỗi
+- Khắc phục lỗi hồ sơ đạo hữu hiển thị thiếu chỉ số khi xem thông tin trong **Kênh Thế Giới (Giang Hồ)**.
+- Hiển thị đầy đủ **Khí huyết**, **Pháp lực**, **Tốc độ**, **Hộ thể**, **Linh lực**, **Chiêu thức**, **Kinh mạch** và **Ngự linh**.
+
 ## [1.1.1]
 
 ### Sửa lỗi
