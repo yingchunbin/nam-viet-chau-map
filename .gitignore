@@ -1,0 +1,42 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Biến môi trường & bí mật
+.env
+.env.*
+!.env.example
+
+# Logs & file tạm
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# File đóng gói tạm & thư mục build
+dist/
+build/
+*.zip
+*.zip.sha256
+
+# IDE
+.vscode/
+.idea/
