@@ -33,7 +33,8 @@
     chi_so:
       than_thuc: 3
       dao_tam: 2
-  mo_ta: Mặt trống đồng cổ khắc họa chim Lạc và mặt trời mười sáu tia, mỗi hồi trống gõ xuống làm chấn động thần hồn quần địch và phá tan hộ thể. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mặt trống đồng cổ khắc họa chim Lạc và mặt trời mười sáu tia, mỗi hồi trống gõ xuống làm chấn động thần hồn quần
+    địch và phá tan hộ thể. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_nt_thuan_thien_than_kiem
   ten: Thuận Thiên Thần Kiếm
   loai: phap_khi
@@ -69,7 +70,8 @@
     chi_so:
       than_phap: 3
       can_cot: 2
-  mo_ta: Bảo kiếm truyền thuyết mang theo thiên mệnh sơn hà Đại Việt, lưỡi kiếm ánh lên kim lôi sắc bén, một trảm chém đứt mọi chướng ngại trên đạo đồ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bảo kiếm truyền thuyết mang theo thiên mệnh sơn hà Đại Việt, lưỡi kiếm ánh lên kim lôi sắc bén, một trảm chém đứt
+    mọi chướng ngại trên đạo đồ. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_nt_lac_long_linh_chau
   ten: Lạc Long Linh Châu
@@ -95,7 +97,8 @@
     chi_so:
       dao_tam: 1
       than_thuc: 1
-  mo_ta: Long châu huyền diệu ẩn chứa tinh hoa thủy thổ phương Nam, đeo bên mình giúp khí huyết cuồn cuộn bất tuyệt và đạo tâm kiên định trước thiên kiếp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Long châu huyền diệu ẩn chứa tinh hoa thủy thổ phương Nam, đeo bên mình giúp khí huyết cuồn cuộn bất tuyệt và đạo
+    tâm kiên định trước thiên kiếp. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_nt_hong_bang_thai_so_quyen
   ten: Hồng Bàng Thái Sơ Quyển
   loai: cong_phap
@@ -120,7 +123,8 @@
     chi_so:
       ngo_tinh: 2
       dao_tam: 1
-  mo_ta: Tâm pháp thượng cổ truyền từ thuở khai thiên lập địa đất Việt, đạo văn vô sắc tương dung mọi linh căn, giúp tu sĩ thấu hiểu bản nguyên và phá vỡ bình cảnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tâm pháp thượng cổ truyền từ thuở khai thiên lập địa đất Việt, đạo văn vô sắc tương dung mọi linh căn, giúp tu sĩ
+    thấu hiểu bản nguyên và phá vỡ bình cảnh. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_nt_nam_hai_chan_hoa
   ten: Nam Hải Chân Hỏa
   loai: di_hoa
@@ -134,7 +138,8 @@
   he:
   - hoa
   gia: 12000
-  mo_ta: Dị hỏa nghịch thiên sinh ra từ mạch dung nham đáy Nam Hải, ngọn lửa xanh tím không tắt qua vạn cổ, có thể dùng để luyện đan, rèn khí và thiêu đốt vạn vật. [Vật phẩm Mod Nam Việt]
+  mo_ta: Dị hỏa nghịch thiên sinh ra từ mạch dung nham đáy Nam Hải, ngọn lửa xanh tím không tắt qua vạn cổ, có thể dùng để
+    luyện đan, rèn khí và thiêu đốt vạn vật. [Vật phẩm Mod Nam Việt]
   kieu_di_hoa: soul
 - id: item.nam_viet_nt_bach_viet_can_khon_dan
   ten: Bách Việt Càn Khôn Đan
@@ -151,9 +156,14 @@
   - tho
   gia: 9000
   dung:
-  - tu_vi: 3
-  - heal: 3
-  mo_ta: Nghịch thiên linh đan luyện bằng bí pháp cổ xưa của Bách Việt, dược lực thuần hòa mà mãnh liệt, bỏ qua hoàn toàn dược kháng để bồi bổ tu vi và hồi phục thương tích. [Vật phẩm Mod Nam Việt]
+  - tu_vi: 12
+  - heal: 8
+  - tho_nguyen: 60
+  - stat:
+      can_cot: 3
+      dao_tam: 3
+  mo_ta: Nghịch thiên linh đan luyện bằng bí pháp cổ xưa của Bách Việt, dược lực thuần hòa mà mãnh liệt, bỏ qua hoàn toàn
+    dược kháng để bồi bổ tu vi và hồi phục thương tích. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_db_co_loa_than_no_an
   ten: Cổ Loa Thần Nỏ Ấn
   loai: phap_khi
@@ -184,7 +194,8 @@
     chi_so:
       than_phap: 3
       than_thuc: 2
-  mo_ta: Dị bảo Luyện Hư đúc theo hình dáng lẫy nỏ thần Cổ Loa, mỗi lần thúc động liền phóng ra vạn đạo kim phong tiễn khí xuyên thấu hộ giáp quần địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Dị bảo Luyện Hư đúc theo hình dáng lẫy nỏ thần Cổ Loa, mỗi lần thúc động liền phóng ra vạn đạo kim phong tiễn khí
+    xuyên thấu hộ giáp quần địch. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
 - id: item.nam_viet_db_linh_son_ngu_nhac_kinh
   ten: Linh Sơn Ngũ Nhạc Kính
@@ -206,7 +217,8 @@
     chi_so:
       can_cot: 2
       dao_tam: 2
-  mo_ta: Bảo kính tạc từ tinh thạch ngũ nhạc Linh Sơn, mặt gương phản chiếu sơn hà xã tắc giúp ngưng tụ thổ kim linh khí hộ thân và củng cố căn cơ Luyện Hư. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bảo kính tạc từ tinh thạch ngũ nhạc Linh Sơn, mặt gương phản chiếu sơn hà xã tắc giúp ngưng tụ thổ kim linh khí hộ
+    thân và củng cố căn cơ Luyện Hư. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_db_bach_viet_tinh_than_quyen
   ten: Bách Việt Tinh Thần Quyển
   loai: cong_phap
@@ -228,7 +240,8 @@
     chi_so:
       ngo_tinh: 3
       than_thuc: 3
-  mo_ta: Cổ quyển ghi chép bí pháp dẫn tinh lực sơn thủy Bách Việt vào kinh mạch, giúp tu sĩ Luyện Hư cảm ngộ thiên địa nhanh chóng và gia tăng cơ duyên đột phá. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ quyển ghi chép bí pháp dẫn tinh lực sơn thủy Bách Việt vào kinh mạch, giúp tu sĩ Luyện Hư cảm ngộ thiên địa nhanh
+    chóng và gia tăng cơ duyên đột phá. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_db_phu_dong_thiet_kiem
   ten: Phù Đổng Thiết Kiếm
   loai: phap_khi
@@ -263,7 +276,8 @@
     chi_so:
       can_cot: 4
       than_phap: 3
-  mo_ta: Thần kiếm rèn từ phần thiết tinh còn sót lại sau trận chiến Phù Đổng Thiên Vương, mang theo lôi hỏa cương liệt đủ chém rách đạo thể cường địch Hợp Thể. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thần kiếm rèn từ phần thiết tinh còn sót lại sau trận chiến Phù Đổng Thiên Vương, mang theo lôi hỏa cương liệt đủ
+    chém rách đạo thể cường địch Hợp Thể. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': cast
@@ -297,7 +311,8 @@
     chi_so:
       dao_tam: 2
       than_thuc: 2
-  mo_ta: Bảo châu ngưng tụ từ hải triều và hàn phong nơi quần đảo Hoàng Sa, trấn định thần hồn tu sĩ Hợp Thể, đẩy lùi tâm ma và gia trì hộ thể bất phá. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bảo châu ngưng tụ từ hải triều và hàn phong nơi quần đảo Hoàng Sa, trấn định thần hồn tu sĩ Hợp Thể, đẩy lùi tâm
+    ma và gia trì hộ thể bất phá. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_db_tan_vien_son_thanh_quyet
   ten: Tản Viên Sơn Thánh Quyết
   loai: cong_phap
@@ -321,7 +336,8 @@
       can_cot: 4
       dao_tam: 3
       ngo_tinh: 3
-  mo_ta: Tâm pháp tối cao truyền lại từ Sơn Thánh Tản Viên, lấy sơn nhạc làm gốc, mộc hỏa tương sinh, giúp tu sĩ Hợp Thể tôi luyện đạo khu và thăng hoa thần thông. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tâm pháp tối cao truyền lại từ Sơn Thánh Tản Viên, lấy sơn nhạc làm gốc, mộc hỏa tương sinh, giúp tu sĩ Hợp Thể tôi
+    luyện đạo khu và thăng hoa thần thông. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_db_lac_viet_thai_at_dinh
   ten: Lạc Việt Thái Ất Đỉnh
   loai: phap_khi
@@ -344,7 +360,8 @@
     chi_so:
       dao_tam: 4
       can_cot: 4
-  mo_ta: Thượng Tiên thần đỉnh khắc Thái Ất cổ văn của tộc Lạc Việt, tự sinh đạo vận tuần hoàn, che chở tu sĩ Đại Thừa trước thiên kiếp hủy diệt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thượng Tiên thần đỉnh khắc Thái Ất cổ văn của tộc Lạc Việt, tự sinh đạo vận tuần hoàn, che chở tu sĩ Đại Thừa trước
+    thiên kiếp hủy diệt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_db_cuu_long_thien_dao_kiem
   ten: Cửu Long Thiên Đạo Kiếm
   loai: phap_khi
@@ -380,7 +397,8 @@
     chi_so:
       than_phap: 6
       than_thuc: 5
-  mo_ta: Tiên kiếm đúc từ long cốt chín nhánh Cửu Long Giang và thiên ngoại thần thiết, một kiếm vung ra hóa thành chín con lôi long quét sạch quần địch Đại Thừa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên kiếm đúc từ long cốt chín nhánh Cửu Long Giang và thiên ngoại thần thiết, một kiếm vung ra hóa thành chín con
+    lôi long quét sạch quần địch Đại Thừa. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_db_hong_mong_au_lac_kinh
   ten: Hồng Mông Âu Lạc Kinh
@@ -404,4 +422,5 @@
       ngo_tinh: 4
       dao_tam: 4
       than_thuc: 4
-  mo_ta: Vô thượng tâm pháp dung hợp đạo vận Hồng Mông và huyết mạch Âu Lạc, giúp tu sĩ Đại Thừa quy nguyên ngũ hành về vô sắc, vững bước vấn đỉnh thành tiên. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vô thượng tâm pháp dung hợp đạo vận Hồng Mông và huyết mạch Âu Lạc, giúp tu sĩ Đại Thừa quy nguyên ngũ hành về vô
+    sắc, vững bước vấn đỉnh thành tiên. [Vật phẩm Mod Nam Việt]

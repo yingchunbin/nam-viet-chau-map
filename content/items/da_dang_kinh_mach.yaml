@@ -292,7 +292,8 @@
     chi_so:
       ngo_tinh: 4
   gia: 62000
-  mo_ta: Công pháp Luyện Hư phỏng theo dòng chảy sông Hồng mùa lũ, thế nước cuồn cuộn phá tan phòng tuyến. [Vật phẩm Mod Nam Việt]
+  mo_ta: Công pháp Luyện Hư phỏng theo dòng chảy sông Hồng mùa lũ, thế nước cuồn cuộn phá tan phòng tuyến. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_dd_cp_hu_thien_loi_co_quyet
   ten: Thiên Lôi Cổ Quyết
   loai: cong_phap
@@ -859,7 +860,8 @@
       dao_tam: 6
       ngo_tinh: 4
   gia: 80000
-  mo_ta: Tam hệ đại kinh kết hợp Kim Cương, Sinh Mộc và Thủy Nguyên, sáu ô kinh mạch liên hoàn bất tuyệt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tam hệ đại kinh kết hợp Kim Cương, Sinh Mộc và Thủy Nguyên, sáu ô kinh mạch liên hoàn bất tuyệt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_dd_cp_tien_dong_hai_thuy_than_kinh
   ten: Đông Hải Thủy Thần Kinh
   loai: cong_phap
@@ -2376,7 +2378,8 @@
     chi_so:
       dao_tam: 8
   gia: 354000
-  mo_ta: Thánh đỉnh sáu ô tương truyền từ thời Viêm Đế Thần Nông, tụ sinh khí vạn vật hồi phục toàn diện. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thánh đỉnh sáu ô tương truyền từ thời Viêm Đế Thần Nông, tụ sinh khí vạn vật hồi phục toàn diện. [Vật phẩm Mod Nam
+    Việt]
   net:
   - 'on': turnStart
     when:
@@ -2455,7 +2458,8 @@
         ratio: 0.15
         chance: 0.8
   gia: 80000
-  mo_ta: Thần phù vẽ trên da giao long bằng mực lôi thạch, tung ra gọi chín đạo thiên lôi oanh tạc toàn trận. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thần phù vẽ trên da giao long bằng mực lôi thạch, tung ra gọi chín đạo thiên lôi oanh tạc toàn trận. [Vật phẩm Mod
+    Nam Việt]
   icon: nam_viet_dd_phu_cuu_thien_loi_van.webp
 - id: item.nam_viet_dd_phu_van_linh_ho_menh
   ten: Vạn Linh Hộ Mệnh Phù
@@ -2553,7 +2557,8 @@
   mang:
     dac_tinh: ho_chu
   gia: 24000
-  mo_ta: Đạo văn hộ chủ từ thời Lạc Long Quân, khắc lên thân linh thú giúp nó xả thân che chắn, đỡ đòn hiểm nguy thay chủ nhân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đạo văn hộ chủ từ thời Lạc Long Quân, khắc lên thân linh thú giúp nó xả thân che chắn, đỡ đòn hiểm nguy thay chủ
+    nhân. [Vật phẩm Mod Nam Việt]
   icon: nam_viet_dd_tran_van_bat_diet_lac_hong.webp
 - id: item.nam_viet_dd_tran_van_tat_phuong_hoa_vu
   ten: Tất Phương Hỏa Vũ Trận Văn
@@ -2604,7 +2609,8 @@
   tam: 1600
   bo_chay: 0.85
   gia: 337000
-  mo_ta: Tiên thuyền chạm chín đầu rồng bằng ngọc lưu ly, bay xuyên tầng mây và vượt đại dương trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên thuyền chạm chín đầu rồng bằng ngọc lưu ly, bay xuyên tầng mây và vượt đại dương trong chớp mắt. [Vật phẩm Mod
+    Nam Việt]
   icon: nam_viet_dd_xe_cuu_long_tien_chu.webp
 - id: item.nam_viet_dd_xe_chim_lac_thien_dieu
   ten: Thiên Điểu Chim Lạc Xa
@@ -2647,7 +2653,8 @@
   tag:
   - co
   gia: 404000
-  mo_ta: Ngọn tiên hỏa trắng xanh sinh ra từ tâm địa mạch dưới đáy biển Đông, luyện đan rèn bảo đều cực phẩm. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ngọn tiên hỏa trắng xanh sinh ra từ tâm địa mạch dưới đáy biển Đông, luyện đan rèn bảo đều cực phẩm. [Vật phẩm Mod
+    Nam Việt]
   kieu_di_hoa: cleanse
   icon: nam_viet_dd_di_hoa_nam_hai_tien_diem.webp
 - id: item.nam_viet_dd_dung_cu_chu_tuoc_dan_lo
@@ -2705,6 +2712,12 @@
   gia: 47500
   mo_ta: Củ nhân sâm linh khí dồi dào mọc trên đỉnh Ngọc Linh mù sương ngàn năm. [Vật phẩm Mod Nam Việt]
   icon: nam_viet_dd_duoc_sam_ngoc_linh_ngan_nam.webp
+  dung:
+  - heal: 6
+  - tho_nguyen: 120
+  - stat:
+      can_cot: 4
+      dao_tam: 3
 - id: item.nam_viet_dd_duoc_tram_huong_thuy_ngoc
   ten: Kỳ Nam Thủy Ngọc
   loai: linh_duoc
@@ -2714,7 +2727,8 @@
   - moc
   - thuy
   gia: 80000
-  mo_ta: Khối kỳ nam kết tinh trong thân cây dó bầu ngàn tuổi vùng Khánh Hòa, hương thơm thanh tịnh nguyên thần. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khối kỳ nam kết tinh trong thân cây dó bầu ngàn tuổi vùng Khánh Hòa, hương thơm thanh tịnh nguyên thần. [Vật phẩm
+    Mod Nam Việt]
   icon: nam_viet_dd_duoc_tram_huong_thuy_ngoc.webp
 - id: item.nam_viet_dd_duoc_huyet_linh_chi_truong_son
   ten: Huyết Linh Chi Trường Sơn

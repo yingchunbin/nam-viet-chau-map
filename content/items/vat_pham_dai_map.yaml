@@ -1,5 +1,3 @@
-# Vật phẩm Thượng Cổ Vùng Xa (CG4–CG8) & 5 Chí Bảo mốc 200 / 500 / 1000 / 2000 / 8000 Thiên Cơ Lệnh
-# === 1. ĐẶC SẢN & LINH TÀI VÙNG XA (CG5–CG8, 8 mục) ===
 - id: item.nam_viet_ds_tuyet_lien_mau_son
   ten: Tuyết Liên Đỉnh Mẫu Sơn
   loai: dac_san
@@ -14,8 +12,8 @@
   - tho_nguyen: 50
   gia: 12500
   icon: nv_icon_100.webp
-  mo_ta: Hoa sen tuyết nở giữa băng giá đỉnh Mẫu Sơn trăm năm một lần, nuốt vào thanh tẩy kinh mạch Hóa Thần và kéo dài thọ nguyên. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Hoa sen tuyết nở giữa băng giá đỉnh Mẫu Sơn trăm năm một lần, nuốt vào thanh tẩy kinh mạch Hóa Thần và kéo dài thọ
+    nguyên. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_ds_linh_can_u_minh_co
   ten: Linh Căn Cổ Thụ U Minh
   loai: dac_san
@@ -30,8 +28,8 @@
       can_cot: 4
   gia: 15000
   icon: nv_icon_101.webp
-  mo_ta: Rễ cây tràm cổ ngàn năm ẩn dưới lớp bùn sâu rừng U Minh, hàm chứa mộc thổ sinh cơ dày đặc giúp cường hóa thể phách. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Rễ cây tràm cổ ngàn năm ẩn dưới lớp bùn sâu rừng U Minh, hàm chứa mộc thổ sinh cơ dày đặc giúp cường hóa thể phách.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_ds_huyet_ngoc_truong_sa
   ten: Huyết Ngọc Đáy Trường Sa
   loai: dac_san
@@ -47,8 +45,8 @@
       can_cot: 3
   gia: 38000
   icon: nv_icon_102.webp
-  mo_ta: Ngọc đỏ kết tinh bên rạn san hô tầng sâu Trường Sa, chứa hỏa tủy giữa lòng biển lạnh, đại bổ nguyên khí cho tu sĩ Luyện Hư. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Ngọc đỏ kết tinh bên rạn san hô tầng sâu Trường Sa, chứa hỏa tủy giữa lòng biển lạnh, đại bổ nguyên khí cho tu sĩ
+    Luyện Hư. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_ds_tien_tram_ngoc_linh
   ten: Tiên Trầm Đỉnh Ngọc Linh
   loai: dac_san
@@ -64,8 +62,8 @@
   - tu_vi: 35
   gia: 44000
   icon: nv_icon_103.webp
-  mo_ta: Khối trầm hương hóa thạch trên đỉnh Ngọc Linh mây phủ, đốt một mảnh nhỏ đủ khiến thần thức Luyện Hư thông suốt vạn dặm. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Khối trầm hương hóa thạch trên đỉnh Ngọc Linh mây phủ, đốt một mảnh nhỏ đủ khiến thần thức Luyện Hư thông suốt vạn
+    dặm. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_ds_thien_loi_thach_truong_son
   ten: Thiên Lôi Thạch Trường Sơn
   loai: nguyen_lieu
@@ -76,8 +74,8 @@
   - tho
   gia: 42000
   icon: nv_icon_104.webp
-  mo_ta: Đá đen cháy xém bị thiên lôi đánh trúng vạn lần tại Thung Lũng Đá Nhảy, chứa lôi linh khí cuồng bạo dùng luyện bảo hoặc nộp ủy thác Thiên Cơ. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Đá đen cháy xém bị thiên lôi đánh trúng vạn lần tại Thung Lũng Đá Nhảy, chứa lôi linh khí cuồng bạo dùng luyện bảo
+    hoặc nộp ủy thác Thiên Cơ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_ds_long_chau_bach_long_vi
   ten: Long Châu Bạch Long Vĩ
   loai: dac_san
@@ -93,8 +91,8 @@
       linh_man: 5
   gia: 135000
   icon: nv_icon_105.webp
-  mo_ta: Viên bảo châu phát sáng xanh lam nhặt được nơi Xích Cổ Địa Bạch Long Vĩ, ẩn chứa tàn dư long khí thượng cổ. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Viên bảo châu phát sáng xanh lam nhặt được nơi Xích Cổ Địa Bạch Long Vĩ, ẩn chứa tàn dư long khí thượng cổ. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_ds_thach_tinh_hoang_sa
   ten: Thái Cổ Thạch Tinh Hoàng Sa
   loai: dac_san
@@ -110,8 +108,8 @@
       dao_tam: 5
   gia: 160000
   icon: nv_icon_106.webp
-  mo_ta: Tinh thạch ngũ sắc kết tụ từ đáy Vạn Lý Thạch Sàng, giúp tu sĩ Hợp Thể củng cố đạo cơ vững như bàn thạch. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Tinh thạch ngũ sắc kết tụ từ đáy Vạn Lý Thạch Sàng, giúp tu sĩ Hợp Thể củng cố đạo cơ vững như bàn thạch. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_ds_hong_hoang_tien_tuy
   ten: Hồng Hoang Tiên Tủy Nam Hải
   loai: dac_san
@@ -128,9 +126,8 @@
       dao_tam: 8
   gia: 360000
   icon: nv_icon_107.webp
-  mo_ta: Giọt tiên tủy ngưng tụ từ Hải Nhãn sâu thẳm ngoài khơi Nam Hải, chỉ bậc Đại Thừa mới chịu nổi dược lực bàng bạc bên trong. [Vật phẩm Mod Nam Việt]
-
-# === 2. ĐAN DƯỢC & PHÙ LỤC CAO CẤP (CG4–CG8, 8 mục) ===
+  mo_ta: Giọt tiên tủy ngưng tụ từ Hải Nhãn sâu thẳm ngoài khơi Nam Hải, chỉ bậc Đại Thừa mới chịu nổi dược lực bàng bạc bên
+    trong. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_nguyen_anh_tu_tinh_dan
   ten: Nguyên Anh Tụ Tinh Đan
   loai: dan_duoc
@@ -144,8 +141,8 @@
   - heal: 4
   gia: 4800
   icon: nv_icon_035.webp
-  mo_ta: Linh đan vàng óng dành cho tu sĩ Nguyên Anh, giúp cô đặc linh lực trong đan điền và đẩy nhanh tốc độ tích lũy tu vi. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Linh đan vàng óng dành cho tu sĩ Nguyên Anh, giúp cô đặc linh lực trong đan điền và đẩy nhanh tốc độ tích lũy tu
+    vi. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_luyen_hu_pha_gioi_dan
   ten: Luyện Hư Phá Giới Đan
   loai: dan_duoc
@@ -160,8 +157,12 @@
       dao_tam: 5
   gia: 48000
   icon: nv_icon_036.webp
-  mo_ta: Bảo đan luyện từ lôi tinh và tuyết liên cổ, trợ giúp tu sĩ Luyện Hư xung kích bình cảnh hợp nhất nguyên thần. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Bảo đan luyện từ lôi tinh và tuyết liên cổ, trợ giúp tu sĩ Luyện Hư xung kích bình cảnh hợp nhất nguyên thần. [Vật
+    phẩm Mod Nam Việt]
+  dot_pha:
+    canh_gioi: 7
+    ti_le: 0.2
+    tam_ma: 6
 - id: item.nam_viet_hop_the_an_than_hoan
   ten: Hợp Thể An Thần Hoàn
   loai: dan_duoc
@@ -177,8 +178,8 @@
       dao_tam: 6
   gia: 145000
   icon: nv_icon_037.webp
-  mo_ta: Đạo đan thượng phẩm xoa dịu phản phệ thiên kiếp, hàn gắn vết nứt đạo cơ cho cường giả cảnh giới Hợp Thể. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Đạo đan thượng phẩm xoa dịu phản phệ thiên kiếp, hàn gắn vết nứt đạo cơ cho cường giả cảnh giới Hợp Thể. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_dai_thua_van_co_dan
   ten: Đại Thừa Vạn Cổ Đan
   loai: dan_duoc
@@ -193,8 +194,8 @@
   - tho_nguyen: 150
   gia: 420000
   icon: nv_icon_038.webp
-  mo_ta: Tiên đan tuyệt thế kết hợp chín vị linh thảo thượng cổ, uống một viên tăng thêm trăm năm thọ nguyên và tu vi Đại Thừa. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Tiên đan tuyệt thế kết hợp chín vị linh thảo thượng cổ, uống một viên tăng thêm trăm năm thọ nguyên và tu vi Đại
+    Thừa. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_phu_nguyen_anh_ho_menh
   ten: Nguyên Anh Hộ Mệnh Phù
   loai: phu_luc
@@ -207,8 +208,8 @@
     thuan: 0.35
   gia: 4200
   icon: nv_icon_067.webp
-  mo_ta: Ngọc phù hộ thân khắc trận văn Bát Quái, kích hoạt liền hóa thành lồng ánh sáng chắn đòn chí mạng của tu sĩ Nguyên Anh. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Ngọc phù hộ thân khắc trận văn Bát Quái, kích hoạt liền hóa thành lồng ánh sáng chắn đòn chí mạng của tu sĩ Nguyên
+    Anh. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_phu_huyen_thien_diet_ma
   ten: Huyền Thiên Diệt Ma Phù
   loai: phu_luc
@@ -221,8 +222,8 @@
     bao_phat: 1
   gia: 42000
   icon: nv_icon_068.webp
-  mo_ta: Phù lục vẽ bằng máu linh thú và bột vàng trên lá ngọc, gặp yêu ma Luyện Hư liền bùng nổ lôi hỏa diệt tà. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Phù lục vẽ bằng máu linh thú và bột vàng trên lá ngọc, gặp yêu ma Luyện Hư liền bùng nổ lôi hỏa diệt tà. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_phu_dao_van_pha_khong
   ten: Đạo Văn Phá Không Phù
   loai: phu_luc
@@ -236,8 +237,8 @@
       uy: 1.22
   gia: 125000
   icon: nv_icon_069.webp
-  mo_ta: Đạo phù ẩn chứa một kiếm xé rách hư không, ném ra chém nát mọi hộ thể và kết giới của đối thủ Hợp Thể. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Đạo phù ẩn chứa một kiếm xé rách hư không, ném ra chém nát mọi hộ thể và kết giới của đối thủ Hợp Thể. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_phu_tien_gioi_van_ly_don
   ten: Tiên Giới Vạn Lý Độn Phù
   loai: phu_luc
@@ -250,9 +251,8 @@
   - tranh_hiem: 40
   gia: 320000
   icon: nv_icon_070.webp
-  mo_ta: Tiên phù hiếm có khắc bí thuật thuấn di, đốt lên liền hóa thành cầu vồng vượt vạn dặm tránh mọi hiểm họa khắp chốn sơn hà. [Vật phẩm Mod Nam Việt]
-
-# === 3. CHÍ BẢO & THẦN BINH MỐC 200 / 500 / 1000 / 2000 / 8000 (5 mục) ===
+  mo_ta: Tiên phù hiếm có khắc bí thuật thuấn di, đốt lên liền hóa thành cầu vồng vượt vạn dặm tránh mọi hiểm họa khắp chốn
+    sơn hà. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_cb_thien_co_ngoc_boi
   ten: Thiên Cơ Ngọc Bội
   loai: phap_khi
@@ -281,8 +281,8 @@
       khi_van: 4
   gia: 8500
   icon: nv_icon_200.webp
-  mo_ta: Ngọc bội gia truyền mốc 200 nhiệm vụ Thiên Cơ Lệnh, khắc mật văn dự cảm hung cát và hộ chủ bình an. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Ngọc bội gia truyền mốc 200 nhiệm vụ Thiên Cơ Lệnh, khắc mật văn dự cảm hung cát và hộ chủ bình an. [Vật phẩm Mod
+    Nam Việt]
 - id: item.nam_viet_cb_thien_co_vo_cuc_an
   ten: Thiên Cơ Vô Cực Ấn
   loai: phap_khi
@@ -312,8 +312,8 @@
       dao_tam: 5
   gia: 24000
   icon: nv_icon_201.webp
-  mo_ta: Phương ấn bằng thiên thiết mốc 500 Thiên Cơ Lệnh, đóng xuống mặt đất liền sinh trọng lực trấn áp cường địch Hóa Thần. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Phương ấn bằng thiên thiết mốc 500 Thiên Cơ Lệnh, đóng xuống mặt đất liền sinh trọng lực trấn áp cường địch Hóa Thần.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_cb_lac_hong_tran_the_kiem
   ten: Lạc Hồng Trấn Thế Kiếm
   loai: phap_khi
@@ -351,8 +351,8 @@
       than_thuc: 5
   gia: 75000
   icon: nv_icon_202.webp
-  mo_ta: Thần kiếm trấn quốc mốc 1000 Thiên Cơ Lệnh, thân kiếm khắc hoa văn trống đồng Lạc Hồng, một kiếm chém tan lôi kiếp. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Thần kiếm trấn quốc mốc 1000 Thiên Cơ Lệnh, thân kiếm khắc hoa văn trống đồng Lạc Hồng, một kiếm chém tan lôi kiếp.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_cb_cuu_chau_van_ly_do
   ten: Cửu Châu Vạn Lý Đồ
   loai: phap_khi
@@ -384,8 +384,8 @@
       dao_tam: 8
   gia: 210000
   icon: nv_icon_203.webp
-  mo_ta: Cuộn họa đồ sơn hà Nam Việt mốc 2000 Thiên Cơ Lệnh, mở ra liền thu vạn dặm sông núi vào trong lòng bàn tay. [Vật phẩm Mod Nam Việt]
-
+  mo_ta: Cuộn họa đồ sơn hà Nam Việt mốc 2000 Thiên Cơ Lệnh, mở ra liền thu vạn dặm sông núi vào trong lòng bàn tay. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_cb_thai_co_hong_hoang_chi_bao
   ten: Thái Cổ Hồng Hoang Chí Bảo
   loai: phap_khi
@@ -423,4 +423,5 @@
       than_thuc: 10
   gia: 580000
   icon: nv_icon_204.webp
-  mo_ta: Chí bảo tối thượng mốc 8000 Thiên Cơ Lệnh, ngưng tụ tinh hoa khai thiên lập địa của trời đất Nam Việt, uy chấn bậc Đại Thừa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo tối thượng mốc 8000 Thiên Cơ Lệnh, ngưng tụ tinh hoa khai thiên lập địa của trời đất Nam Việt, uy chấn bậc
+    Đại Thừa. [Vật phẩm Mod Nam Việt]

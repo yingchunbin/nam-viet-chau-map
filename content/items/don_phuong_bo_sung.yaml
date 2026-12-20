@@ -175,13 +175,13 @@
   gia: 28000
   mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Hóa Hư Đan, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hop_dao_linh_dan_phuong
-  ten: Hợp Đạo Linh Đan phương
+  ten: Hợp Thể Linh Đan phương
   loai: don_phuong
   pham_cap: 10
   canh_gioi: 6
   day: dp.nam_viet_hop_dao_linh_dan
   gia: 85000
-  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Hợp Đạo Linh Đan, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bí lục cổ truyền ghi chép phương pháp luyện chế Hợp Thể Linh Đan, từng nét bút đều ẩn chứa tâm huyết của bậc tiền bối đất Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_cuu_chuyen_tien_dan_phuong
   ten: Cửu Chuyển Tiên Đan phương
   loai: don_phuong

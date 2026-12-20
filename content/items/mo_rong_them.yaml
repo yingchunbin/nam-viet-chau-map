@@ -49,7 +49,8 @@
   tag:
   - ngu_linh
   gia: 43000
-  mo_ta: Hạt giống cổ thụ ngàn năm Trường Sơn kết tinh linh khí, ươm trong linh thổ sẽ hóa thành Mộc Tinh hộ chủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Hạt giống cổ thụ ngàn năm Trường Sơn kết tinh linh khí, ươm trong linh thổ sẽ hóa thành Mộc Tinh hộ chủ. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_mr_trung_hai_long_vuong
   ten: Trứng Hải Long Vương Trường Sa (Hải Nhạc)
   loai: trung_thu
@@ -74,7 +75,8 @@
   tran_phap:
     kieu: ngu_hanh
   gia: 950
-  mo_ta: Bàn trận đúc bằng đồng thau cổ khắc hoa văn chim Lạc, điều hòa ngũ hành linh khí quanh động phủ. [Vật phẩm Mod Nam Việt] [Bày tại Động Phủ]
+  mo_ta: Bàn trận đúc bằng đồng thau cổ khắc hoa văn chim Lạc, điều hòa ngũ hành linh khí quanh động phủ. [Vật phẩm Mod Nam
+    Việt] [Bày tại Động Phủ]
 - id: item.nam_viet_mr_tran_ban_me_tung_bach_dang
   ten: Bạch Đằng Mê Tung Trận Bàn
   loai: tran_ban
@@ -130,7 +132,8 @@
   mang:
     dac_tinh: ho_chu
   gia: 260
-  mo_ta: Bùa đồng cổ khắc ấn hộ vệ, dán lên khôi lỗi hoặc linh thú khiến nó tự động chắn đòn cho chủ nhân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bùa đồng cổ khắc ấn hộ vệ, dán lên khôi lỗi hoặc linh thú khiến nó tự động chắn đòn cho chủ nhân. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_mr_tran_van_giap_da_truong_son
   ten: Trường Sơn Giáp Đá Trận Văn
   loai: tran_van
@@ -180,7 +183,8 @@
         ratio: 0.25
         chance: 0.65
   gia: 180
-  mo_ta: Lá phù giấy bản vẽ bằng mực âm dương, ném ra gọi âm phong ăn mòn linh lực đối thủ. [Vật phẩm Mod Nam Việt] [Dùng trong chiến đấu]
+  mo_ta: Lá phù giấy bản vẽ bằng mực âm dương, ném ra gọi âm phong ăn mòn linh lực đối thủ. [Vật phẩm Mod Nam Việt] [Dùng
+    trong chiến đấu]
 - id: item.nam_viet_mr_phu_bang_phong_fan_si_pan
   ten: Hoàng Liên Băng Phong Phù
   loai: phu_luc
@@ -253,7 +257,8 @@
         ratio: 0.12
         chance: 0.8
   gia: 40500
-  mo_ta: Phù lục thượng phẩm vẽ bằng huyết tinh yêu thú, bùng lên ngọn lửa rừng rực thiêu rụi hộ thuẫn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phù lục thượng phẩm vẽ bằng huyết tinh yêu thú, bùng lên ngọn lửa rừng rực thiêu rụi hộ thuẫn. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_mr_di_hoa_nui_lua_chu_dang_ya
   ten: Chư Đăng Ya Địa Hỏa
   loai: di_hoa
@@ -304,7 +309,8 @@
   tag:
   - co
   gia: 80000
-  mo_ta: Tiên hỏa truyền thuyết đất Lạc Hồng, đủ sức nung chảy cả tiên kim và luyện thành Đạo phẩm linh đan. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên hỏa truyền thuyết đất Lạc Hồng, đủ sức nung chảy cả tiên kim và luyện thành Đạo phẩm linh đan. [Vật phẩm Mod
+    Nam Việt]
   kieu_di_hoa: breach
 - id: item.nam_viet_mr_tru_vat_tui_tho_cam_tay_bac
   ten: Túi Thổ Cẩm Tây Bắc
@@ -633,7 +639,8 @@
       than_phap: 2
       ngo_tinh: 1
   gia: 1050
-  mo_ta: Tâm pháp hợp hoan lấy hương hoa phù dung làm dẫn, khiến đối phương thất thần trong khoảnh khắc. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tâm pháp hợp hoan lấy hương hoa phù dung làm dẫn, khiến đối phương thất thần trong khoảnh khắc. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_mr_hop_hoan_song_tinh_ngoc_boi
   ten: Song Tình Ngọc Bội
   loai: phap_khi
@@ -665,7 +672,8 @@
       ngo_tinh: 5
       than_phap: 5
   gia: 26000
-  mo_ta: Ngọc bội uyên ương khắc trận văn điều hòa âm dương, hồi phục linh lực liên tục trong giao đấu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ngọc bội uyên ương khắc trận văn điều hòa âm dương, hồi phục linh lực liên tục trong giao đấu. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_mr_am_u_minh_huyen_vu_quyet
   ten: U Minh Huyền Vũ Quyết
   loai: cong_phap
@@ -803,5 +811,6 @@
       can_cot: 10
       than_phap: 8
   gia: 302000
-  mo_ta: Tiên phẩm chiến giáp rèn từ tinh thiết Sóc Sơn, vừa tăng cường thể phách vừa phóng ra kiếm khí phá giáp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên phẩm chiến giáp rèn từ tinh thiết Sóc Sơn, vừa tăng cường thể phách vừa phóng ra kiếm khí phá giáp. [Vật phẩm
+    Mod Nam Việt]
   vu_khi: kiem
