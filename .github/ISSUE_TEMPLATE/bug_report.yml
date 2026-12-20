@@ -1,0 +1,51 @@
+name: Báo lỗi (Bug Report)
+description: Báo cáo lỗi hiển thị, nội dung, nhiệm vụ hoặc tương thích khi chơi Nam Việt Tu Tiên
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi! Vui lòng điền ngắn gọn các thông tin bên dưới để tác giả dễ tái hiện và sửa nhanh hơn.
+
+  - type: input
+    id: version
+    attributes:
+      label: Phiên bản mod
+      placeholder: "Ví dụ: v1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Thiết bị / Môi trường
+      options:
+        - Máy tính (Desktop)
+        - Điện thoại (Mobile)
+        - Khác
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả lỗi
+      placeholder: Mô tả ngắn gọn điều gì đã xảy ra và bạn mong đợi điều gì.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện (nếu có)
+      placeholder: |
+        1. Mở bản đồ / nhận nhiệm vụ...
+        2. Nhấn vào...
+        3. Lỗi xuất hiện...
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Ảnh chụp màn hình / Log lỗi (tùy chọn)
+      placeholder: Kéo thả ảnh hoặc dán thông báo lỗi tại đây.
