@@ -134,9 +134,20 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.5.1',
+      version: 'v1.5.2',
       date: '',
       open: true,
+      items: [
+        'Sửa hiển thị biểu tượng cho các công pháp, tâm pháp như Dẫn Khí Quyết trong lưới Kinh mạch của Hồ Sơ.',
+        'Hiển thị đúng tên tiếng Việt của Xuất thân, Thể chất, Linh căn, Đạo thống và Đạo lộ trong mục Căn cơ.',
+        'Lưới Kinh mạch tự động co giãn theo từng thể chất và cảnh giới (kể cả Luyện Hư, Hợp Thể, Đại Thừa) trên màn hình điện thoại.',
+        'Mặc định bật sẵn Tự (tự động giao đấu) khi vào Tỉ thí giao hữu — có thể bật/tắt bất cứ lúc nào; không có Tốc chiến.',
+      ],
+    },
+    {
+      version: 'v1.5.1',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi hiển thị lưới Kinh mạch 9×9 trong Hồ Sơ — hiện đủ ô màu hệ, huyệt 丹 trung tâm, vị trí và biểu tượng từng món đồ đã khảm.',
         'Bổ sung nút Tự (tự động ra chiêu) trong màn hình Tỉ thí giao hữu; không có Tốc chiến.',
@@ -254,7 +265,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.5.1');
+      const MOD_VERSION = String(mod?.version || '1.5.2');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -611,23 +622,34 @@
         const duelRecord = `${dStats.w} thắng · ${dStats.l} thua`;
 
         const chiSoSrc = nv?.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
-        const getBaseItemIconFn = () => {
+        const getBaseArtFns = () => {
           try {
             const artEntry = globalThis.__tuTienPatch?.['hud/art/assets'];
             if (artEntry && typeof artEntry[1] === 'function') {
               const names = String(artEntry[0] || '').split(',').map((x) => x.trim());
-              const idx = names.indexOf('itemIcon');
-              const fn = idx >= 0 ? artEntry[1]()[idx] : null;
-              if (typeof fn === 'function') return fn;
+              const vals = artEntry[1]();
+              const iconIdx = names.indexOf('itemIcon');
+              const artIdx = names.indexOf('itemArt');
+              return {
+                itemIcon: iconIdx >= 0 && typeof vals[iconIdx] === 'function' ? vals[iconIdx] : null,
+                itemArt: artIdx >= 0 && typeof vals[artIdx] === 'function' ? vals[artIdx] : null,
+              };
             }
           } catch {}
-          return null;
+          return { itemIcon: null, itemArt: null };
         };
-        const baseItemIconFn = getBaseItemIconFn();
+        const baseArtFns = getBaseArtFns();
         const resolveIconUrl = (def, itemId) => {
-          if (itemId && baseItemIconFn) {
+          const idStr = String(itemId || def?.id || '');
+          if (baseArtFns.itemArt && def) {
             try {
-              const url = baseItemIconFn(String(itemId));
+              const artObj = baseArtFns.itemArt(def, content);
+              if (artObj && typeof artObj.src === 'string' && artObj.src) return artObj.src;
+            } catch {}
+          }
+          if (idStr && baseArtFns.itemIcon) {
+            try {
+              const url = baseArtFns.itemIcon(idStr);
               if (typeof url === 'string' && url) return url;
             } catch {}
           }
@@ -804,11 +826,48 @@
           fullRealm,
           tuVi: Number.isFinite(Number(nv?.tuVi)) ? Math.round(Number(nv.tuVi) * 10) / 10 : undefined,
           duongTu: nv?.path === 'ta' ? 'Tà đạo' : (nv?.path === 'chinh' ? 'Chính đạo' : ''),
-          daoThong: String(nv?.daoThong || ''),
-          daoLo: String(nv?.daoLo || ''),
-          xuatThan: String(nv?.xuatThan || ''),
-          linhCan: typeof nv?.linhCan === 'string' ? nv.linhCan : String(nv?.linhCan?.ten || ''),
-          theChat: typeof nv?.theChat === 'string' ? nv.theChat : String(nv?.theChat?.ten || ''),
+          daoThong: (() => {
+            const raw = String(nv?.daoThong || '');
+            if (!raw) return '';
+            const dDef = content?.daoThong?.get?.(raw) || content?.daoThong?.get?.(`dao_thong.${raw}`);
+            if (dDef?.ten) return String(dDef.ten);
+            return /^[a-z0-9_.]+$/i.test(raw) ? '' : raw;
+          })(),
+          daoLo: (() => {
+            const diffMap = { normal: 'Trung Đạo', hardcore: 'Khổ Đạo', oneLife: 'Độc Kiếp' };
+            const raw = String(nv?.daoLo || st?.run?.difficulty || '');
+            if (diffMap[raw]) return diffMap[raw];
+            return /^[a-z0-9_.]+$/i.test(raw) ? '' : raw;
+          })(),
+          xuatThan: (() => {
+            const raw = String(nv?.xuatThan || '');
+            if (!raw) return '';
+            const oDef = content?.origins?.get?.(raw) || content?.origins?.get?.(`origin.${raw.replace(/^origin\./, '')}`);
+            if (oDef?.ten) return String(oDef.ten);
+            return /^[a-z0-9_.]+$/i.test(raw) ? '' : raw;
+          })(),
+          linhCan: (() => {
+            if (nv?.linhCan && typeof nv.linhCan === 'object') {
+              if (nv.linhCan.ten) return String(nv.linhCan.ten);
+              const ph = String(nv.linhCan.pham || '');
+              const lcDef = ph ? (content?.linhCan?.get?.(ph) || content?.linhCan?.get?.(`linh_can.${ph.replace(/^linh_can\./, '')}`)) : null;
+              if (lcDef?.ten) return String(lcDef.ten);
+              return '';
+            }
+            const raw = String(nv?.linhCan || '');
+            if (!raw) return '';
+            const lcDef = content?.linhCan?.get?.(raw) || content?.linhCan?.get?.(`linh_can.${raw.replace(/^linh_can\./, '')}`);
+            if (lcDef?.ten) return String(lcDef.ten);
+            return /^[a-z0-9_.]+$/i.test(raw) ? '' : raw;
+          })(),
+          theChat: (() => {
+            const raw = typeof nv?.theChat === 'string' ? nv.theChat : String(nv?.theChat?.id || '');
+            if (typeof nv?.theChat === 'object' && nv.theChat?.ten) return String(nv.theChat.ten);
+            if (!raw) return '';
+            const tcDef = content?.theChat?.get?.(raw) || content?.theChat?.get?.(`the_chat.${raw.replace(/^the_chat\./, '')}`);
+            if (tcDef?.ten) return String(tcDef.ten);
+            return /^[a-z0-9_.]+$/i.test(raw) ? '' : raw;
+          })(),
           tuoi: Number.isFinite(Number(nv?.tuoi)) ? Math.floor(Number(nv.tuoi)) : undefined,
           thuongThe: Number.isFinite(Number(nv?.thuongThe)) ? Math.floor(Number(nv.thuongThe)) : 0,
           linhThach: Number.isFinite(Number(nv?.linhThach)) ? Math.floor(Number(nv.linhThach)) : undefined,
@@ -2321,14 +2380,19 @@
           tabKm.classList.remove('active');
           bodyWrap.textContent = '';
 
+          const safeLabel = (v) => {
+            const str = String(v || '').trim();
+            if (!str) return '';
+            return /^[a-z0-9_]+(\.[a-z0-9_]+)+$/i.test(str) || /^[a-z0-9]+_[a-z0-9_]+$/i.test(str) ? '' : str;
+          };
           bodyWrap.appendChild(mkSec('Cơ bản'));
           const basicRows = [
             ['Cảnh giới', profile?.fullRealm || rNv?.fullRealm || s.realm || profile?.realm || '—'],
             ['Tu vi', rNv?.tuVi !== undefined ? String(rNv.tuVi) : ''],
-            ['Đường tu', rNv?.duongTu || ''],
-            ['Đạo thống', rNv?.daoThong || ''],
-            ['Đạo lộ', rNv?.daoLo || ''],
-            ['Xuất thân', rNv?.xuatThan || ''],
+            ['Đường tu', safeLabel(rNv?.duongTu)],
+            ['Đạo thống', safeLabel(rNv?.daoThong)],
+            ['Đạo lộ', safeLabel(rNv?.daoLo)],
+            ['Xuất thân', safeLabel(rNv?.xuatThan)],
             ['Tuổi', rNv?.tuoi !== undefined ? String(rNv.tuoi) : ''],
             ['Khí huyết', s.khiHuyet || '—'],
             ['Pháp lực', s.phapLuc || '—'],
@@ -2347,8 +2411,8 @@
           }
 
           const tcRows = [
-            ['Linh căn', rNv?.linhCan || ''],
-            ['Thể chất', rNv?.theChat || ''],
+            ['Linh căn', safeLabel(rNv?.linhCan)],
+            ['Thể chất', safeLabel(rNv?.theChat)],
           ].filter(([, v]) => v);
           if (tcRows.length) {
             bodyWrap.appendChild(mkSec('Tư chất'));
@@ -2404,6 +2468,10 @@
             board.className = 'nv-gh-km-board';
             board.style.gridTemplateColumns = `repeat(${gridW}, 1fr)`;
             board.style.gridTemplateRows = `repeat(${gridH}, 1fr)`;
+            board.style.aspectRatio = `${gridW} / ${gridH}`;
+            const maxDim = Math.max(gridW, gridH);
+            const cellPx = Math.max(20, Math.min(32, Math.floor(300 / maxDim)));
+            board.style.maxWidth = `${Math.min(316, cellPx * gridW + (gridW - 1) * 2)}px`;
             for (let i = 0; i < gridCells.length; i++) {
               const cellCode = gridCells[i];
               const cell = document.createElement('div');
@@ -2919,8 +2987,36 @@
       });
 
       let pvpAutoOn = false;
+      let pvpAutoUserDisabled = false;
       let pvpAutoTimer = null;
       let pvpAutoMicroTimer = null;
+      const PVP_BLOCKED_ACTIONS = new Set(['thu_hoi', 'goi_lai', 'bay_tran', 'go_tran', 'thieu_dot', 'bo_chay']);
+
+      const getNativeNextAutoAction = () => {
+        try {
+          const pa = globalThis.__tuTienPatch?.['core/combat/playerAutomation'];
+          if (pa && typeof pa[1] === 'function') {
+            const names = String(pa[0] || '').split(',').map((x) => x.trim());
+            const idx = names.indexOf('nextAutomatedAction');
+            const fn = idx >= 0 ? pa[1]()[idx] : null;
+            if (typeof fn === 'function') return fn;
+          }
+        } catch {}
+        return null;
+      };
+
+      const readSafeAutoCfg = () => {
+        const fallback = { enabled: true, autoEndTurn: true, usePills: true, useTalismans: true, skillPriority: [], recallFamiliarBelow: 0 };
+        try {
+          const raw = localStorage.getItem('tu-tien:combat-automation');
+          if (!raw) return fallback;
+          const parsed = JSON.parse(raw);
+          if (!parsed || typeof parsed !== 'object') return fallback;
+          return { ...fallback, ...parsed, enabled: true, recallFamiliarBelow: 0 };
+        } catch {
+          return fallback;
+        }
+      };
 
       const findPvpActionBar = () => {
         const bars = document.querySelectorAll('.tran-hanh-dong');
@@ -2953,8 +3049,19 @@
         return null;
       };
 
-      const stopPvpAuto = () => {
+      const confirmMobilePopSoon = () => {
+        if (pvpAutoMicroTimer) clearTimeout(pvpAutoMicroTimer);
+        pvpAutoMicroTimer = setTimeout(() => {
+          pvpAutoMicroTimer = null;
+          if (!pvpAutoOn) return;
+          const popBtn = document.querySelector('.tran-pop button.nut-chinh.tran-pop-nut');
+          if (popBtn && !popBtn.disabled) popBtn.click();
+        }, 120);
+      };
+
+      const stopPvpAuto = (resetUserPref) => {
         pvpAutoOn = false;
+        if (resetUserPref) pvpAutoUserDisabled = false;
         if (pvpAutoTimer) {
           clearInterval(pvpAutoTimer);
           pvpAutoTimer = null;
@@ -2967,14 +3074,23 @@
         if (ab) ab.setAttribute('aria-pressed', 'false');
       };
 
+      const startPvpAutoLoop = () => {
+        pvpAutoOn = true;
+        const ab = document.getElementById('nv-pvp-auto-btn');
+        if (ab) ab.setAttribute('aria-pressed', 'true');
+        if (pvpAutoTimer) clearInterval(pvpAutoTimer);
+        pvpAutoTimer = setInterval(stepPvpAuto, 800);
+        stepPvpAuto();
+      };
+
       const stepPvpAuto = () => {
         if (!pvpAutoOn) {
-          stopPvpAuto();
+          stopPvpAuto(false);
           return;
         }
         const bar = findPvpActionBar();
         if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar)) {
-          stopPvpAuto();
+          stopPvpAuto(true);
           return;
         }
         const endTurnBtn = findEndTurnBtn(bar);
@@ -2991,16 +3107,47 @@
         const skillBtns = Array.from(document.querySelectorAll('[data-phim-tran]')).filter(
           (el) => !el.disabled && !el.classList.contains('bi-chan')
         );
+
+        // Preferred path: ask native f9e (nextAutomatedAction) with recallFamiliarBelow: 0
+        // and dispatch strictly through live DOM controls to keep pvpSession peer sync intact.
+        try {
+          const st = safeState(tt);
+          const nextFn = getNativeNextAutoAction();
+          if (nextFn && st && tt?.content) {
+            const act = nextFn(st, tt.content, readSafeAutoCfg());
+            if (act && typeof act === 'object' && !PVP_BLOCKED_ACTIONS.has(String(act.loai || ''))) {
+              if (act.loai === 'ket_luot' && endTurnBtn && !endTurnBtn.disabled) {
+                endTurnBtn.click();
+                return;
+              }
+              if (act.loai === 'dung_chieu' && act.chieu && skillBtns.length > 0) {
+                const targetSkill = st.run?.tran?.chieu?.find?.((c) => c?.id === act.chieu);
+                const tName = String(targetSkill?.ten || '').trim();
+                const matchBtn = tName
+                  ? skillBtns.find((b) => String(b.textContent || '').includes(tName))
+                  : null;
+                const chosen = matchBtn || skillBtns[0];
+                chosen.click();
+                confirmMobilePopSoon();
+                return;
+              }
+              if (act.loai === 'danh_thuong' && skillBtns.length > 0) {
+                const basicBtn = skillBtns.find((b) => /Đánh thường|Công kích/i.test(String(b.textContent || ''))) || skillBtns[skillBtns.length - 1];
+                basicBtn.click();
+                confirmMobilePopSoon();
+                return;
+              }
+            }
+          }
+        } catch {}
+
+        // Upgraded DOM fallback following f9e priority order (without blocked PvP actions)
         if (skillBtns.length > 0) {
-          const chosen = skillBtns[0];
+          const burstBtn = skillBtns.find((b) => /Bạo nộ/i.test(String(b.textContent || '')));
+          const nonBasic = skillBtns.find((b) => !/Đánh thường|Công kích/i.test(String(b.textContent || '')));
+          const chosen = burstBtn || nonBasic || skillBtns[0];
           chosen.click();
-          if (pvpAutoMicroTimer) clearTimeout(pvpAutoMicroTimer);
-          pvpAutoMicroTimer = setTimeout(() => {
-            pvpAutoMicroTimer = null;
-            if (!pvpAutoOn) return;
-            const popBtn = document.querySelector('.tran-pop button.nut-chinh.tran-pop-nut');
-            if (popBtn && !popBtn.disabled) popBtn.click();
-          }, 120);
+          confirmMobilePopSoon();
           return;
         }
 
@@ -3009,19 +3156,17 @@
         }
       };
 
-      tt.__nvStopPvpAuto = stopPvpAuto;
+      tt.__nvStopPvpAuto = () => stopPvpAuto(true);
       const togglePvpAuto = () => {
         if (pvpAutoOn) {
-          stopPvpAuto();
+          pvpAutoUserDisabled = true;
+          stopPvpAuto(false);
           return;
         }
         const bar = findPvpActionBar();
         if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar)) return;
-        pvpAutoOn = true;
-        const ab = document.getElementById('nv-pvp-auto-btn');
-        if (ab) ab.setAttribute('aria-pressed', 'true');
-        stepPvpAuto();
-        pvpAutoTimer = setInterval(stepPvpAuto, 800);
+        pvpAutoUserDisabled = false;
+        startPvpAutoLoop();
       };
 
       const syncPvpAutoButton = () => {
@@ -3029,8 +3174,11 @@
         const existing = document.getElementById('nv-pvp-auto-btn');
         if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar) || bar.querySelector('.combat-automation')) {
           if (existing) existing.remove();
-          if (pvpAutoOn) stopPvpAuto();
+          if (pvpAutoOn || pvpAutoUserDisabled) stopPvpAuto(true);
           return;
+        }
+        if (!pvpAutoOn && !pvpAutoUserDisabled) {
+          startPvpAutoLoop();
         }
         if (existing) {
           if (!bar.contains(existing)) {

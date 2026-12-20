@@ -11,6 +11,16 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.5.2]
+
+### Thay đổi
+- Lưới Kinh mạch tự động co giãn theo từng thể chất và cảnh giới (kể cả Luyện Hư, Hợp Thể, Đại Thừa) trên màn hình điện thoại.
+- Mặc định bật sẵn **Tự** (tự động giao đấu) khi vào Tỉ thí giao hữu — có thể bật/tắt bất cứ lúc nào; không có Tốc chiến.
+
+### Sửa lỗi
+- Sửa hiển thị biểu tượng cho các công pháp, tâm pháp như Dẫn Khí Quyết trong lưới Kinh mạch của Hồ Sơ.
+- Hiển thị đúng tên tiếng Việt của Xuất thân, Thể chất, Linh căn, Đạo thống và Đạo lộ trong mục Căn cơ.
+
 ## [1.5.1]
 
 ### Thêm mới
