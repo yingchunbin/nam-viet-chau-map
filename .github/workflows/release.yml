@@ -1,0 +1,186 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Kiểm tra, đóng gói & phát hành
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Cài đặt pyyaml
+        run: python -m pip install --upgrade pip pyyaml
+
+      - name: Chạy kiểm tra mod
+        run: python scripts/check_mod.py
+
+      - name: Đóng gói bản phát hành sạch
+        run: python scripts/pack_release.py --out dist
+
+      - name: Tạo GitHub Release & đính kèm gói zip
+        uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          generate_release_notes: true
+          files: |
+            dist/nam_viet_tu_tien.zip
+            dist/nam_viet_tu_tien.zip.sha256
+
+      - name: Chuẩn bị thư mục xuất bản GitHub Pages
+        run: |
+          mkdir -p _site
+          cp dist/nam_viet_tu_tien.zip _site/
+          cp dist/nam_viet_tu_tien.zip.sha256 _site/
+          cat << 'EOF' > _site/index.html
+          <!doctype html>
+          <html lang="vi">
+          <head>
+            <meta charset="utf-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1" />
+            <title>Nam Việt Tu Tiên — Tải & Tự cập nhật mod</title>
+            <style>
+              :root { color-scheme: light; }
+              body {
+                font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+                background: #f5efe0;
+                color: #2b2b2b;
+                margin: 0;
+                padding: 24px 16px;
+              }
+              .card {
+                max-width: 640px;
+                margin: 0 auto;
+                background: #fffdf8;
+                border: 1px solid rgba(90, 70, 40, 0.35);
+                border-radius: 8px;
+                padding: 24px;
+                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+              }
+              h1 { margin: 0 0 8px; color: #7a1f1a; font-size: 1.5rem; }
+              p { line-height: 1.55; margin: 0 0 12px; }
+              .url-box {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap;
+                margin: 14px 0;
+              }
+              .url-box input {
+                flex: 1 1 280px;
+                padding: 10px 12px;
+                border: 1px solid #b8a88a;
+                border-radius: 6px;
+                font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+                font-size: 0.9rem;
+                background: #f9f5eb;
+                color: #2b2b2b;
+              }
+              button, .btn {
+                cursor: pointer;
+                padding: 10px 14px;
+                border: 0;
+                border-radius: 6px;
+                background: #7a1f1a;
+                color: #fff;
+                font-weight: 600;
+                text-decoration: none;
+                display: inline-block;
+              }
+              .links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+              .links a { color: #7a1f1a; text-decoration: none; font-weight: 600; }
+              .links a:hover { text-decoration: underline; }
+              .note { font-size: 0.9rem; color: #5f5343; }
+            </style>
+          </head>
+          <body>
+            <main class="card">
+              <h1>Nam Việt Tu Tiên (Nam Việt Châu)</h1>
+              <p>Link cài đặt &amp; tự cập nhật cố định (hỗ trợ CORS) để dán trực tiếp vào ô <strong>&ldquo;Dán link tới .zip / .js&rdquo;</strong> trong game:</p>
+              <div class="url-box">
+                <input id="modUrl" type="text" readonly value="https://yingchunbin.github.io/nam-viet-chau-map/nam_viet_tu_tien.zip" />
+                <button type="button" onclick="copyModUrl(this)">Sao chép link</button>
+              </div>
+              <p class="note">Chỉ cần dán 1 lần duy nhất. Các lần sau, bấm kiểm tra cập nhật trong game để tự tải phiên bản mới nhất.</p>
+              <div class="links">
+                <a class="btn" href="./nam_viet_tu_tien.zip" download>Tải nam_viet_tu_tien.zip</a>
+                <a href="./nam_viet_tu_tien.zip.sha256">SHA-256 Checksum</a>
+                <a href="https://github.com/yingchunbin/nam-viet-chau-map">Repository</a>
+                <a href="https://github.com/yingchunbin/nam-viet-chau-map/releases">GitHub Releases</a>
+              </div>
+            </main>
+            <script>
+              function copyModUrl(btn) {
+                const input = document.getElementById('modUrl');
+                input.select();
+                input.setSelectionRange(0, 99999);
+                const done = () => {
+                  btn.textContent = 'Đã chép ✓';
+                  setTimeout(() => { btn.textContent = 'Sao chép link'; }, 1800);
+                };
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(input.value).then(done).catch(() => {
+                    document.execCommand('copy');
+                    done();
+                  });
+                } else {
+                  document.execCommand('copy');
+                  done();
+                }
+              }
+            </script>
+          </body>
+          </html>
+          EOF
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact lên GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Upload artifact dự phòng khi chạy tay (workflow_dispatch)
+        uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: nam_viet_tu_tien-release
+          path: |
+            dist/nam_viet_tu_tien.zip
+            dist/nam_viet_tu_tien.zip.sha256
+
+  deploy-pages:
+    name: Xuất bản lên GitHub Pages
+    needs: release
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
