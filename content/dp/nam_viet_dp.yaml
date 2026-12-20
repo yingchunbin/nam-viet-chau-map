@@ -169,8 +169,7 @@
   nguon: pho_bien
   hoa: van
   linh_thach: 41
-  mo_ta: Phối hợp sơn sâm và bạch ngọc mễ, vừa hồi phục khí huyết vừa bồi bổ linh
-    lực.
+  mo_ta: Phối hợp sơn sâm và bạch ngọc mễ, vừa hồi phục khí huyết vừa bồi bổ linh lực.
 - id: dp.nam_viet_hoi_nguyen_tan
   ten: Hồi Nguyên Tán phương
   nghe: luyen_dan
@@ -183,12 +182,11 @@
   nguon: pho_bien
   hoa: van
   linh_thach: 158
-  mo_ta: Tán dược hồi phục nguyên khí cấp tốc sau đại chiến, giữ cho kinh mạch không
-    bị khô kiệt.
+  mo_ta: Tán dược hồi phục nguyên khí cấp tốc sau đại chiến, giữ cho kinh mạch không bị khô kiệt.
   so:
-  - 4
   - 5
   - 6
+  - 7
   - 8
 - id: dp.nam_viet_xa_dam_hoan
   ten: Xà Đảm Hoàn phương
@@ -202,8 +200,7 @@
   nguon: pho_bien
   hoa: vu
   linh_thach: 28
-  mo_ta: Đan phương phá chướng giải độc vùng đầm lầy, dùng lửa vũ khu trừ âm hàn độc
-    tố.
+  mo_ta: Đan phương phá chướng giải độc vùng đầm lầy, dùng lửa vũ khu trừ âm hàn độc tố.
   so:
   - 6
   - 8
@@ -221,16 +218,15 @@
   nguon: pho_bien
   hoa: vu
   linh_thach: 13797
-  mo_ta: Thượng cổ bí phương phá chướng nghịch thiên, đoạt tạo hóa hộ giữ sinh cơ
-    trước tử kiếp.
+  mo_ta: Thượng cổ bí phương phá chướng nghịch thiên, đoạt tạo hóa hộ giữ sinh cơ trước tử kiếp.
   phu:
   - loai: linh_duoc
     so: 1
   so:
-  - 39
-  - 52
-  - 65
-  - 78
+  - 40
+  - 53
+  - 66
+  - 79
 - id: dp.nam_viet_thiet_huyet_tan
   ten: Thiết Huyết Tán phương
   nghe: luyen_dan
@@ -243,8 +239,7 @@
   nguon: pho_bien
   hoa: vu
   linh_thach: 38
-  mo_ta: Bí phương hộ mạch cường thân của thể tu Nam Việt, giúp kinh mạch chịu được
-    xung kích mãnh liệt.
+  mo_ta: Bí phương hộ mạch cường thân của thể tu Nam Việt, giúp kinh mạch chịu được xung kích mãnh liệt.
   so:
   - 15
   - 20
@@ -262,8 +257,7 @@
   nguon: pho_bien
   hoa: van
   linh_thach: 49
-  mo_ta: Cao dược ngưng tụ linh thuẫn hộ thể, giảm thiểu sát thương ngoại lực khi
-    giao chiến.
+  mo_ta: Cao dược ngưng tụ linh thuẫn hộ thể, giảm thiểu sát thương ngoại lực khi giao chiến.
   so:
   - 10
   - 14
@@ -283,10 +277,10 @@
   linh_thach: 440
   mo_ta: Ôn dưỡng đạo cơ, củng cố căn cơ trước khi xung kích Kim Đan và Nguyên Anh.
   so:
-  - 3
   - 4
   - 5
   - 6
+  - 7
 - id: dp.nam_viet_hoa_hu_dan
   ten: Hóa Hư Đan phương
   nghe: luyen_dan
@@ -315,8 +309,7 @@
   nguon: pho_bien
   hoa: van
   linh_thach: 500
-  mo_ta: Đan phương hộ mạch Hợp Thể cảnh, giữ nguyên thần và nhục thân tương dung
-    bất tán.
+  mo_ta: Đan phương hộ mạch Hợp Thể cảnh, giữ nguyên thần và nhục thân tương dung bất tán.
   phu:
   - loai: linh_duoc
     so: 1
@@ -332,8 +325,7 @@
   nguon: pho_bien
   hoa: van
   linh_thach: 80200
-  mo_ta: Tuyệt thế tiên phương hồi phục toàn diện và ôn dưỡng đạo cơ Đại Thừa sau
-    thiên kiếp.
+  mo_ta: Tuyệt thế tiên phương hồi phục toàn diện và ôn dưỡng đạo cơ Đại Thừa sau thiên kiếp.
   phu:
   - loai: linh_duoc
     so: 1

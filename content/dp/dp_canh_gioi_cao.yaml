@@ -13,13 +13,12 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 66909
-  mo_ta: Bí phương lưu truyền tại các danh sơn Bắc Bộ, dùng Thiên Nam Linh Sâm làm
-    quân dược luyện thành Thái Hư Tu Vi Đan.
+  mo_ta: Bí phương lưu truyền tại các danh sơn Bắc Bộ, dùng Thiên Nam Linh Sâm làm quân dược luyện thành Thái Hư Tu Vi Đan.
   so:
-  - 8
-  - 11
-  - 14
-  - 16
+  - 9
+  - 12
+  - 15
+  - 18
 - id: dp.nam_viet_pha_khong_dot_pha_dan
   ten: Phá Không Đột Phá Đan phương
   nghe: luyen_dan
@@ -35,13 +34,13 @@
   nguon: bi_truyen
   hoa: vu
   linh_thach: 29500
-  mo_ta: Đan phương cổ khắc trên thẻ ngọc, ghi rõ phép dùng Ngọc Linh Thiên Sâm kết
-    hợp Bạch Mã Thần Mao phá vỡ bức tường không gian.
+  mo_ta: Đan phương cổ khắc trên thẻ ngọc, ghi rõ phép dùng Ngọc Linh Thiên Sâm kết hợp Bạch Mã Thần Mao phá vỡ bức tường
+    không gian.
   so:
-  - 16
-  - 20
-  - 24
-  - 28
+  - 15
+  - 19
+  - 23
+  - 27
 - id: dp.nam_viet_luyen_hu_cuu_chuyen_hoi_huyet_dan
   ten: Luyện Hư Hồi Huyết Đan phương
   nghe: luyen_dan
@@ -57,13 +56,12 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 71197
-  mo_ta: Phương thuốc trị thương của Y Tông Nam Việt, kết hợp Hỏa Liên và Thủy Thảo
-    điều hòa thủy hỏa.
+  mo_ta: Phương thuốc trị thương của Y Tông Nam Việt, kết hợp Hỏa Liên và Thủy Thảo điều hòa thủy hỏa.
   so:
-  - 9
-  - 12
-  - 15
-  - 18
+  - 10
+  - 13
+  - 16
+  - 19
 - id: dp.nam_viet_tam_thanh_ho_tam_dan
   ten: Tam Thanh Hộ Tâm Đan phương
   nghe: luyen_dan
@@ -79,11 +77,10 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 93747
-  mo_ta: Đan phương Thiền viện Trúc Lâm, lấy Trường Sa Hải Liên làm chủ vị để thanh
-    tâm trừ ma.
+  mo_ta: Đan phương Thiền viện Trúc Lâm, lấy Trường Sa Hải Liên làm chủ vị để thanh tâm trừ ma.
   so:
-  - 10
-  - 14
+  - 12
+  - 15
   - 18
   - 21
 - id: dp.nam_viet_van_tho_truc_cot_dan
@@ -101,12 +98,11 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 68490
-  mo_ta: Bí phương dưỡng sinh thượng cổ dùng Hoàng Liên Ngọc Chi và ngà voi chín ngà
-    luyện suốt bốn chín ngày.
+  mo_ta: Bí phương dưỡng sinh thượng cổ dùng Hoàng Liên Ngọc Chi và ngà voi chín ngà luyện suốt bốn chín ngày.
   so:
-  - 8
-  - 10
-  - 12
+  - 9
+  - 11
+  - 13
   - 15
 - id: dp.nam_viet_loi_quang_chien_dan
   ten: Lôi Quang Chiến Đan phương
@@ -123,13 +119,12 @@
   nguon: bi_truyen
   hoa: vu
   linh_thach: 86290
-  mo_ta: Đan phương chiến trận của võ tu Luyện Hư, dùng Lôi Kích Tử Trúc kích phát
-    tiềm năng bộc phát.
+  mo_ta: Đan phương chiến trận của võ tu Luyện Hư, dùng Lôi Kích Tử Trúc kích phát tiềm năng bộc phát.
   so:
-  - 9
-  - 12
-  - 15
-  - 18
+  - 10
+  - 13
+  - 16
+  - 19
 - id: dp.nam_viet_u_minh_giai_doc_than_dan
   ten: U Minh Giải Độc Thần Đan phương
   nghe: luyen_dan
@@ -145,13 +140,12 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 56797
-  mo_ta: Phương thuốc bí truyền vùng U Minh, lấy độc trị độc bằng Huyết Tràm và xác
-    Cổ Trùng.
+  mo_ta: Phương thuốc bí truyền vùng U Minh, lấy độc trị độc bằng Huyết Tràm và xác Cổ Trùng.
   so:
-  - 8
-  - 11
-  - 14
-  - 16
+  - 9
+  - 12
+  - 15
+  - 18
 - id: dp.nam_viet_thanh_van_than_phap_dan
   ten: Thanh Vân Thân Pháp Đan phương
   nghe: luyen_dan
@@ -169,10 +163,10 @@
   linh_thach: 62909
   mo_ta: Đan phương chế tác từ Hải Vân Phong Lan và bờm Ngựa Chín Hồng Mao.
   so:
-  - 8
-  - 11
-  - 14
-  - 16
+  - 9
+  - 12
+  - 15
+  - 18
 - id: dp.nam_viet_kim_than_ho_the_dan
   ten: Kim Thân Hộ Thể Đan phương
   nghe: luyen_dan
@@ -190,10 +184,10 @@
   linh_thach: 73565
   mo_ta: Phương thuốc luyện thể dùng Kim Tuyến Huyết Thảo và sừng Tê Giác Một Sừng.
   so:
-  - 8
-  - 11
-  - 14
-  - 16
+  - 9
+  - 12
+  - 15
+  - 18
 - id: dp.nam_viet_tu_khi_an_than_dan
   ten: Tụ Khí An Thần Đan phương
   nghe: luyen_dan
@@ -211,10 +205,10 @@
   linh_thach: 77047
   mo_ta: Đan phương ôn hòa kết hợp Cửu Long Thủy Thảo và Trường Sa Hải Liên.
   so:
-  - 9
-  - 12
-  - 15
-  - 18
+  - 10
+  - 13
+  - 16
+  - 19
 - id: dp.nam_viet_thien_tinh_khai_tri_dan
   ten: Thiên Tinh Khai Trí Đan phương
   nghe: luyen_dan
@@ -230,11 +224,10 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 74697
-  mo_ta: Đan phương dùng Lôi Kích Tử Trúc kích thích thần thức kết hợp Thủy Thảo ôn
-    dưỡng.
+  mo_ta: Đan phương dùng Lôi Kích Tử Trúc kích thích thần thức kết hợp Thủy Thảo ôn dưỡng.
   so:
-  - 10
-  - 14
+  - 12
+  - 15
   - 18
   - 21
 - id: dp.nam_viet_hoa_xa_cuong_huyet_dan
@@ -254,10 +247,10 @@
   linh_thach: 72490
   mo_ta: Bí phương dùng Hỏa Xà Xích Lân làm dẫn để kích hoạt dược lực Hỏa Liên.
   so:
-  - 8
-  - 11
-  - 14
-  - 16
+  - 9
+  - 12
+  - 15
+  - 18
 - id: dp.nam_viet_thuong_luong_thuy_ngoc_dan
   ten: Thuồng Luồng Thủy Ngọc Đan phương
   nghe: luyen_dan
@@ -273,13 +266,12 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 72247
-  mo_ta: Phương thuốc bí truyền vùng sông Hồng dùng sừng Thuồng Luồng kết hợp Hổ Phách
-    Quả.
+  mo_ta: Phương thuốc bí truyền vùng sông Hồng dùng sừng Thuồng Luồng kết hợp Hổ Phách Quả.
   so:
-  - 9
-  - 12
-  - 15
-  - 18
+  - 10
+  - 13
+  - 16
+  - 19
 - id: dp.nam_viet_khi_van_phuc_duyen_dan
   ten: Khí Vận Phúc Duyên Đan phương
   nghe: luyen_dan
@@ -297,9 +289,9 @@
   linh_thach: 67122
   mo_ta: Đan phương cổ truyền vùng đảo ngọc Phú Quốc.
   so:
-  - 8
-  - 10
-  - 12
+  - 9
+  - 11
+  - 13
   - 15
 - id: dp.nam_viet_luyen_hu_cuu_khi_dan
   ten: Luyện Hư Cửu Khí Đan phương
@@ -318,9 +310,9 @@
   linh_thach: 74240
   mo_ta: Đan phương trấn phái dùng Ngọc Linh Thiên Sâm và Giao Long Huyết Tinh.
   so:
-  - 8
-  - 10
-  - 12
+  - 9
+  - 11
+  - 13
   - 15
 - id: dp.nam_viet_hop_the_ngu_dao_dan
   ten: Hợp Thể Ngộ Đạo Đan phương
@@ -337,8 +329,7 @@
   nguon: bi_truyen
   hoa: van
   linh_thach: 146497
-  mo_ta: Đạo phương cổ truyền Lạc Việt, dùng Thái Tuế và Long Châu luyện suốt tám
-    mươi mốt ngày.
+  mo_ta: Đạo phương cổ truyền Lạc Việt, dùng Thái Tuế và Long Châu luyện suốt tám mươi mốt ngày.
   so:
   - 10
   - 14
@@ -361,10 +352,10 @@
   linh_thach: 106202
   mo_ta: Bí phương tối cao dùng Bàn Đào và Kim Ô Tàn Vũ điều hòa âm dương phá giới.
   so:
-  - 8
-  - 11
-  - 14
-  - 16
+  - 9
+  - 12
+  - 15
+  - 18
 - id: dp.nam_viet_hai_long_tai_sinh_dan
   ten: Hải Long Tái Sinh Đan phương
   nghe: luyen_dan
@@ -674,8 +665,7 @@
   nguon: bi_truyen
   hoa: vu
   linh_thach: 237000
-  mo_ta: Tiên phương tối thượng kết hợp Thái Cổ Niết Bàn Quả và tinh huyết Phượng
-    Hoàng.
+  mo_ta: Tiên phương tối thượng kết hợp Thái Cổ Niết Bàn Quả và tinh huyết Phượng Hoàng.
   so:
   - 14
   - 18
