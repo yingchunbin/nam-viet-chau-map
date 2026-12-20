@@ -28,7 +28,9 @@
     chi_so:
       dao_tam: 1
       can_cot: 1
-  mo_ta: Từng đường nét trên Tiểu Thừa Kim Cang Chú đều phảng phất tinh hoa bạch kim tôi luyện qua ngàn độ lửa, thấm đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Luyện Khí kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Tiểu Thừa Kim Cang Chú đều phảng phất tinh hoa bạch kim tôi luyện qua ngàn độ lửa, thấm đẫm thiền
+    ý và phật quang từ bi. Đối với tu sĩ Luyện Khí kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_km_r2e_02
   ten: Tĩnh Lữ Thiền Định Quyết
   loai: cong_phap
@@ -48,7 +50,9 @@
     chi_so:
       dao_tam: 1
       can_cot: 1
-  mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Tĩnh Lữ Thiền Định Quyết, cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Tĩnh Lữ Thiền Định Quyết, cảnh giới
+    vô tướng giúp tâm thần sáng suốt lạ thường liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến
+    triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_03
   ten: Thanh Đồng Thiền Trượng
   loai: phap_khi
@@ -80,7 +84,10 @@
     chi_so:
       dao_tam: 1
       can_cot: 1
-  mo_ta: Không chỉ hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, Thanh Đồng Thiền Trượng còn gợi lên kim khí ngưng tụ thành mũi nhọn sắc bén vô song khiến người chứng kiến phải kinh ngạc. Lúc kích phát Liên Hoa Bảo Bình Hộ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, Thanh Đồng Thiền Trượng còn gợi lên kim khí ngưng tụ thành
+    mũi nhọn sắc bén vô song khiến người chứng kiến phải kinh ngạc. Lúc kích phát Liên Hoa Bảo Bình Hộ, một tầng bình phong
+    linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_04
   ten: Trầm Hương Cổ Mõ
   loai: phap_khi
@@ -93,14 +100,16 @@
   - XX
   tag:
   - phat
-  gia: 1600
+  gia: 2400
   bi_dong:
     khi_huyet: 0.024
     khang_tam_ma: 0.05
     chi_so:
       dao_tam: 1
       can_cot: 1
-  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Trầm Hương Cổ Mõ, khí tức hỗn mang thuở trời đất mới sơ khai liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Trầm Hương Cổ Mõ, khí tức hỗn mang thuở
+    trời đất mới sơ khai liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng
+    ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 3
 - id: item.nam_viet_km_r2e_05
   ten: Liên Hoa Tẩy Trần Kinh
@@ -127,7 +136,9 @@
     chi_so:
       dao_tam: 2
       can_cot: 2
-  mo_ta: Liên Hoa Tẩy Trần Kinh là quyển chân kinh dành cho bậc Kết Đan, mang theo luồng kiếm khí canh kim rít lên xé gió, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Mỗi khi tung ra Chuông Cổ Trấn Hồn Âm, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Liên Hoa Tẩy Trần Kinh là quyển chân kinh dành cho bậc Kết Đan, mang theo luồng kiếm khí canh kim rít lên xé gió,
+    mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Mỗi khi tung ra Chuông Cổ Trấn Hồn Âm, áp lực vô hình liền lan tỏa
+    càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_06
   ten: Phổ Hiền Hạnh Nguyện Chú
   loai: cong_phap
@@ -145,7 +156,9 @@
     chi_so:
       dao_tam: 2
       can_cot: 2
-  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Phổ Hiền Hạnh Nguyện Chú còn gợi lên ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Phổ Hiền Hạnh Nguyện Chú còn gợi lên ánh sáng mờ ảo bao trùm lấy
+    không gian tĩnh mịch khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh
+    hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_07
   ten: Bạch Ngọc Niệm Châu
   loai: phap_khi
@@ -158,7 +171,7 @@
   - XXX
   tag:
   - phat
-  gia: 4750
+  gia: 6200
   chieu:
     ten: Dược Sư Lưu Ly Quang
     hoi: 0
@@ -176,7 +189,10 @@
     chi_so:
       dao_tam: 5
       can_cot: 2
-  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Bạch Ngọc Niệm Châu còn gợi lên sát khí kim hệ lạnh lẽo khiến da thịt tê rần khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Dược Sư Lưu Ly Quang, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Bạch Ngọc Niệm Châu còn gợi lên sát khí kim hệ lạnh
+    lẽo khiến da thịt tê rần khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Dược Sư Lưu Ly Quang, thế công mãnh
+    liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_km_r2e_08
   ten: Hoàng Kim Tích Trượng
   loai: phap_khi
@@ -198,7 +214,9 @@
     chi_so:
       dao_tam: 1
       can_cot: 1
-  mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng cùng sự tinh diệu của Hoàng Kim Tích Trượng mà tu sĩ Trúc Đạo kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ sự tĩnh lặng tuyệt đối
+    tựa mặt hồ thu không gợn sóng cùng sự tinh diệu của Hoàng Kim Tích Trượng mà tu sĩ Trúc Đạo kỳ có thể vững bước giữa muôn
+    trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_09
   ten: Văn Thù Bát Nhã Kinh
   loai: cong_phap
@@ -230,7 +248,10 @@
     chi_so:
       dao_tam: 5
       can_cot: 2
-  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Văn Thù Bát Nhã Kinh, sát khí kim hệ lạnh lẽo khiến da thịt tê rần liền bừng phát dữ dội. Lúc kích phát Bát Nhã Hộ Tâm Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Văn Thù Bát Nhã Kinh, sát
+    khí kim hệ lạnh lẽo khiến da thịt tê rần liền bừng phát dữ dội. Lúc kích phát Bát Nhã Hộ Tâm Thuẫn, một tầng bình phong
+    linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_10
   ten: Địa Tạng Độ Ách Quyết
   loai: cong_phap
@@ -251,7 +272,9 @@
     chi_so:
       dao_tam: 4
       can_cot: 3
-  mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Địa Tạng Độ Ách Quyết, ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Địa Tạng Độ Ách Quyết, ánh sáng
+    mờ ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh
+    hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_11
   ten: Lưu Ly Tịnh Thủy Bình
   loai: phap_khi
@@ -280,7 +303,9 @@
     chi_so:
       dao_tam: 6
       can_cot: 3
-  mo_ta: Lưu Ly Tịnh Thủy Bình là món pháp khí dành cho hàng cao thủ Nguyên Anh, mang theo luồng kiếm khí canh kim rít lên xé gió, thấm đẫm thiền ý và phật quang từ bi. Mỗi khi tung ra Kim Cang Tỏa Yêu Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lưu Ly Tịnh Thủy Bình là món pháp khí dành cho hàng cao thủ Nguyên Anh, mang theo luồng kiếm khí canh kim rít lên
+    xé gió, thấm đẫm thiền ý và phật quang từ bi. Mỗi khi tung ra Kim Cang Tỏa Yêu Ấn, áp lực vô hình liền lan tỏa càn quét
+    khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_12
   ten: Kim Cang Hàng Ma Xử
   loai: phap_khi
@@ -301,7 +326,9 @@
     chi_so:
       dao_tam: 5
       can_cot: 4
-  mo_ta: Kim Cang Hàng Ma Xử là món pháp khí dành cho hàng cao thủ Nguyên Anh, mang theo đạo vận vô hình dung hợp vạn pháp quy về một mối, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Kim Cang Hàng Ma Xử là món pháp khí dành cho hàng cao thủ Nguyên Anh, mang theo đạo vận vô hình dung hợp vạn pháp
+    quy về một mối, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến
+    triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_13
   ten: Quán Âm Tầm Thanh Chú
   loai: cong_phap
@@ -333,7 +360,8 @@
     chi_so:
       dao_tam: 7
       can_cot: 3
-  mo_ta: Từng đường nét trên Quán Âm Tầm Thanh Chú đều phảng phất tinh hoa bạch kim tôi luyện qua ngàn độ lửa, thấm đẫm thiền ý và phật quang từ bi. Đối với bậc Nguyên Anh, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Quán Âm Tầm Thanh Chú đều phảng phất tinh hoa bạch kim tôi luyện qua ngàn độ lửa, thấm đẫm thiền
+    ý và phật quang từ bi. Đối với bậc Nguyên Anh, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_14
   ten: Kim Cang Bất Động Kinh
   loai: cong_phap
@@ -351,7 +379,9 @@
     chi_so:
       dao_tam: 6
       can_cot: 4
-  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ đạo vận vô hình dung hợp vạn pháp quy về một mối cùng sự tinh diệu của Kim Cang Bất Động Kinh mà bậc đại tu sĩ Hóa Thần có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ đạo vận vô hình dung hợp vạn
+    pháp quy về một mối cùng sự tinh diệu của Kim Cang Bất Động Kinh mà bậc đại tu sĩ Hóa Thần có thể vững bước giữa muôn
+    trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_15
   ten: Cửu Hoàn Tích Trượng
   loai: phap_khi
@@ -381,7 +411,10 @@
     chi_so:
       dao_tam: 6
       can_cot: 4
-  mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Cửu Hoàn Tích Trượng, ngân mang lẫm liệt đủ sức chém đứt sơn thạch liền bừng phát dữ dội. Lúc kích phát Từ Bi Kim Cang Kết Giới, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Cửu Hoàn Tích Trượng, ngân mang
+    lẫm liệt đủ sức chém đứt sơn thạch liền bừng phát dữ dội. Lúc kích phát Từ Bi Kim Cang Kết Giới, một tầng bình phong linh
+    lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_16
   ten: Xá Lợi Bảo Tháp
   loai: phap_khi
@@ -400,7 +433,9 @@
     chi_so:
       dao_tam: 2
       can_cot: 1
-  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc cùng sự tinh diệu của Xá Lợi Bảo Tháp mà bậc đại tu sĩ Hóa Thần có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ nội lực thuần khiết chẳng câu nệ
+    ngũ hành tương khắc cùng sự tinh diệu của Xá Lợi Bảo Tháp mà bậc đại tu sĩ Hóa Thần có thể vững bước giữa muôn trùng hiểm
+    nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_17
   ten: Vô Lượng Thọ Quang Quyết
   loai: cong_phap
@@ -426,7 +461,9 @@
     chi_so:
       dao_tam: 6
       can_cot: 4
-  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Vô Lượng Thọ Quang Quyết, hào quang vàng rực tựa kim qua thiết mã liền bừng phát dữ dội. Mỗi khi tung ra Phạm Âm Nhiếp Phách Quyết, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Vô Lượng Thọ Quang Quyết, hào quang
+    vàng rực tựa kim qua thiết mã liền bừng phát dữ dội. Mỗi khi tung ra Phạm Âm Nhiếp Phách Quyết, áp lực vô hình liền lan
+    tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_18
   ten: Ma Ha Bát Nhã Tâm Kinh
   loai: cong_phap
@@ -444,7 +481,9 @@
     chi_so:
       dao_tam: 6
       can_cot: 5
-  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng cùng sự tinh diệu của Ma Ha Bát Nhã Tâm Kinh mà bậc đại tu sĩ Hóa Thần có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ sự tĩnh lặng tuyệt đối tựa
+    mặt hồ thu không gợn sóng cùng sự tinh diệu của Ma Ha Bát Nhã Tâm Kinh mà bậc đại tu sĩ Hóa Thần có thể vững bước giữa
+    muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_19
   ten: Bát Nhã Phất Trần
   loai: phap_khi
@@ -473,7 +512,8 @@
     chi_so:
       dao_tam: 7
       can_cot: 4
-  mo_ta: Từng đường nét trên Bát Nhã Phất Trần đều phảng phất ánh kim quang sắc lạnh như sương thu, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Đối với bậc Hóa Thần, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Bát Nhã Phất Trần đều phảng phất ánh kim quang sắc lạnh như sương thu, hộ trì chánh niệm trước
+    mọi tâm ma quấy nhiễu. Đối với bậc Hóa Thần, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_20
   ten: Thất Bảo Kim Liên Đài
   loai: phap_khi
@@ -494,7 +534,9 @@
     chi_so:
       dao_tam: 7
       can_cot: 4
-  mo_ta: Ẩn chứa linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, món pháp khí Thất Bảo Kim Liên Đài mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, đặc biệt phù hợp với bậc đại tu sĩ Hóa Thần. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, món pháp khí Thất Bảo Kim Liên Đài mang theo
+    tiếng chuông chùa cổ thanh tịnh đạo tâm, đặc biệt phù hợp với bậc đại tu sĩ Hóa Thần. Chỉ cần tĩnh tọa vận công, linh
+    lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_21
   ten: Lăng Nghiêm Phá Ma Chú
   loai: cong_phap
@@ -526,7 +568,10 @@
     chi_so:
       dao_tam: 7
       can_cot: 4
-  mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Lăng Nghiêm Phá Ma Chú, ánh kim quang sắc lạnh như sương thu liền bừng phát dữ dội. Lúc kích phát Từ Bi Kim Cang Kết Giới, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Lăng Nghiêm Phá Ma Chú,
+    ánh kim quang sắc lạnh như sương thu liền bừng phát dữ dội. Lúc kích phát Từ Bi Kim Cang Kết Giới, một tầng bình phong
+    linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_22
   ten: Hoa Nghiêm Viên Giác Kinh
   loai: cong_phap
@@ -546,7 +591,9 @@
     chi_so:
       dao_tam: 6
       can_cot: 5
-  mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Hoa Nghiêm Viên Giác Kinh, ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Hoa Nghiêm Viên Giác Kinh,
+    ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi
+    hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_23
   ten: Vạn Tự Kim Cang Ấn
   loai: phap_khi
@@ -572,7 +619,9 @@
     chi_so:
       dao_tam: 5
       can_cot: 4
-  mo_ta: Vạn Tự Kim Cang Ấn là pháp ấn cổ xưa dành cho bậc Luyện Hư, mang theo sát khí kim hệ lạnh lẽo khiến da thịt tê rần, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Mỗi khi tung ra Tĩnh Mịch Quy Nguyên Chú, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vạn Tự Kim Cang Ấn là pháp ấn cổ xưa dành cho bậc Luyện Hư, mang theo sát khí kim hệ lạnh lẽo khiến da thịt tê rần,
+    mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Mỗi khi tung ra Tĩnh Mịch Quy Nguyên Chú, áp lực vô hình liền lan tỏa
+    càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_24
   ten: Ma Ni Bảo Châu
   loai: phap_khi
@@ -591,7 +640,9 @@
     chi_so:
       dao_tam: 4
       can_cot: 4
-  mo_ta: Ẩn chứa luồng chân nguyên trong suốt không vướng chút tạp sắc, viên linh châu Ma Ni Bảo Châu mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, đặc biệt phù hợp với cường giả Luyện Hư. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa luồng chân nguyên trong suốt không vướng chút tạp sắc, viên linh châu Ma Ni Bảo Châu mang theo tiếng chuông
+    chùa cổ thanh tịnh đạo tâm, đặc biệt phù hợp với cường giả Luyện Hư. Âm thầm gia trì khí huyết và thần thức trong mọi
+    hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_25
   ten: Dược Sư Lưu Ly Bảo Sám
   loai: cong_phap
@@ -620,7 +671,9 @@
     chi_so:
       dao_tam: 5
       can_cot: 4
-  mo_ta: Từng đường nét trên Dược Sư Lưu Ly Bảo Sám đều phảng phất hào quang vàng rực tựa kim qua thiết mã, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Đối với bậc Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Dược Sư Lưu Ly Bảo Sám đều phảng phất hào quang vàng rực tựa kim qua thiết mã, mang theo tiếng
+    chuông chùa cổ thanh tịnh đạo tâm. Đối với bậc Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod
+    Nam Việt]
 - id: item.nam_viet_km_r2e_26
   ten: Pháp Hoa Nhất Thừa Quyết
   loai: cong_phap
@@ -638,7 +691,9 @@
     chi_so:
       dao_tam: 5
       can_cot: 4
-  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Pháp Hoa Nhất Thừa Quyết, cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Pháp Hoa Nhất Thừa Quyết,
+    cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định,
+    tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_27
   ten: Cà Sa Kim Lũ Y
   loai: phap_khi
@@ -668,7 +723,10 @@
     chi_so:
       dao_tam: 7
       can_cot: 4
-  mo_ta: Lúc kích phát Liên Hoa Bảo Bình Hộ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ kim khí ngưng tụ thành mũi nhọn sắc bén vô song cùng sự tinh diệu của Cà Sa Kim Lũ Y mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lúc kích phát Liên Hoa Bảo Bình Hộ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn
+    bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ kim khí ngưng tụ thành mũi nhọn sắc bén vô song
+    cùng sự tinh diệu của Cà Sa Kim Lũ Y mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_km_r2e_28
   ten: Đông Sơn Cổ Chung
   loai: phap_khi
@@ -686,7 +744,9 @@
     chi_so:
       dao_tam: 7
       can_cot: 4
-  mo_ta: Ẩn chứa ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch, mặt chiến cổ Đông Sơn Cổ Chung hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch, mặt chiến cổ Đông Sơn Cổ Chung hộ trì chánh niệm trước
+    mọi tâm ma quấy nhiễu, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh
+    hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_29
   ten: Chuẩn Đề Thần Chú Kinh
   loai: cong_phap
@@ -712,7 +772,9 @@
     chi_so:
       dao_tam: 7
       can_cot: 4
-  mo_ta: Từng đường nét trên Chuẩn Đề Thần Chú Kinh đều phảng phất ngân mang lẫm liệt đủ sức chém đứt sơn thạch, thấm đẫm thiền ý và phật quang từ bi. Đối với bậc Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Chuẩn Đề Thần Chú Kinh đều phảng phất ngân mang lẫm liệt đủ sức chém đứt sơn thạch, thấm đẫm
+    thiền ý và phật quang từ bi. Đối với bậc Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_km_r2e_30
   ten: Thiên Thủ Từ Bi Bảo Lục
   loai: cong_phap
@@ -730,7 +792,9 @@
     chi_so:
       dao_tam: 6
       can_cot: 5
-  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Thiên Thủ Từ Bi Bảo Lục còn gợi lên luồng chân nguyên trong suốt không vướng chút tạp sắc khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Thiên Thủ Từ Bi Bảo Lục còn gợi lên luồng chân nguyên trong suốt
+    không vướng chút tạp sắc khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển
+    ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_31
   ten: Phạm Thiên Bảo Tán
   loai: phap_khi
@@ -759,7 +823,9 @@
     chi_so:
       dao_tam: 7
       can_cot: 5
-  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Phạm Thiên Bảo Tán còn gợi lên ngân mang lẫm liệt đủ sức chém đứt sơn thạch khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Đại Bi Phá Tà Ấn, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Phạm Thiên Bảo Tán còn gợi lên ngân mang lẫm liệt đủ sức chém đứt
+    sơn thạch khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Đại Bi Phá Tà Ấn, thế công mãnh liệt lan tỏa càn
+    quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_32
   ten: Kim Cương Đạt Ma Luân
   loai: phap_khi
@@ -781,7 +847,9 @@
     chi_so:
       dao_tam: 4
       can_cot: 4
-  mo_ta: Từng đường nét trên Kim Cương Đạt Ma Luân đều phảng phất luồng chân nguyên trong suốt không vướng chút tạp sắc, thấm đẫm thiền ý và phật quang từ bi. Đối với cảnh giới phá vỡ hư không, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Kim Cương Đạt Ma Luân đều phảng phất luồng chân nguyên trong suốt không vướng chút tạp sắc, thấm
+    đẫm thiền ý và phật quang từ bi. Đối với cảnh giới phá vỡ hư không, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_33
   ten: Kim Quang Minh Tối Thắng Kinh
   loai: cong_phap
@@ -811,7 +879,10 @@
     chi_so:
       dao_tam: 7
       can_cot: 5
-  mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Kim Quang Minh Tối Thắng Kinh, tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự liền bừng phát dữ dội. Lúc kích phát Liên Hoa Bảo Bình Hộ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Kim Quang Minh Tối Thắng Kinh,
+    tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự liền bừng phát dữ dội. Lúc kích phát Liên Hoa Bảo Bình Hộ, một
+    tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn
+    mọi đòn công kích. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_34
   ten: Bát Đại Nhân Giác Tâm Quyết
   loai: cong_phap
@@ -832,7 +903,9 @@
     chi_so:
       dao_tam: 7
       can_cot: 5
-  mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, khẩu quyết tu luyện Bát Đại Nhân Giác Tâm Quyết thấm đẫm thiền ý và phật quang từ bi, đặc biệt phù hợp với cường giả Luyện Hư. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, khẩu quyết tu luyện Bát Đại Nhân Giác Tâm Quyết thấm đẫm thiền
+    ý và phật quang từ bi, đặc biệt phù hợp với cường giả Luyện Hư. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển
+    ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_35
   ten: Ngọc Nữ Thanh Tịnh Bát
   loai: phap_khi
@@ -858,7 +931,9 @@
     chi_so:
       dao_tam: 9
       can_cot: 5
-  mo_ta: Từng đường nét trên Ngọc Nữ Thanh Tịnh Bát đều phảng phất tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự, thấm đẫm thiền ý và phật quang từ bi. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Ngọc Nữ Thanh Tịnh Bát đều phảng phất tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự,
+    thấm đẫm thiền ý và phật quang từ bi. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_36
   ten: Thiên Long Bát Bộ Cổ
   loai: phap_khi
@@ -876,7 +951,9 @@
     chi_so:
       dao_tam: 5
       can_cot: 3
-  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng cùng sự tinh diệu của Thiên Long Bát Bộ Cổ mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ sự tĩnh lặng tuyệt đối tựa mặt hồ
+    thu không gợn sóng cùng sự tinh diệu của Thiên Long Bát Bộ Cổ mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm
+    nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km_r2e_37
   ten: Trúc Lâm Thiền Phái Bảo Điển
@@ -906,7 +983,10 @@
     chi_so:
       dao_tam: 9
       can_cot: 5
-  mo_ta: Ẩn chứa luồng kiếm khí canh kim rít lên xé gió, bí pháp Trúc Lâm Thiền Phái Bảo Điển hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Kim Quang Độ Ách Chỉ, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa luồng kiếm khí canh kim rít lên xé gió, bí pháp Trúc Lâm Thiền Phái Bảo Điển hộ trì chánh niệm trước mọi
+    tâm ma quấy nhiễu, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Kim Quang Độ Ách Chỉ, thế
+    công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_38
   ten: Yên Tử Vô Ngã Tâm Kinh
   loai: cong_phap
@@ -924,7 +1004,9 @@
     chi_so:
       dao_tam: 8
       can_cot: 6
-  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường cùng sự tinh diệu của Yên Tử Vô Ngã Tâm Kinh mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ cảnh giới vô tướng giúp tâm
+    thần sáng suốt lạ thường cùng sự tinh diệu của Yên Tử Vô Ngã Tâm Kinh mà đại năng Hợp Thể có thể vững bước giữa muôn trùng
+    hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_39
   ten: Hư Không Tạng Bảo Kính
   loai: phap_khi
@@ -954,7 +1036,10 @@
     chi_so:
       dao_tam: 10
       can_cot: 6
-  mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần, mặt cổ kính Hư Không Tạng Bảo Kính thấm đẫm thiền ý và phật quang từ bi, đặc biệt phù hợp với bậc Hợp Thể. Lúc kích phát Cà Sa Tị Tà Chú, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần, mặt cổ kính Hư Không Tạng Bảo Kính thấm đẫm thiền ý và phật
+    quang từ bi, đặc biệt phù hợp với bậc Hợp Thể. Lúc kích phát Cà Sa Tị Tà Chú, một tầng bình phong linh lực lập tức dựng
+    lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_km_r2e_40
   ten: Đạo Tâm Kim Cang Đỉnh
   loai: phap_khi
@@ -973,7 +1058,9 @@
     chi_so:
       dao_tam: 7
       can_cot: 6
-  mo_ta: Từng đường nét trên Đạo Tâm Kim Cang Đỉnh đều phảng phất sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, thấm đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Đạo Tâm Kim Cang Đỉnh đều phảng phất sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, thấm
+    đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_km_r2e_41
   ten: Bồ Đề Đạt Ma Tẩy Tủy Kinh
   loai: cong_phap
@@ -999,7 +1086,8 @@
     chi_so:
       dao_tam: 10
       can_cot: 6
-  mo_ta: Từng đường nét trên Bồ Đề Đạt Ma Tẩy Tủy Kinh đều phảng phất luồng kiếm khí canh kim rít lên xé gió, thấm đẫm thiền ý và phật quang từ bi. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Bồ Đề Đạt Ma Tẩy Tủy Kinh đều phảng phất luồng kiếm khí canh kim rít lên xé gió, thấm đẫm thiền
+    ý và phật quang từ bi. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_42
   ten: Vô Thượng Kim Thân Quyết
   loai: cong_phap
@@ -1017,7 +1105,9 @@
     chi_so:
       dao_tam: 9
       can_cot: 7
-  mo_ta: Từng đường nét trên Vô Thượng Kim Thân Quyết đều phảng phất luồng chân nguyên trong suốt không vướng chút tạp sắc, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Vô Thượng Kim Thân Quyết đều phảng phất luồng chân nguyên trong suốt không vướng chút tạp sắc,
+    hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu
+    đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_43
   ten: Thái Cổ Phật Quang Luân
   loai: phap_khi
@@ -1049,7 +1139,10 @@
     chi_so:
       dao_tam: 10
       can_cot: 6
-  mo_ta: Vận chuyển chiêu thức Như Lai Vô Lượng Quang, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ kim khí ngưng tụ thành mũi nhọn sắc bén vô song cùng sự tinh diệu của Thái Cổ Phật Quang Luân mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vận chuyển chiêu thức Như Lai Vô Lượng Quang, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát
+    hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ kim khí ngưng tụ thành mũi nhọn sắc bén vô song cùng sự
+    tinh diệu của Thái Cổ Phật Quang Luân mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_km_r2e_44
   ten: Vô Úy Sư Tử Ấn
   loai: phap_khi
@@ -1067,7 +1160,9 @@
     chi_so:
       dao_tam: 5
       can_cot: 4
-  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Vô Úy Sư Tử Ấn, khí tức hỗn mang thuở trời đất mới sơ khai liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Vô Úy Sư Tử Ấn, khí tức hỗn mang thuở
+    trời đất mới sơ khai liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng
+    ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
 - id: item.nam_viet_km_r2e_45
   ten: Đại Bi Thập Chú Chân Ngôn
@@ -1098,7 +1193,9 @@
     chi_so:
       dao_tam: 12
       can_cot: 7
-  mo_ta: Từng đường nét trên Đại Bi Thập Chú Chân Ngôn đều phảng phất kim khí ngưng tụ thành mũi nhọn sắc bén vô song, thấm đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Đại Bi Thập Chú Chân Ngôn đều phảng phất kim khí ngưng tụ thành mũi nhọn sắc bén vô song, thấm
+    đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_km_r2e_46
   ten: Niết Bàn Tịch Tịch Kinh
   loai: cong_phap
@@ -1116,7 +1213,9 @@
     chi_so:
       dao_tam: 11
       can_cot: 8
-  mo_ta: Ẩn chứa linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, quyển chân kinh Niết Bàn Tịch Tịch Kinh hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, quyển chân kinh Niết Bàn Tịch Tịch Kinh hộ trì
+    chánh niệm trước mọi tâm ma quấy nhiễu, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Âm thầm gia trì khí huyết và thần thức
+    trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_47
   ten: Thượng Phẩm Cửu Liên Tọa
   loai: phap_khi
@@ -1142,7 +1241,9 @@
     chi_so:
       dao_tam: 12
       can_cot: 7
-  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Thượng Phẩm Cửu Liên Tọa còn gợi lên ánh kim quang sắc lạnh như sương thu khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Thiền Định Nhiếp Tâm Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Thượng Phẩm Cửu Liên Tọa còn gợi lên ánh kim quang sắc
+    lạnh như sương thu khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Thiền Định Nhiếp Tâm Ấn, áp lực vô hình liền
+    lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_48
   ten: Đại Thừa Bát Bảo Lưu Ly Đăng
   loai: phap_khi
@@ -1161,7 +1262,9 @@
     chi_so:
       dao_tam: 8
       can_cot: 6
-  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Đại Thừa Bát Bảo Lưu Ly Đăng còn gợi lên cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Đại Thừa Bát Bảo Lưu Ly Đăng còn gợi lên cảnh giới vô tướng giúp
+    tâm thần sáng suốt lạ thường khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển
+    ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_49
   ten: A Di Đà Vãng Sinh Bảo Chú
   loai: cong_phap
@@ -1190,7 +1293,9 @@
     chi_so:
       dao_tam: 14
       can_cot: 7
-  mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần, đoạn mật chú A Di Đà Vãng Sinh Bảo Chú thấm đẫm thiền ý và phật quang từ bi, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Vô Úy Sư Tử Hống, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần, đoạn mật chú A Di Đà Vãng Sinh Bảo Chú thấm đẫm thiền ý và
+    phật quang từ bi, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Vô Úy Sư Tử Hống, thế công mãnh liệt lan
+    tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_50
   ten: Tam Muội Chân Hỏa Tịnh Kinh
   loai: cong_phap
@@ -1209,7 +1314,9 @@
       dao_tam: 12
       can_cot: 9
     khang_tam_ma: 0.02
-  mo_ta: Tam Muội Chân Hỏa Tịnh Kinh là quyển chân kinh dành cho đỉnh phong Đại Thừa, mang theo cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường, thấm đẫm thiền ý và phật quang từ bi. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tam Muội Chân Hỏa Tịnh Kinh là quyển chân kinh dành cho đỉnh phong Đại Thừa, mang theo cảnh giới vô tướng giúp tâm
+    thần sáng suốt lạ thường, thấm đẫm thiền ý và phật quang từ bi. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển
+    ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_51
   ten: Tiên Thiên Phổ Độ Kim Thuyền
   loai: phap_khi
@@ -1239,7 +1346,10 @@
     chi_so:
       dao_tam: 14
       can_cot: 7
-  mo_ta: Ẩn chứa luồng kiếm khí canh kim rít lên xé gió, bản cổ phổ Tiên Thiên Phổ Độ Kim Thuyền thấm đẫm thiền ý và phật quang từ bi, đặc biệt phù hợp với bậc Đại Thừa. Lúc kích phát Phật Quang Hộ Thể Trận, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa luồng kiếm khí canh kim rít lên xé gió, bản cổ phổ Tiên Thiên Phổ Độ Kim Thuyền thấm đẫm thiền ý và phật
+    quang từ bi, đặc biệt phù hợp với bậc Đại Thừa. Lúc kích phát Phật Quang Hộ Thể Trận, một tầng bình phong linh lực lập
+    tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_km_r2e_52
   ten: Vô Lượng Công Đức Bảo Châu
   loai: phap_khi
@@ -1257,7 +1367,9 @@
     chi_so:
       dao_tam: 9
       can_cot: 5
-  mo_ta: Từng đường nét trên Vô Lượng Công Đức Bảo Châu đều phảng phất đạo vận vô hình dung hợp vạn pháp quy về một mối, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Vô Lượng Công Đức Bảo Châu đều phảng phất đạo vận vô hình dung hợp vạn pháp quy về một mối, hộ
+    trì chánh niệm trước mọi tâm ma quấy nhiễu. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo.
+    [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km_r2e_53
   ten: Ngũ Uẩn Giai Không Quyết
@@ -1284,7 +1396,9 @@
     chi_so:
       dao_tam: 16
       can_cot: 8
-  mo_ta: Không chỉ hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, Ngũ Uẩn Giai Không Quyết còn gợi lên tinh hoa bạch kim tôi luyện qua ngàn độ lửa khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Vô Ngã Định Thân Chú, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, Ngũ Uẩn Giai Không Quyết còn gợi lên tinh hoa bạch kim tôi
+    luyện qua ngàn độ lửa khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Vô Ngã Định Thân Chú, áp lực vô hình liền
+    lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_54
   ten: Thập Nhị Nhân Duyên Kinh
   loai: cong_phap
@@ -1303,7 +1417,9 @@
       dao_tam: 13
       can_cot: 11
     khang_tam_ma: 0.02
-  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Thập Nhị Nhân Duyên Kinh còn gợi lên đạo vận vô hình dung hợp vạn pháp quy về một mối khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Thập Nhị Nhân Duyên Kinh còn gợi lên đạo vận vô hình dung hợp vạn
+    pháp quy về một mối khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển
+    vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_55
   ten: Bất Hoại Kim Thân Xá Lợi Tử
   loai: phap_khi
@@ -1332,7 +1448,10 @@
     chi_so:
       dao_tam: 16
       can_cot: 8
-  mo_ta: Ẩn chứa luồng kiếm khí canh kim rít lên xé gió, món pháp khí Bất Hoại Kim Thân Xá Lợi Tử mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, đặc biệt phù hợp với bậc Đại Thừa. Vận chuyển chiêu thức Phạm Âm Trấn Yêu Quyết, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa luồng kiếm khí canh kim rít lên xé gió, món pháp khí Bất Hoại Kim Thân Xá Lợi Tử mang theo tiếng chuông chùa
+    cổ thanh tịnh đạo tâm, đặc biệt phù hợp với bậc Đại Thừa. Vận chuyển chiêu thức Phạm Âm Trấn Yêu Quyết, thế công mãnh
+    liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_km_r2e_56
   ten: Chuyển Luân Thánh Vương Kim Luân
   loai: phap_khi
@@ -1351,7 +1470,9 @@
     chi_so:
       dao_tam: 14
       can_cot: 10
-  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Chuyển Luân Thánh Vương Kim Luân còn gợi lên nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Chuyển Luân Thánh Vương Kim Luân còn gợi lên nội lực
+    thuần khiết chẳng câu nệ ngũ hành tương khắc khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực
+    tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_57
   ten: Bát Chánh Đạo Viên Dung Quyết
   loai: cong_phap
@@ -1381,7 +1502,9 @@
     chi_so:
       dao_tam: 16
       can_cot: 8
-  mo_ta: Từng đường nét trên Bát Chánh Đạo Viên Dung Quyết đều phảng phất tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Bát Chánh Đạo Viên Dung Quyết đều phảng phất tiếng ngân thanh thoát vang vọng tựa chuông đồng
+    cổ tự, mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con
+    đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_58
   ten: Lục Độ Ba La Mật Kinh
   loai: cong_phap
@@ -1400,7 +1523,9 @@
       dao_tam: 13
       can_cot: 11
     khang_tam_ma: 0.02
-  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Lục Độ Ba La Mật Kinh còn gợi lên linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Lục Độ Ba La Mật Kinh còn gợi lên linh khí tự nhiên
+    vận hành trôi chảy như mây trôi nước chảy khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định,
+    tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_59
   ten: Hàng Long La Hán Bát
   loai: phap_khi
@@ -1426,7 +1551,9 @@
     chi_so:
       dao_tam: 19
       can_cot: 9
-  mo_ta: Mỗi khi tung ra Vô Ngã Định Thân Chú, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. Chính nhờ ánh kim quang sắc lạnh như sương thu cùng sự tinh diệu của Hàng Long La Hán Bát mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi khi tung ra Vô Ngã Định Thân Chú, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. Chính nhờ ánh
+    kim quang sắc lạnh như sương thu cùng sự tinh diệu của Hàng Long La Hán Bát mà cảnh giới tiệm cận chân tiên có thể vững
+    bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_60
   ten: Phục Hổ Kim Cang Trượng
   loai: phap_khi
@@ -1444,7 +1571,9 @@
     chi_so:
       dao_tam: 9
       can_cot: 6
-  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Phục Hổ Kim Cang Trượng, ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Phục Hổ Kim Cang Trượng, ánh sáng mờ
+    ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn
+    dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km_r2e_61
   ten: Cửu Phẩm Liên Đài Bảo Điển
@@ -1474,7 +1603,10 @@
     chi_so:
       dao_tam: 19
       can_cot: 9
-  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Cửu Phẩm Liên Đài Bảo Điển còn gợi lên luồng kiếm khí canh kim rít lên xé gió khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Vô Úy Sư Tử Hống, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Cửu Phẩm Liên Đài Bảo Điển còn gợi lên luồng kiếm khí
+    canh kim rít lên xé gió khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Vô Úy Sư Tử Hống, thế công mãnh liệt
+    lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_km_r2e_62
   ten: Vạn Phật Triều Tông Chân Kinh
   loai: cong_phap
@@ -1493,7 +1625,9 @@
       dao_tam: 16
       can_cot: 12
     khang_tam_ma: 0.02
-  mo_ta: Vạn Phật Triều Tông Chân Kinh là quyển chân kinh dành cho tu sĩ Phá Hư kỳ, mang theo khí tức hỗn mang thuở trời đất mới sơ khai, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vạn Phật Triều Tông Chân Kinh là quyển chân kinh dành cho tu sĩ Phá Hư kỳ, mang theo khí tức hỗn mang thuở trời đất
+    mới sơ khai, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển
+    vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_63
   ten: Bạch Liên Tịnh Thế Đăng
   loai: phap_khi
@@ -1523,7 +1657,10 @@
     chi_so:
       dao_tam: 19
       can_cot: 9
-  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Bạch Liên Tịnh Thế Đăng còn gợi lên luồng kiếm khí canh kim rít lên xé gió khiến người chứng kiến phải kinh ngạc. Lúc kích phát Phật Quang Hộ Thể Trận, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Bạch Liên Tịnh Thế Đăng còn gợi lên luồng kiếm khí canh
+    kim rít lên xé gió khiến người chứng kiến phải kinh ngạc. Lúc kích phát Phật Quang Hộ Thể Trận, một tầng bình phong linh
+    lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2e_64
   ten: Vô Cực Như Lai Bảo Kính
   loai: phap_khi
@@ -1542,4 +1679,6 @@
     chi_so:
       dao_tam: 14
       can_cot: 9
-  mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, mặt cổ kính Vô Cực Như Lai Bảo Kính thấm đẫm thiền ý và phật quang từ bi, đặc biệt phù hợp với đỉnh phong Đại Thừa. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, mặt cổ kính Vô Cực Như Lai Bảo Kính thấm đẫm thiền ý và phật
+    quang từ bi, đặc biệt phù hợp với đỉnh phong Đại Thừa. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng
+    toàn thân. [Vật phẩm Mod Nam Việt]

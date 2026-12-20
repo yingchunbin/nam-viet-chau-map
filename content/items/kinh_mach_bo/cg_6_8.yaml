@@ -5831,7 +5831,7 @@
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bàn Thạch Vững Bền Đao, khí thế trầm hùng vững chãi như dãy Trường Sơn liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
 - id: bo.nam_viet_km7_thai_bach_kiem
-  ten: Hợp Đạo Thái Bạch Kiếm Tông
+  ten: Hợp Thể Thái Bạch Kiếm Tông
   mon:
   - item.nam_viet_km7_thai_bach_kiem_p1
   - item.nam_viet_km7_thai_bach_kiem_p2
@@ -5847,7 +5847,7 @@
         uy: 0.2
         phi: 0.15
       chieu:
-        ten: Hợp Đạo Thái Bạch Kiếm Tông Tuyệt Kỹ
+        ten: Hợp Thể Thái Bạch Kiếm Tông Tuyệt Kỹ
         uy: 0.6
         dang: cong
         scope: spread
@@ -5971,7 +5971,7 @@
   tich_the: 3
   mo_ta: Âm khí Cửu U quy tụ vào khối hổ phách cổ xưa, hóa thành hàng vạn u hồn gào thét dưới lòng đất, từng bước gặm nhấm ý chí kẻ địch.
 - id: bo.nam_viet_km7_lac_viet_hoang_co
-  ten: Hợp Đạo Lạc Việt Hoang Cổ
+  ten: Hợp Thể Lạc Việt Hoang Cổ
   mon:
   - item.nam_viet_km7_lac_viet_hoang_co_p1
   - item.nam_viet_km7_lac_viet_hoang_co_p2
@@ -5992,7 +5992,7 @@
         ho_the: 0.04
         dot_pha: 0.03
       chieu:
-        ten: Hợp Đạo Lạc Việt Hoang Cổ Tuyệt Kỹ
+        ten: Hợp Thể Lạc Việt Hoang Cổ Tuyệt Kỹ
         uy: 0.85
         dang: cong
         scope: spread
@@ -6136,7 +6136,7 @@
   tich_the: 3
   mo_ta: Thiên lôi rèn đúc kim giáp, hậu thổ nâng đỡ bước chân, tạo nên tư thế bất bại của bậc chiến thần nơi chiến trường thượng cổ.
 - id: bo.nam_viet_km7_ngu_hanh_dao_tong
-  ten: Hợp Đạo Ngũ Hành Đạo Tông
+  ten: Hợp Thể Ngũ Hành Đạo Tông
   mon:
   - item.nam_viet_km7_ngu_hanh_dao_tong_p1
   - item.nam_viet_km7_ngu_hanh_dao_tong_p2
@@ -6159,7 +6159,7 @@
         dot_pha: 0.03
     '5':
       chieu:
-        ten: Hợp Đạo Ngũ Hành Đạo Tông Tuyệt Kỹ
+        ten: Hợp Thể Ngũ Hành Đạo Tông Tuyệt Kỹ
         uy: 0.85
         dang: cong
         scope: spread
@@ -8178,7 +8178,7 @@
     toc_do: 1.05
   mo_ta: Ẩn chứa sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, bài tâm pháp Ngũ Hành Quy Tâm Pháp tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hỗn Phá Đạo Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_l_3
-  ten: Hợp Đạo Hư Vô Chiến Giáp
+  ten: Hợp Thể Hư Vô Chiến Giáp
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -8208,7 +8208,7 @@
       dao_tam: 4
       ngo_tinh: 2
     ho_the: 0.04
-  mo_ta: Từng đường nét trên Hợp Đạo Hư Vô Chiến Giáp đều phảng phất nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Hợp Thể Hư Vô Chiến Giáp đều phảng phất nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_l_4
   ten: Quy Nhất Thái Sơ Chân Kinh
   loai: cong_phap
@@ -8264,7 +8264,7 @@
     khi_huyet: 0.08
   mo_ta: Hỗn Hợp Quy Nguyên Thần Kiếm là thanh thần kiếm dành cho tu sĩ Hóa Cảnh kỳ, mang theo cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_t_4
-  ten: Hợp Đạo Hỗn Nguyên Tâm Pháp
+  ten: Hợp Thể Hỗn Nguyên Tâm Pháp
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -8296,7 +8296,7 @@
       dao_tam: 9
       ngo_tinh: 5
     toc_do: 2.35
-  mo_ta: Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. Chính nhờ ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch cùng sự tinh diệu của Hợp Đạo Hỗn Nguyên Tâm Pháp mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. Chính nhờ ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch cùng sự tinh diệu của Hợp Thể Hỗn Nguyên Tâm Pháp mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_s_4
   ten: Thiên Hợp Thái Cực Cổ Kính
   loai: phap_khi
@@ -8387,7 +8387,7 @@
     ho_the: 0.04
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Quy Nhất Tiên Thiên Chiến Giáp, cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường liền bừng phát dữ dội. Khi thi triển Quy Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_q_5
-  ten: Hỗn Hợp Đạo Nhất Bí Yếu
+  ten: Hỗn Hợp Thể Nhất Bí Yếu
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -8417,7 +8417,7 @@
       dao_tam: 7
       ngo_tinh: 4
     toc_do: 1.85
-  mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, tập bí yếu Hỗn Hợp Đạo Nhất Bí Yếu tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hỗn Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, tập bí yếu Hỗn Hợp Thể Nhất Bí Yếu tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hỗn Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_v_5
   ten: Dung Đạo Hồng Mông Thần Kiếm
   loai: phap_khi
@@ -8509,7 +8509,7 @@
     ho_the: 0.04
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Hỗn Hợp Quy Nguyên Cổ Kính, đạo vận vô hình dung hợp vạn pháp quy về một mối liền bừng phát dữ dội. Vận chuyển chiêu thức Hỗn Phá Đạo Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_i_5
-  ten: Hợp Đạo Hỗn Nguyên Bảo Lục
+  ten: Hợp Thể Hỗn Nguyên Bảo Lục
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -8542,7 +8542,7 @@
       dao_tam: 11
       ngo_tinh: 5
     toc_do: 2.74
-  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Hợp Đạo Hỗn Nguyên Bảo Lục, khí tức hỗn mang thuở trời đất mới sơ khai liền bừng phát dữ dội. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Hợp Thể Hỗn Nguyên Bảo Lục, khí tức hỗn mang thuở trời đất mới sơ khai liền bừng phát dữ dội. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_f_5
   ten: Thiên Hợp Thái Cực Chiến Giáp
   loai: phap_khi
@@ -9310,7 +9310,7 @@
   mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Hỗn Hợp Bàn Thạch Cổ Kính, chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng gió bấc thổi qua mang theo cái rét cắt da cắt thịt liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_am_l_3_100
-  ten: Hợp Đạo Thất Sơn Bảo Lục
+  ten: Hợp Thể Thất Sơn Bảo Lục
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -9340,7 +9340,7 @@
       than_thuc: 4
       tam_ma: 2
     toc_do: 1.05
-  mo_ta: Ẩn chứa làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, quyển bí lục Hợp Đạo Thất Sơn Bảo Lục triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với bậc Hợp Thể. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, quyển bí lục Hợp Thể Thất Sơn Bảo Lục triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với bậc Hợp Thể. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_hoa_loi_2x2_101
   ten: Kim Cương Hàn Mang Đỉnh
   loai: phap_khi
@@ -9491,7 +9491,7 @@
     toc_do: 1.4
   mo_ta: Khi thi triển Hỗn Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. Chính nhờ lôi quang chói lòa lóe sáng trong chớp mắt hòa quyện cùng hào quang băng phách trong suốt tựa pha lê cùng sự tinh diệu của Hỗn Hợp Cửu Tiêu Chân Kinh mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_thuy_tho_loi_l_4_105
-  ten: Hợp Đạo Bích Ba Thần Kiếm
+  ten: Hợp Thể Bích Ba Thần Kiếm
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -9514,7 +9514,7 @@
       than_thuc: 2
     ho_the: 0.07
     khi_huyet: 0.08
-  mo_ta: Không chỉ giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, Hợp Đạo Bích Ba Thần Kiếm còn gợi lên tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông hòa quyện cùng lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, Hợp Thể Bích Ba Thần Kiếm còn gợi lên tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông hòa quyện cùng lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_bang_phong_am_l_4_106
   ten: Thiên Hợp Sương Tuyết Tâm Pháp
@@ -9673,7 +9673,7 @@
       turns: 1
       chance: 0.6
 - id: item.nam_viet_km7_am_t_4_110
-  ten: Hợp Đạo Cửu U Bí Yếu
+  ten: Hợp Thể Cửu U Bí Yếu
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -9705,7 +9705,7 @@
       than_thuc: 9
       tam_ma: 5
     toc_do: 2.35
-  mo_ta: Ẩn chứa làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, tập bí yếu Hợp Đạo Cửu U Bí Yếu triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, tập bí yếu Hợp Thể Cửu U Bí Yếu triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_thuy_hoa_s_4_111
   ten: Thiên Hợp Thái Bạch Linh Châu
   loai: phap_khi
@@ -9839,7 +9839,7 @@
       dao_tam: 3
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Hỗn Hợp Lạc Việt Tâm Pháp mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_moc_hoa_loi_p_5_115
-  ten: Hợp Đạo Tử Trúc Cổ Kính
+  ten: Hợp Thể Tử Trúc Cổ Kính
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -9874,7 +9874,7 @@
       ngo_tinh: 7
       khi_van: 4
     ho_the: 0.04
-  mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Hợp Đạo Tử Trúc Cổ Kính, sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân hòa quyện cùng hơi nóng hầm hập như lò luyện đan thượng cổ liền bừng phát dữ dội. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Hợp Thể Tử Trúc Cổ Kính, sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân hòa quyện cùng hơi nóng hầm hập như lò luyện đan thượng cổ liền bừng phát dữ dội. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -10015,7 +10015,7 @@
     ho_the: 0.04
   mo_ta: Hỗn Hợp Huyết Sát Linh Châu là viên linh châu dành cho cảnh giới thiên nhân hợp nhất, mang theo âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Khi thi triển Hỗn Hồi Nguyên Quyết, dòng sinh khí ấm áp liền thu liễm vào nội tại để bảo toàn bản tôn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_moc_thuy_u_5_120
-  ten: Hợp Đạo Long Tuyền Chân Kinh
+  ten: Hợp Thể Long Tuyền Chân Kinh
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10039,7 +10039,7 @@
     chi_so:
       than_phap: 8
       can_cot: 3
-  mo_ta: Hợp Đạo Long Tuyền Chân Kinh là quyển chân kinh dành cho tu sĩ Hóa Cảnh kỳ, mang theo sát khí kim hệ lạnh lẽo khiến da thịt tê rần hòa quyện cùng mộc khí thuần hậu nuôi dưỡng căn cơ bền vững, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Hợp Thể Long Tuyền Chân Kinh là quyển chân kinh dành cho tu sĩ Hóa Cảnh kỳ, mang theo sát khí kim hệ lạnh lẽo khiến da thịt tê rần hòa quyện cùng mộc khí thuần hậu nuôi dưỡng căn cơ bền vững, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_loi_bang_phong_u_5_121
   ten: Thiên Hợp Thần Tiêu Thần Kiếm
   loai: phap_khi
@@ -10187,7 +10187,7 @@
     toc_do: 1.85
   mo_ta: Hỗn Hợp Cuồng Phong Bảo Lục là quyển bí lục dành cho đại năng Hợp Thể, mang theo luồng khí thanh thoát nâng bước chân nhẹ tựa lông hồng hòa quyện cùng tiếng oán hồn thì thầm trong màn sương xám xịt, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Khi thi triển Hỗn Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_moc_thuy_bang_v_5_125
-  ten: Hợp Đạo Bách Thảo Chiến Giáp
+  ten: Hợp Thể Bách Thảo Chiến Giáp
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10222,7 +10222,7 @@
       ngo_tinh: 11
       khi_van: 5
     ho_the: 0.04
-  mo_ta: Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ làn thanh khí thảo mộc dịu mát như sương mai hòa quyện cùng tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông cùng sự tinh diệu của Hợp Đạo Bách Thảo Chiến Giáp mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ làn thanh khí thảo mộc dịu mát như sương mai hòa quyện cùng tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông cùng sự tinh diệu của Hợp Thể Bách Thảo Chiến Giáp mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -10364,7 +10364,7 @@
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Hỗn Hợp Phá Giáp Thần Kiếm, kim khí ngưng tụ thành mũi nhọn sắc bén vô song hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
 - id: item.nam_viet_km7_loi_phong_t_5_130
-  ten: Hợp Đạo Oanh Thiên Tâm Pháp
+  ten: Hợp Thể Oanh Thiên Tâm Pháp
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10398,7 +10398,7 @@
       than_thuc: 7
       than_phap: 4
     toc_do: 1.85
-  mo_ta: Hợp Đạo Oanh Thiên Tâm Pháp là bài tâm pháp dành cho đại năng Hợp Thể, mang theo luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch hòa quyện cùng bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, chứa đựng kiếm ý sắc bén chém ngang trời đất. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Hợp Thể Oanh Thiên Tâm Pháp là bài tâm pháp dành cho đại năng Hợp Thể, mang theo luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch hòa quyện cùng bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, chứa đựng kiếm ý sắc bén chém ngang trời đất. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_moc_hoa_i_5_131
   ten: Thiên Hợp Bạch Hổ Cổ Kính
   loai: phap_khi
@@ -10552,7 +10552,7 @@
   mo_ta: Hỗn Hợp Côn Lôn Bí Yếu là tập bí yếu dành cho cảnh giới thiên nhân hợp nhất, mang theo hơi thở đại địa hun đúc nên ý chí bất khuất hòa quyện cùng tiếng sấm rền vang vọng từ chín tầng trời cao, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Khi thi triển Hỗn Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
 - id: item.nam_viet_km7_phong_f_5_135
-  ten: Hợp Đạo Lăng Ba Linh Châu
+  ten: Hợp Thể Lăng Ba Linh Châu
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10574,7 +10574,7 @@
       khi_van: 3
     ho_the: 0.07
     khi_huyet: 0.09
-  mo_ta: Từng đường nét trên Hợp Đạo Lăng Ba Linh Châu đều phảng phất những lưỡi phong nhận vô hình cắt rách không khí, chứa đựng kiếm ý sắc bén chém ngang trời đất. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Hợp Thể Lăng Ba Linh Châu đều phảng phất những lưỡi phong nhận vô hình cắt rách không khí, chứa đựng kiếm ý sắc bén chém ngang trời đất. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
 - id: item.nam_viet_km7_moc_thuy_hoa_y_5_136
   ten: Thiên Hợp Tử Trúc Chân Kinh
@@ -10651,7 +10651,7 @@
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Dung Đạo Oanh Thiên Thần Kiếm còn gợi lên hào quang thần lôi thanh tẩy mọi uế khí trần gian hòa quyện cùng làn gió thanh nhẹ lướt qua không để lại dấu vết khiến người chứng kiến phải kinh ngạc. Lúc kích phát Dung Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_km7_dan_mach_kim_1x1_138
-  ten: Hợp Đạo Canh Kim Chân Kinh
+  ten: Hợp Thể Canh Kim Chân Kinh
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10680,7 +10680,7 @@
       than_phap: 5
       can_cot: 3
     toc_do: 1.4
-  mo_ta: Từng đường nét trên Hợp Đạo Canh Kim Chân Kinh đều phảng phất hào quang vàng rực tựa kim qua thiết mã, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Từng đường nét trên Hợp Thể Canh Kim Chân Kinh đều phảng phất hào quang vàng rực tựa kim qua thiết mã, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_moc_1x2_139
   ten: Thiên Hợp Trường Xuân Thần Kiếm
   loai: phap_khi
@@ -10798,7 +10798,7 @@
       dao_tam: 4
   mo_ta: Không chỉ vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường, Hỗn Hợp Bàn Thạch Bảo Lục còn gợi lên chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng làn gió thanh nhẹ lướt qua không để lại dấu vết khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_loi_3x1_143
-  ten: Hợp Đạo Phù Đổng Chiến Giáp
+  ten: Hợp Thể Phù Đổng Chiến Giáp
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10817,7 +10817,7 @@
       than_phap: 2
     ho_the: 0.07
     khi_huyet: 0.06
-  mo_ta: Ẩn chứa luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch, bộ chiến giáp Hợp Đạo Phù Đổng Chiến Giáp rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch, bộ chiến giáp Hợp Thể Phù Đổng Chiến Giáp rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_dan_mach_bang_2x2_144
   ten: Thiên Hợp Hàn Uyên Bí Yếu
@@ -10936,7 +10936,7 @@
   mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Hỗn Hợp Bát Quái Thần Kiếm còn gợi lên hào quang vàng rực tựa kim qua thiết mã khiến người chứng kiến phải kinh ngạc. Lúc kích phát Hỗn Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_km7_dan_mach_moc_v_5_148
-  ten: Hợp Đạo Thanh Long Tâm Pháp
+  ten: Hợp Thể Thanh Long Tâm Pháp
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -10960,7 +10960,7 @@
     chi_so:
       ngo_tinh: 9
       khi_van: 4
-  mo_ta: Không chỉ luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, Hợp Đạo Thanh Long Tâm Pháp còn gợi lên hương dược thảo ngàn năm thoang thoảng dịu nhẹ hòa quyện cùng chân nguyên nặng tựa Thái Sơn đè xuống đối thủ khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không chỉ luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, Hợp Thể Thanh Long Tâm Pháp còn gợi lên hương dược thảo ngàn năm thoang thoảng dịu nhẹ hòa quyện cùng chân nguyên nặng tựa Thái Sơn đè xuống đối thủ khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_thuy_p_5_149
   ten: Thiên Hợp Cửu Long Cổ Kính
   loai: phap_khi
@@ -11071,7 +11071,7 @@
       than_phap: 3
   mo_ta: Từng đường nét trên Hỗn Hợp Kinh Chập Bí Yếu đều phảng phất tia chớp xanh tím mang theo sức mạnh phá hủy hòa quyện cùng hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_bang_l_3_153
-  ten: Hợp Đạo Ngọc Đỉnh Linh Châu
+  ten: Hợp Thể Ngọc Đỉnh Linh Châu
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -11098,7 +11098,7 @@
       dao_tam: 4
       than_thuc: 2
     ho_the: 0.04
-  mo_ta: Ẩn chứa gió bấc thổi qua mang theo cái rét cắt da cắt thịt, chiếc bảo đỉnh Hợp Đạo Ngọc Đỉnh Linh Châu rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với đại năng Hợp Thể. Mỗi khi tung ra Hợp Trấn Hồn Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn chứa gió bấc thổi qua mang theo cái rét cắt da cắt thịt, chiếc bảo đỉnh Hợp Thể Ngọc Đỉnh Linh Châu rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với đại năng Hợp Thể. Mỗi khi tung ra Hợp Trấn Hồn Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -11213,7 +11213,7 @@
   mo_ta: Không chỉ luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, Hỗn Hợp Linh Đằng Cổ Kính còn gợi lên ánh lục bảo ôn hòa lan tỏa khắp kinh mạch khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_dan_mach_thuy_t_4_158
-  ten: Hợp Đạo Nam Hải Bảo Lục
+  ten: Hợp Thể Nam Hải Bảo Lục
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -11236,7 +11236,7 @@
     chi_so:
       dao_tam: 7
       than_thuc: 3
-  mo_ta: Hợp Đạo Nam Hải Bảo Lục là quyển bí lục dành cho cảnh giới thiên nhân hợp nhất, mang theo hơi nước mát lạnh quấn quýt như sương mù trên sông hòa quyện cùng từng tia tử điện ngoằn ngoèo xé rách tầng mây, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Hợp Thể Nam Hải Bảo Lục là quyển bí lục dành cho cảnh giới thiên nhân hợp nhất, mang theo hơi nước mát lạnh quấn quýt như sương mù trên sông hòa quyện cùng từng tia tử điện ngoằn ngoèo xé rách tầng mây, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_hoa_l_5_159
   ten: Thiên Hợp Liệt Dương Chiến Giáp
   loai: phap_khi
@@ -11364,7 +11364,7 @@
     toc_do: 2.74
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Hỗn Hợp Sương Tuyết Chân Kinh, sương giá thấu tủy khiến dòng máu như ngưng đọng liền bừng phát dữ dội. Lúc kích phát Hỗn Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên lan rộng che chở cho toàn thể đồng môn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_phong_1x2_163
-  ten: Hợp Đạo Phiêu Miểu Thần Kiếm
+  ten: Hợp Thể Phiêu Miểu Thần Kiếm
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
@@ -11385,7 +11385,7 @@
       khi_van: 1
     ho_the: 0.07
     khi_huyet: 0.037
-  mo_ta: Hợp Đạo Phiêu Miểu Thần Kiếm là thanh thần kiếm dành cho cảnh giới thiên nhân hợp nhất, mang theo thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Hợp Thể Phiêu Miểu Thần Kiếm là thanh thần kiếm dành cho cảnh giới thiên nhân hợp nhất, mang theo thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
 - id: item.nam_viet_km7_dan_mach_am_2x1_164
   ten: Thiên Hợp Dạ Xoa Tâm Pháp
@@ -11492,7 +11492,7 @@
   mo_ta: Hỗn Hợp Cam Lộ Chiến Giáp là bộ chiến giáp dành cho cảnh giới thiên nhân hợp nhất, mang theo làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_dan_mach_hoa_2x2_168
-  ten: Hợp Đạo Chu Tước Bí Yếu
+  ten: Hợp Thể Chu Tước Bí Yếu
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
@@ -11522,7 +11522,7 @@
       ngo_tinh: 9
       than_thuc: 5
     toc_do: 2.35
-  mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Hợp Đạo Chu Tước Bí Yếu, ngọn địa hỏa rực cháy bừng bừng không tắt hòa quyện cùng hào quang băng phách trong suốt tựa pha lê liền bừng phát dữ dội. Mỗi khi tung ra Hợp Trấn Hồn Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Hợp Thể Chu Tước Bí Yếu, ngọn địa hỏa rực cháy bừng bừng không tắt hòa quyện cùng hào quang băng phách trong suốt tựa pha lê liền bừng phát dữ dội. Mỗi khi tung ra Hợp Trấn Hồn Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_tho_l_4_169
   ten: Thiên Hợp Tản Viên Linh Châu
   loai: phap_khi
