@@ -115,7 +115,7 @@ nam-viet-chau-map/
 
 ## Bạch Đằng Thủy Chiến (v1.7.0)
 
-- Mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày** (`11:00–11:10` và `20:00–20:10` giờ Việt Nam).
+- Mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày** (`11:00–11:10` và `21:00–21:10` giờ Việt Nam).
 - Giao chiến liên tiếp 10 phút với bóng người chơi phe đối lập và 3 hạng tướng sĩ hộ chiến; đua **Liên Trảm**, **Thưởng Đầu**, **Bảng Xếp Hạng**.
 - Phát **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận.
 - Khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** (chỉ đổi trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
