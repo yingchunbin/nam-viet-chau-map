@@ -307,7 +307,7 @@
     "ten_han": "安子禪宗",
     "x": 1200,
     "y": 464,
-    "cap_nen": 2.0,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "dai_tong_mon",
     "chinh_ma": "chinh",
@@ -342,7 +342,7 @@
     "ten_han": "憲鋪",
     "x": 975,
     "y": 490,
-    "cap_nen": 1.1,
+    "cap_nen": 0.7,
     "tho": "tay",
     "xuat_phat": [
       "tieu_thuong"
@@ -1376,7 +1376,7 @@
     "ten_han": "傘圓聖宗",
     "x": 1097,
     "y": 531,
-    "cap_nen": 1.8,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "chinh",
@@ -1643,7 +1643,7 @@
     "ten_han": "母山冰宮",
     "x": 949,
     "y": 590,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "trung_lap",
@@ -1664,7 +1664,7 @@
     "ten_han": "東阿劍派",
     "x": 1151,
     "y": 195,
-    "cap_nen": 1.1,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "chinh",
@@ -2190,7 +2190,7 @@
     "ten_han": "土玉",
     "x": 914,
     "y": 584,
-    "cap_nen": 3.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -4782,7 +4782,7 @@
     "ten_han": "天姥禪院",
     "x": 1033,
     "y": 1251,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "dai_tong_mon",
     "chinh_ma": "chinh",
@@ -4806,7 +4806,7 @@
     "ten_han": "岑山海宗",
     "x": 1077,
     "y": 1411,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "chinh",
@@ -4887,7 +4887,7 @@
     "ten_han": "Vịnh Lan Hạ",
     "x": 1272,
     "y": 676,
-    "cap_nen": 4.1,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -4920,7 +4920,7 @@
     "ten_han": "太東",
     "x": 1481,
     "y": 1716,
-    "cap_nen": 4.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -5175,7 +5175,7 @@
     "ten_han": "Rừng Hòn Bà",
     "x": 1452,
     "y": 1692,
-    "cap_nen": 3.4,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -5345,7 +5345,7 @@
     "ten_han": "懷鋪商港",
     "x": 1465,
     "y": 1885,
-    "cap_nen": 1.1,
+    "cap_nen": 0.7,
     "tho": "tay",
     "xuat_phat": [
       "tieu_thuong"
@@ -5754,7 +5754,7 @@
     "ten_han": "達德靈宗",
     "x": 1659,
     "y": 2191,
-    "cap_nen": 5.6,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "ma",
@@ -5912,7 +5912,7 @@
     "ten_han": "Ải Đèo Phượng Hoàng",
     "x": 1351,
     "y": 2058,
-    "cap_nen": 5.4,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -6106,7 +6106,7 @@
     "ten_han": "Thành Kon Tum",
     "x": 1541,
     "y": 2465,
-    "cap_nen": 4.6,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 12,
     "burg": 81
@@ -6193,7 +6193,7 @@
     "ten_han": "Ải Đèo An Khê",
     "x": 1384,
     "y": 2133,
-    "cap_nen": 4.5,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -6217,7 +6217,7 @@
     "ten_han": "Ải Đèo Prenn",
     "x": 1574,
     "y": 2240,
-    "cap_nen": 4.5,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -6287,7 +6287,7 @@
     "ten_han": "Lộc天",
     "x": 1435,
     "y": 2360,
-    "cap_nen": 4.3,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 40
   },
@@ -6727,7 +6727,7 @@
     "ten_han": "五行劍宗",
     "x": 1623,
     "y": 1909,
-    "cap_nen": 1.6,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "chinh",
@@ -6773,7 +6773,7 @@
     "ten_han": "約敦大林",
     "x": 1378,
     "y": 2496,
-    "cap_nen": 6.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -6863,7 +6863,7 @@
     "ten_han": "Núi Đá Voi Yang Tao",
     "x": 1443,
     "y": 2403,
-    "cap_nen": 5.9,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -7085,7 +7085,7 @@
     "ten_han": "Sông Ayun",
     "x": 1308,
     "y": 1862,
-    "cap_nen": 5.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -7208,7 +7208,7 @@
     "ten_han": "Rừng Tà Đùng",
     "x": 1360,
     "y": 2106,
-    "cap_nen": 5.4,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -7544,7 +7544,7 @@
     "ten_han": "Làng Kon K'tu",
     "x": 1616,
     "y": 2262,
-    "cap_nen": 4.8,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 3
   },
@@ -7780,7 +7780,7 @@
     "ten_han": "沙瀝坊市",
     "x": 942,
     "y": 3124,
-    "cap_nen": 1.1,
+    "cap_nen": 0.7,
     "tho": "tay",
     "xuat_phat": [
       "tieu_thuong"
@@ -7868,7 +7868,7 @@
     "ten_han": "黑婆西道",
     "x": 1576,
     "y": 2557,
-    "cap_nen": 5.8,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "trung_lap",
@@ -8255,7 +8255,7 @@
     "ten_han": "七山玄派",
     "x": 1520,
     "y": 2571,
-    "cap_nen": 2.0,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "chinh",
@@ -8487,7 +8487,7 @@
     "ten_han": "Ải Bình Hiệp",
     "x": 1476,
     "y": 2566,
-    "cap_nen": 1.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -8800,7 +8800,7 @@
     "ten_han": "居禪山派",
     "x": 1210,
     "y": 2730,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "ma",
@@ -8854,7 +8854,7 @@
     "ten_han": "九龍道宗",
     "x": 991,
     "y": 2976,
-    "cap_nen": 1.1,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "dai_tong_mon",
     "chinh_ma": "ma",
@@ -9240,7 +9240,7 @@
     "ten_han": "Trấn Trảng Bàng",
     "x": 1073,
     "y": 2942,
-    "cap_nen": 2.3,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 5,
     "burg": 124
@@ -12169,7 +12169,7 @@
     "ten_han": "美山村",
     "x": 1365,
     "y": 1950,
-    "cap_nen": 3.5,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 3
   },
@@ -12307,7 +12307,7 @@
     "ten_han": "肇豐鎮",
     "x": 1174,
     "y": 1496,
-    "cap_nen": 3.1,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 5,
     "burg": 162
@@ -12587,7 +12587,7 @@
     "ten_han": "秋盆江",
     "x": 1386,
     "y": 1944,
-    "cap_nen": 3.4,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -12998,7 +12998,7 @@
     "ten_han": "交嶼林",
     "x": 1603,
     "y": 2545,
-    "cap_nen": 6.5,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -13179,7 +13179,7 @@
     "ten_han": "玉靈絕頂",
     "x": 1312,
     "y": 1890,
-    "cap_nen": 8.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -13311,7 +13311,7 @@
     "ten_han": "七山坊市",
     "x": 825,
     "y": 3042,
-    "cap_nen": 5.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -13356,7 +13356,7 @@
     "ten_han": "幽冥古林",
     "x": 760,
     "y": 3313,
-    "cap_nen": 6.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -13754,7 +13754,7 @@
     "ten_han": "山西天大千",
     "x": 617,
     "y": 979,
-    "cap_nen": 2.4,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -13850,7 +13850,7 @@
     "ten_han": "龍川青嶺",
     "x": 1394,
     "y": 2718,
-    "cap_nen": 3.2,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -14289,7 +14289,7 @@
     "ten_han": "龍川風商港",
     "x": 1142,
     "y": 2859,
-    "cap_nen": 2.2,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 6
   },
@@ -14489,7 +14489,7 @@
     "ten_han": "昇龍虎古林",
     "x": 964,
     "y": 813,
-    "cap_nen": 2.8,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -14524,7 +14524,7 @@
     "ten_han": "洛鴻仙江",
     "x": 894,
     "y": 218,
-    "cap_nen": 1.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -14776,7 +14776,7 @@
     "ten_han": "哥毛木頂",
     "x": 1459,
     "y": 2722,
-    "cap_nen": 2.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -14879,7 +14879,7 @@
     "ten_han": "桃花明靈脈",
     "x": 362,
     "y": 554,
-    "cap_nen": 2.1,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 45
   },
@@ -14982,7 +14982,7 @@
     "ten_han": "黑婆雲洞",
     "x": 1597,
     "y": 2584,
-    "cap_nen": 3.4,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -15825,7 +15825,7 @@
     "ten_han": "白馬鶴村",
     "x": 1395,
     "y": 2105,
-    "cap_nen": 4.7,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 5
   },
@@ -15929,7 +15929,7 @@
     "ten_han": "麗水蒼大千",
     "x": 1175,
     "y": 1584,
-    "cap_nen": 2.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -16042,7 +16042,7 @@
     "ten_han": "藍城碧靈市",
     "x": 1122,
     "y": 1491,
-    "cap_nen": 4.7,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 6
   },
@@ -16503,7 +16503,7 @@
     "ten_han": "藩安寒洞",
     "x": 805,
     "y": 3007,
-    "cap_nen": 3.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -16647,7 +16647,7 @@
     "ten_han": "枝陵明派",
     "x": 937,
     "y": 843,
-    "cap_nen": 1.8,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "trung_lap",
@@ -16793,7 +16793,7 @@
     "ten_han": "巴拿星邑",
     "x": 1549,
     "y": 1989,
-    "cap_nen": 4.4,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 4
   },
@@ -16954,7 +16954,7 @@
     "ten_han": "薄寮蒼洞",
     "x": 1478,
     "y": 2702,
-    "cap_nen": 1.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -17010,7 +17010,7 @@
     "ten_han": "西北碧津",
     "x": 892,
     "y": 541,
-    "cap_nen": 3.2,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -17101,7 +17101,7 @@
     "ten_han": "朱篤靈洲",
     "x": 1662,
     "y": 3068,
-    "cap_nen": 4.4,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -17262,7 +17262,7 @@
     "ten_han": "寧平火靈脈",
     "x": 1134,
     "y": 252,
-    "cap_nen": 3.2,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 40
   },
@@ -17623,7 +17623,7 @@
     "ten_han": "朔莊玉灣",
     "x": 1196,
     "y": 3152,
-    "cap_nen": 2.1,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -18443,7 +18443,7 @@
     "ten_han": "昇龍蒼派",
     "x": 863,
     "y": 1092,
-    "cap_nen": 2.4,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "dai_tong_mon",
     "chinh_ma": "chinh",
@@ -18522,7 +18522,7 @@
     "ten_han": "太原龍津",
     "x": 590,
     "y": 213,
-    "cap_nen": 2.3,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -19074,7 +19074,7 @@
     "ten_han": "桃花風靈市",
     "x": 920,
     "y": 211,
-    "cap_nen": 2.4,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 6
   },
@@ -19200,7 +19200,7 @@
     "ten_han": "傘圓龜石室",
     "x": 386,
     "y": 586,
-    "cap_nen": 2.3,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -19595,7 +19595,7 @@
     "ten_han": "朱篤玄礁",
     "x": 1694,
     "y": 3046,
-    "cap_nen": 3.3,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -19732,7 +19732,7 @@
     "ten_han": "九龍鶴山",
     "x": 781,
     "y": 3089,
-    "cap_nen": 6.2,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -20255,7 +20255,7 @@
     "ten_han": "九龍明門",
     "x": 958,
     "y": 3111,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "ma",
@@ -20299,7 +20299,7 @@
     "ten_han": "海雲蒼哨",
     "x": 1329,
     "y": 1767,
-    "cap_nen": 4.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -20786,7 +20786,7 @@
     "ten_han": "富春鳳穴",
     "x": 1189,
     "y": 1527,
-    "cap_nen": 3.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -20919,7 +20919,7 @@
     "ten_han": "檳椥玄派",
     "x": 1505,
     "y": 2615,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "dai_tong_mon",
     "chinh_ma": "chinh",
@@ -21010,7 +21010,7 @@
     "ten_han": "克容太谷",
     "x": 1471,
     "y": 2439,
-    "cap_nen": 4.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -21067,7 +21067,7 @@
     "ten_han": "薄寮仙靈脈",
     "x": 1110,
     "y": 2949,
-    "cap_nen": 2.3,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 50
   },
@@ -21092,7 +21092,7 @@
     "ten_han": "傘圓金靈脈",
     "x": 613,
     "y": 500,
-    "cap_nen": 1.7,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 65
   },
@@ -21172,7 +21172,7 @@
     "ten_han": "諒山鶴遺跡",
     "x": 579,
     "y": 314,
-    "cap_nen": 4.3,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -21281,7 +21281,7 @@
     "ten_han": "檳椥玉聚靈池",
     "x": 1322,
     "y": 2620,
-    "cap_nen": 3.5,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 45
   },
@@ -21828,7 +21828,7 @@
     "ten_han": "塔東金江",
     "x": 1526,
     "y": 2022,
-    "cap_nen": 5.2,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -22075,7 +22075,7 @@
     "ten_han": "雲屯鶴陂",
     "x": 1330,
     "y": 646,
-    "cap_nen": 2.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -22132,7 +22132,7 @@
     "ten_han": "傘圓碧石室",
     "x": 632,
     "y": 508,
-    "cap_nen": 3.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -22296,7 +22296,7 @@
     "ten_han": "永隆寒商港",
     "x": 1636,
     "y": 2596,
-    "cap_nen": 2.1,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 9
   },
@@ -22512,7 +22512,7 @@
     "ten_han": "藩安雲嶺",
     "x": 923,
     "y": 3181,
-    "cap_nen": 1.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -23026,7 +23026,7 @@
     "ten_han": "海雲青劍宗",
     "x": 1107,
     "y": 1403,
-    "cap_nen": 3.8,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "chinh",
@@ -23127,7 +23127,7 @@
     "ten_han": "嘉定木宗",
     "x": 1129,
     "y": 2882,
-    "cap_nen": 3.6,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "ma",
@@ -23246,7 +23246,7 @@
     "ten_han": "七山日溪",
     "x": 1193,
     "y": 3101,
-    "cap_nen": 1.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -23301,7 +23301,7 @@
     "ten_han": "牛渚虎山",
     "x": 1382,
     "y": 2521,
-    "cap_nen": 4.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -23973,7 +23973,7 @@
     "ten_han": "德重龍邑",
     "x": 1649,
     "y": 2517,
-    "cap_nen": 5.0,
+    "cap_nen": 0.8,
     "tho": "tay",
     "ho_thanh": 2
   },
@@ -24071,7 +24071,7 @@
     "ten_han": "幽冥天門",
     "x": 1017,
     "y": 2965,
-    "cap_nen": 1.2,
+    "cap_nen": 0.8,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "chinh",
@@ -24180,7 +24180,7 @@
     "ten_han": "夷靈白關",
     "x": 1452,
     "y": 2422,
-    "cap_nen": 4.8,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -24202,7 +24202,7 @@
     "ten_han": "昇龍金關",
     "x": 944,
     "y": 242,
-    "cap_nen": 3.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -24225,7 +24225,7 @@
     "ten_han": "崑嵩鳳靈泉",
     "x": 1678,
     "y": 2569,
-    "cap_nen": 4.9,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 65
   },
@@ -24237,7 +24237,7 @@
     "ten_han": "嘉定幽龍脈",
     "x": 899,
     "y": 3185,
-    "cap_nen": 1.7,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 45
   },
@@ -24674,7 +24674,7 @@
     "ten_han": "西寧月大千",
     "x": 798,
     "y": 3310,
-    "cap_nen": 3.3,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -24777,7 +24777,7 @@
     "ten_han": "南定火澤",
     "x": 1144,
     "y": 1406,
-    "cap_nen": 3.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -24890,7 +24890,7 @@
     "ten_han": "諒山蒼溪",
     "x": 659,
     "y": 970,
-    "cap_nen": 3.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -25340,7 +25340,7 @@
     "ten_han": "三島蒼礁",
     "x": 1296,
     "y": 582,
-    "cap_nen": 3.3,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -25478,7 +25478,7 @@
     "ten_han": "太原太穴",
     "x": 535,
     "y": 313,
-    "cap_nen": 2.5,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -25830,7 +25830,7 @@
     "ten_han": "雲屯天聚靈池",
     "x": 591,
     "y": 259,
-    "cap_nen": 1.6,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 40
   },
@@ -26133,7 +26133,7 @@
     "ten_han": "麗水天林",
     "x": 887,
     "y": 1135,
-    "cap_nen": 2.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -26188,7 +26188,7 @@
     "ten_han": "市赤閣",
     "x": 1090,
     "y": 1462,
-    "cap_nen": 4.4,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "tong_mon",
     "chinh_ma": "chinh",
@@ -26768,7 +26768,7 @@
     "ten_han": "朔莊鶴屯",
     "x": 1779,
     "y": 2523,
-    "cap_nen": 4.4,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 4,
     "burg": 307
@@ -26852,7 +26852,7 @@
     "ten_han": "檳椥水閣",
     "x": 1459,
     "y": 2941,
-    "cap_nen": 4.3,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "trung_lap",
@@ -26942,7 +26942,7 @@
     "ten_han": "美萩火山",
     "x": 1356,
     "y": 2741,
-    "cap_nen": 1.6,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -26965,7 +26965,7 @@
     "ten_han": "傘圓太穴",
     "x": 921,
     "y": 761,
-    "cap_nen": 2.5,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -27067,7 +27067,7 @@
     "ten_han": "海東赤遺跡",
     "x": 916,
     "y": 726,
-    "cap_nen": 2.0,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -27183,7 +27183,7 @@
     "ten_han": "太原青龍脈",
     "x": 1119,
     "y": 301,
-    "cap_nen": 2.7,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 50
   },
@@ -27501,7 +27501,7 @@
     "ten_han": "雄王天劍宗",
     "x": 1257,
     "y": 586,
-    "cap_nen": 2.0,
+    "cap_nen": 1.2,
     "tho": "tay",
     "tang": "mon_phai",
     "chinh_ma": "chinh",
@@ -27689,7 +27689,7 @@
     "ten_han": "鴻嶺碧關",
     "x": 1582,
     "y": 2477,
-    "cap_nen": 4.3,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -27711,7 +27711,7 @@
     "ten_han": "順化蒼靈脈",
     "x": 1320,
     "y": 1715,
-    "cap_nen": 3.5,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 65
   },
@@ -27948,7 +27948,7 @@
     "ten_han": "三江雲鋪",
     "x": 1422,
     "y": 2220,
-    "cap_nen": 4.7,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 4,
     "burg": 323
@@ -28143,7 +28143,7 @@
     "ten_han": "薄寮龍穴",
     "x": 1397,
     "y": 2682,
-    "cap_nen": 3.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -28304,7 +28304,7 @@
     "ten_han": "嘉定火鎮",
     "x": 1378,
     "y": 2703,
-    "cap_nen": 3.5,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 3,
     "burg": 328
@@ -28455,7 +28455,7 @@
     "ten_han": "同塔日頂",
     "x": 1789,
     "y": 2559,
-    "cap_nen": 2.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -28776,7 +28776,7 @@
     "ten_han": "哥毛古府城",
     "x": 1498,
     "y": 2520,
-    "cap_nen": 4.4,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ho_thanh": 8,
     "burg": 335
@@ -28789,7 +28789,7 @@
     "ten_han": "藩安白聚靈池",
     "x": 767,
     "y": 3132,
-    "cap_nen": 5.6,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 45
   },
@@ -28975,7 +28975,7 @@
     "ten_han": "安子鶴陂",
     "x": 870,
     "y": 185,
-    "cap_nen": 2.1,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -29101,7 +29101,7 @@
     "ten_han": "七山日龍脈",
     "x": 1465,
     "y": 2518,
-    "cap_nen": 2.5,
+    "cap_nen": 1.2,
     "tho": "tay",
     "ban_kinh": 40
   },
@@ -29334,7 +29334,7 @@
     "ten_han": "橫山玉嶺",
     "x": 1201,
     "y": 1627,
-    "cap_nen": 2.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -29529,7 +29529,7 @@
     "ten_han": "松門明澤",
     "x": 1408,
     "y": 2271,
-    "cap_nen": 5.7,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -29911,7 +29911,7 @@
     "ten_han": "富貴玄龍脈",
     "x": 1128,
     "y": 2694,
-    "cap_nen": 4.7,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ban_kinh": 45
   },
@@ -30210,7 +30210,7 @@
     "ten_han": "富貴靈邑",
     "x": 1356,
     "y": 2646,
-    "cap_nen": 6.3,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ho_thanh": 4
   },
@@ -30509,7 +30509,7 @@
     "ten_han": "南遊玉洲",
     "x": 924,
     "y": 3456,
-    "cap_nen": 6.8,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -30947,7 +30947,7 @@
     "ten_han": "富貴玉仙府",
     "x": 1104,
     "y": 2685,
-    "cap_nen": 6.1,
+    "cap_nen": 1.2,
     "tho": "dong",
     "tang": "tong_mon",
     "chinh_ma": "trung_lap",
@@ -32205,7 +32205,7 @@
     "ten_han": "富貴金商港",
     "x": 1695,
     "y": 2208,
-    "cap_nen": 5.8,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ho_thanh": 8
   },
@@ -32807,7 +32807,7 @@
     "ten_han": "南遊赤道院",
     "x": 896,
     "y": 3470,
-    "cap_nen": 5.8,
+    "cap_nen": 1.2,
     "tho": "dong",
     "tang": "mon_phai",
     "chinh_ma": "chinh",
@@ -32992,7 +32992,7 @@
     "ten_han": "交州木嶼",
     "x": 444,
     "y": 3268,
-    "cap_nen": 5.3,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -33336,7 +33336,7 @@
     "ten_han": "富貴天靈泉",
     "x": 482,
     "y": 3256,
-    "cap_nen": 5.2,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ban_kinh": 45
   },
@@ -33348,7 +33348,7 @@
     "ten_han": "富貴火聚靈池",
     "x": 1752,
     "y": 2607,
-    "cap_nen": 4.8,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ban_kinh": 40
   },
@@ -33509,7 +33509,7 @@
     "ten_han": "萬里碧嶺",
     "x": 1719,
     "y": 2592,
-    "cap_nen": 5.2,
+    "cap_nen": 1.2,
     "tho": "dong"
   },
   {
@@ -34194,7 +34194,7 @@
     "ten_han": "南遊赤莊",
     "x": 538,
     "y": 3070,
-    "cap_nen": 6.3,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ho_thanh": 2
   },
@@ -34333,7 +34333,7 @@
     "ten_han": "富國雲聚靈池",
     "x": 524,
     "y": 3106,
-    "cap_nen": 5.8,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ban_kinh": 45
   },
@@ -34531,7 +34531,7 @@
     "ten_han": "土珠金靈泉",
     "x": 1089,
     "y": 2958,
-    "cap_nen": 4.4,
+    "cap_nen": 1.2,
     "tho": "dong",
     "ban_kinh": 40
   },
@@ -35920,7 +35920,7 @@
     "ten_han": "禁山金精脈",
     "x": 1105,
     "y": 2913,
-    "cap_nen": 4.3,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
@@ -36040,7 +36040,7 @@
     "x": 1436,
     "y": 2945,
     "an": true,
-    "cap_nen": 4.2,
+    "cap_nen": 1.2,
     "tho": "tay"
   },
   {
