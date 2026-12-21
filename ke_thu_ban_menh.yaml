@@ -1,0 +1,260 @@
+- id: enemy.nam_viet_co_linh_dong_co
+  ten: Cổ Linh Đồng Cổ Đông Sơn
+  loai: yeu_thu
+  muc: tinh_anh
+  canh_gioi: 2
+  he:
+  - kim
+  - am
+  chieu:
+  - chieu.nam_viet_toai_khi_dong_co_am
+  - chieu.nam_viet_cong_chieng_chan_hon_khuc
+  than_phap: 13
+  dia_hinh:
+  - di_tich
+  - son_mach
+  mo_ta: Khí linh cổ xưa ngủ yên trong mặt trống đồng Đông Sơn tại di tích Đại Việt; tiếng đồng cổ vang lên có thể đánh nát liên kết bản mệnh pháp bảo.
+  roi:
+  - linh_thach: 62
+  - tu_vi: 1.4
+  - roi_quy: item.nam_viet_dd_pk_kim_quy_ho_tam_kinh
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  chung: yeu
+  ho_quai: ho_quai.khi_linh
+  tag:
+  - linh_khi
+  - co_vat
+  he_so_suc:
+    khi_huyet: 1.12
+    sat_thuong: 1.02
+  ho_the: 0.05
+- id: enemy.nam_viet_huyet_vu_hoan_thuan
+  ten: Huyết Vu Hoan Thuận
+  loai: tu_si
+  muc: tinh_anh
+  canh_gioi: 3
+  kieu: ma
+  he:
+  - am
+  - hoa
+  chieu:
+  - chieu.nam_viet_phe_linh_huyet_an
+  - chieu.nam_viet_huyet_sat_cuong_dao
+  - chieu.nam_viet_that_son_phu_tran
+  than_phap: 15
+  dia_hinh:
+  - di_tich
+  - nui_cao
+  mo_ta: Tà tu huyết chú ẩn náu vùng núi Hoan Thuận, chuyên luyện Huyết Ô và Phệ Linh Ấn để hút linh khí từ bản mệnh pháp bảo của đối thủ.
+  roi:
+  - linh_thach: 210
+  - tu_vi: 2.5
+  - roi_quy: item.nam_viet_dd_cp_am_ty_trieu_hon_quyet
+  tag:
+  - ta_tu
+  phai: ma_huyet
+  he_so_suc:
+    khi_huyet: 0.92
+    sat_thuong: 0.89
+- id: enemy.nam_viet_doc_co_su_gia_dinh
+  ten: Độc Cổ Sư Rừng Sác
+  loai: tu_si
+  muc: tinh_anh
+  canh_gioi: 4
+  kieu: ma
+  he:
+  - moc
+  - am
+  chieu:
+  - chieu.nam_viet_thuc_kim_doc_vu
+  - chieu.nam_viet_u_minh_chuong_doc
+  - chieu.nam_viet_dai_ngan_moc_hoan
+  than_phap: 16
+  dia_hinh:
+  - dam_lay
+  - rung_ram
+  mo_ta: Cổ sư tu luyện Thực Kim Cổ giữa đầm lầy rừng Sác Gia Định, phóng độc vụ ăn mòn kim thạch và làm chấn tổn bản mệnh pháp khí.
+  roi:
+  - linh_thach: 580
+  - tu_vi: 3.5
+  - roi_quy: item.nam_viet_km_truong_son_co_doc_kinh
+  tag:
+  - ta_tu
+  - co_su
+  phai: doc
+  he_so_suc:
+    khi_huyet: 0.95
+    sat_thuong: 0.92
+- id: enemy.nam_viet_hai_giao_doat_bao_vuong
+  ten: Hải Giao Đoạt Bảo Vương
+  loai: yeu_thu
+  muc: boss
+  canh_gioi: 5
+  he:
+  - thuy
+  - kim
+  chieu:
+  - chieu.nam_viet_doat_bao_giao_trao
+  - chieu.nam_viet_hoang_sa_hai_trieu
+  - chieu.nam_viet_bach_dang_thuy_tran
+  than_phap: 17
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Giao long cổ đại thống lĩnh hải vực Nam Hải, cặp trảo sắc bén mang thủy áp vạn cân chuyên xé toạc hộ thuẫn và chấn vỡ bản mệnh pháp bảo.
+  roi:
+  - linh_thach: 1850
+  - tu_vi: 5.5
+  - roi_quy: item.nam_viet_km_nhi_ha_thuy_long_quyet
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  toc: giao
+  ho_quai: ho_quai.long_due
+  tag:
+  - than_thu
+  he_so_suc:
+    khi_huyet: 0.9
+    sat_thuong: 0.88
+- id: enemy.nam_viet_co_vu_chu_tay_nguyen
+  ten: Cổ Vu Chủ Đại Ngàn
+  loai: tu_si
+  muc: boss
+  canh_gioi: 6
+  kieu: ma
+  he:
+  - am
+  - tho
+  chieu:
+  - chieu.nam_viet_chan_hon_pha_bao_chu
+  - chieu.nam_viet_co_vuong_phe_huyet
+  - chieu.nam_viet_tan_vien_ban_thach
+  than_phap: 18
+  dia_hinh:
+  - son_mach
+  - rung_ram
+  mo_ta: Đại vu sư Luyện Hư ẩn mình nơi thâm sơn Tây Nguyên, nắm giữ bí chú Chấn Hồn có thể cắt đứt tâm thần liên kết giữa tu sĩ và bản mệnh.
+  roi:
+  - linh_thach: 2600
+  - tu_vi: 18
+  - roi_quy: item.nam_viet_km_son_tinh_ngu_linh_co
+  tag:
+  - ta_tu
+  - co_su
+  phai: am_phap
+  actions: 1
+  ho_the: 0.08
+  he_so_suc:
+    khi_huyet: 0.62
+    sat_thuong: 0.56
+- id: enemy.nam_viet_hu_khong_kiem_ma_chu
+  ten: Hư Không Kiếm Ma Chủ
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: kiem
+  he:
+  - phong
+  - kim
+  chieu:
+  - chieu.nam_viet_hu_khong_doan_khi_tram
+  - chieu.nam_viet_thuan_thien_cuu_kiem
+  - chieu.nam_viet_hu_khong_na_di_than
+  than_phap: 20
+  dia_hinh:
+  - nui_cao
+  - di_tich
+  mo_ta: Kiếm ma cảnh giới Đại Thừa trấn giữ tầng chín Cửu Trùng Huyền Tháp cùng di tích cổ Đại Việt; một kiếm chém ra đủ đoạn tuyệt linh mạch và phá hủy bản mệnh pháp bảo.
+  roi:
+  - linh_thach: 21600
+  - tu_vi: 135
+  - roi_quy: item.nam_viet_km_van_phap_quy_nhat_kiem_kinh
+  tag:
+  - ma_tu
+  - kiem_tu
+  he_so_suc:
+    khi_huyet: 0.92
+    sat_thuong: 0.88
+  ho_the: 0.08
+  actions: 1
+  combo: 0.1
+  phai: kiem
+  overlord: true
+  boss_style: chain
+  boss_trait: none
+  boss_epithet: Hư Không Kiếm Ma
+- id: enemy.nam_viet_loi_dinh_thien_ton_co_loa
+  ten: Lôi Đình Thiên Tôn Cổ Loa
+  loai: tu_si
+  muc: boss
+  canh_gioi: 8
+  kieu: kiem
+  he:
+  - loi
+  - kim
+  chieu:
+  - chieu.nam_viet_thai_co_liet_bao_loi_tram
+  - chieu.nam_viet_cuu_thien_tu_tieu_loi
+  - chieu.nam_viet_hu_khong_na_di_than
+  than_phap: 20
+  dia_hinh:
+  - di_tich
+  - nui_cao
+  mo_ta: Kiếm tôn Đại Thừa trấn giữ di tích thành cổ Cổ Loa; kiếm khí dẫn thiên lôi chém ra có thể đánh rạn nứt cả bản mệnh pháp bảo Thượng Tiên phẩm.
+  roi:
+  - linh_thach: 21600
+  - tu_vi: 135
+  - roi_quy: item.nam_viet_bm_lac_viet_cuu_chau_kiem
+  tag:
+  - kiem_tu
+  he_so_suc:
+    khi_huyet: 0.58
+    sat_thuong: 0.54
+  ho_the: 0.08
+  actions: 1
+  combo: 0.05
+  phai: loi_phap
+  overlord: true
+  boss_style: burst
+  boss_trait: none
+  boss_epithet: Cổ Loa Lôi Tôn
+- id: enemy.nam_viet_hon_don_khi_linh_vuong
+  ten: Hỗn Độn Khí Linh Vương
+  loai: yeu_thu
+  muc: boss
+  canh_gioi: 8
+  he:
+  - am
+  - tho
+  chieu:
+  - chieu.nam_viet_hon_don_thuc_linh_tran
+  - chieu.nam_viet_u_minh_ma_vuc
+  - chieu.nam_viet_cuu_linh_ho_menh_phu
+  than_phap: 19
+  dia_hinh:
+  - di_tich
+  - son_mach
+  mo_ta: Khí linh cổ đại đản sinh từ tàn bảo Đại Thừa nơi thâm sơn di tích, nắm giữ Hỗn Độn Thực Linh Trận chuyên thôn phệ linh văn và chấn tổn bản mệnh.
+  roi:
+  - linh_thach: 22000
+  - tu_vi: 135
+  - roi_quy: item.nam_viet_bm_phoi_hong_mong_dao_thai
+  ngu_linh:
+    loai:
+    - thu
+    do_kho: 1.0
+  chung: yeu
+  ho_quai: ho_quai.khi_linh
+  tag:
+  - linh_khi
+  - co_vat
+  he_so_suc:
+    khi_huyet: 0.6
+    sat_thuong: 0.56
+  ho_the: 0.08
+  actions: 1
+  combo: 0.1

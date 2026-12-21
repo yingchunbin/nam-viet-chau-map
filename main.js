@@ -134,9 +134,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.6.3',
+      version: 'v1.6.4',
       date: '',
       open: true,
+      items: [
+        'Đồng bộ 24 mục vật phẩm, sự kiện và vùng đất với bản cập nhật mới nhất của game gốc (giữ nguyên toàn bộ địa danh và thế lực Nam Việt).',
+        'Tự động kế thừa hiệu ứng không khí bản đồ mới (Đêm Dài), cân bằng bị động 5 bộ công pháp, nhãn chướng ngại ở 12 kỳ ngộ và nhánh dự phòng khi công phá tông môn.',
+        'Kiểm chứng toàn bộ tính năng Giang Hồ, Tỉ thí, Mời đội, Trao đổi và nhãn DevPanel / Cheat hoạt động ổn định trên bản game mới.',
+      ],
+    },
+    {
+      version: 'v1.6.3',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi đứng trận khi vào giao tranh cùng đồng đội ở tính năng Mời đội.',
         'Hiển thị đúng chân dung thủy mặc và hình tượng tu sĩ của đồng đội trên thanh lượt và sân đấu.',
@@ -312,7 +322,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.6.3');
+      const MOD_VERSION = String(mod?.version || '1.6.4');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -4494,8 +4504,10 @@
         try {
           const st = safeState(tt);
           const nextFn = getNativeNextAutoAction();
-          if (nextFn && st && tt?.content) {
-            const act = nextFn(st, tt.content, readSafeAutoCfg());
+          let safeContent = null;
+          try { safeContent = tt?.content || null; } catch {}
+          if (nextFn && st && safeContent) {
+            const act = nextFn(st, safeContent, readSafeAutoCfg());
             if (act && typeof act === 'object' && !PVP_BLOCKED_ACTIONS.has(String(act.loai || ''))) {
               if (act.loai === 'ket_luot' && endTurnBtn && !endTurnBtn.disabled) {
                 endTurnBtn.click();
@@ -4601,14 +4613,28 @@
             sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
           }
         };
-        const ghObs = new MutationObserver(() => {
+        let ghObsPending = false;
+        const runGhObsFlush = () => {
+          ghObsPending = false;
           if (!btn.isConnected || !btn.parentElement?.classList.contains('hud-hanh-dong')) {
             mountButtonInHudRow();
           }
           syncPvpAutoButton();
-          injectPartyIntoSoloCombat();
+          const stNow = safeState(tt);
+          if (stNow?.run?.tran && !stNow.run.tran._nvPartyInjected) {
+            injectPartyIntoSoloCombat(stNow.run.tran);
+          }
           if (!lastJoinedName) {
             syncIdentityIfReady();
+          }
+        };
+        const ghObs = new MutationObserver(() => {
+          if (ghObsPending) return;
+          ghObsPending = true;
+          if (typeof requestAnimationFrame === 'function') {
+            requestAnimationFrame(() => setTimeout(runGhObsFlush, 150));
+          } else {
+            setTimeout(runGhObsFlush, 150);
           }
         });
         ghObs.observe(obsRoot, { childList: true, subtree: true });
@@ -6381,7 +6407,7 @@ const TRACK_C_CONFIG = {
       { id: 'shop_linh_thach', itemId: null, linhThach: 0, dynamicLt: true, name: 'Túi Linh Thạch (theo cảnh giới)', cost: 10, qty: 1, minFloor: 10, limitPerRun: 5 },
       { id: 'shop_thien_co_bao_hap', itemId: 'item.nam_viet_thien_co_bao_hap', linhThach: 0, name: 'Thiên Cơ Bảo Hạp', cost: 12, qty: 1, minFloor: 10 },
       { id: 'shop_hong_linh_dan', itemId: 'item.nam_viet_hong_linh_kiem_y_dan', linhThach: 0, name: 'Hồng Lĩnh Kiếm Ý Đan', cost: 15, qty: 1, minFloor: 10, limitPerRun: 3 },
-      { id: 'shop_son_ha_trung', itemId: 'item.nam_viet_son_ha_bao_do_trung', linhThach: 0, name: 'Sơn Hà Tàng Bảo Đồ (Trung Quyển)', cost: 18, qty: 1, minFloor: 15 },
+      { id: 'shop_son_ha_trung', itemId: 'item.nam_viet_son_ha_bao_do_trung', linhThach: 0, name: 'Sơn Hà Tàng Bảo Đồ (Trung Quyển)', cost: 18, qty: 1, minFloor: 15, limitPerRun: 2 },
       { id: 'shop_nguyen_anh_dan', itemId: 'item.nam_viet_nguyen_anh_tu_tinh_dan', linhThach: 0, name: 'Nguyên Anh Tụ Tinh Đan', cost: 22, qty: 1, minFloor: 15, limitPerRun: 3 },
       { id: 'shop_bach_ngoc_an', itemId: 'item.nam_viet_tb_bach_ngoc_tinh_the', linhThach: 0, name: 'Bạch Ngọc Tịnh Thế Ấn', cost: 65, qty: 1, minFloor: 30, limitPerRun: 1 },
       { id: 'shop_thien_co_bi_hap', itemId: 'item.nam_viet_thien_co_bi_hap', linhThach: 0, name: 'Thiên Cơ Bí Hạp', cost: 40, qty: 1, minFloor: 25 },
@@ -9842,9 +9868,9 @@ const generateTowerFloor = (rawFloor) => {
   const enemyCg = Math.min(8, Math.floor((f - 1) / 5));
   const tieuCg = f >= 46 ? 5 : ((f - 1) % 5) + 1;
   const cgT = Math.max(0, Math.min(1, (f - 1) / 44));
-  const cgHpMult = Number((0.85 * Math.pow(0.10 / 0.85, cgT)).toFixed(4));
-  const cgSpMult = Number((0.85 + (0.155 - 0.85) * cgT).toFixed(4));
-  const cgGuardMult = Number((0.90 + (0.28 - 0.90) * cgT).toFixed(4));
+  const cgHpMult = Number((0.85 * Math.pow(0.28 / 0.85, cgT)).toFixed(4));
+  const cgSpMult = Number((0.85 + (0.28 - 0.85) * cgT).toFixed(4));
+  const cgGuardMult = Number((0.90 + (0.38 - 0.90) * cgT).toFixed(4));
   const endlessHpSp = f <= 45 ? 1.0 : 1.48 * Math.pow(1.025, f - 45);
   const endlessTdThu = f <= 45 ? 1.0 : Math.min(1.60, 1.10 + 0.012 * (f - 45));
 
@@ -9947,6 +9973,12 @@ const createTrackCSystems = (tt) => {
     if (!ht.firstClears || typeof ht.firstClears !== 'object') ht.firstClears = {};
     if (!Array.isArray(ht.titles)) ht.titles = [];
     if (typeof ht.totalRuns !== 'number') ht.totalRuns = 0;
+    if (ht.pendingBoonFloor !== undefined && (typeof ht.pendingBoonFloor !== 'number' || !Number.isFinite(ht.pendingBoonFloor) || ht.pendingBoonFloor <= 0)) {
+      delete ht.pendingBoonFloor;
+    }
+    if (ht.activeBoon && (typeof ht.activeBoon !== 'object' || !['cong', 'thu', 'bao'].includes(ht.activeBoon.type) || !(Number(ht.activeBoon.remainingFloors) > 0))) {
+      delete ht.activeBoon;
+    }
     return ht;
   };
 
@@ -9983,6 +10015,7 @@ const createTrackCSystems = (tt) => {
     }
     const tb = root.tangBaoDo;
     if (typeof tb.dugCount !== 'number') tb.dugCount = 0;
+    if (typeof tb.pityCount !== 'number' || !Number.isFinite(tb.pityCount) || tb.pityCount < 0) tb.pityCount = 0;
     return tb;
   };
 
@@ -10081,11 +10114,11 @@ const createTrackCSystems = (tt) => {
     if (encId === 'ev.nam_viet_enc_hac_thi_bat_ngo_so') {
       const c0 = enc.choices[0];
       if (c0) {
-        c0.text = 'Bỏ 120 linh thạch đổi lấy Thiên Cơ Lệnh và Tàn Phiến Tây Nguyên';
-        if (c0.requires) c0.requires.linh_thach = 120;
+        c0.text = 'Bỏ 290 linh thạch đổi lấy Thiên Cơ Lệnh và Tàn Phiến Tây Nguyên';
+        if (c0.requires) c0.requires.linh_thach = 290;
         if (Array.isArray(c0.effects)) {
           for (const ef of c0.effects) {
-            if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -120 };
+            if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -290 };
             if (ef?.add_item === 'item.nam_viet_tan_do_pham_pham') ef.add_item = 'item.nam_viet_thien_co_lenh';
           }
         }
@@ -10095,11 +10128,11 @@ const createTrackCSystems = (tt) => {
     if (encId === 'ev.nam_viet_enc_hac_thi_bat_ngo_trung') {
       const c0 = enc.choices[0];
       if (c0) {
-        c0.text = 'Xuất 650 linh thạch mua lại Huyền Thiết Phôi Kiếm và Hải Đồ Nam Hải';
-        if (c0.requires) c0.requires.linh_thach = 650;
+        c0.text = 'Xuất 3.200 linh thạch mua lại Huyền Thiết Phôi Kiếm và Hải Đồ Nam Hải';
+        if (c0.requires) c0.requires.linh_thach = 3200;
         if (Array.isArray(c0.effects)) {
           for (const ef of c0.effects) {
-            if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -650 };
+            if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -3200 };
           }
         }
       }
@@ -10108,13 +10141,48 @@ const createTrackCSystems = (tt) => {
     if (encId === 'ev.nam_viet_enc_hac_thi_bat_ngo_cao') {
       const c0 = enc.choices[0];
       if (c0) {
-        c0.text = 'Dùng 6.500 linh thạch mua lấy Phôi Thần Binh Thượng Cổ và Huyền Tháp Tinh Thạch';
-        if (c0.requires) c0.requires.linh_thach = 6500;
+        c0.text = 'Dùng 28.000 linh thạch mua lấy Phôi Thần Binh Thượng Cổ và Huyền Tháp Tinh Thạch';
+        if (c0.requires) c0.requires.linh_thach = 28000;
         if (Array.isArray(c0.effects)) {
           for (const ef of c0.effects) {
-            if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -6500 };
+            if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -28000 };
             if (ef?.add_item === 'item.nam_viet_thuong_co_bi_do') ef.add_item = 'item.nam_viet_huyen_thap_tinh_thach';
           }
+        }
+      }
+      return;
+    }
+
+    if (encId === 'ev.nam_viet_enc_ho_bao_yeu_tuong_so' || encId === 'ev.nam_viet_enc_co_tran_phong_an_so') {
+      const c0 = enc.choices[0];
+      const combatEf = Array.isArray(c0?.effects) ? c0.effects.find((ef) => ef && typeof ef.combat === 'string') : null;
+      if (combatEf) {
+        const baseEnemyId = 'enemy.nam_viet_cop_xam_u_minh';
+        const scaledEnemyId = 'enemy.nam_viet_bao_do_guardian_scaled';
+        if (cg >= 4 && content?.enemies?.get && content?.enemies?.set) {
+          const baseEnemy = content.enemies.get(baseEnemyId);
+          if (baseEnemy) {
+            const targetCg = Math.max(2, Math.min(cg - 1, 6));
+            const scaledLt = Math.round(60 + targetCg * 80);
+            content.enemies.set(scaledEnemyId, {
+              ...baseEnemy,
+              id: scaledEnemyId,
+              ten: 'Hộ Bảo Cọp Xám',
+              canh_gioi: targetCg,
+              than_phap: Math.round((Number(baseEnemy.than_phap) || 14) + targetCg * 2.5),
+              he_so_suc: {
+                khi_huyet: 0.72,
+                sat_thuong: 0.70,
+              },
+              roi: [
+                { linh_thach: scaledLt },
+                { tu_vi: Number((1.6 + targetCg * 0.4).toFixed(1)) },
+              ],
+            });
+            combatEf.combat = scaledEnemyId;
+          }
+        } else {
+          combatEf.combat = baseEnemyId;
         }
       }
       return;
@@ -10978,6 +11046,31 @@ const createTrackCSystems = (tt) => {
     return Math.round((next - before) * 10) / 10;
   };
 
+  const TOWER_BOONS = {
+    cong: { id: 'cong', name: 'Kiếm Tâm', shortDesc: '+12% sát thương trong tháp', floors: 5 },
+    thu:  { id: 'thu',  name: 'Huyền Giáp', shortDesc: '-12% sát thương quái tháp', floors: 5 },
+    bao:  { id: 'bao',  name: 'Tụ Bảo', shortDesc: '+1 Tinh Thạch mỗi tầng', floors: 3 },
+  };
+
+  const pickTowerBoonInternal = (run, boonId) => {
+    if (!run) return false;
+    const ht = ensureTowerState(run);
+    if (!ht || !ht.pendingBoonFloor) return false;
+    const bDef = TOWER_BOONS[boonId];
+    if (!bDef) return false;
+    const grantedFloor = ht.pendingBoonFloor;
+    delete ht.pendingBoonFloor;
+    ht.activeBoon = {
+      type: bDef.id,
+      name: bDef.name,
+      shortDesc: bDef.shortDesc,
+      remainingFloors: bDef.floors,
+      grantedFloor,
+    };
+    addJournal(run, `[Cửu Trùng Huyền Tháp] Đã nhận đạo vận "${bDef.name}" (${bDef.shortDesc}, hiệu lực ${bDef.floors} tầng tháp).`);
+    return true;
+  };
+
   const resolveTowerFloorInternal = (run, rawFloor, victory) => {
     const nv = run?.nhanVat;
     if (!run || !nv) return false;
@@ -11003,6 +11096,7 @@ const createTrackCSystems = (tt) => {
       ht.clearedFloors.push(floorNum);
       ht.clearedFloors.sort((a, b) => a - b);
     }
+    const isFirstClear = !ht.firstClears[String(floorNum)];
     ht.highestFloor = Math.max(ht.highestFloor, floorNum);
     ht.firstClears[String(floorNum)] = {
       year: Number(run.nam ?? 0),
@@ -11013,18 +11107,43 @@ const createTrackCSystems = (tt) => {
       ht.titles.push(fDef.clearTitle);
     }
 
-    addBagItem(nv, TRACK_C_CONFIG.tower.crystalItemId, fDef.crystal);
+    let boonCrystalBonus = 0;
+    let boonExpiredName = '';
+    if (ht.activeBoon && Number(ht.activeBoon.remainingFloors) > 0) {
+      if (ht.activeBoon.type === 'bao') boonCrystalBonus = 1;
+      ht.activeBoon.remainingFloors = Math.max(0, Math.floor(Number(ht.activeBoon.remainingFloors)) - 1);
+      if (ht.activeBoon.remainingFloors <= 0) {
+        boonExpiredName = ht.activeBoon.name || '';
+        delete ht.activeBoon;
+      }
+    }
+
+    const totalCrystal = fDef.crystal + boonCrystalBonus;
+    addBagItem(nv, TRACK_C_CONFIG.tower.crystalItemId, totalCrystal);
     nv.linhThach = (nv.linhThach ?? 0) + fDef.lt;
     addFixedTuViSafely(nv, fDef.tuVi);
 
     const titleNote = fDef.clearTitle ? ` Đạt danh hiệu "${fDef.clearTitle}"!` : '';
+    const boonNote = boonCrystalBonus > 0 ? ' (Tụ Bảo +1 Tinh Thạch)' : '';
     addJournal(
       run,
-      `[Cửu Trùng Huyền Tháp] Vượt ${fDef.name}!${titleNote} Nhận +${fDef.crystal} Huyền Tháp Tinh Thạch, +${fDef.lt.toLocaleString('vi-VN')} Linh Thạch, +${fDef.tuVi} Tu Vi.`
+      `[Cửu Trùng Huyền Tháp] Vượt ${fDef.name}!${titleNote} Nhận +${totalCrystal} Huyền Tháp Tinh Thạch${boonNote}, +${fDef.lt.toLocaleString('vi-VN')} Linh Thạch, +${fDef.tuVi} Tu Vi.`
     );
+    if (isFirstClear && floorNum % 10 === 5) {
+      addBagItem(nv, TRACK_C_CONFIG.tower.passItemId, 1);
+      addJournal(run, `[Huyền Tháp] Tinh anh ngã xuống, lộ ra một tấm Phá Ải Lệnh làm tiếp tế cho tầng kế.`);
+    }
+    if (isFirstClear && floorNum % 10 === 0) {
+      ht.pendingBoonFloor = floorNum;
+      addJournal(run, `[Huyền Tháp] Thủ lĩnh gục ngã, tháp linh ban xuống ba đạo vận. Hãy chọn một tại sảnh Huyền Tháp.`);
+    }
+    if (boonExpiredName) {
+      addJournal(run, `[Huyền Tháp] Đạo vận "${boonExpiredName}" đã tan biến theo linh khí tầng tháp.`);
+    }
     return true;
   };
 
+  const pendingItemUseTokens = new Map();
   const registerActions = (mod) => {
     if (typeof mod?.addAction !== 'function') return;
 
@@ -11066,21 +11185,26 @@ const createTrackCSystems = (tt) => {
 
       const chieuMap = ctx?.content?.chieu;
       const validSkills = fDef.skills.filter((sid) => !chieuMap?.has || chieuMap.has(sid));
-      if (!validSkills.length) validSkills.push('chieu.nam_viet_nam_quoc_son_ha_kiem');
+      if (!validSkills.length && chieuMap?.has?.('chieu.nam_viet_nam_quoc_son_ha_kiem')) validSkills.push('chieu.nam_viet_nam_quoc_son_ha_kiem');
 
       if (ctx?.content?.enemies?.set) {
         ctx.content.enemies.set(fDef.enemyId, {
           id: fDef.enemyId,
           ten: fDef.enemyName,
           loai: 'tu_si',
-          muc: 'thuong',
+          muc: fDef.isBoss ? 'boss' : (fDef.isElite ? 'tinh_anh' : 'thuong'),
           canh_gioi: fDef.enemyCg,
           tieu_canh_gioi: fDef.tieuCg - 1,
-          he_so_suc: {
-            khi_huyet: Number((fDef.arch.roleHp * fDef.tierMult.hp * fDef.endlessHpSp * fDef.cgHpMult).toFixed(3)),
-            sat_thuong: Number((fDef.arch.roleSp * fDef.tierMult.sp * fDef.endlessHpSp * fDef.cgSpMult).toFixed(3)),
-            phong_ngu: Number((fDef.arch.roleThu * fDef.tierMult.thu * fDef.endlessTdThu * fDef.cgGuardMult).toFixed(3)),
-          },
+          he_so_suc: (() => {
+            const boonType = ht.activeBoon && Number(ht.activeBoon.remainingFloors) > 0 ? ht.activeBoon.type : '';
+            const boonHpMult = boonType === 'cong' ? 0.89 : 1;
+            const boonSpMult = boonType === 'thu' ? 0.88 : 1;
+            return {
+              khi_huyet: Number((fDef.arch.roleHp * fDef.tierMult.hp * fDef.endlessHpSp * fDef.cgHpMult * boonHpMult).toFixed(3)),
+              sat_thuong: Number((fDef.arch.roleSp * fDef.tierMult.sp * fDef.endlessHpSp * fDef.cgSpMult * boonSpMult).toFixed(3)),
+              phong_ngu: Number((fDef.arch.roleThu * fDef.tierMult.thu * fDef.endlessTdThu * fDef.cgGuardMult).toFixed(3)),
+            };
+          })(),
           he: [...fDef.arch.he],
           chieu: validSkills,
           than_phap: Math.round(10 + fDef.enemyCg * 3 + (fDef.isBoss ? 4 : (fDef.isElite ? 2 : 0))),
@@ -11101,7 +11225,7 @@ const createTrackCSystems = (tt) => {
             {
               text: `Khiêu chiến ${fDef.enemyName}`,
               effects: [
-                { combat: fDef.enemyId, muc: 'thuong' },
+                { combat: fDef.enemyId, muc: fDef.isBoss ? 'boss' : (fDef.isElite ? 'tinh_anh' : 'thuong') },
                 { log: `${fDef.enemyName} gục ngã, thông đạo hướng tầng trên đã mở.`, if: 'won' },
               ],
             },
@@ -11127,6 +11251,13 @@ const createTrackCSystems = (tt) => {
       const run = ctx?.run;
       const ht = run?.modData?.nam_viet?.huyenThap;
       resolveTowerFloorInternal(run, args?.floor ?? ht?.pendingFloor ?? 0, Boolean(args?.victory));
+      return 'khong_tick';
+    });
+
+    mod.addAction('huyen_thap_pick_boon', (ctx, args) => {
+      const run = ctx?.run;
+      const boonId = typeof args?.boon === 'string' ? args.boon : (typeof args?.type === 'string' ? args.type : '');
+      pickTowerBoonInternal(run, boonId);
       return 'khong_tick';
     });
 
@@ -11524,19 +11655,24 @@ const createTrackCSystems = (tt) => {
       const regFrags = TRACK_C_CONFIG.treasureMap.regionalFragmentItemIds ?? [];
       const hasMain = frags.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1);
       const hasReg = regFrags.length > 0 && regFrags.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1);
-      const soCount = (nv.tuiDo?.['item.nam_viet_tan_do_pham_pham'] ?? 0) + (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_so'] ?? 0);
+      const soCount = (nv.tuiDo?.['item.nam_viet_lac_hong_tang_bao_do'] ?? 0) + (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_so'] ?? 0);
       const trungCount = (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_hoan_chinh'] ?? 0) + (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_trung'] ?? 0);
 
       let outMapId = TRACK_C_CONFIG.treasureMap.fullMapItemId;
       let outLabel = 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       const mode = args?.mode;
 
-      if (mode === 'upgrade_cao' || (!hasMain && !hasReg && trungCount >= 3)) {
-        if (trungCount < 3) {
-          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần 3 bản đồ bậc Trung để hợp thành 1 Thượng Cổ Bí Đồ (Cao).');
+      if (mode === 'upgrade_cao' || (!hasMain && !hasReg && trungCount >= 5)) {
+        if (trungCount < 5) {
+          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần 5 bản đồ bậc Trung và 5.000 linh thạch để hợp thành 1 Thượng Cổ Bí Đồ (Cao).');
           return 'khong_tick';
         }
-        let need = 3;
+        if ((Number(nv.linhThach) || 0) < 5000) {
+          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Không đủ 5.000 linh thạch làm phí hợp đồ bậc Cao.');
+          return 'khong_tick';
+        }
+        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 5000);
+        let need = 5;
         for (const id of ['item.nam_viet_son_ha_bao_do_hoan_chinh', 'item.nam_viet_son_ha_bao_do_trung']) {
           const have = nv.tuiDo?.[id] ?? 0;
           const take = Math.min(need, have);
@@ -11546,11 +11682,16 @@ const createTrackCSystems = (tt) => {
         outLabel = 'Thượng Cổ Bí Đồ (Cao)';
       } else if (mode === 'so_to_trung' || (!hasMain && !hasReg && soCount >= 3)) {
         if (soCount < 3) {
-          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần 3 bản đồ bậc Sơ để hợp thành 1 Sơn Hà Tàng Bảo Đồ (Trung).');
+          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần 3 bản đồ bậc Sơ và 200 linh thạch để hợp thành 1 Sơn Hà Tàng Bảo Đồ (Trung).');
           return 'khong_tick';
         }
+        if ((Number(nv.linhThach) || 0) < 200) {
+          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Không đủ 200 linh thạch làm phí hợp đồ bậc Trung.');
+          return 'khong_tick';
+        }
+        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 200);
         let need = 3;
-        for (const id of ['item.nam_viet_tan_do_pham_pham', 'item.nam_viet_son_ha_bao_do_so']) {
+        for (const id of ['item.nam_viet_lac_hong_tang_bao_do', 'item.nam_viet_son_ha_bao_do_so']) {
           const have = nv.tuiDo?.[id] ?? 0;
           const take = Math.min(need, have);
           if (take > 0) { consumeBagItem(nv, id, take); need -= take; }
@@ -11562,17 +11703,20 @@ const createTrackCSystems = (tt) => {
         outMapId = hasMain ? 'item.nam_viet_son_ha_bao_do_so' : TRACK_C_CONFIG.treasureMap.fullMapItemId;
         outLabel = hasMain ? 'Sơn Hà Tàng Bảo Đồ (Sơ)' : 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       } else {
-        addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần đủ 4 mảnh Bích Họa (bậc Sơ), 3 Cổ Đồ vùng (bậc Trung), hoặc 3 bản đồ Trung để nâng lên Thượng Cổ Bí Đồ (Cao).');
+        addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần đủ 4 mảnh Bích Họa (bậc Sơ), 3 Cổ Đồ vùng (bậc Trung), hoặc 5 bản đồ Trung để nâng lên Thượng Cổ Bí Đồ (Cao).');
         return 'khong_tick';
       }
 
       addBagItem(nv, outMapId, 1);
       const tb = ensureTreasureState(run);
-      if (!tb.activeTarget) {
-        const tier = resolveMapTier(outMapId, nv);
-        tb.activeTarget = pickDigSite(nv, tier);
+      const tierRank = { so: 1, trung: 2, cao: 3 };
+      const newTier = resolveMapTier(outMapId, nv);
+      const curRank = tb.activeTarget?.tier ? (tierRank[tb.activeTarget.tier] || 0) : 0;
+      const newRank = tierRank[newTier] || 0;
+      if (!tb.activeTarget || newRank > curRank) {
+        tb.activeTarget = pickDigSite(nv, newTier);
         tb.activeTarget.mapItemId = outMapId;
-        tb.activeTarget.tier = tier;
+        tb.activeTarget.tier = newTier;
       }
       addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Đã ghép thành công ${outLabel}! Điểm chỉ dẫn: ${tb.activeTarget.placeName}.`);
       return 'khong_tick';
@@ -11639,6 +11783,7 @@ const createTrackCSystems = (tt) => {
       const branch = rollTreasureOutcome();
       delete tb.activeTarget;
       tb.dugCount += 1;
+      tb.pityCount = Math.max(0, Math.floor(Number(tb.pityCount) || 0)) + 1;
       tb.lastOutcome = branch;
 
       const cap = Number(site.cap ?? 4);
@@ -11646,6 +11791,43 @@ const createTrackCSystems = (tt) => {
 
       const mapTier = resolveMapTier(ownedMapId, nv);
       const siteTier = mapTier || site.tier || (cap >= 6 ? 'cao' : (cap >= 3 ? 'trung' : 'so'));
+
+      // Bảo hiểm khai quật: mỗi 10 lần đào thật tiêu hao bản đồ
+      if (tb.pityCount >= 10) {
+        tb.pityCount = 0;
+        addBagItem(nv, TRACK_C_CONFIG.tower.crystalItemId, 1);
+        if (siteTier === 'so') {
+          const fragId = `item.nam_viet_bao_do_manh_${(tb.dugCount % 4) + 1}`;
+          let hasFrag = false;
+          try { hasFrag = Boolean(ctx?.content?.items?.has?.(fragId)); } catch {}
+          if (hasFrag) addBagItem(nv, fragId, 1);
+        } else {
+          const cgPity = Math.max(0, Math.min(8, Math.floor(nv?.canhGioi ?? 0)));
+          const perSubPity = tt?.core?.['core/kernel/realms']?.canhGioi?.(cgPity)?.tuViMoiTieu ?? PER_SUB_FALLBACK[cgPity] ?? 12;
+          addFixedTuViSafely(nv, Math.max(1, Math.round(perSubPity * 0.08 * 10) / 10));
+        }
+        addJournal(run, '[Cơ Duyên Địa Mạch] Trải qua mười lần tầm bảo, cơ duyên hội tụ! Nhận thêm 1 Huyền Tháp Tinh Thạch và phúc duyên địa mạch.');
+      }
+
+      // Thưởng địa vực (~10% giá trị bậc bản đồ theo 5 vùng Nam Việt)
+      const REGION_BONUS = {
+        dai_viet:   { name: 'Đại Việt',   lt: { so: 30, trung: 150, cao: 1200 }, tv: { so: 0.4, trung: 1.2, cao: 4 }, itemId: 'item.nam_viet_ds_com_lang_vong', flavor: 'linh khí Kinh Kỳ' },
+        hoan_thuan: { name: 'Hoan Thuận', lt: { so: 30, trung: 150, cao: 1200 }, tv: { so: 0.5, trung: 1.5, cao: 5 }, itemId: 'item.nam_viet_ds_que_tra_my', flavor: 'mạch núi Ngũ Hành' },
+        tay_nguyen: { name: 'Tây Nguyên', lt: { so: 35, trung: 165, cao: 1300 }, tv: { so: 0.4, trung: 1.2, cao: 4 }, itemId: 'item.nam_viet_ds_huyen_moc_tra_tay_nguyen', flavor: 'linh mộc đại ngàn' },
+        gia_dinh:   { name: 'Gia Định',   lt: { so: 35, trung: 170, cao: 1350 }, tv: { so: 0.3, trung: 1.0, cao: 3.5 }, itemId: 'item.nam_viet_ds_sen_thap_muoi', flavor: 'phù sa sông nước' },
+        nam_hai:    { name: 'Nam Hải',    lt: { so: 40, trung: 180, cao: 1400 }, tv: { so: 0.3, trung: 1.0, cao: 3.5 }, itemId: 'item.nam_viet_ds_ngoc_trai_phu_quoc', flavor: 'hải khí quần đảo' },
+      };
+      const regCfg = REGION_BONUS[site.regionKey];
+      if (regCfg) {
+        const regLt = regCfg.lt[siteTier] ?? regCfg.lt.so;
+        const regTv = regCfg.tv[siteTier] ?? regCfg.tv.so;
+        nv.linhThach = (nv.linhThach ?? 0) + regLt;
+        addFixedTuViSafely(nv, regTv);
+        let specName = '';
+        try { specName = ctx?.content?.items?.get?.(regCfg.itemId)?.ten || ''; } catch {}
+        const specNote = specName ? ` mang phong vị ${specName}` : '';
+        addJournal(run, `[Địa Vực ${regCfg.name}] Hưởng ứng ${regCfg.flavor}${specNote}, thu thêm +${regLt} Linh Thạch và +${regTv} Tu Vi.`);
+      }
       if (branch === 'co_mo_tien_nhan') {
         const cfg = outcomes.co_mo_tien_nhan;
         const encId = siteTier === 'cao' ? cfg.encounterCao : (siteTier === 'trung' ? cfg.encounterTrung : cfg.encounterSo);
@@ -11765,17 +11947,24 @@ const createTrackCSystems = (tt) => {
       const mapIds = tm.validMapItemIds || [tm.fullMapItemId];
 
       const fmtTbTok = (itemId) => {
-        const it = tt?.content?.items?.get?.(itemId);
+        let it = null;
+        try { it = tt?.content?.items?.get?.(itemId); } catch {}
         if (!it?.ten) return itemId;
-        const gMap = { pham: 1, hoang: 2, huyen: 3, dia: 4, thien: 5, linh: 6, tien: 7, thanh: 8, than: 9 };
+        const gMap = { pham: 1, hoang: 2, huyen: 3, dia: 4, thien: 5, linh: 6, tien: 7, thanh: 8, than: 9, hu_pham: 10, dao_pham: 11, tien_pham: 12 };
         let gIdx = 1;
         const pc = it.pham_cap;
-        if (typeof pc === 'number' && Number.isFinite(pc)) gIdx = Math.max(1, Math.min(9, Math.round(pc)));
+        if (typeof pc === 'number' && Number.isFinite(pc)) gIdx = Math.max(1, Math.min(12, Math.round(pc)));
         else if (typeof pc === 'string' && gMap[pc.toLowerCase()]) gIdx = gMap[pc.toLowerCase()];
         return '\ue000' + String.fromCharCode(57360 + gIdx) + it.ten + '\ue001';
       };
+      if (args?.consumed === false || ctx?.consumed === false) return 'khong_tick';
+      const useTok = typeof args?.__nvUseTok === 'string' ? args.__nvUseTok : '';
+      const validUseTok = Boolean(useTok && pendingItemUseTokens.get(useTok) === id);
+      if (!validUseTok) return 'khong_tick';
+      pendingItemUseTokens.delete(useTok);
+      const canRefund = Boolean(id && validUseTok && (() => { try { return Boolean(tt?.content?.items?.has?.(id)); } catch { return true; } })());
       if (mainFrags.includes(id) || regFrags.includes(id)) {
-        addBagItem(nv, id, 1);
+        if (canRefund) addBagItem(nv, id, 1);
         const isMain = mainFrags.includes(id);
         const set = isMain ? mainFrags : regFrags;
         const missing = set.filter((fid) => (nv.tuiDo?.[fid] ?? 0) < 1);
@@ -11803,7 +11992,7 @@ const createTrackCSystems = (tt) => {
         if (tb?.activeTarget && run.viTri === tb.activeTarget.slotId) {
           return runTangBaoDoDig(ctx, { mapItemId: id, alreadyConsumed: true }, helper);
         }
-        addBagItem(nv, id, 1);
+        if (canRefund) addBagItem(nv, id, 1);
         if (!tb.activeTarget) {
           const tier = resolveMapTier(id, nv);
           tb.activeTarget = pickDigSite(nv, tier);
@@ -11919,7 +12108,10 @@ const createTrackCSystems = (tt) => {
             || (tm.regionalFragmentItemIds || []).includes(id)
             || (tm.validMapItemIds || []).includes(id);
           if (handled) {
-            tt.game?.modAction?.('nam_viet', 'tang_bao_do_on_item_used', { id });
+            const tok = `${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+            if (pendingItemUseTokens.size > 32) pendingItemUseTokens.clear();
+            pendingItemUseTokens.set(tok, id);
+            tt.game?.modAction?.('nam_viet', 'tang_bao_do_on_item_used', { id, __nvUseTok: tok });
           }
         });
       } catch {}
@@ -11938,7 +12130,7 @@ const createTrackCSystems = (tt) => {
           if (!run) return;
 
           const ht = run?.modData?.nam_viet?.huyenThap;
-          if (ht?.pendingFloor && id === 'ev.nam_viet_huyen_thap_endless') {
+          if (ht?.pendingFloor && !run.tran && (!id || id === 'ev.nam_viet_huyen_thap_endless' || String(id).startsWith('ev.nam_viet_huyen_thap'))) {
             resolveTowerFloorInternal(run, ht.pendingFloor, Boolean(combatWon));
           }
 
@@ -12136,7 +12328,8 @@ const createTrackCSystems = (tt) => {
             }
             syncPlaceDetailsVisibility(el, true, atTarget);
             const isNavigating = Boolean(tb?.navRoute?.targetSlotId && tb.navRoute.targetSlotId === tb?.activeTarget?.slotId);
-            const nextKey = `${hasFull}:${atTarget}:${tb?.activeTarget?.slotId ?? ''}:${run.viTri ?? ''}:${isNavigating}`;
+            const pityCount = Math.max(0, Math.floor(Number(tb?.pityCount ?? 0)) || 0);
+            const nextKey = `${hasFull}:${atTarget}:${tb?.activeTarget?.slotId ?? ''}:${run.viTri ?? ''}:${isNavigating}:${pityCount}`;
             if (nextKey === lastPlaceKey && el.childElementCount > 0) return;
             lastPlaceKey = nextKey;
 
@@ -12155,6 +12348,10 @@ const createTrackCSystems = (tt) => {
               info.textContent = 'Đang giữ Sơn Hà Tàng Bảo Đồ chưa định vị.';
             }
             card.appendChild(info);
+            const pityEl = document.createElement('div');
+            pityEl.style.cssText = 'font-size:11px;opacity:0.78;margin:-3px 0 6px;';
+            pityEl.textContent = `Cơ duyên: ${pityCount}/10`;
+            card.appendChild(pityEl);
 
             if (atTarget && hasFull) {
               const btn = document.createElement('button');
@@ -13617,12 +13814,18 @@ const createTrackCSystems = (tt) => {
         }
         if (!consumeBagItem(nv, TRACK_C_CONFIG.tower.crystalItemId, cost)) return;
         if (entry.itemId) addBagItem(nv, entry.itemId, entry.qty ?? 1);
-        if (entry.linhThach) nv.linhThach = (nv.linhThach ?? 0) + entry.linhThach;
+        const playerCg = Math.max(0, Math.min(8, Math.floor(Number(nv.canhGioi ?? 0)) || 0));
+        const dynLt = entry.dynamicLt
+          ? Math.max(400, Math.round(((typeof THIEN_CO_BASE_LT !== 'undefined' ? THIEN_CO_BASE_LT[playerCg] : null) ?? ([10, 32, 100, 300, 750, 2000, 7500, 20000, 48000][playerCg] ?? 10)) * 1.5))
+          : 0;
+        const grantLt = dynLt || entry.linhThach || 0;
+        const displayName = entry.dynamicLt ? `Túi ${grantLt.toLocaleString('vi-VN')} Linh Thạch` : entry.name;
+        if (grantLt) nv.linhThach = (nv.linhThach ?? 0) + grantLt;
         if (!ht.shopBought || typeof ht.shopBought !== 'object') ht.shopBought = {};
         ht.shopBought[entry.id] = (ht.shopBought[entry.id] ?? 0) + 1;
-        const rwTok = entry.itemId ? `${(entry.qty ?? 1) > 1 ? `${entry.qty}× ` : ''}${formatTok(env, entry.itemId)}` : `+${entry.linhThach} linh thạch`;
+        const rwTok = entry.itemId ? `${(entry.qty ?? 1) > 1 ? `${entry.qty}× ` : ''}${formatTok(env, entry.itemId)}` : `+${grantLt.toLocaleString('vi-VN')} linh thạch`;
         pushTx(active, 'result', `Đổi thành công ${rwTok} (tốn ${cost} Tinh Thạch).`);
-        addJournal(run, `[Huyền Tháp Bảo Khố] Đổi ${cost} Huyền Tháp Tinh Thạch lấy ${entry.name}.`);
+        addJournal(run, `[Huyền Tháp Bảo Khố] Đổi ${cost} Huyền Tháp Tinh Thạch lấy ${displayName}.`);
         return;
       }
 
@@ -13635,6 +13838,14 @@ const createTrackCSystems = (tt) => {
         setTimeout(() => {
           try { tt.game?.modAction?.('nam_viet', 'huyen_thap_challenge', { usePass }); } catch {}
         }, 20);
+        return;
+      }
+      if (idx === 321 || idx === 322 || idx === 323) {
+        const boonId = idx === 321 ? 'cong' : (idx === 322 ? 'thu' : 'bao');
+        if (pickTowerBoonInternal(run, boonId)) {
+          const b = TOWER_BOONS[boonId];
+          pushTx(active, 'result', `Đã chọn đạo vận: ${b.name} (${b.shortDesc}, còn ${b.floors} tầng).`);
+        }
         return;
       }
       if (idx === 310) {
@@ -13662,6 +13873,9 @@ const createTrackCSystems = (tt) => {
       const ht = ensureTowerState(run);
       const highestFloor = Math.max(0, Math.floor(Number(ht.highestFloor ?? 0)) || 0);
       const nextFloor = highestFloor + 1;
+      if (!run.tran && ht.passConsumedFloor === nextFloor && ht.pendingFloor === nextFloor) {
+        resolveTowerFloorInternal(run, nextFloor, false);
+      }
       const crystals = nv.tuiDo?.[TRACK_C_CONFIG.tower.crystalItemId] ?? 0;
       const passes = nv.tuiDo?.[TRACK_C_CONFIG.tower.passItemId] ?? 0;
       const crystalTok = formatTok(env, TRACK_C_CONFIG.tower.crystalItemId);
@@ -13713,10 +13927,25 @@ const createTrackCSystems = (tt) => {
         `Thủ tháp: ${fDef.enemyName || `Hộ Vệ Tầng ${nextFloor}`} · Thưởng vượt: +${fDef.crystal} ${crystalTok}, +${(fDef.lt ?? 0).toLocaleString('vi-VN')} linh thạch.`,
         `Đang có: ${crystals} ${crystalTok} · ${passes} ${passTok}.`,
       ];
-      const choices = [
-        { index: 301, text: `Khiêu chiến Tầng ${nextFloor}`, available: true, thoat: false },
-      ];
-      if (passes > 0) {
+      if (ht.activeBoon && Number(ht.activeBoon.remainingFloors) > 0) {
+        const bDef = TOWER_BOONS[ht.activeBoon.type];
+        const bName = ht.activeBoon.name || bDef?.name || 'Đạo Vận';
+        const bDesc = ht.activeBoon.shortDesc || bDef?.shortDesc || '';
+        lines.push(`Đạo vận hiệu lực: ${bName} (${bDesc} · còn ${ht.activeBoon.remainingFloors} tầng).`);
+      }
+      if (ht.pendingBoonFloor) {
+        lines.push(`Tháp linh ban thưởng sau Tầng ${ht.pendingBoonFloor} — hãy chọn 1 trong 3 đạo vận bên dưới.`);
+      }
+      const choices = [];
+      if (ht.pendingBoonFloor) {
+        choices.push(
+          { index: 321, text: `Chọn đạo vận: Kiếm Tâm (+12% công phá · 5 tầng)`, available: true, thoat: false },
+          { index: 322, text: `Chọn đạo vận: Huyền Giáp (-12% sát thương quái · 5 tầng)`, available: true, thoat: false },
+          { index: 323, text: `Chọn đạo vận: Tụ Bảo (+1 Tinh Thạch/tầng · 3 tầng)`, available: true, thoat: false }
+        );
+      }
+      choices.push({ index: 301, text: `Khiêu chiến Tầng ${nextFloor}`, available: true, thoat: false });
+      if (passes > 0 && fDef.requirePass) {
         choices.push({ index: 302, text: `Dùng Phá Ải Lệnh (Tầng ${nextFloor})`, available: true, thoat: false });
       }
       choices.push({ index: 310, text: `Bảo Khố Tinh Thạch (${crystals})`, available: true, thoat: false });
@@ -13736,6 +13965,118 @@ const createTrackCSystems = (tt) => {
   return { registerActions, registerRuntimeAndUI };
 };
 
+const patchLegacyCountryRefs = (mod) => {
+  if (typeof mod?.original !== 'function' || typeof mod?.patchContent !== 'function') return {};
+  const OLD_COUNTRY_MAP = Object.fromEntries(
+    NAM_VIET_QUOC_MAP.map((spec) => [spec.oldId.replace(/^quoc\./, ''), spec.newId.replace(/^quoc\./, '')])
+  );
+  const LEGACY_IDS = [
+    'ev.blood_rite_blood_cart',
+    'ev.kn_ht_cliff_cell',
+    'ev.mortal_event_ancestor_levy',
+    'ev.mortal_event_buyout_contract',
+    'ev.mortal_event_red_lantern',
+    'ev.mortal_event_snow_guest',
+    'ev.mortal_event_snake_shrine',
+    'ev.mortal_plot_exam_2',
+    'item.immortal_he_herb_staff',
+    'world.blood_rite_night',
+  ];
+  const remapCountryId = (val) => (typeof val === 'string' && OLD_COUNTRY_MAP[val] ? OLD_COUNTRY_MAP[val] : val);
+  const remapTongMonToken = (val) => {
+    if (typeof val !== 'string' || !val.startsWith('tong_mon:')) return val;
+    const parts = val.split(':');
+    if (parts.length >= 2 && OLD_COUNTRY_MAP[parts[1]]) {
+      parts[1] = OLD_COUNTRY_MAP[parts[1]];
+      return parts.join(':');
+    }
+    return val;
+  };
+  const walkRemap = (node) => {
+    if (Array.isArray(node)) {
+      let changed = false;
+      const next = node.map((item) => {
+        const res = walkRemap(item);
+        if (res.changed) changed = true;
+        return res.value;
+      });
+      return { value: changed ? next : node, changed };
+    }
+    if (!node || typeof node !== 'object') return { value: node, changed: false };
+    let changed = false;
+    const out = {};
+    for (const [k, v] of Object.entries(node)) {
+      if (k === 'quoc_gia') {
+        if (typeof v === 'string') {
+          const nv = remapCountryId(v);
+          if (nv !== v) changed = true;
+          out[k] = nv;
+        } else if (Array.isArray(v)) {
+          const nextArr = v.map((it) => (typeof it === 'string' ? remapCountryId(it) : walkRemap(it).value));
+          if (JSON.stringify(nextArr) !== JSON.stringify(v)) changed = true;
+          out[k] = nextArr;
+        } else {
+          const res = walkRemap(v);
+          if (res.changed) changed = true;
+          out[k] = res.value;
+        }
+      } else if (k === 'thuoc' || k === 'faction_prosperity') {
+        if (typeof v === 'string') {
+          const nv = remapTongMonToken(v);
+          if (nv !== v) changed = true;
+          out[k] = nv;
+        } else if (Array.isArray(v)) {
+          const nextArr = v.map((it) => (typeof it === 'string' ? remapTongMonToken(it) : walkRemap(it).value));
+          if (JSON.stringify(nextArr) !== JSON.stringify(v)) changed = true;
+          out[k] = nextArr;
+        } else if (v && typeof v === 'object') {
+          const nextObj = {};
+          let objChanged = false;
+          for (const [sk, sv] of Object.entries(v)) {
+            const nsk = remapTongMonToken(sk);
+            const nsv = typeof sv === 'string' ? remapTongMonToken(sv) : walkRemap(sv).value;
+            if (nsk !== sk || JSON.stringify(nsv) !== JSON.stringify(sv)) objChanged = true;
+            nextObj[nsk] = nsv;
+          }
+          if (objChanged) changed = true;
+          out[k] = objChanged ? nextObj : v;
+        } else {
+          out[k] = v;
+        }
+      } else {
+        const res = walkRemap(v);
+        if (res.changed) changed = true;
+        out[k] = res.value;
+      }
+    }
+    return { value: changed ? out : node, changed };
+  };
+  const cloneObj = (obj) => {
+    try { return typeof structuredClone === 'function' ? structuredClone(obj) : JSON.parse(JSON.stringify(obj)); }
+    catch { return JSON.parse(JSON.stringify(obj)); }
+  };
+  const patches = {};
+  for (const id of LEGACY_IDS) {
+    let raw = null;
+    try { raw = mod.original(id); } catch { continue; }
+    if (!raw || typeof raw !== 'object') continue;
+    const cloned = cloneObj(raw);
+    const { value: mapped, changed } = walkRemap(cloned);
+    if (!changed) continue;
+    const patchEntry = {};
+    for (const k of Object.keys(mapped)) {
+      if (JSON.stringify(mapped[k]) !== JSON.stringify(raw[k])) {
+        patchEntry[k] = mapped[k];
+      }
+    }
+    if (Object.keys(patchEntry).length > 0) patches[id] = patchEntry;
+  }
+  if (Object.keys(patches).length > 0) {
+    try { mod.patchContent(patches); } catch {}
+  }
+  return patches;
+};
+
 (window.tuTienMods ??= []).push({
   id: 'nam_viet',
   boot(tt, mod) {
@@ -13744,6 +14085,7 @@ const createTrackCSystems = (tt) => {
     tt.__nvDonateQrUrl = typeof mod.assetUrl === 'function' ? mod.assetUrl('img/donate_qr.webp') : '';
     setTimeout(() => { try { tt.__nvMucDaNative?.syncMapTracker?.(safeState(tt)?.run); } catch {} }, 400);
     installQuocGiaValidatePatch();
+    patchLegacyCountryRefs(mod);
 
     // 1. Cấu hình Ấn triện cổ phong & phân cấp nhãn bản đồ 4.4x
     const SEALS = {
@@ -14169,7 +14511,8 @@ const createTrackCSystems = (tt) => {
         const run = ctx?.run;
         const nv = run?.nhanVat;
         const world = getWorld(tt, ctx);
-        const content = ctx?.content ?? tt.content;
+        let content = ctx?.content ?? null;
+        if (!content) { try { content = tt.content; } catch { content = null; } }
         if (!run || !nv || !world?.slots || !content?.enemies || !content?.encounters) return null;
 
         const playerRealm = Math.max(0, Math.floor(nv.canhGioi ?? 0));
@@ -14637,19 +14980,17 @@ const createTrackCSystems = (tt) => {
       const ht = st?.run?.modData?.nam_viet?.huyenThap;
       if (!ht?.pendingFloor) return value;
       const fDef = generateTowerFloor(ht.pendingFloor);
-      const scaleHp = fDef.arch.roleHp;
-      const scaleSp = fDef.arch.roleSp;
+      // he_so_suc is the single source of truth for khi_huyet, sat_thuong, and phong_ngu (no double-scaling!)
       const scaleTd = fDef.arch.roleTd * fDef.tierMult.td * fDef.endlessTdThu;
-      const scaleThu = fDef.arch.roleThu * fDef.tierMult.thu * fDef.endlessTdThu * fDef.cgGuardMult;
       const next = {
         ...value,
-        maxHp: Math.max(1, Math.round((value.maxHp ?? 30) * scaleHp)),
-        spellPower: Math.max(1, Math.round((value.spellPower ?? 4) * scaleSp)),
+        maxHp: Math.max(1, Math.round(value.maxHp ?? 30)),
+        spellPower: Math.max(1, Math.round(value.spellPower ?? 4)),
         speed: Math.max(1, Math.round((value.speed ?? 10) * scaleTd)),
-        guard: Math.min(0.18, Math.max(0.05, Number(((value.guard ?? 0.15) * scaleThu).toFixed(4)))),
+        guard: Math.min(0.28, Math.max(0.05, Number((value.guard ?? 0.15).toFixed(4)))),
       };
       if (value.bodyPower !== undefined) {
-        next.bodyPower = Math.max(1, Math.round(value.bodyPower * scaleSp));
+        next.bodyPower = Math.max(1, Math.round(value.bodyPower));
       }
       return next;
     });
@@ -16598,9 +16939,11 @@ const createTrackCSystems = (tt) => {
 
     // --- Fix 4b: ancestor.0 & leader.0 tại dai_tong_mon (cap_nen >= 6 hoặc có su_mon) đạt CG 6-8 ---
     const getSuMonMaxRealmByPlace = (placeId) => {
-      if (!placeId || !tt.content?.npc) return 0;
+      let smContent = null;
+      try { smContent = tt.content; } catch { return 0; }
+      if (!placeId || !smContent?.npc) return 0;
       let maxCg = 0;
-      for (const npcDef of tt.content.npc.values()) {
+      for (const npcDef of smContent.npc.values()) {
         if (npcDef?.loai === 'su_mon' && npcDef.the_luc_id === placeId) {
           const cgList = Array.isArray(npcDef.canh_gioi) ? npcDef.canh_gioi : [npcDef.canh_gioi];
           for (const v of cgList) {

@@ -11,6 +11,22 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.6.4]
+
+### Thay đổi
+- Đồng bộ **24 mục** vật phẩm, sự kiện và vùng đất với bản cập nhật mới nhất của game gốc (giữ nguyên toàn bộ địa danh và thế lực Nam Việt).
+- Tự động kế thừa hiệu ứng không khí bản đồ mới (**Đêm Dài**), cân bằng bị động 5 bộ công pháp, nhãn chướng ngại ở 12 kỳ ngộ và nhánh dự phòng khi công phá tông môn.
+- Kiểm chứng toàn bộ tính năng **Giang Hồ**, **Tỉ thí**, **Mời đội**, **Trao đổi** và nhãn **DevPanel / Cheat** hoạt động ổn định trên bản game mới.
+
+### Sửa lỗi
+- Cân bằng lại **Cửu Trùng Huyền Tháp** (sức mạnh thủ vệ từng tầng, thần pháp và phần thưởng Linh thạch, Tu vi theo cảnh giới), đảm bảo khiêu chiến và leo tầng mượt mà.
+- Khắc phục lỗi khi mở và khai quật **Sơn Hà Tàng Bảo Đồ**: chỉ cho phép mở kho báu khi sử dụng đúng bản đồ từ hành trang, tránh nhận thưởng trùng lặp và đồng bộ phần thưởng kỳ ngộ địa mạch.
+- Tự động đồng bộ tên vùng cũ ở các sự kiện và vật phẩm mới sang **5 vùng Nam Việt** khi khởi động bản đồ.
+
+### Thêm mới
+- **Cửu Trùng Huyền Tháp**: bổ sung thưởng **Phá Ải Lệnh** ở các tầng Tinh Anh lẻ (5, 15, 25...) và mở chọn **3 đạo vận** (**Kiếm Tâm** / **Huyền Giáp** / **Tụ Bảo**) sau mỗi lần vượt ải Thủ Lĩnh.
+- **Sơn Hà Tàng Bảo Đồ**: bổ sung **Cơ duyên địa mạch** mỗi 10 lần khai quật, phúc duyên riêng theo địa vực 5 nước Nam Việt, và tự động điều chỉnh sức mạnh quái hộ bảo bậc sơ khi tu sĩ đạt cảnh giới cao.
+
 ## [1.6.3]
 
 ### Sửa lỗi

@@ -1,0 +1,623 @@
+- id: dac_trung.lang_chai
+  ten: Làng chài
+  noi:
+  - thon
+  - tran
+  gan:
+  - ho
+  - dam
+  - bien
+  - loan
+  - thac
+  weight: 3
+  quoc_gia:
+    gia_dinh: 1.5
+    dai_viet: 1.3
+  mo_ta:
+  - Mùi tanh cá theo gió từ bến lên. Lưới phơi kín bờ, thuyền nan úp ngược trên bãi.
+  - Đàn bà ngồi vá lưới dưới hiên, đàn ông ra khơi từ tờ mờ sáng. Trên bến có miếu hà bá nhỏ, mâm cá khô còn tươi hương.
+- id: dac_trung.mo_quang
+  ten: Mỏ quặng
+  noi:
+  - thon
+  - tran
+  - thanh
+  gan:
+  - son_mach
+  weight: 2
+  quoc_gia:
+    nam_hai: 1.5
+    tay_nguyen: 1.3
+  mo_ta:
+  - Đường vào phủ một lớp bụi đen, xe quặng kẽo kẹt xuống núi. Quặng phu mặt mũi lấm lem ngồi ăn cơm nắm bên vệ đường.
+  - Trên sườn núi sau lưng là những miệng hầm tối om, chống gỗ chi chít. Đêm đến vẫn nghe tiếng cuốc đá vọng ra.
+- id: dac_trung.lang_san
+  ten: Làng săn
+  noi:
+  - thon
+  - tran
+  gan:
+  - rung_ram
+  - son_mach
+  weight: 1.5
+  quoc_gia:
+    tay_nguyen: 1.5
+    nam_hai: 1.3
+  mo_ta:
+  - Da thú căng phơi trên giàn tre, sừng hươu treo đầy vách. Mấy thợ săn ngồi mài tên, mắt lim dim mà tai vểnh lên.
+  - Chó săn nằm dọc hiên nhà, thấy người lạ chỉ ngẩng đầu nhìn. Cổng làng treo một chiếc sọ thú to bằng cái nồi.
+- id: dac_trung.duoc_thon
+  ten: Dược thôn
+  noi:
+  - thon
+  - tran
+  gan:
+  - rung_ram
+  - son_mach
+  - ho_nuoc
+  quoc_gia:
+    hoan_thuan: 1.5
+    gia_dinh: 1.2
+  mo_ta:
+  - Ruộng thuốc chia luống ngay ngắn quanh làng, mùi đắng nhẹ của thảo dược vương cả vào quần áo.
+  - Nhà nào cũng có nong phơi rễ, phơi lá. Trẻ con biết gọi tên cây thuốc trước khi biết đếm.
+- id: dac_trung.lo_ren
+  ten: Lò rèn
+  noi:
+  - tran
+  - thanh
+  weight: 1.5
+  quoc_gia:
+    dai_viet: 1.5
+    nam_hai: 1.3
+  mo_ta:
+  - Tiếng búa rèn vang đều từ dãy lò cuối phố, lửa lò đỏ rực cả buổi chiều.
+  - Lò rèn lớn nhất ở đây có một lão thợ mù, nghe tiếng thép mà biết dao tốt hay xấu.
+- id: dac_trung.cho_phien
+  ten: Chợ phiên
+  noi:
+  - tran
+  weight: 1.5
+  quoc_gia:
+    gia_dinh: 1.5
+  mo_ta:
+  - 'Hôm nay đúng phiên chợ: người các làng quanh gánh hàng đổ về, bày kín cả bãi đất trước đình.'
+  - Chợ phiên họp năm ngày một lần. Giữa đống rau dưa gà vịt, thỉnh thoảng lẫn một sạp bán đồ lạ không ai biết từ đâu tới.
+- id: dac_trung.mieu_tho
+  ten: Miếu thờ
+  noi:
+  - thon
+  - tran
+  - thanh
+  quoc_gia:
+    hoan_thuan: 2.5
+    dai_viet: 1.5
+  mo_ta:
+  - Miếu cổ đầu làng mái cong rêu phủ, hương khói không lúc nào tắt. Người ta đồn thần ở đây linh lắm.
+  - Ngôi miếu ở đây lớn bất thường so với nơi nhỏ thế này. Trên xà có treo vô số thẻ gỗ ghi lời cầu khấn.
+- id: dac_trung.tran_bien
+  ten: Trấn biên
+  noi:
+  - thon
+  - tran
+  - thanh
+  bien_gioi: true
+  weight: 2.5
+  quoc_gia:
+    tay_nguyen: 1.5
+    nam_hai: 1.5
+  mo_ta:
+  - Đồn binh dựng ngay đầu phố, lính mặc giáp cũ đi tuần. Bảng truy nã dán chồng lên nhau mấy lớp.
+  - Ở đây sát biên, chòi canh đốt lửa hiệu mỗi đêm. Người qua lại phải trình giấy, kẻ không giấy thì trình bạc.
+- id: dac_trung.hoc_duong
+  ten: Thư viện
+  noi:
+  - thanh
+  - kinh_do
+  quoc_gia:
+    dai_viet: 3
+  mo_ta:
+  - Thư viện cổ dựng từ thời nào không ai nhớ, giá sách cao tới xà nhà. Lão giữ sách ngủ gật bên ngọn đèn dầu.
+  - Trường học và thư cục san sát một con phố, thư sinh ôm sách đi lại, có người lẩm nhẩm cả kinh văn của tu sĩ.
+- id: dac_trung.song_bac
+  ten: Sòng bạc
+  noi:
+  - tran
+  - thanh
+  - kinh_do
+  quoc_gia:
+    gia_dinh: 2.5
+    tay_nguyen: 1.2
+  mo_ta:
+  - Sòng bạc lớn nhất ở đây mở cửa suốt ngày đêm, tiếng xúc xắc lách cách vọng ra tận đường.
+  - Trước cửa sòng bạc có mấy gã mặt thẹo đứng gác. Kẻ đi vào hớn hở, kẻ đi ra thì phần nhiều cúi đầu.
+- id: dac_trung.tra_trang
+  ten: Trà trang
+  noi:
+  - thon
+  - tran
+  gan:
+  - son_mach
+  - rung_ram
+  quoc_gia:
+    hoan_thuan: 2
+    dai_viet: 1.5
+  mo_ta:
+  - Đồi chè xanh mướt phủ kín sườn núi, người hái chè đội nón lá cúi lưng giữa sương sớm.
+  - Mùi trà sao thoang thoảng khắp nơi. Trà trang ở đây có một gốc chè cổ, lá của nó bán theo từng lạng bạc.
+- id: dac_trung.tuu_phuong
+  ten: Tửu phường
+  noi:
+  - tran
+  - thanh
+  quoc_gia:
+    tay_nguyen: 1.5
+    nam_hai: 1.5
+  mo_ta:
+  - Mùi men rượu nồng nàn khắp phố. Tửu phường xếp chum rượu thành hàng dài, có chum chôn dưới đất đã mấy chục năm.
+  - Rượu ở đây nổi danh, thương nhân đánh xe từ xa tới cất hàng. Đi ngang qua thôi cũng thấy hơi men.
+- id: dac_trung.dien_trang
+  ten: Điền trang
+  noi:
+  - thon
+  - tran
+  xa:
+  - son_mach
+  - yeu_vuc
+  weight: 1.5
+  quoc_gia:
+    dai_viet: 1.3
+    gia_dinh: 1.3
+  mo_ta:
+  - Ruộng đồng mênh mông quanh đây đều thuộc một nhà địa chủ, tá điền cúi lưng trên ruộng từ sáng tới tối.
+  - Trang viện của địa chủ tường cao cổng kín, gia đinh cầm gậy đứng gác. Dân trong vùng nhắc tới tên lão đều hạ giọng.
+- id: the_luc.toc.lang
+  vuong_dinh: yeu:rung_ta_dung_sau
+  ten_vuong: Lang Vương
+  canh_gioi_vuong:
+  - 4
+  - 5
+  ho:
+  - Hắc
+  - Nguyệt
+  - Sài
+  phai:
+  - the
+  - am_sat
+  net:
+  - buon
+  - ho
+  ua:
+  - dan_duoc
+  - phap_khi
+  quan_he:
+  - voi: dd.chu_yang_sin_co_dao_vien
+    loai: enemy
+  - voi: dd.van_thu_son_trang
+    loai: enemy
+  ton_ke_manh: true
+  hang: ev.cho_doi_lang
+  mo_ta: Bầy sói đông nhất Tây Thổ, mua bán sòng phẳng với tán tu, nhưng thấy áo Tịch Long Ngự Thú Các là cắn.
+- id: the_luc.toc.ho
+  vuong_dinh: yeu:lam_ho_lak_huyen
+  ten_vuong: Hồ Vương
+  canh_gioi_vuong:
+  - 4
+  - 5
+  ho:
+  - Hồ
+  - Đồ Sơn
+  - Thanh Khâu
+  - Mị
+  phai:
+  - hop_hoan
+  - phu
+  net:
+  - am
+  - bi
+  ua:
+  - dac_san
+  - dan_duoc
+  hang: ev.cho_doi_ho
+  mo_ta: Cáo giỏi mị thuật, hóa người sống lẫn trong thành Tây Minh, còn vương đình thì giấu trong động, đường vào đổi theo mùa trăng.
+- id: the_luc.toc.giao
+  vuong_dinh: haven.thuy_cung
+  ten_vuong: Giao Vương
+  canh_gioi_vuong:
+  - 4
+  - 5
+  ho:
+  - Ngao
+  - Giao
+  - Lân
+  phai:
+  - bang_phap
+  - tran
+  net:
+  - le
+  - tran
+  ua:
+  - nguyen_lieu
+  - phap_khi
+  quan_he:
+  - voi: dd.yen_tu
+    loai: enemy
+  - voi: hat
+    loai: ally
+  hang: ev.cho_doi_giao
+  mo_ta: Giao long giữ luật cổ, canh mộ Trung Châu dưới đáy Biển Đông, kẻ nào lặn xuống đều bị coi là trộm.
+- id: the_luc.toc.bang
+  vuong_dinh: yeu:linh_ninh_binh_hoa
+  ten_vuong: Tuyết Bằng Vương
+  canh_gioi_vuong:
+  - 5
+  - 5
+  ho:
+  - Côn
+  - Tuyết
+  - Phù
+  phai:
+  - bang_phap
+  - the
+  net:
+  - vo
+  ua:
+  - phap_khi
+  - cong_phap
+  quan_he:
+  - voi: dd.truong_sa_ba_binh
+    loai: enemy
+  hang: ev.cho_doi_bang
+  mo_ta: Tuyết Bằng kiêu ngạo, nhớ thù Đoạn Thiên, chờ Yêu Hoàng trở về, Hùng tộc và Ưng tộc đều phục dưới cánh.
+- id: the_luc.toc.hung
+  vuong_dinh: yeu:linh_chu_dang_ya_han
+  ten_vuong: Hùng Hầu
+  canh_gioi_vuong:
+  - 4
+  - 4
+  ho:
+  - Bi
+  - Nhạc
+  - Hậu
+  phai:
+  - the
+  net:
+  - bi
+  ua:
+  - linh_duoc
+  - dan_duoc
+  quan_he:
+  - voi: bang
+    loai: vassal
+  hang: ev.cho_doi_hung
+  mo_ta: Gấu núi chậm mà lì, đã thề là giữ, nên dù bất mãn vẫn làm chư hầu cho Tuyết Bằng đổi lấy đất trú đông.
+- id: the_luc.toc.ho_cop
+  vuong_dinh: yeu:dong_suong_mu_ngoc_linh
+  ten_vuong: Sơn Quân
+  canh_gioi_vuong:
+  - 4
+  - 5
+  ho:
+  - Dần
+  - Liệt
+  - Ban
+  phai:
+  - the
+  - kiem
+  net:
+  - vo
+  - tham
+  ua:
+  - phap_khi
+  - dan_duoc
+  quan_he:
+  - voi: bang
+    loai: enemy
+  ton_ke_manh: true
+  hang: ev.cho_doi_ho_cop
+  mo_ta: Hổ tộc gọi vua là Sơn Quân, ai đánh thắng thì lên ngôi, và Sơn Quân nào cũng muốn giật ngôi đầu yêu tộc khỏi tay Tuyết Bằng.
+- id: the_luc.toc.hat
+  vuong_dinh: yeu:tay_nguyen_thai_co_moc_dan_di_tich
+  ten_vuong: Hạt Vương
+  canh_gioi_vuong:
+  - 4
+  - 5
+  ho:
+  - Sa
+  - Mạc
+  - Hạt
+  phai:
+  - doc
+  - am_sat
+  net:
+  - bi
+  ua:
+  - nguyen_lieu
+  - di_hoa
+  hang: ev.cho_doi_hat
+  mo_ta: Bọ cạp đóng cửa giữa sa mạc canh phế tích Trung Châu, trong mắt chúng ai bước vào cát cũng là kẻ trộm mộ.
+- id: the_luc.toc.vien
+  vuong_dinh: yeu:thach_that_di_linh_xich
+  ten_vuong: Viên Vương
+  canh_gioi_vuong:
+  - 4
+  - 5
+  ho:
+  - Tôn
+  - Hầu
+  - Thông
+  phai:
+  - the
+  - phat
+  net:
+  - le
+  ua:
+  - cong_phap
+  - linh_duoc
+  quan_he:
+  - voi: dd.hoanh_son_kiem_phai
+    loai: enemy
+  hang: ev.cho_doi_vien
+  mo_ta: Vượn Linh Viên Sơn hiếu học, hay lén sang núi bên nghe kinh, nhưng sư trừ tà Yên Tử Thiền Tự vẫn coi chúng là yêu phải diệt.
+- id: the_luc.toc.xa
+  vuong_dinh: yeu:dao_bay_canh_con_dao
+  ten_vuong: Xà Mẫu
+  canh_gioi_vuong:
+  - 4
+  - 4
+  ho:
+  - Xà
+  - Mãng
+  - Thanh
+  phai:
+  - doc
+  - dan
+  net:
+  - am
+  ua:
+  - linh_duoc
+  - dac_san
+  quan_he:
+  - voi: dd.hoanh_son_kiem_phai
+    loai: enemy
+  - voi: dd.hai_van_phong_cac
+    loai: enemy
+  hang: ev.cho_doi_xa
+  mo_ta: Rắn Ma Xà Hoang làm thần làng khắp Đông Viêm, sống nhờ hương hỏa, nay bị sư Yên Tử Thiền Tự đập miếu truy đuổi.
+- id: world.ung_vong_to
+  ten: Đại lễ Vọng Tổ
+  nhom: le_hoi
+  pham_vi:
+    noi:
+    - thanh_tri
+    dia_danh:
+    - tran
+    cap_nen:
+    - 0.6
+    - 0.6
+  requires:
+    quoc_gia:
+    - dai_viet
+    dia_danh:
+    - dd.thang_long
+  chu_ky_nam:
+  - 10
+  - 10
+  keo_dai_nam:
+  - 0.5
+  - 1
+  lan_truyen: 300
+  danh_dau: true
+  tin_don: 'Lễ bộ truyền hịch: Đại lễ Vọng Tổ mở ở {dia_danh}, bá quan cùng tu sĩ các tông ra bờ Vọng Hải tế hướng Trung Châu.'
+  encounter:
+  - ev.vong_to_thich_khach
+  - ev.vong_to_truong_lao
+  - ev.vong_to_kiem_gay
+- id: world.dang_hoi_luu_lien
+  ten: Đăng hội Lưu Liên
+  nhom: le_hoi
+  pham_vi:
+    noi:
+    - thanh_tri
+    dia_danh:
+    - kinh_do
+  requires:
+    quoc_gia:
+    - gia_dinh
+    dia_danh:
+    - dd.gia_dinh
+  chu_ky_nam:
+  - 5
+  - 5
+  keo_dai_nam:
+  - 0.3
+  - 0.6
+  lan_truyen: 300
+  danh_dau: true
+  tin_don: 'Vạn Bảo Thương Hội treo vạn ngọn đèn khắp {dia_danh}: Đăng hội mở, đấu giá theo sau, hàng tốt thì giá cũng tốt.'
+  encounter:
+  - ev.dau_gia_hoi
+  - ev.dang_hoi_khe_uoc
+  - ev.dang_hoi_den_nguoc_dong
+- id: world.le_te_quan
+  ten: Lễ Tế Quan
+  nhom: le_hoi
+  pham_vi:
+    noi:
+    - thanh_tri
+    quoc_gia:
+    - tay_nguyen
+    dac_trung:
+    - tran_bien
+  chu_ky_nam:
+  - 6
+  - 12
+  keo_dai_nam:
+  - 0.3
+  - 0.6
+  tin_don: '{dia_danh} mổ yêu thú, bày rượu mạnh trước cổng ải: Lễ Tế Quan, cúng lính chết trận.'
+  encounter:
+  - ev.te_quan_thieu_do_cung
+  - ev.te_quan_ten_khong_doc
+  - ev.te_quan_linh_ve_an_co
+- id: world.ruoc_than
+  ten: Hội Rước Thần
+  nhom: le_hoi
+  pham_vi:
+    noi:
+    - thon
+    - tran
+    quoc_gia:
+    - hoan_thuan
+    dac_trung:
+    - mieu_tho
+  chu_ky_nam:
+  - 6
+  - 9
+  theo_bien:
+    bien: tru_ta
+    he_so: -0.25
+  keo_dai_nam:
+  - 0.2
+  - 0.4
+  tin_don: 'Chiêng trống {dia_danh} vang suốt ba đêm: làng rước thần đi quanh ruộng, cầu một năm mưa thuận.'
+  encounter:
+  - ev.ruoc_than_kieu_nang
+  - ev.ruoc_than_cam_hoi
+  - ev.ruoc_than_ran_trang
+- id: world.dai_han
+  ten: Đêm Dài
+  nhom: le_hoi
+  pham_vi:
+    noi:
+    - thanh_tri
+    cap_nen:
+    - 1.5
+    - 5
+    quoc_gia:
+    - nam_hai
+  moi_tram_nam: 30
+  keo_dai_nam:
+  - 0.5
+  - 1
+  tin_don: 'Mặt trời không mọc ở {dia_danh} đã mười ngày. Người Nam Hải chất củi, chèn cửa: Đêm Dài tới.'
+  encounter:
+  - ev.dai_han_dai_canh
+  - ev.dai_han_cuc_quang
+  - ev.dai_han_thu_doi
+  overlay: map_air.dem_dai
+- id: world.trieu_khu
+  ten: Triều Khư
+  nhom: co_duyen
+  pham_vi:
+    noi:
+    - moi_noi
+    quoc_gia:
+    - dai_viet
+    - hoan_thuan
+    - nam_hai
+    ven_bien: true
+    gan_ranh_tho: 120
+  moi_tram_nam: 0.6
+  theo_bien:
+    bien: thien_mon
+    he_so: 0.1
+  keo_dai_nam:
+  - 0.5
+  - 2
+  lan_truyen: 100000
+  danh_dau: true
+  dai_bi_canh: bc.dai.trieu_khu
+  bao_truoc:
+    nam:
+    - 2
+    - 4
+    vung: bờ Biển Đông (Đại Việt, Tây Nguyên, Nam Hải)
+    tin: Ngư dân ven Biển Đông đồn nước biển mấy năm nay rút thấp dần, chừng {n} năm nữa Triều Khư sẽ mở. Tới lúc ấy, ra bờ biển chỗ nước rút mà xuống đáy biển.
+  tin_don: Biển Đông ngoài {dia_danh} rút đi một đêm, mái điện Trung Châu nhô lên giữa bãi rong. Triều Khư đã mở.
+  encounter:
+  - ev.trieu_khu
+- id: haven.thien_du
+  ten: Bãi Ngư nhân Thiên Dữ
+  ten_han: 天嶼
+  loai: camp
+  toc: giao
+  tuyen: do_son_cat_ba
+  cua:
+  - dd.phuong_thi_do_son
+  - dd.dao_cat_ba
+  neo: dd.dao_cat_ba
+  cap_nen: 2
+  mo_ta: Bãi đá giữa luồng băng, ngư nhân phơi lưới bằng tóc rong biển, thuyền Nam Hải đi ngang đều thả một vò rượu.
+  khach:
+    ngu_nhan: 60
+    quy: 15
+    giao: 10
+    nguoi: 15
+  lore:
+  - lore.trung_chau_ngu_nhan_le
+  - lore.trung_chau_quy_nho
+  hang: ev.cho_hai_toc_dao
+- id: haven.trieu_tieu
+  ten: Rạn Triều Tiêu
+  ten_han: 潮礁
+  loai: camp
+  toc: giao
+  tuyen: hoai_pho_hoang_sa
+  cua:
+  - dd.hoai_pho
+  - dd.hoang_sa
+  neo: dd.hoang_sa
+  cap_nen: 3
+  mo_ta: Rạn san hô nhô lên lúc triều rút, ngư nhân canh lối xuống thủy cung và đổi hàng cho kẻ biết điều.
+  khach:
+    ngu_nhan: 60
+    quy: 15
+    giao: 10
+    nguoi: 15
+  lore:
+  - lore.trung_chau_giao_chiem_mo
+  - lore.trung_chau_trieu_khu
+  hang: ev.cho_hai_toc_dao
+- id: haven.lac_khu
+  ten: Đảo Ngư nhân Lạc Khư
+  ten_han: 落墟
+  loai: camp
+  toc: giao
+  tuyen: gia_dinh_truong_sa
+  cua:
+  - dd.gia_dinh
+  - dd.truong_sa
+  neo: dd.truong_sa
+  cap_nen: 2.5
+  mo_ta: Hòn đảo nhỏ giữa tuyến dài, hải tặc không dám cập, ngư nhân dựng chợ đổi trên bãi cát đen.
+  khach:
+    ngu_nhan: 60
+    quy: 15
+    giao: 10
+    nguoi: 15
+  lore:
+  - lore.trung_chau_cot_moc
+  - lore.trung_chau_chim
+  hang: ev.cho_hai_toc_dao
+- id: haven.thuy_cung
+  ten: Giao Long Thủy Cung
+  ten_han: 蛟龍水宮
+  loai: court
+  toc: giao
+  tuyen: ha_tien_phu_quoc
+  cua:
+  - dd.ha_tien
+  - dd.dao_phu_quoc
+  neo: dd.dao_phu_quoc
+  cap_nen: 4
+  mo_ta: Cung điện lưu ly dựng trên mái điện Trung Châu, đèn không bao giờ tắt, Giao tộc canh mộ dưới đáy Biển Đông.
+  khach:
+    giao: 50
+    ngu_nhan: 30
+    quy: 20
+  lore:
+  - lore.trung_chau_giao_the
+  - lore.trung_chau_chim
+  - lore.trung_chau_trieu_khu
+  hang: ev.cho_hai_toc_cung
