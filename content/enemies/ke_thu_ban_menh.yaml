@@ -13,8 +13,7 @@
   dia_hinh:
   - di_tich
   - son_mach
-  mo_ta: Khí linh cổ xưa ngủ yên trong mặt trống đồng Đông Sơn tại di tích Đại Việt;
-    tiếng đồng cổ vang lên có thể đánh nát liên kết bản mệnh pháp bảo.
+  mo_ta: Khí linh cổ xưa ngủ yên trong mặt trống đồng Đông Sơn tại di tích Đại Việt; tiếng đồng cổ vang lên có thể đánh nát liên kết bản mệnh pháp bảo.
   roi:
   - linh_thach: 62
   - tu_vi: 1.4
@@ -49,8 +48,7 @@
   dia_hinh:
   - di_tich
   - nui_cao
-  mo_ta: Tà tu huyết chú ẩn náu vùng núi Hoan Thuận, chuyên luyện Huyết Ô và Phệ Linh
-    Ấn để hút linh khí từ bản mệnh pháp bảo của đối thủ.
+  mo_ta: Tà tu huyết chú ẩn náu vùng núi Hoan Thuận, chuyên luyện Huyết Ô và Phệ Linh Ấn để hút linh khí từ bản mệnh pháp bảo của đối thủ.
   roi:
   - linh_thach: 210
   - tu_vi: 2.5
@@ -78,8 +76,7 @@
   dia_hinh:
   - dam_lay
   - rung_ram
-  mo_ta: Cổ sư tu luyện Thực Kim Cổ giữa đầm lầy rừng Sác Gia Định, phóng độc vụ ăn
-    mòn kim thạch và làm chấn tổn bản mệnh pháp khí.
+  mo_ta: Cổ sư tu luyện Thực Kim Cổ giữa đầm lầy rừng Sác Gia Định, phóng độc vụ ăn mòn kim thạch và làm chấn tổn bản mệnh pháp khí.
   roi:
   - linh_thach: 580
   - tu_vi: 3.5
@@ -107,8 +104,7 @@
   dia_hinh:
   - bien_lon
   - ho_nuoc
-  mo_ta: Giao long cổ đại thống lĩnh hải vực Nam Hải, cặp trảo sắc bén mang thủy áp
-    vạn cân chuyên xé toạc hộ thuẫn và chấn vỡ bản mệnh pháp bảo.
+  mo_ta: Giao long cổ đại thống lĩnh hải vực Nam Hải, cặp trảo sắc bén mang thủy áp vạn cân chuyên xé toạc hộ thuẫn và chấn vỡ bản mệnh pháp bảo.
   roi:
   - linh_thach: 1850
   - tu_vi: 5.5
@@ -122,8 +118,8 @@
   tag:
   - than_thu
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.64
+    khi_huyet: 0.9
+    sat_thuong: 0.88
 - id: enemy.nam_viet_co_vu_chu_tay_nguyen
   ten: Cổ Vu Chủ Đại Ngàn
   loai: tu_si
@@ -141,8 +137,7 @@
   dia_hinh:
   - son_mach
   - rung_ram
-  mo_ta: Đại vu sư Luyện Hư ẩn mình nơi thâm sơn Tây Nguyên, nắm giữ bí chú Chấn Hồn
-    có thể cắt đứt tâm thần liên kết giữa tu sĩ và bản mệnh.
+  mo_ta: Đại vu sư Luyện Hư ẩn mình nơi thâm sơn Tây Nguyên, nắm giữ bí chú Chấn Hồn có thể cắt đứt tâm thần liên kết giữa tu sĩ và bản mệnh.
   roi:
   - linh_thach: 2600
   - tu_vi: 18
@@ -173,9 +168,7 @@
   dia_hinh:
   - nui_cao
   - di_tich
-  mo_ta: Kiếm ma cảnh giới Đại Thừa trấn giữ tầng chín Cửu Trùng Huyền Tháp cùng di
-    tích cổ Đại Việt; một kiếm chém ra đủ đoạn tuyệt linh mạch và phá hủy bản mệnh
-    pháp bảo.
+  mo_ta: Kiếm ma cảnh giới Đại Thừa trấn giữ tầng chín Cửu Trùng Huyền Tháp cùng di tích cổ Đại Việt; một kiếm chém ra đủ đoạn tuyệt linh mạch và phá hủy bản mệnh pháp bảo.
   roi:
   - linh_thach: 21600
   - tu_vi: 135
@@ -184,8 +177,8 @@
   - ma_tu
   - kiem_tu
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.54
+    khi_huyet: 0.92
+    sat_thuong: 0.88
   ho_the: 0.08
   actions: 1
   combo: 0.1
@@ -211,8 +204,7 @@
   dia_hinh:
   - di_tich
   - nui_cao
-  mo_ta: Kiếm tôn Đại Thừa trấn giữ di tích thành cổ Cổ Loa; kiếm khí dẫn thiên lôi
-    chém ra có thể đánh rạn nứt cả bản mệnh pháp bảo Thượng Tiên phẩm.
+  mo_ta: Kiếm tôn Đại Thừa trấn giữ di tích thành cổ Cổ Loa; kiếm khí dẫn thiên lôi chém ra có thể đánh rạn nứt cả bản mệnh pháp bảo Thượng Tiên phẩm.
   roi:
   - linh_thach: 21600
   - tu_vi: 135
@@ -246,8 +238,7 @@
   dia_hinh:
   - di_tich
   - son_mach
-  mo_ta: Khí linh cổ đại đản sinh từ tàn bảo Đại Thừa nơi thâm sơn di tích, nắm giữ
-    Hỗn Độn Thực Linh Trận chuyên thôn phệ linh văn và chấn tổn bản mệnh.
+  mo_ta: Khí linh cổ đại đản sinh từ tàn bảo Đại Thừa nơi thâm sơn di tích, nắm giữ Hỗn Độn Thực Linh Trận chuyên thôn phệ linh văn và chấn tổn bản mệnh.
   roi:
   - linh_thach: 22000
   - tu_vi: 135
