@@ -11,6 +11,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.0]
+
+### Thêm mới
+- Ra mắt **Bạch Đằng Thủy Chiến**: mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày** (`11:00–11:10` và `20:00–20:10` giờ Việt Nam). Tu sĩ giao chiến liên tiếp 10 phút với bóng người chơi phe đối lập cùng 3 hạng tướng sĩ hộ chiến, tranh tài **Liên Trảm**, **Thưởng Đầu** và **Bảng Xếp Hạng**; nhận **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận.
+- Khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** trải đều từ **Trúc Cơ đến Đại Thừa** (chỉ đổi bằng Điểm Chiến Trường trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
+
+### Thay đổi
+- Kế thừa đầy đủ toàn bộ các bản sửa lỗi, cân bằng **Cửu Trùng Huyền Tháp**, **Sơn Hà Tàng Bảo Đồ** và đồng bộ 5 vùng Nam Việt từ bản `v1.6.4`.
+
 ## [1.6.4]
 
 ### Thay đổi

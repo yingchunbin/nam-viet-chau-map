@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.6.4-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.0-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -110,6 +110,16 @@ nam-viet-chau-map/
 ├── .gitignore
 └── .gitattributes
 ```
+
+---
+
+## Bạch Đằng Thủy Chiến (v1.7.0)
+
+- Mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày** (`11:00–11:10` và `20:00–20:10` giờ Việt Nam).
+- Giao chiến liên tiếp 10 phút với bóng người chơi phe đối lập và 3 hạng tướng sĩ hộ chiến; đua **Liên Trảm**, **Thưởng Đầu**, **Bảng Xếp Hạng**.
+- Phát **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận.
+- Khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** (chỉ đổi trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
+- Kèm đầy đủ các bản vá từ `v1.6.4`.
 
 ---
 
