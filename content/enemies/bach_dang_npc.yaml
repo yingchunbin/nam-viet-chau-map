@@ -1,0 +1,126 @@
+- id: enemy.nam_viet_bt_dai_viet_thuong
+  ten: Thủy Binh Tiên Phong (Đại Việt)
+  loai: tu_si
+  muc: thuong
+  canh_gioi: 3
+  he:
+  - thuy
+  - kim
+  chieu:
+  - chieu.nam_viet_mt_nhat_kiem_khai_thien
+  than_phap: 11
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Quân sĩ thủy doanh Đại Việt cầm giáo thép canh giữ bãi cọc Bạch Đằng.
+  he_so_suc:
+    khi_huyet: 0.65
+    sat_thuong: 0.6
+  roi: []
+  tag:
+  - chi_khai_bao
+- id: enemy.nam_viet_bt_dai_viet_tinh_anh
+  ten: Đô Úy Phá Lãng (Đại Việt)
+  loai: tu_si
+  muc: tinh_anh
+  canh_gioi: 4
+  he:
+  - thuy
+  - kim
+  chieu: &id001
+  - chieu.nam_viet_mt_nhat_kiem_khai_thien
+  - chieu.nam_viet_mt_thap_bo_nhat_sat
+  than_phap: 14
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Võ tướng tinh nhuệ Đại Việt dẫn đầu đội thuyền xung kích.
+  he_so_suc:
+    khi_huyet: 0.85
+    sat_thuong: 0.8
+  roi: []
+  tag:
+  - chi_khai_bao
+- id: enemy.nam_viet_bt_dai_viet_manh
+  ten: Trấn Hải Phó Tướng (Đại Việt)
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  he:
+  - thuy
+  - kim
+  chieu: *id001
+  than_phap: 17
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Mãnh tướng chủ lực phe Đại Việt, kiếm khí rẽ sóng giữa chiến trận.
+  he_so_suc:
+    khi_huyet: 1.05
+    sat_thuong: 0.95
+  roi: []
+  tag:
+  - chi_khai_bao
+- id: enemy.nam_viet_bt_nam_hai_thuong
+  ten: Hải Tặc Dạ Soa (Nam Hải)
+  loai: tu_si
+  muc: thuong
+  canh_gioi: 3
+  he:
+  - thuy
+  - am
+  chieu:
+  - chieu.nam_viet_mt_luc_thuy_vo_ngan
+  than_phap: 11
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Thủy thủ liều mạng của Kình Lãng Thủy Trại ngoài khơi Nam Hải.
+  he_so_suc:
+    khi_huyet: 0.65
+    sat_thuong: 0.6
+  roi: []
+  tag:
+  - chi_khai_bao
+- id: enemy.nam_viet_bt_nam_hai_tinh_anh
+  ten: Giao Nhân Hiệu Úy (Nam Hải)
+  loai: tu_si
+  muc: tinh_anh
+  canh_gioi: 4
+  he:
+  - thuy
+  - am
+  chieu: &id002
+  - chieu.nam_viet_mt_luc_thuy_vo_ngan
+  - chieu.nam_viet_dm_hoang_sa_thach_tran
+  than_phap: 14
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Hiệu úy Nam Hải tinh thông thủy trận và tập kích trong sương mù.
+  he_so_suc:
+    khi_huyet: 0.85
+    sat_thuong: 0.8
+  roi: []
+  tag:
+  - chi_khai_bao
+- id: enemy.nam_viet_bt_nam_hai_manh
+  ten: Kình Long Hộ Pháp (Nam Hải)
+  loai: tu_si
+  muc: boss
+  canh_gioi: 5
+  he:
+  - thuy
+  - am
+  chieu: *id002
+  than_phap: 17
+  dia_hinh:
+  - bien_lon
+  - ho_nuoc
+  mo_ta: Đại tướng trấn trại Nam Hải, thân mang hải khí dày đặc khó xuyên phá.
+  he_so_suc:
+    khi_huyet: 1.05
+    sat_thuong: 0.95
+  roi: []
+  tag:
+  - chi_khai_bao
