@@ -30,10 +30,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Giữa đêm, đuốc rọi đỏ hành lang khách điếm. {bo_dau}, bộ khoái của quan phủ {dia_danh}, đập cửa từng phòng: “Truy
-    tà tu! Ai ngồi luyện công giờ này đều phải mở cửa cho khám.”
-
-    '
+  text: |
+    Giữa đêm, đuốc rọi đỏ hành lang khách điếm. {bo_dau}, bộ khoái của quan phủ {dia_danh}, đập cửa từng phòng: “Truy tà tu! Ai ngồi luyện công giờ này đều phải mở cửa cho khám.”
   choices:
   - text: Xuất quan nghênh địch
     effects:
@@ -48,8 +46,7 @@
       chi_so: dao_tam
       do_kho: '+4'
     success:
-    - log: Ngươi thu sạch khí tức, phòng tối như không người. Hắn gõ ba tiếng không thấy động, ghi "phòng trống" rồi sang
-        gian khác.
+    - log: Ngươi thu sạch khí tức, phòng tối như không người. Hắn gõ ba tiếng không thấy động, ghi "phòng trống" rồi sang gian khác.
     failure:
     - injury: 1
     - log: Linh khí rò ra một luồng, đuốc ngoài cửa chao nghiêng. Hắn quát người phá cửa.
@@ -105,10 +102,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Đèn đỏ treo đầu ngõ vừa đổi màu, lính đồn đã ập vào khách điếm soát yêu tài lậu thuế. {doi_truong} giơ thương gõ
-    cửa phòng ngươi: “Mở! Kẻ nào ngồi im là kẻ có tật.”
-
-    '
+  text: |
+    Đèn đỏ treo đầu ngõ vừa đổi màu, lính đồn đã ập vào khách điếm soát yêu tài lậu thuế. {doi_truong} giơ thương gõ cửa phòng ngươi: “Mở! Kẻ nào ngồi im là kẻ có tật.”
   choices:
   - text: Xuất quan nghênh địch
     effects:
@@ -166,10 +161,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Một toán đồn binh phi ngựa chặn trước, giáo chĩa vào ngực ngươi. {doi_truong} giơ tờ cáo thị: "Mặt giống tên gian
-    tế vượt ải đêm qua. Trói lại, giải về đồn."
-
-    '
+  text: |
+    Một toán đồn binh phi ngựa chặn trước, giáo chĩa vào ngực ngươi. {doi_truong} giơ tờ cáo thị: "Mặt giống tên gian tế vượt ải đêm qua. Trói lại, giải về đồn."
   choices:
   - text: Đánh mở đường
     effects:
@@ -224,10 +217,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Phía sau có tiếng xích sắt, {bo_khoai} đuổi kịp, quăng gông chặn đường: "Kẻ trộm bảo ấn huyện nha, đứng lại!" Trong
-    ngực áo ngươi chẳng có gì, nhưng hắn không định nghe.
-
-    '
+  text: |
+    Phía sau có tiếng xích sắt, {bo_khoai} đuổi kịp, quăng gông chặn đường: "Kẻ trộm bảo ấn huyện nha, đứng lại!" Trong ngực áo ngươi chẳng có gì, nhưng hắn không định nghe.
   choices:
   - text: Đánh ngã hắn
     effects:
@@ -293,10 +284,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Giữa đường mọc lên một trạm gỗ treo cờ thương hội, rào chắn ngang lối. {ho_ve} gõ bàn tính: "Đường này thương hội
-    mới mua. Khách qua nộp 10 linh thạch, mang hàng thì gấp đôi."
-
-    '
+  text: |
+    Giữa đường mọc lên một trạm gỗ treo cờ thương hội, rào chắn ngang lối. {ho_ve} gõ bàn tính: "Đường này thương hội mới mua. Khách qua nộp 10 linh thạch, mang hàng thì gấp đôi."
   choices:
   - text: Nộp phí (10 linh thạch)
     requires:
@@ -353,10 +342,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Ngang lối có một dải tro hương rải thành vạch, ngoài vạch kiến đen bò dày như thảm. {co_su} ngồi trên tảng đá, gõ
-    ống trúc: "Đường này có lệ. Đóng {lt.2} linh thạch tiền hương cho thần, cổ của ta để yên."
-
-    '
+  text: |
+    Ngang lối có một dải tro hương rải thành vạch, ngoài vạch kiến đen bò dày như thảm. {co_su} ngồi trên tảng đá, gõ ống trúc: "Đường này có lệ. Đóng {lt.2} linh thạch tiền hương cho thần, cổ của ta để yên."
   choices:
   - text: Nộp tiền hương ({lt.2} linh thạch)
     requires:
@@ -419,10 +406,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Trống giới nghiêm dứt mà ngươi còn ngoài phố. Đèn đỏ Liệt Dương trên vọng lâu soi xuống, một toán lính đồn vây lại.
-    {doi_truong} giương giáo: “Ra đường sau trống, theo luật chém. Quỳ xuống chịu trói!”
-
-    '
+  text: |
+    Trống giới nghiêm dứt mà ngươi còn ngoài phố. Đèn đỏ Liệt Dương trên vọng lâu soi xuống, một toán lính đồn vây lại. {doi_truong} giương giáo: “Ra đường sau trống, theo luật chém. Quỳ xuống chịu trói!”
   choices:
   - text: Quỳ, nộp phạt (20 linh thạch)
     effects:
@@ -488,10 +473,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Giữa phố, {bo_dau} giơ thẻ bài chặn ngươi: “Người tu hành vào thành phải có giấy phép của quan phủ.” Mắt hắn liếc
-    túi ngươi, tay xoa chuôi đao: “Không có giấy thì có lễ.”
-
-    '
+  text: |
+    Giữa phố, {bo_dau} giơ thẻ bài chặn ngươi: “Người tu hành vào thành phải có giấy phép của quan phủ.” Mắt hắn liếc túi ngươi, tay xoa chuôi đao: “Không có giấy thì có lễ.”
   choices:
   - text: Biếu lễ (20 linh thạch)
     effects:
@@ -552,10 +535,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Hộ vệ thương hội chặn ngươi giữa bến chợ. {chap_su} giơ tờ khế ước có điểm chỉ: “Nợ {lt.2} linh thạch, quá hạn ba
-    tháng. Tài thần chứng giám, trả hay để lại cánh tay?” Dấu tay trên giấy không phải của ngươi.
-
-    '
+  text: |
+    Hộ vệ thương hội chặn ngươi giữa bến chợ. {chap_su} giơ tờ khế ước có điểm chỉ: “Nợ {lt.2} linh thạch, quá hạn ba tháng. Tài thần chứng giám, trả hay để lại cánh tay?” Dấu tay trên giấy không phải của ngươi.
   choices:
   - text: Soi khế ước trước đám đông
     check:
@@ -576,6 +557,7 @@
       kem:
       - id: '{dich}'
         so: 1
+      self_defense: true
     - linh_thach:
         bac: 1.5
       if: won
@@ -615,15 +597,14 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Chén trà trước mặt ngươi gợn một vòng, dưới đáy có con gì nhỏ như hạt vừng đang bơi. Bàn bên, {co_su} gõ móng tay
-    lên hũ sành: “Uống thì mai ta tới lấy túi. Không uống thì để túi lại bây giờ.”
-
-    '
+  text: |
+    Chén trà trước mặt ngươi gợn một vòng, dưới đáy có con gì nhỏ như hạt vừng đang bơi. Bàn bên, {co_su} gõ móng tay lên hũ sành: “Uống thì mai ta tới lấy túi. Không uống thì để túi lại bây giờ.”
   choices:
   - text: Hất chén, ra tay
     effects:
     - combat: '{dich}'
       ten: '{co_su}'
+      self_defense: true
     - linh_thach:
         bac: 2
       if: won
@@ -649,6 +630,7 @@
     - combat: '{dich}'
       ten: '{co_su}'
       uu_the: dich
+      self_defense: true
   - text: Để túi lại ({lt.1} linh thạch)
     effects:
     - linh_thach:
@@ -683,10 +665,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Bão tuyết, cổng {dia_danh} đóng. Luật khách Nam Hải: khách ngụ qua đêm phải chia ca gác. Tới lượt ngươi thì ván
-    cổng có tiếng cào; một con {yeu_thu} lần theo hơi người, đang leo tường.
-
-    '
+  text: |
+    Bão tuyết, cổng {dia_danh} đóng. Luật khách Nam Hải: khách ngụ qua đêm phải chia ca gác. Tới lượt ngươi thì ván cổng có tiếng cào; một con {yeu_thu} lần theo hơi người, đang leo tường.
   choices:
   - text: Giữ cổng
     effects:
@@ -736,10 +716,8 @@
       from: ten
       gioi: nam
       gia_toc: false
-  text: '{su_gia}, thái giám nội đình, bưng chiếu thư lụa vàng tới tận cửa: triều đình mời ngươi làm cung phụng, bổng lộc
-    hằng năm, đổi lại khi nước có biến thì phải ra tay.
-
-    '
+  text: |
+    {su_gia}, thái giám nội đình, bưng chiếu thư lụa vàng tới tận cửa: triều đình mời ngươi làm cung phụng, bổng lộc hằng năm, đổi lại khi nước có biến thì phải ra tay.
   choices:
   - text: Nhận ấn cung phụng
     effects:
@@ -772,8 +750,7 @@
     - log: '{su_gia} cuộn chiếu thư lại: "Triều đình mời người, không mặc cả với người." Hắn đi không ngoảnh lại.'
   - text: Từ chối khéo
     effects:
-    - log: Ngươi viện cớ đạo tâm chưa vững, không dám nhận lộc vua. {su_gia} không ép, chỉ để lại một tấm thiếp vàng phòng
-        khi ngươi đổi ý.
+    - log: Ngươi viện cớ đạo tâm chưa vững, không dám nhận lộc vua. {su_gia} không ép, chỉ để lại một tấm thiếp vàng phòng khi ngươi đổi ý.
 - id: ev.bc_tl_cg_bien_ai_cau_vien
   kind: su_kien
   ten: Biên ải cầu viện
@@ -807,10 +784,8 @@
       - 0
       - 0
       theo_dia_hinh: false
-  text: 'Đèn đỏ thắp kín mặt thành {dia_danh}: yêu tộc lại đánh ải. Tướng quân {tuong_quan} treo cáo thị bằng máu, mời tu
-    sĩ từ Kết Đan trở lên lên thành trấn giữ, triều đình trả công.
-
-    '
+  text: |
+    Đèn đỏ thắp kín mặt thành {dia_danh}: yêu tộc lại đánh ải. Tướng quân {tuong_quan} treo cáo thị bằng máu, mời tu sĩ từ Kết Đan trở lên lên thành trấn giữ, triều đình trả công.
   choices:
   - text: Lên thành trấn giữ
     effects:
@@ -878,11 +853,8 @@
       - 0
       the_luc: tru_ma
       vai: noi_mon
-  text: 'Ngươi đi qua miếu {dia_danh}, khói hương trong lư bỗng hóa đen, uốn về phía ngươi như rắn. {mieu_chuc.hoa} giữ miếu
-    gõ chuông loạn xạ. Chẳng bao lâu, sư {tang.ten_rieng} của {dich.the_luc} cầm thiền trượng bước ra: “Thí chủ mang ma khí,
-    theo bần tăng về chùa.”
-
-    '
+  text: |
+    Ngươi đi qua miếu {dia_danh}, khói hương trong lư bỗng hóa đen, uốn về phía ngươi như rắn. {mieu_chuc.hoa} giữ miếu gõ chuông loạn xạ. Chẳng bao lâu, sư {tang.ten_rieng} của {dich.the_luc} cầm thiền trượng bước ra: “Thí chủ mang ma khí, theo bần tăng về chùa.”
   choices:
   - text: Vung tay đánh trước
     effects:
@@ -946,10 +918,8 @@
       - 0
       - 1
       the_luc: thu
-  text: 'Trước cổng huyện nha {dia_danh} dán tờ cáo thị mới, đóng ấn của {dich.the_luc}, vẽ mặt ngươi khá giống. {bo_khoai.hoa}
-    đứng cạnh bảng, tay vê sợi xích sắt, mắt cứ liếc về phía ngươi.
-
-    '
+  text: |
+    Trước cổng huyện nha {dia_danh} dán tờ cáo thị mới, đóng ấn của {dich.the_luc}, vẽ mặt ngươi khá giống. {bo_khoai.hoa} đứng cạnh bảng, tay vê sợi xích sắt, mắt cứ liếc về phía ngươi.
   choices:
   - text: Ra tay trước
     effects:
@@ -1018,10 +988,8 @@
       - 0
       - 1
       the_luc: thu
-  text: '{chuong_quy.hoa} tiệm cầm đồ lật sổ, so tên ngươi với khế ước treo thưởng của {dich.the_luc}, rồi gõ chuông. {ho_ve},
-    hộ vệ thương hội, từ nhà sau bước ra chặn ngang cửa.
-
-    '
+  text: |
+    {chuong_quy.hoa} tiệm cầm đồ lật sổ, so tên ngươi với khế ước treo thưởng của {dich.the_luc}, rồi gõ chuông. {ho_ve}, hộ vệ thương hội, từ nhà sau bước ra chặn ngang cửa.
   choices:
   - text: Đánh ra cửa
     effects:
@@ -1084,10 +1052,8 @@
       - 0
       - 1
       the_luc: thu
-  text: 'Đèn đỏ trên cổng {dia_danh} vừa thắp, lính đồn soát giấy từng người. {doi_truong} cầm lệnh truy nã của {dich.the_luc},
-    nhìn ngươi lâu hơn người khác, tay đặt lên chuôi đao.
-
-    '
+  text: |
+    Đèn đỏ trên cổng {dia_danh} vừa thắp, lính đồn soát giấy từng người. {doi_truong} cầm lệnh truy nã của {dich.the_luc}, nhìn ngươi lâu hơn người khác, tay đặt lên chuôi đao.
   choices:
   - text: Rút đao trước
     effects:
@@ -1154,10 +1120,8 @@
       - 0
       - 1
       the_luc: thu
-  text: 'Trước miếu {dia_danh}, cáo thị của {dich.the_luc} dán chồng lên bùa trấn trạch. {co_su} ngồi bên lư hương, con cổ
-    trùng trong ống tre vừa ngửi thấy hơi ngươi đã kêu rít lên.
-
-    '
+  text: |
+    Trước miếu {dia_danh}, cáo thị của {dich.the_luc} dán chồng lên bùa trấn trạch. {co_su} ngồi bên lư hương, con cổ trùng trong ống tre vừa ngửi thấy hơi ngươi đã kêu rít lên.
   choices:
   - text: Đánh trước khi cổ bò ra
     effects:
@@ -1215,10 +1179,8 @@
     doi_truong:
       from: ten
       gioi: nam
-  text: 'Lính gác ở {dia_danh} giơ cao bức họa dán khắp cổng thành: “Kẻ giết thành chủ của {quoc_gia}!” Đội trưởng {doi_truong}
-    chỉ thẳng vào mặt ngươi, tay đã vẫy đồng bọn vây tới.
-
-    '
+  text: |
+    Lính gác ở {dia_danh} giơ cao bức họa dán khắp cổng thành: “Kẻ giết thành chủ của {quoc_gia}!” Đội trưởng {doi_truong} chỉ thẳng vào mặt ngươi, tay đã vẫy đồng bọn vây tới.
   choices:
   - text: Rút binh khí phá vòng vây
     effects:
@@ -1350,10 +1312,8 @@
       from: ten
       goi: lao
       mau: npc.linh_giu_dai
-  text: 'Dưới chân tường {dia_danh}, {lao} cụt một tay ngồi vót tên. Thấy ngươi nhìn ngọn đèn đỏ trên cổng, lão hừ: "Muốn
-    nghe chuyện năm thú triều thì rót cho lão bát rượu."
-
-    '
+  text: |
+    Dưới chân tường {dia_danh}, {lao} cụt một tay ngồi vót tên. Thấy ngươi nhìn ngọn đèn đỏ trên cổng, lão hừ: "Muốn nghe chuyện năm thú triều thì rót cho lão bát rượu."
   choices:
   - text: Mời lão rượu (3 linh thạch)
     requires:
@@ -1369,8 +1329,7 @@
         - 50
     - say:
         ai: '{lao}'
-        text: Sử chép Liệt Dương chết sạch, Huyết Sát giữ được kinh thành. Lão chỉ nhớ ở ải bọn ta chờ viện ba ngày, không
-          ai tới.
+        text: Sử chép Liệt Dương chết sạch, Huyết Sát giữ được kinh thành. Lão chỉ nhớ ở ải bọn ta chờ viện ba ngày, không ai tới.
   - text: Ngồi xuống vót tên cùng lão
     effects:
     - time: 0.01
@@ -1415,10 +1374,8 @@
       - -1
       - 0
       theo_dia_hinh: false
-  text: 'Đồn này bỏ hoang từ năm thú triều, tường còn nét trận vẽ bằng máu đã đen. Dưới hầm có rương sắt niêm ấn Huyết Sát
-    Tông, một bóng {ta_vat} mặc giáp Liệt Dương ngồi canh.
-
-    '
+  text: |
+    Đồn này bỏ hoang từ năm thú triều, tường còn nét trận vẽ bằng máu đã đen. Dưới hầm có rương sắt niêm ấn Huyết Sát Tông, một bóng {ta_vat} mặc giáp Liệt Dương ngồi canh.
   choices:
   - text: Diệt tà vật, mở rương
     effects:
@@ -1487,10 +1444,8 @@
       - -1
       - 0
       pham_hiem: true
-  text: 'Mỏm đá cuối {dia_danh} có tấm bia quay mặt ra biển, chữ bị muối ăn mất quá nửa. {lao} vá lưới bên dưới bảo bia có
-    trước cả làng, mặt sau khắc thứ chữ không ai đọc được.
-
-    '
+  text: |
+    Mỏm đá cuối {dia_danh} có tấm bia quay mặt ra biển, chữ bị muối ăn mất quá nửa. {lao} vá lưới bên dưới bảo bia có trước cả làng, mặt sau khắc thứ chữ không ai đọc được.
   choices:
   - text: Đọc mặt trước bia
     effects:
@@ -1512,8 +1467,7 @@
     effects:
     - time: 0.01
     - co_duyen_binh_canh: 0.5
-    - log: Muối biển gặm chữ từng nét, ngàn năm mới mòn một dòng. Nhìn lâu, ngươi thôi nóng lòng, chân khí cũng thôi xô vào
-        vách.
+    - log: Muối biển gặm chữ từng nét, ngàn năm mới mòn một dòng. Nhìn lâu, ngươi thôi nóng lòng, chân khí cũng thôi xô vào vách.
 - id: ev.cx_ngu_dan_dem_trieu
   kind: su_kien
   ten: Đêm không thả lưới
@@ -1541,10 +1495,8 @@
     ngu:
       from: ten
       goi: dai_thuc
-  text: 'Trời yên biển lặng mà cả {dia_danh} kéo thuyền lên bãi. {ngu} buộc lại dây neo lần thứ ba: "Đêm nay có thể là đêm
-    Triều Khư. Nước mà rút thì đừng đi theo nó."
-
-    '
+  text: |
+    Trời yên biển lặng mà cả {dia_danh} kéo thuyền lên bãi. {ngu} buộc lại dây neo lần thứ ba: "Đêm nay có thể là đêm Triều Khư. Nước mà rút thì đừng đi theo nó."
   choices:
   - text: Hỏi Triều Khư là gì
     effects:
@@ -1560,8 +1512,7 @@
     - lore: lore.trung_chau_trieu_khu
     - add_item: item.manh_ngoi_trung_chau
     - time: 0.005
-    - log: Nửa đêm nước rút thật, xa tới tận chân trời. Ngươi nhặt một mảnh ngói lưu ly rồi quay đầu, sau lưng đã nghe tiếng
-        nước về.
+    - log: Nửa đêm nước rút thật, xa tới tận chân trời. Ngươi nhặt một mảnh ngói lưu ly rồi quay đầu, sau lưng đã nghe tiếng nước về.
     failure:
     - lore: lore.trung_chau_trieu_khu
     - injury: 1
@@ -1595,10 +1546,8 @@
     sa_di:
       from: ten
       gioi: nam
-  text: 'Sau miếu {dia_danh} có tấm bia Yên Tử Thiền Tự dựng, chép đời tổ sư Thích Không Thiền Sư. Chú tiểu {sa_di} quét sân
-    bảo dòng cuối bia đã bị đục đi, khắc lại hai lần.
-
-    '
+  text: |
+    Sau miếu {dia_danh} có tấm bia Yên Tử Thiền Tự dựng, chép đời tổ sư Thích Không Thiền Sư. Chú tiểu {sa_di} quét sân bảo dòng cuối bia đã bị đục đi, khắc lại hai lần.
   choices:
   - text: Đọc dòng cuối bia
     effects:
@@ -1637,10 +1586,8 @@
     tu:
       from: ten
       goi: lao
-  text: 'Ngũ Tổ Từ ở {dia_danh} đặt năm bài vị trên bệ đá. Bốn lư hương cắm dày chân nhang, lư trước bài vị Thích Không Thiền
-    Sư sạch như mới đúc. Ngươi vừa rút nhang, {tu} giữ từ đường đã gạt tay ngươi.
-
-    '
+  text: |
+    Ngũ Tổ Từ ở {dia_danh} đặt năm bài vị trên bệ đá. Bốn lư hương cắm dày chân nhang, lư trước bài vị Thích Không Thiền Sư sạch như mới đúc. Ngươi vừa rút nhang, {tu} giữ từ đường đã gạt tay ngươi.
   choices:
   - text: Hỏi vì sao không được thắp
     effects:
@@ -1727,10 +1674,8 @@
       - leader
       thu: 1
       tuy_chon: true
-  text: 'Hộ sơn trận của {dia_danh} chỉ là một tầng sương mỏng. Ngươi bước qua, chuông
-    trên đỉnh núi đã gióng liền ba hồi, đệ tử áo xám đổ ra kín bậc đá.
-
-    '
+  text: |
+    Hộ sơn trận của {dia_danh} chỉ là một tầng sương mỏng. Ngươi bước qua, chuông trên đỉnh núi đã gióng liền ba hồi, đệ tử áo xám đổ ra kín bậc đá.
   choices:
   - text: Phá trận, đánh lên núi
     hien_khi:
@@ -1742,12 +1687,10 @@
     - hang:
         so: 2
     - log: Trận văn vỡ vụn dưới chân ngươi.
-    - log: '{chuong_mon.goi} {chuong_mon} vừa thấy ngươi đã biến sắc, khoát tay cho
-        cả đoàn lui vào rừng, bỏ trống bậc đá.'
+    - log: '{chuong_mon.goi} {chuong_mon} vừa thấy ngươi đã biến sắc, khoát tay cho cả đoàn lui vào rừng, bỏ trống bậc đá.'
       if:
         vuot_canh_gioi: chuong_mon
-    - log: Ngôi Chưởng môn bỏ trống. {tl0.goi} {tl0} nắm chuôi kiếm hồi lâu, rồi dắt
-        đệ tử tránh khỏi bậc đá.
+    - log: Ngôi Chưởng môn bỏ trống. {tl0.goi} {tl0} nắm chuôi kiếm hồi lâu, rồi dắt đệ tử tránh khỏi bậc đá.
       if:
         all:
         - khong_bien: chuong_mon
@@ -1857,25 +1800,20 @@
         so: 2
     - hang:
         tang: 2
-    - log: Bậc đá còn vết máu lần trước, không ai ra chặn nữa. Ngươi đi thẳng lên
-        hậu sơn.
+    - log: Bậc đá còn vết máu lần trước, không ai ra chặn nữa. Ngươi đi thẳng lên hậu sơn.
     - goto_scene: hau_son
   - text: Ném lại một câu rồi rời đi
     effects:
     - log: Ngươi quay lưng. Tiếng chuông sau lưng còn ngân rất lâu.
   scenes:
     hau_son:
-      text: 'Sau chính điện, cửa động bế quan trên vách đá nứt toác, linh áp tràn
-        xuống đè rạp rừng trúc. Bài vị tổ sư trong điện rung lách cách, đường xuống
-        núi sau lưng ngươi đã bị phong kín.
-
-        '
+      text: |
+        Sau chính điện, cửa động bế quan trên vách đá nứt toác, linh áp tràn xuống đè rạp rừng trúc. Bài vị tổ sư trong điện rung lách cách, đường xuống núi sau lưng ngươi đã bị phong kín.
       choices:
       - text: Đánh vào hậu sơn
         effects:
         - log: Linh áp trong động trào ra như thác đổ.
-        - log: '{lao_to.goi} {lao_to} bước ra khỏi động, rừng trúc rạp xuống theo
-            từng bước.'
+        - log: '{lao_to.goi} {lao_to} bước ra khỏi động, rừng trúc rạp xuống theo từng bước.'
           if:
             co_bien: lao_to
         - log: Ngôi Lão tổ đang trống, {hp0.goi} {hp0} ra mặt thay.
@@ -1883,8 +1821,7 @@
             all:
             - khong_bien: lao_to
             - co_bien: hp0
-        - log: Hai vị {hp0.goi} là {hp0} và {hp1} cũng rời chỗ bế quan, chia hai bên
-            chặn lối.
+        - log: Hai vị {hp0.goi} là {hp0} và {hp1} cũng rời chỗ bế quan, chia hai bên chặn lối.
           if:
             all:
             - co_bien: lao_to
@@ -1898,16 +1835,14 @@
             - any:
               - khong_bien: lao_to
               - co_bien: vb0
-        - log: '{vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống bên cạnh. Các tông
-            đã liên thủ, chờ ngươi ở đúng bước này.'
+        - log: '{vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống bên cạnh. Các tông đã liên thủ, chờ ngươi ở đúng bước này.'
           if:
             all:
             - co_bien: vb0
             - any:
               - co_bien: lao_to
               - co_bien: hp0
-        - log: Phía sau, {vb1.goi} {vb1} của {vb1.the_luc} cũng đã tới, chặn kín đường
-            trời.
+        - log: Phía sau, {vb1.goi} {vb1} của {vb1.the_luc} cũng đã tới, chặn kín đường trời.
           if:
             all:
             - co_bien: vb1
@@ -1997,8 +1932,7 @@
             - khong_bien: lao_to
             - co_bien: hp0
             - co_bien: vb1
-        - log: Trên núi không còn ai đủ sức ra mặt. {vb0.goi} {vb0} của {vb0.the_luc}
-            xé mây đáp xuống, đứng ra chặn ngươi thay chủ nhà.
+        - log: Trên núi không còn ai đủ sức ra mặt. {vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống, đứng ra chặn ngươi thay chủ nhà.
           if:
             all:
             - khong_bien:
@@ -2027,8 +1961,7 @@
               - lao_to
               - hp0
             - co_bien: vb0
-        - log: Trên núi không còn ai đủ sức ra mặt. Động bế quan trống hoác, chỉ còn
-            bài vị tổ sư lặng lẽ nhìn xuống.
+        - log: Trên núi không còn ai đủ sức ra mặt. Động bế quan trống hoác, chỉ còn bài vị tổ sư lặng lẽ nhìn xuống.
           if:
             khong_bien:
             - lao_to
@@ -2120,6 +2053,7 @@
     pho:
       from: the_luc_nguoi
       hang: vice_leader
+      tuy_chon: true
     tl0:
       from: the_luc_nguoi
       hang: elder
@@ -2160,10 +2094,8 @@
       - leader
       thu: 1
       tuy_chon: true
-  text: 'Hộ sơn đại trận của {dia_danh} sáng rực khi ngươi bước tới. Chuông cảnh báo nối nhau vang khắp các đỉnh, từng đạo
-    kiếm quang từ trong mây phóng xuống.
-
-    '
+  text: |
+    Hộ sơn đại trận của {dia_danh} sáng rực khi ngươi bước tới. Chuông cảnh báo nối nhau vang khắp các đỉnh, từng đạo kiếm quang từ trong mây phóng xuống.
   choices:
   - text: Phá trận, đánh lên núi
     hien_khi:
@@ -2174,8 +2106,7 @@
     effects:
     - hang:
         so: 3
-    - log: Đại trận nổ tung thành mưa lửa. {ct0.goi} {ct0} đứng chắn sơn môn được một khắc, rồi cúi đầu tránh sang bên, đệ
-        tử tản ra theo.
+    - log: Đại trận nổ tung thành mưa lửa. {ct0.goi} {ct0} đứng chắn sơn môn được một khắc, rồi cúi đầu tránh sang bên, đệ tử tản ra theo.
       if:
         vuot_canh_gioi: ct0
     - log: Đại trận nổ tung thành mưa lửa. {ct0.goi} {ct0} dẫn đệ tử chặn ở sơn môn.
@@ -2331,10 +2262,8 @@
     - log: Ngươi quay lưng. Kiếm quang lượn mấy vòng trên đầu rồi thu về núi.
   scenes:
     chinh_dien:
-      text: 'Trước chính điện, ba đạo độn quang từ trên mây đáp xuống, ấn tông môn sáng rực giữa không trung. Cửa điện sau
-        lưng họ đóng chặt.
-
-        '
+      text: |
+        Trước chính điện, ba đạo độn quang từ trên mây đáp xuống, ấn tông môn sáng rực giữa không trung. Cửa điện sau lưng họ đóng chặt.
       choices:
       - text: Đánh lên chính điện
         effects:
@@ -2344,7 +2273,15 @@
             co_bien: tong_chu
         - log: Ngôi Tông chủ đang trống, {pho.goi} {pho} cầm ấn đứng ra.
           if:
-            khong_bien: tong_chu
+            all:
+            - khong_bien: tong_chu
+            - co_bien: pho
+        - log: Ghế Tông chủ lẫn Phó tông chủ đều bỏ trống. {tl0.goi} {tl0} cắn răng cầm ấn đứng ra.
+          if:
+            all:
+            - khong_bien: tong_chu
+            - khong_bien: pho
+            - co_bien: tl0
         - combat: '{tong_chu}'
           ho_son: true
           tu_chien: true
@@ -2372,7 +2309,23 @@
             so: 1
             muc: thuong
           if:
-            khong_bien: tong_chu
+            all:
+            - khong_bien: tong_chu
+            - co_bien: pho
+        - combat: '{tl0}'
+          ho_son: true
+          tu_chien: true
+          ten: '{tl0.goi} {tl0}'
+          muc: tinh_anh
+          kem:
+          - id: '{tl1}'
+            so: 1
+            muc: thuong
+          if:
+            all:
+            - khong_bien: tong_chu
+            - khong_bien: pho
+            - co_bien: tl0
         - ghi_thu:
             the_luc: noi
             muc: 2
@@ -2404,10 +2357,8 @@
             the_luc: noi
             muc: 2
     hau_son:
-      text: 'Hậu sơn rung chuyển, đá lăn ầm ầm. Cửa động bế quan vỡ toác, linh áp từ trong trào ra đè rạp cả rừng tùng. Đường
-        xuống núi sau lưng ngươi đã bị phong kín.
-
-        '
+      text: |
+        Hậu sơn rung chuyển, đá lăn ầm ầm. Cửa động bế quan vỡ toác, linh áp từ trong trào ra đè rạp cả rừng tùng. Đường xuống núi sau lưng ngươi đã bị phong kín.
       choices:
       - text: Đánh vào hậu sơn
         effects:
@@ -2531,8 +2482,7 @@
             - khong_bien: lao_to
             - co_bien: hp0
             - co_bien: vb1
-        - log: Trên núi không còn ai đủ sức ra mặt. {vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống, đứng ra chặn ngươi
-            thay chủ nhà.
+        - log: Trên núi không còn ai đủ sức ra mặt. {vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống, đứng ra chặn ngươi thay chủ nhà.
           if:
             all:
             - khong_bien:
@@ -2708,6 +2658,7 @@
     pho:
       from: the_luc_nguoi
       hang: vice_leader
+      tuy_chon: true
     lao_to:
       from: the_luc_nguoi
       hang: ancestor
@@ -2738,10 +2689,8 @@
       - leader
       thu: 1
       tuy_chon: true
-  text: 'Mười tám ngọn núi của {dia_danh} cùng sáng trận văn khi ngươi tới gần. Chuông Trấn Sơn gióng lên, cả tông như tổ
-    ong vỡ, người từ các đỉnh bay về chính phong.
-
-    '
+  text: |
+    Mười tám ngọn núi của {dia_danh} cùng sáng trận văn khi ngươi tới gần. Chuông Trấn Sơn gióng lên, cả tông như tổ ong vỡ, người từ các đỉnh bay về chính phong.
   choices:
   - text: Phá trận, đánh lên núi
     hien_khi:
@@ -2752,8 +2701,7 @@
     effects:
     - hang:
         so: 4
-    - log: Tầng trận ngoài cùng nổ tung. Kiếm trận chân truyền chưa kết đã tan, {ct0.goi} {ct0} tái mặt thu kiếm, mở lối giữa
-        hàng.
+    - log: Tầng trận ngoài cùng nổ tung. Kiếm trận chân truyền chưa kết đã tan, {ct0.goi} {ct0} tái mặt thu kiếm, mở lối giữa hàng.
       if:
         vuot_canh_gioi: ct0
     - log: Tầng trận ngoài cùng nổ tung. {ct0.goi} {ct0} dẫn đám chân truyền kết kiếm trận chặn đường.
@@ -2913,8 +2861,7 @@
         pham_vi: node
     - hang:
         so: 4
-    - log: Tầng trận ngoài vá vội còn nguyên vết nứt cũ. Những kẻ chặn đường lần trước đã nằm xuống, ngươi đánh thẳng vào
-        trong.
+    - log: Tầng trận ngoài vá vội còn nguyên vết nứt cũ. Những kẻ chặn đường lần trước đã nằm xuống, ngươi đánh thẳng vào trong.
     - hang:
         tang: 2
       if:
@@ -2973,10 +2920,8 @@
     - log: Ngươi quay lưng. Chuông Trấn Sơn vẫn gióng tới khi ngươi đã đi xa.
   scenes:
     son_dao:
-      text: 'Trên sơn đạo, {tl0.goi} {tl0} cùng một trưởng lão nữa từ trên không hạ xuống, một trước một sau, khóa chặt đường
-        lui.
-
-        '
+      text: |
+        Trên sơn đạo, {tl0.goi} {tl0} cùng một trưởng lão nữa từ trên không hạ xuống, một trước một sau, khóa chặt đường lui.
       choices:
       - text: Đánh hai trưởng lão
         effects:
@@ -3069,10 +3014,8 @@
             the_luc: noi
             muc: 2
     chinh_phong:
-      text: 'Trên chính phong, ấn tông môn treo lơ lửng giữa quảng trường, sáng như mặt trời thứ hai. Mặt đất dưới chân ngươi
-        nứt thành vết trận.
-
-        '
+      text: |
+        Trên chính phong, ấn tông môn treo lơ lửng giữa quảng trường, sáng như mặt trời thứ hai. Mặt đất dưới chân ngươi nứt thành vết trận.
       choices:
       - text: Đánh lên chính phong
         effects:
@@ -3082,7 +3025,14 @@
             co_bien: tong_chu
         - log: Ngôi Tông chủ đang trống, {pho.goi} {pho} cầm ấn đứng ra, một trưởng lão theo sau.
           if:
-            khong_bien: tong_chu
+            all:
+            - khong_bien: tong_chu
+            - co_bien: pho
+        - log: Ghế Tông chủ lẫn Phó tông chủ đều bỏ trống. {tl0.goi} {tl0} cầm ấn đứng ra, một trưởng lão theo sau.
+          if:
+            all:
+            - khong_bien: tong_chu
+            - khong_bien: pho
         - combat: '{tong_chu}'
           ho_son: true
           tu_chien: true
@@ -3104,7 +3054,22 @@
             so: 1
             muc: thuong
           if:
-            khong_bien: tong_chu
+            all:
+            - khong_bien: tong_chu
+            - co_bien: pho
+        - combat: '{tl0}'
+          ho_son: true
+          tu_chien: true
+          ten: '{tl0.goi} {tl0}'
+          muc: boss
+          kem:
+          - id: '{tl2}'
+            so: 1
+            muc: thuong
+          if:
+            all:
+            - khong_bien: tong_chu
+            - khong_bien: pho
         - ghi_thu:
             the_luc: noi
             muc: 2
@@ -3176,10 +3141,8 @@
             the_luc: noi
             muc: 2
     cam_dia:
-      text: 'Từ cấm địa sau núi, một luồng linh áp Hóa Thần trào ra, khóa chặt lấy ngươi. Không gian quanh đó gợn sóng như
-        mặt nước, đường lui đã không còn.
-
-        '
+      text: |
+        Từ cấm địa sau núi, một luồng linh áp Hóa Thần trào ra, khóa chặt lấy ngươi. Không gian quanh đó gợn sóng như mặt nước, đường lui đã không còn.
       choices:
       - text: Đánh vào cấm địa
         effects:
@@ -3303,8 +3266,7 @@
             - khong_bien: lao_to
             - co_bien: hp0
             - co_bien: vb1
-        - log: Trên núi không còn ai đủ sức ra mặt. {vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống, đứng ra chặn ngươi
-            thay chủ nhà.
+        - log: Trên núi không còn ai đủ sức ra mặt. {vb0.goi} {vb0} của {vb0.the_luc} xé mây đáp xuống, đứng ra chặn ngươi thay chủ nhà.
           if:
             all:
             - khong_bien:
@@ -3415,17 +3377,14 @@
     not_flag: di_bao_xong_yeu_hoang_huyet_kinh
     dia_danh:
     - dd.bi_canh_dinh_fansipan
-  text: 'Cát vùi tới nửa cửa điện, trước cửa một tấm bia khắc bằng nọc. Vách trong điện đỏ thẫm chữ viết bằng máu. Ở gian
-    sâu nhất, Hạt Hoàng Thủ Lăng cuộn quanh một cỗ quan tài đá, vỏ đã hóa đá đen, chỉ cái đuôi còn động.
-
-    '
+  text: |
+    Cát vùi tới nửa cửa điện, trước cửa một tấm bia khắc bằng nọc. Vách trong điện đỏ thẫm chữ viết bằng máu. Ở gian sâu nhất, Hạt Hoàng Thủ Lăng cuộn quanh một cỗ quan tài đá, vỏ đã hóa đá đen, chỉ cái đuôi còn động.
   choices:
   - text: Đọc to lời bia, xin vào điện
     hien_khi:
       biet_lore: lore.doan_thien_hat_bia
     effects:
-    - log: '"Hoàng không cướp cửa. Hoàng chặn cửa." Đuôi Hạt Hoàng nhấc lên khỏi quan tài: kẻ biết chuyện thì được đánh, không
-        bị coi là trộm.'
+    - log: '"Hoàng không cướp cửa. Hoàng chặn cửa." Đuôi Hạt Hoàng nhấc lên khỏi quan tài: kẻ biết chuyện thì được đánh, không bị coi là trộm.'
     - combat: enemy.hat_hoang_thu_lang
     - flag:
         ten: duoc_bao
@@ -3479,10 +3438,8 @@
     not_flag: di_bao_xong_tam_sinh_thach
     dia_danh:
     - dd.truong_sa_an_bang
-  text: 'Sau chính điện Tiên Vân, giữa mây trắng có hòn đá ba mặt, chân đá chi chít tên người khắc từ thuở Trung Châu. Người
-    giữ đền nói đá chỉ hiện bóng cho kẻ đã qua sông Vong Xuyên nhiều lần.
-
-    '
+  text: |
+    Sau chính điện Tiên Vân, giữa mây trắng có hòn đá ba mặt, chân đá chi chít tên người khắc từ thuở Trung Châu. Người giữ đền nói đá chỉ hiện bóng cho kẻ đã qua sông Vong Xuyên nhiều lần.
   choices:
   - text: Nhìn thẳng vào ba mặt đá
     requires:
@@ -3546,10 +3503,8 @@
     not_flag: di_bao_xong_cuu_u_hoang_hoa
     dia_danh:
     - dd.bi_canh_con_son_huyen_mon
-  text: 'Mộ nằm giữa đất Hồ tộc mà cáo không dám tới gần: chôn ở đây là Hổ Hoàng, tướng của Yêu Hoàng ngày Đoạn Thiên. Trong
-    huyệt, lửa đen cháy trên bộ xương hổ dài ba trượng, quanh xương lởn vởn bóng cọp trắng.
-
-    '
+  text: |
+    Mộ nằm giữa đất Hồ tộc mà cáo không dám tới gần: chôn ở đây là Hổ Hoàng, tướng của Yêu Hoàng ngày Đoạn Thiên. Trong huyệt, lửa đen cháy trên bộ xương hổ dài ba trượng, quanh xương lởn vởn bóng cọp trắng.
   choices:
   - text: Đoạt lửa trên xương
     effects:
@@ -3607,10 +3562,8 @@
     not_flag: di_bao_xong_doan_thien_chien_ky
     dia_danh:
     - dd.dao_ngoc_vung
-  text: 'Giữa Kiếm Đài cắm một lá cờ cháy xém, gió lớn mà cờ không lay. Dân quan ải treo đèn đỏ quanh chân đài, bảo đêm nào
-    cũng thấy bóng giáp trụ đứng giữ cán cờ.
-
-    '
+  text: |
+    Giữa Kiếm Đài cắm một lá cờ cháy xém, gió lớn mà cờ không lay. Dân quan ải treo đèn đỏ quanh chân đài, bảo đêm nào cũng thấy bóng giáp trụ đứng giữ cán cờ.
   choices:
   - text: Nhổ lá cờ lên
     effects:
@@ -3668,10 +3621,8 @@
     not_flag: di_bao_xong_luan_hoi_chan_kinh
     dia_danh:
     - dd.nui_ham_lon
-  text: 'Tầng chót Hồn Tháp có một bộ xương ngồi kiết già, môi răng còn mấp máy như đang tụng kinh mà không ra tiếng. Dân
-    Viêm bảo ai đọc được khẩu hình ấy thì kinh theo người qua cả bát canh Mạnh Bà.
-
-    '
+  text: |
+    Tầng chót Hồn Tháp có một bộ xương ngồi kiết già, môi răng còn mấp máy như đang tụng kinh mà không ra tiếng. Dân Viêm bảo ai đọc được khẩu hình ấy thì kinh theo người qua cả bát canh Mạnh Bà.
   choices:
   - text: Ngồi đối diện, đọc khẩu hình
     check:
@@ -3732,10 +3683,8 @@
     not_flag: di_bao_xong_van_kiep_hon_dang
     dia_danh:
     - dd.dong_thien_cung
-  text: 'Đáy U Điện tối đặc, chỉ một ngọn đèn xanh cháy không dầu không bấc. U Minh Quỷ Mẫu ôm đèn trong lòng như ôm con,
-    vừa đung đưa vừa hát ru, bụng nó vọng ra tiếng trẻ khóc.
-
-    '
+  text: |
+    Đáy U Điện tối đặc, chỉ một ngọn đèn xanh cháy không dầu không bấc. U Minh Quỷ Mẫu ôm đèn trong lòng như ôm con, vừa đung đưa vừa hát ru, bụng nó vọng ra tiếng trẻ khóc.
   choices:
   - text: Giật lấy ngọn đèn
     effects:
@@ -3795,10 +3744,8 @@
     not_flag: di_bao_xong_can_khon_gioi
     dia_danh:
     - dd.tam_coc
-  text: 'Lan Đài xưa là kho sách Trung Châu, giờ chỉ còn giá đá đổ. Bộ xương người giữ kho ngồi giữa đài, ngón tay đeo chiếc
-    nhẫn sáng như mới. Trước mặt nó, một khôi lỗi ba trượng vẫn đứng gác.
-
-    '
+  text: |
+    Lan Đài xưa là kho sách Trung Châu, giờ chỉ còn giá đá đổ. Bộ xương người giữ kho ngồi giữa đài, ngón tay đeo chiếc nhẫn sáng như mới. Trước mặt nó, một khôi lỗi ba trượng vẫn đứng gác.
   choices:
   - text: Vượt qua khôi lỗi lấy nhẫn
     effects:
@@ -3857,10 +3804,8 @@
     not_flag: di_bao_xong_nghich_menh_dan
     dia_danh:
     - dd.hoang_sa
-  text: 'Giữa Vạn Đan Trủng có một nấm mồ tuyết không đọng, hơi nóng bốc lên như lò đan. Chủ mộ là đan sư luyện xong viên
-    đan cướp thọ trời, chưa kịp uống đã chết, thây hóa Hạn Bạt.
-
-    '
+  text: |
+    Giữa Vạn Đan Trủng có một nấm mồ tuyết không đọng, hơi nóng bốc lên như lò đan. Chủ mộ là đan sư luyện xong viên đan cướp thọ trời, chưa kịp uống đã chết, thây hóa Hạn Bạt.
   choices:
   - text: Đào mộ đoạt đan
     effects:
@@ -3918,10 +3863,8 @@
     not_flag: di_bao_xong_hon_nguyen_dan_dinh
     dia_danh:
     - dd.nui_soc_son
-  text: 'Đất Xích Trủng đỏ như than hồng. Giữa mộ, một cái đỉnh ba chân cháy lửa xanh, khói đan bốc lên thơm ngọt; bóng một
-    lão đan sư bằng lửa vẫn cúi người canh lò, tay quạt không ngừng.
-
-    '
+  text: |
+    Đất Xích Trủng đỏ như than hồng. Giữa mộ, một cái đỉnh ba chân cháy lửa xanh, khói đan bốc lên thơm ngọt; bóng một lão đan sư bằng lửa vẫn cúi người canh lò, tay quạt không ngừng.
   choices:
   - text: Nhấc đỉnh khỏi bệ
     effects:
@@ -3980,10 +3923,8 @@
     not_flag: di_bao_xong_tu_bao_bon
     dia_danh:
     - dd.dao_cai_bau
-  text: 'Kim Đao Điện xưa là nơi thương hội Trung Châu thờ thần tài. Trên bàn thờ chất cả nghìn cái chậu đồng giống hệt nhau;
-    cấm chế dưới sàn chỉ cho lấy đúng một cái, lấy nhầm thì phải chuộc mới ra được.
-
-    '
+  text: |
+    Kim Đao Điện xưa là nơi thương hội Trung Châu thờ thần tài. Trên bàn thờ chất cả nghìn cái chậu đồng giống hệt nhau; cấm chế dưới sàn chỉ cho lấy đúng một cái, lấy nhầm thì phải chuộc mới ra được.
   choices:
   - text: Dò từng chậu, chọn một
     cap_viec: 4
@@ -4050,15 +3991,12 @@
     not_flag: di_bao_xong_do_hon_linh
     dia_danh:
     - dd.linh_son_tho_hoa
-  text: 'Trong Băng Hồn Trủng, hàng trăm bóng người đông cứng trong băng, mặt cùng hướng về một góc. Góc ấy treo một cái chuông
-    đồng nhỏ, thỉnh thoảng tự rung một tiếng, mỗi tiếng lại có một bóng trong băng mờ đi.
-
-    '
+  text: |
+    Trong Băng Hồn Trủng, hàng trăm bóng người đông cứng trong băng, mặt cùng hướng về một góc. Góc ấy treo một cái chuông đồng nhỏ, thỉnh thoảng tự rung một tiếng, mỗi tiếng lại có một bóng trong băng mờ đi.
   choices:
   - text: Gỡ chuông xuống
     effects:
-    - log: Chuông vừa rời móc, mọi bóng trong băng cùng quay mặt về phía ngươi. Băng nứt, oán hồn trào ra thành một khối sương
-        đen.
+    - log: Chuông vừa rời móc, mọi bóng trong băng cùng quay mặt về phía ngươi. Băng nứt, oán hồn trào ra thành một khối sương đen.
     - combat: enemy.van_oan_quy
       overlord: true
       muc: boss
@@ -4118,10 +4056,8 @@
       vai: ngu_phu
       pham: true
       goi: tieu
-  text: '{be.hoa} trói được một con chim non lông trắng như tuyết, to bằng con ngỗng, định đem bán. Trên vách đá {dia_danh},
-    chim mẹ sải cánh rộng hơn mái nhà lượn mãi không đi, tiếng kêu rít như dao cạo.
-
-    '
+  text: |
+    {be.hoa} trói được một con chim non lông trắng như tuyết, to bằng con ngỗng, định đem bán. Trên vách đá {dia_danh}, chim mẹ sải cánh rộng hơn mái nhà lượn mãi không đi, tiếng kêu rít như dao cạo.
   choices:
   - text: Trả 10 linh thạch, thả chim
     requires:
@@ -4182,10 +4118,8 @@
   weight: 3
   limits:
     hoi_chieu_nam: 25
-  text: 'Đêm ở {dia_danh} không gió, giữa hồ vẳng tiếng đàn cổ nhạc, mỗi nốt như sợi tơ rơi xuống nước. Không thuyền, không
-    bóng người, nhưng mỗi nốt đàn, mặt hồ lại gợn một vòng sóng tròn đều như đồng hồ nước.
-
-    '
+  text: |
+    Đêm ở {dia_danh} không gió, giữa hồ vẳng tiếng đàn cổ nhạc, mỗi nốt như sợi tơ rơi xuống nước. Không thuyền, không bóng người, nhưng mỗi nốt đàn, mặt hồ lại gợn một vòng sóng tròn đều như đồng hồ nước.
   choices:
   - text: Ngồi bờ nghe hết khúc
     effects:
@@ -4229,18 +4163,15 @@
   weight: 2
   limits:
     hoi_chieu_nam: 30
-  text: 'Con rùa lớn như sân đình nằm phơi mai bên hồ {dia_danh}, trên lưng cõng một tấm bia đá. Chữ trên bia là tên các đất
-    Trung Châu, mòn gần hết. Thấy ngươi, nó dùng mõm đẩy tới một hòn đá nhọn.
-
-    '
+  text: |
+    Con rùa lớn như sân đình nằm phơi mai bên hồ {dia_danh}, trên lưng cõng một tấm bia đá. Chữ trên bia là tên các đất Trung Châu, mòn gần hết. Thấy ngươi, nó dùng mõm đẩy tới một hòn đá nhọn.
   choices:
   - text: Khắc lại tên đất
     effects:
     - time: 0.3
     - tu_vi: 2
     - lore: lore.trung_chau_quy_nho
-    - log: Ngươi khắc mấy tháng, rùa nằm im không nhúc nhích. Khắc xong tên cuối, nó kêu một tiếng trầm như chuông rồi bò
-        xuống hồ.
+    - log: Ngươi khắc mấy tháng, rùa nằm im không nhúc nhích. Khắc xong tên cuối, nó kêu một tiếng trầm như chuông rồi bò xuống hồ.
     - say:
         text: Người Nam Hải bảo quy tộc còn nhớ ngày đất sụp. Nhớ thay cả những kẻ đã quên.
       if:
@@ -4263,8 +4194,7 @@
       o_binh_canh: true
     effects:
     - time: 0.02
-    - log: Rùa thở một hơi bằng ngươi thở trăm hơi. Ngồi trên lưng nó mấy ngày, nhịp chân khí chậm lại, chỗ tắc cũng chịu
-        nhích.
+    - log: Rùa thở một hơi bằng ngươi thở trăm hơi. Ngồi trên lưng nó mấy ngày, nhịp chân khí chậm lại, chỗ tắc cũng chịu nhích.
     - co_duyen_binh_canh: 0.5
 - id: ev.hd_rung_hac_mua_trang
   kind: su_kien
@@ -4283,10 +4213,8 @@
   weight: 3
   limits:
     moi_run: 1
-  text: 'Đêm ở {dia_danh}, trăng treo thấp giữa vòm lá. Bảy con hạc trắng múa trên bãi trống, không nhạc, cánh xòe rồi khép
-    như bái lạy. Múa xong chúng bay đi, đuôi cánh cùng hướng về phía biển, nơi Trung Châu đã chìm.
-
-    '
+  text: |
+    Đêm ở {dia_danh}, trăng treo thấp giữa vòm lá. Bảy con hạc trắng múa trên bãi trống, không nhạc, cánh xòe rồi khép như bái lạy. Múa xong chúng bay đi, đuôi cánh cùng hướng về phía biển, nơi Trung Châu đã chìm.
   choices:
   - text: Ngồi xem hết điệu
     effects:
@@ -4322,10 +4250,8 @@
   lam_moi: thuong_tru
   limits:
     hoi_chieu_nam: 25
-  text: 'Đêm trên {dia_danh}, vách đá đối diện vọng sang tiếng cười nói, tiếng bát đũa: phiên chợ họp lúc canh ba, nhìn mãi
-    chỉ thấy đá. Ngươi nói một câu, tiếng vọng trả lại đúng câu ấy, bằng giọng người khác.
-
-    '
+  text: |
+    Đêm trên {dia_danh}, vách đá đối diện vọng sang tiếng cười nói, tiếng bát đũa: phiên chợ họp lúc canh ba, nhìn mãi chỉ thấy đá. Ngươi nói một câu, tiếng vọng trả lại đúng câu ấy, bằng giọng người khác.
   choices:
   - text: Lắng nghe, ghi nhớ
     effects:
@@ -4382,10 +4308,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Thư sinh {thu_sinh.ho_ten} chạy xộc vào ngõ, ôm khư khư cuộn giấy, níu áo ngươi: “Đề Tiên khoa do chính quan khảo
-    bán ra!” Sau lưng, bộ khoái {bo_khoai} kéo lê xích sắt: “Chép bán đề thi, tội lưu ba nghìn dặm.”
-
-    '
+  text: |
+    Thư sinh {thu_sinh.ho_ten} chạy xộc vào ngõ, ôm khư khư cuộn giấy, níu áo ngươi: “Đề Tiên khoa do chính quan khảo bán ra!” Sau lưng, bộ khoái {bo_khoai} kéo lê xích sắt: “Chép bán đề thi, tội lưu ba nghìn dặm.”
   choices:
   - text: Chặn bộ khoái lại
     effects:
@@ -4487,10 +4411,8 @@
       canh_gioi:
       - -1
       - 0
-  text: '{dao_binh.ho_ten} tóc bạc nửa đầu, gục bên bụi gai, cổ chân còn vết cùm: “Trưng binh ba năm, ta đã đứng ải mười một
-    năm.” Sau đồi vọng lại tiếng vó ngựa của đồn úy {don_uy}.
-
-    '
+  text: |
+    {dao_binh.ho_ten} tóc bạc nửa đầu, gục bên bụi gai, cổ chân còn vết cùm: “Trưng binh ba năm, ta đã đứng ải mười một năm.” Sau đồi vọng lại tiếng vó ngựa của đồn úy {don_uy}.
   choices:
   - text: Chắn trước mặt đồn binh
     effects:
@@ -4604,10 +4526,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Thương đội của {chu_hang} ở {dia_danh} treo bảng tuyển áp tiêu: mười ngày đường, trả {lt_so.60} linh thạch, khế ước
-    có chứng. Tiêu đầu {tieu_dau} đứng cạnh, mắt đếm từng món trên người ngươi.
-
-    '
+  text: |
+    Thương đội của {chu_hang} ở {dia_danh} treo bảng tuyển áp tiêu: mười ngày đường, trả {lt_so.60} linh thạch, khế ước có chứng. Tiêu đầu {tieu_dau} đứng cạnh, mắt đếm từng món trên người ngươi.
   choices:
   - text: Ký khế, nhận áp tiêu
     check:
@@ -4704,10 +4624,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Trẻ con {dia_danh} ho ra những sợi tơ trắng còn ngọ nguậy. {thim.hoa} bế con chạy tới: “Thầy cúng {thay} bảo thần
-    làng giận, mỗi nhà phải nộp một con gà trống.”
-
-    '
+  text: |
+    Trẻ con {dia_danh} ho ra những sợi tơ trắng còn ngọ nguậy. {thim.hoa} bế con chạy tới: “Thầy cúng {thay} bảo thần làng giận, mỗi nhà phải nộp một con gà trống.”
   choices:
   - text: Đập bàn thờ, vạch mặt lão
     effects:
@@ -4806,7 +4724,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - danh
   cap_viec: 5
   weight: 5
@@ -4818,10 +4736,8 @@
       goi: lao
       gioi: nam
       mau: npc.tan_tu_cao_tham
-  text: 'Thanh Vân Kiếm Tông và Đan Hà Cốc hẹn ngồi lại, lần đầu từ trận tranh linh mạch. Hai bên cần một Hóa Thần không thuộc
-    phe nào làm người chứng thứ hai. {trung.hoa}, người chứng thứ nhất, tìm tới ngươi ở {dia_danh}.
-
-    '
+  text: |
+    Thanh Vân Kiếm Tông và Đan Hà Cốc hẹn ngồi lại, lần đầu từ trận tranh linh mạch. Hai bên cần một Hóa Thần không thuộc phe nào làm người chứng thứ hai. {trung.hoa}, người chứng thứ nhất, tìm tới ngươi ở {dia_danh}.
   choices:
   - text: Nhận ghế người chứng
     effects:
@@ -4846,7 +4762,7 @@
     tinh_chat:
     - co_duyen
     - nguy_hiem
-    chuong:
+    obstacles:
     - sat
   cap_viec: 5
   weight: 5
@@ -4858,10 +4774,8 @@
       goi: co
       gioi: nu
       mau: npc.chan_truyen_dai_tong
-  text: 'Một nữ tu mặc áo Huyết Sát Tông gõ cửa phòng ngươi ở {dia_danh}, xưng là {nghich.ho_ten}. "Ba tháng nữa tông ta tế
-    một thành để kéo thọ cho Lão tổ. Nhà ta ở thành ấy." Nàng vén tay áo: vết roi chưa lành.
-
-    '
+  text: |
+    Một nữ tu mặc áo Huyết Sát Tông gõ cửa phòng ngươi ở {dia_danh}, xưng là {nghich.ho_ten}. "Ba tháng nữa tông ta tế một thành để kéo thọ cho Lão tổ. Nhà ta ở thành ấy." Nàng vén tay áo: vết roi chưa lành.
   choices:
   - text: Hỏi nàng thành nào
     effects:
@@ -4894,7 +4808,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - tinh
   cap_viec: 5
   weight: 5
@@ -4910,11 +4824,8 @@
       from: ten
       goi: lao
       gioi: nam
-  text: 'Linh đường ở {dia_danh} lạnh như hầm băng, quan tài giữa nhà để ngỏ, bên trong trống trơn. {chau.hoa} quỳ cạnh đó,
-    mắt đỏ mà không khóc: sư tổ nàng, trưởng lão Huyền Vũ Môn {lao.ho_ten}, tọa hóa bảy ngày thì đêm qua bị Quỷ Tinh Môn trộm
-    xác đi luyện thi.
-
-    '
+  text: |
+    Linh đường ở {dia_danh} lạnh như hầm băng, quan tài giữa nhà để ngỏ, bên trong trống trơn. {chau.hoa} quỳ cạnh đó, mắt đỏ mà không khóc: sư tổ nàng, trưởng lão Huyền Vũ Môn {lao.ho_ten}, tọa hóa bảy ngày thì đêm qua bị Quỷ Tinh Môn trộm xác đi luyện thi.
   choices:
   - text: Đuổi theo cùng nàng
     effects:
@@ -4939,7 +4850,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - tran
   cap_viec: 5
   weight: 5
@@ -4958,11 +4869,8 @@
       from: ten
       goi: ly_truong
       gioi: nam
-  text: 'Miếu đầu {dia_danh} còn bệ thờ mà mất tượng. {ly.hoa} kể: ba trăm năm nay {xa.hoa} chữa bệnh, gọi mưa cho làng, tháng
-    trước sư Yên Tử Thiền Tự tới bắt bà về Trấn Yêu Tháp. Trong đám sư ấy có một người ở lại, ngồi tụng kinh sám hối trước
-    miếu: sư {tang.ten_rieng}.
-
-    '
+  text: |
+    Miếu đầu {dia_danh} còn bệ thờ mà mất tượng. {ly.hoa} kể: ba trăm năm nay {xa.hoa} chữa bệnh, gọi mưa cho làng, tháng trước sư Yên Tử Thiền Tự tới bắt bà về Trấn Yêu Tháp. Trong đám sư ấy có một người ở lại, ngồi tụng kinh sám hối trước miếu: sư {tang.ten_rieng}.
   choices:
   - text: Hỏi chuyện sư {tang.ten_rieng}
     effects:
@@ -4991,7 +4899,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - tran
   weight: 3
   limits:
@@ -5002,10 +4910,8 @@
       gioi: nam
       goi: lao
       mau: npc.lao_gia
-  text: 'Ngưỡng cửa nhà nào ở {dia_danh} cũng thắp đèn đỏ. {lao.hoa}, lính già cụt tay từng trấn ải, kéo ngươi vào nhà: Huyết
-    Sát Tông giữ một cuốn sổ trận từ năm Huyết Lương, đọc được sẽ biết ba nghìn người năm ấy chết vì đâu.
-
-    '
+  text: |
+    Ngưỡng cửa nhà nào ở {dia_danh} cũng thắp đèn đỏ. {lao.hoa}, lính già cụt tay từng trấn ải, kéo ngươi vào nhà: Huyết Sát Tông giữ một cuốn sổ trận từ năm Huyết Lương, đọc được sẽ biết ba nghìn người năm ấy chết vì đâu.
   choices:
   - text: Hứa lấy sổ về
     effects:
@@ -5028,7 +4934,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - nga
   weight: 3
   limits:
@@ -5042,10 +4948,8 @@
       from: ten
       gioi: nu
       goi: co
-  text: 'Ông từ giữ miếu Xà Nương ở {dia_danh} chết trong miếu, cổ có hai lỗ răng. Hộ pháp {su} của phái trừ tà dẫn võ tăng
-    tới, định ba ngày nữa đốt miếu bắt "yêu xà". Dân làng quỳ kín sân, xin ngươi tra cho rõ.
-
-    '
+  text: |
+    Ông từ giữ miếu Xà Nương ở {dia_danh} chết trong miếu, cổ có hai lỗ răng. Hộ pháp {su} của phái trừ tà dẫn võ tăng tới, định ba ngày nữa đốt miếu bắt "yêu xà". Dân làng quỳ kín sân, xin ngươi tra cho rõ.
   choices:
   - text: Nhận lời tra án
     effects:
@@ -5069,7 +4973,7 @@
     tinh_chat:
     - co_duyen
     - giao_dich
-    chuong:
+    obstacles:
     - tinh
   weight: 3
   limits:
@@ -5080,11 +4984,8 @@
       gioi: nu
       goi: co
       mau: npc.chan_truyen_dai_tong
-  text: 'Nước ngoài {dia_danh} rút xa bất thường, lộ xác thuyền buôn Kim Lân chìm hai mươi năm. {co.hoa} tìm tới, tay cầm
-    khế ước có dấu Vạn Bảo: chồng nàng chết trên thuyền ấy. Nàng chỉ cần xương chồng và rương sắt trong khoang, hàng còn lại
-    chia ngươi bảy phần.
-
-    '
+  text: |
+    Nước ngoài {dia_danh} rút xa bất thường, lộ xác thuyền buôn Kim Lân chìm hai mươi năm. {co.hoa} tìm tới, tay cầm khế ước có dấu Vạn Bảo: chồng nàng chết trên thuyền ấy. Nàng chỉ cần xương chồng và rương sắt trong khoang, hàng còn lại chia ngươi bảy phần.
   choices:
   - text: Ký khế ước với nàng
     effects:
@@ -5108,7 +5009,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - tri_kien
   weight: 3
   limits:
@@ -5122,11 +5023,8 @@
     lao_to:
       from: ten
       gioi: nam
-  text: 'Chuông Huyền Vũ Môn ngân chín tiếng: lão tổ {lao_to.ho_ten} sắp tọa hóa. Cùng đêm ấy, trưởng lão giữ bản đồ mộ lão
-    tổ chết trong thư phòng, bản đồ biến mất. {hau.hoa}, người hầu lão tổ ba trăm năm, tìm tới ngươi: người trong môn ai cũng
-    có phe, chỉ người ngoài mới tra được.
-
-    '
+  text: |
+    Chuông Huyền Vũ Môn ngân chín tiếng: lão tổ {lao_to.ho_ten} sắp tọa hóa. Cùng đêm ấy, trưởng lão giữ bản đồ mộ lão tổ chết trong thư phòng, bản đồ biến mất. {hau.hoa}, người hầu lão tổ ba trăm năm, tìm tới ngươi: người trong môn ai cũng có phe, chỉ người ngoài mới tra được.
   choices:
   - text: Nhận tra án
     effects:
@@ -5152,7 +5050,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - nga
   weight: 3
   limits:
@@ -5162,11 +5060,8 @@
       from: ten
       gioi: nu
       mau: npc.tan_tu_lao_luyen
-  text: 'Đêm ở {dia_danh}, ngọn đèn đỏ trước một hiên nhà tắt rồi thắp lại ba lần: ám hiệu dư đảng Liệt Dương gọi người. {den}
-    kéo ngươi vào sau rèm. Người chép sổ trận của Huyết Sát Tông vừa chết, trước khi chết gửi ra một trang sổ cháy dở. Trên
-    trang có con số ba nghìn.
-
-    '
+  text: |
+    Đêm ở {dia_danh}, ngọn đèn đỏ trước một hiên nhà tắt rồi thắp lại ba lần: ám hiệu dư đảng Liệt Dương gọi người. {den} kéo ngươi vào sau rèm. Người chép sổ trận của Huyết Sát Tông vừa chết, trước khi chết gửi ra một trang sổ cháy dở. Trên trang có con số ba nghìn.
   choices:
   - text: Nhận trang sổ
     effects:
@@ -5203,7 +5098,7 @@
     tinh_chat:
     - co_duyen
     - ky_van
-    chuong:
+    obstacles:
     - danh
   weight: 3
   limits:
@@ -5216,11 +5111,8 @@
       from: ten
       gioi: nu
       mau: npc.chan_truyen_dai_tong
-  text: 'Biển Vọng Hải rút xa bất thường, lộ một mỏm đá có thanh kiếm gãy cắm ngập chuôi. Người ta đồn là kiếm của Thanh Vân
-    Tử, người đứng đầu Ngũ Tổ. Ai giữ kiếm Tổ thì nói được lời Tổ: triều đình muốn đặt vào Thái Miếu, Thanh Vân Kiếm Tông
-    muốn rước về tổ đường. Trong một ngày ngươi nhận hai thiệp mời.
-
-    '
+  text: |
+    Biển Vọng Hải rút xa bất thường, lộ một mỏm đá có thanh kiếm gãy cắm ngập chuôi. Người ta đồn là kiếm của Thanh Vân Tử, người đứng đầu Ngũ Tổ. Ai giữ kiếm Tổ thì nói được lời Tổ: triều đình muốn đặt vào Thái Miếu, Thanh Vân Kiếm Tông muốn rước về tổ đường. Trong một ngày ngươi nhận hai thiệp mời.
   choices:
   - text: Nhận thiệp của khâm sai {quan}
     effects:
@@ -5254,7 +5146,7 @@
     tinh_chat:
     - co_duyen
     - nhan_qua
-    chuong:
+    obstacles:
     - tinh
   weight: 3
   limits:
@@ -5264,11 +5156,8 @@
       from: ten
       gioi: nam
       mau: npc.chan_truyen_dai_tong
-  text: 'Miếu Xà Nương ở {dia_danh} bị đập nát, tượng đá vỡ làm ba. Tăng nhân {tang} của Yên Tử Thiền Tự ngồi giữa đống gạch,
-    tay còn cầm chày, mắt đỏ hoe. Năm xưa hắn là đứa trẻ bị bỏ trước cửa miếu này, Xà Nương nuôi lớn. Đêm qua người của Đằng
-    Cốt Huyết Điện tới, bắt nàng đi lúc miếu vừa sập.
-
-    '
+  text: |
+    Miếu Xà Nương ở {dia_danh} bị đập nát, tượng đá vỡ làm ba. Tăng nhân {tang} của Yên Tử Thiền Tự ngồi giữa đống gạch, tay còn cầm chày, mắt đỏ hoe. Năm xưa hắn là đứa trẻ bị bỏ trước cửa miếu này, Xà Nương nuôi lớn. Đêm qua người của Đằng Cốt Huyết Điện tới, bắt nàng đi lúc miếu vừa sập.
   choices:
   - text: Ngồi xuống hỏi chuyện
     effects:
@@ -5294,7 +5183,7 @@
     tinh_chat:
     - co_duyen
     - giao_dich
-    chuong:
+    obstacles:
     - tran
   weight: 3
   limits:
@@ -5309,11 +5198,8 @@
       from: ten
       gioi: nam
       hieu: true
-  text: 'Vạn Bảo Thương Hội ở {dia_danh} mất tấm hải đồ ghi giờ Triều Khư, đêm Biển Đông rút cạn, lộ cung điện Trung
-    Châu dưới đáy. Kẻ trộm là {tac}, thủy thủ cũ của hội. {chu.hoa} đặt khế ước lên bàn: đòi lại hải đồ, xuống đáy biển cùng
-    hội, đồ vớt được chia ba bảy.
-
-    '
+  text: |
+    Vạn Bảo Thương Hội ở {dia_danh} mất tấm hải đồ ghi giờ Triều Khư, đêm Biển Đông rút cạn, lộ cung điện Trung Châu dưới đáy. Kẻ trộm là {tac}, thủy thủ cũ của hội. {chu.hoa} đặt khế ước lên bàn: đòi lại hải đồ, xuống đáy biển cùng hội, đồ vớt được chia ba bảy.
   choices:
   - text: Ký khế ước
     effects:
@@ -5350,10 +5236,8 @@
       goi: chuong_quy
       mau: npc.buon_lau
       gia_toc: false
-  text: '{lai.hoa} kéo tới một xe đao sắt thường: "Quan ải Lang Lĩnh đang thiếu pháp khí, trả giá cao. Ngươi chỉ cần khắc
-    vài đường linh văn cho sáng. Chém được yêu hay không là việc của lính."
-
-    '
+  text: |
+    {lai.hoa} kéo tới một xe đao sắt thường: "Quan ải Lang Lĩnh đang thiếu pháp khí, trả giá cao. Ngươi chỉ cần khắc vài đường linh văn cho sáng. Chém được yêu hay không là việc của lính."
   choices:
   - text: Khắc văn giả, lấy {lt_so.60} linh thạch
     effects:
@@ -5434,10 +5318,8 @@
       canh_gioi:
       - 0
       - 1
-  text: 'Ngươi vừa bày đan ra sạp, {chap} khoác áo ráng đỏ của Đan Hà Cốc đã gõ quạt lên mặt vải: "Đan không có đan bài, trên
-    đất Thịnh chỉ được bán cho Đan Hà, bảy phần giá." Hai sạp bên cạnh lặng lẽ cúi đầu.
-
-    '
+  text: |
+    Ngươi vừa bày đan ra sạp, {chap} khoác áo ráng đỏ của Đan Hà Cốc đã gõ quạt lên mặt vải: "Đan không có đan bài, trên đất Thịnh chỉ được bán cho Đan Hà, bảy phần giá." Hai sạp bên cạnh lặng lẽ cúi đầu.
   choices:
   - text: Bán cho Đan Hà, giữ mỗi thứ một viên
     effects:
@@ -5452,8 +5334,7 @@
       chi_so: ngo_tinh
       do_kho: '+4'
     success:
-    - log: Luật Thịnh chỉ quản sổ sách, không quản ai bán gì. Hắn không có giấy, mặt đỏ bừng giữa đám đông, gập quạt bỏ đi,
-        ngoái lại nhìn ngươi một cái.
+    - log: Luật Thịnh chỉ quản sổ sách, không quản ai bán gì. Hắn không có giấy, mặt đỏ bừng giữa đám đông, gập quạt bỏ đi, ngoái lại nhìn ngươi một cái.
     - plant_seed:
         loai: oan_han
         doi_tuong: '{chap}'
@@ -5533,10 +5414,8 @@
       goi: chuong_quy
       mau: npc.buon_lau
       gia_toc: false
-  text: '{lai.hoa} mở trạm thu phí ở đường cái, khách buôn lại rẽ lối mòn qua đồi cho khỏi trả. Hắn đặt lên bàn tờ khế ước:
-    "Bày giúp một mê trận chặn lối mòn. Người lạc ba ngày thì tự khắc quay về đường cái."
-
-    '
+  text: |
+    {lai.hoa} mở trạm thu phí ở đường cái, khách buôn lại rẽ lối mòn qua đồi cho khỏi trả. Hắn đặt lên bàn tờ khế ước: "Bày giúp một mê trận chặn lối mòn. Người lạc ba ngày thì tự khắc quay về đường cái."
   choices:
   - text: Ký khế, khắc mê trận
     requires:
@@ -5551,8 +5430,7 @@
       if: luyen_thanh
     - nghiep: 1
       if: luyen_thanh
-    - log: Trận lên, lối mòn quẩn thành vòng. Tháng sau người ta khiêng ra một lão bán muối, chết đói ngay dưới gốc cây cách
-        đường cái nửa dặm.
+    - log: Trận lên, lối mòn quẩn thành vòng. Tháng sau người ta khiêng ra một lão bán muối, chết đói ngay dưới gốc cây cách đường cái nửa dặm.
       if: luyen_thanh
     - linh_thach: 12
       if:
@@ -5573,8 +5451,7 @@
         cua_so_nam:
         - 10
         - 50
-    - log: Ngươi cắm cờ cho đủ dáng, nét trận bỏ trống ở giữa. Khách buôn vẫn qua đồi như cũ, khi {lai} hiểu ra thì ngươi
-        đã đi xa.
+    - log: Ngươi cắm cờ cho đủ dáng, nét trận bỏ trống ở giữa. Khách buôn vẫn qua đồi như cũ, khi {lai} hiểu ra thì ngươi đã đi xa.
     failure:
     - time: 0.02
     - log: '{lai.hoa} cũng biết chút trận văn, nhìn cờ là hiểu. Hắn đòi lại tiền cọc, sai người tiễn ngươi ra cổng trấn.'
@@ -5616,10 +5493,8 @@
       - 0
       theo_nguoi_choi: true
       theo_dia_hinh: false
-  text: 'Sư trừ tà vừa phá miếu Xà Nương ở {dia_danh}, xác rắn thần dài ba trượng nằm giữa sân. {de_tu}, đệ tử Huyết Sương
-    Thi Tông, tới đòi mang xác đi. {lao.hoa} giữ miếu quỳ chắn trước xác, xin để làng chôn cất.
-
-    '
+  text: |
+    Sư trừ tà vừa phá miếu Xà Nương ở {dia_danh}, xác rắn thần dài ba trượng nằm giữa sân. {de_tu}, đệ tử Huyết Sương Thi Tông, tới đòi mang xác đi. {lao.hoa} giữ miếu quỳ chắn trước xác, xin để làng chôn cất.
   choices:
   - text: Giúp thi tông khiêng xác
     effects:
@@ -5693,10 +5568,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Cháu nội {thim} ở {dia_danh} bụng trương như trống, đêm nào cũng nôn ra sâu đen. {co_su} ngồi giữa sân đòi ba mẫu
-    ruộng mới chịu giải cổ, thấy ngươi thì cười: "{co_su.xung_ho_hoa} có căn cơ. Theo ta ba tháng, ta dạy nuôi cổ."
-
-    '
+  text: |
+    Cháu nội {thim} ở {dia_danh} bụng trương như trống, đêm nào cũng nôn ra sâu đen. {co_su} ngồi giữa sân đòi ba mẫu ruộng mới chịu giải cổ, thấy ngươi thì cười: "{co_su.xung_ho_hoa} có căn cơ. Theo ta ba tháng, ta dạy nuôi cổ."
   choices:
   - text: Theo học, đổi lấy đứa bé
     check:
@@ -5758,11 +5631,8 @@
       pham: true
       goi: lao
       mau: npc.chu_nha_minh
-  text: 'Bão tuyết đổ xuống {dia_danh}. Một cánh cửa đá mở ra, ông chủ nhà râu bạc phất tay gọi ngươi vào, không hỏi tên.
-    Người trong xóm gọi ông là {chu_nha}. Theo luật khách của Nam Hải, khách vào nhà được che chở ba ngày. Trong nhà, không
-    ai được động tới khách.
-
-    '
+  text: |
+    Bão tuyết đổ xuống {dia_danh}. Một cánh cửa đá mở ra, ông chủ nhà râu bạc phất tay gọi ngươi vào, không hỏi tên. Người trong xóm gọi ông là {chu_nha}. Theo luật khách của Nam Hải, khách vào nhà được che chở ba ngày. Trong nhà, không ai được động tới khách.
   choices:
   - text: Vào trú, ngồi bên bếp lửa
     effects:
@@ -5844,11 +5714,8 @@
       pham: true
       goi: lao
       mau: npc.chu_nha_minh
-  text: 'Ngươi trú đêm ở trang trại của {chu_nha} gần {dia_danh}. Nửa đêm có tiếng gõ cửa: {ke_bam}, một {ke_thu} đã bám theo
-    ngươi mấy ngày nay, cũng xin trú. Chủ nhà mở cửa. Hắn ngồi xuống phía bên kia bếp lửa, mỉm cười. Luật khách: trong nhà,
-    không ai được ra tay.
-
-    '
+  text: |
+    Ngươi trú đêm ở trang trại của {chu_nha} gần {dia_danh}. Nửa đêm có tiếng gõ cửa: {ke_bam}, một {ke_thu} đã bám theo ngươi mấy ngày nay, cũng xin trú. Chủ nhà mở cửa. Hắn ngồi xuống phía bên kia bếp lửa, mỉm cười. Luật khách: trong nhà, không ai được ra tay.
   choices:
   - text: Chờ sáng, ra khỏi cửa rồi tính
     effects:
@@ -5885,8 +5752,7 @@
     - npc_relation:
         npc: '{chu_nha}'
         gia_tri: -10
-    - log: '{chu_nha} không nói một lời, chỉ mở cửa chỉ ra ngoài tuyết. Ở Nam Hải, giết người trong nhà người ta là trọng
-        tội.'
+    - log: '{chu_nha} không nói một lời, chỉ mở cửa chỉ ra ngoài tuyết. Ở Nam Hải, giết người trong nhà người ta là trọng tội.'
   - text: Nhờ chủ nhà phân xử
     effects:
     - time: 0.005
@@ -5922,10 +5788,8 @@
     quan_dai:
       from: ten
       gioi: nam
-  text: 'Quan giữ đài ở {dia_danh} là {quan_dai}, chặn ngươi lại, lật sổ: "Ở Nam Hải đã lâu. Tu sĩ ở đây là binh, binh có
-    tông hay không có tông thì cũng đi tuần biên. Một năm. Từ chối thì rời khỏi Nam Hải."
-
-    '
+  text: |
+    Quan giữ đài ở {dia_danh} là {quan_dai}, chặn ngươi lại, lật sổ: "Ở Nam Hải đã lâu. Tu sĩ ở đây là binh, binh có tông hay không có tông thì cũng đi tuần biên. Một năm. Từ chối thì rời khỏi Nam Hải."
   choices:
   - text: Nhận lệnh tuần biên (1 năm)
     effects:
@@ -6003,11 +5867,8 @@
     giu_mieu:
       from: ten
       goi: lao
-  text: 'Ở {dia_danh} có một miếu đá đen thờ Huyền Vũ: rùa đội núi, rắn quấn quanh mai. Không có tượng người, không có câu
-    đối. Người tới lạy không thắp hương, chỉ đặt một hòn đá lên đống đá trước miếu. Người giữ miếu là {giu_mieu}, ngồi im
-    như một hòn đá khác.
-
-    '
+  text: |
+    Ở {dia_danh} có một miếu đá đen thờ Huyền Vũ: rùa đội núi, rắn quấn quanh mai. Không có tượng người, không có câu đối. Người tới lạy không thắp hương, chỉ đặt một hòn đá lên đống đá trước miếu. Người giữ miếu là {giu_mieu}, ngồi im như một hòn đá khác.
   choices:
   - text: Đặt một hòn đá, lạy ba lạy
     effects:
@@ -6073,8 +5934,7 @@
         can_cot: 1
       if:
         node_flag: phuc.cc_mieu_huyen_vu
-    - log: '{giu_mieu.hoa} mở cửa hậu miếu, chỗ người Huyền Vũ Môn ngồi. Đá đen ở đây lạnh sâu, một năm bằng mấy năm ngoài
-        sân.'
+    - log: '{giu_mieu.hoa} mở cửa hậu miếu, chỗ người Huyền Vũ Môn ngồi. Đá đen ở đây lạnh sâu, một năm bằng mấy năm ngoài sân.'
   - text: Đi
     effects: []
 - id: ev.minh_rua_mac_can
@@ -6105,11 +5965,8 @@
       from: ten
       gioi: nam
       hieu: true
-  text: 'Ven {dia_danh}, một con rùa già to như cái cối xay mắc kẹt giữa hai tảng băng, mai phủ rêu xanh. Bọn thợ săn phương
-    nam của {tho_san} đang mài dao: "Mai rùa trăm năm, đem về Gia Định bán được cả trăm linh thạch." Người Nam Hải đi ngang
-    qua đều cúi đầu tránh đi. Họ thờ Huyền Vũ. Họ không giết rùa.
-
-    '
+  text: |
+    Ven {dia_danh}, một con rùa già to như cái cối xay mắc kẹt giữa hai tảng băng, mai phủ rêu xanh. Bọn thợ săn phương nam của {tho_san} đang mài dao: "Mai rùa trăm năm, đem về Gia Định bán được cả trăm linh thạch." Người Nam Hải đi ngang qua đều cúi đầu tránh đi. Họ thờ Huyền Vũ. Họ không giết rùa.
   choices:
   - text: Đuổi thợ săn, đẩy rùa về biển
     effects:
@@ -6133,8 +5990,7 @@
         huyen_vu: 3
         toc_giao: 3
       if: won
-    - log: Ngươi ghé vai đẩy tảng băng. Rùa trườn xuống nước, chậm rãi quay đầu nhìn ngươi. Mắt nó già hơn mọi thứ ngươi từng
-        thấy.
+    - log: Ngươi ghé vai đẩy tảng băng. Rùa trườn xuống nước, chậm rãi quay đầu nhìn ngươi. Mắt nó già hơn mọi thứ ngươi từng thấy.
       if: won
     - log: Dao đã cắm vào khe mai. Tiếng búa gõ băng vọng tới tận chiều.
       if:
@@ -6156,8 +6012,7 @@
     - danh_vong:
         huyen_vu: 2
         toc_giao: 2
-    - log: '{tho_san} đánh rơi con dao trên băng, kéo cả bọn chạy không ngoái lại. Ngươi đẩy rùa xuống nước, nó lặn đi chậm
-        như một ngọn đồi chìm.'
+    - log: '{tho_san} đánh rơi con dao trên băng, kéo cả bọn chạy không ngoái lại. Ngươi đẩy rùa xuống nước, nó lặn đi chậm như một ngọn đồi chìm.'
   - text: Chung tay với thợ săn, lấy phần yêu đan
     effects:
     - add_item: item.yeu_dan_2
@@ -6192,10 +6047,8 @@
       from: ten
       goi: lao
       mau: npc.linh_giu_dai
-  text: 'Trên đồi sau {dia_danh} là một đài canh đá đen, lửa cháy suốt đêm. {linh_gia}, người lính già giữ đài, thấy ngươi
-    ngước nhìn, gật đầu một cái. Ở Nam Hải, thế nghĩa là "lên đi".
-
-    '
+  text: |
+    Trên đồi sau {dia_danh} là một đài canh đá đen, lửa cháy suốt đêm. {linh_gia}, người lính già giữ đài, thấy ngươi ngước nhìn, gật đầu một cái. Ở Nam Hải, thế nghĩa là "lên đi".
   choices:
   - text: Lên đài, phóng thần thức nhìn về biên ải
     effects:
@@ -6219,8 +6072,7 @@
         cua_so_nam:
         - 10
         - 60
-    - log: Nửa năm, hai người nói với nhau chưa tới mười câu. Lúc ngươi đi, ông đưa cho ngươi túi linh thạch và một cái gật
-        đầu.
+    - log: Nửa năm, hai người nói với nhau chưa tới mười câu. Lúc ngươi đi, ông đưa cho ngươi túi linh thạch và một cái gật đầu.
   - text: Đi tiếp
     effects: []
 - id: ev.minh_ro_tien_co
@@ -6247,10 +6099,8 @@
       vai: tre_con
       gioi: nam
       goi: tieu
-  text: '{tieu.hoa} ôm rổ tiền đồng xanh rỉ, vừa bới dưới lớp băng ven {dia_danh}, mũi đỏ vì lạnh. "Tiền từ thời Trung Châu
-    chưa chìm đấy {xung_ho}. Người phương nam mua từng đồng."
-
-    '
+  text: |
+    {tieu.hoa} ôm rổ tiền đồng xanh rỉ, vừa bới dưới lớp băng ven {dia_danh}, mũi đỏ vì lạnh. "Tiền từ thời Trung Châu chưa chìm đấy {xung_ho}. Người phương nam mua từng đồng."
   choices:
   - text: Mua một đồng
     effects:
@@ -6300,10 +6150,8 @@
       pham: true
       goi: ba
       mau: npc.ban_hang_rong
-  text: 'Mùa đông, cả {dia_danh} dồn vào một gian nhà đá, đốt chung một lò cho đỡ tốn củi. Ai muốn ngồi gần lửa thì góp một
-    bó. {ba.hoa} bán bánh đầu xóm giữ lò, ho sù sụ trong góc.
-
-    '
+  text: |
+    Mùa đông, cả {dia_danh} dồn vào một gian nhà đá, đốt chung một lò cho đỡ tốn củi. Ai muốn ngồi gần lửa thì góp một bó. {ba.hoa} bán bánh đầu xóm giữ lò, ho sù sụ trong góc.
   choices:
   - text: Góp bó củi, ngồi sưởi
     effects:
@@ -6360,10 +6208,8 @@
       pham: true
       goi: lao
       gioi: nam
-  text: 'Trời chưa sáng, đàn ông {dia_danh} ra bãi sau đục băng, cởi trần nhảy xuống. {lao.hoa} tóc bạc ngâm lâu nhất, hơi
-    thở phả thành khói: "Nước này rèn xương. Xuống không?"
-
-    '
+  text: |
+    Trời chưa sáng, đàn ông {dia_danh} ra bãi sau đục băng, cởi trần nhảy xuống. {lao.hoa} tóc bạc ngâm lâu nhất, hơi thở phả thành khói: "Nước này rèn xương. Xuống không?"
   choices:
   - text: Cởi áo nhảy xuống
     check:
@@ -6413,10 +6259,8 @@
       from: ten
       goi: tieu
       mau: npc.tre_linh_can
-  text: 'Giữa sân đá {dia_danh}, lũ trẻ cầm giáo gỗ đâm vào bù nhìn rơm. Ở Nam Hải, biết đi là biết cầm giáo. {be.hoa} đâm
-    trượt mãi, nhưng lần nào trượt, rơm cũng lay như có gió thổi.
-
-    '
+  text: |
+    Giữa sân đá {dia_danh}, lũ trẻ cầm giáo gỗ đâm vào bù nhìn rơm. Ở Nam Hải, biết đi là biết cầm giáo. {be.hoa} đâm trượt mãi, nhưng lần nào trượt, rơm cũng lay như có gió thổi.
   choices:
   - text: Chỉ nó cách thở khi đâm
     requires:
@@ -6477,10 +6321,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Ở Nam Hải, muốn cưới vợ phải đặt trước cửa nhà gái một tấm da yêu thú tự tay săn. {trai} hỏi cưới đã hai mùa tuyết,
-    vẫn tay trắng. Hắn mài giáo: "Khe bắc có con {yeu_thu}. Đi cùng ta không?"
-
-    '
+  text: |
+    Ở Nam Hải, muốn cưới vợ phải đặt trước cửa nhà gái một tấm da yêu thú tự tay săn. {trai} hỏi cưới đã hai mùa tuyết, vẫn tay trắng. Hắn mài giáo: "Khe bắc có con {yeu_thu}. Đi cùng ta không?"
   choices:
   - text: Cùng hắn vào khe săn
     effects:
@@ -6563,10 +6405,8 @@
       pham: true
       goi: lao
       mau: npc.lao_gia
-  text: '{lao.hoa} chặn ngươi ở cổng {dia_danh}, hai tay đưa gói thịt khô: hôm qua ngươi đỡ hộ lão xe củi lật. "Người Bắc
-    Minh không để nợ qua đêm. Không nhận thì ta khắc lên cột nhà, nợ tới đời con."
-
-    '
+  text: |
+    {lao.hoa} chặn ngươi ở cổng {dia_danh}, hai tay đưa gói thịt khô: hôm qua ngươi đỡ hộ lão xe củi lật. "Người Bắc Minh không để nợ qua đêm. Không nhận thì ta khắc lên cột nhà, nợ tới đời con."
   choices:
   - text: Nhận gói thịt khô
     effects:
@@ -6609,10 +6449,8 @@
     linh:
       from: ten
       gioi: nam
-  text: '{linh} ngồi một mình trong quán, bát rượu chưa đụng. Hắn quê bên kia Ngao Dương, sang bờ này giữ đài đã sáu năm,
-    thuyền về một năm hai chuyến. Trên bàn là lá thư viết dở, chữ gạch nhiều hơn chữ còn.
-
-    '
+  text: |
+    {linh} ngồi một mình trong quán, bát rượu chưa đụng. Hắn quê bên kia Ngao Dương, sang bờ này giữ đài đã sáu năm, thuyền về một năm hai chuyến. Trên bàn là lá thư viết dở, chữ gạch nhiều hơn chữ còn.
   choices:
   - text: Viết thư hộ hắn
     effects:
@@ -6633,8 +6471,7 @@
   - text: Mời hắn một vò rượu
     effects:
     - nghe_tin: 2
-    - log: Rượu vào, hắn kể chuyện bên kia biển, chuyện thuyền tuần, chuyện thế gia nào đang nói chuyện với ai. Người Minh
-        say mới nói nhiều.
+    - log: Rượu vào, hắn kể chuyện bên kia biển, chuyện thuyền tuần, chuyện thế gia nào đang nói chuyện với ai. Người Minh say mới nói nhiều.
   - text: Để hắn ngồi yên
     effects: []
 - id: ev.minh_dong_da_do
@@ -6667,10 +6504,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Sáng ra, đống đá trước miếu Huyền Vũ ở {dia_danh} đổ sập. Dân quỳ kín sân, thì thầm Lão tổ sắp tọa hóa. {giu.hoa}
-    giữ miếu kéo ngươi ra sau: "Đá không tự đổ. Đêm qua có dấu chân đi về bãi mộ lính tuần biên."
-
-    '
+  text: |
+    Sáng ra, đống đá trước miếu Huyền Vũ ở {dia_danh} đổ sập. Dân quỳ kín sân, thì thầm Lão tổ sắp tọa hóa. {giu.hoa} giữ miếu kéo ngươi ra sau: "Đá không tự đổ. Đêm qua có dấu chân đi về bãi mộ lính tuần biên."
   choices:
   - text: Lần theo dấu chân
     effects:
@@ -6757,10 +6592,8 @@
       - 0
       - 0
       theo_dia_hinh: false
-  text: 'Đệ tử Ngân Hạc Kiếm Tông xuống núi phải thắng đủ trăm trận mới được về. {de_tu} đã thắng chín mươi chín, gác kiếm
-    lên bàn quán chặn lối ngươi. "Trận cuối. Ai thua trả {lt.3} linh thạch."
-
-    '
+  text: |
+    Đệ tử Ngân Hạc Kiếm Tông xuống núi phải thắng đủ trăm trận mới được về. {de_tu} đã thắng chín mươi chín, gác kiếm lên bàn quán chặn lối ngươi. "Trận cuối. Ai thua trả {lt.3} linh thạch."
   choices:
   - text: Nhận đấu
     requires:
@@ -6842,10 +6675,8 @@
       pham: true
       goi: lao
       gioi: nam
-  text: 'Sông ở {dia_danh} đóng băng dày ba thước, thuyền muối kẹt giữa dòng. {lao.hoa} vác búa tạ đi trước mũi thuyền, mỗi
-    bước một nhát, vết nứt chạy tới tận bờ bên kia. "Có sức thì cầm búa. Hết ngày trả {lt_so.2} linh thạch."
-
-    '
+  text: |
+    Sông ở {dia_danh} đóng băng dày ba thước, thuyền muối kẹt giữa dòng. {lao.hoa} vác búa tạ đi trước mũi thuyền, mỗi bước một nhát, vết nứt chạy tới tận bờ bên kia. "Có sức thì cầm búa. Hết ngày trả {lt_so.2} linh thạch."
   choices:
   - text: Cầm búa phá băng
     check:
@@ -6894,10 +6725,8 @@
       pham: true
       goi: dai_thuc
       gioi: nam
-  text: 'Biển trước {dia_danh} đóng băng dày ba gang, người làng đục lỗ thả câu xuống nước đen. Dây của {chu} bỗng căng như
-    dây cung, kéo cả người hắn trượt về phía lỗ băng.
-
-    '
+  text: |
+    Biển trước {dia_danh} đóng băng dày ba gang, người làng đục lỗ thả câu xuống nước đen. Dây của {chu} bỗng căng như dây cung, kéo cả người hắn trượt về phía lỗ băng.
   choices:
   - text: Nắm dây kéo cùng
     check:
@@ -6958,10 +6787,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Ba cỗ xe trượt chở than và muối lên đài canh, ngựa sùi bọt trên dốc tuyết. {doi.hoa} cầm đầu đoàn chặn ngươi lại:
-    "Đêm qua có con {yeu_thu} bám theo. Đi cùng một quãng, đài trả công."
-
-    '
+  text: |
+    Ba cỗ xe trượt chở than và muối lên đài canh, ngựa sùi bọt trên dốc tuyết. {doi.hoa} cầm đầu đoàn chặn ngươi lại: "Đêm qua có con {yeu_thu} bám theo. Đi cùng một quãng, đài trả công."
   choices:
   - text: Đi cùng đoàn xe
     effects:
@@ -7026,10 +6853,8 @@
       gioi: nam
       gia_toc: false
       mau: npc.buon_lau
-  text: 'Một người nằm co bên vệ đường, râu đóng băng, tay còn ôm gùi hàng. Gùi rách lộ mấy xâu tiền cổ đào dưới băng, thứ
-    phương nam trả giá cao. Thẻ gỗ bên hông khắc tên {khach}. Ngực hắn còn phập phồng.
-
-    '
+  text: |
+    Một người nằm co bên vệ đường, râu đóng băng, tay còn ôm gùi hàng. Gùi rách lộ mấy xâu tiền cổ đào dưới băng, thứ phương nam trả giá cao. Thẻ gỗ bên hông khắc tên {khach}. Ngực hắn còn phập phồng.
   choices:
   - text: Cõng hắn tới trạm gần nhất
     effects:
@@ -7086,10 +6911,8 @@
       - -1
       - 0
       pham_hiem: true
-  text: 'Một mảng vách băng sụp trong đêm, lộ góc mái ngói xanh, đầu đao cong kiểu Trung Châu. Cửa điện tối om, hơi lạnh trong
-    đó buốt hơn băng ngoài trời.
-
-    '
+  text: |
+    Một mảng vách băng sụp trong đêm, lộ góc mái ngói xanh, đầu đao cong kiểu Trung Châu. Cửa điện tối om, hơi lạnh trong đó buốt hơn băng ngoài trời.
   choices:
   - text: Chui vào điện tìm đồ
     check:
@@ -7111,8 +6934,7 @@
     success:
     - time: 0.2
     - tu_vi: 2
-    - log: Văn khắc là một bài khẩu quyết dẫn khí, nét chữ thuận theo kinh mạch người. Đọc tới đâu, linh khí trong người chảy
-        tới đó.
+    - log: Văn khắc là một bài khẩu quyết dẫn khí, nét chữ thuận theo kinh mạch người. Đọc tới đâu, linh khí trong người chảy tới đó.
     failure:
     - time: 0.1
     - log: Chữ cổ quá, đọc mãi chỉ ra vài nét. Ngươi chép lại một đoạn, về sau cũng chẳng hiểu.
@@ -7167,10 +6989,8 @@
       - -1
       - 0
       theo_dia_hinh: false
-  text: 'Một bóng cánh trắng lượn mãi trên đài canh, cao quá tầm tên. Quan giữ đài {quan} ngửa cổ chửi: "Tuyết Bằng dò đường.
-    Nó về báo thì nửa tháng nữa cả đàn xuống. Ngươi bay được, lên kéo nó xuống."
-
-    '
+  text: |
+    Một bóng cánh trắng lượn mãi trên đài canh, cao quá tầm tên. Quan giữ đài {quan} ngửa cổ chửi: "Tuyết Bằng dò đường. Nó về báo thì nửa tháng nữa cả đàn xuống. Ngươi bay được, lên kéo nó xuống."
   choices:
   - text: Ngự khí lên đuổi
     effects:
@@ -7257,11 +7077,8 @@
       from: ten
       goi: tieu
       gioi: nam
-  text: 'Lầu rượu bên bến Ngao Dương, vách gỗ phòng bên mỏng như giấy. {ha_hau.ho_ten} của Hạ Hầu gia đang tiếp một người
-    Lương đeo lệnh bài đỏ máu, xưng là {su_gia.ho_ten}. Câu "khi lão tổ nằm xuống" lọt qua vách hai lần, lẫn trong tiếng tỳ
-    bà.
-
-    '
+  text: |
+    Lầu rượu bên bến Ngao Dương, vách gỗ phòng bên mỏng như giấy. {ha_hau.ho_ten} của Hạ Hầu gia đang tiếp một người Lương đeo lệnh bài đỏ máu, xưng là {su_gia.ho_ten}. Câu "khi lão tổ nằm xuống" lọt qua vách hai lần, lẫn trong tiếng tỳ bà.
   choices:
   - text: Áp tai vào vách nghe tiếp
     check:
@@ -7270,13 +7087,11 @@
     success:
     - flag: lac_dao_vao_cuoc
     - flag: lac_dao_biet_mat_uoc
-    - log: 'Ngươi nghe đủ: Lương giữ nguyên đất cho Hạ Hầu gia, đổi lại mở bến Ngao Dương ngày lão tổ Huyền Vũ tọa hóa. Tiếng
-        tỳ bà ngừng. Cô đàn {ho_nu.ten_rieng} nhìn đúng chỗ ngươi ngồi.'
+    - log: 'Ngươi nghe đủ: Lương giữ nguyên đất cho Hạ Hầu gia, đổi lại mở bến Ngao Dương ngày lão tổ Huyền Vũ tọa hóa. Tiếng tỳ bà ngừng. Cô đàn {ho_nu.ten_rieng} nhìn đúng chỗ ngươi ngồi.'
     - start_chain: chain.lac_dao_thanh
     failure:
     - flag: lac_dao_vao_cuoc
-    - log: Ván sàn dưới chân ngươi kêu một tiếng. Cửa phòng bên mở, {su_gia.ho_ten} mỉm cười nâng chén về phía ngươi, ghi
-        nhớ mặt ngươi.
+    - log: Ván sàn dưới chân ngươi kêu một tiếng. Cửa phòng bên mở, {su_gia.ho_ten} mỉm cười nâng chén về phía ngươi, ghi nhớ mặt ngươi.
     - start_chain: chain.lac_dao_thanh
   - text: Đưa thư sáp đen cho {hoa_ke}
     requires:
@@ -7286,8 +7101,7 @@
     - flag: lac_dao_vao_cuoc
     - flag: lac_dao_biet_mat_uoc
     - linh_thach: 10
-    - log: '{hoa_ke.hoa} đọc thư cha, mắt đỏ hoe, dắt ngươi vào gian chứa rượu sát vách. Ngươi nghe trọn mật ước: Hạ Hầu gia
-        mở bến Ngao Dương cho Lương ngày lão tổ Huyền Vũ tọa hóa.'
+    - log: '{hoa_ke.hoa} đọc thư cha, mắt đỏ hoe, dắt ngươi vào gian chứa rượu sát vách. Ngươi nghe trọn mật ước: Hạ Hầu gia mở bến Ngao Dương cho Lương ngày lão tổ Huyền Vũ tọa hóa.'
     - start_chain: chain.lac_dao_thanh
   - text: Trả tiền rượu, xuống lầu
     effects: []
@@ -7321,11 +7135,8 @@
       from: ten
       goi: lao
       mau: npc.linh_giu_dai
-  text: '{linh_gia.hoa} giữ đài canh ở {dia_danh}, chặn ngươi lại hỏi có đi Lạc Đao Thành không. Lão có phong thư sáp đen
-    cho con trai, hỏa kế một lầu rượu ở bến Ngao Dương bên ấy. "Nó viết Hạ Hầu gia dạo này mua ngựa của người Lương. Ta bảo
-    nó im."
-
-    '
+  text: |
+    {linh_gia.hoa} giữ đài canh ở {dia_danh}, chặn ngươi lại hỏi có đi Lạc Đao Thành không. Lão có phong thư sáp đen cho con trai, hỏa kế một lầu rượu ở bến Ngao Dương bên ấy. "Nó viết Hạ Hầu gia dạo này mua ngựa của người Lương. Ta bảo nó im."
   choices:
   - text: Nhận thư, hứa đưa tận tay
     effects:
@@ -7425,10 +7236,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Tân khoa Tiên khoa năm nay, {tan_khoa}, bước lên tế đàn đọc văn tế hướng ra biển. Trong hàng tế tử áo trắng sau lưng
-    hắn, có một người không cúi đầu khi chiêng nổi.
-
-    '
+  text: |
+    Tân khoa Tiên khoa năm nay, {tan_khoa}, bước lên tế đàn đọc văn tế hướng ra biển. Trong hàng tế tử áo trắng sau lưng hắn, có một người không cúi đầu khi chiêng nổi.
   choices:
   - text: Lao lên chắn trước tế đàn
     effects:
@@ -7511,10 +7320,8 @@
       from: ten
       goi: lao
       mau: npc.lao_dao
-  text: 'Tế xong, người về cả, chỉ còn {lao} đứng ở mép nước, kiếm chưa tra vỏ. Lão không quay đầu: “Ngươi nhìn ra biển, thấy
-    gì?”
-
-    '
+  text: |
+    Tế xong, người về cả, chỉ còn {lao} đứng ở mép nước, kiếm chưa tra vỏ. Lão không quay đầu: “Ngươi nhìn ra biển, thấy gì?”
   choices:
   - text: Đáp rằng thấy một ngọn núi chìm
     check:
@@ -7584,10 +7391,8 @@
       - -1
       - 0
       pham_hiem: true
-  text: 'Tro văn tế vừa rơi xuống, nước biển rút xa trăm trượng, lộ một thanh kiếm gãy cắm ngược trên cát, cán quấn rong.
-    Lễ quan {le_quan} quát: “Đồ của tổ sư, kẻ nào động vào là phạm thượng!”
-
-    '
+  text: |
+    Tro văn tế vừa rơi xuống, nước biển rút xa trăm trượng, lộ một thanh kiếm gãy cắm ngược trên cát, cán quấn rong. Lễ quan {le_quan} quát: “Đồ của tổ sư, kẻ nào động vào là phạm thượng!”
   choices:
   - text: Chạy ra rút kiếm trước khi triều lên
     check:
@@ -7652,10 +7457,8 @@
       from: ten
       goi: chuong_quy
       mau: npc.buon_lau
-  text: 'Dưới cây đèn kéo quân của Vạn Bảo Thương Hội, {chuong_quy} trải khế ước lên bàn: góp vốn một thuyền hàng đi Thương
-    Khư Hải, Đăng hội sau chia lãi. Mực son, có Tài thần làm chứng.
-
-    '
+  text: |
+    Dưới cây đèn kéo quân của Vạn Bảo Thương Hội, {chuong_quy} trải khế ước lên bàn: góp vốn một thuyền hàng đi Thương Khư Hải, Đăng hội sau chia lãi. Mực son, có Tài thần làm chứng.
   choices:
   - text: Ký, góp {lt.3} linh thạch
     requires:
@@ -7689,8 +7492,7 @@
     success:
     - linh_thach:
         bac: 1
-    - log: Dưới dấu son có dòng nhỏ như chân ruồi, thuyền đắm thì người góp vốn gánh nợ. {chuong_quy} cười, dúi cho ngươi
-        túi linh thạch, xin đừng nói to.
+    - log: Dưới dấu son có dòng nhỏ như chân ruồi, thuyền đắm thì người góp vốn gánh nợ. {chuong_quy} cười, dúi cho ngươi túi linh thạch, xin đừng nói to.
     failure:
     - log: Chữ nhỏ như kiến, đọc đến mỏi mắt vẫn không thấy gì lạ. {chuong_quy} kiên nhẫn chờ, quạt phe phẩy.
   - text: Lắc đầu, đi xem đèn
@@ -7718,10 +7520,8 @@
     nguoi_chet:
       from: ten
       gioi: nam
-  text: 'Đêm thả đèn dâng Hải thần, nghìn ngọn đèn trôi ra cửa biển, riêng một ngọn trôi ngược lên. Trên giấy đèn viết: “{nguoi_chet}
-    chết biển, còn nợ 50 linh thạch chưa trả.”
-
-    '
+  text: |
+    Đêm thả đèn dâng Hải thần, nghìn ngọn đèn trôi ra cửa biển, riêng một ngọn trôi ngược lên. Trên giấy đèn viết: “{nguoi_chet} chết biển, còn nợ 50 linh thạch chưa trả.”
   choices:
   - text: Trả nợ thay người chết
     requires:
@@ -7742,8 +7542,7 @@
     effects:
     - linh_thach:
         so: 50
-    - log: Đáy đèn giấu một túi linh thạch, đúng bằng số nợ. Đèn tắt phụt trong tay ngươi, giấy ướt lạnh như da người chết
-        đuối.
+    - log: Đáy đèn giấu một túi linh thạch, đúng bằng số nợ. Đèn tắt phụt trong tay ngươi, giấy ướt lạnh như da người chết đuối.
   - text: Để đèn trôi
     effects: []
 - id: ev.te_quan_thieu_do_cung
@@ -7772,10 +7571,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Mai là Lễ Tế Quan mà bàn thờ ở {dia_danh} còn trống, đội săn ra ải chưa về. Đồn úy {don_uy} gõ chuôi đao vào mâm
-    không: “Lính chết ở ải không ăn chay. Ai mang về một con {yeu_thu}, đồn trả công.”
-
-    '
+  text: |
+    Mai là Lễ Tế Quan mà bàn thờ ở {dia_danh} còn trống, đội săn ra ải chưa về. Đồn úy {don_uy} gõ chuôi đao vào mâm không: “Lính chết ở ải không ăn chay. Ai mang về một con {yeu_thu}, đồn trả công.”
   choices:
   - text: Ra ải săn {yeu_thu}
     effects:
@@ -7854,10 +7651,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Đọc hết danh sách, {lao_binh} không lui mà đọc tiếp, giọng nhỏ hẳn: toàn tên đệ tử Liệt Dương Tông chết ở ải năm
-    xưa. Dưới đài, đồn úy {giam} đã đặt tay lên chuôi đao.
-
-    '
+  text: |
+    Đọc hết danh sách, {lao_binh} không lui mà đọc tiếp, giọng nhỏ hẳn: toàn tên đệ tử Liệt Dương Tông chết ở ải năm xưa. Dưới đài, đồn úy {giam} đã đặt tay lên chuôi đao.
   choices:
   - text: Bước ra chắn trước {giam}
     effects:
@@ -7905,8 +7700,7 @@
         cua_so_nam:
         - 10
         - 60
-    - log: Ngươi đọc lại tên lính triều đình, chân nguyên đẩy giọng vang khắp trường tế. {giam} buông chuôi đao, chỉ còn thấy
-        một lão già lẩm bẩm.
+    - log: Ngươi đọc lại tên lính triều đình, chân nguyên đẩy giọng vang khắp trường tế. {giam} buông chuôi đao, chỉ còn thấy một lão già lẩm bẩm.
     failure:
     - log: Giọng ngươi lạc đi giữa chừng. {giam} kéo {lao_binh} xuống đài, không ai dám nhìn theo.
   - text: Quay mặt đi
@@ -7938,10 +7732,8 @@
       - -1
       - 0
       pham_hiem: true
-  text: 'Nửa đêm sau lễ, thịt yêu thú trên bàn thờ vơi từng miếng, rượu cạn từng chén mà không thấy ai. Trên nền đất trước
-    cổng có dấu giày sắt dẫn ra ải, chỉ có đi, không có về.
-
-    '
+  text: |
+    Nửa đêm sau lễ, thịt yêu thú trên bàn thờ vơi từng miếng, rượu cạn từng chén mà không thấy ai. Trên nền đất trước cổng có dấu giày sắt dẫn ra ải, chỉ có đi, không có về.
   choices:
   - text: Lần theo dấu giày sắt
     check:
@@ -7992,10 +7784,8 @@
       from: ten
       goi: lao
       mau: npc.linh_giu_dai
-  text: 'Lửa trên đài canh sau {dia_danh} tắt đã hai hôm. Tuyết vùi kín cửa đài, bên trong {linh_gia} gõ vào vách đá ba tiếng
-    một, ngày một thưa.
-
-    '
+  text: |
+    Lửa trên đài canh sau {dia_danh} tắt đã hai hôm. Tuyết vùi kín cửa đài, bên trong {linh_gia} gõ vào vách đá ba tiếng một, ngày một thưa.
   choices:
   - text: Đào tuyết, nhóm lại lửa đài
     check:
@@ -8059,10 +7849,8 @@
       pham: true
       goi: lao
       mau: npc.chu_nha_minh
-  text: 'Giữa Đêm Dài, trời bắc {dia_danh} rủ xuống những dải sáng xanh lục, lay như rèm gió. {chu_nha.hoa} nói đó là Huyền
-    Vũ trở mình: ai ngồi dưới đó một đêm sẽ thấy đáy lòng mình.
-
-    '
+  text: |
+    Giữa Đêm Dài, trời bắc {dia_danh} rủ xuống những dải sáng xanh lục, lay như rèm gió. {chu_nha.hoa} nói đó là Huyền Vũ trở mình: ai ngồi dưới đó một đêm sẽ thấy đáy lòng mình.
   choices:
   - text: Ra đồng tuyết tọa thiền tới sáng
     check:
@@ -8070,8 +7858,7 @@
       do_kho: '+4'
     success:
     - tu_vi: 2
-    - log: Gần sáng, dải sáng rủ xuống chạm đỉnh đầu ngươi. Linh khí lạnh trong vắt chảy một vòng chu thiên, không vướng chỗ
-        nào.
+    - log: Gần sáng, dải sáng rủ xuống chạm đỉnh đầu ngươi. Linh khí lạnh trong vắt chảy một vòng chu thiên, không vướng chỗ nào.
     failure:
     - injury: 1
     - log: Lạnh ngấm vào kinh mạch trước khi tâm kịp tĩnh. {chu_nha.hoa} khiêng ngươi vào bếp, lắc đầu.
@@ -8114,10 +7901,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Đêm Dài làm núi hết mồi. Một con {yeu_thu} đã cào tung hai chuồng dê ngoài rào {dia_danh}, đêm nay hẳn quay lại.
-    {lao.hoa} chia đuốc cho từng nhà: “Ai giữ cổng bắc?”
-
-    '
+  text: |
+    Đêm Dài làm núi hết mồi. Một con {yeu_thu} đã cào tung hai chuồng dê ngoài rào {dia_danh}, đêm nay hẳn quay lại. {lao.hoa} chia đuốc cho từng nhà: “Ai giữ cổng bắc?”
   choices:
   - text: Nhận giữ cổng bắc
     effects:
@@ -8201,10 +7986,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Kiệu thần {dia_danh} năm nay tám người khiêng vẫn lảo đảo, rèm kiệu ướt sũng dù trời không mưa. Thấy ngươi nhìn mãi,
-    {thu_tu} giữ miếu ghé tai: “Thần bị thương. Xin {xung_ho} đừng nói gì.”
-
-    '
+  text: |
+    Kiệu thần {dia_danh} năm nay tám người khiêng vẫn lảo đảo, rèm kiệu ướt sũng dù trời không mưa. Thấy ngươi nhìn mãi, {thu_tu} giữ miếu ghé tai: “Thần bị thương. Xin {xung_ho} đừng nói gì.”
   choices:
   - text: Ghé vai khiêng kiệu
     check:
@@ -8284,10 +8067,8 @@
       from: nguoi_o
       dau: true
       goi: ly_truong
-  text: 'Đoàn rước vừa ra đầu làng thì võ tăng {su.ten_rieng} của Yên Tử Thiền Tự chống trượng giữa đường: “Phương trượng
-    có lệnh, cấm rước.” Sau kiệu, {ly_truong} siết cán cờ thần, cả làng không ai lùi.
-
-    '
+  text: |
+    Đoàn rước vừa ra đầu làng thì võ tăng {su.ten_rieng} của Yên Tử Thiền Tự chống trượng giữa đường: “Phương trượng có lệnh, cấm rước.” Sau kiệu, {ly_truong} siết cán cờ thần, cả làng không ai lùi.
   choices:
   - text: Đứng ra đỡ trượng cho làng
     effects:
@@ -8406,10 +8187,8 @@
       - -1
       - 0
       pham_hiem: true
-  text: 'Đêm sau hội, {be} chạy tới kéo áo ngươi: một con rắn trắng đang bò qua từng thửa ruộng, lúa chỗ nó qua đứng thẳng
-    lên. Hết thửa cuối, nó trườn về phía bìa rừng.
-
-    '
+  text: |
+    Đêm sau hội, {be} chạy tới kéo áo ngươi: một con rắn trắng đang bò qua từng thửa ruộng, lúa chỗ nó qua đứng thẳng lên. Hết thửa cuối, nó trườn về phía bìa rừng.
   choices:
   - text: Lặng lẽ bám theo
     check:
@@ -8449,11 +8228,8 @@
     quan_quan:
       from: ten
       gioi: nam
-  text: 'Trước quan nha {dia_danh} dựng một cái bàn đá loang máu khô. Quan quân cụt tay {quan_quan} ngồi sau bàn, bên cạnh
-    là cân đồng. "Yêu bì, yêu đan, yêu cốt. Mang tới thì đổi linh thạch, không hỏi ngươi là ai. Không có thì ra ngoài ải mà
-    kiếm."
-
-    '
+  text: |
+    Trước quan nha {dia_danh} dựng một cái bàn đá loang máu khô. Quan quân cụt tay {quan_quan} ngồi sau bàn, bên cạnh là cân đồng. "Yêu bì, yêu đan, yêu cốt. Mang tới thì đổi linh thạch, không hỏi ngươi là ai. Không có thì ra ngoài ải mà kiếm."
   choices:
   - text: Nộp hết Yêu Bì
     hidden: true
@@ -8541,10 +8317,8 @@
       gioi: nam
       hieu: true
       mau: npc.ke_cuop_luong
-  text: 'Cách quan ải {dia_danh} chừng mười dặm, một {ke_cuop} chặn ngang đường, chẳng buồn che mặt, tự xưng là {cuop}. "Đây
-    là ngoài ải. Trong thành có Huyết lệnh, ngoài này chỉ có đao. Giết ngươi, không ai hỏi. Ngươi giết ta, cũng không ai hỏi."
-
-    '
+  text: |
+    Cách quan ải {dia_danh} chừng mười dặm, một {ke_cuop} chặn ngang đường, chẳng buồn che mặt, tự xưng là {cuop}. "Đây là ngoài ải. Trong thành có Huyết lệnh, ngoài này chỉ có đao. Giết ngươi, không ai hỏi. Ngươi giết ta, cũng không ai hỏi."
   choices:
   - text: Vậy thì đánh
     effects:
@@ -8630,10 +8404,8 @@
     lao_binh:
       from: ten
       goi: lao
-  text: 'Hôm nay ở {dia_danh} cúng lính chết ở ải. Trên bàn thờ không có hoa quả, chỉ có thịt yêu thú nướng và rượu mạnh.
-    {lao_binh}, một lão binh chống thương, đứng đầu hàng, đọc tên người chết suốt một canh giờ không vấp chữ nào.
-
-    '
+  text: |
+    Hôm nay ở {dia_danh} cúng lính chết ở ải. Trên bàn thờ không có hoa quả, chỉ có thịt yêu thú nướng và rượu mạnh. {lao_binh}, một lão binh chống thương, đứng đầu hàng, đọc tên người chết suốt một canh giờ không vấp chữ nào.
   choices:
   - text: Dâng một tấm Yêu Bì làm đồ cúng
     requires:
@@ -8670,8 +8442,7 @@
     - nghe_tin: 2
     - say:
         ai: '{lao_binh}'
-        text: Năm ta mười sáu, thú triều từ Lang Lĩnh tràn ra, cả trấn còn có ba người. Huyết Sát Tông tới muộn ba ngày. Người
-          ta bảo là đường xa. Ta thì không tin.
+        text: Năm ta mười sáu, thú triều từ Lang Lĩnh tràn ra, cả trấn còn có ba người. Huyết Sát Tông tới muộn ba ngày. Người ta bảo là đường xa. Ta thì không tin.
   - text: Đứng xa nhìn
     effects: []
 - id: ev.luong_den_do
@@ -8692,10 +8463,8 @@
     ba_lao:
       from: ten
       goi: ba
-  text: 'Đêm ở {dia_danh}, nhà nào cũng treo một ngọn đèn đỏ nơi ngưỡng cửa. Ngươi để ý thấy vài cây đèn treo lệch, và hướng
-    lệch của chúng hình như không phải tình cờ.
-
-    '
+  text: |
+    Đêm ở {dia_danh}, nhà nào cũng treo một ngọn đèn đỏ nơi ngưỡng cửa. Ngươi để ý thấy vài cây đèn treo lệch, và hướng lệch của chúng hình như không phải tình cờ.
   choices:
   - text: Hỏi {ba_lao} bán bánh đầu ngõ vì sao treo đèn đỏ
     effects:
@@ -8777,10 +8546,8 @@
     doi_truong:
       from: ten
       gioi: nam
-  text: 'Quan binh chặn cổng {dia_danh}, đặt tay từng người lên trắc linh thạch. Tới lượt ngươi, đá sáng lên. Đội trưởng {doi_truong}
-    gật đầu: "Có linh căn. Theo lệ Hoan Thuận, trấn quan ba năm. Mang đồ theo, chiều nay đi."
-
-    '
+  text: |
+    Quan binh chặn cổng {dia_danh}, đặt tay từng người lên trắc linh thạch. Tới lượt ngươi, đá sáng lên. Đội trưởng {doi_truong} gật đầu: "Có linh căn. Theo lệ Hoan Thuận, trấn quan ba năm. Mang đồ theo, chiều nay đi."
   choices:
   - text: Theo đi trấn quan (3 năm)
     effects:
@@ -8860,10 +8627,8 @@
       - -1
       - 0
       theo_dia_hinh: false
-  text: 'Gần {dia_danh}, tiếng chuông của Ngân Chung Kiếm Cung vọng tới từ xa, ba hồi dồn dập: thú triều. Một bầy yêu lang
-    do {yeu_thu} dẫn đầu đang tràn qua cánh đồng, phía trước là một xóm nhỏ chưa kịp chạy.
-
-    '
+  text: |
+    Gần {dia_danh}, tiếng chuông của Ngân Chung Kiếm Cung vọng tới từ xa, ba hồi dồn dập: thú triều. Một bầy yêu lang do {yeu_thu} dẫn đầu đang tràn qua cánh đồng, phía trước là một xóm nhỏ chưa kịp chạy.
   choices:
   - text: Chặn đầu đàn trước cổng xóm
     effects:
@@ -8954,10 +8719,8 @@
       - thuong_nhan
       gioi: nam
       goi: chuong_quy
-  text: 'Ở bến {dia_danh}, {chu_thuyen}, một chủ thuyền béo tốt, mời ngươi hộ hàng một chuyến. Ông ta đẩy tới tờ khế ước đóng
-    dấu Vạn Bảo Thương Hội: "Giao hàng đủ thì {lt.6} linh thạch. Mất hàng thì người hộ tống bồi một phần ba. Có chứng cả đấy."
-
-    '
+  text: |
+    Ở bến {dia_danh}, {chu_thuyen}, một chủ thuyền béo tốt, mời ngươi hộ hàng một chuyến. Ông ta đẩy tới tờ khế ước đóng dấu Vạn Bảo Thương Hội: "Giao hàng đủ thì {lt.6} linh thạch. Mất hàng thì người hộ tống bồi một phần ba. Có chứng cả đấy."
   choices:
   - text: Ký khế, lên đường (1 năm)
     effects:
@@ -9039,11 +8802,8 @@
     thieu_gia:
       from: ten
       goi: cong_tu
-  text: 'Giữa chợ {dia_danh}, {thieu_gia}, một {cong_tu} áo gấm, vung tay, gã phu khuân vác ngã xuống không dậy nữa. Bộ khoái
-    tới, cân túi linh thạch hắn ném ra, ghi vào sổ "tiền mạng: đủ" rồi đi. Ở Gia Định, giết người chỉ phạt tiền. Hắn thấy
-    ngươi nhìn: "Nhìn gì? Mạng ngươi đáng mấy đồng?"
-
-    '
+  text: |
+    Giữa chợ {dia_danh}, {thieu_gia}, một {cong_tu} áo gấm, vung tay, gã phu khuân vác ngã xuống không dậy nữa. Bộ khoái tới, cân túi linh thạch hắn ném ra, ghi vào sổ "tiền mạng: đủ" rồi đi. Ở Gia Định, giết người chỉ phạt tiền. Hắn thấy ngươi nhìn: "Nhìn gì? Mạng ngươi đáng mấy đồng?"
   choices:
   - text: Cho hắn biết mạng mình đắt thế nào
     effects:
@@ -9096,10 +8856,8 @@
   weight: 5
   limits:
     hoi_chieu_nam: 3
-  text: '{dia_danh} đang mở hội Hải thần. Tượng Hải thần sơn son được rước ra bến, ngay sau là tượng Tài thần to gấp đôi.
-    Pháo nổ, thuyền rồng đua nhau ngoài cửa sông. Mấy nhà cái dựng sạp nhận cược ngay trên bến.
-
-    '
+  text: |
+    {dia_danh} đang mở hội Hải thần. Tượng Hải thần sơn son được rước ra bến, ngay sau là tượng Tài thần to gấp đôi. Pháo nổ, thuyền rồng đua nhau ngoài cửa sông. Mấy nhà cái dựng sạp nhận cược ngay trên bến.
   choices:
   - text: Đặt cược một thuyền rồng (10 linh thạch)
     requires:
@@ -9153,11 +8911,8 @@
       - thuong_nhan
       gioi: nam
       hieu: true
-  text: 'Một gã mặt chuột ngồi xuống bàn ngươi ở {dia_danh}, không chào hỏi. Dân ở đây ai cũng biết hắn: {ban_tin}. "Tin tức.
-    Tin thật giá thật, tin rẻ thì... tùy duyên. Ở chỗ khác người ta kể chuyện miễn phí trong trà lâu. Ở Gia Định, lời nói
-    cũng là hàng."
-
-    '
+  text: |
+    Một gã mặt chuột ngồi xuống bàn ngươi ở {dia_danh}, không chào hỏi. Dân ở đây ai cũng biết hắn: {ban_tin}. "Tin tức. Tin thật giá thật, tin rẻ thì... tùy duyên. Ở chỗ khác người ta kể chuyện miễn phí trong trà lâu. Ở Gia Định, lời nói cũng là hàng."
   choices:
   - text: Mua tin thật (30 linh thạch)
     requires:
@@ -9215,11 +8970,8 @@
     so_sach:
       from: ten
       gioi: nam
-  text: 'Trước cửa phân hiệu Vạn Bảo Thương Hội ở {dia_danh}, tiên sinh sổ sách {so_sach} mỉm cười mời ngươi vào uống trà.
-    "{so_sach.xung_ho_hoa} tu hành tất cần vốn. Thương hội cho vay một trăm, mười năm sau trả hai trăm. Khế ước có chứng,
-    đi đâu thương hội cũng tìm được."
-
-    '
+  text: |
+    Trước cửa phân hiệu Vạn Bảo Thương Hội ở {dia_danh}, tiên sinh sổ sách {so_sach} mỉm cười mời ngươi vào uống trà. "{so_sach.xung_ho_hoa} tu hành tất cần vốn. Thương hội cho vay một trăm, mười năm sau trả hai trăm. Khế ước có chứng, đi đâu thương hội cũng tìm được."
   choices:
   - text: Vay 100 linh thạch
     requires:
@@ -9236,8 +8988,7 @@
         - 20
     - say:
         ai: '{so_sach}'
-        text: '{so_sach.xung_ho_hoa} sảng khoái. Nhớ cho, người Thịnh có thể quên mặt bạn, nhưng không bao giờ quên một khế
-          ước.'
+        text: '{so_sach.xung_ho_hoa} sảng khoái. Nhớ cho, người Thịnh có thể quên mặt bạn, nhưng không bao giờ quên một khế ước.'
   - text: Trả nợ sớm (150 linh thạch)
     requires:
       flag: no_van_bao
@@ -9278,10 +9029,8 @@
       from: ten
       gioi: nam
       mau: npc.buon_lau
-  text: 'Ven đường gần {dia_danh}, một đoàn xe kéo vải dầu kín mít dừng nghỉ. Chủ hàng là {chu_hang}, liếc quanh rồi hạ giọng:
-    "Hàng không qua sổ thuế, nên rẻ. Tẩy Tủy Đan, {chu_hang.xung_ho} có lấy không?"
-
-    '
+  text: |
+    Ven đường gần {dia_danh}, một đoàn xe kéo vải dầu kín mít dừng nghỉ. Chủ hàng là {chu_hang}, liếc quanh rồi hạ giọng: "Hàng không qua sổ thuế, nên rẻ. Tẩy Tủy Đan, {chu_hang.xung_ho} có lấy không?"
   choices:
   - text: Mua một viên Tẩy Tủy Đan giá chợ đen
     effects:
@@ -9312,7 +9061,7 @@
     - linh_thach:
         bac: 6
       if: won
-    - nghiep: 2
+    - nghiep: 1
       if: won
   - text: Không dính vào
     effects: []
@@ -9341,11 +9090,8 @@
       vai: tan_tu
       gioi: nu
       goi: a
-  text: 'Giữa chợ {dia_danh}, {a} treo mười đồng tiền trên sợi dây, xoay tít trong gió. Nàng đứng cách hai chục bước, ống
-    tay áo khẽ động là một đồng rơi, kim xuyên đúng lỗ vuông. "Ném trúng ba đồng, tiền cược trả gấp đôi. Muốn học tay này
-    thì trả giá khác."
-
-    '
+  text: |
+    Giữa chợ {dia_danh}, {a} treo mười đồng tiền trên sợi dây, xoay tít trong gió. Nàng đứng cách hai chục bước, ống tay áo khẽ động là một đồng rơi, kim xuyên đúng lỗ vuông. "Ném trúng ba đồng, tiền cược trả gấp đôi. Muốn học tay này thì trả giá khác."
   choices:
   - text: Cược {lt.1} linh thạch, ném thử
     requires:
@@ -9372,8 +9118,7 @@
     - time: 0.03
     - linh_thach:
         bac: -2
-    - log: Nàng dạy ngươi giấu kim dưới móng, phóng bằng cổ tay chứ không bằng vai. Mười ngày sau, ngươi xuyên được đồng tiền
-        đầu tiên.
+    - log: Nàng dạy ngươi giấu kim dưới móng, phóng bằng cổ tay chứ không bằng vai. Mười ngày sau, ngươi xuyên được đồng tiền đầu tiên.
     - y_canh:
         loai: am_khi
         diem: 30
@@ -9396,10 +9141,8 @@
     thu_lai:
       from: ten
       gioi: nam
-  text: 'Cổng {dia_danh} có hai nha dịch chặn lại. Thư lại {thu_lai} ngồi sau bàn gỗ, giấy bút bày ngay ngắn. "Tu sĩ vào phủ
-    thành phải trình tu bài. Không có thì khai tên tuổi, sư thừa, tới đây làm gì. Phép nước, không phải ta làm khó."
-
-    '
+  text: |
+    Cổng {dia_danh} có hai nha dịch chặn lại. Thư lại {thu_lai} ngồi sau bàn gỗ, giấy bút bày ngay ngắn. "Tu sĩ vào phủ thành phải trình tu bài. Không có thì khai tên tuổi, sư thừa, tới đây làm gì. Phép nước, không phải ta làm khó."
   choices:
   - text: Đăng ký tu bài (10 linh thạch)
     requires:
@@ -9411,8 +9154,7 @@
         thanh_van: 2
     - say:
         ai: '{thu_lai}'
-        text: Tên đã vào sổ phủ. Từ nay qua cổng phủ thành nào của Đại Việt cũng chỉ cần giơ thẻ. Tiên môn trong nước cũng
-          giữ một bản sổ này, nhớ lấy.
+        text: Tên đã vào sổ phủ. Từ nay qua cổng phủ thành nào của Đại Việt cũng chỉ cần giơ thẻ. Tiên môn trong nước cũng giữ một bản sổ này, nhớ lấy.
   - text: Nói tên mình có trong sổ Thanh Vân
     hidden: true
     requires:
@@ -9487,10 +9229,8 @@
     ong_tu:
       from: ten
       goi: lao
-  text: 'Giữa {dia_danh} là Tổ miếu thờ Ngũ Tổ. Tượng Thanh Vân Tử ngồi chính giữa, bốn vị kia hai bên, mặt đều hướng về phía
-    biển đông nơi Trung Châu đã chìm. Ông từ {ong_tu} quét sân, thấy khách lạ thì dừng chổi.
-
-    '
+  text: |
+    Giữa {dia_danh} là Tổ miếu thờ Ngũ Tổ. Tượng Thanh Vân Tử ngồi chính giữa, bốn vị kia hai bên, mặt đều hướng về phía biển đông nơi Trung Châu đã chìm. Ông từ {ong_tu} quét sân, thấy khách lạ thì dừng chổi.
   choices:
   - text: Thắp ba nén hương (2 linh thạch)
     requires:
@@ -9529,8 +9269,7 @@
         pham_vi: node
     - say:
         ai: '{ong_tu}'
-        text: Người Ung là người giữ mộ. Trung Châu chìm, tổ tiên ta ở lại bờ này hương khói. Thịnh có tiền, Lương có đao,
-          Đại Việt có tổ tông. Thế là đủ.
+        text: Người Ung là người giữ mộ. Trung Châu chìm, tổ tiên ta ở lại bờ này hương khói. Thịnh có tiền, Lương có đao, Đại Việt có tổ tông. Thế là đủ.
     - repeat_choices: true
   - text: Vái một vái rồi đi
     effects: []
@@ -9552,10 +9291,8 @@
       from: ten
       gioi: nam
       mau: npc.thu_sinh_ung
-  text: 'Trong tửu quán {dia_danh}, một thư sinh áo vá ngồi uống một mình, tay gõ chén ngâm thơ. Chủ quán bảo hắn tên {thu_sinh},
-    vừa rớt Tiên khoa lần thứ ba. "Kẻ đỗ đầu là con cháu thế gia, đề thi hắn biết từ ba tháng trước!"
-
-    '
+  text: |
+    Trong tửu quán {dia_danh}, một thư sinh áo vá ngồi uống một mình, tay gõ chén ngâm thơ. Chủ quán bảo hắn tên {thu_sinh}, vừa rớt Tiên khoa lần thứ ba. "Kẻ đỗ đầu là con cháu thế gia, đề thi hắn biết từ ba tháng trước!"
   choices:
   - text: Ngồi xuống đối ẩm, nghe hắn kể chuyện kinh thành (5 linh thạch)
     requires:
@@ -9565,8 +9302,7 @@
     - nghe_tin: 2
     - say:
         ai: '{thu_sinh}'
-        text: Sáu năm một kỳ Tiên khoa. Đỗ thì được làm quan tu, vào động thiên của triều đình. Rớt thì... thì như ta đây.
-          Nghe nói Lễ Tinh Cung bán đề, nhưng ai dám nói?
+        text: Sáu năm một kỳ Tiên khoa. Đỗ thì được làm quan tu, vào động thiên của triều đình. Rớt thì... thì như ta đây. Nghe nói Lễ Tinh Cung bán đề, nhưng ai dám nói?
   - text: Tặng hắn lộ phí về quê (30 linh thạch)
     requires:
       linh_thach: 30
@@ -9621,10 +9357,8 @@
     ngu_dan:
       from: ten
       goi: lao
-  text: '{ngu_dan}, một ngư dân da đen sạm từ bờ Vọng Hải lên {dia_danh}, gói vải mở ra là một mảnh ngói lưu ly phủ hà. "Lưới
-    kéo lên được đấy, {xung_ho}. Người già bảo là ngói điện Trung Châu."
-
-    '
+  text: |
+    {ngu_dan}, một ngư dân da đen sạm từ bờ Vọng Hải lên {dia_danh}, gói vải mở ra là một mảnh ngói lưu ly phủ hà. "Lưới kéo lên được đấy, {xung_ho}. Người già bảo là ngói điện Trung Châu."
   choices:
   - text: Mua mảnh ngói
     effects:
@@ -9693,10 +9427,8 @@
     gay_su:
       from: ten
       gioi: nam
-  text: 'Giữa phố {dia_danh}, {gay_su}, một {ke_gay_su} có tiếng ngang ngược, cố ý va vào ngươi rồi rút kiếm: "Dám đụng gia
-    gia?" Dân chúng dạt ra. Ai cũng biết: đánh nhau trong phủ thành Đại Việt là phạm phép nước, tội với cả triều đình.
-
-    '
+  text: |
+    Giữa phố {dia_danh}, {gay_su}, một {ke_gay_su} có tiếng ngang ngược, cố ý va vào ngươi rồi rút kiếm: "Dám đụng gia gia?" Dân chúng dạt ra. Ai cũng biết: đánh nhau trong phủ thành Đại Việt là phạm phép nước, tội với cả triều đình.
   choices:
   - text: Đánh ngay tại chỗ
     effects:
@@ -9771,10 +9503,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Ngoài {dia_danh}, gã thợ săn {tho_san} đang trói một con hạc trắng sa lưới. Con hạc không giãy, chỉ nhìn ngươi. Ở
-    Đại Việt, hạc là điềm lành. Giết hạc là chuyện người ta bàn ba đời.
-
-    '
+  text: |
+    Ngoài {dia_danh}, gã thợ săn {tho_san} đang trói một con hạc trắng sa lưới. Con hạc không giãy, chỉ nhìn ngươi. Ở Đại Việt, hạc là điềm lành. Giết hạc là chuyện người ta bàn ba đời.
   choices:
   - text: Mua lại con hạc rồi thả ({lt.3} linh thạch)
     requires:
@@ -9818,8 +9548,7 @@
         cua_so_nam:
         - 20
         - 150
-    - log: '{tho_san} chạm phải ánh mắt ngươi, run tay cắt lưới, quên cả đòi tiền. Con hạc đứng lại nhìn ngươi một lúc mới
-        bay.'
+    - log: '{tho_san} chạm phải ánh mắt ngươi, run tay cắt lưới, quên cả đòi tiền. Con hạc đứng lại nhìn ngươi một lúc mới bay.'
   - text: Đánh đuổi {tho_san}, cắt lưới
     effects:
     - say:
@@ -9866,10 +9595,8 @@
   hoi_nam: 10
   limits:
     hoi_chieu_nam: 6
-  text: 'Đầu {dia_danh} có một ngôi miếu nhỏ mái rêu, thờ "Thần Đầm". Hương khói nghi ngút, lễ vật chất đầy: gà luộc, xôi,
-    trứng. Dân làng bảo thần linh lắm, năm nào cũng cho mưa đúng mùa.
-
-    '
+  text: |
+    Đầu {dia_danh} có một ngôi miếu nhỏ mái rêu, thờ "Thần Đầm". Hương khói nghi ngút, lễ vật chất đầy: gà luộc, xôi, trứng. Dân làng bảo thần linh lắm, năm nào cũng cho mưa đúng mùa.
   choices:
   - text: Thắp hương xin thần phù hộ (3 linh thạch)
     requires:
@@ -9895,8 +9622,7 @@
     - flag:
         ten: da_do
         pham_vi: node
-    - log: Sau pho tượng có một luồng yêu khí ôn hòa, cuộn tròn như rắn ngủ. "Thần Đầm" là một con xà tu, sống nhờ hương hỏa
-        của làng.
+    - log: Sau pho tượng có một luồng yêu khí ôn hòa, cuộn tròn như rắn ngủ. "Thần Đầm" là một con xà tu, sống nhờ hương hỏa của làng.
     - repeat_choices: true
   - text: Đập miếu dâm từ, lấy lễ vật
     effects:
@@ -9925,10 +9651,8 @@
   weight: 5
   limits:
     hoi_chieu_nam: 3
-  text: 'Nửa đêm ở {dia_danh}, đuốc lặng lẽ thắp lên. Năm nay chùa cấm hội Rước Thần, dân làng lén khiêng kiệu đi quanh ruộng,
-    chiêng trống bọc vải cho khỏi vang. Một trai làng thiếu người khiêng, ngập ngừng nhìn ngươi.
-
-    '
+  text: |
+    Nửa đêm ở {dia_danh}, đuốc lặng lẽ thắp lên. Năm nay chùa cấm hội Rước Thần, dân làng lén khiêng kiệu đi quanh ruộng, chiêng trống bọc vải cho khỏi vang. Một trai làng thiếu người khiêng, ngập ngừng nhìn ngươi.
   choices:
   - text: Ghé vai khiêng kiệu
     effects:
@@ -9983,11 +9707,8 @@
     su:
       from: ten
       gioi: nam
-  text: 'Trên đường ngoài {dia_danh}, võ tăng {su.ten_rieng} của Yên Tử Thiền Tự kéo theo một thiếu nữ bị xích tay, cổ còn
-    vảy rắn chưa kịp thu. "Yêu nghiệt giả thần, lừa hương hỏa của dân. Bần tăng đưa về chùa trấn áp." Thiếu nữ nhìn ngươi,
-    không cầu xin, chỉ nhìn.
-
-    '
+  text: |
+    Trên đường ngoài {dia_danh}, võ tăng {su.ten_rieng} của Yên Tử Thiền Tự kéo theo một thiếu nữ bị xích tay, cổ còn vảy rắn chưa kịp thu. "Yêu nghiệt giả thần, lừa hương hỏa của dân. Bần tăng đưa về chùa trấn áp." Thiếu nữ nhìn ngươi, không cầu xin, chỉ nhìn.
   choices:
   - text: Đòi võ tăng thả người
     effects:
@@ -10036,8 +9757,7 @@
         pham_vi: node
     - say:
         ai: '{su.ten_rieng}'
-        text: Phương trượng Huệ Nghiêm dạy, thần thật thì không cần hương hỏa. Kẻ ăn hương hỏa là kẻ cướp. Có người trong
-          chùa muốn độ hóa chúng, nhưng độ một con rắn, mười làng mất mùa ai chịu?
+        text: Phương trượng Huệ Nghiêm dạy, thần thật thì không cần hương hỏa. Kẻ ăn hương hỏa là kẻ cướp. Có người trong chùa muốn độ hóa chúng, nhưng độ một con rắn, mười làng mất mùa ai chịu?
     - repeat_choices: true
   - text: Giúp võ tăng áp giải
     effects:
@@ -10086,10 +9806,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Rừng ven {dia_danh} nóng ẩm như hơi thở của đất. {linh_duoc} mọc thành bụi dưới tán cây, nhiều tới mức dân làng hái
-    về nấu canh. Một lái thuốc ngồi chờ ở bìa rừng, bên cạnh là gùi tre.
-
-    '
+  text: |
+    Rừng ven {dia_danh} nóng ẩm như hơi thở của đất. {linh_duoc} mọc thành bụi dưới tán cây, nhiều tới mức dân làng hái về nấu canh. Một lái thuốc ngồi chờ ở bìa rừng, bên cạnh là gùi tre.
   choices:
   - text: Vào rừng hái
     check:
@@ -10127,10 +9845,8 @@
   weight: 5
   limits:
     hoi_chieu_nam: 5
-  text: 'Ở chợ {dia_danh}, một tiểu sa di chừng mười tuổi ôm bình bát đứng trước sạp ngươi, không nói, chỉ cúi đầu. Bên kia
-    đường, một bà cụ đang cúng miếu thần, khói hương hai bên gặp nhau giữa chợ.
-
-    '
+  text: |
+    Ở chợ {dia_danh}, một tiểu sa di chừng mười tuổi ôm bình bát đứng trước sạp ngươi, không nói, chỉ cúi đầu. Bên kia đường, một bà cụ đang cúng miếu thần, khói hương hai bên gặp nhau giữa chợ.
   choices:
   - text: Bố thí (5 linh thạch)
     requires:
@@ -10158,8 +9874,7 @@
         pham_vi: node
     - say:
         ai: Tiểu sa di
-        text: Sư phụ con bảo thần làng là yêu. Nhưng bà con bảo nhờ thần mà mẹ con khỏi bệnh. Con... con không biết. Con chỉ
-          đi khất thực.
+        text: Sư phụ con bảo thần làng là yêu. Nhưng bà con bảo nhờ thần mà mẹ con khỏi bệnh. Con... con không biết. Con chỉ đi khất thực.
     - repeat_choices: true
   - text: Lắc đầu
     effects: []
@@ -10182,10 +9897,8 @@
     quan_binh:
       from: ten
       gioi: nam
-  text: 'Cổng {dia_danh} có hai võ tăng đứng cùng quan binh, lục túi từng tu sĩ đi qua. "Đồ tà đạo, huyết đan, thi cốt, bùa
-    ngải. Có thì nộp. Bị bắt được thì tịch thu cả túi."
-
-    '
+  text: |
+    Cổng {dia_danh} có hai võ tăng đứng cùng quan binh, lục túi từng tu sĩ đi qua. "Đồ tà đạo, huyết đan, thi cốt, bùa ngải. Có thì nộp. Bị bắt được thì tịch thu cả túi."
   choices:
   - text: Mở túi cho xem
     effects:
@@ -10257,10 +9970,8 @@
       from: ten
       hieu: true
       gia_toc: false
-  text: '{ma_tu} của Huyết Sát Tông giải một xe lồng chật người phàm đi tế huyết trì. Thấy ma khí trên người ngươi, hắn cười,
-    mở cửa lồng: "Đồng đạo cứ chọn một đứa, coi như quà gặp mặt."
-
-    '
+  text: |
+    {ma_tu} của Huyết Sát Tông giải một xe lồng chật người phàm đi tế huyết trì. Thấy ma khí trên người ngươi, hắn cười, mở cửa lồng: "Đồng đạo cứ chọn một đứa, coi như quà gặp mặt."
   choices:
   - text: Nhận một người luyện huyết
     effects:
@@ -10314,10 +10025,8 @@
       from: ten
       goi: lao
       gioi: nam
-  text: 'Trên đá ở {dia_danh} có một hàng dấu chân hình hoa sen, cháy sém, mà cỏ trong lòng dấu vẫn xanh. {tieu_phu.hoa} quỳ
-    bên đường lạy mãi: đêm qua lão thấy con thú sừng đỏ đi trên ngọn cỏ, cỏ không gãy một ngọn.
-
-    '
+  text: |
+    Trên đá ở {dia_danh} có một hàng dấu chân hình hoa sen, cháy sém, mà cỏ trong lòng dấu vẫn xanh. {tieu_phu.hoa} quỳ bên đường lạy mãi: đêm qua lão thấy con thú sừng đỏ đi trên ngọn cỏ, cỏ không gãy một ngọn.
   choices:
   - text: Lần theo dấu chân
     effects:
@@ -10355,10 +10064,8 @@
       goi: lao
       gioi: nam
       mau: npc.thu_tu_mieu
-  text: 'Sáng ra, đống đá trước miếu Huyền Vũ ở {dia_danh} rải thành một đường thẳng, hòn nào cũng lăn về phía biển bắc. {giu_mieu.hoa}
-    ngồi nhìn tới trưa, rồi nói một câu: Huyền Vũ trở mình.
-
-    '
+  text: |
+    Sáng ra, đống đá trước miếu Huyền Vũ ở {dia_danh} rải thành một đường thẳng, hòn nào cũng lăn về phía biển bắc. {giu_mieu.hoa} ngồi nhìn tới trưa, rồi nói một câu: Huyền Vũ trở mình.
   choices:
   - text: Hỏi đường ra biển bắc
     effects:
@@ -10382,10 +10089,8 @@
       from: ten
       goi: lao
       gioi: nam
-  text: 'Ở bến cực bắc, {lai_do} nghe nói ra đảo thì lắc đầu: đảo ấy có khi có, có khi không, thuyền ra rồi ít chiếc về. Băng
-    trôi dày đặc, chỉ có một vệt nước đen chạy thẳng ra khơi.
-
-    '
+  text: |
+    Ở bến cực bắc, {lai_do} nghe nói ra đảo thì lắc đầu: đảo ấy có khi có, có khi không, thuyền ra rồi ít chiếc về. Băng trôi dày đặc, chỉ có một vệt nước đen chạy thẳng ra khơi.
   choices:
   - text: Trả 100 linh thạch thuê đò
     requires:
@@ -10393,8 +10098,7 @@
     effects:
     - linh_thach: -100
     - time: 0.01
-    - log: '{lai_do.hoa} chèo theo vệt nước đen suốt hai ngày, không nói một lời. Ngày thứ ba, sương trước mũi thuyền dày
-        như vách.'
+    - log: '{lai_do.hoa} chèo theo vệt nước đen suốt hai ngày, không nói một lời. Ngày thứ ba, sương trước mũi thuyền dày như vách.'
     - advance_chain: chain.than_thu_huyen_vu
   - text: Trình tên trong sổ Huyền Vũ Môn
     hidden: true
@@ -10451,10 +10155,8 @@
       goi: lao
       gioi: nam
       mau: npc.thu_tu_mieu
-  text: 'Trên đỉnh {dia_danh}, một cây ngô đồng cháy ba ngày mà lá không rụng. Dân dưới núi gánh hương lên lạy kín sườn đồi.
-    {tu_mieu.hoa}, ông từ miếu thần gần đó, nói Phượng sắp niết bàn, ổ lửa phải có người canh đủ một năm.
-
-    '
+  text: |
+    Trên đỉnh {dia_danh}, một cây ngô đồng cháy ba ngày mà lá không rụng. Dân dưới núi gánh hương lên lạy kín sườn đồi. {tu_mieu.hoa}, ông từ miếu thần gần đó, nói Phượng sắp niết bàn, ổ lửa phải có người canh đủ một năm.
   choices:
   - text: Nhận canh ổ lửa
     effects:
@@ -10495,10 +10197,8 @@
       from: ten
       goi: dai_thuc
       gioi: nam
-  text: '{ngu_phu.hoa} theo thuyền buôn ra Biển Đông, về kể lưới kéo lên một chiếc vảy to bằng mặt bàn, ánh vàng. Vảy
-    đã đem đi bán. Còn lại là chuyện đêm nào ngoài khơi cũng có tiếng ngâm như chuông đồng chìm dưới nước.
-
-    '
+  text: |
+    {ngu_phu.hoa} theo thuyền buôn ra Biển Đông, về kể lưới kéo lên một chiếc vảy to bằng mặt bàn, ánh vàng. Vảy đã đem đi bán. Còn lại là chuyện đêm nào ngoài khơi cũng có tiếng ngâm như chuông đồng chìm dưới nước.
   choices:
   - text: Hỏi chỗ thả lưới
     effects:
@@ -10533,10 +10233,8 @@
       giu: true
       vai: tho_ren
       goi: tho
-  text: 'Phôi kiếm xếp thành bó dựng sát vách lò, gõ vào ngân như chuông. {tho.hoa} lau tay vào tạp dề: "Thép Đại Việt, rẻ
-    nhất thiên hạ. Ở đây chẳng đáng mấy, mang qua biên giới thì người ta trả gấp đôi."
-
-    '
+  text: |
+    Phôi kiếm xếp thành bó dựng sát vách lò, gõ vào ngân như chuông. {tho.hoa} lau tay vào tạp dề: "Thép Đại Việt, rẻ nhất thiên hạ. Ở đây chẳng đáng mấy, mang qua biên giới thì người ta trả gấp đôi."
   choices:
   - text: Mua Thanh Vân Kiếm Phôi
     effects:
@@ -10568,10 +10266,8 @@
       - thuong_nhan
       - chu_tiem
       goi: lao
-  text: 'Mùi khói thông đặc quánh cả gian hàng, mực thỏi chất cao như gạch. {lao.hoa} vuốt râu: "Tùng Yên Mặc chỉ Đại Việt
-    làm được. Sĩ tử ở đây mua để viết sớ, phù sư nước ngoài mua để vẽ bùa, giá gấp mấy lần."
-
-    '
+  text: |
+    Mùi khói thông đặc quánh cả gian hàng, mực thỏi chất cao như gạch. {lao.hoa} vuốt râu: "Tùng Yên Mặc chỉ Đại Việt làm được. Sĩ tử ở đây mua để viết sớ, phù sư nước ngoài mua để vẽ bùa, giá gấp mấy lần."
   choices:
   - text: Mua Tùng Yên Mặc
     effects:
@@ -10601,10 +10297,8 @@
       giu: true
       vai: tho_ren
       goi: tho
-  text: 'Sau Tổ miếu {dia_danh} có một dãy lò đúc đồ tế, đỉnh đồng nào cũng mang triện Lễ bộ. {tu.hoa} nói nhỏ: "Trong nước
-    nhà nào cũng có một cái. Sang Thịnh, sang Viêm, thế gia mua bày chính sảnh, trả không tiếc tay."
-
-    '
+  text: |
+    Sau Tổ miếu {dia_danh} có một dãy lò đúc đồ tế, đỉnh đồng nào cũng mang triện Lễ bộ. {tu.hoa} nói nhỏ: "Trong nước nhà nào cũng có một cái. Sang Thịnh, sang Viêm, thế gia mua bày chính sảnh, trả không tiếc tay."
   choices:
   - text: Mua Ngũ Tổ Tế Đỉnh
     effects:
@@ -10637,10 +10331,8 @@
       - thuong_nhan
       - chu_tiem
       goi: chuong_quy
-  text: 'Bàn tính lách cách, lụa phơi trên sào bay như khói. {chuong_quy.hoa} giơ ba ngón tay: "Hàng Thịnh mua ở đất Thịnh
-    là rẻ nhất. Khách mang đi đâu bán là chuyện của khách, phí phường thị vẫn tính."
-
-    '
+  text: |
+    Bàn tính lách cách, lụa phơi trên sào bay như khói. {chuong_quy.hoa} giơ ba ngón tay: "Hàng Thịnh mua ở đất Thịnh là rẻ nhất. Khách mang đi đâu bán là chuyện của khách, phí phường thị vẫn tính."
   choices:
   - text: Mua Giao Tiêu Sa
     effects:
@@ -10676,10 +10368,8 @@
       khach: true
       vai: thuong_nhan
       goi: dai_thuc
-  text: 'Da thuộc treo kín một dãy sào, mùi muối máu xộc lên mũi. {linh.hoa} cụt hai ngón tay, gõ vào tấm da: "Ở Lương thứ
-    này thừa như cỏ. Mang về đất Ung hay sang đông, người ta đóng giáp mềm, trả giá gấp đôi."
-
-    '
+  text: |
+    Da thuộc treo kín một dãy sào, mùi muối máu xộc lên mũi. {linh.hoa} cụt hai ngón tay, gõ vào tấm da: "Ở Lương thứ này thừa như cỏ. Mang về đất Ung hay sang đông, người ta đóng giáp mềm, trả giá gấp đôi."
   choices:
   - text: Mua Thiết Thuộc Bì
     effects:
@@ -10722,10 +10412,8 @@
       khach: true
       vai: thuong_nhan
       goi: chu
-  text: 'Hàng bày trên phiến đá đen, tuyết phủ một lớp mỏng. {chu.hoa} chỉ nói đủ một câu: "Tơ băng tàm, tiền cổ, cao Huyền
-    Giáp. Ở Nam Hải rẻ, ra khỏi Nam Hải thì không."
-
-    '
+  text: |
+    Hàng bày trên phiến đá đen, tuyết phủ một lớp mỏng. {chu.hoa} chỉ nói đủ một câu: "Tơ băng tàm, tiền cổ, cao Huyền Giáp. Ở Nam Hải rẻ, ra khỏi Nam Hải thì không."
   choices:
   - text: Mua Băng Tàm Ti
     effects:
@@ -10769,10 +10457,8 @@
       - hai_thuoc
       pham: true
       goi: thim
-  text: 'Lá đỏ, mật rắn, lõi trầm bày lẫn trên tàu chuối, ruồi bay vo ve. {thim.hoa} quạt lia lịa: "Rừng Viêm cho không, mang
-    ra khỏi rừng mới thành tiền. Lấy đi, {xung_ho}, đất khác trả gấp đôi."
-
-    '
+  text: |
+    Lá đỏ, mật rắn, lõi trầm bày lẫn trên tàu chuối, ruồi bay vo ve. {thim.hoa} quạt lia lịa: "Rừng Viêm cho không, mang ra khỏi rừng mới thành tiền. Lấy đi, {xung_ho}, đất khác trả gấp đôi."
   choices:
   - text: Mua Hỏa Diệp Đằng
     effects:
@@ -10811,10 +10497,8 @@
     chap_su:
       from: ten
       goi: chuong_quy
-  text: 'Quầy thu hàng của Vạn Bảo Thương Hội treo bảng giá viết phấn, cứ nửa canh giờ lau đi viết lại. {chap_su.hoa} gảy
-    bàn tính không ngẩng đầu: "Hàng Thịnh không thu. Hàng phương xa, giá theo bảng, khế ước có thương hội làm chứng."
-
-    '
+  text: |
+    Quầy thu hàng của Vạn Bảo Thương Hội treo bảng giá viết phấn, cứ nửa canh giờ lau đi viết lại. {chap_su.hoa} gảy bàn tính không ngẩng đầu: "Hàng Thịnh không thu. Hàng phương xa, giá theo bảng, khế ước có thương hội làm chứng."
   choices:
   - text: Bán hết hàng phương xa
     effects:
@@ -10861,10 +10545,8 @@
     chap_su:
       from: ten
       goi: chuong_quy
-  text: '{chap_su.hoa} của Vạn Bảo Thương Hội trải khế ước lên bàn, mực còn ướt: mua một súc Giao Tiêu Sa giá gốc, giao cho
-    phân hiệu ở nước khác thì phân hiệu trả hơn giá chợ. Bội ước thì thương hội ghi tên.
-
-    '
+  text: |
+    {chap_su.hoa} của Vạn Bảo Thương Hội trải khế ước lên bàn, mực còn ướt: mua một súc Giao Tiêu Sa giá gốc, giao cho phân hiệu ở nước khác thì phân hiệu trả hơn giá chợ. Bội ước thì thương hội ghi tên.
   choices:
   - text: Điểm chỉ, nhận hàng
     effects:
@@ -10896,10 +10578,8 @@
     chuong_quy:
       from: ten
       goi: chuong_quy
-  text: 'Biển hiệu Vạn Bảo treo lệch trên cửa một gian hàng nhỏ ở {dia_danh}. {chuong_quy.hoa} lật sổ: "Khế ước Giao Tiêu
-    Sa có tên khách. Hàng đâu?"
-
-    '
+  text: |
+    Biển hiệu Vạn Bảo treo lệch trên cửa một gian hàng nhỏ ở {dia_danh}. {chuong_quy.hoa} lật sổ: "Khế ước Giao Tiêu Sa có tên khách. Hàng đâu?"
   choices:
   - text: Giao hàng theo khế ước
     requires:
@@ -11012,10 +10692,8 @@
       from: ten
       goi: chuong_quy
       gia_toc: false
-  text: 'Phân hội Vạn Bảo cao ba tầng, tầng trên mỗi món nằm trong một hộp gấm khóa ấn. {chap_su.hoa} gảy bàn tính: "Hàng
-    tầng trên không mặc cả, không giữ chỗ. Ưng thì trả."
-
-    '
+  text: |
+    Phân hội Vạn Bảo cao ba tầng, tầng trên mỗi món nằm trong một hộp gấm khóa ấn. {chap_su.hoa} gảy bàn tính: "Hàng tầng trên không mặc cả, không giữ chỗ. Ưng thì trả."
   choices:
   - text: Mua Vạn Bảo Thông Hành
     requires:
@@ -11126,10 +10804,8 @@
       from: ten
       goi: chuong_quy
       gia_toc: false
-  text: 'Giữa phường thị {dia_danh} có gian hàng treo biển vàng Vạn Bảo, cửa gỗ đàn khắc chữ Gia Định. {chap_su.hoa} mở một hộp
-    gấm: "Hàng chở từ Lưu Liên Đô, mỗi món một chiếc. Ưng thì trả, không giữ chỗ."
-
-    '
+  text: |
+    Giữa phường thị {dia_danh} có gian hàng treo biển vàng Vạn Bảo, cửa gỗ đàn khắc chữ Gia Định. {chap_su.hoa} mở một hộp gấm: "Hàng chở từ Lưu Liên Đô, mỗi món một chiếc. Ưng thì trả, không giữ chỗ."
   choices:
   - text: Mua Vạn Bảo Thông Hành
     requires:
@@ -11185,11 +10861,8 @@
       from: ten
       gioi: nam
       goi: lao
-  text: 'Một sáng ở {dia_danh}, hai thiếp mời đến quán trọ. Thiếp đỏ Mộ Dung gia, {quan_gia_md} mang tới: “Gia Định ép Đại Việt
-    năm mươi năm, nợ ấy phải đòi bằng kiếm.” Thiếp xanh Nam Cung gia, {quan_gia_nc} mang tới: “Đánh thì Thanh Vân thắng trận,
-    Đại Việt thua nước.” Ngồi mâm nhà nào là đứng phe nhà ấy.
-
-    '
+  text: |
+    Một sáng ở {dia_danh}, hai thiếp mời đến quán trọ. Thiếp đỏ Mộ Dung gia, {quan_gia_md} mang tới: “Gia Định ép Đại Việt năm mươi năm, nợ ấy phải đòi bằng kiếm.” Thiếp xanh Nam Cung gia, {quan_gia_nc} mang tới: “Đánh thì Thanh Vân thắng trận, Đại Việt thua nước.” Ngồi mâm nhà nào là đứng phe nhà ấy.
   choices:
   - text: Nhận thiếp Mộ Dung gia (chủ chiến)
     effects:
@@ -11200,8 +10873,7 @@
     - flag: ung_phe_mo_dung
     - say:
         ai: '{quan_gia_md}'
-        text: “Quân tử báo thù, mười năm chưa muộn.” Năm mươi năm rồi, cũng nên đòi. Từ nay {quan_gia_md.xung_ho} là khách
-          Mộ Dung phủ.
+        text: “Quân tử báo thù, mười năm chưa muộn.” Năm mươi năm rồi, cũng nên đòi. Từ nay {quan_gia_md.xung_ho} là khách Mộ Dung phủ.
   - text: Nhận thiếp Nam Cung gia (chủ hòa)
     effects:
     - time: 0.01
@@ -11237,11 +10909,8 @@
     chuong_quy:
       from: ten
       goi: chuong_quy
-  text: 'Tổng hiệu Vạn Bảo ở {dia_danh} cao chín tầng, cờ vàng phủ mặt tiền. {chuong_quy.hoa} bày khế ước viền chỉ vàng trên
-    tầng bảy: “Cần khách khanh hộ tống thuyền hàng một năm. Giá đã ghi. Ở Lưu Liên Đô, người ta không nói tình nghĩa, người
-    ta nói giá.”
-
-    '
+  text: |
+    Tổng hiệu Vạn Bảo ở {dia_danh} cao chín tầng, cờ vàng phủ mặt tiền. {chuong_quy.hoa} bày khế ước viền chỉ vàng trên tầng bảy: “Cần khách khanh hộ tống thuyền hàng một năm. Giá đã ghi. Ở Lưu Liên Đô, người ta không nói tình nghĩa, người ta nói giá.”
   choices:
   - text: Ký khế theo giá (1 năm)
     effects:
@@ -11330,10 +10999,8 @@
       goi: lao
       gia_toc: true
       mau: npc.lao_gia
-  text: '{gia_chu.hoa}, gia chủ {gia_toc}, tiếp ngươi đủ lễ ba lạy chín vái, áo lụa đã sờn cổ. Mâm khách chỉ có cháo loãng,
-    mấy đứa cháu nép cửa bếp nuốt nước bọt. Cả bữa lão trích kinh điển Ngũ Tổ, không nhắc một chữ tới tiền.
-
-    '
+  text: |
+    {gia_chu.hoa}, gia chủ {gia_toc}, tiếp ngươi đủ lễ ba lạy chín vái, áo lụa đã sờn cổ. Mâm khách chỉ có cháo loãng, mấy đứa cháu nép cửa bếp nuốt nước bọt. Cả bữa lão trích kinh điển Ngũ Tổ, không nhắc một chữ tới tiền.
   choices:
   - text: Đánh cờ, cố ý thua tiền
     requires:
@@ -11410,17 +11077,14 @@
       - -1
       - 0
       pham_hiem: true
-  text: '{chuong_quy.hoa} của {gia_toc} bày khế ước trước tượng Tài thần: ngươi giữ linh điền nhà họ một năm, đổi lấy {vat}
-    trong kho. Chữ dày như kiến, dòng cuối nhỏ nhất, nằm khuất dưới dấu son.
-
-    '
+  text: |
+    {chuong_quy.hoa} của {gia_toc} bày khế ước trước tượng Tài thần: ngươi giữ linh điền nhà họ một năm, đổi lấy {vat} trong kho. Chữ dày như kiến, dòng cuối nhỏ nhất, nằm khuất dưới dấu son.
   choices:
   - text: Ký ngay, nhận việc
     effects:
     - time: 2
     - add_item: '{vat}'
-    - log: 'Hết năm, {chuong_quy} chỉ dòng cuối: “Một năm tính theo lịch Tài thần, bằng hai năm thường.” Năm thứ hai ngươi
-        mới cầm được {vat}.'
+    - log: 'Hết năm, {chuong_quy} chỉ dòng cuối: “Một năm tính theo lịch Tài thần, bằng hai năm thường.” Năm thứ hai ngươi mới cầm được {vat}.'
   - text: Soi dòng cuối trước khi ký
     check:
       chi_so: ngo_tinh
@@ -11428,8 +11092,7 @@
     success:
     - time: 1
     - add_item: '{vat}'
-    - log: 'Ngươi gạch chữ “lịch Tài thần”, ghi đè “năm thường”. {chuong_quy} cười, đóng dấu: “Khách biết đọc khế, nhà ta
-        trọng.”'
+    - log: 'Ngươi gạch chữ “lịch Tài thần”, ghi đè “năm thường”. {chuong_quy} cười, đóng dấu: “Khách biết đọc khế, nhà ta trọng.”'
     failure:
     - time: 2
     - add_item: '{vat}'
@@ -11493,10 +11156,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Lệnh quan ải tới: {gia_toc} phải nộp một người có linh căn ra trấn ải một năm. Nhà họ chỉ còn {cong_tu}, cầm thương
-    tay còn run. {me.hoa} dúi vào tay ngươi túi gấm: "Đi thay nó. Ải không hỏi mặt, chỉ đếm đầu."
-
-    '
+  text: |
+    Lệnh quan ải tới: {gia_toc} phải nộp một người có linh căn ra trấn ải một năm. Nhà họ chỉ còn {cong_tu}, cầm thương tay còn run. {me.hoa} dúi vào tay ngươi túi gấm: "Đi thay nó. Ải không hỏi mặt, chỉ đếm đầu."
   choices:
   - text: Đi thay hắn một năm
     effects:
@@ -11592,10 +11253,8 @@
       - -1
       - 0
       theo_dia_hinh: false
-  text: 'Trên bàn thờ {gia_toc} có bộ da rắn dài ba trượng, khói hương quấn quanh như quấn người sống. Mai võ tăng trừ tà
-    tới khám từ đường. {lao.hoa} đóng cửa, hạ giọng: "Thần nhà ta giữ ruộng trăm năm. Đêm nay đưa người ra khỏi thành."
-
-    '
+  text: |
+    Trên bàn thờ {gia_toc} có bộ da rắn dài ba trượng, khói hương quấn quanh như quấn người sống. Mai võ tăng trừ tà tới khám từ đường. {lao.hoa} đóng cửa, hạ giọng: "Thần nhà ta giữ ruộng trăm năm. Đêm nay đưa người ra khỏi thành."
   choices:
   - text: Hộ tống thần qua cổng nước
     check:
@@ -11610,8 +11269,7 @@
         cua_so_nam:
         - 10
         - 50
-    - log: Nửa đêm, con rắn trắng to bằng cột nhà theo ngươi qua cổng nước. Tới bờ ruộng nó ngoái đầu một lần rồi chìm xuống
-        mương.
+    - log: Nửa đêm, con rắn trắng to bằng cột nhà theo ngươi qua cổng nước. Tới bờ ruộng nó ngoái đầu một lần rồi chìm xuống mương.
     failure:
     - plant_seed:
         loai: an_nghia
@@ -11672,10 +11330,8 @@
       goi: lao
       gia_toc: true
       mau: npc.lao_gia
-  text: '{lao.hoa}, trưởng lão {gia_toc}, nhờ ngươi mang phong thư sáp đỏ qua ải xuống phía nam, trả {lt.4} linh thạch. Dấu
-    trên sáp là hổ phù của Hoan Thuận. Ở Nam Hải, thư qua ải phải trình đài canh.
-
-    '
+  text: |
+    {lao.hoa}, trưởng lão {gia_toc}, nhờ ngươi mang phong thư sáp đỏ qua ải xuống phía nam, trả {lt.4} linh thạch. Dấu trên sáp là hổ phù của Hoan Thuận. Ở Nam Hải, thư qua ải phải trình đài canh.
   choices:
   - text: Nhận tiền, mang thư đi
     effects:
@@ -11702,9 +11358,8 @@
     effects: []
   scenes:
     doc_thu:
-      text: 'Thư hứa phong hầu cho {gia_toc} nếu ngày quân Lương tới, cổng thành mở sẵn. Bên dưới đã có ấn của ba nhà khác.
-
-        '
+      text: |
+        Thư hứa phong hầu cho {gia_toc} nếu ngày quân Lương tới, cổng thành mở sẵn. Bên dưới đã có ấn của ba nhà khác.
       choices:
       - text: Trình thư lên đài canh
         effects:
@@ -11777,10 +11432,8 @@
       - 0
       - 0
       theo_nguoi_choi: true
-  text: 'Lầu tin ở {dia_danh} treo tượng Tài thần ngay cửa. {chuong.hoa} lật sổ: chỗ một tu sĩ Kết Đan chết trong lúc trốn
-    nợ, túi trữ vật chưa ai lấy. Giá có hai: kèm khế ước, tin giả hoàn tiền; không khế ước thì rẻ hơn.
-
-    '
+  text: |
+    Lầu tin ở {dia_danh} treo tượng Tài thần ngay cửa. {chuong.hoa} lật sổ: chỗ một tu sĩ Kết Đan chết trong lúc trốn nợ, túi trữ vật chưa ai lấy. Giá có hai: kèm khế ước, tin giả hoàn tiền; không khế ước thì rẻ hơn.
   choices:
   - text: Trả {lt.25} linh thạch, ký khế ước
     requires:
@@ -11865,10 +11518,8 @@
       - 0
       - 0
       theo_nguoi_choi: true
-  text: '{ban.hoa} cụt một tay, áo còn mùi máu yêu. Lão kể một con đại yêu trúng tên Liệt Dương quân, bỏ đi tìm chỗ chết,
-    mà lão biết chỗ. Một mình lão không đủ sức: hoặc ngươi mua tin {lt.20} linh thạch, hoặc hai người cùng đi, chia đôi.
-
-    '
+  text: |
+    {ban.hoa} cụt một tay, áo còn mùi máu yêu. Lão kể một con đại yêu trúng tên Liệt Dương quân, bỏ đi tìm chỗ chết, mà lão biết chỗ. Một mình lão không đủ sức: hoặc ngươi mua tin {lt.20} linh thạch, hoặc hai người cùng đi, chia đôi.
   choices:
   - text: Trả {lt.20} linh thạch
     requires:
@@ -11958,10 +11609,8 @@
       vai: tan_tu
       goi: lao
       mau: npc.tan_tu_lao_luyen
-  text: 'Trong miếu Xà thần ở {dia_danh}, {thay} mù hai mắt mà xóc ống xăm không trật một que. Lão nói quẻ của lão chỉ được
-    chỗ có cơ duyên, mỗi quẻ {lt.10} linh thạch, tiền ấy để nuôi hương hỏa miếu.
-
-    '
+  text: |
+    Trong miếu Xà thần ở {dia_danh}, {thay} mù hai mắt mà xóc ống xăm không trật một que. Lão nói quẻ của lão chỉ được chỗ có cơ duyên, mỗi quẻ {lt.10} linh thạch, tiền ấy để nuôi hương hỏa miếu.
   choices:
   - text: Trả {lt.10} linh thạch xin quẻ
     requires:
@@ -12055,10 +11704,8 @@
       - 0
       - 0
       theo_nguoi_choi: true
-  text: '{ban.hoa}, thủ vệ tuần băng của {dia_danh}, hạ giọng: trong một khe băng có xác tu sĩ cổ đông cứng, bên hông còn
-    túi trữ vật. Luật Nam Hải cấm bán tin của đất này cho người ngoài, nên giá là {lt.15} linh thạch.
-
-    '
+  text: |
+    {ban.hoa}, thủ vệ tuần băng của {dia_danh}, hạ giọng: trong một khe băng có xác tu sĩ cổ đông cứng, bên hông còn túi trữ vật. Luật Nam Hải cấm bán tin của đất này cho người ngoài, nên giá là {lt.15} linh thạch.
   choices:
   - text: Trả {lt.15} linh thạch
     requires:
@@ -12114,8 +11761,7 @@
     - time: 0.01
     - danh_vong:
         nuoc: 2
-    - log: Thủ thành nghe xong gật đầu, sai người giải {ban} đi. Đất này trọng luật hơn trọng tình, khách giữ luật thì được
-        nể.
+    - log: Thủ thành nghe xong gật đầu, sai người giải {ban} đi. Đất này trọng luật hơn trọng tình, khách giữ luật thì được nể.
   - text: Không mua
     effects: []
 - id: ev.pn_quan_thu_thue
@@ -12147,10 +11793,8 @@
       - thuong_nhan
       goi: ba
       mau: npc.ban_hang_rong
-  text: 'Thư lại {thu.ho_ten} ngồi giữa sân đình {dia_danh} gảy bàn tính, hai nha dịch đứng sau. Nhà {goa} thiếu ba đấu thóc,
-    hắn sai khiêng luôn khung cửi đi gán nợ.
-
-    '
+  text: |
+    Thư lại {thu.ho_ten} ngồi giữa sân đình {dia_danh} gảy bàn tính, hai nha dịch đứng sau. Nhà {goa} thiếu ba đấu thóc, hắn sai khiêng luôn khung cửi đi gán nợ.
   choices:
   - text: Xem sổ thuế giúp làng
     check:
@@ -12234,10 +11878,8 @@
     tu:
       from: ten
       goi: lao
-  text: 'Trong miếu {dia_danh} khói hương mờ mịt, mâm cỗ mới bày còn ấm. {tu} giữ miếu ngồi sau bàn bán hương và bùa, thấy
-    khách thì đứng dậy vái.
-
-    '
+  text: |
+    Trong miếu {dia_danh} khói hương mờ mịt, mâm cỗ mới bày còn ấm. {tu} giữ miếu ngồi sau bàn bán hương và bùa, thấy khách thì đứng dậy vái.
   choices:
   - text: Thắp hương cầu bình an (giá 2 linh thạch)
     requires:
@@ -12407,10 +12049,8 @@
     effects: []
   scenes:
     khao_hach:
-      text: '{tu} trải một tờ phù chỉ lên bàn thờ, thắp thêm nén hương: "Nộp lệ phí, vẽ một lá trước mặt thần. Bùa bật được
-        linh quang thì ta ghi tên ngươi vào sổ miếu, các làng quanh đây sẽ mời ngươi đi cúng."
-
-        '
+      text: |
+        {tu} trải một tờ phù chỉ lên bàn thờ, thắp thêm nén hương: "Nộp lệ phí, vẽ một lá trước mặt thần. Bùa bật được linh quang thì ta ghi tên ngươi vào sổ miếu, các làng quanh đây sẽ mời ngươi đi cúng."
       choices:
       - text: Thi, chậm bút
         requires:
@@ -12460,10 +12100,8 @@
       pham: true
       gioi: nu
       goi: co
-  text: 'Xà miếu {dia_danh} treo kín thẻ gỗ, gió lùa qua là cả trăm thẻ va nhau lách cách. {co.hoa} kiễng chân buộc một thẻ
-    lên chỗ cao nhất, miệng lẩm nhẩm.
-
-    '
+  text: |
+    Xà miếu {dia_danh} treo kín thẻ gỗ, gió lùa qua là cả trăm thẻ va nhau lách cách. {co.hoa} kiễng chân buộc một thẻ lên chỗ cao nhất, miệng lẩm nhẩm.
   choices:
   - text: Đọc những thẻ treo thấp
     effects:
@@ -12579,11 +12217,8 @@
       - -1
       - 0
       theo_dia_hinh: false
-  text: 'Trước miếu {dia_danh}, pháp sư {su.ten_rieng} của Yên Tử Thiền Tự chống thiền trượng chắn cửa: "Thần làng các ngươi
-    là xà yêu ăn hương hỏa. Hôm nay bần tăng phá dâm từ." {ba_tu} giữ miếu quỳ ôm chân ngươi: "Thần giữ làng sáu mươi năm,
-    chưa hại ai. Xin tiên sư nói giúp."
-
-    '
+  text: |
+    Trước miếu {dia_danh}, pháp sư {su.ten_rieng} của Yên Tử Thiền Tự chống thiền trượng chắn cửa: "Thần làng các ngươi là xà yêu ăn hương hỏa. Hôm nay bần tăng phá dâm từ." {ba_tu} giữ miếu quỳ ôm chân ngươi: "Thần giữ làng sáu mươi năm, chưa hại ai. Xin tiên sư nói giúp."
   choices:
   - text: Theo pháp sư vào miếu trừ yêu
     effects:
@@ -12652,8 +12287,7 @@
         khi_van: 1
     - say:
         ai: Pháp sư {su.ten_rieng}
-        text: Thí chủ nói không sai, nhưng phương trượng có lệnh. Bần tăng ghi sổ là miếu đã phá. Ba năm nữa người khác tới,
-          bần tăng không cản được.
+        text: Thí chủ nói không sai, nhưng phương trượng có lệnh. Bần tăng ghi sổ là miếu đã phá. Ba năm nữa người khác tới, bần tăng không cản được.
     failure:
     - say:
         ai: Pháp sư {su.ten_rieng}
@@ -12715,10 +12349,8 @@
       canh_gioi:
       - 0
       - 0
-  text: 'Ngưỡng cửa miếu tế quan ở {dia_danh} thắp một ngọn đèn đỏ. {ke} áo đen của Huyết Sát Tông gẩy ngọn đèn bằng mũi giày:
-    "Liệt Dương Tông chết hai trăm năm rồi, còn thắp cho ai?" {lao} giữ miếu chống gậy đứng chắn, chân cụt run mà không lùi.
-
-    '
+  text: |
+    Ngưỡng cửa miếu tế quan ở {dia_danh} thắp một ngọn đèn đỏ. {ke} áo đen của Huyết Sát Tông gẩy ngọn đèn bằng mũi giày: "Liệt Dương Tông chết hai trăm năm rồi, còn thắp cho ai?" {lao} giữ miếu chống gậy đứng chắn, chân cụt run mà không lùi.
   choices:
   - text: Bước lên đứng cạnh lão
     effects:
@@ -12782,10 +12414,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Sét đánh trúng miếu {dia_danh}, pho tượng chính nứt từ vai xuống. Trong khe tối có mùi gỗ trầm lẫn mùi xác khô. {tu}
-    giữ miếu đứng ngoài sân, không dám vào.
-
-    '
+  text: |
+    Sét đánh trúng miếu {dia_danh}, pho tượng chính nứt từ vai xuống. Trong khe tối có mùi gỗ trầm lẫn mùi xác khô. {tu} giữ miếu đứng ngoài sân, không dám vào.
   choices:
   - text: Hỏi {tu} tượng thờ ai
     requires:
@@ -12838,8 +12468,7 @@
       do_kho: '+8'
     success:
     - tu_vi: 2
-    - log: Lõi tượng là một tu sĩ ngồi kiết già, thân khô như gỗ. Ký ức ông tràn sang, lối luân hồi đã khóa, hồn không đi
-        được, nên ngồi đây chờ. Chân khí ngươi như được dắt đi một vòng.
+    - log: Lõi tượng là một tu sĩ ngồi kiết già, thân khô như gỗ. Ký ức ông tràn sang, lối luân hồi đã khóa, hồn không đi được, nên ngồi đây chờ. Chân khí ngươi như được dắt đi một vòng.
     failure:
     - injury: 1
     - log: Oán khí từ khe nứt quất ngược vào thần thức. Ngươi ngã ngồi giữa sân, tai ù đặc.
@@ -12904,10 +12533,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Đồn biên {dia_danh} có gian quân nhu bán thuốc cho lính và ai trả được tiền. Quân nhu quan {quan.ho_ten} ngồi sau
-    quầy, vách sau dán lệnh truy nã. Tờ mới nhất vẽ mặt {toi_pham}, mực chưa khô.
-
-    '
+  text: |
+    Đồn biên {dia_danh} có gian quân nhu bán thuốc cho lính và ai trả được tiền. Quân nhu quan {quan.ho_ten} ngồi sau quầy, vách sau dán lệnh truy nã. Tờ mới nhất vẽ mặt {toi_pham}, mực chưa khô.
   choices:
   - text: Mua Kim Sang Dược
     effects:
@@ -13017,10 +12644,8 @@
       canh_gioi:
       - 0
       - 0
-  text: 'Nửa đêm, chòi canh {dia_danh} đốt lửa hiệu ba đống. Ngoài lũy, một đàn {yeu} mò tới sát chân tường, mắt xanh lè.
-    Đồn trưởng {don.ho_ten} gào: "Tu sĩ nào thì lên lũy! Giết con đầu đàn thì cả đàn lui!"
-
-    '
+  text: |
+    Nửa đêm, chòi canh {dia_danh} đốt lửa hiệu ba đống. Ngoài lũy, một đàn {yeu} mò tới sát chân tường, mắt xanh lè. Đồn trưởng {don.ho_ten} gào: "Tu sĩ nào thì lên lũy! Giết con đầu đàn thì cả đàn lui!"
   choices:
   - text: Lên lũy, nhắm con đầu đàn
     effects:
@@ -13111,10 +12736,8 @@
     giu:
       from: ten
       goi: lao
-  text: 'Thư viện {dia_danh} tối và mát, mùi giấy cũ trộn long não. {giu} giữ sách ngủ gật bên đèn dầu, nghe chân thì hé một
-    mắt. Gian trong có giá công pháp phổ thông chép tay, ai trả tiền thì bán.
-
-    '
+  text: |
+    Thư viện {dia_danh} tối và mát, mùi giấy cũ trộn long não. {giu} giữ sách ngủ gật bên đèn dầu, nghe chân thì hé một mắt. Gian trong có giá công pháp phổ thông chép tay, ai trả tiền thì bán.
   choices:
   - text: Ngồi đọc sách một mùa (phí 10 linh thạch)
     requires:
@@ -13191,10 +12814,8 @@
     sinh:
       from: ten
       goi: huynh
-  text: 'Năm nay có Tiên khoa, thư viện {dia_danh} chật thư sinh ôn thi. Trong gian trà, {cong} phe phẩy quạt, hạ giọng: "Lễ
-    Tinh Cung có bản sao đề. {lt.3} linh thạch, đọc xong đốt." Ngoài kia {sinh} áo vá ba chỗ, ôm sách ôn từ sáng.
-
-    '
+  text: |
+    Năm nay có Tiên khoa, thư viện {dia_danh} chật thư sinh ôn thi. Trong gian trà, {cong} phe phẩy quạt, hạ giọng: "Lễ Tinh Cung có bản sao đề. {lt.3} linh thạch, đọc xong đốt." Ngoài kia {sinh} áo vá ba chỗ, ôm sách ôn từ sáng.
   choices:
   - text: Mua đề (giá {lt.3} linh thạch)
     requires:
@@ -13248,10 +12869,8 @@
       from: ten
       gioi: nam
       goi: dao_truong
-  text: 'Đạo quán thờ Ngũ Tổ ở {dia_danh} lập đàn cầu phúc bảy ngày, mỗi chỗ trên đàn đề tên một người cúng. {quan.hoa} đứng
-    ở cửa, áo vá mà cằm hếch: chỗ hàng đầu {lt.15c3} linh thạch, Ngũ Tổ không nhận lễ mọn.
-
-    '
+  text: |
+    Đạo quán thờ Ngũ Tổ ở {dia_danh} lập đàn cầu phúc bảy ngày, mỗi chỗ trên đàn đề tên một người cúng. {quan.hoa} đứng ở cửa, áo vá mà cằm hếch: chỗ hàng đầu {lt.15c3} linh thạch, Ngũ Tổ không nhận lễ mọn.
   choices:
   - text: Cúng {lt.15c3} linh thạch, đề tên hàng đầu
     requires:
@@ -13321,10 +12940,8 @@
       - 0
       theo_nguoi_choi: true
       theo_dia_hinh: false
-  text: 'Đêm ở miếu {dia_danh}, tượng Xà thần mở mắt. Một giọng khàn vang trong đầu ngươi: hương hỏa của làng không đủ cho
-    nó vượt kiếp. {lt.15c4} linh thạch, nó đổi cho ngươi một phần phúc khí mấy trăm năm của làng.
-
-    '
+  text: |
+    Đêm ở miếu {dia_danh}, tượng Xà thần mở mắt. Một giọng khàn vang trong đầu ngươi: hương hỏa của làng không đủ cho nó vượt kiếp. {lt.15c4} linh thạch, nó đổi cho ngươi một phần phúc khí mấy trăm năm của làng.
   choices:
   - text: Cúng {lt.15c4} linh thạch
     requires:
@@ -13386,23 +13003,17 @@
     cp:
       from: the_luc_nguoi
       chuc: cung_phung
-  text: 'Lệnh bài cung phụng không trao qua lời xin. Thái giám dẫn ngươi ra sân luyện võ sau điện, {cp.goi} {cp} đã đứng chờ
-    giữa sân, tay áo buộc gọn.
-
-    '
+  text: |
+    Lệnh bài cung phụng không trao qua lời xin. Thái giám dẫn ngươi ra sân luyện võ sau điện, {cp.goi} {cp} đã đứng chờ giữa sân, tay áo buộc gọn.
   text_theo:
   - requires:
       quoc_gia: dai_viet
-    text: 'Lệnh bài cung phụng Đại Việt khắc tên Ngũ Tổ ở mặt sau, không trao cho kẻ chưa đỗ Tiên khoa mà cũng chưa thử tay.
-      {cp.goi} {cp} chờ ngươi giữa sân đá trước điện.
-
-      '
+    text: |
+      Lệnh bài cung phụng Đại Việt khắc tên Ngũ Tổ ở mặt sau, không trao cho kẻ chưa đỗ Tiên khoa mà cũng chưa thử tay. {cp.goi} {cp} chờ ngươi giữa sân đá trước điện.
   - requires:
       quoc_gia: tay_nguyen
-    text: 'Sân luyện võ trong cung Lương thắp hai hàng đèn đỏ giữa ban ngày. {cp.goi} {cp} cởi giáp ném xuống đất: "Ở đây
-      ăn bổng bằng tay, không bằng miệng."
-
-      '
+    text: |
+      Sân luyện võ trong cung Lương thắp hai hàng đèn đỏ giữa ban ngày. {cp.goi} {cp} cởi giáp ném xuống đất: "Ở đây ăn bổng bằng tay, không bằng miệng."
   choices:
   - text: So chiêu với {cp.goi} {cp}
     effects:
@@ -13451,10 +13062,8 @@
       from: the_luc_nguoi
       chuc: hoang_de
       that: true
-  text: 'Kinh kỳ hạn bốn tháng, giếng trong thành cạn trơ đáy. {vua.goi} {vua} hạ chỉ: quốc sư lập đàn cầu mưa trước cửa Ngọ
-    môn, bá quan quỳ xem.
-
-    '
+  text: |
+    Kinh kỳ hạn bốn tháng, giếng trong thành cạn trơ đáy. {vua.goi} {vua} hạ chỉ: quốc sư lập đàn cầu mưa trước cửa Ngọ môn, bá quan quỳ xem.
   choices:
   - text: Lên đàn kéo mây
     check:
@@ -13467,8 +13076,7 @@
     - npc_relation:
         npc: '{vua}'
         gia_tri: 10
-    - log: Thần thức của ngươi kéo mây từ sông lớn phía nam về. Giọt mưa đầu tiên rơi trúng vạt áo {vua}, dân ngoài Ngọ môn
-        đồng loạt quỳ xuống.
+    - log: Thần thức của ngươi kéo mây từ sông lớn phía nam về. Giọt mưa đầu tiên rơi trúng vạt áo {vua}, dân ngoài Ngọ môn đồng loạt quỳ xuống.
     failure:
     - time: 0.01
     - log: Mây tụ được nửa canh rồi tan. Bá quan đứng dậy phủi gối, không ai nói gì.
@@ -13479,10 +13087,8 @@
   text_theo:
   - requires:
       quoc_gia: hoan_thuan
-    text: 'Kinh kỳ hạn bốn tháng, các miếu thần trong thành khói hương nghi ngút mà trời vẫn trong. {vua.goi} {vua} hạ chỉ:
-      quốc sư lập đàn cầu mưa trước cửa Ngọ môn.
-
-      '
+    text: |
+      Kinh kỳ hạn bốn tháng, các miếu thần trong thành khói hương nghi ngút mà trời vẫn trong. {vua.goi} {vua} hạ chỉ: quốc sư lập đàn cầu mưa trước cửa Ngọ môn.
 - id: ev.tien_khoa_thi
   kind: su_kien
   ten: Tiên khoa
@@ -13509,25 +13115,19 @@
     cv:
       from: the_luc_nguoi
       chuc: cam_ve
-  text: 'Sân đá trước hoàng thành kê ba trăm án thư, mỗi án một nén hương đo giờ. Chủ khảo là {khao.goi} {khao}, ai làm bài
-    kém thì còn được xin thi phần đấu pháp với cấm vệ.
-
-    '
+  text: |
+    Sân đá trước hoàng thành kê ba trăm án thư, mỗi án một nén hương đo giờ. Chủ khảo là {khao.goi} {khao}, ai làm bài kém thì còn được xin thi phần đấu pháp với cấm vệ.
   text_theo:
   - requires:
       flag: do_tien_khoa
-    text: 'Sân đá trước hoàng thành lại kê án thư cho kỳ Tiên khoa mới. Tên ngươi đã khắc trên bia đỗ kỳ trước, {khao} gật
-      đầu chào từ xa.
-
-      '
+    text: |
+      Sân đá trước hoàng thành lại kê án thư cho kỳ Tiên khoa mới. Tên ngươi đã khắc trên bia đỗ kỳ trước, {khao} gật đầu chào từ xa.
   - requires:
       all:
       - flag: ung_mua_de_tien_khoa
       - flag: ung_to_giac_tien_khoa
-    text: 'Đề năm nay đổi vào phút chót, bản đề ngươi mua thành giấy bỏ. Chủ khảo là {khao.goi} {khao}, đi dọc từng dãy án
-      thư.
-
-      '
+    text: |
+      Đề năm nay đổi vào phút chót, bản đề ngươi mua thành giấy bỏ. Chủ khảo là {khao.goi} {khao}, đi dọc từng dãy án thư.
   choices:
   - text: Chép theo đề đã mua
     hien_khi:
@@ -13584,8 +13184,7 @@
     - npc_relation:
         npc: '{khao}'
         gia_tri: 15
-    - log: Đề mới không ai đọc trước, bài của ngươi nổi hẳn lên. {khao} biết tên kẻ đã tố giác vụ bán đề, chấm không bớt một
-        chữ.
+    - log: Đề mới không ai đọc trước, bài của ngươi nổi hẳn lên. {khao} biết tên kẻ đã tố giác vụ bán đề, chấm không bớt một chữ.
     failure:
     - time: 0.02
     - log: Đề mới khó hơn đề cũ. Bảng yết dán lên, tên ngươi không có.
@@ -13673,10 +13272,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Cáo thị đóng ấn son, ghi tội {dau_cuop}: cướp kho lúa nghĩa thương, đốt Tổ miếu. Bộ đầu {bo_dau} chờ ở {dia_danh},
-    tay cầm gông: "Phủ nha thiếu người. Bắt được thì công là của ngươi."
-
-    '
+  text: |
+    Cáo thị đóng ấn son, ghi tội {dau_cuop}: cướp kho lúa nghĩa thương, đốt Tổ miếu. Bộ đầu {bo_dau} chờ ở {dia_danh}, tay cầm gông: "Phủ nha thiếu người. Bắt được thì công là của ngươi."
   choices:
   - text: Vào hang bắt người
     effects:
@@ -13719,10 +13316,8 @@
       canh_gioi:
       - 0
       - 0
-  text: '{quan_su.hoa} của thương hội Vạn Bảo chờ ở {dia_danh}, tay cầm khế ước: "Hàng về đủ thì trả đủ, thiếu hòm nào trừ
-    hòm ấy." Dưới gốc cây, {dau_cuop} đang cạy niêm phong hòm hàng có dấu kim tiền.
-
-    '
+  text: |
+    {quan_su.hoa} của thương hội Vạn Bảo chờ ở {dia_danh}, tay cầm khế ước: "Hàng về đủ thì trả đủ, thiếu hòm nào trừ hòm ấy." Dưới gốc cây, {dau_cuop} đang cạy niêm phong hòm hàng có dấu kim tiền.
   choices:
   - text: Đòi lại hàng
     effects:
@@ -13779,10 +13374,8 @@
       canh_gioi:
       - 0
       - 0
-  text: '{chu.hoa} đặt bản khế ước lên càng xe, mực còn ướt: "Vạn Bảo làm chứng. Hàng tới nơi, ngươi lấy đủ. Hàng mất, ngươi
-    đền." Ở {dia_danh}, ba chiếc hòm sơn đen được xích vào xe.
-
-    '
+  text: |
+    {chu.hoa} đặt bản khế ước lên càng xe, mực còn ướt: "Vạn Bảo làm chứng. Hàng tới nơi, ngươi lấy đủ. Hàng mất, ngươi đền." Ở {dia_danh}, ba chiếc hòm sơn đen được xích vào xe.
   choices:
   - text: Điểm chỉ, lên đường
     effects:
@@ -13801,10 +13394,8 @@
     effects: []
   scenes:
     duong:
-      text: 'Đêm ở trạm, ngươi thấy {sat_thu} lom khom cạy xích hòm sơn đen. Hắn không phải cướp đường: cạy đúng hòm quý nhất,
-        như đã biết trước.
-
-        '
+      text: |
+        Đêm ở trạm, ngươi thấy {sat_thu} lom khom cạy xích hòm sơn đen. Hắn không phải cướp đường: cạy đúng hòm quý nhất, như đã biết trước.
       choices:
       - text: Bắt tại trận
         effects:
@@ -13854,10 +13445,8 @@
       canh_gioi:
       - 0
       - 0
-  text: '{dich_tot.hoa} ôm ống tre niêm sáp đỏ, chờ ở {dia_danh}: "Công văn gửi Ngân Thành. Hai người đi trước ta đều không
-    tới nơi." Áo hắn còn vết máu chưa khô.
-
-    '
+  text: |
+    {dich_tot.hoa} ôm ống tre niêm sáp đỏ, chờ ở {dia_danh}: "Công văn gửi Ngân Thành. Hai người đi trước ta đều không tới nơi." Áo hắn còn vết máu chưa khô.
   choices:
   - text: Đi cùng hắn
     effects:
@@ -13872,9 +13461,8 @@
     effects: []
   scenes:
     duong:
-      text: 'Còn nửa ngày đường thì {sat_thu} chặn trước cầu, đeo mặt nạ trơn. "Ống tre. Còn hai người, ta không cần."
-
-        '
+      text: |
+        Còn nửa ngày đường thì {sat_thu} chặn trước cầu, đeo mặt nạ trơn. "Ống tre. Còn hai người, ta không cần."
       choices:
       - text: Đánh
         effects:
@@ -13932,10 +13520,8 @@
       canh_gioi:
       - 0
       - 0
-  text: 'Hai xe than, một xe lương khô, trâu kéo phủ chăn dạ. {doi_truong} ở {dia_danh} nói gọn: "Đài trên kia hết than từ
-    tháng trước. Đêm nay mà không tới, sáng mai chỉ còn xác."
-
-    '
+  text: |
+    Hai xe than, một xe lương khô, trâu kéo phủ chăn dạ. {doi_truong} ở {dia_danh} nói gọn: "Đài trên kia hết than từ tháng trước. Đêm nay mà không tới, sáng mai chỉ còn xác."
   choices:
   - text: Đẩy xe lên dốc
     effects:
@@ -13950,9 +13536,8 @@
     effects: []
   scenes:
     duong:
-      text: 'Thấy được ánh lửa đài canh thì tiếng hú vang khắp sườn núi. {dau_dan} đứng chắn ngay cổng đài.
-
-        '
+      text: |
+        Thấy được ánh lửa đài canh thì tiếng hú vang khắp sườn núi. {dau_dan} đứng chắn ngay cổng đài.
       choices:
       - text: Mở đường vào đài
         effects:
@@ -13990,10 +13575,8 @@
       canh_gioi:
       - 0
       - 0
-  text: 'Võ tăng {su} đợi ở {dia_danh}, tràng hạt quấn ba vòng tay: "Đầm này có thứ tà tông luyện thi thả ra. Chùa giới sát,
-    chỉ nhờ được người ngoài." Bùn dưới chân sủi bọt, {ta_vat} từ từ ngoi lên.
-
-    '
+  text: |
+    Võ tăng {su} đợi ở {dia_danh}, tràng hạt quấn ba vòng tay: "Đầm này có thứ tà tông luyện thi thả ra. Chùa giới sát, chỉ nhờ được người ngoài." Bùn dưới chân sủi bọt, {ta_vat} từ từ ngoi lên.
   choices:
   - text: Ra tay
     effects:
@@ -14044,10 +13627,8 @@
       canh_gioi:
       - -1
       - -1
-  text: 'Bãi mộ lính tuần biên ở {dia_danh} bị bới tung, bia đá đổ rạp. {ma_tu} rung chuông đồng, hai cái xác mặc giáp Bắc
-    Minh đứng dậy đi theo hắn.
-
-    '
+  text: |
+    Bãi mộ lính tuần biên ở {dia_danh} bị bới tung, bia đá đổ rạp. {ma_tu} rung chuông đồng, hai cái xác mặc giáp Bắc Minh đứng dậy đi theo hắn.
   choices:
   - text: Chặn hắn trước bãi mộ
     effects:
@@ -14090,10 +13671,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Cách ải nửa ngày đường, khắp {dia_danh} vương xác ngựa trạm, dấu chân sói chồng lên nhau. {dau_dan} ngẩng đầu tru
-    dài, hai con {yeu_thu} vòng ra sau lưng ngươi.
-
-    '
+  text: |
+    Cách ải nửa ngày đường, khắp {dia_danh} vương xác ngựa trạm, dấu chân sói chồng lên nhau. {dau_dan} ngẩng đầu tru dài, hai con {yeu_thu} vòng ra sau lưng ngươi.
   choices:
   - text: Đánh con đầu đàn
     effects:
@@ -14130,10 +13709,8 @@
       canh_gioi:
       - 0
       - 0
-  text: 'Miếu hoang ở {dia_danh} có mâm lễ còn tươi: gà luộc, rượu nếp, một đôi giày trẻ con. {ly_truong.hoa} run giọng: "Nó
-    đòi đứa nhỏ, không cho thì nó xuống làng." Sau tượng thần, vảy {yeu_thu} lấp lánh.
-
-    '
+  text: |
+    Miếu hoang ở {dia_danh} có mâm lễ còn tươi: gà luộc, rượu nếp, một đôi giày trẻ con. {ly_truong.hoa} run giọng: "Nó đòi đứa nhỏ, không cho thì nó xuống làng." Sau tượng thần, vảy {yeu_thu} lấp lánh.
   choices:
   - text: Đập tượng gọi nó ra
     effects:
@@ -14175,10 +13752,8 @@
       canh_gioi:
       - 0
       - 0
-  text: 'Đài canh trên {dia_danh} đã mất ba đàn dê và một lính gác. {linh_canh} đưa ngươi chiếc lông vũ dài bằng cánh tay:
-    "Nó lượn lúc tuyết dày. Đốt lửa thì nó xuống."
-
-    '
+  text: |
+    Đài canh trên {dia_danh} đã mất ba đàn dê và một lính gác. {linh_canh} đưa ngươi chiếc lông vũ dài bằng cánh tay: "Nó lượn lúc tuyết dày. Đốt lửa thì nó xuống."
   choices:
   - text: Đốt lửa chờ nó
     effects:
@@ -14226,10 +13801,8 @@
       - -1
       - 0
       pham_hiem: true
-  text: 'Ở chợ đầu người, giá dán thẳng lên cột: {ke_phan} giết cả đồn lính rồi bỏ trốn khỏi ải. Ngươi lần theo vết máu ngựa
-    tới {dia_danh}. Hắn đang đợi, như biết thế nào cũng có người tới.
-
-    '
+  text: |
+    Ở chợ đầu người, giá dán thẳng lên cột: {ke_phan} giết cả đồn lính rồi bỏ trốn khỏi ải. Ngươi lần theo vết máu ngựa tới {dia_danh}. Hắn đang đợi, như biết thế nào cũng có người tới.
   choices:
   - text: Lấy đầu hắn
     effects:
@@ -14276,10 +13849,8 @@
       from: ten
       gioi: nam
       gia_toc: false
-  text: 'Khói hương miếu {dia_danh} cuộn thành hình rắn, quỳ ngoài cửa chỗ ngươi nghỉ. Thần làng {xa} là mãng xà sống nhờ
-    hương hỏa, giữ đê ba trăm năm; tăng nhân {tang.ho_ten} của chùa trừ tà chỉ chờ ngươi gật đầu là diệt.
-
-    '
+  text: |
+    Khói hương miếu {dia_danh} cuộn thành hình rắn, quỳ ngoài cửa chỗ ngươi nghỉ. Thần làng {xa} là mãng xà sống nhờ hương hỏa, giữ đê ba trăm năm; tăng nhân {tang.ho_ten} của chùa trừ tà chỉ chờ ngươi gật đầu là diệt.
   choices:
   - text: Để nó giữ đê
     effects:
@@ -14320,8 +13891,7 @@
     effects:
     - time: 0.01
     - co_duyen_binh_canh: 0.5
-    - log: Một con rắn được người ta thắp hương mà thành thần. Ngươi ngồi trước miếu tới sáng, ngẫm đạo của mình là do ai
-        đắp lên.
+    - log: Một con rắn được người ta thắp hương mà thành thần. Ngươi ngồi trước miếu tới sáng, ngẫm đạo của mình là do ai đắp lên.
 - id: ev.vt_ht_so_khach_minh
   kind: su_kien
   ten: Sổ khách Nam Hải
@@ -14352,10 +13922,8 @@
       - 0
       theo_nguoi_choi: true
       theo_dia_hinh: false
-  text: 'Trưởng lão Huyền Vũ Môn {tl.ho_ten} chờ ở cổng {dia_danh}, ôm cuốn sổ bìa đá lạnh buốt. Luật Nam Hải: Hóa Thần vào
-    đất này phải ghi tên, lập thệ không động thủ trong thành. Ai không ghi thì Huyền Vũ Môn tiễn ra.
-
-    '
+  text: |
+    Trưởng lão Huyền Vũ Môn {tl.ho_ten} chờ ở cổng {dia_danh}, ôm cuốn sổ bìa đá lạnh buốt. Luật Nam Hải: Hóa Thần vào đất này phải ghi tên, lập thệ không động thủ trong thành. Ai không ghi thì Huyền Vũ Môn tiễn ra.
   choices:
   - text: Ghi tên, lập thệ
     effects:
@@ -14372,8 +13940,7 @@
     - danh_vong:
         nuoc: 2
     - tu_vi: 1.5
-    - log: '{tl.ho_ten} ngẫm một lúc rồi dẫn ngươi tới tấm bia khắc luật đầu tiên. Nét chữ nghìn năm vẫn lạnh, đọc xong ngươi
-        ngộ thêm chữ "thủ".'
+    - log: '{tl.ho_ten} ngẫm một lúc rồi dẫn ngươi tới tấm bia khắc luật đầu tiên. Nét chữ nghìn năm vẫn lạnh, đọc xong ngươi ngộ thêm chữ "thủ".'
     failure:
     - time: 0.005
     - danh_vong:
@@ -14427,10 +13994,8 @@
       from: ten
       mau: npc.thu_sinh_ung
       gia_toc: false
-  text: 'Đại Việt mở Tiên khoa, Lễ bộ thượng thư {lb.ho_ten} mời ngươi ngồi ghế chủ khảo. Vòng cuối còn một chỗ đỗ mà hai người:
-    {cong}, con nhà thế gia đã gửi lễ tới chỗ ngươi ở, và {tro.ho_ten}, thư sinh áo vá.
-
-    '
+  text: |
+    Đại Việt mở Tiên khoa, Lễ bộ thượng thư {lb.ho_ten} mời ngươi ngồi ghế chủ khảo. Vòng cuối còn một chỗ đỗ mà hai người: {cong}, con nhà thế gia đã gửi lễ tới chỗ ngươi ở, và {tro.ho_ten}, thư sinh áo vá.
   choices:
   - text: Chấm theo bài
     effects:
@@ -14492,11 +14057,8 @@
       from: ten
       goi: cong_tu
       gioi: nam
-  text: 'Kỳ Tiên khoa ở {dia_danh} thiếu người chấm phần đấu pháp. Quan Lễ Tinh Cung {chu_khao} mời ngươi làm giám khảo phụ,
-    triều đình trả công. Đêm trước kỳ thi, người nhà {cong_tu} lén đặt túi gấm lên bàn ngươi. Đối thủ của hắn là thư sinh
-    nghèo {thi_sinh}.
-
-    '
+  text: |
+    Kỳ Tiên khoa ở {dia_danh} thiếu người chấm phần đấu pháp. Quan Lễ Tinh Cung {chu_khao} mời ngươi làm giám khảo phụ, triều đình trả công. Đêm trước kỳ thi, người nhà {cong_tu} lén đặt túi gấm lên bàn ngươi. Đối thủ của hắn là thư sinh nghèo {thi_sinh}.
   choices:
   - text: Chấm công bằng
     effects:
@@ -14552,10 +14114,8 @@
       from: ten
       goi: lao
       gioi: nam
-  text: 'Thuyền Nam Hải mũi bọc đồng, buồm vẽ rùa đen, neo sát bến. {lai} kiểm lệnh bài từng người lên ván: "Tuyến của Huyền
-    Vũ, đi về hai bờ Minh. Phàm nhân thì thôi, ra giữa biển cương phong thổi bay cả hồn."
-
-    '
+  text: |
+    Thuyền Nam Hải mũi bọc đồng, buồm vẽ rùa đen, neo sát bến. {lai} kiểm lệnh bài từng người lên ván: "Tuyến của Huyền Vũ, đi về hai bờ Minh. Phàm nhân thì thôi, ra giữa biển cương phong thổi bay cả hồn."
   choices:
   - text: Trình Huyền Vũ Lệnh, lên thuyền
     requires:
@@ -14646,11 +14206,8 @@
       from: ten
       goi: chuong_quy
       gioi: nam
-  text: 'Bến của Vạn Bảo Thương Hội, cờ vàng chữ "Bảo" bay trên cột. {chap} gảy bàn tính: "Tuyến ngắn nhất qua Vĩnh Triều
-    Hải, đi một con nước là tới. Giá đắt vì đi ngang mộ Trung Châu, Giao tộc tuần dưới đáy. Tu vi chưa tới Trúc Cơ thì đừng
-    hỏi."
-
-    '
+  text: |
+    Bến của Vạn Bảo Thương Hội, cờ vàng chữ "Bảo" bay trên cột. {chap} gảy bàn tính: "Tuyến ngắn nhất qua Vĩnh Triều Hải, đi một con nước là tới. Giá đắt vì đi ngang mộ Trung Châu, Giao tộc tuần dưới đáy. Tu vi chưa tới Trúc Cơ thì đừng hỏi."
   choices:
   - text: Trình Vạn Bảo Thông Hành, mua vé nửa giá
     requires:
@@ -14729,8 +14286,7 @@
     - log: '{chap} gảy bàn tính một lượt, xé vé đưa ngươi.'
     - say:
         ai: '{chap}'
-        text: Giá là giá của hội, khế ước in sẵn, có bậc như {xung_ho} cũng không bớt được. Xin lượng thứ, ta sắp cho người
-          khoang tốt nhất.
+        text: Giá là giá của hội, khế ước in sẵn, có bậc như {xung_ho} cũng không bớt được. Xin lượng thứ, ta sắp cho người khoang tốt nhất.
       if:
         chenh_canh_gioi:
           voi: 2
@@ -14810,10 +14366,8 @@
       from: ten
       goi: lao
       gioi: nam
-  text: 'Thuyền buôn đậu san sát, mạn vá chằng vá đụp. {lai} cười hở răng vàng: "Đường nam vòng qua Lạc Khư Dương, lâu nhưng
-    rẻ. Hải tặc thì có, đảo đắm thì nhiều. Trúc Cơ trở lên mới nhận, người thường không chịu nổi cương phong ngoài khơi."
-
-    '
+  text: |
+    Thuyền buôn đậu san sát, mạn vá chằng vá đụp. {lai} cười hở răng vàng: "Đường nam vòng qua Lạc Khư Dương, lâu nhưng rẻ. Hải tặc thì có, đảo đắm thì nhiều. Trúc Cơ trở lên mới nhận, người thường không chịu nổi cương phong ngoài khơi."
   choices:
   - text: Đi nhờ thuyền buôn sang bờ bên kia
     requires:
@@ -14877,8 +14431,7 @@
         voi: 2
         so: '>= 2'
     effects:
-    - log: '{lai} cất nụ cười răng vàng, khom lưng mời ngươi vào khoang lái: "Có {xung_ho} ngồi thuyền, hải tặc ngửi hơi là
-        tránh. Tiền đò coi như lão trả."'
+    - log: '{lai} cất nụ cười răng vàng, khom lưng mời ngươi vào khoang lái: "Có {xung_ho} ngồi thuyền, hải tặc ngửi hơi là tránh. Tiền đò coi như lão trả."'
     - vuot_bien: gia_dinh_truong_sa
     - time: 0.8
     - flag:
@@ -14924,10 +14477,8 @@
     thu_lai:
       from: ten
       gioi: nam
-  text: 'Thư lại {thu_lai} lật tu bài của ngươi, ngón tay dừng ở con dấu đỏ "lạc đệ". "Rớt ba khoa mà vẫn ra vào phủ thành?
-    Thẻ này mua ở đâu?" Hai nha dịch đã đứng chắn sau lưng.
-
-    '
+  text: |
+    Thư lại {thu_lai} lật tu bài của ngươi, ngón tay dừng ở con dấu đỏ "lạc đệ". "Rớt ba khoa mà vẫn ra vào phủ thành? Thẻ này mua ở đâu?" Hai nha dịch đã đứng chắn sau lưng.
   choices:
   - text: Đọc thuộc bài thi năm ấy
     check:
@@ -15001,10 +14552,8 @@
       from: ten
       goi: lao
       mau: npc.lao_gia
-  text: 'Quản sự Mộ Dung gia {quan_su} tìm tới quán trọ, mang theo tờ khai viết sẵn. "Năm xưa nhà ta tiến cử lệnh tôn. Nay
-    chỉ cần ngươi điểm chỉ, chứng rằng {lao} ở nha phủ nhận tiền của Nam Cung gia."
-
-    '
+  text: |
+    Quản sự Mộ Dung gia {quan_su} tìm tới quán trọ, mang theo tờ khai viết sẵn. "Năm xưa nhà ta tiến cử lệnh tôn. Nay chỉ cần ngươi điểm chỉ, chứng rằng {lao} ở nha phủ nhận tiền của Nam Cung gia."
   choices:
   - text: Điểm chỉ vào tờ khai
     effects:
@@ -15087,10 +14636,8 @@
       canh_gioi:
       - -1
       - 0
-  text: '{chuong_quy.hoa} phân hiệu Vạn Bảo ở {dia_danh} gọi ngươi vào nhà trong, đẩy ra một hộp gỗ niêm sáp. "Con nhà quen
-    ta mới nhờ. Đưa tới phân hiệu kế bên, đừng mở. Công {lt.3} linh thạch, mất hàng thì đền."
-
-    '
+  text: |
+    {chuong_quy.hoa} phân hiệu Vạn Bảo ở {dia_danh} gọi ngươi vào nhà trong, đẩy ra một hộp gỗ niêm sáp. "Con nhà quen ta mới nhờ. Đưa tới phân hiệu kế bên, đừng mở. Công {lt.3} linh thạch, mất hàng thì đền."
   choices:
   - text: Nhận hộp lên đường
     effects:
@@ -15162,10 +14709,8 @@
       from: ten
       gioi: nam
       mau: npc.de_tu_kieu_ngao
-  text: '{de_tu}, đệ tử Đan Hà Cốc, chặn ngươi ở cửa y quán, giơ tờ khế ước có dấu tay của ngươi. "Học nghề của cốc thì nộp
-    đan cho cốc. Ba viên Hồi Xuân, hoặc tiền thay. Ngươi khất đã mấy năm."
-
-    '
+  text: |
+    {de_tu}, đệ tử Đan Hà Cốc, chặn ngươi ở cửa y quán, giơ tờ khế ước có dấu tay của ngươi. "Học nghề của cốc thì nộp đan cho cốc. Ba viên Hồi Xuân, hoặc tiền thay. Ngươi khất đã mấy năm."
   choices:
   - text: Nộp ba viên Hồi Xuân Đan
     requires:
@@ -15260,10 +14805,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Chuông ải gõ ba hồi. Đội trưởng {doi_truong} cầm quân tịch đứng ở cổng {dia_danh}, đọc tên binh cũ, tới tên ngươi
-    thì dừng. "Thú triều. Quân tịch còn tên thì còn là lính."
-
-    '
+  text: |
+    Chuông ải gõ ba hồi. Đội trưởng {doi_truong} cầm quân tịch đứng ở cổng {dia_danh}, đọc tên binh cũ, tới tên ngươi thì dừng. "Thú triều. Quân tịch còn tên thì còn là lính."
   choices:
   - text: Cầm đao theo về ải
     effects:
@@ -15363,10 +14906,8 @@
       from: ten
       goi: huynh
       mau: npc.ke_cuop_luong
-  text: 'Trong hốc đá ven đường có người gọi đúng tên ngươi: {huynh.ho_ten}, cùng đội ba năm ở ải, vai còn cắm mũi tên gãy.
-    "Ta bỏ ải. Lính đồn đang lùng. Cho ta ít tiền đi đường, mạng này trả sau."
-
-    '
+  text: |
+    Trong hốc đá ven đường có người gọi đúng tên ngươi: {huynh.ho_ten}, cùng đội ba năm ở ải, vai còn cắm mũi tên gãy. "Ta bỏ ải. Lính đồn đang lùng. Cho ta ít tiền đi đường, mạng này trả sau."
   choices:
   - text: Băng vết thương, cho 20 linh thạch
     requires:
@@ -15431,10 +14972,8 @@
       from: ten
       gioi: nam
       hieu: true
-  text: 'Giữa đường, một gã áo đỏ sẫm đã chờ sẵn, tay quấn xích sắt đen: {ke_truy}, chấp pháp Huyết Sát Tông. "Con tin bỏ
-    trốn thì nhà ngươi chịu thay. Theo ta về, hoặc ta mang cái đầu về."
-
-    '
+  text: |
+    Giữa đường, một gã áo đỏ sẫm đã chờ sẵn, tay quấn xích sắt đen: {ke_truy}, chấp pháp Huyết Sát Tông. "Con tin bỏ trốn thì nhà ngươi chịu thay. Theo ta về, hoặc ta mang cái đầu về."
   choices:
   - text: Rút vũ khí
     effects:
@@ -15474,8 +15013,7 @@
     - log: Xích sắt rơi xuống đất trước khi hắn kịp vung. {ke_truy} quỳ một gối, mồ hôi chảy ròng.
     - say:
         ai: '{ke_truy}'
-        text: Tông chủ chỉ nói đi bắt con tin, không nói con tin đã thành ra thế này. Ta về bẩm, người sau tới sẽ không phải
-          ta.
+        text: Tông chủ chỉ nói đi bắt con tin, không nói con tin đã thành ra thế này. Ta về bẩm, người sau tới sẽ không phải ta.
   - text: Thi triển thân pháp chạy
     check:
       chi_so: than_phap
@@ -15515,10 +15053,8 @@
       - -1
       - 0
       theo_dia_hinh: false
-  text: 'Quan giữ đài {quan_dai} không cần lật sổ: "Cháu nhà tuần biên. Ông ngươi nằm ở bắc cương, cha ngươi đi mười chuyến."
-    "Năm nay tới lượt ngươi. Một năm."
-
-    '
+  text: |
+    Quan giữ đài {quan_dai} không cần lật sổ: "Cháu nhà tuần biên. Ông ngươi nằm ở bắc cương, cha ngươi đi mười chuyến." "Năm nay tới lượt ngươi. Một năm."
   choices:
   - text: Khoác áo lông lên đường (1 năm)
     effects:
@@ -15575,10 +15111,8 @@
     moi_run: 1
   requires:
     xuat_than: con_chau_tuan_bien
-  text: 'Gió bắc thổi bạt một gò tuyết, lộ ra chuôi đao quấn dây đỏ, đúng kiểu dây mẹ ngươi vẫn tết. Dưới băng là một bộ giáp
-    rỗng, tay giáp còn nắm chặt chuôi đao.
-
-    '
+  text: |
+    Gió bắc thổi bạt một gò tuyết, lộ ra chuôi đao quấn dây đỏ, đúng kiểu dây mẹ ngươi vẫn tết. Dưới băng là một bộ giáp rỗng, tay giáp còn nắm chặt chuôi đao.
   choices:
   - text: Đào băng, mang đao về
     effects:
@@ -15595,8 +15129,7 @@
     - tu_vi: 1
     - stat:
         can_cot: 1
-    - log: Nửa đêm, hàn khí trong băng chảy vào kinh mạch, nặng và yên như tiếng ông kể chuyện. Gần sáng, bàn tay ngươi tự
-        nắm lại đúng thế cầm đao của bộ giáp.
+    - log: Nửa đêm, hàn khí trong băng chảy vào kinh mạch, nặng và yên như tiếng ông kể chuyện. Gần sáng, bàn tay ngươi tự nắm lại đúng thế cầm đao của bộ giáp.
     - y_canh:
         loai: dao
         diem: 30
@@ -15631,10 +15164,8 @@
       from: ten
       goi: lao
       mau: npc.linh_giu_dai
-  text: 'Lính trạm mang tin: đài canh quê ngươi tắt lửa ba đêm liền. {lao.hoa}, người dạy ngươi chất củi, ngã gãy chân trên
-    bậc đá. Đài tắt thì bắc cương mù một mắt.
-
-    '
+  text: |
+    Lính trạm mang tin: đài canh quê ngươi tắt lửa ba đêm liền. {lao.hoa}, người dạy ngươi chất củi, ngã gãy chân trên bậc đá. Đài tắt thì bắc cương mù một mắt.
   choices:
   - text: Về giữ đài một năm
     effects:
@@ -15687,10 +15218,8 @@
       canh_gioi:
       - -1
       - 0
-  text: 'Trên đài canh bỏ hoang phía xa, khói bốc thành ba cột đứt quãng. Kiểu hiệu ấy bỏ từ đời ông ngươi: "kho tiếp tế còn
-    hàng". Ngoài người giữ đài, không ai còn đọc được. Không ai biết kẻ nào đốt.
-
-    '
+  text: |
+    Trên đài canh bỏ hoang phía xa, khói bốc thành ba cột đứt quãng. Kiểu hiệu ấy bỏ từ đời ông ngươi: "kho tiếp tế còn hàng". Ngoài người giữ đài, không ai còn đọc được. Không ai biết kẻ nào đốt.
   choices:
   - text: Lần theo khói tìm kho
     check:
@@ -15748,10 +15277,8 @@
       from: ten
       gioi: nam
       hieu: true
-  text: 'Một cô gái chặn đường, đồng tử dọc như mắt rắn: {xa_nu}, người của miếu cũ. "Nương nương bị Hắc Vân Ngự Thú Phái
-    bắt, đêm nay bán cho Đằng Cốt Huyết Điện." "Người nuôi ngươi mười hai năm."
-
-    '
+  text: |
+    Một cô gái chặn đường, đồng tử dọc như mắt rắn: {xa_nu}, người của miếu cũ. "Nương nương bị Hắc Vân Ngự Thú Phái bắt, đêm nay bán cho Đằng Cốt Huyết Điện." "Người nuôi ngươi mười hai năm."
   choices:
   - text: Đón đường cướp lồng
     effects:
@@ -15786,8 +15313,7 @@
         cua_so_nam:
         - 20
         - 150
-    - log: '{ten_thu_su} ghìm ngựa, nhìn ngươi một lúc rồi tự tay tháo khóa lồng. Hắc Vân bắt yêu, không bắt kẻ mình không
-        đánh nổi.'
+    - log: '{ten_thu_su} ghìm ngựa, nhìn ngươi một lúc rồi tự tay tháo khóa lồng. Hắc Vân bắt yêu, không bắt kẻ mình không đánh nổi.'
     - say:
         ai: '{xa_nu}'
         text: Mười hai năm nương nương nuôi ngươi, hóa ra nuôi được người thế này.
@@ -15845,10 +15371,8 @@
     khach:
       from: ten
       gioi: nam
-  text: '{khach} của Bách Ẩn Các mời ngươi chén trà, mở cuốn sổ ghi tên các miếu thần. "Thần miếu quê ngươi có vảy không?"
-    "Một chữ, {lt.4} linh thạch. Nhà chùa trả cao hơn ta."
-
-    '
+  text: |
+    {khach} của Bách Ẩn Các mời ngươi chén trà, mở cuốn sổ ghi tên các miếu thần. "Thần miếu quê ngươi có vảy không?" "Một chữ, {lt.4} linh thạch. Nhà chùa trả cao hơn ta."
   choices:
   - text: Đáp "có", nhận tiền
     effects:
@@ -15894,10 +15418,8 @@
     not_flag: di_bao_xong_bat_chiet_kiem
     dia_danh:
     - dd.bi_canh_ho_guom_long_uyen
-  text: 'Mặt đầm Kiếm Trạch đóng băng mỏng, kiếm gãy cắm dày như lau sậy, thanh nào cũng gãy ở mũi. Gió lạnh lùa qua, vạn
-    thanh cùng rên, riêng một tiếng ngân trong trẻo không lẫn vào đâu.
-
-    '
+  text: |
+    Mặt đầm Kiếm Trạch đóng băng mỏng, kiếm gãy cắm dày như lau sậy, thanh nào cũng gãy ở mũi. Gió lạnh lùa qua, vạn thanh cùng rên, riêng một tiếng ngân trong trẻo không lẫn vào đâu.
   choices:
   - text: Lần theo tiếng kiếm ngân
     check:
@@ -16013,10 +15535,8 @@
     not_flag: di_bao_xong_toai_thien_kiem
     dia_danh:
     - dd.bi_canh_dinh_ngoc_linh
-  text: 'Đỉnh Tàn Phong cụt ngang như bị chém, mây đen phủ trên không bao giờ tan. Giữa đỉnh, một bộ xương nắm chặt nửa thanh
-    kiếm gãy chĩa lên trời; sét đánh xuống mũi kiếm suốt ngày đêm mà xương không cháy.
-
-    '
+  text: |
+    Đỉnh Tàn Phong cụt ngang như bị chém, mây đen phủ trên không bao giờ tan. Giữa đỉnh, một bộ xương nắm chặt nửa thanh kiếm gãy chĩa lên trời; sét đánh xuống mũi kiếm suốt ngày đêm mà xương không cháy.
   choices:
   - text: Gỡ kiếm khỏi tay xương
     effects:
@@ -16053,8 +15573,7 @@
     - add_item: item.khai_thien_kich
       if:
         node_flag: duoc_kich
-    - log: Mây tan, ngươi mới thấy giữa vết chém cụt đỉnh núi còn cắm một cây kích, ngập tới nửa cán trong đá. Ngươi nhổ lên
-        được.
+    - log: Mây tan, ngươi mới thấy giữa vết chém cụt đỉnh núi còn cắm một cây kích, ngập tới nửa cán trong đá. Ngươi nhổ lên được.
       if:
         node_flag: duoc_kich
   - text: Vái bộ xương rồi lui
@@ -16089,10 +15608,8 @@
     not_flag: di_bao_xong_cam_lo_tinh_binh
     dia_danh:
     - dd.bi_canh_dinh_lang_biang
-  text: 'Đỉnh Tuyền Phong có một mạch suối chảy ngược lên trời, tan thành sương trước khi chạm mây. Dân Viêm dựng miếu dưới
-    chân, bảo sương ấy rót từ một cái bình vô hình, ai ngồi đủ tĩnh mới nghe được tiếng nước chảy vào miệng bình.
-
-    '
+  text: |
+    Đỉnh Tuyền Phong có một mạch suối chảy ngược lên trời, tan thành sương trước khi chạm mây. Dân Viêm dựng miếu dưới chân, bảo sương ấy rót từ một cái bình vô hình, ai ngồi đủ tĩnh mới nghe được tiếng nước chảy vào miệng bình.
   choices:
   - text: Ngồi bên suối lắng nghe
     check:
@@ -16156,10 +15673,8 @@
     not_flag: di_bao_xong_than_nong_bach_thao_kinh
     dia_danh:
     - dd.tay_nguyen_lo_luyen_dan_ngoc_hoi_di_tich
-  text: 'Khói thuốc trong Đan Cốc không bao giờ tan. Giữa thung, trăm loài cỏ mọc thành vòng quanh một nấm mộ không bia, mỗi
-    loài một ô, xếp như trang sách. Mộ của một y gia chạy khỏi Trung Châu lúc đất chìm.
-
-    '
+  text: |
+    Khói thuốc trong Đan Cốc không bao giờ tan. Giữa thung, trăm loài cỏ mọc thành vòng quanh một nấm mộ không bia, mỗi loài một ô, xếp như trang sách. Mộ của một y gia chạy khỏi Trung Châu lúc đất chìm.
   choices:
   - text: Đọc vòng cỏ như đọc sách
     check:
@@ -16223,10 +15738,8 @@
     not_flag: di_bao_xong_tu_linh_chau
     dia_danh:
     - dd.bi_canh_mau_son_tuyet_vuc
-  text: 'Sườn bắc Vân Sơn có một quả đồi tuyết phập phồng như đang thở, tùng mọc kín trên lưng. Thái Nhạc Hùng ngủ đó nghìn
-    năm, đè lên mắt linh mạch, giữa hai chân trước ôm một hạt châu tỏa hơi lạnh.
-
-    '
+  text: |
+    Sườn bắc Vân Sơn có một quả đồi tuyết phập phồng như đang thở, tùng mọc kín trên lưng. Thái Nhạc Hùng ngủ đó nghìn năm, đè lên mắt linh mạch, giữa hai chân trước ôm một hạt châu tỏa hơi lạnh.
   choices:
   - text: Lấy châu khỏi tay nó
     effects:
@@ -16267,5 +15780,4 @@
     - dao_tam: 1
       if:
         node_flag: phuc.dt_hoang_da
-    - log: Ngươi tĩnh tọa nửa tháng trên mạch linh khí. Vách đá sau lưng khắc hình một con rùa đội núi, ngươi chép lại rồi
-        đi.
+    - log: Ngươi tĩnh tọa nửa tháng trên mạch linh khí. Vách đá sau lưng khắc hình một con rùa đội núi, ngươi chép lại rồi đi.

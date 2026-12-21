@@ -1,4 +1,3 @@
-# Auto-generated overrides for base world, dac_trung, the_luc.toc, and haven entries remapped to Nam Việt
 - id: dac_trung.lang_chai
   ten: Làng chài
   noi:
@@ -506,6 +505,7 @@
   - ev.dai_han_dai_canh
   - ev.dai_han_cuc_quang
   - ev.dai_han_thu_doi
+  overlay: map_air.dem_dai
 - id: world.trieu_khu
   ten: Triều Khư
   nhom: co_duyen

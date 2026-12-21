@@ -8,16 +8,14 @@
   - kim
   gia: 55
   xuat_xu: dai_viet
-  mo_ta: Phôi kiếm ra lò dưới chân Thanh Vân, chưa mài, chưa khai phong, gõ vào ngân
-    như chuông. Thép Ung tôi đúng phép, nước khác trả giá gấp đôi.
+  mo_ta: Phôi kiếm ra lò dưới chân Thanh Vân, chưa mài, chưa khai phong, gõ vào ngân như chuông. Thép Đại Việt tôi đúng phép, nước khác trả giá gấp đôi.
 - id: item.tung_yen_mac
   ten: Tùng Yên Mặc
   loai: dac_san
   pham_cap: 1
   gia: 16
   xuat_xu: dai_viet
-  mo_ta: Mực thỏi luyện từ khói thông trăm năm, văn nhân Đại Việt mài để viết sớ dâng
-    Tổ miếu. Phù sư nước khác tranh nhau mua về vẽ bùa.
+  mo_ta: Mực thỏi luyện từ khói thông trăm năm, văn nhân Đại Việt mài để viết sớ dâng Tổ miếu. Phù sư nước khác tranh nhau mua về vẽ bùa.
 - id: item.ngu_to_te_dinh
   ten: Ngũ Tổ Tế Đỉnh
   loai: dac_san
@@ -26,8 +24,7 @@
   - kim
   gia: 220
   xuat_xu: dai_viet
-  mo_ta: Đỉnh đồng ba chân đúc theo phép tế Ngũ Tổ, đáy có triện Lễ bộ. Ở Ung nhà
-    nào cũng có, sang nước khác thế gia mua bày chính sảnh cho ra dáng chính thống.
+  mo_ta: Đỉnh đồng ba chân đúc theo phép tế Ngũ Tổ, đáy có triện Lễ bộ. Ở Ung nhà nào cũng có, sang nước khác thế gia mua bày chính sảnh cho ra dáng chính thống.
 - id: item.giao_tieu_sa
   ten: Giao Tiêu Sa
   loai: dac_san
@@ -36,8 +33,7 @@
   - thuy
   gia: 260
   xuat_xu: gia_dinh
-  mo_ta: Lụa mỏng như khói, nhúng nước nhấc lên vẫn khô. Cảng thị Thịnh nói là do
-    giao nhân dệt dưới đáy biển, giá ghi trên khế ước chứ không ghi trên sạp.
+  mo_ta: Lụa mỏng như khói, nhúng nước nhấc lên vẫn khô. Cảng thị Thịnh nói là do giao nhân dệt dưới đáy biển, giá ghi trên khế ước chứ không ghi trên sạp.
 - id: item.van_bao_tieu_hoan
   ten: Vạn Bảo Tiểu Hoàn
   loai: dan_duoc
@@ -45,8 +41,7 @@
   canh_gioi: 0
   gia: 28
   xuat_xu: gia_dinh
-  mo_ta: Đan của lò lớn Vạn Bảo Thương Hội, mỗi mẻ cả vạn viên, vỏ in chữ "Bảo". Ở
-    Thịnh rẻ như kẹo; nuốt giữa trận, linh lực dâng lên một đợt.
+  mo_ta: Đan của lò lớn Vạn Bảo Thương Hội, mỗi mẻ cả vạn viên, vỏ in chữ "Bảo". Ở Thịnh rẻ như kẹo; nuốt giữa trận, linh lực dâng lên một đợt.
   tran:
     linh_luc: 2
 - id: item.thiet_thuoc_bi
@@ -55,8 +50,7 @@
   pham_cap: 2
   gia: 45
   xuat_xu: tay_nguyen
-  mo_ta: Da yêu thú thuộc bằng vỏ sồi và muối máu theo phép quân doanh, đao thường
-    chém không rách. Lương thừa da, nơi khác mua về đóng giáp mềm.
+  mo_ta: Da yêu thú thuộc bằng vỏ sồi và muối máu theo phép quân doanh, đao thường chém không rách. Lương thừa da, nơi khác mua về đóng giáp mềm.
 - id: item.thiet_huyet_tan
   ten: Thiết Huyết Tán
   loai: dan_duoc
@@ -64,8 +58,7 @@
   canh_gioi: 0
   gia: 24
   xuat_xu: tay_nguyen
-  mo_ta: Thuốc bột quân y gói giấy dầu, lính ải nào cũng giắt một gói. Rắc lên vết
-    thương xót như lửa, máu cầm ngay.
+  mo_ta: Thuốc bột quân y gói giấy dầu, lính ải nào cũng giắt một gói. Rắc lên vết thương xót như lửa, máu cầm ngay.
   dung:
   - heal: 1
 - id: item.liet_duong_dang_du
@@ -78,8 +71,7 @@
   - hoa
   gia: 14
   xuat_xu: tay_nguyen
-  mo_ta: Dầu thắp đèn đỏ ở ngưỡng cửa vùng quan ải, cháy cả đêm không khói, gió không
-    tắt. Người ngoài mua làm đèn canh; người trong nghề biết nó còn là ám hiệu.
+  mo_ta: Dầu thắp đèn đỏ ở ngưỡng cửa vùng quan ải, cháy cả đêm không khói, gió không tắt. Người ngoài mua làm đèn canh; người trong nghề biết nó còn là ám hiệu.
 - id: item.bang_tam_ti
   ten: Băng Tàm Ti
   loai: dac_san
@@ -88,16 +80,14 @@
   - bang
   gia: 300
   xuat_xu: nam_hai
-  mo_ta: Tơ của tằm ăn lá dâu mọc dưới tuyết, cầm lâu buốt tới tận xương. Một cuộn
-    đủ dệt một tấm pháp y, ra khỏi Nam Hải thì ai cũng muốn.
+  mo_ta: Tơ của tằm ăn lá dâu mọc dưới tuyết, cầm lâu buốt tới tận xương. Một cuộn đủ dệt một tấm pháp y, ra khỏi Nam Hải thì ai cũng muốn.
 - id: item.bang_nguyen_co_tien
   ten: Băng Nguyên Cổ Tiền
   loai: dac_san
   pham_cap: 2
   gia: 65
   xuat_xu: nam_hai
-  mo_ta: Đồng tiền đúc từ thuở Trung Châu chưa chìm, người Nam Hải đào được dưới
-    băng cả rổ. Kẻ chơi đồ cổ phương nam trả từng đồng một.
+  mo_ta: Đồng tiền đúc từ thuở Trung Châu chưa chìm, người Nam Hải đào được dưới băng cả rổ. Kẻ chơi đồ cổ phương nam trả từng đồng một.
 - id: item.huyen_giap_cao
   ten: Huyền Giáp Cao
   loai: dan_duoc
@@ -105,8 +95,7 @@
   canh_gioi: 0
   gia: 60
   xuat_xu: nam_hai
-  mo_ta: Cao bôi của thể tu Huyền Vũ Môn tự luyện, đen như hắc ín, mùi tanh của mai
-    rùa. Xoa lên da giữa trận, thịt cứng lại như giáp.
+  mo_ta: Cao bôi của thể tu Huyền Vũ Môn tự luyện, đen như hắc ín, mùi tanh của mai rùa. Xoa lên da giữa trận, thịt cứng lại như giáp.
   dung:
   - heal: 1
   tran:
@@ -122,8 +111,7 @@
   - moc
   gia: 12
   xuat_xu: hoan_thuan
-  mo_ta: Dây leo lá đỏ trong rừng nóng Viêm, phơi khô bó thành từng bó. Đan sư dùng
-    lót lò cho lửa đều, ở Viêm thì đốt thay củi.
+  mo_ta: Dây leo lá đỏ trong rừng nóng Viêm, phơi khô bó thành từng bó. Đan sư dùng lót lò cho lửa đều, ở Viêm thì đốt thay củi.
 - id: item.xa_dam_hoan
   ten: Xà Đảm Hoàn
   loai: dan_duoc
@@ -131,8 +119,7 @@
   canh_gioi: 0
   gia: 30
   xuat_xu: hoan_thuan
-  mo_ta: Mật rắn rừng vo với lá ngải, đắng tới tận óc. Người Viêm nói nuốt một viên
-    thì tà niệm cũng phải chịu đắng mà lui.
+  mo_ta: Mật rắn rừng vo với lá ngải, đắng tới tận óc. Người Viêm nói nuốt một viên thì tà niệm cũng phải chịu đắng mà lui.
   dung:
   - tam_ma: -2
 - id: item.ky_nam_tram
@@ -141,9 +128,7 @@
   pham_cap: 3
   gia: 240
   xuat_xu: hoan_thuan
-  mo_ta: Lõi trầm kết trăm năm trong thân dó bị sét đánh, đen bóng, nặng chìm nước.
-    Một mẩu bằng ngón tay đốt thơm cả gian nhà ba ngày, chùa lớn phương xa mua bằng
-    cân vàng.
+  mo_ta: Lõi trầm kết trăm năm trong thân dó bị sét đánh, đen bóng, nặng chìm nước. Một mẩu bằng ngón tay đốt thơm cả gian nhà ba ngày, chùa lớn phương xa mua bằng cân vàng.
 - id: item.lenh_ho_xich_huyet_dang
   ten: Lệnh Hồ Xích Huyết Đăng
   loai: phap_khi
@@ -179,9 +164,7 @@
     ratio: 0.1
     max: 3
   gia: 1100
-  mo_ta: Đèn lồng đỏ của Liệt Dương Tông, Lệnh Hồ gia cất dưới hầm từ ngày tông ấy
-    bị diệt. Thắp lên thì lửa lan khắp bãi, ai đứng trong ánh đèn đều bén lửa, vết
-    bỏng uống thuốc cũng không lành.
+  mo_ta: Đèn lồng đỏ của Liệt Dương Tông, Lệnh Hồ gia cất dưới hầm từ ngày tông ấy bị diệt. Thắp lên thì lửa lan khắp bãi, ai đứng trong ánh đèn đều bén lửa, vết bỏng uống thuốc cũng không lành.
 - id: item.lenh_ho_an_duong_quyet
   ten: Lệnh Hồ Ẩn Dương Quyết
   loai: cong_phap
@@ -201,8 +184,7 @@
     chi_so:
       than_thuc: 1
   gia: 280
-  mo_ta: Lửa giữ trong lòng, ngoài mặt lạnh tanh. Nhà Lệnh Hồ theo ai cũng không để
-    người khác thấy, khẩu quyết này dạy giấu khí tức như giấu đèn sau màn.
+  mo_ta: Lửa giữ trong lòng, ngoài mặt lạnh tanh. Nhà Lệnh Hồ theo ai cũng không để người khác thấy, khẩu quyết này dạy giấu khí tức như giấu đèn sau màn.
 - id: item.vu_van_thiet_ky_thuong
   ten: Vũ Văn Thiết Kỵ Thương
   loai: cong_phap
@@ -240,8 +222,7 @@
       turns: 1
       chance: 1
   gia: 1100
-  mo_ta: Vũ Văn gia giữ Hạc Quan bằng kỵ binh phàm nhân, thương pháp này chỉ dạy tướng
-    trong nhà. Một mũi thương xé ngang hàng địch, giáp hàng đầu toác như vải.
+  mo_ta: Vũ Văn gia giữ Hạc Quan bằng kỵ binh phàm nhân, thương pháp này chỉ dạy tướng trong nhà. Một mũi thương xé ngang hàng địch, giáp hàng đầu toác như vải.
 - id: item.vu_van_ho_phu
   ten: Vũ Văn Hổ Phù
   loai: phap_khi
@@ -258,8 +239,7 @@
     chi_so:
       can_cot: 1
   gia: 250
-  mo_ta: Nửa miếng hổ phù đồng của Vũ Văn gia, nửa kia nằm trong phủ tướng ở Hạc Quan.
-    Khách khanh cầm nó điều được trăm lính, mang bên người thì gân cốt cũng rắn thêm.
+  mo_ta: Nửa miếng hổ phù đồng của Vũ Văn gia, nửa kia nằm trong phủ tướng ở Hạc Quan. Khách khanh cầm nó điều được trăm lính, mang bên người thì gân cốt cũng rắn thêm.
 - id: item.doc_co_co_hong_kiem
   ten: Độc Cô Cô Hồng Kiếm
   loai: cong_phap
@@ -298,8 +278,7 @@
     do: momentum
     momentum: kiem
   gia: 1150
-  mo_ta: Độc Cô gia luyện kiếm một mình, không truyền cho khách. Vết kiếm cũ trên
-    người địch chưa khô thì nhát sau xé toạc cả ra.
+  mo_ta: Độc Cô gia luyện kiếm một mình, không truyền cho khách. Vết kiếm cũ trên người địch chưa khô thì nhát sau xé toạc cả ra.
 - id: item.doc_co_co_hanh_quyet
   ten: Độc Cô Cô Hành Quyết
   loai: cong_phap
@@ -319,8 +298,7 @@
     chi_so:
       than_phap: 1
   gia: 270
-  mo_ta: Người Độc Cô đi đâu cũng một mình, tâm pháp nhà ấy dạy thở cho đủ sống qua
-    đêm trên ải. Ai yếu thì chết, ai thở đều thì còn.
+  mo_ta: Người Độc Cô đi đâu cũng một mình, tâm pháp nhà ấy dạy thở cho đủ sống qua đêm trên ải. Ai yếu thì chết, ai thở đều thì còn.
 - id: item.ngu_gia_dang_bai
   ten: Ngũ Gia Đằng Bài
   loai: phap_khi
@@ -339,8 +317,7 @@
     dang: thu
     scope: allies
   gia: 70
-  mo_ta: Khiên mây đan của lính nhà Ngũ ở Hồng Phong Quan, nhẹ mà dai. Ba đời nhà
-    ấy cầm khiên đứng hàng đầu che cho cả đội, chưa đời nào bỏ khiên chạy.
+  mo_ta: Khiên mây đan của lính nhà Ngũ ở Hồng Phong Quan, nhẹ mà dai. Ba đời nhà ấy cầm khiên đứng hàng đầu che cho cả đội, chưa đời nào bỏ khiên chạy.
 - id: item.tu_khong_thanh_chuyen
   ten: Tư Không Thành Chuyên
   loai: phap_khi
@@ -357,8 +334,7 @@
     ho_the: 0.01
     khi_huyet: 0.02
   gia: 240
-  mo_ta: Gạch nung từ đất Tuyết Quan, Tư Không gia xây ải ba trăm năm còn để lại một
-    viên làm của gia truyền. Mang theo người thì thân cũng cứng như tường thành.
+  mo_ta: Gạch nung từ đất Tuyết Quan, Tư Không gia xây ải ba trăm năm còn để lại một viên làm của gia truyền. Mang theo người thì thân cũng cứng như tường thành.
 - id: item.truong_ton_thu_chuyet_kinh
   ten: Trưởng Tôn Thủ Chuyết Kinh
   loai: cong_phap
@@ -378,8 +354,7 @@
     chi_so:
       can_cot: 1
   gia: 270
-  mo_ta: Gia huấn Trưởng Tôn chỉ một chữ thủ, giữ đất, giữ lời, giữ cả hơi thở cho
-    chậm. Khách ở phủ ấy học quyền thì không có, học đứng cho vững thì đủ.
+  mo_ta: Gia huấn Trưởng Tôn chỉ một chữ thủ, giữ đất, giữ lời, giữ cả hơi thở cho chậm. Khách ở phủ ấy học quyền thì không có, học đứng cho vững thì đủ.
 - id: item.dich_thi_loc_giac_cung
   ten: Địch Thị Lộc Giác Cung
   loai: phap_khi
@@ -411,8 +386,7 @@
     weapon: am_khi
     ratio: 0.2
   gia: 90
-  mo_ta: Cung uốn từ sừng hươu Lộc Đài, dây bện gân nai. Địch gia săn hươu cho đan
-    sư Thiên Long Đan Môn, tên trúng rồi máu còn rỉ theo dấu chân con mồi.
+  mo_ta: Cung uốn từ sừng hươu Lộc Đài, dây bện gân nai. Địch gia săn hươu cho đan sư Thiên Long Đan Môn, tên trúng rồi máu còn rỉ theo dấu chân con mồi.
 - id: item.phuong_thi_duc_hoa_cong
   ten: Phượng Thị Dục Hỏa Công
   loai: cong_phap
@@ -441,8 +415,7 @@
       to: heal
       add: 1
   gia: 290
-  mo_ta: Tử Huyễn Thành lạnh cắt da, Phượng gia lại tu lửa. Tổ nhà kể chim phượng
-    tắm lửa mà sống lại, vết thương gặp lửa này cũng liền da non.
+  mo_ta: Tử Huyễn Thành lạnh cắt da, Phượng gia lại tu lửa. Tổ nhà kể chim phượng tắm lửa mà sống lại, vết thương gặp lửa này cũng liền da non.
 - id: item.hien_vien_tran_nhac_kiem
   ten: Hiên Viên Trấn Nhạc Kiếm
   loai: cong_phap
@@ -475,8 +448,7 @@
     do: momentum
     momentum: kiem
   gia: 1150
-  mo_ta: Hiên Viên gia giữ Mai Đài từ trước khi có nước Nam Hải. Kiếm luyện trong
-    đá núi, ba hiệp mới ra một lần, nặng như núi đè, hộ thuẫn nào đỡ cũng vỡ làm đôi.
+  mo_ta: Hiên Viên gia giữ Mai Đài từ trước khi có nước Nam Hải. Kiếm luyện trong đá núi, ba hiệp mới ra một lần, nặng như núi đè, hộ thuẫn nào đỡ cũng vỡ làm đôi.
 - id: item.hien_vien_co_kiem_tue
   ten: Hiên Viên Cổ Kiếm Tuệ
   loai: phap_khi
@@ -497,8 +469,7 @@
       than_phap: 1
       dao_tam: 1
   gia: 260
-  mo_ta: Tua kiếm tết bằng tóc các đời gia chủ Hiên Viên. Khách khanh đeo vào thì
-    bước chân vững, lòng cũng vững theo.
+  mo_ta: Tua kiếm tết bằng tóc các đời gia chủ Hiên Viên. Khách khanh đeo vào thì bước chân vững, lòng cũng vững theo.
 - id: item.ha_hau_thu_tho_quyet
   ten: Hạ Hầu Thủ Thổ Quyết
   loai: cong_phap
@@ -522,8 +493,7 @@
       ratio: 0.2
       chance: 1
   gia: 1100
-  mo_ta: Nam Hải hay Hoan Thuận làm chủ, Hạ Hầu gia vẫn ở Lạc Đao Thành. Thế thủ này là
-    nếp nhà ấy, đứng trên đất mình thì đánh tới gãy xương cũng chưa ngã.
+  mo_ta: Nam Hải hay Hoan Thuận làm chủ, Hạ Hầu gia vẫn ở Lạc Đao Thành. Thế thủ này là nếp nhà ấy, đứng trên đất mình thì đánh tới gãy xương cũng chưa ngã.
 - id: item.ha_hau_lac_nhan_dao
   ten: Hạ Hầu Lạc Nhận Đao
   loai: phap_khi
@@ -557,8 +527,7 @@
     do: shield
     ratio: 0.05
   gia: 260
-  mo_ta: Đao bản rộng rèn theo kiểu đao thủ thành Lạc Đao, lưỡi nặng về mũi. Một nhát
-    bổ ngang ba người, giáp ai trúng cũng toác.
+  mo_ta: Đao bản rộng rèn theo kiểu đao thủ thành Lạc Đao, lưỡi nặng về mũi. Một nhát bổ ngang ba người, giáp ai trúng cũng toác.
 - id: item.ma_thi_truy_phong_tien
   ten: Mã Thị Truy Phong Tiên
   loai: phap_khi
@@ -581,8 +550,7 @@
       turns: 1
       chance: 0.65
   gia: 260
-  mo_ta: Roi ngựa của thương đội Mã gia, cán bện gân ngựa kéo xe. Roi quất ra rít
-    như gió lùa đường cái Lưu Liên Đô, trúng đâu rách đó.
+  mo_ta: Roi ngựa của thương đội Mã gia, cán bện gân ngựa kéo xe. Roi quất ra rít như gió lùa đường cái Lưu Liên Đô, trúng đâu rách đó.
 - id: item.tu_ma_kim_toan_ban
   ten: Tư Mã Kim Toán Bàn
   loai: phap_khi
@@ -605,8 +573,7 @@
       turns: 1
       chance: 0.55
   gia: 1050
-  mo_ta: Bàn tính vàng của gia chủ Tư Mã, hạt châu là linh thạch mài tròn. Nhà ấy
-    dạy thứ gì trên đời cũng có giá, kể cả phúc phận đang trên người kẻ địch.
+  mo_ta: Bàn tính vàng của gia chủ Tư Mã, hạt châu là linh thạch mài tròn. Nhà ấy dạy thứ gì trên đời cũng có giá, kể cả phúc phận đang trên người kẻ địch.
 - id: item.tu_ma_tu_tai_quyet
   ten: Tư Mã Tụ Tài Quyết
   loai: cong_phap
@@ -626,8 +593,7 @@
     chi_so:
       khi_van: 2
   gia: 280
-  mo_ta: Khẩu quyết vỡ lòng của con cháu Tư Mã, đọc như đọc sổ thu chi. Linh khí vào
-    ra sòng phẳng thì tài vận tự tìm tới.
+  mo_ta: Khẩu quyết vỡ lòng của con cháu Tư Mã, đọc như đọc sổ thu chi. Linh khí vào ra sòng phẳng thì tài vận tự tìm tới.
 - id: item.lieu_thi_phat_lieu_thu
   ten: Liễu Thị Phất Liễu Thủ
   loai: cong_phap
@@ -648,9 +614,7 @@
     scope: spread
     controlChance: 0.6
   gia: 90
-  mo_ta: Nữ quyến Liễu gia ngồi giặt lụa bên Thiên Tuyền Hà mà luyện thành thế tay
-    này. Cổ tay mềm như cành liễu rủ, một phất quấn hai ba người, vướng vào là khó
-    gỡ.
+  mo_ta: Nữ quyến Liễu gia ngồi giặt lụa bên Thiên Tuyền Hà mà luyện thành thế tay này. Cổ tay mềm như cành liễu rủ, một phất quấn hai ba người, vướng vào là khó gỡ.
 - id: item.gia_cat_bat_tran_ban
   ten: Gia Cát Bát Trận Bàn
   loai: phap_khi
@@ -679,9 +643,7 @@
       ratio: 0.4
       chance: 0.5
   gia: 1100
-  mo_ta: Gia Cát gia dựng trận giữ Hoàng Dương Cảng ba đời, bàn này là trận đồ thu
-    nhỏ. Tám cửa xoay một vòng, kẻ trong trận đi không ra, hộ thuẫn cũng bị cửa Thương
-    xé rách.
+  mo_ta: Gia Cát gia dựng trận giữ Hoàng Dương Cảng ba đời, bàn này là trận đồ thu nhỏ. Tám cửa xoay một vòng, kẻ trong trận đi không ra, hộ thuẫn cũng bị cửa Thương xé rách.
 - id: item.gia_cat_vu_phien
   ten: Gia Cát Vũ Phiến
   loai: phap_khi
@@ -700,8 +662,7 @@
       ngo_tinh: 1
       than_thuc: 1
   gia: 260
-  mo_ta: Quạt lông hạc của mưu sĩ Gia Cát, khách khanh nhà ấy ai cũng được một chiếc.
-    Phẩy nhẹ thì đầu óc thanh tỉnh, thấy thêm một nước cờ.
+  mo_ta: Quạt lông hạc của mưu sĩ Gia Cát, khách khanh nhà ấy ai cũng được một chiếc. Phẩy nhẹ thì đầu óc thanh tỉnh, thấy thêm một nước cờ.
 - id: item.dong_phuong_han_nguyet_chi
   ten: Đông Phương Hàn Nguyệt Chỉ
   loai: cong_phap
@@ -738,8 +699,7 @@
       ratio: 0.1
       chance: 0.7
   gia: 1000
-  mo_ta: Băng Thành nửa năm tuyết phủ, Đông Phương gia luyện chỉ dưới trăng đêm đông.
-    Một ngón chỉ ra, hơi lạnh chui qua kẽ giáp, giáp nứt như mặt hồ đóng băng.
+  mo_ta: Băng Thành nửa năm tuyết phủ, Đông Phương gia luyện chỉ dưới trăng đêm đông. Một ngón chỉ ra, hơi lạnh chui qua kẽ giáp, giáp nứt như mặt hồ đóng băng.
 - id: item.dong_phuong_ngung_suong_quyet
   ten: Đông Phương Ngưng Sương Quyết
   loai: cong_phap
@@ -759,8 +719,7 @@
     chi_so:
       than_thuc: 1
   gia: 270
-  mo_ta: Tâm pháp nhà Đông Phương, thở ra là sương đọng trên mi. Lòng lạnh như giếng
-    mùa đông, khách khanh luyện lâu cũng bớt nóng nảy.
+  mo_ta: Tâm pháp nhà Đông Phương, thở ra là sương đọng trên mi. Lòng lạnh như giếng mùa đông, khách khanh luyện lâu cũng bớt nóng nảy.
 - id: item.cong_ton_thiet_moc_thuan
   ten: Công Tôn Thiết Mộc Thuẫn
   loai: phap_khi
@@ -780,8 +739,7 @@
     dang: thu
     scope: allies
   gia: 280
-  mo_ta: Mộc Thành đóng thuyền cho cả nước Thịnh, ván thiết mộc ngâm nước biển trăm
-    năm không mục. Công Tôn gia ghép ván thành thuẫn, dựng lên che cả người đứng bên.
+  mo_ta: Mộc Thành đóng thuyền cho cả nước Thịnh, ván thiết mộc ngâm nước biển trăm năm không mục. Công Tôn gia ghép ván thành thuẫn, dựng lên che cả người đứng bên.
 - id: item.mo_dung_pha_quan_kiem
   ten: Mộ Dung Phá Quân Kiếm
   loai: cong_phap
@@ -813,8 +771,7 @@
       ratio: 0.25
       chance: 0.5
   gia: 1150
-  mo_ta: Kiếm pháp nhà chủ chiến, Mộ Dung gia luyện để một ngày đòi món nợ năm mươi
-    năm với Thịnh. Chém một kiếm thấy máu, kiếm sau càng hăng.
+  mo_ta: Kiếm pháp nhà chủ chiến, Mộ Dung gia luyện để một ngày đòi món nợ năm mươi năm với Thịnh. Chém một kiếm thấy máu, kiếm sau càng hăng.
 - id: item.mo_dung_thanh_phong_kiem
   ten: Mộ Dung Thanh Phong Kiếm
   loai: phap_khi
@@ -838,8 +795,7 @@
     dang: cong
     scope: spread
   gia: 270
-  mo_ta: Kiếm đeo của con cháu Mộ Dung đi thi Tiên khoa, khách khanh nhà ấy cũng được
-    một thanh. Kiếm khí quét ngang, đủ cho cả quán trọ biết ai là khách Mộ Dung phủ.
+  mo_ta: Kiếm đeo của con cháu Mộ Dung đi thi Tiên khoa, khách khanh nhà ấy cũng được một thanh. Kiếm khí quét ngang, đủ cho cả quán trọ biết ai là khách Mộ Dung phủ.
 - id: item.tao_gia_nga_hot
   ten: Tào Gia Ngà Hốt
   loai: phap_khi
@@ -858,8 +814,7 @@
     chi_so:
       dao_tam: 1
   gia: 250
-  mo_ta: Hốt ngà quan Tào gia cầm lúc vào chầu, ba đời đứng hàng đầu triều Ngân Thành.
-    Cầm hốt mà đứng thì giữ được nét mặt, lòng không loạn trước kẻ quyền thế.
+  mo_ta: Hốt ngà quan Tào gia cầm lúc vào chầu, ba đời đứng hàng đầu triều Ngân Thành. Cầm hốt mà đứng thì giữ được nét mặt, lòng không loạn trước kẻ quyền thế.
 - id: item.nam_cung_chi_thuy_kinh
   ten: Nam Cung Chỉ Thủy Kinh
   loai: cong_phap
@@ -878,9 +833,7 @@
     khang_tam_ma: 0.04
     dot_pha: 0.03
   gia: 1100
-  mo_ta: Biết dừng thì không nguy, gia huấn Nam Cung khắc trên bia trước cổng Lộc
-    Phủ. Kinh này luyện tâm như nước đọng không gợn, lúc phá cảnh tâm ma không tìm
-    được chỗ bám.
+  mo_ta: Biết dừng thì không nguy, gia huấn Nam Cung khắc trên bia trước cổng Lộc Phủ. Kinh này luyện tâm như nước đọng không gợn, lúc phá cảnh tâm ma không tìm được chỗ bám.
 - id: item.nam_cung_hoa_phong_thu
   ten: Nam Cung Hòa Phong Thủ
   loai: cong_phap
@@ -903,8 +856,7 @@
       turns: 1
       chance: 1
   gia: 270
-  mo_ta: Thế tay của nhà chủ hòa, không dùng để đánh người. Một chưởng phẩy qua như
-    gió xuân, rửa sạch độc và lửa vướng trên thân.
+  mo_ta: Thế tay của nhà chủ hòa, không dùng để đánh người. Một chưởng phẩy qua như gió xuân, rửa sạch độc và lửa vướng trên thân.
 - id: item.ly_thi_thu_huong_quyet
   ten: Lý Thị Thư Hương Quyết
   loai: cong_phap
@@ -925,8 +877,7 @@
       ngo_tinh: 1
       than_thuc: 1
   gia: 270
-  mo_ta: Lý gia đỗ Tiên khoa liền bảy đời, sách trong nhà chất cao hơn mái. Tâm pháp
-    này đọc kèm kinh thư, linh khí theo chữ mà vào.
+  mo_ta: Lý gia đỗ Tiên khoa liền bảy đời, sách trong nhà chất cao hơn mái. Tâm pháp này đọc kèm kinh thư, linh khí theo chữ mà vào.
 - id: item.hoang_phu_tran_quoc_dinh
   ten: Hoàng Phủ Trấn Quốc Đỉnh
   loai: phap_khi
@@ -954,9 +905,7 @@
       turns: 1
       chance: 0.5
   gia: 1150
-  mo_ta: Đỉnh đồng đúc theo mẫu đỉnh tế Ngũ Tổ, Hoàng Phủ gia chủ tế ở Liên Phủ đã
-    chín đời. Đỉnh đè xuống, cả trận như gánh thêm một quả núi, giáp trụ rạn khắp
-    lượt.
+  mo_ta: Đỉnh đồng đúc theo mẫu đỉnh tế Ngũ Tổ, Hoàng Phủ gia chủ tế ở Liên Phủ đã chín đời. Đỉnh đè xuống, cả trận như gánh thêm một quả núi, giáp trụ rạn khắp lượt.
 - id: item.hoang_phu_le_phap_chuong
   ten: Hoàng Phủ Lễ Pháp Chưởng
   loai: cong_phap
@@ -980,8 +929,7 @@
       ratio: 0.25
       chance: 0.5
   gia: 270
-  mo_ta: Lễ pháp Đại Việt cấm thường dân mặc áo vàng, Hoàng Phủ gia cấm luôn cả thương
-    thế lành. Trúng chưởng này rồi thì thuốc uống vào cũng như nước lã.
+  mo_ta: Lễ pháp Đại Việt cấm thường dân mặc áo vàng, Hoàng Phủ gia cấm luôn cả thương thế lành. Trúng chưởng này rồi thì thuốc uống vào cũng như nước lã.
 - id: item.au_duong_linh_xa_thu
   ten: Âu Dương Linh Xà Thủ
   loai: cong_phap
@@ -1008,8 +956,7 @@
       ratio: 0.3
       chance: 0.55
   gia: 1100
-  mo_ta: Âu Dương gia ngoài mặt lễ chùa, trong nhà thờ một vị xà thần. Thế tay này
-    nghe nói chính ngài dạy, quấn lấy xương rồi nhả nọc vào máu.
+  mo_ta: Âu Dương gia ngoài mặt lễ chùa, trong nhà thờ một vị xà thần. Thế tay này nghe nói chính ngài dạy, quấn lấy xương rồi nhả nọc vào máu.
 - id: item.au_duong_huong_hoa_kinh
   ten: Âu Dương Hương Hỏa Kinh
   loai: cong_phap
@@ -1030,8 +977,7 @@
     chi_so:
       dao_tam: 1
   gia: 270
-  mo_ta: Kinh tụng trước miếu làng mỗi rằm, Âu Dương gia nắm ruộng thì nắm luôn hương
-    hỏa. Ngồi luyện giữa khói nhang, lòng lặng như mặt ao.
+  mo_ta: Kinh tụng trước miếu làng mỗi rằm, Âu Dương gia nắm ruộng thì nắm luôn hương hỏa. Ngồi luyện giữa khói nhang, lòng lặng như mặt ao.
 - id: item.lau_gia_truc_lung
   ten: Lâu Gia Thanh Trúc Lung
   loai: phap_khi
@@ -1056,8 +1002,7 @@
       ratio: 0.25
       chance: 0.5
   gia: 260
-  mo_ta: Lâu gia đan lồng tre nuôi rắn, bán cho miếu xà thần khắp Trúc Đô. Chiếc lồng
-    gia truyền tung ra chụp được cả người, rắn tre trong nan còn cắn thêm một miếng.
+  mo_ta: Lâu gia đan lồng tre nuôi rắn, bán cho miếu xà thần khắp Trúc Đô. Chiếc lồng gia truyền tung ra chụp được cả người, rắn tre trong nan còn cắn thêm một miếng.
 - id: item.nguy_thi_pha_ta_kinh
   ten: Ngụy Thị Phá Tà Kính
   loai: phap_khi
@@ -1088,8 +1033,7 @@
         - thi
       add: 0.3
   gia: 260
-  mo_ta: Hắc Huyễn Thành sát Hỏa Cốt Ma Vực, nhà nào cũng treo gương trước cửa. Gương
-    của Ngụy gia soi vào tà vật thì lớp hộ thân của nó bong ra từng mảng.
+  mo_ta: Hắc Huyễn Thành sát Hỏa Cốt Ma Vực, nhà nào cũng treo gương trước cửa. Gương của Ngụy gia soi vào tà vật thì lớp hộ thân của nó bong ra từng mảng.
 - id: item.doan_thi_dan_khe_quyet
   ten: Doãn Thị Đan Khê Quyết
   loai: cong_phap
@@ -1108,8 +1052,7 @@
     chi_so:
       ngo_tinh: 1
   gia: 70
-  mo_ta: Doãn gia đời đời làm quan coi nước Đan Khê, chia nước cho ruộng cả vùng.
-    Tâm pháp nhà ấy cũng chia linh khí từng dòng, ngồi luyện mà đầu óc sáng ra.
+  mo_ta: Doãn gia đời đời làm quan coi nước Đan Khê, chia nước cho ruộng cả vùng. Tâm pháp nhà ấy cũng chia linh khí từng dòng, ngồi luyện mà đầu óc sáng ra.
 - id: item.thuong_quan_xa_tac_an
   ten: Thượng Quan Xã Tắc Ấn
   loai: phap_khi
@@ -1135,9 +1078,7 @@
       turns: 1
       chance: 1
   gia: 1100
-  mo_ta: Ấn đá đóng lên khế ruộng và sớ miếu khắp Viêm Thành, Thượng Quan gia giữ
-    đã mười đời. Giơ ấn lên, người dưới bóng ấn được che chở, tà khí vướng trên thân
-    cũng tan.
+  mo_ta: Ấn đá đóng lên khế ruộng và sớ miếu khắp Viêm Thành, Thượng Quan gia giữ đã mười đời. Giơ ấn lên, người dưới bóng ấn được che chở, tà khí vướng trên thân cũng tan.
 - id: item.thuong_quan_phong_dang_quyet
   ten: Thượng Quan Phong Đăng Quyết
   loai: cong_phap
@@ -1157,8 +1098,7 @@
       khi_van: 1
       can_cot: 1
   gia: 270
-  mo_ta: Khẩu quyết đọc lúc cày bừa của Thượng Quan gia, thở theo nhịp mùa màng. Ruộng
-    nhà ấy năm nào cũng được mùa, người luyện cũng gặp may theo.
+  mo_ta: Khẩu quyết đọc lúc cày bừa của Thượng Quan gia, thở theo nhịp mùa màng. Ruộng nhà ấy năm nào cũng được mùa, người luyện cũng gặp may theo.
 - id: item.chu_gia_xich_tuoc_chi
   ten: Chu Gia Xích Tước Chỉ
   loai: cong_phap
@@ -1184,8 +1124,7 @@
       ratio: 0.2
       chance: 0.5
   gia: 80
-  mo_ta: Tước Thành thờ chim sẻ đỏ trên nóc miếu, Chu gia giữ miếu ấy. Ngón tay điểm
-    ra nhanh như chim sẻ mổ thóc, chỗ trúng cháy âm ỉ mãi không tắt.
+  mo_ta: Tước Thành thờ chim sẻ đỏ trên nóc miếu, Chu gia giữ miếu ấy. Ngón tay điểm ra nhanh như chim sẻ mổ thóc, chỗ trúng cháy âm ỉ mãi không tắt.
 - id: item.dan_ha_cuu_chuyen_kinh
   ten: Đan Hà Cửu Chuyển Kinh
   loai: cong_phap
@@ -1210,8 +1149,7 @@
     chi_so:
       than_thuc: 3
   gia: 9800
-  mo_ta: Tâm pháp tổ sư Hà Tiên Cô viết sau Đoạn Thiên Chiến, lấy thân làm lò, cỏ
-    cây làm củi, chín lần chuyển mới thành đan. Chỉ trưởng lão Đan Hà được đọc trọn.
+  mo_ta: Tâm pháp tổ sư Hà Tiên Cô viết sau Đoạn Thiên Chiến, lấy thân làm lò, cỏ cây làm củi, chín lần chuyển mới thành đan. Chỉ trưởng lão Đan Hà được đọc trọn.
 - id: item.dan_ha_liet_diem_quyet
   ten: Đan Hà Liệt Diễm Quyết
   loai: cong_phap
@@ -1239,8 +1177,7 @@
       ratio: 0.25
       chance: 0.6
   gia: 1100
-  mo_ta: Hất lửa lò ra thành một dải ráng đỏ, phủ khắp trận địch. Đệ tử Đan Hà ít
-    đánh nhau, nhưng ai đã trúng thì cháy lâu.
+  mo_ta: Hất lửa lò ra thành một dải ráng đỏ, phủ khắp trận địch. Đệ tử Đan Hà ít đánh nhau, nhưng ai đã trúng thì cháy lâu.
 - id: item.hoi_lo_luyen_doc_quyet
   ten: Hồi Lô Luyện Độc Quyết
   loai: cong_phap
@@ -1270,8 +1207,7 @@
       ratio: 0.9
       chance: 0.85
   gia: 3900
-  mo_ta: Thu tà khí bám trên thân vào lò mà luyện hóa, rồi dẫn lửa sang địch, thương
-    tích đang âm ỉ trên người nó nổ bùng một lượt. Cách luyện đan đem ra đánh nhau.
+  mo_ta: Thu tà khí bám trên thân vào lò mà luyện hóa, rồi dẫn lửa sang địch, thương tích đang âm ỉ trên người nó nổ bùng một lượt. Cách luyện đan đem ra đánh nhau.
 - id: item.ha_tien_te_the_kinh
   ten: Hà Tiên Tế Thế Kinh
   loai: cong_phap
@@ -1300,8 +1236,7 @@
       chance: 1
       count: 2
   gia: 3900
-  mo_ta: Phép Hà Tiên Cô từng dùng chữa thương cho cả liên quân Đoạn Thiên. Mộc khí
-    lan khắp phe mình, vá thương và rửa độc cùng lúc.
+  mo_ta: Phép Hà Tiên Cô từng dùng chữa thương cho cả liên quân Đoạn Thiên. Mộc khí lan khắp phe mình, vá thương và rửa độc cùng lúc.
 - id: item.ha_tien_dan_lo
   ten: Hà Tiên Đan Lô
   loai: phap_khi
@@ -1330,8 +1265,7 @@
       ratio: 0.3
       chance: 0.6
   gia: 4000
-  mo_ta: Lò đan nhỏ bằng nắm tay, tổ sư đốt suốt ba trăm năm chưa tắt. Ném ra thì
-    lò lớn bằng gian nhà, úp kẻ địch vào trong mà luyện.
+  mo_ta: Lò đan nhỏ bằng nắm tay, tổ sư đốt suốt ba trăm năm chưa tắt. Ném ra thì lò lớn bằng gian nhà, úp kẻ địch vào trong mà luyện.
 - id: item.bach_thao_huong_nang
   ten: Bách Thảo Hương Nang
   loai: phap_khi
@@ -1352,8 +1286,7 @@
     chi_so:
       than_thuc: 2
   gia: 1100
-  mo_ta: Túi thơm khâu trăm vị thảo dược của cốc, đệ tử Đan Hà đeo bên hông từ ngày
-    nhập nội môn. Mùi thuốc giữ khí huyết, đầu óc cũng tỉnh.
+  mo_ta: Túi thơm khâu trăm vị thảo dược của cốc, đệ tử Đan Hà đeo bên hông từ ngày nhập nội môn. Mùi thuốc giữ khí huyết, đầu óc cũng tỉnh.
 - id: item.dan_ha_bat_diet_kinh
   ten: Đan Hà Bất Diệt Kinh
   loai: cong_phap
@@ -1374,8 +1307,7 @@
     khi_huyet: 0.2
   thuoc: dd.that_son_ma_phai
   gia: 4000
-  mo_ta: Trấn phái tâm pháp của Đan Hà Cốc. Lấy thân làm lò, lấy chân hỏa làm lửa,
-    thương thế tự luyện thành sinh cơ.
+  mo_ta: Trấn phái tâm pháp của Đan Hà Cốc. Lấy thân làm lò, lấy chân hỏa làm lửa, thương thế tự luyện thành sinh cơ.
 - id: item.quy_xa_trien_thu
   ten: Quy Xà Triền Thủ
   loai: cong_phap
@@ -1404,8 +1336,7 @@
       ratio: 0.12
       chance: 0.6
   gia: 1100
-  mo_ta: Cầm nã thủ theo dáng Huyền Vũ, tay như rắn quấn, thân như rùa đè. Kẻ bị khóa
-    không cựa được, giáp cũng bị ép cho nứt.
+  mo_ta: Cầm nã thủ theo dáng Huyền Vũ, tay như rắn quấn, thân như rùa đè. Kẻ bị khóa không cựa được, giáp cũng bị ép cho nứt.
 - id: item.huyen_vu_doi_son_quyen
   ten: Huyền Vũ Đội Sơn Quyền
   loai: cong_phap
@@ -1435,8 +1366,7 @@
       ratio: 0.15
       chance: 0.6
   gia: 3900
-  mo_ta: Quyền pháp đệ tử Huyền Vũ luyện khi giữ dãy núi chặn yêu tộc, lưng đội cả
-    sức núi mà đánh ra. Ra quyền xong thân vẫn đứng vững như mai rùa.
+  mo_ta: Quyền pháp đệ tử Huyền Vũ luyện khi giữ dãy núi chặn yêu tộc, lưng đội cả sức núi mà đánh ra. Ra quyền xong thân vẫn đứng vững như mai rùa.
 - id: item.ngao_duong_han_trieu_chuong
   ten: Ngao Dương Hàn Triều Chưởng
   loai: cong_phap
@@ -1468,8 +1398,7 @@
       ratio: 0.1
       chance: 0.4
   gia: 3800
-  mo_ta: Chưởng pháp luyện giữa băng trôi eo Ngao Dương, chưởng lực như sóng lạnh
-    đập bờ. Kẻ trúng tê cóng, giáp giòn như băng mỏng.
+  mo_ta: Chưởng pháp luyện giữa băng trôi eo Ngao Dương, chưởng lực như sóng lạnh đập bờ. Kẻ trúng tê cóng, giáp giòn như băng mỏng.
 - id: item.huyen_vu_thoai_giap
   ten: Huyền Vũ Thoái Giáp
   loai: phap_khi
@@ -1498,10 +1427,7 @@
       ratio: 0.3
       chance: 1
   gia: 9800
-  mo_ta: Mảnh mai con linh quy hộ sơn tự lột sau ngàn năm, tổ sư Huyền Minh Tử nhặt
-    về luyện thành giáp. Người Nam Hải không giết Quy, nên cả thiên hạ chỉ có một
-    tấm. Nửa mai là đá núi, nửa còn hơi lạnh của biển, hai khí giằng nhau không dứt.
-    Mặc vào thì kinh mạch nghịch, nhưng giáp cứng chính nhờ thế.
+  mo_ta: Mảnh mai con linh quy hộ sơn tự lột sau ngàn năm, tổ sư Huyền Minh Tử nhặt về luyện thành giáp. Người Nam Hải không giết Quy, nên cả thiên hạ chỉ có một tấm. Nửa mai là đá núi, nửa còn hơi lạnh của biển, hai khí giằng nhau không dứt. Mặc vào thì kinh mạch nghịch, nhưng giáp cứng chính nhờ thế.
 - id: item.cuu_do_hac_thach_khai
   ten: Cửu Đô Hắc Thạch Khải
   loai: phap_khi
@@ -1522,8 +1448,7 @@
     chi_so:
       can_cot: 2
   gia: 3600
-  mo_ta: Giáp đẽo từ đá đen dựng thành Cửu Đô, đá ấy hút linh khí như bọt biển hút
-    nước. Mặc vào vừa đỡ đòn, vừa rỉ linh lực vào kinh mạch.
+  mo_ta: Giáp đẽo từ đá đen dựng thành Cửu Đô, đá ấy hút linh khí như bọt biển hút nước. Mặc vào vừa đỡ đòn, vừa rỉ linh lực vào kinh mạch.
 - id: item.huyen_vu_tran_hai_kinh
   ten: Huyền Vũ Trấn Hải Kinh
   loai: cong_phap
@@ -1547,8 +1472,7 @@
     base: maxHp
   thuoc: dd.truong_sa_ba_binh
   gia: 4000
-  mo_ta: Trấn phái của Huyền Vũ Môn. Thân như mai rùa đội núi, sóng Nam Hải đập ngàn
-    năm không mòn.
+  mo_ta: Trấn phái của Huyền Vũ Môn. Thân như mai rùa đội núi, sóng Nam Hải đập ngàn năm không mòn.
 - id: item.doan_sinh_huyet_dao
   ten: Đoạn Sinh Huyết Đao
   loai: cong_phap
@@ -1586,8 +1510,7 @@
     do: loseHp
     ratio: 0.04
   gia: 1100
-  mo_ta: Đao pháp đệ tử Huyết Sát học khi ra ải săn đầu yêu lang lấy cống hiến. Vết
-    chém đông máu đen, linh đan nào đắp vào cũng không liền.
+  mo_ta: Đao pháp đệ tử Huyết Sát học khi ra ải săn đầu yêu lang lấy cống hiến. Vết chém đông máu đen, linh đan nào đắp vào cũng không liền.
 - id: item.huyet_tran_phong_quan
   ten: Huyết Trận Phong Quan
   loai: cong_phap
@@ -1617,9 +1540,7 @@
       ratio: 0.2
       chance: 0.5
   gia: 3900
-  mo_ta: Huyết trận năm Huyết Lương chi biến từng chặn thú triều trước Uy Vân Kinh,
-    nay thu nhỏ vào một người. Đốt ma niệm vẽ trận, cả bầy địch đứng chôn chân trong
-    màn máu.
+  mo_ta: Huyết trận năm Huyết Lương chi biến từng chặn thú triều trước Uy Vân Kinh, nay thu nhỏ vào một người. Đốt ma niệm vẽ trận, cả bầy địch đứng chôn chân trong màn máu.
 - id: item.thau_thien_huyet_thu
   ten: Thâu Thiên Huyết Thủ
   loai: cong_phap
@@ -1650,8 +1571,7 @@
       ratio: 0.25
       chance: 0.6
   gia: 3800
-  mo_ta: Bàn tay máu thò vào kinh mạch kẻ địch, giật phép hộ thân của nó về mình.
-    Các phong chủ Huyết Sát dùng nó trong nội đấu nhiều hơn với người ngoài.
+  mo_ta: Bàn tay máu thò vào kinh mạch kẻ địch, giật phép hộ thân của nó về mình. Các phong chủ Huyết Sát dùng nó trong nội đấu nhiều hơn với người ngoài.
 - id: item.huyet_nguc_cot_dao
   ten: Huyết Ngục Cốt Đao
   loai: phap_khi
@@ -1694,8 +1614,7 @@
       ratio: 0.2
       chance: 1
   gia: 3900
-  mo_ta: Đao mài từ xương sống yêu lang vương Lang Lĩnh, ban cho kẻ đứng đầu bảng
-    cống hiến. Cầm đao thì máu chảy cạn vẫn chưa chịu ngã.
+  mo_ta: Đao mài từ xương sống yêu lang vương Lang Lĩnh, ban cho kẻ đứng đầu bảng cống hiến. Cầm đao thì máu chảy cạn vẫn chưa chịu ngã.
 - id: item.huyet_luong_tran_quan_ky
   ten: Huyết Lương Trấn Quan Kỳ
   loai: phap_khi
@@ -1724,8 +1643,7 @@
       ratio: 0.3
       chance: 0.6
   gia: 9800
-  mo_ta: Lá cờ Huyết Thành Lão Tổ cắm trên tường Uy Vân Kinh năm thú triều, thấm máu
-    cả vạn yêu thú. Cờ phất một lần, khắp trận không ai hồi được thương.
+  mo_ta: Lá cờ Huyết Thành Lão Tổ cắm trên tường Uy Vân Kinh năm thú triều, thấm máu cả vạn yêu thú. Cờ phất một lần, khắp trận không ai hồi được thương.
 - id: item.bach_thu_huyet_chau
   ten: Bách Thủ Huyết Châu
   loai: phap_khi
@@ -1746,8 +1664,7 @@
       than_phap: 5
       can_cot: 3
   gia: 3600
-  mo_ta: Chuỗi trăm hạt, mỗi hạt luyện từ máu một đầu người hay đầu yêu đã nộp cho
-    tông. Đeo vào thì máu nóng, chân nhanh, lòng cũng dữ thêm.
+  mo_ta: Chuỗi trăm hạt, mỗi hạt luyện từ máu một đầu người hay đầu yêu đã nộp cho tông. Đeo vào thì máu nóng, chân nhanh, lòng cũng dữ thêm.
 - id: item.huyet_sat_phan_thien_cong
   ten: Huyết Sát Phần Thiên Công
   loai: cong_phap
@@ -1768,8 +1685,7 @@
       than_phap: 5
   thuoc: dd.van_thu_son_trang
   gia: 4000
-  mo_ta: Trấn phái công pháp của Huyết Sát Tông. Sát khí ba trăm năm trấn ải ngưng
-    thành, không màu, không đáy, chỉ biết nuốt.
+  mo_ta: Trấn phái công pháp của Huyết Sát Tông. Sát khí ba trăm năm trấn ải ngưng thành, không màu, không đáy, chỉ biết nuốt.
 - id: item.kim_cuong_hang_ma_chuong
   ten: Kim Cương Hàng Ma Chưởng
   loai: cong_phap
@@ -1795,8 +1711,7 @@
       turns: 1
       chance: 1
   gia: 1100
-  mo_ta: Chưởng pháp võ tăng Yên Tử Thiền Tự học trước khi theo phái trừ tà đi phá miếu
-    dâm từ. Chưởng ra thì tà khí bám trên thân cũng rũ sạch.
+  mo_ta: Chưởng pháp võ tăng Yên Tử Thiền Tự học trước khi theo phái trừ tà đi phá miếu dâm từ. Chưởng ra thì tà khí bám trên thân cũng rũ sạch.
 - id: item.pham_am_chan_ma_cong
   ten: Phạm Âm Chấn Ma Công
   loai: cong_phap
@@ -1825,8 +1740,7 @@
       ratio: 0.4
       chance: 0.5
   gia: 3900
-  mo_ta: Một tiếng tụng kinh dồn cả chân nguyên, cả trận chấn động đứng sững. Phép
-    hộ thân của tà tu nghe tiếng mà rạn.
+  mo_ta: Một tiếng tụng kinh dồn cả chân nguyên, cả trận chấn động đứng sững. Phép hộ thân của tà tu nghe tiếng mà rạn.
 - id: item.thich_khong_thien_dinh
   ten: Thích Không Thiền Định
   loai: cong_phap
@@ -1856,9 +1770,7 @@
       turns: 1
       chance: 1
   gia: 3900
-  mo_ta: Pháp nhập định của tổ sư Thích Không, tương truyền ngồi giữa vòng vây bộ
-    lạc phương nam ba ngày không ngã. Thân như núi, tâm như nước lặng, độc hay tà
-    đều trôi đi.
+  mo_ta: Pháp nhập định của tổ sư Thích Không, tương truyền ngồi giữa vòng vây bộ lạc phương nam ba ngày không ngã. Thân như núi, tâm như nước lặng, độc hay tà đều trôi đi.
 - id: item.thich_khong_thien_truong
   ten: Thích Không Thiền Trượng
   loai: phap_khi
@@ -1888,8 +1800,7 @@
       ratio: 0.4
       chance: 0.5
   gia: 4000
-  mo_ta: Tích trượng tổ sư Thích Không chống khi đi khắp phương nam, nay phương trượng
-    giữ. Vòng đồng trên đầu trượng rung lên, kẻ càng mang nhiều thương tích càng đau.
+  mo_ta: Tích trượng tổ sư Thích Không chống khi đi khắp phương nam, nay phương trượng giữ. Vòng đồng trên đầu trượng rung lên, kẻ càng mang nhiều thương tích càng đau.
 - id: item.thich_khong_xa_loi
   ten: Thích Không Xá Lợi
   loai: phap_khi
@@ -1912,8 +1823,7 @@
     chi_so:
       dao_tam: 3
   gia: 9600
-  mo_ta: Xá lợi của tổ sư Thích Không, thờ trong tháp sau chùa, chỉ trưởng lão mới
-    được mang ra. Người mang thân cứng như kim cương, tâm ma không chỗ bám.
+  mo_ta: Xá lợi của tổ sư Thích Không, thờ trong tháp sau chùa, chỉ trưởng lão mới được mang ra. Người mang thân cứng như kim cương, tâm ma không chỗ bám.
 - id: item.kim_cuong_bat_hoai_than
   ten: Kim Cương Bất Hoại Thân
   loai: cong_phap
@@ -1940,8 +1850,7 @@
     ratio: 0.15
   thuoc: dd.hoanh_son_kiem_phai
   gia: 4000
-  mo_ta: Trấn tự chi pháp của Yên Tử Thiền Tự. Thân thành kim cương thì tâm cũng như
-    kim cương, ma niệm không chỗ bám.
+  mo_ta: Trấn tự chi pháp của Yên Tử Thiền Tự. Thân thành kim cương thì tâm cũng như kim cương, ma niệm không chỗ bám.
 - id: item.thanh_van_duong_kiem_kinh
   ten: Thanh Vân Dưỡng Kiếm Kinh
   loai: cong_phap
@@ -1958,10 +1867,10 @@
   - .X.
   linh_luc: 4.8
   bi_dong:
-    phap_luc: 0.08
+    phap_luc: 0.04
     toc_do: 0.58
     vu_khi_uy:
-      kiem: 0.08
+      kiem: 0.04
     chi_so:
       than_thuc: 3
       than_phap: 2
@@ -1971,8 +1880,7 @@
     weapon: kiem
     ratio: 0.2
   gia: 3900
-  mo_ta: Tâm pháp Thanh Vân Tử để lại, lấy mây trên chủ phong nuôi kiếm ý trong đan
-    điền. Kiếm chưa ra khỏi vỏ, thần thức đã thấy chỗ hở của địch.
+  mo_ta: Tâm pháp Thanh Vân Tử để lại, lấy mây trên chủ phong nuôi kiếm ý trong đan điền. Kiếm chưa ra khỏi vỏ, thần thức đã thấy chỗ hở của địch.
 - id: item.luu_van_kiem_phap
   ten: Lưu Vân Kiếm Pháp
   loai: cong_phap
@@ -1999,8 +1907,7 @@
       ratio: 0.5
       chance: 0.7
   gia: 1150
-  mo_ta: Kiếm pháp nhập môn của nội môn Thanh Vân, mũi kiếm đi một đường mảnh như
-    mây xé đôi. Hộ thuẫn dày mấy cũng bị rạch một vệt.
+  mo_ta: Kiếm pháp nhập môn của nội môn Thanh Vân, mũi kiếm đi một đường mảnh như mây xé đôi. Hộ thuẫn dày mấy cũng bị rạch một vệt.
 - id: item.van_hai_kiem_tran
   ten: Vân Hải Kiếm Trận
   loai: cong_phap
@@ -2036,8 +1943,7 @@
     do: momentum
     momentum: kiem
   gia: 1100
-  mo_ta: Phi kiếm tản ra thành biển mây, khóa chân mấy kẻ đứng gần. Đệ tử Thanh Vân
-    tuần sơn hay dùng trận này bắt người lạ.
+  mo_ta: Phi kiếm tản ra thành biển mây, khóa chân mấy kẻ đứng gần. Đệ tử Thanh Vân tuần sơn hay dùng trận này bắt người lạ.
 - id: item.vong_hai_kiem_dien
   ten: Vọng Hải Kiếm Điển
   loai: cong_phap
@@ -2073,8 +1979,7 @@
     do: momentum
     momentum: kiem
   gia: 3900
-  mo_ta: Ngộ ra trong đại lễ Vọng Tổ, kiếm khí dồn như sóng biển hướng về Trung Châu
-    chìm. Một kiếm vừa vỡ giáp vừa vỡ thuẫn, nên phải lâu mới ra được kiếm sau.
+  mo_ta: Ngộ ra trong đại lễ Vọng Tổ, kiếm khí dồn như sóng biển hướng về Trung Châu chìm. Một kiếm vừa vỡ giáp vừa vỡ thuẫn, nên phải lâu mới ra được kiếm sau.
 - id: item.kinh_loi_kiem
   ten: Kinh Lôi Kiếm
   loai: phap_khi
@@ -2109,8 +2014,7 @@
     do: momentum
     momentum: kiem
   gia: 3800
-  mo_ta: Thanh kiếm Kiếm Tôn Thẩm Kinh Lôi đeo thời còn Kim Đan, sau gửi lại tông
-    cho đệ tử chân truyền. Kiếm ra nhanh như chớp, người cầm cũng nhanh theo.
+  mo_ta: Thanh kiếm Kiếm Tôn Thẩm Kinh Lôi đeo thời còn Kim Đan, sau gửi lại tông cho đệ tử chân truyền. Kiếm ra nhanh như chớp, người cầm cũng nhanh theo.
 - id: item.thanh_van_to_kiem
   ten: Thanh Vân Tổ Kiếm
   loai: phap_khi
@@ -2139,8 +2043,7 @@
       ratio: 0.5
       chance: 0.7
   gia: 9800
-  mo_ta: Bội kiếm của tổ sư Thanh Vân Tử, mang từ Trung Châu sang, xưa nay chỉ trưởng
-    lão được rút. Kẻ trúng càng mang nhiều thương tích, kiếm càng chém sâu.
+  mo_ta: Bội kiếm của tổ sư Thanh Vân Tử, mang từ Trung Châu sang, xưa nay chỉ trưởng lão được rút. Kẻ trúng càng mang nhiều thương tích, kiếm càng chém sâu.
 - id: item.thanh_van_van_kiem_quyet
   ten: Thanh Vân Vạn Kiếm Quyết
   loai: cong_phap
@@ -2174,8 +2077,7 @@
     do: momentum
     momentum: kiem
   gia: 4000
-  mo_ta: Trấn phái kiếm quyết của Thanh Vân Kiếm Tông. Một ý niệm sinh vạn đạo kiếm
-    khí, đệ tử chân truyền mới được chép.
+  mo_ta: Trấn phái kiếm quyết của Thanh Vân Kiếm Tông. Một ý niệm sinh vạn đạo kiếm khí, đệ tử chân truyền mới được chép.
 - id: item.tu_cot_thuc_giap_cong
   ten: Tử Cốt Thực Giáp Công
   loai: cong_phap
@@ -2207,8 +2109,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Độc luyện từ xương tím trong mỏ cũ, ngấm vào đâu thì giáp ở đó mủn như gỗ
-    mục. Đệ tử Tử Cốt Độc Giáo đánh nhau không né, cứ áp sát mà bôi.
+  mo_ta: Độc luyện từ xương tím trong mỏ cũ, ngấm vào đâu thì giáp ở đó mủn như gỗ mục. Đệ tử Tử Cốt Độc Giáo đánh nhau không né, cứ áp sát mà bôi.
 - id: item.tu_cot_doc_cham
   ten: Tử Cốt Độc Châm
   loai: phap_khi
@@ -2252,8 +2153,7 @@
       ratio: 0.2
       chance: 0.35
   gia: 1150
-  mo_ta: Trấn giáo chi bảo, ba cây châm mài từ xương ngón tay tổ sư. Châm cắm vào
-    chỗ độc đang chạy, độc trong người địch bung ra một lượt.
+  mo_ta: Trấn giáo chi bảo, ba cây châm mài từ xương ngón tay tổ sư. Châm cắm vào chỗ độc đang chạy, độc trong người địch bung ra một lượt.
 - id: item.kim_tuyet_thien_kinh
   ten: Kim Tuyết Thiền Kinh
   loai: cong_phap
@@ -2275,8 +2175,7 @@
     ho_the: 0.02
     khang_tam_ma: 0.05
   gia: 1150
-  mo_ta: Sư Kim Tuyết Tự ngồi thiền trên sân tuyết, mỗi lần tuyết phủ kín vai mới
-    đứng dậy. Tâm lặng như tuyết, thân cứng như chuông đồng.
+  mo_ta: Sư Kim Tuyết Tự ngồi thiền trên sân tuyết, mỗi lần tuyết phủ kín vai mới đứng dậy. Tâm lặng như tuyết, thân cứng như chuông đồng.
 - id: item.tuyet_lien_thien_truong
   ten: Tuyết Liên Thiền Trượng
   loai: phap_khi
@@ -2305,8 +2204,7 @@
       turns: 1
       chance: 1
   gia: 1150
-  mo_ta: Trấn tự chi bảo, đầu trượng đúc hình đóa sen tuyết. Gõ xuống đất một tiếng,
-    cả phe như có màn tuyết che trước mặt, uế khí trên người rụng theo bông tuyết.
+  mo_ta: Trấn tự chi bảo, đầu trượng đúc hình đóa sen tuyết. Gõ xuống đất một tiếng, cả phe như có màn tuyết che trước mặt, uế khí trên người rụng theo bông tuyết.
 - id: item.thiet_khoi_thu_quan
   ten: Thiết Khôi Thủ Quan
   loai: cong_phap
@@ -2335,8 +2233,7 @@
       ratio: 0.2
       chance: 1
   gia: 1150
-  mo_ta: Đệ tử Bách Đạo Môn giữ cửa ải bằng khôi sắt, người đứng sau khôi đứng trước.
-    Khôi đỡ đòn thay chủ, chủ đứng vững như tường quan.
+  mo_ta: Đệ tử Bách Đạo Môn giữ cửa ải bằng khôi sắt, người đứng sau khôi đứng trước. Khôi đỡ đòn thay chủ, chủ đứng vững như tường quan.
 - id: item.bach_dao_khoi_lo
   ten: Bách Đạo Khôi Lô
   loai: phap_khi
@@ -2361,8 +2258,7 @@
     duong_thuong: 0.5
     hoi_con: 0.04
   gia: 1150
-  mo_ta: Trấn môn chi bảo, lò rèn nhỏ bằng nắm tay, lửa trong lò ăn sắt vụn. Khôi
-    gãy tay gãy chân ở ải, đặt cạnh lò một đêm là liền.
+  mo_ta: Trấn môn chi bảo, lò rèn nhỏ bằng nắm tay, lửa trong lò ăn sắt vụn. Khôi gãy tay gãy chân ở ải, đặt cạnh lò một đêm là liền.
 - id: item.kim_dao_doat_am
   ten: Kim Đạo Đoạt Âm
   loai: cong_phap
@@ -2391,8 +2287,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Khúc của Kim Đạo Âm Tông chỉ có một luật, nghe sai một nhịp là bị phạt. Tiếng
-    đàn lạnh cuốn mất khí thế trên người kẻ nghe, như quan dưới kinh kỳ thu thuế.
+  mo_ta: Khúc của Kim Đạo Âm Tông chỉ có một luật, nghe sai một nhịp là bị phạt. Tiếng đàn lạnh cuốn mất khí thế trên người kẻ nghe, như quan dưới kinh kỳ thu thuế.
 - id: item.ngan_mong_khoi_kinh
   ten: Ngân Mộng Khôi Kinh
   loai: cong_phap
@@ -2416,8 +2311,7 @@
   ngu_linh:
     loai: khoi_loi
   gia: 1150
-  mo_ta: Người luyện kinh này nằm mộng thấy mình là khôi, tỉnh dậy thì khôi biết theo
-    ý mình. Mộng nhiều mà tâm không loạn mới qua được cửa cung.
+  mo_ta: Người luyện kinh này nằm mộng thấy mình là khôi, tỉnh dậy thì khôi biết theo ý mình. Mộng nhiều mà tâm không loạn mới qua được cửa cung.
 - id: item.mong_ti_khoi_tuyen
   ten: Mộng Ti Khôi Tuyến
   loai: phap_khi
@@ -2447,8 +2341,7 @@
       ratio: 0.1
       chance: 0.6
   gia: 1150
-  mo_ta: Trấn cung chi bảo, cuộn tơ bạc mảnh như sợi tóc. Khôi giăng tơ quanh địch,
-    kẻ trúng đứng ngẩn như người mộng du.
+  mo_ta: Trấn cung chi bảo, cuộn tơ bạc mảnh như sợi tóc. Khôi giăng tơ quanh địch, kẻ trúng đứng ngẩn như người mộng du.
 - id: item.bich_truc_phan_chan
   ten: Bích Trúc Phản Chấn
   loai: cong_phap
@@ -2478,8 +2371,7 @@
       turns: 1
       chance: 1
   gia: 1150
-  mo_ta: Trúc gió quật cong sát đất rồi bật thẳng lên. Người luyện chịu đòn như trúc,
-    đòn qua là bật dậy nhanh hơn trước.
+  mo_ta: Trúc gió quật cong sát đất rồi bật thẳng lên. Người luyện chịu đòn như trúc, đòn qua là bật dậy nhanh hơn trước.
 - id: item.bich_truc_bi_giap
   ten: Bích Trúc Bì Giáp
   loai: phap_khi
@@ -2499,8 +2391,7 @@
     chi_so:
       than_phap: 1
   gia: 380
-  mo_ta: Trấn trang chi bảo, giáp kết từ vỏ trúc già ngâm nước suối ba mùa. Nhẹ như
-    áo vải mà chém không đứt.
+  mo_ta: Trấn trang chi bảo, giáp kết từ vỏ trúc già ngâm nước suối ba mùa. Nhẹ như áo vải mà chém không đứt.
 - id: item.van_tinh_phu_vu
   ten: Vạn Tinh Phù Vũ
   loai: cong_phap
@@ -2534,8 +2425,7 @@
       markName: Tinh phù
       ratio: 0.4
   gia: 1150
-  mo_ta: Trăm lá phù tung lên như sao rơi, dán lên mọi kẻ địch trước mặt. Đòn sau
-    trúng chỗ có phù thì phù cháy bùng.
+  mo_ta: Trăm lá phù tung lên như sao rơi, dán lên mọi kẻ địch trước mặt. Đòn sau trúng chỗ có phù thì phù cháy bùng.
 - id: item.hai_ngan_tran_phu
   ten: Hải Ngạn Trấn Phù
   loai: phap_khi
@@ -2566,9 +2456,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Trấn các chi bảo, phù vẽ để dán lên đá ngầm chặn yêu thú lên bờ. Dán lên
-    người thì đứng cứng như cọc, thuẫn hộ thân rã như sóng vỡ, hơi biển lạnh thấm
-    vào gân.
+  mo_ta: Trấn các chi bảo, phù vẽ để dán lên đá ngầm chặn yêu thú lên bờ. Dán lên người thì đứng cứng như cọc, thuẫn hộ thân rã như sóng vỡ, hơi biển lạnh thấm vào gân.
 - id: item.van_dao_phuc_ma_chuong
   ten: Vạn Đạo Phục Ma Chưởng
   loai: cong_phap
@@ -2599,8 +2487,7 @@
       turns: 1
       chance: 1
   gia: 1150
-  mo_ta: Chưởng của sư Vạn Đạo Tự, chùa ở ngay cạnh Huyết Sát Tông nên ngày nào cũng
-    phải luyện. Kim quang vỗ vỡ thuẫn địch, đồng thời rũ tà khí trên người mình.
+  mo_ta: Chưởng của sư Vạn Đạo Tự, chùa ở ngay cạnh Huyết Sát Tông nên ngày nào cũng phải luyện. Kim quang vỗ vỡ thuẫn địch, đồng thời rũ tà khí trên người mình.
 - id: item.hoa_duyen_kim_bat
   ten: Hóa Duyên Kim Bát
   loai: phap_khi
@@ -2630,8 +2517,7 @@
       ratio: 0.2
       chance: 1
   gia: 1150
-  mo_ta: Trấn tự chi bảo, bát vàng đi khất thực khắp kinh kỳ chưa từng về rỗng. Úp
-    lên ai thì phúc khí của kẻ đó rơi vào bát.
+  mo_ta: Trấn tự chi bảo, bát vàng đi khất thực khắp kinh kỳ chưa từng về rỗng. Úp lên ai thì phúc khí của kẻ đó rơi vào bát.
 - id: item.ngan_thien_chan_phach
   ten: Ngân Thiền Chấn Phách
   loai: cong_phap
@@ -2659,8 +2545,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 380
-  mo_ta: Tiếng ve bạc rít lên giữa trưa hè, chói đến tê óc. Mấy kẻ đứng gần ôm tai
-    đứng sững, khí hộ thân run mà rạn.
+  mo_ta: Tiếng ve bạc rít lên giữa trưa hè, chói đến tê óc. Mấy kẻ đứng gần ôm tai đứng sững, khí hộ thân run mà rạn.
 - id: item.hoa_thien_ti_ba
   ten: Hỏa Thiền Tì Bà
   loai: phap_khi
@@ -2692,8 +2577,7 @@
       ratio: 0.2
       chance: 1
   gia: 1150
-  mo_ta: Trấn cung chi bảo, tì bà gỗ ngô đồng cháy sém, dây bằng tơ ve. Gảy càng gấp,
-    lửa trên dây càng bốc, người gảy càng hăng.
+  mo_ta: Trấn cung chi bảo, tì bà gỗ ngô đồng cháy sém, dây bằng tơ ve. Gảy càng gấp, lửa trên dây càng bốc, người gảy càng hăng.
 - id: item.xich_mong_phu_kinh
   ten: Xích Mộng Phù Kinh
   loai: cong_phap
@@ -2715,8 +2599,7 @@
     chi_so:
       ngo_tinh: 1
   gia: 380
-  mo_ta: Đệ tử Xích Mộng Phù Các đóng cửa vẽ phù cả năm không ra. Phù vẽ trong mộng,
-    tỉnh dậy chép ra giấy đỏ, hơi người kín như cửa các.
+  mo_ta: Đệ tử Xích Mộng Phù Các đóng cửa vẽ phù cả năm không ra. Phù vẽ trong mộng, tỉnh dậy chép ra giấy đỏ, hơi người kín như cửa các.
 - id: item.luu_lien_doan_giap
   ten: Lưu Liên Đoán Giáp
   loai: cong_phap
@@ -2747,8 +2630,7 @@
       ratio: 0.2
       chance: 0.5
   gia: 1150
-  mo_ta: Thợ rèn Lưu Liên Môn sửa giáp cho lính ải, biết giáp nào yếu ở đâu. Một quyền
-    nung đỏ đánh đúng mối nối, giáp địch nứt toác.
+  mo_ta: Thợ rèn Lưu Liên Môn sửa giáp cho lính ải, biết giáp nào yếu ở đâu. Một quyền nung đỏ đánh đúng mối nối, giáp địch nứt toác.
 - id: item.lien_hoa_phi_hoan
   ten: Liên Hoa Phi Hoàn
   loai: phap_khi
@@ -2775,8 +2657,7 @@
       ratio: 0.3
       chance: 0.5
   gia: 1150
-  mo_ta: Trấn môn chi bảo, tám vòng đồng xếp thành đóa sen, ném ra thì xòe cánh mà
-    xoay. Cánh sen lướt qua mấy kẻ đứng gần, thuẫn nào cũng bị cắt ra.
+  mo_ta: Trấn môn chi bảo, tám vòng đồng xếp thành đóa sen, ném ra thì xòe cánh mà xoay. Cánh sen lướt qua mấy kẻ đứng gần, thuẫn nào cũng bị cắt ra.
 - id: item.tam_hoi_chung_kiem
   ten: Tam Hồi Chung Kiếm
   loai: cong_phap
@@ -2810,8 +2691,7 @@
       markName: Chung ấn
       ratio: 0.45
   gia: 1150
-  mo_ta: Kiếm học theo ba hồi chuông báo thú triều, hồi đầu đánh dấu, hồi sau mới
-    chém thật. Kiếm sau rơi đúng chỗ kiếm trước thì vang như chuông vỡ.
+  mo_ta: Kiếm học theo ba hồi chuông báo thú triều, hồi đầu đánh dấu, hồi sau mới chém thật. Kiếm sau rơi đúng chỗ kiếm trước thì vang như chuông vỡ.
 - id: item.canh_trieu_ngan_chung
   ten: Cảnh Triều Ngân Chung
   loai: phap_khi
@@ -2839,8 +2719,7 @@
       turns: 1
       chance: 1
   gia: 1150
-  mo_ta: Trấn cung chi bảo, chuông bạc treo trên tháp canh vòng quan Lang Lĩnh, nhỏ
-    lại cho vừa tay. Chuông rung, cả phe dựng khí hộ thân, chân tay nhanh hẳn.
+  mo_ta: Trấn cung chi bảo, chuông bạc treo trên tháp canh vòng quan Lang Lĩnh, nhỏ lại cho vừa tay. Chuông rung, cả phe dựng khí hộ thân, chân tay nhanh hẳn.
 - id: item.tu_huyen_me_tran
   ten: Tử Huyễn Mê Trận
   loai: cong_phap
@@ -2868,8 +2747,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Sương tím từ trận cuộn lên, mấy kẻ đứng gần thấy đường đi xoay vòng. Trận
-    không giết người, chỉ cho kẻ lạc đi tới khi lạnh run mà bỏ.
+  mo_ta: Sương tím từ trận cuộn lên, mấy kẻ đứng gần thấy đường đi xoay vòng. Trận không giết người, chỉ cho kẻ lạc đi tới khi lạnh run mà bỏ.
 - id: item.tu_huyen_tran_ky
   ten: Tử Huyễn Trận Kỳ
   loai: phap_khi
@@ -2897,8 +2775,7 @@
       ratio: 0.2
       chance: 1
   gia: 380
-  mo_ta: Trấn tông chi bảo, lá cờ tím cắm đâu thì sương huyễn dựng thành vách ở đó.
-    Người phe mình đứng sau vách, vết thương ấm lên mà se dần.
+  mo_ta: Trấn tông chi bảo, lá cờ tím cắm đâu thì sương huyễn dựng thành vách ở đó. Người phe mình đứng sau vách, vết thương ấm lên mà se dần.
 - id: item.vu_yen_xung_tran
   ten: Vũ Yên Xung Trận
   loai: cong_phap
@@ -2927,8 +2804,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 380
-  mo_ta: Bầy thú lao qua đám bụi chủ vừa tung lên, địch chưa thấy mặt đã bị húc. Đệ
-    tử Vũ Yên Phái đánh trận nào cũng mù mịt khói bụi.
+  mo_ta: Bầy thú lao qua đám bụi chủ vừa tung lên, địch chưa thấy mặt đã bị húc. Đệ tử Vũ Yên Phái đánh trận nào cũng mù mịt khói bụi.
 - id: item.yen_tran_thu_linh
   ten: Yên Trần Thú Linh
   loai: phap_khi
@@ -2950,8 +2826,7 @@
     loai: thu
     hoi_con: 0.03
   gia: 380
-  mo_ta: Trấn phái chi bảo, chuông đồng nhỏ buộc ở cổ con đầu đàn. Tiếng chuông lẫn
-    trong bụi, bầy thú nghe là biết chủ ở đâu mà bám theo.
+  mo_ta: Trấn phái chi bảo, chuông đồng nhỏ buộc ở cổ con đầu đàn. Tiếng chuông lẫn trong bụi, bầy thú nghe là biết chủ ở đâu mà bám theo.
 - id: item.kim_suong_luyen_khi_kinh
   ten: Kim Sương Luyện Khí Kinh
   loai: cong_phap
@@ -2976,8 +2851,7 @@
       than_thuc: 2
       ngo_tinh: 1
   gia: 1150
-  mo_ta: Thợ Kim Sương Khí Tông đóng cửa rèn khí suốt mùa đông bờ bắc, lửa lò cháy
-    giữa sương muối. Kinh dạy giữ lửa trong người mà hơi không lọt ra ngoài.
+  mo_ta: Thợ Kim Sương Khí Tông đóng cửa rèn khí suốt mùa đông bờ bắc, lửa lò cháy giữa sương muối. Kinh dạy giữ lửa trong người mà hơi không lọt ra ngoài.
 - id: item.kim_suong_pha_thuan_chuy
   ten: Kim Sương Phá Thuẫn Chùy
   loai: phap_khi
@@ -3016,8 +2890,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Trấn tông chi bảo, búa rèn đầu tôi sương muối, nóng ngoài lạnh trong. Nện
-    xuống thì thuẫn vỡ trước, giáp nứt sau.
+  mo_ta: Trấn tông chi bảo, búa rèn đầu tôi sương muối, nóng ngoài lạnh trong. Nện xuống thì thuẫn vỡ trước, giáp nứt sau.
 - id: item.hong_tran_dao_tam_kinh
   ten: Hồng Trần Đao Tâm Kinh
   loai: cong_phap
@@ -3039,8 +2912,7 @@
     chi_so:
       than_phap: 3
   gia: 4000
-  mo_ta: Tâm pháp của Thái Đao Hợp Hoan Cung, coi tình là lưỡi đao, càng vướng càng
-    sắc. Người luyện đi giữa hồng trần mà lòng không dính bụi.
+  mo_ta: Tâm pháp của Thái Đao Hợp Hoan Cung, coi tình là lưỡi đao, càng vướng càng sắc. Người luyện đi giữa hồng trần mà lòng không dính bụi.
 - id: item.tuy_hoa_doat_hon_dao
   ten: Túy Hoa Đoạt Hồn Đao
   loai: cong_phap
@@ -3076,8 +2948,7 @@
     weapon: dao
     ratio: 0.25
   gia: 3800
-  mo_ta: Đao múa như người say, lưỡi đao phả mùi rượu hoa. Kẻ trúng đao ngẩn ra một
-    thoáng, khí thế trên người bị lưỡi đao cuốn đi mất.
+  mo_ta: Đao múa như người say, lưỡi đao phả mùi rượu hoa. Kẻ trúng đao ngẩn ra một thoáng, khí thế trên người bị lưỡi đao cuốn đi mất.
 - id: item.mi_anh_toa_tam_dao
   ten: Mị Ảnh Tỏa Tâm Đao
   loai: cong_phap
@@ -3116,8 +2987,7 @@
       ratio: 0.2
       chance: 0.6
   gia: 1100
-  mo_ta: Bóng đao vẽ thành dáng người đẹp, kẻ địch nhìn theo mà quên giơ tay đỡ. Tỉnh
-    ra thì giáp hộ thân đã bị rạch mấy đường.
+  mo_ta: Bóng đao vẽ thành dáng người đẹp, kẻ địch nhìn theo mà quên giơ tay đỡ. Tỉnh ra thì giáp hộ thân đã bị rạch mấy đường.
 - id: item.uyen_uong_song_dao
   ten: Uyên Ương Song Đao
   loai: phap_khi
@@ -3155,8 +3025,7 @@
     base: dealt
     ratio: 0.3
   gia: 3900
-  mo_ta: Trấn cung chi bảo của Thái Đao Hợp Hoan Cung, một đao trống một đao mái.
-    Hai lưỡi bay quấn lấy nhau như chim giao cổ, đi qua đâu máu rỉ theo đó.
+  mo_ta: Trấn cung chi bảo của Thái Đao Hợp Hoan Cung, một đao trống một đao mái. Hai lưỡi bay quấn lấy nhau như chim giao cổ, đi qua đâu máu rỉ theo đó.
 - id: item.tich_long_ngu_lang_kinh
   ten: Tịch Long Ngự Lang Kinh
   loai: cong_phap
@@ -3180,8 +3049,7 @@
   ngu_linh:
     loai: thu
   gia: 4000
-  mo_ta: Kinh thuần lang của Tịch Long Ngự Thú Các, học từ cách dân Lang Lĩnh dạy
-    chó săn. Lửa trong lòng người đầu đàn cháy lên, sói con ngửi hơi là cụp đuôi.
+  mo_ta: Kinh thuần lang của Tịch Long Ngự Thú Các, học từ cách dân Lang Lĩnh dạy chó săn. Lửa trong lòng người đầu đàn cháy lên, sói con ngửi hơi là cụp đuôi.
 - id: item.liet_lang_te_phe
   ten: Liệt Lang Tề Phệ
   loai: cong_phap
@@ -3210,8 +3078,7 @@
       ratio: 0.25
       chance: 0.6
   gia: 3800
-  mo_ta: Chủ vung tay đốt một vệt lửa, bầy thú theo vệt lửa cùng vồ tới. Chỗ răng
-    nanh cắm vào còn cháy âm ỉ một hồi.
+  mo_ta: Chủ vung tay đốt một vệt lửa, bầy thú theo vệt lửa cùng vồ tới. Chỗ răng nanh cắm vào còn cháy âm ỉ một hồi.
 - id: item.tich_long_chan_hong
   ten: Tịch Long Chấn Hống
   loai: cong_phap
@@ -3239,8 +3106,7 @@
       turns: 1
       chance: 1
   gia: 1100
-  mo_ta: Tiếng hống bắt chước con rồng đá trên cổng các, bầy thú nghe là dựng lông
-    xông lên. Người hống cũng nhẹ chân theo.
+  mo_ta: Tiếng hống bắt chước con rồng đá trên cổng các, bầy thú nghe là dựng lông xông lên. Người hống cũng nhẹ chân theo.
 - id: item.toa_lang_kim_hoan
   ten: Tỏa Lang Kim Hoàn
   loai: phap_khi
@@ -3264,9 +3130,7 @@
     giam_gia: true
     hoi_con: 0.05
   gia: 3900
-  mo_ta: Trấn các chi bảo, vòng đồng nung đỏ từng khóa cổ không biết bao nhiêu sói
-    con. Đeo bên mình thì dắt thú đỡ hao ngự lực, vết thương của bầy giữa trận tự
-    se lại.
+  mo_ta: Trấn các chi bảo, vòng đồng nung đỏ từng khóa cổ không biết bao nhiêu sói con. Đeo bên mình thì dắt thú đỡ hao ngự lực, vết thương của bầy giữa trận tự se lại.
 - id: item.bach_long_tran_quan_quyet
   ten: Bách Long Trấn Quan Quyết
   loai: cong_phap
@@ -3282,11 +3146,11 @@
   thuoc: dd.ta_dung_hoa_tien_phu
   linh_luc: 4.6
   bi_dong:
-    phap_luc: 0.08
+    phap_luc: 0.04
     toc_do: 0.55
     ho_the: 0.03
     vu_khi_uy:
-      kiem: 0.08
+      kiem: 0.04
     chi_so:
       can_cot: 2
       than_phap: 1
@@ -3297,8 +3161,7 @@
     do: shield
     ratio: 0.04
   gia: 4000
-  mo_ta: Tâm pháp của Bách Long Môn, kiếm ý đứng như tường quan Tây Quan. Người luyện
-    đứng yên một chỗ thì trăm đòn cũng khó xô ngã.
+  mo_ta: Tâm pháp của Bách Long Môn, kiếm ý đứng như tường quan Tây Quan. Người luyện đứng yên một chỗ thì trăm đòn cũng khó xô ngã.
 - id: item.long_boi_trong_kiem
   ten: Long Bối Trọng Kiếm
   loai: cong_phap
@@ -3329,8 +3192,7 @@
         targetStatus: sunder
       add: 0.25
   gia: 3800
-  mo_ta: Kiếm nặng như sống lưng rồng, không chém mà nện xuống. Hộ thuẫn nào đỡ đòn
-    này cũng vỡ làm đôi.
+  mo_ta: Kiếm nặng như sống lưng rồng, không chém mà nện xuống. Hộ thuẫn nào đỡ đòn này cũng vỡ làm đôi.
 - id: item.tran_ai_kiem_tran
   ten: Trấn Ải Kiếm Trận
   loai: cong_phap
@@ -3364,8 +3226,7 @@
     do: momentum
     momentum: kiem
   gia: 1100
-  mo_ta: Kiếm trận đệ tử Bách Long Môn luyện trên tường ải, mỗi người một mũi mà đâm
-    xuống như mưa đá. Thú triều leo tường, lớp da đầu tiên rách ở đây.
+  mo_ta: Kiếm trận đệ tử Bách Long Môn luyện trên tường ải, mỗi người một mũi mà đâm xuống như mưa đá. Thú triều leo tường, lớp da đầu tiên rách ở đây.
 - id: item.tan_duong_kiem
   ten: Tàn Dương Kiếm
   loai: phap_khi
@@ -3394,8 +3255,7 @@
       ratio: 0.25
       chance: 0.6
   gia: 3900
-  mo_ta: Trấn môn kiếm của Bách Long Môn, chuôi bọc da cũ sờn. Vung lên thì lưỡi kiếm
-    đỏ như đèn lồng giữa đêm, người Tây Quan nhìn thấy mà không ai dám nói.
+  mo_ta: Trấn môn kiếm của Bách Long Môn, chuôi bọc da cũ sờn. Vung lên thì lưỡi kiếm đỏ như đèn lồng giữa đêm, người Tây Quan nhìn thấy mà không ai dám nói.
 - id: item.van_vu_tay_cot_kinh
   ten: Vạn Vũ Tẩy Cốt Kinh
   loai: cong_phap
@@ -3416,8 +3276,7 @@
     khi_huyet: 0.08
     ho_the: 0.02
   gia: 4000
-  mo_ta: Đệ tử Vạn Vũ Các ngồi dưới mưa mùa Lang Lĩnh mà luyện, để nước lạnh thấm
-    vào tận tủy. Xương rửa qua trăm mùa mưa dai như rễ cây già.
+  mo_ta: Đệ tử Vạn Vũ Các ngồi dưới mưa mùa Lang Lĩnh mà luyện, để nước lạnh thấm vào tận tủy. Xương rửa qua trăm mùa mưa dai như rễ cây già.
 - id: item.thiet_thu_than
   ten: Thiết Thụ Thân
   loai: cong_phap
@@ -3448,8 +3307,7 @@
       ratio: 0.2
       chance: 1
   gia: 3800
-  mo_ta: Đứng như cây sắt giữa bão, cành gãy thì gốc vẫn đâm chồi. Lính quan ải gọi
-    đây là thế của người giữ cửa cuối cùng.
+  mo_ta: Đứng như cây sắt giữa bão, cành gãy thì gốc vẫn đâm chồi. Lính quan ải gọi đây là thế của người giữ cửa cuối cùng.
 - id: item.nghich_trieu_quyen
   ten: Nghịch Triều Quyền
   loai: cong_phap
@@ -3480,8 +3338,7 @@
       ratio: 0.35
       chance: 1
   gia: 1100
-  mo_ta: Quyền luyện để đánh ngược vào thú triều, xông lên trước khi bầy thú kịp dồn.
-    Một quyền nứt giáp, chân đã bước sang con kế.
+  mo_ta: Quyền luyện để đánh ngược vào thú triều, xông lên trước khi bầy thú kịp dồn. Một quyền nứt giáp, chân đã bước sang con kế.
 - id: item.van_vu_thoa_y
   ten: Vạn Vũ Thoa Y
   loai: phap_khi
@@ -3500,8 +3357,7 @@
     ho_the: 0.05
     khang_tam_ma: 0.06
   gia: 3900
-  mo_ta: Trấn các chi bảo, áo tơi bện lá cọ đồng ngâm nước mưa trăm năm. Đòn đánh
-    vào trượt đi như nước trên lá, lòng người mặc cũng lặng như đêm mưa.
+  mo_ta: Trấn các chi bảo, áo tơi bện lá cọ đồng ngâm nước mưa trăm năm. Đòn đánh vào trượt đi như nước trên lá, lòng người mặc cũng lặng như đêm mưa.
 - id: item.tu_lien_dan_tam_kinh
   ten: Tử Liên Đan Tâm Kinh
   loai: cong_phap
@@ -3526,8 +3382,7 @@
     chi_so:
       than_thuc: 2
   gia: 4000
-  mo_ta: Tâm pháp Tử Liên Đan Môn, lấy đan điền làm lò, lấy hỏa khí nuôi một đóa sen
-    tím. Sen nở đủ chín cánh thì phá cảnh như đan thành.
+  mo_ta: Tâm pháp Tử Liên Đan Môn, lấy đan điền làm lò, lấy hỏa khí nuôi một đóa sen tím. Sen nở đủ chín cánh thì phá cảnh như đan thành.
 - id: item.tu_lien_hoa_doc_thu
   ten: Tử Liên Hóa Độc Thủ
   loai: cong_phap
@@ -3557,8 +3412,7 @@
       ratio: 0.25
       chance: 1
   gia: 3800
-  mo_ta: Bàn tay hơ trên lửa sen tím rồi áp vào ngực, độc trong máu bốc thành khói.
-    Đan sư Tử Liên Đan Môn theo quân ra ải đều phải thuộc.
+  mo_ta: Bàn tay hơ trên lửa sen tím rồi áp vào ngực, độc trong máu bốc thành khói. Đan sư Tử Liên Đan Môn theo quân ra ải đều phải thuộc.
 - id: item.dan_hoa_chi
   ten: Đan Hỏa Chỉ
   loai: cong_phap
@@ -3590,8 +3444,7 @@
       ratio: 0.2
       chance: 1
   gia: 1100
-  mo_ta: Điểm ngón tay mang lửa đan lò vào người địch, hơi ấm dội ngược về nuôi kinh
-    mạch mình. Đan sư không giỏi đánh, nên đánh thì phải vừa đánh vừa lành.
+  mo_ta: Điểm ngón tay mang lửa đan lò vào người địch, hơi ấm dội ngược về nuôi kinh mạch mình. Đan sư không giỏi đánh, nên đánh thì phải vừa đánh vừa lành.
 - id: item.tu_kim_lien_dinh
   ten: Tử Kim Liên Đỉnh
   loai: phap_khi
@@ -3617,9 +3470,7 @@
       turns: 1
       chance: 1
   gia: 3900
-  mo_ta: Trấn môn chi bảo, đỉnh đồng tím đúc hình đài sen, khói thuốc trăm năm còn
-    bám thành. Úp đỉnh lên đầu thì khói đặc như vách, khí độc trên người cũng bị hút
-    vào.
+  mo_ta: Trấn môn chi bảo, đỉnh đồng tím đúc hình đài sen, khói thuốc trăm năm còn bám thành. Úp đỉnh lên đầu thì khói đặc như vách, khí độc trên người cũng bị hút vào.
 - id: item.ma_ho_doat_huyet_trao
   ten: Ma Hổ Đoạt Huyết Trảo
   loai: cong_phap
@@ -3650,8 +3501,7 @@
       chance: 0.55
       count: 1
   gia: 1100
-  mo_ta: Năm ngón co lại như vuốt hổ, cào rách da địch rồi giật luôn khí thế trên
-    người hắn về mình. Ma Hổ Điện dạy rằng thứ gì của người cũng cướp được.
+  mo_ta: Năm ngón co lại như vuốt hổ, cào rách da địch rồi giật luôn khí thế trên người hắn về mình. Ma Hổ Điện dạy rằng thứ gì của người cũng cướp được.
 - id: item.ma_ho_thon_sat_kinh
   ten: Ma Hổ Thôn Sát Kinh
   loai: cong_phap
@@ -3673,8 +3523,7 @@
     chi_so:
       can_cot: 2
   gia: 1150
-  mo_ta: Tâm pháp nuốt sát khí của Ma Hổ Điện, mỗi lần giết người thì thân thể to
-    thêm một phần. Đệ tử lâu năm mắt vằn đỏ, ngủ cũng gầm gừ.
+  mo_ta: Tâm pháp nuốt sát khí của Ma Hổ Điện, mỗi lần giết người thì thân thể to thêm một phần. Đệ tử lâu năm mắt vằn đỏ, ngủ cũng gầm gừ.
 - id: item.quy_tinh_phe_hon
   ten: Quỷ Tinh Phệ Hồn
   loai: cong_phap
@@ -3706,8 +3555,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1100
-  mo_ta: Đốm sáng xanh lạnh buốt như sao rơi chui vào ngực địch, ăn dần hồn phách.
-    Địch mang càng nhiều vết thương, đốm sao càng no, càng cắn sâu.
+  mo_ta: Đốm sáng xanh lạnh buốt như sao rơi chui vào ngực địch, ăn dần hồn phách. Địch mang càng nhiều vết thương, đốm sao càng no, càng cắn sâu.
 - id: item.quy_tinh_dang
   ten: Quỷ Tinh Đăng
   loai: phap_khi
@@ -3737,8 +3585,7 @@
       ratio: 0.2
       chance: 0.5
   gia: 400
-  mo_ta: Đèn gỗ hòe treo bảy đốm lửa ma xếp như chòm sao. Đệ tử Quỷ Tinh Môn soi nó
-    đi tìm mộ lão tổ, kẻ nhìn vào ánh đèn đứng sững, vết thương không liền.
+  mo_ta: Đèn gỗ hòe treo bảy đốm lửa ma xếp như chòm sao. Đệ tử Quỷ Tinh Môn soi nó đi tìm mộ lão tổ, kẻ nhìn vào ánh đèn đứng sững, vết thương không liền.
 - id: item.tien_dan_ho_menh_quyet
   ten: Tiên Đan Hộ Mệnh Quyết
   loai: cong_phap
@@ -3768,8 +3615,7 @@
       ratio: 0.2
       chance: 1
   gia: 1100
-  mo_ta: Dẫn dược lực tích trong thân bùng ra một lượt, máu ngừng chảy, xương cứng
-    lại. Lính Bắc cương gọi đó là viên đan nuốt từ mười năm trước.
+  mo_ta: Dẫn dược lực tích trong thân bùng ra một lượt, máu ngừng chảy, xương cứng lại. Lính Bắc cương gọi đó là viên đan nuốt từ mười năm trước.
 - id: item.tien_dan_luyen_the_kinh
   ten: Tiên Đan Luyện Thể Kinh
   loai: cong_phap
@@ -3789,8 +3635,7 @@
     khi_huyet: 0.06
     khang_tam_ma: 0.02
   gia: 400
-  mo_ta: Tâm pháp của Tiên Đan Phái, ăn đan như ăn cơm rồi luyện cho dược lực thấm
-    vào thịt. Đệ tử phái này đánh với Tuyết Bằng tộc cả mùa đông không cần về núi.
+  mo_ta: Tâm pháp của Tiên Đan Phái, ăn đan như ăn cơm rồi luyện cho dược lực thấm vào thịt. Đệ tử phái này đánh với Tuyết Bằng tộc cả mùa đông không cần về núi.
 - id: item.bach_mai_khon_tran_ban
   ten: Bạch Mai Khốn Trận Bàn
   loai: phap_khi
@@ -3818,8 +3663,7 @@
       ratio: 0.4
       chance: 0.5
   gia: 1150
-  mo_ta: Trận bàn đá xanh khắc năm cánh mai, đặt xuống là đất quanh địch trồi lên
-    năm cột đá. Kẻ bị nhốt hai hiệp, thuẫn hộ thân cũng bị cột đá nghiền mỏng.
+  mo_ta: Trận bàn đá xanh khắc năm cánh mai, đặt xuống là đất quanh địch trồi lên năm cột đá. Kẻ bị nhốt hai hiệp, thuẫn hộ thân cũng bị cột đá nghiền mỏng.
 - id: item.bach_mai_tran_tam_quyet
   ten: Bạch Mai Trận Tâm Quyết
   loai: cong_phap
@@ -3842,8 +3686,7 @@
       than_thuc: 1
       dao_tam: 1
   gia: 400
-  mo_ta: Tâm pháp của Bạch Mai Trận Sơn Trang. Trang chủ bắt đệ tử ngồi tính trận
-    dưới gốc mai giữa tuyết, tính sai một nét thì ngồi thêm một đêm.
+  mo_ta: Tâm pháp của Bạch Mai Trận Sơn Trang. Trang chủ bắt đệ tử ngồi tính trận dưới gốc mai giữa tuyết, tính sai một nét thì ngồi thêm một đêm.
 - id: item.co_lan_tinh_tam_kinh
   ten: Cô Lan Tịnh Tâm Kinh
   loai: cong_phap
@@ -3867,8 +3710,7 @@
       dao_tam: 1
       than_thuc: 1
   gia: 1150
-  mo_ta: Tâm pháp của Cô Lan Phái, học cách nghe một khóm lan nở trong khe đá. Tâm
-    lặng tới mức tiếng thú gầm ngoài biên cũng như tiếng gió.
+  mo_ta: Tâm pháp của Cô Lan Phái, học cách nghe một khóm lan nở trong khe đá. Tâm lặng tới mức tiếng thú gầm ngoài biên cũng như tiếng gió.
 - id: item.co_lan_ngoc_tieu
   ten: Cô Lan Ngọc Tiêu
   loai: phap_khi
@@ -3899,8 +3741,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 420
-  mo_ta: Tiêu ngọc trắng khắc một nhành lan, thổi lên lạnh như sương sớm. Khúc tiêu
-    kéo tinh thần đang hăng của địch trôi sang người thổi.
+  mo_ta: Tiêu ngọc trắng khắc một nhành lan, thổi lên lạnh như sương sớm. Khúc tiêu kéo tinh thần đang hăng của địch trôi sang người thổi.
 - id: item.doan_mai_te_kich
   ten: Đoạn Mai Tề Kích
   loai: cong_phap
@@ -3929,8 +3770,7 @@
       ratio: 0.3
       chance: 0.6
   gia: 1100
-  mo_ta: Chủ chém một nhát mở vết, bầy thú ngửi mùi máu cùng xông vào chỗ đó. Cung
-    chủ dùng nó săn hổ ở Liệt Hổ Hoang, bán da đổi linh thạch.
+  mo_ta: Chủ chém một nhát mở vết, bầy thú ngửi mùi máu cùng xông vào chỗ đó. Cung chủ dùng nó săn hổ ở Liệt Hổ Hoang, bán da đổi linh thạch.
 - id: item.doan_mai_thu_linh
   ten: Đoạn Mai Thú Linh
   loai: phap_khi
@@ -3953,8 +3793,7 @@
     loai: thu
     giam_gia: true
   gia: 1100
-  mo_ta: Chuông đồng nhỏ đúc hình nhành mai gãy. Thú đeo nó thì ngoan như chó nhà,
-    chủ dắt thêm một con mà không thấy nặng.
+  mo_ta: Chuông đồng nhỏ đúc hình nhành mai gãy. Thú đeo nó thì ngoan như chó nhà, chủ dắt thêm một con mà không thấy nặng.
 - id: item.kim_dao_muc_thu_kinh
   ten: Kim Đạo Mục Thú Kinh
   loai: cong_phap
@@ -3976,8 +3815,7 @@
   ngu_linh:
     loai: thu
   gia: 1150
-  mo_ta: Tâm pháp chăn thú của Kim Đạo Môn, người và thú cùng thở chậm như ngủ đông.
-    Cả bầy nằm sau tường đá Cửu Đô, kẻ ngoài không nghe ra một hơi.
+  mo_ta: Tâm pháp chăn thú của Kim Đạo Môn, người và thú cùng thở chậm như ngủ đông. Cả bầy nằm sau tường đá Cửu Đô, kẻ ngoài không nghe ra một hơi.
 - id: item.kim_dao_hien_linh
   ten: Kim Đạo Hiến Linh
   loai: cong_phap
@@ -4005,8 +3843,7 @@
       turns: 1
       chance: 1
   gia: 400
-  mo_ta: Con thú khỏe nhất liếm vết thương của chủ, máu và độc trên người chủ chuyển
-    sang nó. Đệ tử Kim Đạo Môn thề nuôi con đó tới già.
+  mo_ta: Con thú khỏe nhất liếm vết thương của chủ, máu và độc trên người chủ chuyển sang nó. Đệ tử Kim Đạo Môn thề nuôi con đó tới già.
 - id: item.thien_long_duoc_dinh
   ten: Thiên Long Dược Đỉnh
   loai: phap_khi
@@ -4034,8 +3871,7 @@
       ratio: 0.25
       chance: 0.55
   gia: 1150
-  mo_ta: Đỉnh đồng ba chân khắc rồng cuộn, hất ra một làn khói thuốc đắng. Ai hít
-    phải thì đan uống vào như nước lã, vết thương không liền.
+  mo_ta: Đỉnh đồng ba chân khắc rồng cuộn, hất ra một làn khói thuốc đắng. Ai hít phải thì đan uống vào như nước lã, vết thương không liền.
 - id: item.long_mach_duong_dan_kinh
   ten: Long Mạch Dưỡng Đan Kinh
   loai: cong_phap
@@ -4057,8 +3893,7 @@
     khi_huyet: 0.04
     dot_pha: 0.02
   gia: 400
-  mo_ta: Tâm pháp của Thiên Long Đan Môn, mượn địa mạch Tây Minh mà nuôi đan khí trong
-    bụng. Đan sư phái này ra trận cùng quân, thuốc trên người chưa bao giờ thiếu.
+  mo_ta: Tâm pháp của Thiên Long Đan Môn, mượn địa mạch Tây Minh mà nuôi đan khí trong bụng. Đan sư phái này ra trận cùng quân, thuốc trên người chưa bao giờ thiếu.
 - id: item.thai_mai_toa_lien
   ten: Thái Mai Tỏa Liên
   loai: phap_khi
@@ -4090,8 +3925,7 @@
       ratio: 0.2
       chance: 0.5
   gia: 1150
-  mo_ta: Xích sắt đen mỗi mắt đúc hình hoa mai, quấn vào là siết. Gai trên cánh mai
-    cắm vào thịt, giáp hộ thân dưới xích cũng bị ép lõm từng đóa.
+  mo_ta: Xích sắt đen mỗi mắt đúc hình hoa mai, quấn vào là siết. Gai trên cánh mai cắm vào thịt, giáp hộ thân dưới xích cũng bị ép lõm từng đóa.
 - id: item.tuyet_dao_phong_son_tran
   ten: Tuyết Đạo Phong Sơn Trận
   loai: cong_phap
@@ -4119,8 +3953,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1100
-  mo_ta: Tuyết rơi dày một lượt phủ kín cả trận, đường núi biến mất. Kẻ địch bước
-    hụt, lạnh thấm vào khớp, giơ tay cũng chậm.
+  mo_ta: Tuyết rơi dày một lượt phủ kín cả trận, đường núi biến mất. Kẻ địch bước hụt, lạnh thấm vào khớp, giơ tay cũng chậm.
 - id: item.tuyet_dao_bang_hoa_kinh
   ten: Tuyết Đạo Băng Hỏa Kinh
   loai: cong_phap
@@ -4144,8 +3977,7 @@
       than_thuc: 2
       can_cot: 1
   gia: 1150
-  mo_ta: Tâm pháp của Tuyết Đạo Tông, giữ một bếp lửa dưới lớp băng trong ngực. Người
-    luyện đứng trên tường thành Cửu Đô suốt đêm đông, tay vẫn đủ ấm để vẽ trận.
+  mo_ta: Tâm pháp của Tuyết Đạo Tông, giữ một bếp lửa dưới lớp băng trong ngực. Người luyện đứng trên tường thành Cửu Đô suốt đêm đông, tay vẫn đủ ấm để vẽ trận.
 - id: item.tuyet_lac_mai_kiem
   ten: Tuyết Lạc Mai Kiếm
   loai: cong_phap
@@ -4177,8 +4009,7 @@
       turns: 1
       chance: 0.4
   gia: 1100
-  mo_ta: Kiếm rung một cái, cánh mai lẫn hạt tuyết bay xuống mấy kẻ trước mặt. Người
-    múa kiếm theo gió lướt sang chỗ khác trước khi tuyết chạm đất.
+  mo_ta: Kiếm rung một cái, cánh mai lẫn hạt tuyết bay xuống mấy kẻ trước mặt. Người múa kiếm theo gió lướt sang chỗ khác trước khi tuyết chạm đất.
 - id: item.bach_tuyet_kiem
   ten: Bạch Tuyết Kiếm
   loai: phap_khi
@@ -4206,9 +4037,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 400
-  mo_ta: Kiếm gỗ bạch dương sơn trắng, đệ tử lên tiền tuyến ai cũng được phát một
-    thanh. Đâm vào cánh Tuyết Bằng, hơi lạnh của kiếm còn lạnh hơn gió bắc, cánh chim
-    đập chậm hẳn.
+  mo_ta: Kiếm gỗ bạch dương sơn trắng, đệ tử lên tiền tuyến ai cũng được phát một thanh. Đâm vào cánh Tuyết Bằng, hơi lạnh của kiếm còn lạnh hơn gió bắc, cánh chim đập chậm hẳn.
 - id: item.thien_ngoc_han_tuy_kinh
   ten: Thiên Ngọc Hàn Tủy Kinh
   loai: cong_phap
@@ -4230,8 +4059,7 @@
     chi_so:
       can_cot: 2
   gia: 1150
-  mo_ta: Tâm pháp của Thiên Ngọc Cốc, nuôi hàn độc trong tủy như nuôi ngọc trong đá.
-    Xương người luyện lâu năm trắng trong, gõ vào kêu như ngọc.
+  mo_ta: Tâm pháp của Thiên Ngọc Cốc, nuôi hàn độc trong tủy như nuôi ngọc trong đá. Xương người luyện lâu năm trắng trong, gõ vào kêu như ngọc.
 - id: item.bich_ngoc_ngung_doc_chi
   ten: Bích Ngọc Ngưng Độc Chỉ
   loai: cong_phap
@@ -4261,8 +4089,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 420
-  mo_ta: Đầu ngón tay ngưng một giọt nước xanh biếc, điểm vào là đông thành vảy ngọc
-    dưới da. Độc lạnh nên chạy chậm, mà chạy tới đâu thịt tê cứng tới đó.
+  mo_ta: Đầu ngón tay ngưng một giọt nước xanh biếc, điểm vào là đông thành vảy ngọc dưới da. Độc lạnh nên chạy chậm, mà chạy tới đâu thịt tê cứng tới đó.
 - id: item.ngoc_toai_doc_bao
   ten: Ngọc Toái Độc Bạo
   loai: cong_phap
@@ -4295,8 +4122,7 @@
       ratio: 0.12
       chance: 0.6
   gia: 3700
-  mo_ta: Trấn phái độc công của Thiên Ngọc Cốc. Một chưởng đánh vào, mọi vảy ngọc
-    độc đã gieo trong người địch vỡ cùng lúc, mảnh vỡ lạnh như băng.
+  mo_ta: Trấn phái độc công của Thiên Ngọc Cốc. Một chưởng đánh vào, mọi vảy ngọc độc đã gieo trong người địch vỡ cùng lúc, mảnh vỡ lạnh như băng.
 - id: item.thien_ngoc_doc_ho
   ten: Thiên Ngọc Độc Hồ
   loai: phap_khi
@@ -4328,8 +4154,7 @@
       ratio: 0.4
       chance: 0.55
   gia: 3900
-  mo_ta: Bầu ngọc xanh cốc chủ đời đầu khoét từ khối ngọc lạnh dưới đáy hồ. Mở nút,
-    sương độc lan ra ăn mòn cả hộ thuẫn lẫn da thịt.
+  mo_ta: Bầu ngọc xanh cốc chủ đời đầu khoét từ khối ngọc lạnh dưới đáy hồ. Mở nút, sương độc lan ra ăn mòn cả hộ thuẫn lẫn da thịt.
 - id: item.ngan_hac_phi_tien_kinh
   ten: Ngân Hạc Phi Tiên Kinh
   loai: cong_phap
@@ -4346,11 +4171,11 @@
   - XXX
   linh_luc: 4.5
   bi_dong:
-    phap_luc: 0.08
+    phap_luc: 0.04
     toc_do: 0.53
     dot_pha: 0.06
     vu_khi_uy:
-      kiem: 0.08
+      kiem: 0.04
     chi_so:
       than_phap: 2
       than_thuc: 1
@@ -4364,9 +4189,7 @@
     do: momentum
     momentum: kiem
   gia: 3800
-  mo_ta: Trấn phái tâm pháp của Ngân Hạc Kiếm Tông, người luyện lên cảnh giới nhanh
-    như hạc vút tầng mây. Thiên kiêu trẻ của Nam Hải nhiều người xuất thân từ quyển
-    này.
+  mo_ta: Trấn phái tâm pháp của Ngân Hạc Kiếm Tông, người luyện lên cảnh giới nhanh như hạc vút tầng mây. Thiên kiêu trẻ của Nam Hải nhiều người xuất thân từ quyển này.
 - id: item.hac_anh_phan_khong
   ten: Hạc Ảnh Phần Không
   loai: cong_phap
@@ -4396,8 +4219,7 @@
       ratio: 0.4
       chance: 1
   gia: 1150
-  mo_ta: Kiếm lướt qua để lại một vệt lửa hình cánh hạc, người đã đứng sau lưng địch.
-    Đệ tử xuống núi đủ trăm trận phần lớn nhờ thế kiếm này.
+  mo_ta: Kiếm lướt qua để lại một vệt lửa hình cánh hạc, người đã đứng sau lưng địch. Đệ tử xuống núi đủ trăm trận phần lớn nhờ thế kiếm này.
 - id: item.ngan_hac_kiem
   ten: Ngân Hạc Kiếm
   loai: phap_khi
@@ -4426,8 +4248,7 @@
       ratio: 0.3
       chance: 1
   gia: 3900
-  mo_ta: Kiếm bạc chuôi khắc hạc ngẩng cổ, chỉ đệ tử thắng đủ trăm trận mới được trao.
-    Một kiếm dốc hết sức, kiếm ý còn đọng trên tay mấy hiệp sau.
+  mo_ta: Kiếm bạc chuôi khắc hạc ngẩng cổ, chỉ đệ tử thắng đủ trăm trận mới được trao. Một kiếm dốc hết sức, kiếm ý còn đọng trên tay mấy hiệp sau.
 - id: item.kim_dao_thien_tam_kinh
   ten: Kim Đạo Thiền Tâm Kinh
   loai: cong_phap
@@ -4452,8 +4273,7 @@
     chi_so:
       dao_tam: 1
   gia: 3800
-  mo_ta: Trấn tự kinh của Kim Đạo Tự, tụng xong một biến mới được ra quyền. Đất giữ
-    thân vững, cây giữ tâm mềm, võ tăng Tây Minh đánh cả ngày không nổi sân hận.
+  mo_ta: Trấn tự kinh của Kim Đạo Tự, tụng xong một biến mới được ra quyền. Đất giữ thân vững, cây giữ tâm mềm, võ tăng Tây Minh đánh cả ngày không nổi sân hận.
 - id: item.phuc_ma_kim_cuong_quyen
   ten: Phục Ma Kim Cương Quyền
   loai: cong_phap
@@ -4480,8 +4300,7 @@
       ratio: 0.25
       chance: 1
   gia: 1150
-  mo_ta: Quyền nặng nhất của võ tăng giữ cổng chùa, đánh ra thì da phát ánh đồng.
-    Đứng sau quyền này, đòn chết người cũng chỉ làm sư ngã quỵ một gối.
+  mo_ta: Quyền nặng nhất của võ tăng giữ cổng chùa, đánh ra thì da phát ánh đồng. Đứng sau quyền này, đòn chết người cũng chỉ làm sư ngã quỵ một gối.
 - id: item.kim_dao_thien_truong
   ten: Kim Đạo Thiền Trượng
   loai: phap_khi
@@ -4514,8 +4333,7 @@
       chance: 1
       count: 2
   gia: 3900
-  mo_ta: Trượng gỗ đàn sáu vòng khoen, trụ trì đời đầu chống nó đi bộ từ Lạc Đao Thành
-    về chùa. Rung trượng một cái, độc khí và hàn khí trên người rụng như bụi.
+  mo_ta: Trượng gỗ đàn sáu vòng khoen, trụ trì đời đầu chống nó đi bộ từ Lạc Đao Thành về chùa. Rung trượng một cái, độc khí và hàn khí trên người rụng như bụi.
 - id: item.bach_mai_han_huong_quyet
   ten: Bạch Mai Hàn Hương Quyết
   loai: cong_phap
@@ -4538,8 +4356,7 @@
     chi_so:
       than_thuc: 2
   gia: 1150
-  mo_ta: Tâm pháp của Bạch Mai Phù Sơn Trang, giữ một đốm lửa ấm trong tâm như mai
-    nở giữa tuyết. Bút vẽ phù trong gió bắc mà tay không run.
+  mo_ta: Tâm pháp của Bạch Mai Phù Sơn Trang, giữ một đốm lửa ấm trong tâm như mai nở giữa tuyết. Bút vẽ phù trong gió bắc mà tay không run.
 - id: item.mai_hoa_bao_phu
   ten: Mai Hoa Bạo Phù
   loai: cong_phap
@@ -4573,8 +4390,7 @@
       kinds:
       - burn
   gia: 3700
-  mo_ta: Trấn phái phù pháp của sơn trang, năm lá phù xếp thành hoa mai năm cánh.
-    Lửa cũ trên người địch bùng hết một lượt, rồi lửa mới bén lên.
+  mo_ta: Trấn phái phù pháp của sơn trang, năm lá phù xếp thành hoa mai năm cánh. Lửa cũ trên người địch bùng hết một lượt, rồi lửa mới bén lên.
 - id: item.han_mai_tich_han_phu
   ten: Hàn Mai Tích Hàn Phù
   loai: phap_khi
@@ -4600,8 +4416,7 @@
       turns: 1
       chance: 1
   gia: 1150
-  mo_ta: Lá phù đỏ thêu một nhành mai trắng, đệ tử ra tiền tuyến ai cũng giắt một
-    lá. Dán lên ngực, hàn khí của Tuyết Bằng không bám được vào người.
+  mo_ta: Lá phù đỏ thêu một nhành mai trắng, đệ tử ra tiền tuyến ai cũng giắt một lá. Dán lên ngực, hàn khí của Tuyết Bằng không bám được vào người.
 - id: item.tien_dao_khoi_tam_kinh
   ten: Tiên Đạo Khôi Tâm Kinh
   loai: cong_phap
@@ -4624,8 +4439,7 @@
   ngu_linh:
     loai: khoi_loi
   gia: 1150
-  mo_ta: Tâm pháp của Tiên Đạo Môn, dạy coi khôi lỗi như đồng đội giữ ải. Tổ sư nói
-    khôi đứng trước người, nên người cũng phải vững như khôi.
+  mo_ta: Tâm pháp của Tiên Đạo Môn, dạy coi khôi lỗi như đồng đội giữ ải. Tổ sư nói khôi đứng trước người, nên người cũng phải vững như khôi.
 - id: item.van_khoi_trieu_tong
   ten: Vạn Khôi Triều Tông
   loai: cong_phap
@@ -4655,8 +4469,7 @@
       ratio: 0.12
       chance: 0.6
   gia: 3700
-  mo_ta: Trấn phái lệnh pháp của Tiên Đạo Môn. Chủ đánh trước một chưởng làm rạn giáp
-    địch, rồi mọi khôi lỗi trên sân cùng dồn vào chỗ rạn, như sông về biển.
+  mo_ta: Trấn phái lệnh pháp của Tiên Đạo Môn. Chủ đánh trước một chưởng làm rạn giáp địch, rồi mọi khôi lỗi trên sân cùng dồn vào chỗ rạn, như sông về biển.
 - id: item.tien_dao_khoi_hach_lo
   ten: Tiên Đạo Khôi Hạch Lô
   loai: phap_khi
@@ -4681,8 +4494,7 @@
     duong_thuong: 0.6
     hoi_con: 0.05
   gia: 3900
-  mo_ta: Lò đất nung nhỏ bằng nắm tay, trong cháy một ngọn lửa vàng không khói. Khôi
-    lỗi đứng gần lò, hạch nứt tự liền giữa trận, về núi nằm một đêm là lành.
+  mo_ta: Lò đất nung nhỏ bằng nắm tay, trong cháy một ngọn lửa vàng không khói. Khôi lỗi đứng gần lò, hạch nứt tự liền giữa trận, về núi nằm một đêm là lành.
 - id: item.am_diem_han_thi_chuong
   ten: Âm Diễm Hàn Thi Chưởng
   loai: cong_phap
@@ -4714,8 +4526,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1100
-  mo_ta: Lửa nhóm từ xác nằm trong hang băng trăm ngày, cháy xanh mà lạnh buốt. Chưởng
-    in vào da, chỗ bỏng rộp lên rồi tê cứng.
+  mo_ta: Lửa nhóm từ xác nằm trong hang băng trăm ngày, cháy xanh mà lạnh buốt. Chưởng in vào da, chỗ bỏng rộp lên rồi tê cứng.
 - id: item.van_bang_thi_quan
   ten: Vạn Băng Thi Quan
   loai: phap_khi
@@ -4739,8 +4550,7 @@
     loai: thi
     duong_thuong: 0.5
   gia: 380
-  mo_ta: Quan tài băng đẽo từ vách hang, đáy lót than âm hỏa. Thi nằm vào một đêm,
-    thịt rách tự khép, mùi xác cũng không bay ra.
+  mo_ta: Quan tài băng đẽo từ vách hang, đáy lót than âm hỏa. Thi nằm vào một đêm, thịt rách tự khép, mùi xác cũng không bay ra.
 - id: item.thai_chung_doat_tinh
   ten: Thái Chung Đoạt Tình
   loai: cong_phap
@@ -4768,8 +4578,7 @@
       chance: 0.6
       count: 1
   gia: 1100
-  mo_ta: Một tiếng chuông đồng ngân trong đầu kẻ địch, người đứng ngây ra. Khí thế
-    vừa dồn lên của hắn cũng theo tiếng chuông chảy sang người gõ.
+  mo_ta: Một tiếng chuông đồng ngân trong đầu kẻ địch, người đứng ngây ra. Khí thế vừa dồn lên của hắn cũng theo tiếng chuông chảy sang người gõ.
 - id: item.thai_chung_an_tinh_quyet
   ten: Thái Chung Ẩn Tình Quyết
   loai: cong_phap
@@ -4790,8 +4599,7 @@
     chi_so:
       than_phap: 1
   gia: 400
-  mo_ta: Tâm pháp của Thái Chung Tông, giấu tình ý sau mặt lạnh như chuông úp. Tông
-    đóng cửa trăm năm, người ngoài chỉ biết có nó nhờ đệ tử bỏ trốn.
+  mo_ta: Tâm pháp của Thái Chung Tông, giấu tình ý sau mặt lạnh như chuông úp. Tông đóng cửa trăm năm, người ngoài chỉ biết có nó nhờ đệ tử bỏ trốn.
 - id: item.bach_nguyet_toai_am
   ten: Bạch Nguyệt Toái Âm
   loai: cong_phap
@@ -4819,8 +4627,7 @@
       ratio: 0.4
       chance: 0.55
   gia: 1100
-  mo_ta: Dây đàn bạc gảy một nốt cao chói, kẻ đứng gần chao đảo. Hộ thuẫn trên người
-    chúng rạn như mặt băng đầu xuân.
+  mo_ta: Dây đàn bạc gảy một nốt cao chói, kẻ đứng gần chao đảo. Hộ thuẫn trên người chúng rạn như mặt băng đầu xuân.
 - id: item.bach_nguyet_cam
   ten: Bạch Nguyệt Cầm
   loai: phap_khi
@@ -4848,8 +4655,7 @@
       turns: 1
       chance: 1
   gia: 420
-  mo_ta: Đàn bảy dây, mặt gỗ ngô đồng khảm xà cừ trắng như trăng. Một khúc chậm, đồng
-    môn bớt đau, vết độc trên người cũng nhạt dần.
+  mo_ta: Đàn bảy dây, mặt gỗ ngô đồng khảm xà cừ trắng như trăng. Một khúc chậm, đồng môn bớt đau, vết độc trên người cũng nhạt dần.
 - id: item.thanh_nguyet_toa
   ten: Thanh Nguyệt Toa
   loai: phap_khi
@@ -4879,8 +4685,7 @@
       ratio: 0.25
       chance: 0.55
   gia: 1150
-  mo_ta: Thoi dệt bằng gỗ thiết mộc, đầu bịt đồng xanh. Phóng ra như thoi đưa qua
-    khung cửi, xuyên thuẫn rồi kéo theo một dải máu.
+  mo_ta: Thoi dệt bằng gỗ thiết mộc, đầu bịt đồng xanh. Phóng ra như thoi đưa qua khung cửi, xuyên thuẫn rồi kéo theo một dải máu.
 - id: item.thanh_nguyet_doan_moc_quyet
   ten: Thanh Nguyệt Đoán Mộc Quyết
   loai: cong_phap
@@ -4902,8 +4707,7 @@
     chi_so:
       than_thuc: 2
   gia: 400
-  mo_ta: Tâm pháp luyện khí sư Thanh Nguyệt, dạy nghe thớ gỗ như nghe mạch người.
-    Phái bán pháp khí khắp Thịnh, riêng quyển này không bán.
+  mo_ta: Tâm pháp luyện khí sư Thanh Nguyệt, dạy nghe thớ gỗ như nghe mạch người. Phái bán pháp khí khắp Thịnh, riêng quyển này không bán.
 - id: item.liet_an_nhan
   ten: Liệt Ẩn Nhận
   loai: phap_khi
@@ -4940,8 +4744,7 @@
     weapon: dao
     ratio: 0.25
   gia: 1150
-  mo_ta: Lưỡi đao không chuôi, giấu trong tay áo cũng không ai thấy. Rút ra một lần
-    là chém toạc cả thuẫn lẫn giáp, rồi phải mài lại mấy hiệp.
+  mo_ta: Lưỡi đao không chuôi, giấu trong tay áo cũng không ai thấy. Rút ra một lần là chém toạc cả thuẫn lẫn giáp, rồi phải mài lại mấy hiệp.
 - id: item.liet_an_tang_phong_quyet
   ten: Liệt Ẩn Tàng Phong Quyết
   loai: cong_phap
@@ -4964,8 +4767,7 @@
       can_cot: 1
       than_phap: 1
   gia: 400
-  mo_ta: Tâm pháp của Liệt Ẩn Khí Tông, giữ sắc khí trong người như lưỡi đao trong
-    vỏ. Phái cho khách học nhờ ba tháng, chỉ dặn đừng rút đao ở chợ.
+  mo_ta: Tâm pháp của Liệt Ẩn Khí Tông, giữ sắc khí trong người như lưỡi đao trong vỏ. Phái cho khách học nhờ ba tháng, chỉ dặn đừng rút đao ở chợ.
 - id: item.han_chung_thiet_cot_cong
   ten: Hàn Chung Thiết Cốt Công
   loai: cong_phap
@@ -4989,8 +4791,7 @@
     chi_so:
       can_cot: 1
   gia: 1150
-  mo_ta: Tâm pháp luyện thân của Hàn Chung Sơn Trang, ngâm mình nước lạnh rồi để sư
-    huynh gõ chuông đồng lên lưng. Luyện thành, gõ vào người nghe tiếng ngân.
+  mo_ta: Tâm pháp luyện thân của Hàn Chung Sơn Trang, ngâm mình nước lạnh rồi để sư huynh gõ chuông đồng lên lưng. Luyện thành, gõ vào người nghe tiếng ngân.
 - id: item.han_chung_trao
   ten: Hàn Chung Tráo
   loai: cong_phap
@@ -5017,8 +4818,7 @@
       ratio: 0.2
       chance: 1
   gia: 1100
-  mo_ta: Khí lạnh bọc quanh thân thành một chiếc chuông úp. Tiêu sư sơn trang nhờ
-    nó mà đỡ một đao chết người, ngã xuống rồi vẫn còn thở.
+  mo_ta: Khí lạnh bọc quanh thân thành một chiếc chuông úp. Tiêu sư sơn trang nhờ nó mà đỡ một đao chết người, ngã xuống rồi vẫn còn thở.
 - id: item.than_ha_xung_tran_hong
   ten: Thần Hà Xung Trận Hống
   loai: cong_phap
@@ -5046,8 +4846,7 @@
       turns: 1
       chance: 1
   gia: 1100
-  mo_ta: Chủ hét một tiếng như kèn đồng trận tiền, bầy thú dựng bờm lao lên. Người
-    hét cũng được hơi hăng đó đẩy đi nhanh hơn một bước.
+  mo_ta: Chủ hét một tiếng như kèn đồng trận tiền, bầy thú dựng bờm lao lên. Người hét cũng được hơi hăng đó đẩy đi nhanh hơn một bước.
 - id: item.than_ha_thu_giap
   ten: Thần Hà Thú Giáp
   loai: phap_khi
@@ -5070,8 +4869,7 @@
     loai: thu
     hoi_con: 0.04
   gia: 380
-  mo_ta: Bộ giáp đồng ráng đỏ cắt vừa thân thú, khắc trận tụ khí ở bụng. Thú mặc vào
-    đánh lâu với yêu tu Mê Hạt Hoang mà vết thương vẫn tự liền.
+  mo_ta: Bộ giáp đồng ráng đỏ cắt vừa thân thú, khắc trận tụ khí ở bụng. Thú mặc vào đánh lâu với yêu tu Mê Hạt Hoang mà vết thương vẫn tự liền.
 - id: item.phuong_duc_kiem_tam_kinh
   ten: Phượng Dực Kiếm Tâm Kinh
   loai: cong_phap
@@ -5088,11 +4886,11 @@
   - .X.
   linh_luc: 3.1
   bi_dong:
-    phap_luc: 0.06
+    phap_luc: 0.03
     toc_do: 0.37
     khi_huyet: 0.04
     vu_khi_uy:
-      kiem: 0.06
+      kiem: 0.03
     chi_so:
       than_phap: 2
   net:
@@ -5100,9 +4898,7 @@
     do: heal
     ratio: 0.04
   gia: 1150
-  mo_ta: Tâm pháp nhập môn của Lợi Phượng Môn, luyện kiếm khí theo nhịp đập cánh.
-    Đệ tử giữ ải tây biên thở theo nó cả khi ngủ, nghe gió động là tay đã đặt lên
-    chuôi kiếm.
+  mo_ta: Tâm pháp nhập môn của Lợi Phượng Môn, luyện kiếm khí theo nhịp đập cánh. Đệ tử giữ ải tây biên thở theo nó cả khi ngủ, nghe gió động là tay đã đặt lên chuôi kiếm.
 - id: item.loi_vu_xuyen_van
   ten: Lợi Vũ Xuyên Vân
   loai: cong_phap
@@ -5128,9 +4924,7 @@
       ratio: 0.4
       chance: 0.55
   gia: 420
-  mo_ta: Kiếm khí mảnh như lông vũ, chuyên đâm thủng hộ thuẫn của yêu tu Mê Hạt Hoang.
-    Lợi Phượng Môn nói đan của Đan Hà Cốc chữa vết thương, còn kiếm này khỏi phải
-    bị thương.
+  mo_ta: Kiếm khí mảnh như lông vũ, chuyên đâm thủng hộ thuẫn của yêu tu Mê Hạt Hoang. Lợi Phượng Môn nói đan của Đan Hà Cốc chữa vết thương, còn kiếm này khỏi phải bị thương.
 - id: item.phuong_vu_thien_phuong
   ten: Phượng Vũ Thiên Phương
   loai: cong_phap
@@ -5158,8 +4952,7 @@
       ratio: 0.3
       chance: 0.7
   gia: 3700
-  mo_ta: Trấn phái kiếm quyết của Lợi Phượng Môn, một kiếm xòe ra như đuôi phượng.
-    Tổ sư dùng nó chặn một bầy yêu lang ở cửa ải, sáng ra cỏ quanh ải đỏ một vòng.
+  mo_ta: Trấn phái kiếm quyết của Lợi Phượng Môn, một kiếm xòe ra như đuôi phượng. Tổ sư dùng nó chặn một bầy yêu lang ở cửa ải, sáng ra cỏ quanh ải đỏ một vòng.
 - id: item.phuong_linh_kiem
   ten: Phượng Linh Kiếm
   loai: phap_khi
@@ -5191,8 +4984,7 @@
       turns: 1
       chance: 1
   gia: 3900
-  mo_ta: Kiếm gỗ ngô đồng ngàn năm, sống kiếm có vân như lông phượng. Chém xong một
-    nhát, kiếm kéo người cầm lướt theo, nhanh hơn kẻ địch kịp quay đầu.
+  mo_ta: Kiếm gỗ ngô đồng ngàn năm, sống kiếm có vân như lông phượng. Chém xong một nhát, kiếm kéo người cầm lướt theo, nhanh hơn kẻ địch kịp quay đầu.
 - id: item.tan_an_tang_co_kinh
   ten: Tàn Ẩn Tàng Cơ Kinh
   loai: cong_phap
@@ -5215,8 +5007,7 @@
     chi_so:
       than_thuc: 4
   gia: 3800
-  mo_ta: Trấn phái tâm pháp của Tàn Ẩn Trận Tông, dạy giấu mình như giấu trận nhãn.
-    Người luyện thành đứng giữa chợ cảng, kẻ dò thần thức chỉ thấy một gốc cây.
+  mo_ta: Trấn phái tâm pháp của Tàn Ẩn Trận Tông, dạy giấu mình như giấu trận nhãn. Người luyện thành đứng giữa chợ cảng, kẻ dò thần thức chỉ thấy một gốc cây.
 - id: item.me_tung_toa_co_tran
   ten: Mê Tung Tỏa Cơ Trận
   loai: cong_phap
@@ -5245,8 +5036,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Rải mấy hạt giống trận xuống đất, dây leo mọc thành mê lộ trói chân kẻ trong
-    trận. Ai giãy ra được thì giáp hộ thân cũng đã bị gai cào nát.
+  mo_ta: Rải mấy hạt giống trận xuống đất, dây leo mọc thành mê lộ trói chân kẻ trong trận. Ai giãy ra được thì giáp hộ thân cũng đã bị gai cào nát.
 - id: item.tan_an_tran_ky
   ten: Tàn Ẩn Trận Kỳ
   loai: phap_khi
@@ -5274,8 +5064,7 @@
       ratio: 0.5
       chance: 0.6
   gia: 3900
-  mo_ta: Tám lá cờ trúc xanh, tổ sư Tàn Ẩn nhặt từ một trận cổ vỡ nát dưới đáy biển.
-    Cắm quanh địch, mọi tầng thuẫn trong vòng cờ rách như giấy dầu gặp lửa.
+  mo_ta: Tám lá cờ trúc xanh, tổ sư Tàn Ẩn nhặt từ một trận cổ vỡ nát dưới đáy biển. Cắm quanh địch, mọi tầng thuẫn trong vòng cờ rách như giấy dầu gặp lửa.
 - id: item.thien_ha_dao_huyen_kinh
   ten: Thiên Hà Đảo Huyền Kinh
   loai: cong_phap
@@ -5292,11 +5081,11 @@
   - XX.
   linh_luc: 4.5
   bi_dong:
-    phap_luc: 0.08
+    phap_luc: 0.04
     toc_do: 0.53
     khang_tam_ma: 0.06
     vu_khi_uy:
-      kiem: 0.08
+      kiem: 0.04
     chi_so:
       than_phap: 3
   net:
@@ -5307,9 +5096,7 @@
     do: momentum
     momentum: kiem
   gia: 3800
-  mo_ta: Trấn phái tâm pháp của Thiên Hà Kiếm Sơn Trang, chân khí cuộn ngược như ráng
-    chiều treo lơ lửng nơi chân trời. Trang chủ đời đầu ngồi trên bến cảng ngắm ráng
-    ba năm mới chép xong.
+  mo_ta: Trấn phái tâm pháp của Thiên Hà Kiếm Sơn Trang, chân khí cuộn ngược như ráng chiều treo lơ lửng nơi chân trời. Trang chủ đời đầu ngồi trên bến cảng ngắm ráng ba năm mới chép xong.
 - id: item.ngan_ha_dao_quyen
   ten: Ngân Hà Đảo Quyển
   loai: cong_phap
@@ -5336,8 +5123,7 @@
       ratio: 0.12
       chance: 0.6
   gia: 3700
-  mo_ta: Vạn đạo kiếm khí cuộn thành một dòng sông bạc trút xuống cả trận. Nước kiếm
-    rút đi, kẻ trúng còn run vì lạnh mấy hiệp.
+  mo_ta: Vạn đạo kiếm khí cuộn thành một dòng sông bạc trút xuống cả trận. Nước kiếm rút đi, kẻ trúng còn run vì lạnh mấy hiệp.
 - id: item.thien_ha_kiem
   ten: Thiên Hà Kiếm
   loai: phap_khi
@@ -5381,9 +5167,7 @@
       ratio: 0.3
       chance: 0.4
   gia: 1150
-  mo_ta: Kiếm mẫu của sơn trang, khách buôn trả nghìn linh thạch cũng không mua được,
-    chỉ đệ tử thân truyền mới đeo. Thân kiếm ánh đỏ như ráng chiều in trên mặt nước
-    cảng.
+  mo_ta: Kiếm mẫu của sơn trang, khách buôn trả nghìn linh thạch cũng không mua được, chỉ đệ tử thân truyền mới đeo. Thân kiếm ánh đỏ như ráng chiều in trên mặt nước cảng.
 - id: item.u_chung_khu_thi_lenh
   ten: U Chung Khu Thi Lệnh
   loai: cong_phap
@@ -5414,8 +5198,7 @@
       ratio: 0.25
       chance: 0.55
   gia: 1100
-  mo_ta: Chủ gõ chiếc chuông sắt rỉ đánh trước một đòn, đám thi nghe tiếng cùng vồ
-    vào một người. Kẻ bị cắn thì thịt thâm đen, thuốc gì cũng không liền.
+  mo_ta: Chủ gõ chiếc chuông sắt rỉ đánh trước một đòn, đám thi nghe tiếng cùng vồ vào một người. Kẻ bị cắn thì thịt thâm đen, thuốc gì cũng không liền.
 - id: item.u_chung_tran_thi_quyet
   ten: U Chung Trấn Thi Quyết
   loai: cong_phap
@@ -5437,8 +5220,7 @@
     chi_so:
       than_phap: -2
   gia: 400
-  mo_ta: Tâm pháp của U Chung Môn, nuôi một hơi âm khí ở dưới bụng như thi nằm trong
-    quan. Người luyện lâu năm đi đứng cứng đờ, mà đao chém vào chỉ trầy da.
+  mo_ta: Tâm pháp của U Chung Môn, nuôi một hơi âm khí ở dưới bụng như thi nằm trong quan. Người luyện lâu năm đi đứng cứng đờ, mà đao chém vào chỉ trầy da.
 - id: item.giao_huyet_doc_trao
   ten: Giao Huyết Độc Trảo
   loai: cong_phap
@@ -5472,8 +5254,7 @@
       - poison
       - bleed
   gia: 1100
-  mo_ta: Móng tay tẩm máu giao long luyện từ yêu tộc Hàn Giao Lĩnh, cào một vệt là
-    máu tuôn. Độc đã ngấm sẵn trong người địch theo vết cào bục ra một lượt.
+  mo_ta: Móng tay tẩm máu giao long luyện từ yêu tộc Hàn Giao Lĩnh, cào một vệt là máu tuôn. Độc đã ngấm sẵn trong người địch theo vết cào bục ra một lượt.
 - id: item.co_long_hoa_huyet_kinh
   ten: Cổ Long Hóa Huyết Kinh
   loai: cong_phap
@@ -5496,8 +5277,7 @@
       can_cot: 1
       dao_tam: -1
   gia: 400
-  mo_ta: Tâm pháp uống máu giao để đổi máu mình, tông gọi là luyện long huyết. Người
-    luyện khỏe như trâu, đêm mơ thấy mình bơi dưới vực sâu.
+  mo_ta: Tâm pháp uống máu giao để đổi máu mình, tông gọi là luyện long huyết. Người luyện khỏe như trâu, đêm mơ thấy mình bơi dưới vực sâu.
 - id: item.bich_lien_ho_phap
   ten: Bích Liên Hộ Pháp
   loai: cong_phap
@@ -5525,8 +5305,7 @@
       turns: 1
       chance: 1
   gia: 1100
-  mo_ta: Một đóa sen xanh nở dưới chân, cánh sen khép lại che cả đồng hành. Nước trong
-    lòng sen rửa trôi một thứ độc khí trên người họ.
+  mo_ta: Một đóa sen xanh nở dưới chân, cánh sen khép lại che cả đồng hành. Nước trong lòng sen rửa trôi một thứ độc khí trên người họ.
 - id: item.bich_lien_toa
   ten: Bích Liên Tọa
   loai: phap_khi
@@ -5546,8 +5325,7 @@
     chi_so:
       dao_tam: 1
   gia: 400
-  mo_ta: Đài sen nhỏ tạc bằng bích ngọc, chùa thu của tín chủ giàu mới đủ tiền tạc.
-    Ngồi lên tụng kinh, tạp niệm rơi như lá úa.
+  mo_ta: Đài sen nhỏ tạc bằng bích ngọc, chùa thu của tín chủ giàu mới đủ tiền tạc. Ngồi lên tụng kinh, tạp niệm rơi như lá úa.
 - id: item.tien_phach_tran_hon_phu
   ten: Tiên Phách Trấn Hồn Phù
   loai: cong_phap
@@ -5579,8 +5357,7 @@
       markName: Trấn phách
       ratio: 0.4
   gia: 1100
-  mo_ta: Phù vàng viết bằng chu sa trộn đất mộ tổ sư, dán lên người là đè hồn xuống.
-    Dán lá thứ hai đè lên lá trước, hồn kẻ đó chấn động như bị đá đè.
+  mo_ta: Phù vàng viết bằng chu sa trộn đất mộ tổ sư, dán lên người là đè hồn xuống. Dán lá thứ hai đè lên lá trước, hồn kẻ đó chấn động như bị đá đè.
 - id: item.tien_phach_phu_but
   ten: Tiên Phách Phù Bút
   loai: phap_khi
@@ -5607,8 +5384,7 @@
       ratio: 0.35
       chance: 0.55
   gia: 400
-  mo_ta: Bút lông sói cán đá, chấm mực là viết ngay vào không khí. Nét phù quét ngang
-    mấy kẻ, hộ thuẫn của chúng nứt theo đường bút.
+  mo_ta: Bút lông sói cán đá, chấm mực là viết ngay vào không khí. Nét phù quét ngang mấy kẻ, hộ thuẫn của chúng nứt theo đường bút.
 - id: item.linh_van_ngung_dan_quyet
   ten: Linh Vân Ngưng Đan Quyết
   loai: cong_phap
@@ -5633,9 +5409,7 @@
     chi_so:
       ngo_tinh: 1
   gia: 1150
-  mo_ta: Tâm pháp của Linh Vân Môn, ngưng linh khí thành đan trong bụng như luyện
-    đan trong lò. Con cháu thế gia Ngân Thành trả giá cao để vào phái học quyển này
-    trước kỳ Tiên khoa.
+  mo_ta: Tâm pháp của Linh Vân Môn, ngưng linh khí thành đan trong bụng như luyện đan trong lò. Con cháu thế gia Ngân Thành trả giá cao để vào phái học quyển này trước kỳ Tiên khoa.
 - id: item.linh_van_dan_binh
   ten: Linh Vân Đan Bình
   loai: phap_khi
@@ -5664,8 +5438,7 @@
       turns: 1
       chance: 1
   gia: 420
-  mo_ta: Bình bạc cổ dài khắc mây, đan bên trong không bao giờ cạn hẳn. Nghiêng bình
-    một cái, viên đan tự lăn vào miệng chủ.
+  mo_ta: Bình bạc cổ dài khắc mây, đan bên trong không bao giờ cạn hẳn. Nghiêng bình một cái, viên đan tự lăn vào miệng chủ.
 - id: item.kim_dao_khu_khoi_lenh
   ten: Kim Đạo Khu Khôi Lệnh
   loai: cong_phap
@@ -5694,8 +5467,7 @@
       ratio: 0.2
       chance: 1
   gia: 1100
-  mo_ta: Chủ giơ lệnh bài vàng, khôi lỗi nghe hiệu thì đánh mạnh hơn, tay chủ cũng
-    nặng thêm. Môn quy dạy người điều khôi phải ra đòn cùng khôi.
+  mo_ta: Chủ giơ lệnh bài vàng, khôi lỗi nghe hiệu thì đánh mạnh hơn, tay chủ cũng nặng thêm. Môn quy dạy người điều khôi phải ra đòn cùng khôi.
 - id: item.trieu_khu_khoi_hach
   ten: Triều Khư Khôi Hạch
   loai: phap_khi
@@ -5718,8 +5490,7 @@
     loai: khoi_loi
     hoi_con: 0.04
   gia: 1100
-  mo_ta: Hạch đồng cổ ngư dân vớt ở bờ Vọng Hải sau một lần Triều Khư, môn phái mua
-    lại cả mẻ. Lắp gần khôi lỗi, chỗ nứt trên thân khôi tự khép mỗi hiệp.
+  mo_ta: Hạch đồng cổ ngư dân vớt ở bờ Vọng Hải sau một lần Triều Khư, môn phái mua lại cả mẻ. Lắp gần khôi lỗi, chỗ nứt trên thân khôi tự khép mỗi hiệp.
 - id: item.cuu_mai_ho_son_ky
   ten: Cửu Mai Hộ Sơn Kỳ
   loai: phap_khi
@@ -5743,8 +5514,7 @@
     scope: allies
     shieldTurns: 3
   gia: 1150
-  mo_ta: Chín lá cờ thêu hoa mai cắm xuống đất, nước ngầm dâng lên thành vòng quanh
-    đồng đội. Vòng nước giữ ba hiệp, đỡ đòn rồi lại khép.
+  mo_ta: Chín lá cờ thêu hoa mai cắm xuống đất, nước ngầm dâng lên thành vòng quanh đồng đội. Vòng nước giữ ba hiệp, đỡ đòn rồi lại khép.
 - id: item.cuu_mai_tinh_toa_quyet
   ten: Cửu Mai Tĩnh Tọa Quyết
   loai: cong_phap
@@ -5768,8 +5538,7 @@
     chi_so:
       than_thuc: 1
   gia: 400
-  mo_ta: Tâm pháp của Cửu Mai Trận Các, ngồi yên như mắt trận giữa chín gốc mai. Các
-    đóng cửa đã lâu, khách gõ cửa chỉ nghe tiếng nước chảy trả lời.
+  mo_ta: Tâm pháp của Cửu Mai Trận Các, ngồi yên như mắt trận giữa chín gốc mai. Các đóng cửa đã lâu, khách gõ cửa chỉ nghe tiếng nước chảy trả lời.
 - id: item.thuy_hac_cam_tam_kinh
   ten: Thúy Hạc Cầm Tâm Kinh
   loai: cong_phap
@@ -5794,8 +5563,7 @@
       than_thuc: 3
       dao_tam: 1
   gia: 3800
-  mo_ta: Trấn phái tâm pháp của Thúy Hạc Âm Tông, chân khí vận theo bảy dây đàn. Dây
-    gỗ cho tiếng trầm, dây lửa cho tiếng sáng, tâm theo đó mà không loạn.
+  mo_ta: Trấn phái tâm pháp của Thúy Hạc Âm Tông, chân khí vận theo bảy dây đàn. Dây gỗ cho tiếng trầm, dây lửa cho tiếng sáng, tâm theo đó mà không loạn.
 - id: item.thuy_hac_kinh_khong
   ten: Thúy Hạc Kinh Không
   loai: cong_phap
@@ -5818,8 +5586,7 @@
     scope: all
     controlChance: 0.7
   gia: 1150
-  mo_ta: Một tiếng hạc kêu xé trời từ đầu ngón tay gảy dây. Cả bãi địch nghe thấy
-    đều khựng lại, tay cầm kiếm quên cả vung.
+  mo_ta: Một tiếng hạc kêu xé trời từ đầu ngón tay gảy dây. Cả bãi địch nghe thấy đều khựng lại, tay cầm kiếm quên cả vung.
 - id: item.thuy_hac_cuu_am_tieu
   ten: Thúy Hạc Cửu Âm Tiêu
   loai: phap_khi
@@ -5853,9 +5620,7 @@
       turns: 1
       chance: 1
   gia: 3900
-  mo_ta: Ống tiêu trúc tía chín lỗ, tổ sư Thúy Hạc thổi bên giường bệnh của đồng môn
-    bảy ngày. Khúc ấm như lửa lò, nghe xong vết thương thôi rỉ máu, độc trong người
-    theo hơi thở ra hết.
+  mo_ta: Ống tiêu trúc tía chín lỗ, tổ sư Thúy Hạc thổi bên giường bệnh của đồng môn bảy ngày. Khúc ấm như lửa lò, nghe xong vết thương thôi rỉ máu, độc trong người theo hơi thở ra hết.
 - id: item.lac_thien_doan_cot_kinh
   ten: Lạc Thiền Đoán Cốt Kinh
   loai: cong_phap
@@ -5878,8 +5643,7 @@
     chi_so:
       can_cot: 1
   gia: 3800
-  mo_ta: Trấn phái tâm pháp của Lạc Thiền Tông, đệ tử đứng giữa sóng Vọng Hải cho
-    nước đập vào người mà luyện. Xương rèn đủ ba nghìn con sóng thì cứng như sắt nguội.
+  mo_ta: Trấn phái tâm pháp của Lạc Thiền Tông, đệ tử đứng giữa sóng Vọng Hải cho nước đập vào người mà luyện. Xương rèn đủ ba nghìn con sóng thì cứng như sắt nguội.
 - id: item.trieu_am_toai_thach_quyen
   ten: Triều Âm Toái Thạch Quyền
   loai: cong_phap
@@ -5910,8 +5674,7 @@
       ratio: 0.4
       chance: 0.55
   gia: 1150
-  mo_ta: Quyền đánh theo nhịp sóng triều, đợt sau chồng lên đợt trước. Thuẫn hay giáp,
-    đứng trước nó cũng như đá ngầm trước sóng, mòn dần rồi vỡ.
+  mo_ta: Quyền đánh theo nhịp sóng triều, đợt sau chồng lên đợt trước. Thuẫn hay giáp, đứng trước nó cũng như đá ngầm trước sóng, mòn dần rồi vỡ.
 - id: item.lac_thien_bat_dong_than
   ten: Lạc Thiền Bất Động Thân
   loai: cong_phap
@@ -5941,8 +5704,7 @@
       turns: 1
       chance: 1
   gia: 3700
-  mo_ta: Tổ sư ngồi thiền trên mỏm đá giữa biển suốt một mùa bão, sóng tan mà người
-    không động. Vận công thì thân trầm như đá neo, độc khí bám vào cũng bị rũ sạch.
+  mo_ta: Tổ sư ngồi thiền trên mỏm đá giữa biển suốt một mùa bão, sóng tan mà người không động. Vận công thì thân trầm như đá neo, độc khí bám vào cũng bị rũ sạch.
 - id: item.trieu_khu_co_giap
   ten: Triều Khư Cổ Giáp
   loai: phap_khi
@@ -5962,8 +5724,7 @@
     chi_so:
       can_cot: 2
   gia: 1150
-  mo_ta: Giáp đồng xanh vớt lên từ một lần Triều Khư nổi, kiểu đúc của Trung Châu
-    thời trước. Lạc Thiền Tông giữ nó trong điện tế tổ, chỉ cho chân truyền mặc.
+  mo_ta: Giáp đồng xanh vớt lên từ một lần Triều Khư nổi, kiểu đúc của Trung Châu thời trước. Lạc Thiền Tông giữ nó trong điện tế tổ, chỉ cho chân truyền mặc.
 - id: item.le_tinh_hoa_lo_kinh
   ten: Lễ Tinh Hỏa Lô Kinh
   loai: cong_phap
@@ -5985,8 +5746,7 @@
     chi_so:
       than_thuc: 2
   gia: 1150
-  mo_ta: Tâm pháp của Lễ Tinh Cung, luyện thân như luyện phôi khí, mỗi lần phá cảnh
-    là một lần ra lò. Đệ tử đi thi Tiên khoa hay luyện nó cho kịp kỳ.
+  mo_ta: Tâm pháp của Lễ Tinh Cung, luyện thân như luyện phôi khí, mỗi lần phá cảnh là một lần ra lò. Đệ tử đi thi Tiên khoa hay luyện nó cho kịp kỳ.
 - id: item.chung_tinh_cung_nguyet
   ten: Chúng Tinh Củng Nguyệt
   loai: cong_phap
@@ -6014,9 +5774,7 @@
       ratio: 0.12
       chance: 0.55
   gia: 3700
-  mo_ta: Trấn phái khí quyết của Lễ Tinh Cung, mấy chục món phi khí bay quanh người
-    như sao vây trăng rồi cùng trút xuống. Cung chủ đem nó ra so với Vạn Kiếm Quyết
-    của Thanh Vân, ai hỏi cũng nói không kém.
+  mo_ta: Trấn phái khí quyết của Lễ Tinh Cung, mấy chục món phi khí bay quanh người như sao vây trăng rồi cùng trút xuống. Cung chủ đem nó ra so với Vạn Kiếm Quyết của Thanh Vân, ai hỏi cũng nói không kém.
 - id: item.le_tinh_ngoc_khue
   ten: Lễ Tinh Ngọc Khuê
   loai: phap_khi
@@ -6040,8 +5798,7 @@
       than_thuc: 3
       ngo_tinh: 2
   gia: 3900
-  mo_ta: Thẻ ngọc đỏ khắc tinh đồ, xưa là lễ khí triều đình ban cho chủ khảo Tiên
-    khoa. Cầm nó ngồi định, tinh tượng tự soi chỗ bế tắc trong kinh mạch.
+  mo_ta: Thẻ ngọc đỏ khắc tinh đồ, xưa là lễ khí triều đình ban cho chủ khảo Tiên khoa. Cầm nó ngồi định, tinh tượng tự soi chỗ bế tắc trong kinh mạch.
 - id: item.thuy_ha_luyen_than_kinh
   ten: Thúy Hà Luyện Thân Kinh
   loai: cong_phap
@@ -6062,8 +5819,7 @@
     khi_huyet: 0.05
     khang_tam_ma: 0.04
   gia: 1150
-  mo_ta: Đệ tử Thúy Hà Tông tắm thân trong suối nước nóng đầy mạt sắt giữa rừng Đông
-    Viêm. Da thịt nhuốm sắc ráng xanh, nóng ẩm cách mấy cũng không sinh bệnh.
+  mo_ta: Đệ tử Thúy Hà Tông tắm thân trong suối nước nóng đầy mạt sắt giữa rừng Đông Viêm. Da thịt nhuốm sắc ráng xanh, nóng ẩm cách mấy cũng không sinh bệnh.
 - id: item.thuy_ha_ho_tam_kinh
   ten: Thúy Hà Hộ Tâm Kính
   loai: phap_khi
@@ -6083,8 +5839,7 @@
     chi_so:
       can_cot: 2
   gia: 1150
-  mo_ta: Trấn tông chi bảo, gương đồng xanh đeo trước ngực, mặt gương lúc nào cũng
-    mờ hơi nước. Đòn đánh vào ngực trượt đi, tà niệm soi vào gương cũng tan.
+  mo_ta: Trấn tông chi bảo, gương đồng xanh đeo trước ngực, mặt gương lúc nào cũng mờ hơi nước. Đòn đánh vào ngực trượt đi, tà niệm soi vào gương cũng tan.
 - id: item.van_dao_thu_doat
   ten: Vạn Đạo Thú Đoạt
   loai: cong_phap
@@ -6112,8 +5867,7 @@
       turns: 1
       chance: 0.6
   gia: 1150
-  mo_ta: Bầy thú cùng vồ một kẻ, ngoạm đi cả phúc khí trên người nó mang về cho chủ.
-    Người Vạn Đạo Ngự Thú Phái dạy thú tha mồi, tha luôn cả cái không phải thịt.
+  mo_ta: Bầy thú cùng vồ một kẻ, ngoạm đi cả phúc khí trên người nó mang về cho chủ. Người Vạn Đạo Ngự Thú Phái dạy thú tha mồi, tha luôn cả cái không phải thịt.
 - id: item.van_dao_thu_lung
   ten: Vạn Đạo Thú Lung
   loai: phap_khi
@@ -6137,8 +5891,7 @@
     loai: thu
     giam_gia: true
   gia: 1150
-  mo_ta: Trấn phái chi bảo, lồng tre đan trận, mở nắp ra là thú trong lồng tỉnh như
-    vừa ngủ dậy. Dắt thú theo lồng này đỡ tốn ngự lực, thú lạ cũng chịu nằm yên.
+  mo_ta: Trấn phái chi bảo, lồng tre đan trận, mở nắp ra là thú trong lồng tỉnh như vừa ngủ dậy. Dắt thú theo lồng này đỡ tốn ngự lực, thú lạ cũng chịu nằm yên.
 - id: item.linh_kiem_dan_tam_kinh
   ten: Linh Kiếm Đan Tâm Kinh
   loai: cong_phap
@@ -6161,8 +5914,7 @@
       than_thuc: 2
       ngo_tinh: 1
   gia: 1150
-  mo_ta: Tên là Linh Kiếm mà tổ sư lại là đan sư, kiếm chỉ để thái thuốc. Kinh dạy
-    luyện thần thức sắc như lưỡi dao, nhìn một cọng cỏ biết đủ chín vị.
+  mo_ta: Tên là Linh Kiếm mà tổ sư lại là đan sư, kiếm chỉ để thái thuốc. Kinh dạy luyện thần thức sắc như lưỡi dao, nhìn một cọng cỏ biết đủ chín vị.
 - id: item.tinh_ta_dan_kiem
   ten: Tịnh Tà Đan Kiếm
   loai: phap_khi
@@ -6194,9 +5946,7 @@
       turns: 1
       chance: 1
   gia: 1150
-  mo_ta: Trấn phái chi bảo, dao thái thuốc dài như kiếm, lưỡi ngâm nước thuốc trừ
-    tà. Chém vào yêu tà thì vết thương không lành, tà khí dính trên tay người cầm
-    cũng rửa sạch.
+  mo_ta: Trấn phái chi bảo, dao thái thuốc dài như kiếm, lưỡi ngâm nước thuốc trừ tà. Chém vào yêu tà thì vết thương không lành, tà khí dính trên tay người cầm cũng rửa sạch.
 - id: item.hac_van_duong_thu_kinh
   ten: Hắc Vân Dưỡng Thú Kinh
   loai: cong_phap
@@ -6219,8 +5969,7 @@
   ngu_linh:
     loai: thu
   gia: 380
-  mo_ta: Hắc Vân Ngự Thú Phái nuôi thú trong rừng thưa, ít khi cho người ngoài vào
-    xem. Kinh dạy nuôi thú bằng hơi mình mà giấu hơi mình khỏi kẻ rình.
+  mo_ta: Hắc Vân Ngự Thú Phái nuôi thú trong rừng thưa, ít khi cho người ngoài vào xem. Kinh dạy nuôi thú bằng hơi mình mà giấu hơi mình khỏi kẻ rình.
 - id: item.hac_van_toa_xa_lien
   ten: Hắc Vân Tỏa Xà Liên
   loai: phap_khi
@@ -6250,8 +5999,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Trấn phái chi bảo, xích đen tẩm thuốc làm rắn lạnh mình mà lả đi. Người ngoài
-    nói phái dùng nó bắt Xà tộc trong miếu đem bán, phái không cãi.
+  mo_ta: Trấn phái chi bảo, xích đen tẩm thuốc làm rắn lạnh mình mà lả đi. Người ngoài nói phái dùng nó bắt Xà tộc trong miếu đem bán, phái không cãi.
 - id: item.thuy_hoa_giao_kiem
   ten: Thủy Hỏa Giao Kiếm
   loai: cong_phap
@@ -6285,8 +6033,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 1150
-  mo_ta: Hai luồng kiếm khí một nóng một lạnh quấn nhau như sóng Biển Đông vỗ
-    đá nung. Mấy kẻ đứng gần vừa bỏng vừa run.
+  mo_ta: Hai luồng kiếm khí một nóng một lạnh quấn nhau như sóng Biển Đông vỗ đá nung. Mấy kẻ đứng gần vừa bỏng vừa run.
 - id: item.vinh_trieu_kiem
   ten: Vĩnh Triều Kiếm
   loai: phap_khi
@@ -6330,8 +6077,7 @@
       ratio: 0.3
       chance: 0.5
   gia: 1150
-  mo_ta: Trấn phái chi bảo, kiếm đúc từ mỏ neo thuyền buôn đắm ngoài bờ. Kiếm đi như
-    triều lên, rạch máu; kiếm về như triều rút, vết cũ toác cả ra.
+  mo_ta: Trấn phái chi bảo, kiếm đúc từ mỏ neo thuyền buôn đắm ngoài bờ. Kiếm đi như triều lên, rạch máu; kiếm về như triều rút, vết cũ toác cả ra.
 - id: item.tinh_phuong_ho_tran
   ten: Tĩnh Phượng Hộ Trận
   loai: cong_phap
@@ -6363,8 +6109,7 @@
       ratio: 0.2
       chance: 1
   gia: 1150
-  mo_ta: Trận dựng cho dân các làng quanh Kim Cương sơn khi tà vật về làng. Phượng
-    vàng xòe cánh che cả phe, khí độc khí tà trên người lặng xuống.
+  mo_ta: Trận dựng cho dân các làng quanh Kim Cương sơn khi tà vật về làng. Phượng vàng xòe cánh che cả phe, khí độc khí tà trên người lặng xuống.
 - id: item.phuong_vu_tran_ky
   ten: Phượng Vũ Trận Kỳ
   loai: phap_khi
@@ -6393,8 +6138,7 @@
       ratio: 0.2
       chance: 0.5
   gia: 1150
-  mo_ta: Trấn tông chi bảo, năm lá cờ lông phượng xanh cắm thành vòng. Yêu tà trong
-    vòng đứng không vững, vết thương cũng thôi tự lành.
+  mo_ta: Trấn tông chi bảo, năm lá cờ lông phượng xanh cắm thành vòng. Yêu tà trong vòng đứng không vững, vết thương cũng thôi tự lành.
 - id: item.phuong_duc_doat_khi
   ten: Phượng Dực Đoạt Khí
   loai: cong_phap
@@ -6423,9 +6167,7 @@
       ratio: 0.12
       chance: 0.6
   gia: 1150
-  mo_ta: Hai cánh tay vung như cánh phượng sắt quét qua, xé giáp kẻ địch, giật luôn
-    khí thế trên người nó. Tịch Phượng Tông ở giữa rừng và cát, thấy gì có lợi là
-    lấy.
+  mo_ta: Hai cánh tay vung như cánh phượng sắt quét qua, xé giáp kẻ địch, giật luôn khí thế trên người nó. Tịch Phượng Tông ở giữa rừng và cát, thấy gì có lợi là lấy.
 - id: item.kim_vu_sa_giap
   ten: Kim Vũ Sa Giáp
   loai: phap_khi
@@ -6446,8 +6188,7 @@
       than_phap: 1
       can_cot: 1
   gia: 380
-  mo_ta: Trấn tông chi bảo, giáp vảy lông vàng mài bằng cát Yên Sa Mạc. Gió cát quất
-    vào không rách, đao chém vào trượt như chém lên lông chim.
+  mo_ta: Trấn tông chi bảo, giáp vảy lông vàng mài bằng cát Yên Sa Mạc. Gió cát quất vào không rách, đao chém vào trượt như chém lên lông chim.
 - id: item.dang_cot_huyet_kinh
   ten: Đằng Cốt Huyết Kinh
   loai: cong_phap
@@ -6471,8 +6212,7 @@
     chi_so:
       can_cot: 1
   gia: 4000
-  mo_ta: Huyết kinh của Đằng Cốt Huyết Điện, luyện trong đầm máu dưới rễ cây cổ thụ.
-    Gân cốt người luyện mọc như dây leo, quấn chặt lấy xương.
+  mo_ta: Huyết kinh của Đằng Cốt Huyết Điện, luyện trong đầm máu dưới rễ cây cổ thụ. Gân cốt người luyện mọc như dây leo, quấn chặt lấy xương.
 - id: item.huyet_dang_toa_cot
   ten: Huyết Đằng Tỏa Cốt
   loai: cong_phap
@@ -6501,8 +6241,7 @@
       ratio: 0.3
       chance: 0.6
   gia: 3800
-  mo_ta: Đốt ma niệm cho dây leo đỏ trồi lên từ đất, gai đâm qua giáp vào tận xương.
-    Kẻ bị trói càng giãy, máu chảy theo dây càng nhanh.
+  mo_ta: Đốt ma niệm cho dây leo đỏ trồi lên từ đất, gai đâm qua giáp vào tận xương. Kẻ bị trói càng giãy, máu chảy theo dây càng nhanh.
 - id: item.phe_than_huyet_chuong
   ten: Phệ Thần Huyết Chưởng
   loai: cong_phap
@@ -6534,9 +6273,7 @@
       turns: 1
       chance: 0.6
   gia: 3900
-  mo_ta: Chưởng luyện trên xác "thần" miếu làng bị phá, móc lấy chút hương hỏa còn
-    sót. Vết thương trên người địch toác cả ra, phúc khí của nó thì sang tay người
-    ra chưởng.
+  mo_ta: Chưởng luyện trên xác "thần" miếu làng bị phá, móc lấy chút hương hỏa còn sót. Vết thương trên người địch toác cả ra, phúc khí của nó thì sang tay người ra chưởng.
 - id: item.xa_cot_huyet_truong
   ten: Xà Cốt Huyết Trượng
   loai: phap_khi
@@ -6565,8 +6302,7 @@
       ratio: 0.25
       chance: 0.6
   gia: 3900
-  mo_ta: Trấn điện chi bảo, xương sống một con xà tu từng được dân thờ làm thần, ngâm
-    đầm máu ba trăm năm. Trượng chạm vào ai, vết thương kẻ đó thôi lành.
+  mo_ta: Trấn điện chi bảo, xương sống một con xà tu từng được dân thờ làm thần, ngâm đầm máu ba trăm năm. Trượng chạm vào ai, vết thương kẻ đó thôi lành.
 - id: item.cuu_cot_duong_hon_kinh
   ten: Cửu Cốt Dưỡng Hồn Kinh
   loai: cong_phap
@@ -6588,8 +6324,7 @@
       than_thuc: 3
       than_phap: 1
   gia: 4000
-  mo_ta: Kinh nuôi hồn của Cửu Cốt Động, mỗi đêm đọc một lượt trước chín bộ xương
-    trong động. Thần thức người luyện lạnh như nước giếng, tà niệm vào là chìm.
+  mo_ta: Kinh nuôi hồn của Cửu Cốt Động, mỗi đêm đọc một lượt trước chín bộ xương trong động. Thần thức người luyện lạnh như nước giếng, tà niệm vào là chìm.
 - id: item.cuu_cot_cau_hon
   ten: Cửu Cốt Câu Hồn
   loai: cong_phap
@@ -6622,8 +6357,7 @@
     - mark: hon_an
       ratio: 0.4
   gia: 3800
-  mo_ta: Chín móc xương bay ra, móc vào ai thì để lại một dấu hồn. Đệ tử Cửu Cốt Động
-    thích đánh nhau, nên câu xong một lượt là lao vào nện tiếp.
+  mo_ta: Chín móc xương bay ra, móc vào ai thì để lại một dấu hồn. Đệ tử Cửu Cốt Động thích đánh nhau, nên câu xong một lượt là lao vào nện tiếp.
 - id: item.cot_lao_khon_hon
   ten: Cốt Lao Khốn Hồn
   loai: cong_phap
@@ -6651,8 +6385,7 @@
       ratio: 0.4
       chance: 0.6
   gia: 1100
-  mo_ta: Xương trắng mọc lên từ đất thành lồng, chụp mấy kẻ đứng gần. Hộ thuẫn trên
-    người trong lồng mỏng đi như giấy dầu.
+  mo_ta: Xương trắng mọc lên từ đất thành lồng, chụp mấy kẻ đứng gần. Hộ thuẫn trên người trong lồng mỏng đi như giấy dầu.
 - id: item.cuu_cot_hon_co
   ten: Cửu Cốt Hồn Cổ
   loai: phap_khi
@@ -6681,8 +6414,7 @@
       ratio: 0.25
       chance: 0.6
   gia: 3900
-  mo_ta: Trấn động chi bảo, trống bịt da người, dùi là hai khúc xương ống chân. Gõ
-    một tiếng, kẻ trên người càng mang nhiều vết thương thì hồn càng bị cắn đau.
+  mo_ta: Trấn động chi bảo, trống bịt da người, dùi là hai khúc xương ống chân. Gõ một tiếng, kẻ trên người càng mang nhiều vết thương thì hồn càng bị cắn đau.
 - id: item.thai_duong_doan_kim_kinh
   ten: Thái Dương Đoán Kim Kinh
   loai: cong_phap
@@ -6705,8 +6437,7 @@
       than_thuc: 4
       can_cot: 2
   gia: 4000
-  mo_ta: Tâm pháp Thái Dương Khí Tông, nung kim khí trong kinh mạch rồi tôi bằng chân
-    thủy. Đất Viêm ít thợ luyện khí, kinh này đáng giá cả một ngọn núi.
+  mo_ta: Tâm pháp Thái Dương Khí Tông, nung kim khí trong kinh mạch rồi tôi bằng chân thủy. Đất Viêm ít thợ luyện khí, kinh này đáng giá cả một ngọn núi.
 - id: item.doan_kim_liet_thu
   ten: Đoán Kim Liệt Thủ
   loai: cong_phap
@@ -6737,8 +6468,7 @@
       ratio: 0.25
       chance: 1
   gia: 3800
-  mo_ta: Bàn tay quen búa rèn đập lên người như đập lên phôi sắt, thuẫn hộ thân mỏng
-    dần theo từng nhát. Tay càng đập càng nóng, nhát sau nặng hơn nhát trước.
+  mo_ta: Bàn tay quen búa rèn đập lên người như đập lên phôi sắt, thuẫn hộ thân mỏng dần theo từng nhát. Tay càng đập càng nóng, nhát sau nặng hơn nhát trước.
 - id: item.thai_duong_kim_luan
   ten: Thái Dương Kim Luân
   loai: phap_khi
@@ -6766,8 +6496,7 @@
       ratio: 0.1
       chance: 0.5
   gia: 3900
-  mo_ta: Trấn tông chi bảo, bánh xe vàng rực như mặt trời mà lưỡi tôi bằng nước giếng
-    âm. Luân lướt qua đâu, kẻ trúng nóng rát ngoài da, lạnh buốt trong gân.
+  mo_ta: Trấn tông chi bảo, bánh xe vàng rực như mặt trời mà lưỡi tôi bằng nước giếng âm. Luân lướt qua đâu, kẻ trúng nóng rát ngoài da, lạnh buốt trong gân.
 - id: item.tien_ngoc_phu_kinh
   ten: Tiên Ngọc Phù Kinh
   loai: cong_phap
@@ -6789,8 +6518,7 @@
     chi_so:
       than_thuc: 3
   gia: 4000
-  mo_ta: Phù kinh của Tiên Ngọc Cung ở Trúc Đô, chép trên thẻ ngọc chứ không trên
-    giấy. Người luyện vẽ phù bằng thần thức, nét nào cũng trong như nước.
+  mo_ta: Phù kinh của Tiên Ngọc Cung ở Trúc Đô, chép trên thẻ ngọc chứ không trên giấy. Người luyện vẽ phù bằng thần thức, nét nào cũng trong như nước.
 - id: item.ngoc_phu_phong_cam
   ten: Ngọc Phù Phong Cấm
   loai: cong_phap
@@ -6817,8 +6545,7 @@
       ratio: 0.5
       chance: 0.6
   gia: 3800
-  mo_ta: Một lá phù ngọc dán lên người, kẻ trúng đứng cứng như tượng. Phù còn rút
-    cạn thuẫn hộ thân, gỡ ra rồi dựng lại cũng chỉ được nửa.
+  mo_ta: Một lá phù ngọc dán lên người, kẻ trúng đứng cứng như tượng. Phù còn rút cạn thuẫn hộ thân, gỡ ra rồi dựng lại cũng chỉ được nửa.
 - id: item.thanh_ngoc_tinh_phu
   ten: Thanh Ngọc Tịnh Phù
   loai: cong_phap
@@ -6851,8 +6578,7 @@
       ratio: 0.2
       chance: 1
   gia: 1100
-  mo_ta: Phù nước trong vẽ cho người bị trúng tà ở các miếu quanh Trúc Đô. Rắc ra
-    cả phe, độc khí tan đi một lớp, vết thương mát lại.
+  mo_ta: Phù nước trong vẽ cho người bị trúng tà ở các miếu quanh Trúc Đô. Rắc ra cả phe, độc khí tan đi một lớp, vết thương mát lại.
 - id: item.bich_ngoc_phu_but
   ten: Bích Ngọc Phù Bút
   loai: phap_khi
@@ -6886,8 +6612,7 @@
       markName: Ngọc phù
       ratio: 0.45
   gia: 3900
-  mo_ta: Trấn cung chi bảo, cán ngọc bích, ngòi lông cáo trắng. Bút vạch trong không,
-    phù in lên mấy kẻ đứng gần, nét sau rơi trúng phù cũ thì nổ.
+  mo_ta: Trấn cung chi bảo, cán ngọc bích, ngòi lông cáo trắng. Bút vạch trong không, phù in lên mấy kẻ đứng gần, nét sau rơi trúng phù cũ thì nổ.
 - id: item.bach_an_khoi_kinh
   ten: Bách Ẩn Khôi Kinh
   loai: cong_phap
@@ -6910,8 +6635,7 @@
   ngu_linh:
     loai: khoi_loi
   gia: 4000
-  mo_ta: Kinh của Bách Ẩn Các, dạy giấu hơi mình vào khôi lỗi mà nhìn bằng mắt nó.
-    Sổ ghi thần thật thần giả của các đều nhờ đám khôi này mà chép.
+  mo_ta: Kinh của Bách Ẩn Các, dạy giấu hơi mình vào khôi lỗi mà nhìn bằng mắt nó. Sổ ghi thần thật thần giả của các đều nhờ đám khôi này mà chép.
 - id: item.an_khoi_dot_sat
   ten: Ẩn Khôi Đột Sát
   loai: cong_phap
@@ -6939,8 +6663,7 @@
       turns: 1
       chance: 1
   gia: 3800
-  mo_ta: Khôi lỗi nấp sẵn trong bóng, chủ búng tay là cùng lao ra một lúc. Đánh xong
-    cả chủ lẫn khôi đã lẩn sang chỗ khác.
+  mo_ta: Khôi lỗi nấp sẵn trong bóng, chủ búng tay là cùng lao ra một lúc. Đánh xong cả chủ lẫn khôi đã lẩn sang chỗ khác.
 - id: item.thien_nhi_khoi_hach
   ten: Thiên Nhĩ Khôi Hạch
   loai: phap_khi
@@ -6964,6 +6687,4 @@
     giam_gia: true
     duong_thuong: 0.5
   gia: 3900
-  mo_ta: Trấn các chi bảo, hạch khôi khắc chi chít vành tai nhỏ, lửa trong hạch không
-    bao giờ tắt. Ngậm nó trong tay thì khôi đỡ hao thần thức, gãy chân gãy tay cũng
-    sửa nhanh.
+  mo_ta: Trấn các chi bảo, hạch khôi khắc chi chít vành tai nhỏ, lửa trong hạch không bao giờ tắt. Ngậm nó trong tay thì khôi đỡ hao thần thức, gãy chân gãy tay cũng sửa nhanh.
