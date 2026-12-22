@@ -130,13 +130,123 @@
 
 
 
+  // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
+  const nvDiagErrors = [];
+  const NV_DIAG_MAX = 5;
+  const nvDiagState = { version: '1.7.2', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvMaskSecrets = (s) => String(s || '')
+    .replace(/https?:\/\/\S+/gi, '[url]')
+    .replace(/wss?:\/\/\S+/gi, '[ws]')
+    .replace(/\b(?:token|secret|key|auth|bearer|password|pwd)\s*[:=]\s*[^\s,;]+/gi, '[redacted]')
+    .replace(/[A-Za-z0-9_\-]{32,}/g, '[id]')
+    .trim();
+  const pushNvDiagError = (errLike) => {
+    try {
+      const name = String(errLike?.name || (errLike?.error?.name) || 'Error').slice(0, 24);
+      const rawFile = String(errLike?.filename || errLike?.file || '');
+      const fileShort = rawFile ? rawFile.split('/').pop().split('?')[0].slice(0, 24) : '';
+      const lineNo = Number(errLike?.lineno ?? errLike?.line ?? 0) || 0;
+      const rawMsg = errLike?.message ?? errLike?.error?.message ?? errLike?.reason?.message ?? errLike?.reason ?? errLike ?? '';
+      const msg = nvMaskSecrets(rawMsg).slice(0, 60);
+      const loc = fileShort ? `@${fileShort}${lineNo ? ':' + lineNo : ''}` : '';
+      const entry = `${name}${loc}${msg ? ` (${msg})` : ''}`;
+      nvDiagErrors.push(entry);
+      if (nvDiagErrors.length > NV_DIAG_MAX) nvDiagErrors.splice(0, nvDiagErrors.length - NV_DIAG_MAX);
+    } catch {}
+  };
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function' && !globalThis.__nvDiagBound) {
+    globalThis.__nvDiagBound = true;
+    window.addEventListener('error', (ev) => pushNvDiagError(ev));
+    window.addEventListener('unhandledrejection', (ev) => pushNvDiagError({ name: 'Promise', reason: ev?.reason }));
+  }
+  const buildNvDiagReport = () => {
+    const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
+    const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
+    const ver = nvDiagState.version || '1.7.2';
+    const realm = String(nvDiagState.realm || '—').slice(0, 24);
+    const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
+    const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
+    const recent = nvDiagErrors.slice(-3).map((e) => nvMaskSecrets(e)).join(' | ') || 'Không có';
+    return [
+      `[Nam Việt v${ver} | ${w}x${h}]`,
+      `NV: ${realm} | Kênh: ${ch} | BĐ: ${bt}`,
+      `Lỗi(${nvDiagErrors.length}): ${recent}`,
+    ].join('\n');
+  };
+  const showNvMiniToast = (msg) => {
+    try {
+      if (typeof document === 'undefined' || !document.body) return;
+      let t = document.getElementById('nv-mini-toast');
+      if (!t) {
+        t = document.createElement('div');
+        t.id = 'nv-mini-toast';
+        t.style.cssText = 'position:fixed;bottom:76px;left:50%;transform:translateX(-50%);z-index:100020;background:rgba(48,30,18,0.94);color:#f9efe0;border:1px solid #c5a16a;border-radius:8px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,0.3);pointer-events:none;transition:opacity 0.2s;';
+        document.body.appendChild(t);
+      }
+      t.textContent = String(msg || '');
+      t.style.opacity = '1';
+      clearTimeout(t._nvTimer);
+      t._nvTimer = setTimeout(() => { if (t) t.style.opacity = '0'; }, 2200);
+    } catch {}
+  };
+  const copyNvDiagReport = (onDone) => {
+    const text = buildNvDiagReport();
+    const done = () => {
+      showNvMiniToast('Đã sao chép báo lỗi.');
+      if (typeof onDone === 'function') onDone('Đã sao chép báo lỗi.');
+    };
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text).then(done).catch(() => {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0;';
+            document.body.appendChild(ta);
+            ta.select();
+            const ok = document.execCommand('copy');
+            ta.remove();
+            if (ok) done();
+            else if (typeof window !== 'undefined' && window.prompt) window.prompt('Sao chép báo lỗi:', text);
+          } catch {
+            if (typeof window !== 'undefined' && window.prompt) window.prompt('Sao chép báo lỗi:', text);
+          }
+        });
+        return text;
+      }
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0;';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      if (ok) done();
+      else if (typeof window !== 'undefined' && window.prompt) window.prompt('Sao chép báo lỗi:', text);
+    } catch {
+      try { if (typeof window !== 'undefined' && window.prompt) window.prompt('Sao chép báo lỗi:', text); } catch {}
+    }
+    return text;
+  };
+
   // --- Wave 74: Tab thông tin "Nam Việt" trong panel Nhân Giới (Lớp | Địa điểm | Chỉ hướng | Nam Việt) ---
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.1',
+      version: 'v1.7.2',
       date: '',
       open: true,
+      items: [
+        'Đính kèm vật phẩm lên kênh Thế Giới: khi mở xem bất kỳ pháp khí, đan dược hay bảo vật nào trong túi đồ, bấm "Khoe lên kênh" để gửi thẻ vật phẩm lên kênh Giang Hồ; đạo hữu khác chỉ cần bấm vào tên vật phẩm là xem được đầy đủ chi tiết như trong túi đồ.',
+        'Sao chép báo lỗi nhanh: bổ sung nút "Sao chép báo lỗi" trong thẻ Nam Việt và nút "Báo lỗi" ngay trên bảng Giang Hồ để rút gọn thông tin sự cố (3 dòng, không lộ dữ liệu riêng tư), thuận tiện gửi khi cần hỗ trợ.',
+        'Tối ưu độ mượt bản đồ & giao diện: lược bỏ các hiệu ứng tự vẽ nặng (đom đóm, đàn hạc, sinh vật biển) và mặc định tắt mây/sương chuyển động; tối ưu bộ quét giao diện để giảm giật lag trên cả máy tính lẫn điện thoại.',
+      ],
+      guide: 'Mở chi tiết bất kỳ vật phẩm nào rồi bấm "Khoe lên kênh" để gửi lên Giang Hồ; đạo hữu khác bấm thẻ [Tên] để xem trọn thông tin. Khi gặp trục trặc, bấm "Báo lỗi" trên bảng Giang Hồ hoặc "Sao chép báo lỗi" ngay dưới lịch sử này để chép 3 dòng ngắn gửi hỗ trợ.',
+    },
+    {
+      version: 'v1.7.1',
+      date: '',
+      open: false,
       items: [
         'Nút Giang Hồ báo số tin nhắn chưa đọc: khi có đạo hữu nhắn trên kênh chung hoặc mật đàm lúc bạn chưa mở bảng, nút Giang Hồ hiển thị số tin chưa đọc (tối đa 99+) và tự xóa khi bạn mở vào xem.',
         'Cấm giao dịch vật phẩm Bất diệt: không thể đưa vật phẩm Bất diệt (vật mang sang kiếp mới) vào bàn trao đổi hay nhận từ đối phương, giữ sự công bằng giữa các kiếp tu luyện.',
@@ -147,6 +257,7 @@
         'Tên môn phái tiếng Việt rõ ràng & khóa nút ngoài giờ: hiển thị đầy đủ tên môn phái, thế lực, không lộ mã lạ; tự khóa nút thành Chờ đợt kế khi hết giờ giao tranh, đồng thời chống gửi trùng và giữ an toàn kết quả trận khi mạng chập chờn.',
         'Lịch mở Bạch Đằng Thủy Chiến: 2 đợt mỗi ngày theo giờ Việt Nam — 11:00–11:10 (mở báo danh 10:55) và 21:00–21:10 (mở báo danh 20:55).',
       ],
+      guide: 'Chấm đỏ trên nút Giang Hồ báo số tin chưa đọc (tối đa 99+) và tự xóa khi mở xem. Vật phẩm Bất diệt (mang sang kiếp mới) không thể đưa lên bàn trao đổi. Trước khi vào Bạch Đằng hãy chuẩn bị đủ đan dược, phù lục và ngự linh xuất trận vì giao tranh trên lôi đài gốc không hao túi đồ, khí huyết hay thọ nguyên thật.',
     },
     {
       version: 'v1.7.0',
@@ -157,6 +268,7 @@
         'Khai mở Quân Nhu Doanh với 49 bảo vật độc quyền từ Trúc Cơ đến Đại Thừa, chỉ đổi bằng Điểm Chiến Trường trong Bạch Đằng Thủy Chiến.',
         'Cân bằng lại vùng xuất phát tân thủ Phàm Nhân, đồng thời kế thừa toàn bộ nội dung đồng bộ và sửa lỗi từ bản v1.6.4.',
       ],
+      guide: 'Đạt Trúc Cơ để tham gia Bạch Đằng Thủy Chiến (báo danh 10:55 / 20:55, khai chiến 11:00–11:10 & 21:00–21:10 giờ Việt Nam; hết giờ tự khóa thành "Chờ đợt kế"). Hai phe Đại Việt và Nam Hải có quần hùng 25 vs 25 tự giao chiến, Bảng xếp hạng 20 vị trí kèm Thưởng Đầu. Nhận Điểm Chiến Trường (300 / 220 / 170 / 110 / 50, cộng 30 cho phe thắng) đổi 49 bảo vật tại Quân Nhu Doanh.',
     },
     {
       version: 'v1.6.4',
@@ -172,6 +284,7 @@
         'Cửu Trùng Huyền Tháp: bổ sung thưởng Phá Ải Lệnh ở các tầng Tinh Anh lẻ (5, 15, 25...) và mở chọn 3 đạo vận (Kiếm Tâm / Huyền Giáp / Tụ Bảo) sau mỗi lần vượt ải Thủ Lĩnh.',
         'Sơn Hà Tàng Bảo Đồ: bổ sung Cơ duyên địa mạch mỗi 10 lần khai quật, phúc duyên riêng theo địa vực 5 nước Nam Việt, và tự động điều chỉnh sức mạnh quái hộ bảo bậc sơ khi tu sĩ đạt cảnh giới cao.',
       ],
+      guide: 'Tại Cửu Trùng Huyền Tháp, vượt tầng Tinh Anh lẻ (5, 15, 25…) để nhận thêm Phá Ải Lệnh và hạ Thủ Lĩnh để chọn 1 trong 3 đạo vận (Kiếm Tâm / Huyền Giáp / Tụ Bảo). Với Sơn Hà Tàng Bảo Đồ, hãy dùng đúng bản đồ từ hành trang; mỗi 10 lần đào sẽ kích hoạt Cơ duyên địa mạch cùng phúc duyên riêng của 5 vùng Nam Việt.',
     },
     {
       version: 'v1.6.3',
@@ -182,6 +295,7 @@
         'Hiển thị đúng chân dung thủy mặc và hình tượng tu sĩ của đồng đội trên thanh lượt và sân đấu.',
         'Khắc phục cảnh báo nạp dữ liệu địa điểm khi khởi động bản đồ.',
       ],
+      guide: 'Sau khi lập đội qua Mời đội, bước vào trận đơn sẽ sát cánh trực tiếp cùng đồng đội trên thanh lượt và sân đấu thủy mặc.',
     },
     {
       version: 'v1.6.2',
@@ -191,6 +305,7 @@
         'Sửa lỗi thanh lời mời Mời đội và Trao đổi không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời Tỉ thí.',
         'Hiển thị nhãn DevPanel (khi nhân vật từng mở bảng thử nghiệm) và Cheat (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.',
       ],
+      guide: 'Khi có lời mời Mời đội, Trao đổi hoặc Tỉ thí, bảng Giang Hồ sẽ tự mở để bạn chấp nhận hoặc từ chối. Để ý nhãn DevPanel / Cheat cạnh tên đạo hữu trong Giang Hồ và Hồ Sơ.',
     },
     {
       version: 'v1.6.1',
@@ -201,6 +316,7 @@
         'Hiển thị thêm Khí huyết của đồng đội trên thanh Đội hình, tự động từ chối lời mời trùng khi đã lập đủ đội hoặc đang ở trong đội khác.',
         'Bổ sung kiểm tra tính hợp lệ cho vật phẩm, số lượng và Linh thạch khi giao dịch.',
       ],
+      guide: 'Kiểm tra kỹ danh sách vật phẩm, số lượng và Linh thạch trước khi khóa xác nhận trên bàn Trao đổi; theo dõi Khí huyết đồng đội ngay trên thanh Đội hình.',
     },
     {
       version: 'v1.6.0',
@@ -210,6 +326,7 @@
         'Bổ sung tính năng Mời đội trong Kênh Thế Giới Giang Hồ — rủ đạo hữu khác cùng lập đội (tối đa 3 đồng hành) để sát cánh trong các trận chiến đơn.',
         'Bổ sung tính năng Trao đổi vật phẩm và Linh thạch giữa hai đạo hữu với 2 bước xác nhận Sẵn sàng và Trao đổi, tự động khóa lại khi có chỉnh sửa.',
       ],
+      guide: 'Chạm tên đạo hữu trong kênh Giang Hồ để Mời đội (tối đa 3 đồng hành) hoặc Trao đổi 2 bước (Sẵn sàng → Trao đổi; mọi chỉnh sửa sẽ tự khóa lại để hai bên kiểm tra).',
     },
     {
       version: 'v1.5.3',
@@ -219,6 +336,7 @@
         'Sửa lỗi nút Tự (tự động giao đấu) bị ẩn trên màn hình máy tính khi vào Tỉ thí giao hữu.',
         'Mở rộng khung Hồ Sơ và lưới Kinh mạch trên máy tính cho thoáng hơn, đồng thời căn chỉnh gọn gàng hàng 4 nút hành động góc trái.',
       ],
+      guide: 'Khi tỉ thí trên máy tính, bật/tắt nút Tự để chọn tự động ra chiêu hoặc tự tay kết lượt; mở Hồ Sơ để xem trọn lưới Kinh mạch rộng rãi.',
     },
     {
       version: 'v1.5.2',
@@ -230,6 +348,7 @@
         'Lưới Kinh mạch tự động co giãn theo từng thể chất và cảnh giới (kể cả Luyện Hư, Hợp Thể, Đại Thừa) trên màn hình điện thoại.',
         'Mặc định bật sẵn Tự (tự động giao đấu) khi vào Tỉ thí giao hữu — có thể bật/tắt bất cứ lúc nào; không có Tốc chiến.',
       ],
+      guide: 'Mở Hồ Sơ → Căn cơ để xem trọn tư chất, Xuất thân, Thể chất, Linh căn, Đạo thống và Đạo lộ; nút Tự bật sẵn khi vào Tỉ thí giao hữu (không có Tốc chiến).',
     },
     {
       version: 'v1.5.1',
@@ -239,6 +358,7 @@
         'Sửa lỗi hiển thị lưới Kinh mạch 9×9 trong Hồ Sơ — hiện đủ ô màu hệ, huyệt 丹 trung tâm, vị trí và biểu tượng từng món đồ đã khảm.',
         'Bổ sung nút Tự (tự động ra chiêu) trong màn hình Tỉ thí giao hữu; không có Tốc chiến.',
       ],
+      guide: 'Vào Hồ Sơ → Kinh mạch để xem lưới màu hệ, huyệt 丹 trung tâm và từng món đã khảm; bấm nút Tự trong lôi đài Tỉ thí để tự động ra chiêu theo lượt.',
     },
     {
       version: 'v1.5.0',
@@ -249,6 +369,7 @@
         'Nâng cấp Hồ Sơ → Căn cơ với đầy đủ thông tin cơ bản, tư chất và 7 chỉ số gốc theo phong cách giấy cổ.',
         'Nâng cấp Hồ Sơ → Kinh mạch thành lưới huyệt đạo trực quan kèm dải Trang bị chỉ xem — chạm vào từng bảo vật để xem thẻ chi tiết.',
       ],
+      guide: 'Đợi đối phương bấm Sẵn sàng rồi bấm Bắt đầu để mở trận Tỉ thí; trong Hồ Sơ chuyển đổi giữa Căn cơ và Kinh mạch, chạm từng bảo vật ở dải Trang bị để xem chi tiết.',
     },
     {
       version: 'v1.4.1',
@@ -258,6 +379,7 @@
         'Mở thẳng lôi đài Tỉ thí giao hữu theo đúng màn giao chiến thủy mặc của trò chơi gốc (giữ trọn hiệu ứng chiêu thức, lượt đánh và không mất đồ hay thương thế).',
         'Tự động thu gọn khung truyền âm khi bước vào lôi đài để quan sát trọn vẹn trận đấu.',
       ],
+      guide: 'Khung truyền âm tự thu gọn khi vào lôi đài Tỉ thí thủy mặc; thắng thua đều không làm mất vật phẩm, khí huyết hay thọ nguyên thật.',
     },
     {
       version: 'v1.4.0',
@@ -268,6 +390,7 @@
         'Sửa hiển thị phẩm cấp bảo vật (Phàm, Hoàng, Huyền, Địa, Thiên, Tiên, Hư, Đạo, Thượng Tiên phẩm) cho chính xác.',
         'Mở đường kết nối lôi đài Tỉ thí giao hữu theo chuẩn giao chiến gốc của trò chơi (giữ nguyên độ an toàn không mất đồ hay thương thế).',
       ],
+      guide: 'Chạm tên đạo hữu để mở Hồ Sơ 2 thẻ (Căn cơ | Kinh mạch) chỉ xem; chạm vào từng mảnh đã khảm để kiểm tra đúng phẩm cấp từ Phàm đến Thượng Tiên phẩm.',
     },
     {
       version: 'v1.3.0',
@@ -277,6 +400,7 @@
         'Nâng cấp Hồ Sơ đạo hữu: chạm trực tiếp vào từng Mảnh đã khảm trong Kinh mạch để xem nhanh phẩm cấp, hệ, thuộc tính thực tế và mô tả.',
         'Cải tiến Tỉ thí giao hữu bám sát chỉ số thực chiến và bổ sung chế độ Tự động theo nhịp để vừa giao đấu vừa theo dõi trọn vẹn diễn biến.',
       ],
+      guide: 'Trong Hồ Sơ đạo hữu, chạm thẳng từng mảnh trên Kinh mạch để xem thuộc tính thực tế; dùng chế độ Tự trong Tỉ thí để theo dõi trọn diễn biến.',
     },
     {
       version: 'v1.2.0',
@@ -287,6 +411,7 @@
         'Nâng cấp Hồ Sơ đạo hữu: hiển thị đầy đủ tiểu cảnh giới, toàn bộ chiêu thức, các vật phẩm đã khảm trong Kinh mạch, Ngự linh và chiến tích tỉ thí.',
         'Ẩn nhãn cảnh giới trên dòng trò chuyện để khung truyền âm gọn gàng; xem cảnh giới đầy đủ trong Hồ Sơ.',
       ],
+      guide: 'Chạm tên đạo hữu để mời Tỉ thí giao hữu theo lượt (an toàn sinh tử và hành trang); mở Hồ Sơ để xem tiểu cảnh giới, chiêu thức, kinh mạch, ngự linh và chiến tích.',
     },
     {
       version: 'v1.1.2',
@@ -296,6 +421,7 @@
         'Khắc phục lỗi hồ sơ đạo hữu hiển thị thiếu chỉ số khi xem thông tin trong Kênh Thế Giới (Giang Hồ).',
         'Hiển thị đầy đủ Khí huyết, Pháp lực, Tốc độ, Hộ thể, Linh lực, Chiêu thức, Kinh mạch và Ngự linh.',
       ],
+      guide: 'Xem Hồ Sơ trước khi giao lưu hoặc tỉ thí để nắm rõ Khí huyết, Pháp lực, Tốc độ, Hộ thể, Linh lực, Chiêu thức, Kinh mạch và Ngự linh của đối phương.',
     },
     {
       version: 'v1.1.1',
@@ -307,6 +433,7 @@
         'Chuyển nút Giang Hồ lên cùng hàng với Bế quan, Đột phá, Luyện chế để không che thanh thao tác bản đồ.',
         'Khắc phục lỗi hiển thị nhầm tên "Đạo hữu" và thêm mã định danh #XXXX cố định bên cạnh tên để tránh trùng đạo hiệu.',
       ],
+      guide: 'Mở nút Giang Hồ ngay hàng Bế quan, Đột phá, Luyện chế; đối chiếu mã định danh #XXXX cạnh tên để tránh trùng đạo hiệu khi nhắn mật hoặc xem hồ sơ.',
     },
     {
       version: 'v1.1.0',
@@ -317,6 +444,7 @@
         'Chạm vào tên đạo hữu trong khung truyền âm để Xem thông tin hồ sơ hoặc Nhắn mật.',
         'Có thể bật hoặc tắt tùy ý trong phần cài đặt bản mở rộng. Chỉ áp dụng riêng cho bản đồ Nam Việt Tu Tiên.',
       ],
+      guide: 'Chạm tên đạo hữu trong khung truyền âm Giang Hồ để Xem hồ sơ hoặc Nhắn mật; có thể bật/tắt kênh trong phần cài đặt bản mở rộng.',
     },
     {
       version: 'v1.0.1',
@@ -328,6 +456,7 @@
         'Đóng chênh lệch mua – bán bất hợp lý giữa các vùng miền và Hắc Thị, vẫn giữ đặc trưng sản vật từng nơi.',
         'Đồng bộ lại phần thưởng Thiên Cơ Lệnh, Cửu Trùng Huyền Tháp và giá trị ghép mảnh Sơn Hà Tàng Bảo Đồ.',
       ],
+      guide: 'Ba đại cảnh giới mới: Luyện Hư (thọ 4.500 năm, 12.000 tu vi/tiểu cảnh, đột phá 4% — Hư phẩm), Hợp Thể (thọ 9.000 năm, 32.000, đột phá 3% — Đạo phẩm), Đại Thừa (thọ 18.000 năm, 80.000, đột phá 2% — Thượng Tiên phẩm). Tích đủ đan đột phá, mở rộng 117 bộ kinh mạch, dị hỏa, pháp bảo bản mệnh và 70 chiêu thức mới để vượt Thiên Kiếp Đại Thừa.',
     },
     {
       version: 'v1.0.0',
@@ -339,6 +468,7 @@
         'Cân bằng lại thưởng Thiên Cơ Lệnh và mở rộng cửa hàng Đổi bảo vật.',
         'Khắc phục các lỗi hiển thị trên điện thoại.',
       ],
+      guide: 'Khám phá 5 vùng liền mạch (Đại Việt Cổ Quốc, Hoan Châu Thuận Hóa, Đại Ngàn Tây Nguyên, Gia Định Cửu Long, Nam Hải Hải Đảo) nối 12 tuyến hải trình tới Hoàng Sa – Trường Sa; vùng khởi đầu Phàm Nhân thông thoáng quanh thôn, trấn, thành, kinh đô. Gặp 607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ), 113 chuỗi nhiệm vụ, lễ hội (Đêm Dài, Đăng hội Lưu Liên, Hội Rước Thần, Triều Khư) và săn 104 Boss Hoàng Kim cùng 264 kẻ địch riêng. Mục Dã Lão Nhân (Thiên Cơ Lệnh): 207 nhiệm vụ, bấm thanh tiến độ trên bản đồ để xem hướng dẫn, 12 mốc chuỗi + 2 chu kỳ, đổi 7 bảo vật. Cửu Trùng Huyền Tháp: 3 bậc Hạ–Trung–Thượng cùng vô tận, 7 hệ hộ tháp, dùng Phá Ải Lệnh (thua hoàn 1), đổi 15 bảo vật. Sơn Hà Tàng Bảo Đồ: ghép 4 mảnh chính + 3 mảnh vùng thành 7 bản đồ 3 bậc, dò 90 điểm đào và 2 loại hạp bảo vật.',
     },
   ];
 
@@ -352,7 +482,8 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.1');
+      const MOD_VERSION = String(mod?.version || '1.7.2');
+      nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -1350,6 +1481,179 @@
             box-sizing: border-box;
           }
           #nv-gh-btn .nv-gh-badge[hidden] { display: none !important; }
+          .nv-gh-diag-btn {
+            background: rgba(246, 236, 215, 0.85);
+            border: 1px solid #b5976d;
+            border-radius: 5px;
+            color: #6b4b2a;
+            font-size: 10.5px;
+            font-weight: 600;
+            padding: 2px 6px;
+            cursor: pointer;
+            line-height: 1.25;
+            white-space: nowrap;
+          }
+          .nv-gh-diag-btn:hover { background: #efe0c2; color: #7d241c; border-color: #7d241c; }
+          .nv-gh-item-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            padding: 0 5px;
+            margin: 0 1px;
+            border-radius: 4px;
+            border: 1px solid #8a6c44;
+            background: rgba(248, 240, 222, 0.96);
+            color: #5a3c1f;
+            font-size: inherit;
+            font-weight: 700;
+            line-height: 1.25;
+            cursor: pointer;
+            vertical-align: baseline;
+          }
+          .nv-gh-item-chip img {
+            width: 13px;
+            height: 13px;
+            object-fit: contain;
+            pointer-events: none;
+            display: inline-block;
+          }
+          .nv-gh-item-chip.g-1 { border-color: #7c6f59; color: #5f533f; }
+          .nv-gh-item-chip.g-2 { border-color: #3f7a46; color: #2b5f32; background: rgba(226, 241, 224, 0.92); }
+          .nv-gh-item-chip.g-3 { border-color: #3f6ea3; color: #29517f; background: rgba(222, 235, 248, 0.92); }
+          .nv-gh-item-chip.g-4 { border-color: #744a94; color: #583474; background: rgba(235, 226, 245, 0.92); }
+          .nv-gh-item-chip.g-5 { border-color: #b87320; color: #8c520e; background: rgba(250, 236, 212, 0.95); }
+          .nv-gh-item-chip.g-6 { border-color: #46789c; color: #2d5572; background: rgba(220, 235, 245, 0.95); }
+          .nv-gh-item-chip.g-7 { border-color: #7b42b8; color: #572a87; background: rgba(235, 222, 250, 0.95); }
+          .nv-gh-item-chip.g-8 { border-color: #c96f2d; color: #8f4714; background: rgba(252, 234, 214, 0.96); }
+          .nv-item-share-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            margin-top: 8px;
+            padding: 4px 10px;
+            border-radius: 5px;
+            border: 1px solid #8c6a3e;
+            background: linear-gradient(180deg, #f6ead2 0%, #ead6b0 100%);
+            color: #6d261d;
+            font-size: 12px;
+            font-weight: 700;
+            font-family: inherit;
+            cursor: pointer;
+            box-shadow: 0 1px 2px rgba(50, 30, 12, 0.14);
+          }
+          .nv-item-share-btn:hover { background: #e8cfa0; }
+          #nv-item-tip-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 100010;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(26, 18, 12, 0.52);
+            padding: 16px;
+            box-sizing: border-box;
+          }
+          #nv-item-tip-overlay.open { display: flex; }
+          .nv-item-tip-card {
+            width: min(360px, 100%);
+            max-height: 82vh;
+            overflow-y: auto;
+            background: #f5ebd6;
+            color: #3a2b1d;
+            border: 1.5px solid #9c7d50;
+            border-radius: 8px;
+            box-shadow: 0 10px 28px rgba(18, 10, 4, 0.45);
+            padding: 12px 14px;
+            box-sizing: border-box;
+            font-size: 12.5px;
+            line-height: 1.45;
+          }
+          .nv-item-tip-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #ccb792;
+            padding-bottom: 6px;
+            margin-bottom: 8px;
+          }
+          .nv-item-tip-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #7d241c;
+          }
+          .nv-item-tip-close {
+            width: 26px;
+            height: 26px;
+            border: 1px solid #a88b61;
+            border-radius: 4px;
+            background: #efe2c8;
+            color: #6b2d22;
+            font-size: 16px;
+            line-height: 1;
+            cursor: pointer;
+          }
+          .nv-item-tip-head {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            margin-bottom: 8px;
+          }
+          .nv-item-tip-icon {
+            width: 58px;
+            height: 58px;
+            flex: 0 0 58px;
+            border-radius: 5px;
+            border: 1.5px solid #8a6c44;
+            background: #ebe0c8;
+            object-fit: contain;
+            padding: 2px;
+            box-sizing: border-box;
+          }
+          .nv-item-tip-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            font-size: 12px;
+            color: #54412c;
+          }
+          .nv-item-tip-immortal {
+            display: inline-block;
+            align-self: flex-start;
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #8f4714;
+            background: #fae9cc;
+            border: 1px solid #c9923e;
+            border-radius: 4px;
+            padding: 0 5px;
+            margin-top: 2px;
+          }
+          .nv-item-tip-sec {
+            border-top: 1px solid #d9c7a6;
+            padding-top: 6px;
+            margin-top: 6px;
+          }
+          .nv-item-tip-sec-title {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #7d241c;
+            margin-bottom: 3px;
+          }
+          .nv-item-tip-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 12px;
+            padding: 1px 0;
+          }
+          .nv-item-tip-desc {
+            font-style: italic;
+            color: #5f4f3c;
+            margin-top: 6px;
+            border-top: 1px dashed #d3c09e;
+            padding-top: 6px;
+          }
           #nv-pvp-auto-btn {
             display: inline-flex !important;
             align-items: center !important;
@@ -1514,6 +1818,35 @@
             align-items: center;
             gap: 4px;
             flex: 0 0 auto;
+          }
+          @media (max-width: 520px) {
+            #nv-gh-panel .nv-gh-head {
+              flex-wrap: wrap;
+              gap: 4px 6px;
+              padding: 6px 8px;
+              justify-content: flex-start;
+            }
+            #nv-gh-panel .nv-gh-title {
+              order: 1;
+              flex: 1 1 calc(100% - 34px);
+              min-width: 0;
+              font-size: 12.5px;
+            }
+            #nv-gh-panel .nv-gh-head-actions {
+              display: contents;
+            }
+            #nv-gh-panel .nv-gh-head-actions .nv-gh-icon-btn {
+              order: 2;
+              flex: 0 0 auto;
+            }
+            #nv-gh-panel .nv-gh-head-actions .nv-bt-open-btn,
+            #nv-gh-panel .nv-gh-head-actions .nv-gh-diag-btn,
+            #nv-gh-panel .nv-gh-head-actions .nv-gh-badge {
+              order: 3;
+              flex: 0 0 auto;
+              font-size: 10.5px;
+              padding: 2px 6px;
+            }
           }
           .nv-gh-badge {
             font-size: 11px;
@@ -2464,7 +2797,20 @@
       btOpenBtn.className = 'nv-bt-open-btn';
       btOpenBtn.title = 'Bạch Đằng Thủy Chiến';
       btOpenBtn.textContent = '⚔ Bạch Đằng';
+      const diagBtn = document.createElement('button');
+      diagBtn.type = 'button';
+      diagBtn.className = 'nv-gh-diag-btn';
+      diagBtn.title = 'Sao chép báo lỗi nhanh';
+      diagBtn.textContent = 'Báo lỗi';
+      diagBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        nvDiagState.wsOpen = Boolean(connected);
+        nvDiagState.realm = String(readPlayerSnapshot()?.realm || '—');
+        nvDiagState.btPhase = String(btState?.status?.campaign?.phase || btState?.status?.phase || '—');
+        copyNvDiagReport((msg) => showNvMiniToast(msg));
+      });
       headActs.appendChild(btOpenBtn);
+      headActs.appendChild(diagBtn);
       headActs.appendChild(badge);
       headActs.appendChild(closeBtn);
       head.appendChild(title);
@@ -4455,6 +4801,287 @@
         menu.style.top = `${top}px`;
       };
 
+      const NV_ITEM_LINK_RE = /\[\[nv_item:([a-zA-Z0-9_.\-]+)\]\]/g;
+      const NV_GRADE_LABELS = {
+        1: 'Hoàng phẩm',
+        2: 'Huyền phẩm',
+        3: 'Địa phẩm',
+        4: 'Thiên phẩm',
+        5: 'Tiên phẩm',
+        6: 'Hư phẩm',
+        7: 'Đạo phẩm',
+        8: 'Thượng Tiên phẩm',
+      };
+      const openSharedItemTip = (itemId) => {
+        const def = tt?.content?.items?.get?.(itemId);
+        if (!def) return;
+        let overlay = document.getElementById('nv-item-tip-overlay');
+        if (!overlay) {
+          overlay = document.createElement('div');
+          overlay.id = 'nv-item-tip-overlay';
+          overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) overlay.classList.remove('open');
+          });
+          document.body.appendChild(overlay);
+        }
+        overlay.textContent = '';
+        const card = document.createElement('div');
+        card.className = 'nv-item-tip-card';
+        card.setAttribute('role', 'dialog');
+        card.setAttribute('aria-label', String(def.ten || itemId));
+
+        const top = document.createElement('div');
+        top.className = 'nv-item-tip-top';
+        const titleEl = document.createElement('div');
+        titleEl.className = 'nv-item-tip-title';
+        titleEl.textContent = String(def.ten || itemId);
+        const clsBtn = document.createElement('button');
+        clsBtn.type = 'button';
+        clsBtn.className = 'nv-item-tip-close';
+        clsBtn.textContent = '×';
+        clsBtn.addEventListener('click', () => overlay.classList.remove('open'));
+        top.appendChild(titleEl);
+        top.appendChild(clsBtn);
+        card.appendChild(top);
+
+        const headRow = document.createElement('div');
+        headRow.className = 'nv-item-tip-head';
+        const iconUrl = resolveIconUrl(def, itemId);
+        if (iconUrl) {
+          const im = document.createElement('img');
+          im.className = 'nv-item-tip-icon';
+          im.src = String(iconUrl);
+          im.alt = String(def.ten || '');
+          im.onerror = () => { im.style.display = 'none'; };
+          headRow.appendChild(im);
+        }
+        const meta = document.createElement('div');
+        meta.className = 'nv-item-tip-meta';
+        const gNum = Math.floor(Number(def.pham_cap) || 1);
+        const gLabel = NV_GRADE_LABELS[gNum] || (gradeShortOf(def.pham_cap) ? `${gradeShortOf(def.pham_cap)} phẩm` : '');
+        const loaiLabel = TYPE_SHORT[String(def.loai || '')] || String(def.loai || 'Bảo vật');
+        const dangLabel = def.dang === 'cong' ? 'Công' : (def.dang === 'thu' ? 'Phòng' : (def.dang === 'ho' ? 'Hộ thân' : ''));
+        const line1 = document.createElement('div');
+        line1.textContent = [loaiLabel, dangLabel, gLabel].filter(Boolean).join(' · ');
+        meta.appendChild(line1);
+
+        const heRaw = Array.isArray(def.he) ? def.he : (def.he ? [def.he] : []);
+        const heTxt = heRaw.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join(' / ');
+        const line2 = document.createElement('div');
+        line2.textContent = `Hệ: ${heTxt || 'Vô sắc'}`;
+        meta.appendChild(line2);
+
+        const reqCg = Number(def.yeu_cau_canh_gioi ?? def.canh_gioi);
+        if (Number.isFinite(reqCg) && reqCg >= 0) {
+          const reqName = getRealmName(tt, reqCg);
+          const line3 = document.createElement('div');
+          line3.textContent = `Yêu cầu: ${reqName}`;
+          meta.appendChild(line3);
+        }
+        if (def.theo_kiep || def.noi_tai?.mang_qua_kiep) {
+          const imm = document.createElement('span');
+          imm.className = 'nv-item-tip-immortal';
+          imm.textContent = '輪 Bất diệt';
+          meta.appendChild(imm);
+        }
+        headRow.appendChild(meta);
+        card.appendChild(headRow);
+
+        const addRow = (parent, lbl, val) => {
+          const r = document.createElement('div');
+          r.className = 'nv-item-tip-row';
+          const s1 = document.createElement('span');
+          s1.textContent = lbl;
+          const s2 = document.createElement('b');
+          s2.textContent = String(val);
+          r.appendChild(s1);
+          r.appendChild(s2);
+          parent.appendChild(r);
+        };
+
+        const effSec = document.createElement('div');
+        effSec.className = 'nv-item-tip-sec';
+        let hasEff = false;
+        const uyVal = Number(def.uy ?? def.uy_luc ?? def.chieu?.uy);
+        if (Number.isFinite(uyVal) && uyVal > 0) {
+          addRow(effSec, 'Uy lực', uyVal);
+          hasEff = true;
+        }
+        const phiVal = Number(def.phi ?? def.chieu?.phi);
+        const hoiVal = Number(def.hoi ?? def.chieu?.hoi);
+        if ((Number.isFinite(phiVal) && phiVal > 0) || (Number.isFinite(hoiVal) && hoiVal > 0)) {
+          addRow(effSec, 'Phí · hồi', `${Number.isFinite(phiVal) ? phiVal : 0} linh lực · ${Number.isFinite(hoiVal) ? hoiVal : 0} lượt`);
+          hasEff = true;
+        }
+        const biDong = def.bi_dong && typeof def.bi_dong === 'object' ? def.bi_dong : null;
+        if (biDong) {
+          for (const [bk, bv] of Object.entries(biDong)) {
+            const bNum = Number(bv);
+            if (!Number.isFinite(bNum) || bNum === 0) continue;
+            const lbl = STAT_LABELS[bk] || bk;
+            const valStr = Math.abs(bNum) < 5 && (bk === 'khi_huyet' || bk === 'phap_luc' || bk === 'ho_the' || bk === 'the_uy_luc')
+              ? `${bNum > 0 ? '+' : ''}${Math.round(bNum * 100)}%`
+              : `${bNum > 0 ? '+' : ''}${bNum}`;
+            addRow(effSec, lbl, valStr);
+            hasEff = true;
+          }
+        }
+        const heSoVal = def.he_so ?? def.heSo;
+        if (Number.isFinite(Number(heSoVal)) && Number(heSoVal) > 0) {
+          addRow(effSec, 'Hệ số', `×${Number(heSoVal)}`);
+          hasEff = true;
+        }
+        if (hasEff) {
+          const st = document.createElement('div');
+          st.className = 'nv-item-tip-sec-title';
+          st.textContent = 'Tác dụng';
+          effSec.insertBefore(st, effSec.firstChild);
+          card.appendChild(effSec);
+        }
+
+        if (def.mo_ta) {
+          const desc = document.createElement('div');
+          desc.className = 'nv-item-tip-desc';
+          desc.textContent = String(def.mo_ta);
+          card.appendChild(desc);
+        }
+
+        overlay.appendChild(card);
+        overlay.classList.add('open');
+      };
+
+      const renderChatTextWithItems = (parentEl, rawText) => {
+        const text = String(rawText || '');
+        NV_ITEM_LINK_RE.lastIndex = 0;
+        let lastIdx = 0;
+        let match;
+        while ((match = NV_ITEM_LINK_RE.exec(text)) !== null) {
+          if (match.index > lastIdx) {
+            parentEl.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+          }
+          const fullToken = match[0];
+          const itemId = match[1];
+          const def = tt?.content?.items?.get?.(itemId);
+          if (def) {
+            const chip = document.createElement('button');
+            chip.type = 'button';
+            const gNum = Math.min(8, Math.max(1, Math.floor(Number(def.pham_cap) || 1)));
+            chip.className = `nv-gh-item-chip g-${gNum}`;
+            const iconUrl = resolveIconUrl(def, itemId);
+            if (iconUrl) {
+              const im = document.createElement('img');
+              im.src = String(iconUrl);
+              im.alt = '';
+              im.onerror = () => { im.remove(); };
+              chip.appendChild(im);
+            }
+            chip.appendChild(document.createTextNode(`[${String(def.ten || itemId)}]`));
+            chip.addEventListener('click', (e) => {
+              e.stopPropagation();
+              openSharedItemTip(itemId);
+            });
+            parentEl.appendChild(chip);
+          } else {
+            parentEl.appendChild(document.createTextNode(fullToken));
+          }
+          lastIdx = match.index + fullToken.length;
+        }
+        if (lastIdx < text.length) {
+          parentEl.appendChild(document.createTextNode(text.slice(lastIdx)));
+        }
+      };
+
+      const getNativeItemIdFromEl = (el) => {
+        if (!el || !tt?.content?.items?.get) return '';
+        try {
+          const fiberKey = Object.keys(el).find((k) => k.startsWith('__reactFiber$'));
+          let cur = fiberKey ? el[fiberKey] : null;
+          let steps = 0;
+          while (cur && steps < 18) {
+            const mp = cur.memoizedProps;
+            const cand = mp?.it?.id || mp?.item?.id;
+            if (cand && typeof cand === 'string' && tt.content.items.get(cand)) {
+              return cand;
+            }
+            cur = cur.return;
+            steps++;
+          }
+        } catch {}
+        try {
+          const titleEl = el.querySelector?.('.bnv-tt-dau > b');
+          const title = String(titleEl?.textContent || '').trim();
+          if (!title) return '';
+          const metaTxt = String(el.querySelector?.('.hud-phu')?.textContent || '').toLowerCase();
+          const matches = [];
+          const items = tt.content.items;
+          if (typeof items.forEach === 'function') {
+            items.forEach((def, id) => {
+              if (def && String(def.ten || '').trim() === title) matches.push({ id, def });
+            });
+          }
+          if (matches.length === 1) return matches[0].id;
+          if (matches.length > 1 && metaTxt) {
+            const byGrade = matches.filter(({ def }) => {
+              const g = String(gradeShortOf(def.pham_cap) || '').toLowerCase();
+              const l = String(TYPE_SHORT[String(def.loai || '')] || def.loai || '').toLowerCase();
+              return (g && metaTxt.includes(g)) || (l && metaTxt.includes(l));
+            });
+            if (byGrade.length > 0) return byGrade[0].id;
+          }
+          return matches[0]?.id || '';
+        } catch {
+          return '';
+        }
+      };
+
+      const shareItemToChat = (itemId) => {
+        const def = tt?.content?.items?.get?.(itemId);
+        if (!def) return;
+        if (!connected || !ws) {
+          showNvMiniToast('Hãy mở kênh Giang Hồ để chia sẻ vật phẩm.');
+          return;
+        }
+        const snap = readPlayerSnapshot();
+        if (snap.rawName && snap.name !== lastJoinedName) {
+          lastJoinedName = snap.name;
+          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+        }
+        const ok = sendJson({
+          type: 'chat',
+          id: snap.id,
+          name: snap.name,
+          realm: snap.realm,
+          text: `[[nv_item:${itemId}]]`,
+        });
+        if (ok) {
+          showNvMiniToast(`Đã đính kèm [${String(def.ten || itemId)}] lên kênh Giang Hồ.`);
+        } else {
+          showNvMiniToast('Hãy mở kênh Giang Hồ để chia sẻ vật phẩm.');
+        }
+      };
+
+      const scanNativeItemTooltips = () => {
+        try {
+          if (typeof document === 'undefined' || !document.querySelectorAll) return;
+          const nodes = document.querySelectorAll('.bnv-tt');
+          for (const el of nodes) {
+            if (!el || el.dataset?.nvShareInjected === '1') continue;
+            const itemId = getNativeItemIdFromEl(el);
+            if (!itemId) continue;
+            el.dataset.nvShareInjected = '1';
+            const btnShare = document.createElement('button');
+            btnShare.type = 'button';
+            btnShare.className = 'nv-item-share-btn';
+            btnShare.textContent = 'Khoe lên kênh';
+            btnShare.addEventListener('click', (e) => {
+              e.stopPropagation();
+              shareItemToChat(itemId);
+            });
+            el.appendChild(btnShare);
+          }
+        } catch {}
+      };
+
       const renderMessages = () => {
         list.textContent = '';
         if (!messages.length) {
@@ -4492,7 +5119,7 @@
           });
           row.appendChild(sender);
           const body = document.createElement('span');
-          body.textContent = String(m.text || '');
+          renderChatTextWithItems(body, String(m.text || ''));
           row.appendChild(body);
           list.appendChild(row);
         }
@@ -6650,14 +7277,21 @@
             sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
           }
         };
-        let ghObsPending = false;
+        let ghObsTimer = 0;
+        const GH_OBS_SELECTOR = '.bnv-tt, .tran-hanh-dong, .hud-hanh-dong, .hud-hang, .hud-khung';
         const runGhObsFlush = () => {
-          ghObsPending = false;
+          ghObsTimer = 0;
           if (!btn.isConnected || !btn.parentElement?.classList.contains('hud-hanh-dong')) {
             mountButtonInHudRow();
           }
           syncPvpAutoButton();
+          scanNativeItemTooltips();
+          nvDiagState.wsOpen = Boolean(connected);
+          nvDiagState.btPhase = String(btState?.status?.campaign?.phase || btState?.status?.phase || '—');
           const stNow = safeState(tt);
+          if (stNow?.run?.nhanVat?.canhGioi !== undefined) {
+            nvDiagState.realm = String(getRealmName(tt, Number(stNow.run.nhanVat.canhGioi)));
+          }
           if (stNow?.run?.tran && !stNow.run.tran._nvPartyInjected) {
             injectPartyIntoSoloCombat(stNow.run.tran);
           }
@@ -6665,14 +7299,39 @@
             syncIdentityIfReady();
           }
         };
-        const ghObs = new MutationObserver(() => {
-          if (ghObsPending) return;
-          ghObsPending = true;
-          if (typeof requestAnimationFrame === 'function') {
-            requestAnimationFrame(() => setTimeout(runGhObsFlush, 150));
-          } else {
-            setTimeout(runGhObsFlush, 150);
+        const ghObs = new MutationObserver((mutations) => {
+          if (document.hidden) return;
+          let relevant = false;
+          let hasTooltip = false;
+          for (let i = 0; i < mutations.length; i++) {
+            const m = mutations[i];
+            const t = m.target;
+            if (t && t.nodeType === 1 && (t.id === 'hud' || t.querySelector?.('#nv-gh-btn'))) {
+              relevant = true;
+            }
+            const added = m.addedNodes;
+            if (added && added.length) {
+              for (let j = 0; j < added.length; j++) {
+                const n = added[j];
+                if (!n || n.nodeType !== 1) continue;
+                if (n.matches?.('.bnv-tt') || n.querySelector?.('.bnv-tt')) {
+                  hasTooltip = true;
+                  relevant = true;
+                  break;
+                }
+                if (!relevant && (n.matches?.(GH_OBS_SELECTOR) || n.querySelector?.(GH_OBS_SELECTOR))) {
+                  relevant = true;
+                }
+              }
+            }
+            if (hasTooltip) break;
           }
+          if (hasTooltip) {
+            try { scanNativeItemTooltips(); } catch {}
+          }
+          if (!relevant) return;
+          if (ghObsTimer) clearTimeout(ghObsTimer);
+          ghObsTimer = setTimeout(runGhObsFlush, 180);
         });
         ghObs.observe(obsRoot, { childList: true, subtree: true });
         tt.__nvGiangHoObs = ghObs;
@@ -6822,6 +7481,17 @@
           color: var(--muc, #2b2b2b);
           margin: 0 0 4px;
         }
+        #nv-nhan-gioi-pane .nv-ng-log-guide {
+          margin: 6px 0 2px;
+          padding: 5px 8px;
+          background: rgba(181, 151, 109, 0.14);
+          border-left: 2px solid #9d6f3d;
+          border-radius: 3px;
+          font-size: calc(12px * var(--co-chu, 1));
+          line-height: 1.5;
+          color: var(--muc, #2b2b2b);
+          word-break: break-word;
+        }
         #nv-nhan-gioi-pane .nv-ng-donate-qr {
           display: block;
           margin: 10px auto;
@@ -6893,6 +7563,17 @@
       const pane = document.createElement('div');
       pane.id = 'nv-nhan-gioi-pane';
 
+      const addGuide = (parent, guide) => {
+        if (!guide) return;
+        const g = document.createElement('div');
+        g.className = 'nv-ng-log-guide';
+        const b = document.createElement('b');
+        b.textContent = 'Cách chơi: ';
+        g.appendChild(b);
+        g.appendChild(document.createTextNode(guide));
+        parent.appendChild(g);
+      };
+
       pane.appendChild(makeSection('Lịch sử cập nhật', true, (body) => {
         NV_MAP_CHANGELOG.forEach((entry, idx) => {
           if (idx === 0) {
@@ -6901,15 +7582,32 @@
             h.textContent = entry.date ? `${entry.version} · ${entry.date}` : entry.version;
             body.appendChild(h);
             addBullets(body, entry.items);
+            addGuide(body, entry.guide);
           } else {
             body.appendChild(makeSection(
               entry.date ? `${entry.version} · ${entry.date}` : entry.version,
               Boolean(entry.open),
-              (sub) => addBullets(sub, entry.items)
+              (sub) => {
+                addBullets(sub, entry.items);
+                addGuide(sub, entry.guide);
+              }
             ));
           }
         });
       }));
+
+      const diagRow = document.createElement('div');
+      diagRow.style.cssText = 'display:flex;justify-content:flex-end;margin:6px 0 2px;';
+      const diagCopyBtn = document.createElement('button');
+      diagCopyBtn.type = 'button';
+      diagCopyBtn.className = 'nv-gh-diag-btn';
+      diagCopyBtn.textContent = 'Sao chép báo lỗi';
+      diagCopyBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        copyNvDiagReport();
+      });
+      diagRow.appendChild(diagCopyBtn);
+      pane.appendChild(diagRow);
 
       pane.appendChild(makeSection('Giới thiệu Nam Việt Châu', true, (body) => {
         addBullets(body, [
@@ -6918,47 +7616,6 @@
           {
             label: 'Kế thừa trọn vẹn trò chơi & bản cập nhật mới: ',
             text: 'bản mở rộng giữ nguyên và tương thích đầy đủ với các tính năng sẵn có. Khi trò chơi có cập nhật nội dung hay tính năng mới, bạn vẫn tiếp tục tận hưởng trọn vẹn song song với toàn bộ thế giới Nam Việt Châu.',
-          },
-        ]);
-      }));
-
-      pane.appendChild(makeSection('Cẩm nang cách chơi (v1.0.0 → v1.7.1)', false, (body) => {
-        addBullets(body, [
-          {
-            label: 'Bản đồ Nam Việt & Khởi đầu (v1.0.0 → v1.7.0): ',
-            text: '5 vùng liền mạch (Đại Việt Cổ Quốc, Hoan Châu Thuận Hóa, Đại Ngàn Tây Nguyên, Gia Định Cửu Long, Nam Hải Hải Đảo) nối qua 12 tuyến hải trình tới Hoàng Sa – Trường Sa. Vùng xuất phát Phàm Nhân đã được cân bằng thông thoáng để đạo hữu mới yên tâm rèn luyện, tích lũy Linh thạch quanh thôn, trấn, thành, kinh đô rồi mở rộng hành trình khi đủ tu vi.',
-          },
-          {
-            label: 'Nhiệm vụ, Kỳ ngộ & Chuỗi cốt truyện: ',
-            text: '607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ) và 113 chuỗi nhiệm vụ rải khắp kinh đô, phường thị, tông môn, bí cảnh, di tích và hải đảo. Khi du ngoạn, bế quan hoặc dự lễ hội vùng miền (Đêm Dài, Đăng hội Lưu Liên, Hội Rước Thần, Triều Khư), bạn sẽ gặp các cơ duyên nhận Linh thạch, Tu vi, đan dược, phù lục và công pháp.',
-          },
-          {
-            label: 'Boss Hoàng Kim & Săn bảo vật: ',
-            text: '104 Boss Hoàng Kim và 264 kẻ địch riêng trấn giữ các vùng đất và hải vực. Hãy xem kỹ cảnh giới khu vực, chuẩn bị pháp khí, đan dược hồi phục, phù lục và kinh mạch trước khi khiêu chiến để săn nguyên liệu hiếm, yêu tài, bí tịch, đan phương và bảo vật quý.',
-          },
-          {
-            label: 'Mục Dã Lão Nhân (Thiên Cơ Lệnh): ',
-            text: '207 nhiệm vụ (thu thập đặc sản, cung ứng đan phù, săn yêu, dò la bí cảnh/địa danh, mật thư đường biển, hộ tống). Nhấn trực tiếp thanh tiến độ trên bản đồ để xem hướng dẫn, hoàn thành theo 12 mốc chuỗi lớn + 2 mốc chu kỳ và đổi 7 món bảo vật riêng.',
-          },
-          {
-            label: 'Cửu Trùng Huyền Tháp: ',
-            text: '3 bậc (Hạ – Trung – Thượng) cùng chế độ vượt tháp vô tận, 7 hệ hộ tháp. Dùng Phá Ải Lệnh để khiêu chiến (thua hoàn trả 1 lệnh), vượt tầng Tinh Anh lẻ (5, 15, 25…) nhận thêm Phá Ải Lệnh; hạ Thủ Lĩnh được chọn 1 trong 3 đạo vận (Kiếm Tâm / Huyền Giáp / Tụ Bảo). Tích Tinh Thạch đổi 15 bảo vật quý ngay trong giao diện tháp.',
-          },
-          {
-            label: 'Sơn Hà Tàng Bảo Đồ: ',
-            text: 'Ghép 4 mảnh chính và 3 mảnh vùng thành 7 bản đồ chia 3 bậc. Dùng đúng bản đồ từ hành trang để dò 90 điểm đào kho báu (kèm 2 loại hạp bảo vật). Mỗi 10 lần khai quật kích hoạt Cơ duyên địa mạch cùng phúc duyên riêng theo 5 vùng Nam Việt.',
-          },
-          {
-            label: 'Ba Đại Cảnh Giới mới & Ba Phẩm Cấp mới: ',
-            text: 'Luyện Hư (thọ 4.500 năm, 12.000 tu vi/tiểu cảnh, đột phá 4% — Hư phẩm), Hợp Thể (thọ 9.000 năm, 32.000 tu vi/tiểu cảnh, đột phá 3% — Đạo phẩm) và Đại Thừa (thọ 18.000 năm, 80.000 tu vi/tiểu cảnh, đột phá 2% — Thượng Tiên phẩm). Tích đủ đan đột phá và mở rộng kinh mạch (117 bộ kinh mạch, dị hỏa, pháp bảo bản mệnh, 70 chiêu thức mới) để vượt Thiên Kiếp Đại Thừa.',
-          },
-          {
-            label: 'Kênh Giang Hồ & Tương tác đạo hữu (v1.2.0 → v1.7.1): ',
-            text: 'Nút Giang Hồ báo số tin chưa đọc (tối đa 99+) khi có tin mới ở kênh chung hoặc mật đàm và tự xóa khi mở xem. Chạm tên đạo hữu để nhắn mật; mời Tỉ thí giao hữu trên lôi đài gốc (nút Tự & Kết lượt, không tốc chiến, không mất đồ/khí huyết/thọ nguyên thật); Mời đội tối đa 3 đồng hành; Trao đổi 2 bước (Sẵn sàng → Trao đổi, cấm giao dịch vật phẩm Bất diệt mang sang kiếp mới); xem Hồ Sơ (Căn cơ & Kinh mạch đồng bộ như trong game).',
-          },
-          {
-            label: 'Bạch Đằng Thủy Chiến & Quân Nhu Doanh (v1.7.0 – v1.7.1): ',
-            text: 'Mở từ Trúc Cơ trở lên, 2 đợt mỗi ngày theo giờ Việt Nam: 11:00–11:10 (mở báo danh 10:55) và 21:00–21:10 (mở báo danh 20:55), hết giờ tự khóa nút thành Chờ đợt kế. Giao chiến trên lôi đài Tỉ thí gốc với đầy đủ công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục; bóng đối thủ giữ đủ chiến lực thật. Hai phe có quần hùng 25 vs 25 tự giao chiến, Bảng xếp hạng gộp tối đa 20 vị trí kèm huy hiệu Thưởng Đầu. Nhận Điểm Chiến Trường (300 / 220 / 170 / 110 / 50, cộng 30 điểm cho phe thắng) đổi 49 bảo vật độc quyền tại Quân Nhu Doanh.',
           },
         ]);
       }));
@@ -18139,18 +18796,7 @@ const patchLegacyCountryRefs = (mod) => {
 
         // Thứ tự lớp từ dưới lên trên (nằm dưới screenLayer/slots/labels của game)
         const territoryContainer = createLayerContainer(pixi, 'nam_viet_territory', 10);
-        const mistContainer = createLayerContainer(pixi, 'nam_viet_mist', 20);
-        const creaturesContainer = createLayerContainer(pixi, 'nam_viet_creatures', 30);
-        const atmosphereContainer = createLayerContainer(pixi, 'nam_viet_atmosphere', 40);
-        const cloudsContainer = createLayerContainer(pixi, 'nam_viet_clouds', 50);
-
-        layer.addChild(
-          territoryContainer,
-          mistContainer,
-          creaturesContainer,
-          atmosphereContainer,
-          cloudsContainer
-        );
+        layer.addChild(territoryContainer);
 
         let territoryDrawn = drawFactionTerritories(pixi, territoryContainer, resolveDiaDanh(ttApi, tt));
         if (!territoryDrawn && typeof ttApi?.subscribe === 'function') {
@@ -18168,12 +18814,38 @@ const patchLegacyCountryRefs = (mod) => {
           });
         }
 
+        const isMapFxEnabled = () => {
+          try {
+            return typeof localStorage !== 'undefined' && localStorage.getItem('nv_map_fx') === '1';
+          } catch {
+            return false;
+          }
+        };
+        const computeIsMobilePerf = () => (typeof window !== 'undefined' && ((window.innerWidth || 9999) <= 768 || Boolean(window.matchMedia?.('(pointer: coarse)')?.matches)));
+
+        // Mặc định TẮT hiệu ứng chuyển động trên bản đồ để mượt trên cả PC lẫn di động;
+        // Lược bỏ hẳn đom đóm (motes), đàn hạc (flocks) và sinh vật biển (seaCreatures).
+        if (!isMapFxEnabled() || computeIsMobilePerf()) {
+          return () => {
+            destroyed = true;
+            if (typeof unsubWorld === 'function') {
+              try {
+                unsubWorld();
+              } catch {
+                // Bỏ qua nếu unsubscribe đã lỗi
+              }
+              unsubWorld = null;
+            }
+          };
+        }
+
+        const mistContainer = createLayerContainer(pixi, 'nam_viet_mist', 20);
+        const cloudsContainer = createLayerContainer(pixi, 'nam_viet_clouds', 50);
+        layer.addChild(mistContainer, cloudsContainer);
+
         const clouds = createDriftingClouds(pixi, cloudsContainer);
         const mists = createMountainAndSeaMist(pixi, mistContainer);
-        const motes = createAtmosphereMotes(pixi, atmosphereContainer);
-        const { flocks, seaCreatures } = createCreatures(pixi, creaturesContainer);
 
-        const computeIsMobilePerf = () => (typeof window !== 'undefined' && ((window.innerWidth || 9999) <= 768 || Boolean(window.matchMedia?.('(pointer: coarse)')?.matches)));
         let cachedIsMobilePerf = computeIsMobilePerf();
         const onViewportChange = () => {
           cachedIsMobilePerf = computeIsMobilePerf();
@@ -18190,64 +18862,18 @@ const patchLegacyCountryRefs = (mod) => {
           if (document.hidden) return true;
           if (now - lastOverlayCheck < 1000) return cachedOverlayOpen;
           lastOverlayCheck = now;
-          cachedOverlayOpen = document.querySelector('[role="dialog"]') !== null;
+          cachedOverlayOpen = document.querySelector(
+            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open'
+          ) !== null;
           return cachedOverlayOpen;
         };
-        let lastCreatureDraw = 0;
 
-        const updateMotes = (t) => {
-          const stageScale = resolveViewportScale(layer, mapApi, ttApi);
-          const invScale = 1 / Math.max(0.6, Math.min(4.0, stageScale));
-          const compensatedScale = Math.pow(invScale, 0.85);
-          const breezeX = Math.sin(t * 0.11) * 7.5;
-          const breezeY = Math.cos(t * 0.09 + 0.8) * 4.5;
-          const mobile = isMobilePerf();
-          const activeCount = mobile ? Math.min(motes.length, 6) : motes.length;
-          for (let i = activeCount; i < motes.length; i++) {
-            motes[i].gfx.visible = false;
-          }
-
-          for (let i = 0; i < activeCount; i++) {
-            motes[i].gfx.visible = true;
-            const p = motes[i];
-            // Chuyển động hữu cơ đa điều hòa + luồng gió nhẹ
-            const wx =
-              Math.sin(t * p.freq1 + p.phase) * 0.55 +
-              Math.cos(t * p.freq2 + p.phase2) * 0.30 +
-              Math.sin(t * p.freq3 + p.phase3) * 0.15;
-            const wy =
-              Math.cos(t * p.freq1 * 0.92 + p.phase2) * 0.52 +
-              Math.sin(t * p.freq2 * 1.07 + p.phase3) * 0.33 +
-              Math.cos(t * p.freq3 * 0.88 + p.phase) * 0.15;
-
-            p.gfx.x = p.baseX + wx * p.driftX + breezeX * 0.55 + Math.sin(t * 0.08 + p.phase) * p.windBiasX;
-            p.gfx.y = p.baseY + wy * p.driftY + breezeY * 0.55 + Math.cos(t * 0.07 + p.phase2) * p.windBiasY;
-
-            // Chu kỳ sáng dần - tắt dần không đồng bộ, có quãng nghỉ tối tự nhiên như đom đóm thật
-            const rawWave =
-              Math.sin(t * p.twinkleFreq + p.phase) +
-              0.42 * Math.sin(t * (p.twinkleFreq * p.twinkleHarmonic) + p.phase2) +
-              0.20 * Math.cos(t * (p.twinkleFreq * 2.63) + p.phase3);
-            const norm = Math.max(0, Math.min(1, (rawWave + 0.25) / 1.65));
-            const glow = Math.pow(norm, 1.85);
-
-            p.gfx.alpha = p.baseAlpha * (0.06 + 0.94 * glow);
-            const s = compensatedScale * p.sizeFactor * (0.90 + 0.16 * glow);
-            p.gfx.scale.set(s, s);
-          }
-        };
-
-        // Vẽ khung hình ban đầu
-        updateMotes(0);
-        for (let i = 0; i < flocks.length; i++) redrawFlock(flocks[i], 0);
-        for (let i = 0; i < seaCreatures.length; i++) redrawSeaCreature(seaCreatures[i], 0);
         mapApi?.requestRender?.();
 
         const step = (now) => {
           if (destroyed || layer.destroyed) return;
           if (layer.visible === false || layer.worldVisible === false) return;
-          const mobile = isMobilePerf();
-          if (mobile) return;
+          if (isMobilePerf() || !isMapFxEnabled()) return;
           if (hasBlockingOverlay(now)) return;
 
           const frameMs = 75;
@@ -18273,37 +18899,6 @@ const patchLegacyCountryRefs = (mod) => {
             const m = mists[i];
             m.gfx.x = m.baseX + Math.sin(simTime * m.speed + m.phase) * m.ampX;
             m.gfx.alpha = m.baseAlpha * (0.78 + 0.22 * Math.sin(simTime * (m.speed * 1.3) + m.phase));
-          }
-
-          // 3. Hạt linh khí / đom đóm tự nhiên (bù trừ zoom + quỹ đạo hữu cơ)
-          updateMotes(simTime);
-
-          // 4. Throttle vẽ lại vector g.clear() cho đàn hạc & sinh vật biển
-          const redrawEvery = mobile ? 280 : 120;
-          const doRedraw = now - lastCreatureDraw >= redrawEvery;
-          if (doRedraw) lastCreatureDraw = now;
-
-          // 4a. Đàn hạc bay chữ V
-          for (let i = 0; i < flocks.length; i++) {
-            const f = flocks[i];
-            f.gfx.x += f.vx * dt;
-            f.gfx.y += f.vy * dt;
-            if (f.gfx.x > MAP_WIDTH + 140) f.gfx.x = -140;
-            if (f.gfx.y < -120) f.gfx.y = MAP_HEIGHT + 100;
-            else if (f.gfx.y > MAP_HEIGHT + 120) f.gfx.y = -100;
-            if (doRedraw) redrawFlock(f, simTime);
-          }
-
-          // 4b. Sinh vật & gợn sóng Biển Đông
-          for (let i = 0; i < seaCreatures.length; i++) {
-            const sc = seaCreatures[i];
-            sc.gfx.x += sc.vx * dt;
-            sc.gfx.y += sc.vy * dt;
-            if (sc.gfx.x < 1620) sc.gfx.x = 2420;
-            else if (sc.gfx.x > 2440) sc.gfx.x = 1640;
-            if (sc.gfx.y < 620) sc.gfx.y = 3320;
-            else if (sc.gfx.y > 3340) sc.gfx.y = 640;
-            if (doRedraw) redrawSeaCreature(sc, simTime);
           }
 
           mapApi?.requestRender?.();

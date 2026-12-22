@@ -9,6 +9,17 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.2]
+
+### Thêm mới
+- **Đính kèm vật phẩm lên kênh Giang Hồ kiểu võ lâm**: bấm vào vật phẩm bất kỳ (trong túi đồ hoặc trên kinh mạch) rồi bấm **Khoe lên kênh** để gửi thẻ `[Tên vật phẩm]` theo màu phẩm cấp lên kênh chung; đạo hữu khác bấm vào thẻ có thể xem đầy đủ thông tin vật phẩm như trong túi đồ (tác dụng, chiêu thức, hiệu ứng riêng, hệ số, mô tả).
+- **Nút Sao chép báo lỗi nhanh**: gắn sẵn trong thẻ **Nam Việt** và thanh trên của bảng **Giang Hồ** — bấm 1 lần là sao chép bản tóm tắt lỗi ngắn gọn vài dòng để gửi báo lỗi tiện lợi trên điện thoại.
+
+### Thay đổi
+- **Tối ưu độ mượt khi du ngoạn bản đồ**: lược bỏ các hiệu ứng đom đóm, đàn hạc, sinh vật biển tự vẽ nặng và giảm tải cập nhật giao diện nền (ngừng vẽ bản đồ ngầm khi mở bảng *Giang Hồ*, *Bạch Đằng* hoặc *Trao đổi*).
+
+**Cách chơi:** Bấm vào vật phẩm bất kỳ (trong túi đồ hoặc trên kinh mạch) rồi chọn **Khoe lên kênh** để gửi thẻ tên theo màu phẩm cấp lên kênh *Giang Hồ*; chạm vào thẻ để xem đầy đủ chi tiết như trong túi đồ. Khi gặp trục trặc, bấm nút **Sao chép báo lỗi** trong thẻ *Nam Việt* hoặc thanh trên bảng *Giang Hồ* để chép nhanh vài dòng tóm tắt.
+
 ## [1.7.1]
 
 ### Thêm mới
@@ -25,6 +36,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 - **Đồng bộ hiển thị Kinh mạch người chơi khác**: hồ sơ đạo hữu giờ hiển thị đúng hình nhân ngồi thiền, lưới ô vuông, chấm huyệt vàng và đúng hình dạng các mảnh pháp khí (không còn phóng to hay che khuất ô Đan điền).
 - **Tên môn phái tiếng Việt rõ ràng & khóa nút ngoài giờ**: hiển thị đầy đủ tên môn phái, thế lực, không lộ mã lạ; tự khóa nút thành **Chờ đợt kế** khi hết giờ giao tranh, đồng thời chống gửi trùng và giữ an toàn kết quả trận khi mạng chập chờn.
 
+**Cách chơi:** Chưa mở bảng mà có tin mới thì nút *Giang Hồ* hiện số chưa đọc (tối đa `99+`) và tự xóa khi mở xem. Vật phẩm *Bất diệt* không thể đưa vào bàn trao đổi. Vào **Bạch Đằng Thủy Chiến** sẽ đánh trên lôi đài Tỉ thí gốc bằng đủ công pháp, pháp bảo, kinh mạch, dị hỏa, linh thú, đan dược và phù lục (nút **Tự** & **Kết lượt**, không tốc chiến).
+
 ## [1.7.0]
 
 ### Thêm mới
@@ -36,6 +49,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 
 ### Sửa lỗi
 - Cân bằng lại vùng xuất phát tân thủ Phàm Nhân: hạ độ nguy hiểm ở các điểm khởi đầu và nới thoáng các ô lân cận để đạo hữu mới không bị vây kín trong tử địa.
+
+**Cách chơi:** Từ cảnh giới **Trúc Cơ** trở lên, vào báo danh **Bạch Đằng Thủy Chiến** ở 2 khung giờ Việt Nam (`10:55` mở báo danh cho đợt `11:00–11:10`; `20:55` mở báo danh cho đợt `21:00–21:10`). Tích **Điểm Chiến Trường** đổi **49 bảo vật độc quyền** tại *Quân Nhu Doanh*. Tân thủ Phàm Nhân có thể yên tâm khởi đầu quanh các vùng đất đã được nới thoáng.
 
 ## [1.6.4]
 
@@ -53,12 +68,16 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 - **Cửu Trùng Huyền Tháp**: bổ sung thưởng **Phá Ải Lệnh** ở các tầng Tinh Anh lẻ (5, 15, 25...) và mở chọn **3 đạo vận** (**Kiếm Tâm** / **Huyền Giáp** / **Tụ Bảo**) sau mỗi lần vượt ải Thủ Lĩnh.
 - **Sơn Hà Tàng Bảo Đồ**: bổ sung **Cơ duyên địa mạch** mỗi 10 lần khai quật, phúc duyên riêng theo địa vực 5 nước Nam Việt, và tự động điều chỉnh sức mạnh quái hộ bảo bậc sơ khi tu sĩ đạt cảnh giới cao.
 
+**Cách chơi:** Khi leo **Cửu Trùng Huyền Tháp**, canh các tầng Tinh Anh lẻ (`5, 15, 25…`) để kiếm thêm *Phá Ải Lệnh* và chọn **1 trong 3 đạo vận** (*Kiếm Tâm* / *Huyền Giáp* / *Tụ Bảo*) sau mỗi ải Thủ Lĩnh. Với **Sơn Hà Tàng Bảo Đồ**, dùng đúng bản đồ trong hành trang để mở kho báu và đón *Cơ duyên địa mạch* mỗi 10 lần khai quật.
+
 ## [1.6.3]
 
 ### Sửa lỗi
 - Sửa lỗi đứng trận khi vào giao tranh cùng đồng đội ở tính năng **Mời đội**.
 - Hiển thị đúng chân dung thủy mặc và hình tượng tu sĩ của đồng đội trên thanh lượt và sân đấu.
 - Khắc phục cảnh báo nạp dữ liệu địa điểm khi khởi động bản đồ.
+
+**Cách chơi:** Chạm tên đạo hữu trong *Giang Hồ* để **Mời đội**, cùng đồng hành bước vào trận chiến đơn với chân dung và thanh lượt đầy đủ mà không còn bị đứng trận.
 
 ## [1.6.2]
 
@@ -67,6 +86,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 
 ### Sửa lỗi
 - Sửa lỗi thanh lời mời **Mời đội** và **Trao đổi** không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời **Tỉ thí**.
+
+**Cách chơi:** Khi có lời mời **Mời đội** hoặc **Trao đổi**, khung *Giang Hồ* sẽ tự mở để bạn chấp nhận ngay mà không làm mất lời mời **Tỉ thí**. Nhãn cạnh tên trong *Giang Hồ* và *Hồ Sơ* giúp nhận biết nhân vật từng mở bảng thử nghiệm hoặc có biến động bất thường.
 
 ## [1.6.1]
 
@@ -77,11 +98,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Sửa lỗi
 - Sửa lỗi khung **Trao đổi** không hiển thị danh sách vật phẩm và không thể xác nhận khi túi có đồ.
 
+**Cách chơi:** Trong **Trao đổi**, kiểm tra kỹ số lượng vật phẩm và Linh thạch trước khi bấm xác nhận; trên thanh **Đội hình** có thể theo dõi ngay Khí huyết của từng đồng đội.
+
 ## [1.6.0]
 
 ### Thêm mới
 - Bổ sung tính năng **Mời đội** trong Kênh Thế Giới Giang Hồ — rủ đạo hữu khác cùng lập đội (tối đa 3 đồng hành) để sát cánh trong các trận chiến đơn.
 - Bổ sung tính năng **Trao đổi** vật phẩm và Linh thạch giữa hai đạo hữu với 2 bước xác nhận **Sẵn sàng** và **Trao đổi**, tự động khóa lại khi có chỉnh sửa.
+
+**Cách chơi:** Mở **Giang Hồ**, chạm tên đạo hữu để **Mời đội** (tối đa 3 đồng hành) hoặc mở bàn **Trao đổi** qua 2 bước **Sẵn sàng** → **Trao đổi** (tự mở khóa nếu có chỉnh sửa).
 
 ## [1.5.3]
 
@@ -90,6 +115,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 
 ### Sửa lỗi
 - Sửa lỗi nút **Tự** (tự động giao đấu) bị ẩn trên màn hình máy tính khi vào Tỉ thí giao hữu.
+
+**Cách chơi:** Khi **Tỉ thí giao hữu** trên máy tính, bấm nút **Tự** để bật/tắt tự động ra chiêu từng lượt; mở **Hồ Sơ** để xem lưới *Kinh mạch* rộng rãi hơn.
 
 ## [1.5.2]
 
@@ -101,6 +128,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 - Sửa hiển thị biểu tượng cho các công pháp, tâm pháp như Dẫn Khí Quyết trong lưới Kinh mạch của Hồ Sơ.
 - Hiển thị đúng tên tiếng Việt của Xuất thân, Thể chất, Linh căn, Đạo thống và Đạo lộ trong mục Căn cơ.
 
+**Cách chơi:** Vào **Tỉ thí giao hữu** để tự động giao đấu theo từng lượt (có thể tắt **Tự** bất kỳ lúc nào, không có tốc chiến); mở **Hồ Sơ → Căn cơ** để xem rõ tên tiếng Việt của xuất thân, thể chất, linh căn, đạo thống và đạo lộ.
+
 ## [1.5.1]
 
 ### Thêm mới
@@ -108,6 +137,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 
 ### Sửa lỗi
 - Sửa lỗi hiển thị lưới Kinh mạch 9×9 trong Hồ Sơ — hiện đủ ô màu hệ, huyệt **丹** trung tâm, vị trí và biểu tượng từng món đồ đã khảm.
+
+**Cách chơi:** Mở **Hồ Sơ → Kinh mạch** để quan sát lưới huyệt đạo 9×9 cùng huyệt Đan điền trung tâm; trong **Tỉ thí**, dùng nút **Tự** để nhân vật tự ra chiêu mỗi lượt.
 
 ## [1.5.0]
 
@@ -118,11 +149,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Sửa lỗi
 - Khắc phục lỗi nút **Bắt đầu** không sáng khi đối phương đã bấm **Sẵn sàng** trong lôi đài **Tỉ thí giao hữu**.
 
+**Cách chơi:** Chạm tên đạo hữu trong *Giang Hồ* → mở **Hồ Sơ** giấy cổ 2 thẻ (*Căn cơ* | *Kinh mạch*) và chạm từng bảo vật ở dải *Trang bị* để xem chi tiết. Trong lôi đài **Tỉ thí**, chờ đối phương bấm **Sẵn sàng** rồi nhấn **Bắt đầu**.
+
 ## [1.4.1]
 
 ### Thay đổi
 - Mở thẳng lôi đài **Tỉ thí giao hữu** theo đúng màn giao chiến thủy mặc của trò chơi gốc (giữ trọn hiệu ứng chiêu thức, lượt đánh và không mất đồ hay thương thế).
 - Tự động thu gọn khung truyền âm khi bước vào lôi đài để quan sát trọn vẹn trận đấu.
+
+**Cách chơi:** Khi **Tỉ thí giao hữu**, khung truyền âm tự thu gọn để bạn theo dõi trọn vẹn lôi đài thủy mặc của trò chơi mà không mất đồ hay thương thế.
 
 ## [1.4.0]
 
@@ -133,11 +168,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Sửa lỗi
 - Sửa hiển thị phẩm cấp bảo vật (**Phàm**, **Hoàng**, **Huyền**, **Địa**, **Thiên**, **Tiên**, **Hư**, **Đạo**, **Thượng Tiên phẩm**) cho chính xác.
 
+**Cách chơi:** Vào **Hồ Sơ** đạo hữu để xem *Căn cơ* và *Kinh mạch* (chỉ xem, chạm vào mảnh đã khảm để mở thẻ chi tiết) và gửi lời mời **Tỉ thí giao hữu** an toàn.
+
 ## [1.3.0]
 
 ### Thêm mới
 - Nâng cấp **Hồ Sơ** đạo hữu: chạm trực tiếp vào từng **Mảnh đã khảm** trong **Kinh mạch** để xem nhanh phẩm cấp, hệ, thuộc tính thực tế và mô tả.
 - Cải tiến **Tỉ thí giao hữu** bám sát chỉ số thực chiến và bổ sung chế độ **Tự động** theo nhịp để vừa giao đấu vừa theo dõi trọn vẹn diễn biến.
+
+**Cách chơi:** Trong **Hồ Sơ → Kinh mạch**, chạm thẳng vào từng mảnh đã khảm để xem phẩm cấp, hệ, thuộc tính và mô tả; bật chế độ **Tự động** trong **Tỉ thí** để vừa đấu vừa theo dõi diễn biến.
 
 ## [1.2.0]
 
@@ -146,11 +185,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 - Nâng cấp **Hồ Sơ** đạo hữu: hiển thị đầy đủ tiểu cảnh giới, toàn bộ chiêu thức, các vật phẩm đã khảm trong **Kinh mạch**, **Ngự linh** và chiến tích tỉ thí.
 - Ẩn nhãn cảnh giới trên dòng trò chuyện để khung truyền âm gọn gàng; xem cảnh giới đầy đủ trong **Hồ Sơ**.
 
+**Cách chơi:** Mở **Giang Hồ** → chạm tên đạo hữu để mời **Tỉ thí giao hữu** theo lượt (không ảnh hưởng sinh tử hay hành trang chính) hoặc xem đầy đủ tiểu cảnh giới, chiêu thức, kinh mạch và ngự linh trong **Hồ Sơ**.
+
 ## [1.1.2]
 
 ### Sửa lỗi
 - Khắc phục lỗi hồ sơ đạo hữu hiển thị thiếu chỉ số khi xem thông tin trong **Kênh Thế Giới (Giang Hồ)**.
 - Hiển thị đầy đủ **Khí huyết**, **Pháp lực**, **Tốc độ**, **Hộ thể**, **Linh lực**, **Chiêu thức**, **Kinh mạch** và **Ngự linh**.
+
+**Cách chơi:** Chạm tên đạo hữu trong *Giang Hồ* để xem đầy đủ *Khí huyết, Pháp lực, Tốc độ, Hộ thể, Linh lực, Chiêu thức, Kinh mạch* và *Ngự linh*.
 
 ## [1.1.1]
 
@@ -160,12 +203,16 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 - Chuyển nút **Giang Hồ** lên cùng hàng với **Bế quan**, **Đột phá**, **Luyện chế** để không che thanh thao tác bản đồ.
 - Khắc phục lỗi hiển thị nhầm tên "Đạo hữu" và thêm mã định danh `#XXXX` cố định bên cạnh tên để tránh trùng đạo hiệu.
 
+**Cách chơi:** Bấm nút **Giang Hồ** trên cùng hàng với *Bế quan, Đột phá, Luyện chế* để trò chuyện hoặc nhắn mật riêng (dựa vào mã định danh `#XXXX` cạnh tên để tránh trùng đạo hiệu).
+
 ## [1.1.0]
 
 ### Thêm mới
 - Khai mở **Kênh Thế Giới (Giang Hồ)** — các đạo hữu Nam Việt nay có thể truyền âm trò chuyện, xem thông tin và nhắn mật ngay trong giao diện game.
 - Chạm vào tên đạo hữu trong khung truyền âm để **Xem thông tin** hồ sơ hoặc **Nhắn mật**.
 - Có thể bật hoặc tắt tùy ý trong phần cài đặt bản mở rộng. Chỉ áp dụng riêng cho bản đồ **Nam Việt Tu Tiên**.
+
+**Cách chơi:** Bấm nút **Giang Hồ** để truyền âm trên kênh thế giới Nam Việt; chạm tên đạo hữu để xem hồ sơ hoặc nhắn mật. Có thể bật/tắt tùy ý trong phần cài đặt bản mở rộng.
 
 ## [1.0.1]
 
@@ -174,6 +221,8 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 - Điều chỉnh tỷ lệ đột phá 3 đại cảnh giới mới thành **4% / 3% / 2%**, đồng thời cân đối lại đan phương và đan đột phá.
 - Đóng chênh lệch mua – bán bất hợp lý giữa các vùng miền và **Hắc Thị**, vẫn giữ đặc trưng sản vật từng nơi.
 - Đồng bộ lại phần thưởng **Thiên Cơ Lệnh**, **Cửu Trùng Huyền Tháp** và giá trị ghép mảnh **Sơn Hà Tàng Bảo Đồ**.
+
+**Cách chơi:** Khởi đầu quanh các vùng đất **Nam Việt Châu** để gặp kỳ ngộ, chuỗi nhiệm vụ và lễ hội vùng miền; tích lũy *Linh thạch*, *đan đột phá* đúng phẩm cấp để vượt 3 đại cảnh giới **Luyện Hư (4%) / Hợp Thể (3%) / Đại Thừa (2%)**, đồng thời săn **Boss Hoàng Kim** kiếm nguyên liệu quý.
 
 ## [1.0.0]
 
@@ -186,3 +235,6 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 
 ### Sửa lỗi
 - Khắc phục các lỗi hiển thị trên điện thoại.
+
+**Cách chơi:** Khám phá **5 vùng liền mạch** nối qua **12 tuyến hải trình**, nhấn trực tiếp thanh tiến độ trên bản đồ để làm nhiệm vụ **Mục Dã Lão Nhân**, dùng *Phá Ải Lệnh* leo **Cửu Trùng Huyền Tháp** và ghép **Sơn Hà Tàng Bảo Đồ** đào kho báu.
+

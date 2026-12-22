@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.1-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.2-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -89,9 +89,9 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 
 ---
 
-## Cẩm nang cách chơi toàn tập (từ v1.0.0 đến v1.7.1)
+## Tổng quan tính năng & cách chơi
 
-Dưới đây là cẩm nang tóm gọn giúp tân thủ nắm bắt toàn bộ hành trình từ **Phàm Nhân** đến **Đại Thừa** và mọi hoạt động nổi bật tại **Nam Việt Châu**.
+Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng chủ đề. Hướng dẫn **Cách chơi** chi tiết của từng bản cập nhật nằm ngay dưới mỗi phiên bản trong [Nhật ký cập nhật (CHANGELOG.md)](CHANGELOG.md).
 
 ### 1. Bản đồ Nam Việt & Khởi đầu (từ `v1.0.0`)
 - Thế giới **Nam Việt Châu** gồm **5 vùng liền mạch** (*Đại Việt Cổ Quốc*, *Hoan Châu Thuận Hóa*, *Đại Ngàn Tây Nguyên*, *Gia Định Cửu Long*, *Nam Hải Hải Đảo*) nối liền qua **12 tuyến hải trình** tới Hoàng Sa – Trường Sa.
@@ -130,8 +130,10 @@ Dưới đây là cẩm nang tóm gọn giúp tân thủ nắm bắt toàn bộ 
 - **Đại Thừa** (*thọ nguyên 18.000 năm*, *80.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *2%*) — mở khóa **Thượng Tiên phẩm**.
 - Để tiến xa ở 3 cảnh giới này, hãy tích lũy đủ tu vi, chuẩn bị *đan đột phá* đúng phẩm cấp, đồng thời mở rộng lưới **Kinh mạch** (hơn **117 bộ kinh mạch**, *dị hỏa*, *pháp bảo bản mệnh* và **70 chiêu thức mới**) để đủ sức vượt **Thiên Kiếp Đại Thừa**.
 
-### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.1`)
+### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.2`)
 - **Kênh chung, mật đàm & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; chạm vào tên đạo hữu để nhắn mật hoặc mở lời mời. Khi bạn chưa mở bảng mà có tin nhắn mới ở kênh chung hoặc mật đàm, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
+- **Khoe vật phẩm lên kênh Giang Hồ (`v1.7.2`):** Bấm vào vật phẩm bất kỳ (trong túi đồ hoặc trên kinh mạch) rồi chọn **Khoe lên kênh** để gửi thẻ `[Tên vật phẩm]` theo màu phẩm cấp lên kênh chung. Đạo hữu khác chạm vào thẻ sẽ xem được đầy đủ thông tin vật phẩm như trong túi đồ.
+- **Sao chép báo lỗi nhanh (`v1.7.2`):** Nút gọn gắn sẵn trong thẻ **Nam Việt** và thanh trên của bảng **Giang Hồ** — bấm 1 lần để sao chép bản tóm tắt lỗi ngắn gọn vài dòng, tiện gửi báo lỗi trên điện thoại.
 - **Tỉ thí giao hữu:** Mời đạo hữu so tài trên **lôi đài gốc** của trò chơi với nút **Tự** đánh từng lượt và **Kết lượt** (không có tốc chiến). Hoàn toàn an toàn — không làm mất đồ, khí huyết hay thọ nguyên thật.
 - **Mời đội:** Rủ đạo hữu lập đội tối đa **3 đồng hành** để sát cánh trong các trận chiến đơn; thanh đội hình hiển thị rõ khí huyết của từng thành viên.
 - **Trao đổi:** Đổi *Linh thạch* và vật phẩm qua 2 bước xác nhận **Sẵn sàng** → **Trao đổi** (tự mở khóa lại nếu có chỉnh sửa). **Cấm giao dịch vật phẩm Bất diệt** (vật mang sang kiếp mới) để giữ sự công bằng giữa các kiếp tu luyện.
@@ -143,7 +145,7 @@ Dưới đây là cẩm nang tóm gọn giúp tân thủ nắm bắt toàn bộ 
 - **Quần hùng & Xếp hạng:** Hai phe luôn có **quần hùng `25 vs 25` tự giao chiến** cộng điểm phe sống động; **Bảng xếp hạng gộp** tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.1`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.2`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -154,6 +156,7 @@ Dưới đây là cẩm nang tóm gọn giúp tân thủ nắm bắt toàn bộ 
 | **`v1.6.0 – v1.6.4`** | Thêm **Mời đội**, **Trao đổi** 2 bước xác nhận, đồng bộ game gốc, nâng cấp **Huyền Tháp** (đạo vận, Phá Ải Lệnh) & **Tàng Bảo Đồ** (cơ duyên địa mạch). |
 | **`v1.7.0`** | Ra mắt **Bạch Đằng Thủy Chiến** (`11:00–11:10` & `21:00–21:10`), **Quân Nhu Doanh** (**49 bảo vật độc quyền**), cân bằng vùng xuất phát tân thủ Phàm Nhân. |
 | **`v1.7.1`** | Đưa **Bạch Đằng** lên **lôi đài Tỉ thí gốc**, bóng đối thủ đủ chiến lực thật, đồng bộ **Kinh mạch** người khác, quần hùng `25 vs 25`, BXH 20 vị trí, **nút Giang Hồ báo tin chưa đọc (`99+`)** và **cấm giao dịch vật phẩm Bất diệt**. |
+| **`v1.7.2`** | Thêm **Khoe vật phẩm lên kênh Giang Hồ** (thẻ `[Tên vật phẩm]` theo màu phẩm cấp, chạm để xem chi tiết) và **nút Sao chép báo lỗi nhanh** trong thẻ *Nam Việt* & thanh trên bảng *Giang Hồ*. |
 
 ---
 
