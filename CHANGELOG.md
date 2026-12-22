@@ -9,16 +9,31 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.3]
+
+### Sửa lỗi
+- **Thẻ vật phẩm *Khoe lên kênh***: sửa lỗi mở hộp thông tin và hiển thị đúng phẩm cấp khi bấm vào thẻ vật phẩm trên kênh *Giang Hồ*; sửa thao tác **Khoe lên kênh** không gửi nhầm vật phẩm khi đổi nhanh mục xem.
+- **Huy hiệu tin chưa đọc `99+`**: hiển thị tròn đẹp, cân đối hơn trên màn hình máy tính.
+- **Nút *Sao chép báo lỗi nhanh***: tự làm mới thông tin ngay trước khi chép, đưa lên vị trí dễ thấy hơn và dời thông báo nhỏ để không che nút vào địa danh.
+
+### Thay đổi
+- **Bạch Đằng Thủy Chiến & Quân Nhu Doanh**: bổ sung rõ giờ mở báo danh `10:55 / 20:55` ngay trên giao diện chiến trường và thống nhất tên gọi **Quân Nhu Doanh**.
+- **Nhật ký phiên bản `1.0.0`**: tách nhỏ phần *Cách chơi* cho gọn gàng, dễ đọc hơn.
+- **Tối ưu độ mượt**: gộp bộ theo dõi giao diện và dọn sạch các hiệu ứng thừa còn sót để trò chơi vận hành êm mượt hơn.
+- **Cân bằng giá đổi *Quân Nhu Doanh***: điều chỉnh giá đổi **49 bảo vật độc quyền** dễ tiếp cận hơn từ **Trúc Cơ (`220–650` điểm)** đến **Đại Thừa (`1.550–4.700` điểm)**, tách hợp lý giữa *nguyên liệu, đan dược, phù lục, pháp khí* và *công pháp*.
+
+**Cách chơi:** Chạm thẻ `[Tên vật phẩm]` trên kênh *Giang Hồ* để xem đúng phẩm cấp và chi tiết món đồ. Khi cần hỗ trợ, bấm **Sao chép báo lỗi** để lấy bản tóm tắt mới nhất (3 dòng). Xem giờ mở báo danh `10:55 / 20:55` ngay trong giao diện **Bạch Đằng Thủy Chiến** và đổi bảo vật tại **Quân Nhu Doanh**.
+
 ## [1.7.2]
 
 ### Thêm mới
 - **Đính kèm vật phẩm lên kênh Giang Hồ kiểu võ lâm**: bấm vào vật phẩm bất kỳ (trong túi đồ hoặc trên kinh mạch) rồi bấm **Khoe lên kênh** để gửi thẻ `[Tên vật phẩm]` theo màu phẩm cấp lên kênh chung; đạo hữu khác bấm vào thẻ có thể xem đầy đủ thông tin vật phẩm như trong túi đồ (tác dụng, chiêu thức, hiệu ứng riêng, hệ số, mô tả).
-- **Nút Sao chép báo lỗi nhanh**: gắn sẵn trong thẻ **Nam Việt** và thanh trên của bảng **Giang Hồ** — bấm 1 lần là sao chép bản tóm tắt lỗi ngắn gọn vài dòng để gửi báo lỗi tiện lợi trên điện thoại.
+- **Nút Sao chép báo lỗi nhanh**: gắn sẵn trong thẻ **Nam Việt** và thanh trên của bảng **Giang Hồ** — bấm 1 lần là sao chép bản tóm tắt lỗi ngắn gọn 3 dòng để gửi báo lỗi tiện lợi trên điện thoại.
 
 ### Thay đổi
 - **Tối ưu độ mượt khi du ngoạn bản đồ**: lược bỏ các hiệu ứng đom đóm, đàn hạc, sinh vật biển tự vẽ nặng và giảm tải cập nhật giao diện nền (ngừng vẽ bản đồ ngầm khi mở bảng *Giang Hồ*, *Bạch Đằng* hoặc *Trao đổi*).
 
-**Cách chơi:** Bấm vào vật phẩm bất kỳ (trong túi đồ hoặc trên kinh mạch) rồi chọn **Khoe lên kênh** để gửi thẻ tên theo màu phẩm cấp lên kênh *Giang Hồ*; chạm vào thẻ để xem đầy đủ chi tiết như trong túi đồ. Khi gặp trục trặc, bấm nút **Sao chép báo lỗi** trong thẻ *Nam Việt* hoặc thanh trên bảng *Giang Hồ* để chép nhanh vài dòng tóm tắt.
+**Cách chơi:** Bấm vào vật phẩm bất kỳ (trong túi đồ hoặc trên kinh mạch) rồi chọn **Khoe lên kênh** để gửi thẻ tên theo màu phẩm cấp lên kênh *Giang Hồ*; chạm vào thẻ để xem đầy đủ chi tiết như trong túi đồ. Khi gặp trục trặc, bấm nút **Sao chép báo lỗi** trong thẻ *Nam Việt* hoặc thanh trên bảng *Giang Hồ* để chép nhanh 3 dòng tóm tắt.
 
 ## [1.7.1]
 
@@ -57,7 +72,7 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Thay đổi
 - Đồng bộ **24 mục** vật phẩm, sự kiện và vùng đất với bản cập nhật mới nhất của game gốc (giữ nguyên toàn bộ địa danh và thế lực Nam Việt).
 - Tự động kế thừa hiệu ứng không khí bản đồ mới (**Đêm Dài**), cân bằng bị động 5 bộ công pháp, nhãn chướng ngại ở 12 kỳ ngộ và nhánh dự phòng khi công phá tông môn.
-- Kiểm chứng toàn bộ tính năng **Giang Hồ**, **Tỉ thí**, **Mời đội**, **Trao đổi** và nhãn **DevPanel / Cheat** hoạt động ổn định trên bản game mới.
+- Kiểm chứng toàn bộ tính năng **Giang Hồ**, **Tỉ thí**, **Mời đội**, **Trao đổi** và nhãn **Thiên Công Ấn / Bất Thường** hoạt động ổn định trên bản game mới.
 
 ### Sửa lỗi
 - Cân bằng lại **Cửu Trùng Huyền Tháp** (sức mạnh thủ vệ từng tầng, thần pháp và phần thưởng Linh thạch, Tu vi theo cảnh giới), đảm bảo khiêu chiến và leo tầng mượt mà.
@@ -82,7 +97,7 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ## [1.6.2]
 
 ### Thêm mới
-- Hiển thị nhãn **DevPanel** (khi nhân vật từng mở bảng thử nghiệm) và **Cheat** (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.
+- Hiển thị nhãn **Thiên Công Ấn** (khi nhân vật từng mở bảng thử nghiệm) và **Bất Thường** (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.
 
 ### Sửa lỗi
 - Sửa lỗi thanh lời mời **Mời đội** và **Trao đổi** không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời **Tỉ thí**.

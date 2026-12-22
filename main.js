@@ -23,6 +23,141 @@
     return FALLBACK_REALM_NAMES[idx] ?? `Cảnh giới ${idx}`;
   };
 
+  const GRADE_SHORT = {
+    pham: 'Phàm', pham_pham: 'Phàm',
+    hoang: 'Hoàng', hoang_pham: 'Hoàng',
+    huyen: 'Huyền', huyen_pham: 'Huyền',
+    dia: 'Địa', dia_pham: 'Địa',
+    thien: 'Thiên', thien_pham: 'Thiên',
+    linh: 'Linh',
+    tien: 'Tiên', tien_pham: 'Tiên',
+    thanh: 'Thánh',
+    than: 'Thần',
+    hu: 'Hư', hu_pham: 'Hư',
+    dao: 'Đạo', dao_pham: 'Đạo',
+    thuong_tien: 'Thượng Tiên', thuong_tien_pham: 'Thượng Tiên',
+  };
+  const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Hư', 'Đạo', 'Thượng Tiên', 'Hư', 'Đạo', 'Thượng Tiên'];
+  const gradeShortOf = (g) => {
+    if (typeof g === 'number' && Number.isFinite(g)) {
+      const idx = Math.floor(g);
+      if (idx >= 1 && idx < GRADE_NUM_SHORT.length) return GRADE_NUM_SHORT[idx];
+      if (idx > 12) return 'Thượng Tiên';
+    }
+    const s = String(g ?? '').trim().toLowerCase();
+    if (/^\d+$/.test(s)) {
+      const idx = Number(s);
+      if (idx >= 1 && idx < GRADE_NUM_SHORT.length) return GRADE_NUM_SHORT[idx];
+      if (idx > 12) return 'Thượng Tiên';
+    }
+    return GRADE_SHORT[s] || '';
+  };
+  const gradeLabelOf = (g) => {
+    const sh = gradeShortOf(g);
+    if (!sh) return '';
+    return /phẩm$/i.test(sh) ? sh : `${sh} phẩm`;
+  };
+  const TYPE_SHORT = {
+    cong_phap: 'Công pháp',
+    phap_khi: 'Pháp khí',
+    phap_bao: 'Pháp bảo',
+    than_thong: 'Thần thông',
+    bi_phap: 'Bí pháp',
+    tran_van: 'Trận văn',
+    linh_phu: 'Linh phù',
+    phu_luc: 'Phù lục',
+    yeu_dan: 'Yêu đan',
+    dan_duoc: 'Đan dược',
+    nguyen_lieu: 'Nguyên liệu',
+  };
+  const ELEM_SHORT = {
+    kim: 'Kim', moc: 'Mộc', thuy: 'Thủy', hoa: 'Hỏa', tho: 'Thổ',
+    loi: 'Lôi', bang: 'Băng', phong: 'Phong', am: 'Ám', vo_sac: 'Vô sắc',
+  };
+  const STAT_LABELS = {
+    khi_huyet: 'Khí huyết',
+    phap_luc: 'Pháp lực',
+    ho_the: 'Hộ thể',
+    than_phap: 'Thân pháp',
+    than_thuc: 'Thần thức',
+    linh_luc: 'Linh lực',
+    can_cot: 'Căn cốt',
+    ngo_tinh: 'Ngộ tính',
+    the_uy_luc: 'Uy lực thể',
+  };
+
+  let nvDiagRefresher = null;
+  const refreshNvDiagState = () => {
+    try {
+      if (typeof nvDiagRefresher === 'function') nvDiagRefresher();
+    } catch {}
+  };
+
+  const nvObsCallbacks = { giangHo: null, nhanGioi: null, theCuc: null };
+  let nvSharedMO = null;
+  let nvTheCucTimer = 0;
+  const ensureSharedObserver = () => {
+    if (nvSharedMO || typeof MutationObserver === 'undefined' || typeof document === 'undefined') return nvSharedMO;
+    const root = document.body || document.getElementById('hud');
+    if (!root) return null;
+    const GH_OBS_SEL = '.bnv-tt, .tran-hanh-dong, .hud-hanh-dong, .hud-hang, .hud-khung';
+    nvSharedMO = new MutationObserver((mutations) => {
+      if (document.hidden) return;
+      let hasTooltip = false;
+      let hasHudKhung = false;
+      let ghRelevant = false;
+      const addedKhungs = [];
+      for (let i = 0; i < mutations.length; i++) {
+        const m = mutations[i];
+        const t = m.target;
+        if (t && t.nodeType === 1 && (t.id === 'hud' || t.querySelector?.('#nv-gh-btn'))) {
+          ghRelevant = true;
+        }
+        const added = m.addedNodes;
+        if (added && added.length) {
+          for (let j = 0; j < added.length; j++) {
+            const n = added[j];
+            if (!n || n.nodeType !== 1) continue;
+            if (n.matches?.('.bnv-tt') || n.querySelector?.('.bnv-tt')) {
+              hasTooltip = true;
+              ghRelevant = true;
+            }
+            if (n.classList?.contains?.('hud-khung')) {
+              hasHudKhung = true;
+              ghRelevant = true;
+              addedKhungs.push(n);
+            } else if (n.querySelectorAll) {
+              const subK = n.querySelectorAll('.hud-khung');
+              if (subK && subK.length) {
+                hasHudKhung = true;
+                ghRelevant = true;
+                for (let k = 0; k < subK.length; k++) addedKhungs.push(subK[k]);
+              }
+            }
+            if (!ghRelevant && (n.matches?.(GH_OBS_SEL) || n.querySelector?.(GH_OBS_SEL))) {
+              ghRelevant = true;
+            }
+          }
+        }
+      }
+      if (nvObsCallbacks.giangHo && (ghRelevant || hasTooltip)) {
+        try { nvObsCallbacks.giangHo({ hasTooltip, ghRelevant }); } catch {}
+      }
+      if (nvObsCallbacks.nhanGioi && hasHudKhung) {
+        try { nvObsCallbacks.nhanGioi(addedKhungs); } catch {}
+      }
+      if (nvObsCallbacks.theCuc && (ghRelevant || hasHudKhung)) {
+        if (nvTheCucTimer) clearTimeout(nvTheCucTimer);
+        nvTheCucTimer = setTimeout(() => {
+          nvTheCucTimer = 0;
+          try { nvObsCallbacks.theCuc(); } catch {}
+        }, 250);
+      }
+    });
+    nvSharedMO.observe(root, { childList: true, subtree: true });
+    return nvSharedMO;
+  };
+
   const syncPlaceDetailsVisibility = (el, visible, openWhenVisible = false) => {
     if (!el) return;
     const apply = () => {
@@ -133,7 +268,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.2', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.3', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -162,7 +297,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.2';
+    const ver = nvDiagState.version || '1.7.3';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -180,7 +315,8 @@
       if (!t) {
         t = document.createElement('div');
         t.id = 'nv-mini-toast';
-        t.style.cssText = 'position:fixed;bottom:76px;left:50%;transform:translateX(-50%);z-index:100020;background:rgba(48,30,18,0.94);color:#f9efe0;border:1px solid #c5a16a;border-radius:8px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,0.3);pointer-events:none;transition:opacity 0.2s;';
+        const isNarrow = typeof window !== 'undefined' && (window.innerWidth || 9999) <= 600;
+        t.style.cssText = `position:fixed;bottom:${isNarrow ? 132 : 76}px;left:50%;transform:translateX(-50%);z-index:100020;background:rgba(48,30,18,0.94);color:#f9efe0;border:1px solid #c5a16a;border-radius:8px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,0.3);pointer-events:none;transition:opacity 0.2s;max-width:calc(100vw - 24px);text-align:center;`;
         document.body.appendChild(t);
       }
       t.textContent = String(msg || '');
@@ -233,9 +369,24 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.2',
+      version: 'v1.7.3',
       date: '',
       open: true,
+      items: [
+        'Hoàn thiện thẻ xem chi tiết vật phẩm đính kèm trên kênh Giang Hồ: hiển thị chuẩn xác loại, hệ, thuộc tính và đủ phẩm cấp từ Phàm đến Thượng Tiên phẩm (bao gồm Hư phẩm, Đạo phẩm, Tiên phẩm, Thượng Tiên phẩm), không còn nhầm lẫn khi khoe vật phẩm mới.',
+        'Khắc phục nút Khoe lên kênh gửi nhầm món cũ khi chuyển nhanh giữa các vật phẩm; ưu tiên nhận diện đúng cả loại lẫn phẩm cấp khi trùng tên.',
+        'Cân chỉnh chấm đỏ số tin chưa đọc ("99+") không bị cắt trên cả máy tính lẫn điện thoại; đưa thông báo nhỏ lên cao hơn trên điện thoại để không che thanh địa điểm.',
+        'Đưa nút Sao chép báo lỗi lên ngay đầu thẻ Nam Việt và tự làm mới tình trạng trước khi chép ở cả hai nơi.',
+        'Hiển thị rõ giờ mở báo danh Bạch Đằng Thủy Chiến (10:55 / 20:55), đổi tên thẻ đổi đồ thành Quân Nhu Doanh (49), hoàn thiện hiển thị ô Đan điền trong Kinh mạch hồ sơ và tách nhỏ phần Cách chơi của bản v1.0.0 cho dễ đọc trên điện thoại.',
+        'Hợp nhất các bộ theo dõi giao diện và dọn bỏ phần vẽ dư thừa để bản đồ vận hành mượt mà, nhẹ nhàng hơn.',
+        'Điều chỉnh lại giá đổi bảo vật Quân Nhu Doanh dễ tiếp cận hơn từ Trúc Cơ (220–650) đến Đại Thừa (1.550–4.700), cân lại giá nguyên liệu và đan dược.',
+      ],
+      guide: 'Mở bất kỳ pháp khí, đan dược hay phù lục nào rồi bấm "Khoe lên kênh" để gửi đúng món đó lên Giang Hồ; khi cần báo trục trặc, bấm "Sao chép báo lỗi" ngay đầu thẻ Nam Việt hoặc nút "Báo lỗi" trên kênh Giang Hồ.',
+    },
+    {
+      version: 'v1.7.2',
+      date: '',
+      open: false,
       items: [
         'Đính kèm vật phẩm lên kênh Thế Giới: khi mở xem bất kỳ pháp khí, đan dược hay bảo vật nào trong túi đồ, bấm "Khoe lên kênh" để gửi thẻ vật phẩm lên kênh Giang Hồ; đạo hữu khác chỉ cần bấm vào tên vật phẩm là xem được đầy đủ chi tiết như trong túi đồ.',
         'Sao chép báo lỗi nhanh: bổ sung nút "Sao chép báo lỗi" trong thẻ Nam Việt và nút "Báo lỗi" ngay trên bảng Giang Hồ để rút gọn thông tin sự cố (3 dòng, không lộ dữ liệu riêng tư), thuận tiện gửi khi cần hỗ trợ.',
@@ -468,7 +619,12 @@
         'Cân bằng lại thưởng Thiên Cơ Lệnh và mở rộng cửa hàng Đổi bảo vật.',
         'Khắc phục các lỗi hiển thị trên điện thoại.',
       ],
-      guide: 'Khám phá 5 vùng liền mạch (Đại Việt Cổ Quốc, Hoan Châu Thuận Hóa, Đại Ngàn Tây Nguyên, Gia Định Cửu Long, Nam Hải Hải Đảo) nối 12 tuyến hải trình tới Hoàng Sa – Trường Sa; vùng khởi đầu Phàm Nhân thông thoáng quanh thôn, trấn, thành, kinh đô. Gặp 607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ), 113 chuỗi nhiệm vụ, lễ hội (Đêm Dài, Đăng hội Lưu Liên, Hội Rước Thần, Triều Khư) và săn 104 Boss Hoàng Kim cùng 264 kẻ địch riêng. Mục Dã Lão Nhân (Thiên Cơ Lệnh): 207 nhiệm vụ, bấm thanh tiến độ trên bản đồ để xem hướng dẫn, 12 mốc chuỗi + 2 chu kỳ, đổi 7 bảo vật. Cửu Trùng Huyền Tháp: 3 bậc Hạ–Trung–Thượng cùng vô tận, 7 hệ hộ tháp, dùng Phá Ải Lệnh (thua hoàn 1), đổi 15 bảo vật. Sơn Hà Tàng Bảo Đồ: ghép 4 mảnh chính + 3 mảnh vùng thành 7 bản đồ 3 bậc, dò 90 điểm đào và 2 loại hạp bảo vật.',
+      guide: [
+        '5 vùng liền mạch (Đại Việt Cổ Quốc, Hoan Châu Thuận Hóa, Đại Ngàn Tây Nguyên, Gia Định Cửu Long, Nam Hải Hải Đảo) nối 12 tuyến hải trình tới Hoàng Sa – Trường Sa; vùng khởi đầu Phàm Nhân thông thoáng quanh thôn, trấn, thành, kinh đô.',
+        '607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ), 113 chuỗi nhiệm vụ, lễ hội (Đêm Dài, Đăng hội Lưu Liên, Hội Rước Thần, Triều Khư); săn 104 Boss Hoàng Kim và 264 kẻ địch riêng.',
+        'Mục Dã Lão Nhân (Thiên Cơ Lệnh): 207 nhiệm vụ, bấm thanh tiến độ trên bản đồ để xem hướng dẫn, 12 mốc chuỗi + 2 chu kỳ, đổi 7 bảo vật.',
+        'Cửu Trùng Huyền Tháp (3 bậc Hạ–Trung–Thượng cùng vô tận, 7 hệ hộ tháp, Phá Ải Lệnh thua hoàn 1, đổi 15 bảo vật) & Sơn Hà Tàng Bảo Đồ (ghép 4 mảnh chính + 3 mảnh vùng thành 7 bản đồ 3 bậc, 90 điểm đào và 2 loại hạp bảo vật).',
+      ],
     },
   ];
 
@@ -482,7 +638,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.2');
+      const MOD_VERSION = String(mod?.version || '1.7.3');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -492,29 +648,6 @@
       const STORAGE_TAGS_KEY = 'nv_gh_tags_v1';
       const STORAGE_DUEL_STATS_KEY = 'nv_gh_duel_stats_v1';
       const SUB_REALM_LABELS = ['Sơ kỳ', 'Trung kỳ', 'Hậu kỳ', 'Đại viên mãn'];
-      const GRADE_SHORT = {
-        pham: 'Phàm',
-        hoang: 'Hoàng',
-        huyen: 'Huyền',
-        dia: 'Địa',
-        thien: 'Thiên',
-        tien: 'Tiên',
-        hu: 'Hư',
-        dao: 'Đạo',
-        thuong_tien: 'Thượng Tiên',
-      };
-      const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Hư', 'Đạo', 'Thượng Tiên'];
-      const gradeShortOf = (g) => {
-        if (typeof g === 'number' && Number.isInteger(g) && g >= 1 && g < GRADE_NUM_SHORT.length) {
-          return GRADE_NUM_SHORT[g];
-        }
-        const s = String(g ?? '').trim();
-        if (/^\d+$/.test(s)) {
-          const idx = Number(s);
-          if (idx >= 1 && idx < GRADE_NUM_SHORT.length) return GRADE_NUM_SHORT[idx];
-        }
-        return GRADE_SHORT[s] || s;
-      };
 
       const readDuelStats = (rawName) => {
         const key = String(rawName || '').trim();
@@ -906,31 +1039,6 @@
         const kmOpen = kmArr.filter((s) => s === 'thong').length;
         const kinhMach = kmArr.length > 0 ? `${kmOpen}/${kmArr.length} huyệt thông` : '—';
 
-        const TYPE_SHORT = {
-          cong_phap: 'Công pháp',
-          phap_khi: 'Pháp khí',
-          than_thong: 'Thần thông',
-          bi_phap: 'Bí pháp',
-          tran_van: 'Trận văn',
-          linh_phu: 'Linh phù',
-          yeu_dan: 'Yêu đan',
-          dan_duoc: 'Đan dược',
-        };
-        const ELEM_SHORT = {
-          kim: 'Kim', moc: 'Mộc', thuy: 'Thủy', hoa: 'Hỏa', tho: 'Thổ',
-          loi: 'Lôi', bang: 'Băng', phong: 'Phong', am: 'Ám', vo_sac: 'Vô sắc',
-        };
-        const STAT_LABELS = {
-          khi_huyet: 'Khí huyết',
-          phap_luc: 'Pháp lực',
-          ho_the: 'Hộ thể',
-          than_phap: 'Thân pháp',
-          than_thuc: 'Thần thức',
-          linh_luc: 'Linh lực',
-          can_cot: 'Căn cốt',
-          ngo_tinh: 'Ngộ tính',
-          the_uy_luc: 'Uy lực thể',
-        };
         const manhArr = Array.isArray(nv?.kinhMach?.manh) ? nv.kinhMach.manh : [];
         const seenManh = new Set();
         const manhLabels = [];
@@ -1453,10 +1561,12 @@
             font-size: 12.5px !important;
           }
           #nv-gh-btn {
+            position: relative !important;
             display: inline-flex !important;
             align-items: center !important;
             justify-content: center !important;
-            gap: 4px !important;
+            gap: 3px !important;
+            overflow: visible !important;
             cursor: pointer !important;
             pointer-events: auto !important;
           }
@@ -1465,20 +1575,27 @@
             color: #7d241c !important;
           }
           #nv-gh-btn .nv-gh-badge {
+            position: absolute;
+            top: -7px;
+            right: -5px;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            min-width: 17px;
-            height: 17px;
+            flex-shrink: 0;
+            white-space: nowrap;
+            min-width: max-content;
+            height: 16px;
             padding: 0 4px;
             border-radius: 999px;
             background: #b92d2d;
             color: #fff;
-            font-size: 10px;
+            font-size: 9.5px;
             font-weight: 700;
             line-height: 1;
-            margin-left: 3px;
             box-sizing: border-box;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+            pointer-events: none;
+            z-index: 2;
           }
           #nv-gh-btn .nv-gh-badge[hidden] { display: none !important; }
           .nv-gh-diag-btn {
@@ -2804,9 +2921,7 @@
       diagBtn.textContent = 'Báo lỗi';
       diagBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        nvDiagState.wsOpen = Boolean(connected);
-        nvDiagState.realm = String(readPlayerSnapshot()?.realm || '—');
-        nvDiagState.btPhase = String(btState?.status?.campaign?.phase || btState?.status?.phase || '—');
+        refreshNvDiagState();
         copyNvDiagReport((msg) => showNvMiniToast(msg));
       });
       headActs.appendChild(btOpenBtn);
@@ -3751,18 +3866,59 @@
                 const py = Math.max(0, Math.min(gridH - 1, Math.round(Number(p.y) || 0)));
                 const pw = Math.max(1, Math.min(gridW - px, Math.round(Number(p.w) || 1)));
                 const ph = Math.max(1, Math.min(gridH - py, Math.round(Number(p.h) || 1)));
-                const btnP = document.createElement('button');
-                btnP.type = 'button';
-                btnP.className = `nv-gh-km-piece g-${gNum}`;
-                btnP.style.gridColumn = `${px + 1} / span ${pw}`;
-                btnP.style.gridRow = `${py + 1} / span ${ph}`;
-                btnP.style.zIndex = '3';
-                appendPieceVisual(btnP, p);
-                btnP.addEventListener('click', (e) => {
-                  e.stopPropagation();
-                  openItemTip(p);
-                });
-                board.appendChild(btnP);
+                let hasDanInBox = false;
+                const boxCells = [];
+                for (let ry = py; ry < py + ph; ry++) {
+                  for (let rx = px; rx < px + pw; rx++) {
+                    if (gridCells[ry * gridW + rx] === 'd') hasDanInBox = true;
+                    else boxCells.push([rx, ry]);
+                  }
+                }
+                if (hasDanInBox && boxCells.length > 0) {
+                  const boxSet = new Set(boxCells.map(([x, y]) => `${x},${y}`));
+                  let avgX = 0, avgY = 0;
+                  for (const [x, y] of boxCells) { avgX += x; avgY += y; }
+                  avgX /= boxCells.length;
+                  avgY /= boxCells.length;
+                  let iconCell = boxCells[0];
+                  let bestDist = Infinity;
+                  for (const pt of boxCells) {
+                    const d = (pt[0] - avgX) * (pt[0] - avgX) + (pt[1] - avgY) * (pt[1] - avgY);
+                    if (d < bestDist) { bestDist = d; iconCell = pt; }
+                  }
+                  for (const [cx, cy] of boxCells) {
+                    const btnC = document.createElement('button');
+                    btnC.type = 'button';
+                    btnC.className = `nv-gh-km-piece-cell g-${gNum}`;
+                    btnC.style.gridColumn = String(cx + 1);
+                    btnC.style.gridRow = String(cy + 1);
+                    btnC.style.zIndex = '3';
+                    btnC.title = String(p.name || '');
+                    if (boxSet.has(`${cx},${cy - 1}`)) btnC.style.borderTopWidth = '0';
+                    if (boxSet.has(`${cx},${cy + 1}`)) btnC.style.borderBottomWidth = '0';
+                    if (boxSet.has(`${cx - 1},${cy}`)) btnC.style.borderLeftWidth = '0';
+                    if (boxSet.has(`${cx + 1},${cy}`)) btnC.style.borderRightWidth = '0';
+                    if (cx === iconCell[0] && cy === iconCell[1]) appendPieceVisual(btnC, p);
+                    btnC.addEventListener('click', (e) => {
+                      e.stopPropagation();
+                      openItemTip(p);
+                    });
+                    board.appendChild(btnC);
+                  }
+                } else {
+                  const btnP = document.createElement('button');
+                  btnP.type = 'button';
+                  btnP.className = `nv-gh-km-piece g-${gNum}`;
+                  btnP.style.gridColumn = `${px + 1} / span ${pw}`;
+                  btnP.style.gridRow = `${py + 1} / span ${ph}`;
+                  btnP.style.zIndex = '3';
+                  appendPieceVisual(btnP, p);
+                  btnP.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    openItemTip(p);
+                  });
+                  board.appendChild(btnP);
+                }
               }
             }
             bodyWrap.appendChild(board);
@@ -4802,16 +4958,6 @@
       };
 
       const NV_ITEM_LINK_RE = /\[\[nv_item:([a-zA-Z0-9_.\-]+)\]\]/g;
-      const NV_GRADE_LABELS = {
-        1: 'Hoàng phẩm',
-        2: 'Huyền phẩm',
-        3: 'Địa phẩm',
-        4: 'Thiên phẩm',
-        5: 'Tiên phẩm',
-        6: 'Hư phẩm',
-        7: 'Đạo phẩm',
-        8: 'Thượng Tiên phẩm',
-      };
       const openSharedItemTip = (itemId) => {
         const def = tt?.content?.items?.get?.(itemId);
         if (!def) return;
@@ -4857,8 +5003,7 @@
         }
         const meta = document.createElement('div');
         meta.className = 'nv-item-tip-meta';
-        const gNum = Math.floor(Number(def.pham_cap) || 1);
-        const gLabel = NV_GRADE_LABELS[gNum] || (gradeShortOf(def.pham_cap) ? `${gradeShortOf(def.pham_cap)} phẩm` : '');
+        const gLabel = gradeLabelOf(def.pham_cap);
         const loaiLabel = TYPE_SHORT[String(def.loai || '')] || String(def.loai || 'Bảo vật');
         const dangLabel = def.dang === 'cong' ? 'Công' : (def.dang === 'thu' ? 'Phòng' : (def.dang === 'ho' ? 'Hộ thân' : ''));
         const line1 = document.createElement('div');
@@ -5021,12 +5166,22 @@
           }
           if (matches.length === 1) return matches[0].id;
           if (matches.length > 1 && metaTxt) {
-            const byGrade = matches.filter(({ def }) => {
+            const byBoth = matches.filter(({ def }) => {
               const g = String(gradeShortOf(def.pham_cap) || '').toLowerCase();
               const l = String(TYPE_SHORT[String(def.loai || '')] || def.loai || '').toLowerCase();
-              return (g && metaTxt.includes(g)) || (l && metaTxt.includes(l));
+              return Boolean(g && l && metaTxt.includes(g) && metaTxt.includes(l));
+            });
+            if (byBoth.length > 0) return byBoth[0].id;
+            const byGrade = matches.filter(({ def }) => {
+              const g = String(gradeShortOf(def.pham_cap) || '').toLowerCase();
+              return Boolean(g && metaTxt.includes(g));
             });
             if (byGrade.length > 0) return byGrade[0].id;
+            const byType = matches.filter(({ def }) => {
+              const l = String(TYPE_SHORT[String(def.loai || '')] || def.loai || '').toLowerCase();
+              return Boolean(l && metaTxt.includes(l));
+            });
+            if (byType.length > 0) return byType[0].id;
           }
           return matches[0]?.id || '';
         } catch {
@@ -5065,17 +5220,25 @@
           if (typeof document === 'undefined' || !document.querySelectorAll) return;
           const nodes = document.querySelectorAll('.bnv-tt');
           for (const el of nodes) {
-            if (!el || el.dataset?.nvShareInjected === '1') continue;
+            if (!el) continue;
             const itemId = getNativeItemIdFromEl(el);
             if (!itemId) continue;
+            el.dataset.nvShareItemId = itemId;
+            let btnShare = el.querySelector?.('.nv-item-share-btn');
+            if (btnShare) {
+              btnShare.dataset.nvShareItemId = itemId;
+              continue;
+            }
             el.dataset.nvShareInjected = '1';
-            const btnShare = document.createElement('button');
+            btnShare = document.createElement('button');
             btnShare.type = 'button';
             btnShare.className = 'nv-item-share-btn';
+            btnShare.dataset.nvShareItemId = itemId;
             btnShare.textContent = 'Khoe lên kênh';
             btnShare.addEventListener('click', (e) => {
               e.stopPropagation();
-              shareItemToChat(itemId);
+              const latestId = el.dataset?.nvShareItemId || btnShare.dataset?.nvShareItemId || '';
+              if (latestId) shareItemToChat(latestId);
             });
             el.appendChild(btnShare);
           }
@@ -5325,7 +5488,7 @@
       };
 
       /* === BACH_DANG_V170_START === */
-      const BT_SHOP_ITEMS = [{"id": "item.nam_viet_bt_truc_co_tranh_giang_kiem", "cg": 2, "loai": "phap_khi", "ten": "Tranh Giang Kiếm", "gia": 1000, "btCost": 1100, "limit": "1/run"}, {"id": "item.nam_viet_bt_truc_co_thuy_giap_bai", "cg": 2, "loai": "phap_khi", "ten": "Thủy Giáp Hộ Tâm Bái", "gia": 1000, "btCost": 1100, "limit": "1/run"}, {"id": "item.nam_viet_bt_truc_co_thuy_tran_quyet", "cg": 2, "loai": "cong_phap", "ten": "Bạch Đằng Thủy Trận Quyết", "gia": 1000, "btCost": 1400, "limit": "1/run"}, {"id": "item.nam_viet_bt_truc_co_chien_y_dan", "cg": 2, "loai": "dan_duoc", "ten": "Chiến Ý Bồi Nguyên Đan", "gia": 850, "btCost": 380, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_truc_co_huyet_tam_dan", "cg": 2, "loai": "dan_duoc", "ten": "Huyết Chiến Hộ Tâm Đan", "gia": 880, "btCost": 380, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_truc_co_pha_lang_phu", "cg": 2, "loai": "phu_luc", "ten": "Phá Lãng Hộ Thân Phù", "gia": 540, "btCost": 650, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_truc_co_thiet_moc_loi", "cg": 2, "loai": "nguyen_lieu", "ten": "Bạch Đằng Thiết Mộc Lõi", "gia": 352, "btCost": 650, "limit": "2/tuần"}, {"id": "item.nam_viet_bt_ket_dan_pha_hai_dao", "cg": 3, "loai": "phap_khi", "ten": "Phá Hải Chiến Đao", "gia": 2600, "btCost": 1700, "limit": "1/run"}, {"id": "item.nam_viet_bt_ket_dan_tran_hai_khien", "cg": 3, "loai": "phap_khi", "ten": "Trấn Hải Đồng Khiên", "gia": 3390, "btCost": 1700, "limit": "1/run"}, {"id": "item.nam_viet_bt_ket_dan_kinh_lang_kinh", "cg": 3, "loai": "cong_phap", "ten": "Kình Lãng Phá Trận Kinh", "gia": 2560, "btCost": 2200, "limit": "1/run"}, {"id": "item.nam_viet_bt_ket_dan_hoa_long_dan", "cg": 3, "loai": "dan_duoc", "ten": "Hỏa Long Phá Triều Đan", "gia": 2400, "btCost": 600, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_ket_dan_ngung_than_dan", "cg": 3, "loai": "dan_duoc", "ten": "Chiến Doanh Ngưng Thần Đan", "gia": 2800, "btCost": 600, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_ket_dan_thuy_long_phu", "cg": 3, "loai": "phu_luc", "ten": "Thủy Long Trấn Ba Phù", "gia": 1900, "btCost": 1000, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_ket_dan_giao_lan_tinh", "cg": 3, "loai": "nguyen_lieu", "ten": "Hải Giao Lân Tinh", "gia": 1240, "btCost": 1000, "limit": "2/tuần"}, {"id": "item.nam_viet_bt_nguyen_anh_dinh_hai_thuong", "cg": 4, "loai": "phap_khi", "ten": "Định Hải Ngân Thương", "gia": 6700, "btCost": 2600, "limit": "1/run"}, {"id": "item.nam_viet_bt_nguyen_anh_huyen_vu_giap", "cg": 4, "loai": "phap_khi", "ten": "Huyền Vũ Thủy Giáp", "gia": 8110, "btCost": 2600, "limit": "1/run"}, {"id": "item.nam_viet_bt_nguyen_anh_long_dam_phap", "cg": 4, "loai": "cong_phap", "ten": "Bạch Đằng Long Đàm Pháp", "gia": 7150, "btCost": 3200, "limit": "1/run"}, {"id": "item.nam_viet_bt_nguyen_anh_tuy_hung_dan", "cg": 4, "loai": "dan_duoc", "ten": "Túy Hùng Bách Chiến Đan", "gia": 6800, "btCost": 950, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_nguyen_anh_an_phach_dan", "cg": 4, "loai": "dan_duoc", "ten": "Trấn Hồn Chiến Tâm Đan", "gia": 7500, "btCost": 950, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_nguyen_anh_phong_hai_phu", "cg": 4, "loai": "phu_luc", "ten": "Phong Hải Tỏa Trận Phù", "gia": 4200, "btCost": 1600, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_nguyen_anh_tram_thiet_an", "cg": 4, "loai": "nguyen_lieu", "ten": "Trầm Thiết Quân Ấn Phôi", "gia": 3000, "btCost": 1600, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_nhu_hai_kiem", "cg": 5, "loai": "phap_khi", "ten": "Nộ Hải Trảm Long Kiếm", "gia": 24060, "btCost": 3800, "limit": "1/run"}, {"id": "item.nam_viet_bt_hoa_than_long_trieu_chung", "cg": 5, "loai": "phap_khi", "ten": "Long Triều Hộ Quốc Chung", "gia": 27000, "btCost": 3800, "limit": "1/run"}, {"id": "item.nam_viet_bt_hoa_than_cuu_khuc_kinh", "cg": 5, "loai": "cong_phap", "ten": "Cửu Khúc Thủy Chiến Kinh", "gia": 21420, "btCost": 4800, "limit": "1/run"}, {"id": "item.nam_viet_bt_hoa_than_hoang_tri_dan", "cg": 5, "loai": "dan_duoc", "ten": "Hoàng Triều Hộ Đạo Đan", "gia": 30000, "btCost": 1400, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_phuc_hai_dan", "cg": 5, "loai": "dan_duoc", "ten": "Phục Hải Chân Nguyên Đan", "gia": 30000, "btCost": 1400, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_thien_loi_phu", "cg": 5, "loai": "phu_luc", "ten": "Dẫn Lôi Phá Hải Phù", "gia": 20000, "btCost": 2400, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_giao_vuong_hon", "cg": 5, "loai": "nguyen_lieu", "ten": "Giao Vương Tinh Hồn Châu", "gia": 11000, "btCost": 2400, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_luyen_hu_tran_bac_kich", "cg": 6, "loai": "phap_khi", "ten": "Trấn Bắc Đô Đốc Kích", "gia": 57000, "btCost": 5600, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_hai_nhan_kinh", "cg": 6, "loai": "phap_khi", "ten": "Hải Nhãn Chiếu Hồn Kính", "gia": 67840, "btCost": 5600, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_bach_thang_quyet", "cg": 6, "loai": "cong_phap", "ten": "Bạch Đằng Bách Thắng Quyết", "gia": 50400, "btCost": 7200, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_tam_huyet_dan", "cg": 6, "loai": "dan_duoc", "ten": "Bích Huyết Chiến Thần Đan", "gia": 60000, "btCost": 2200, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_thuy_linh_dan", "cg": 6, "loai": "dan_duoc", "ten": "Cửu Hải Tụ Linh Đan", "gia": 63000, "btCost": 2200, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_ho_menh_phu", "cg": 6, "loai": "phu_luc", "ten": "Trấn Quốc Hộ Mệnh Phù", "gia": 56500, "btCost": 3600, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_thien_cuong_thach", "cg": 6, "loai": "nguyen_lieu", "ten": "Thiên Cương Trấn Hải Thạch", "gia": 54000, "btCost": 3600, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_kinh_long_kiem", "cg": 7, "loai": "phap_khi", "ten": "Kình Long Đoạn Hải Kiếm", "gia": 153500, "btCost": 8200, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_dai_viet_an", "cg": 7, "loai": "phap_khi", "ten": "Đại Việt Trấn Hải Bảo Ấn", "gia": 181500, "btCost": 8200, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_van_ly_binh_phap", "cg": 7, "loai": "cong_phap", "ten": "Vạn Lý Thủy Lục Binh Pháp", "gia": 135000, "btCost": 9800, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_chien_hon_dan", "cg": 7, "loai": "dan_duoc", "ten": "Chiến Hồn Phá Không Đan", "gia": 80000, "btCost": 3400, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_thai_am_dan", "cg": 7, "loai": "dan_duoc", "ten": "Thái Âm Định Hải Đan", "gia": 85000, "btCost": 3400, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_thai_at_phu", "cg": 7, "loai": "phu_luc", "ten": "Thái Ất Huyền Hải Phù", "gia": 80000, "btCost": 5500, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_hai_long_tuy", "cg": 7, "loai": "nguyen_lieu", "ten": "Thượng Cổ Hải Long Tủy", "gia": 80000, "btCost": 5500, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_bach_dang_kiem", "cg": 8, "loai": "phap_khi", "ten": "Bạch Đằng Chiến Thần Kiếm", "gia": 455000, "btCost": 10800, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_trung_hung_an", "cg": 8, "loai": "phap_khi", "ten": "Trùng Hưng Trấn Thế Ấn", "gia": 506000, "btCost": 10800, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_thuy_chien_dien", "cg": 8, "loai": "cong_phap", "ten": "Thiên Cổ Thủy Chiến Đạo Điển", "gia": 410000, "btCost": 12500, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_thien_menh_dan", "cg": 8, "loai": "dan_duoc", "ten": "Chiến Thần Thiên Mệnh Đan", "gia": 379000, "btCost": 4800, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_tinh_hai_dan", "cg": 8, "loai": "dan_duoc", "ten": "Tịnh Hải Vô Cực Đan", "gia": 396000, "btCost": 4800, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_van_co_phu", "cg": 8, "loai": "phu_luc", "ten": "Vạn Cổ Bất Bại Tiên Phù", "gia": 387000, "btCost": 7500, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_dong_son_tam", "cg": 8, "loai": "nguyen_lieu", "ten": "Đông Sơn Chiến Hồn Tâm", "gia": 421000, "btCost": 7500, "limit": "1/run"}];
+      const BT_SHOP_ITEMS = [{"id": "item.nam_viet_bt_truc_co_tranh_giang_kiem", "cg": 2, "loai": "phap_khi", "ten": "Tranh Giang Kiếm", "gia": 1000, "btCost": 550, "limit": "1/run"}, {"id": "item.nam_viet_bt_truc_co_thuy_giap_bai", "cg": 2, "loai": "phap_khi", "ten": "Thủy Giáp Hộ Tâm Bái", "gia": 1000, "btCost": 550, "limit": "1/run"}, {"id": "item.nam_viet_bt_truc_co_thuy_tran_quyet", "cg": 2, "loai": "cong_phap", "ten": "Bạch Đằng Thủy Trận Quyết", "gia": 1000, "btCost": 650, "limit": "1/run"}, {"id": "item.nam_viet_bt_truc_co_chien_y_dan", "cg": 2, "loai": "dan_duoc", "ten": "Chiến Ý Bồi Nguyên Đan", "gia": 850, "btCost": 250, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_truc_co_huyet_tam_dan", "cg": 2, "loai": "dan_duoc", "ten": "Huyết Chiến Hộ Tâm Đan", "gia": 880, "btCost": 250, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_truc_co_pha_lang_phu", "cg": 2, "loai": "phu_luc", "ten": "Phá Lãng Hộ Thân Phù", "gia": 540, "btCost": 330, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_truc_co_thiet_moc_loi", "cg": 2, "loai": "nguyen_lieu", "ten": "Bạch Đằng Thiết Mộc Lõi", "gia": 352, "btCost": 220, "limit": "2/tuần"}, {"id": "item.nam_viet_bt_ket_dan_pha_hai_dao", "cg": 3, "loai": "phap_khi", "ten": "Phá Hải Chiến Đao", "gia": 2600, "btCost": 850, "limit": "1/run"}, {"id": "item.nam_viet_bt_ket_dan_tran_hai_khien", "cg": 3, "loai": "phap_khi", "ten": "Trấn Hải Đồng Khiên", "gia": 3390, "btCost": 850, "limit": "1/run"}, {"id": "item.nam_viet_bt_ket_dan_kinh_lang_kinh", "cg": 3, "loai": "cong_phap", "ten": "Kình Lãng Phá Trận Kinh", "gia": 2560, "btCost": 1000, "limit": "1/run"}, {"id": "item.nam_viet_bt_ket_dan_hoa_long_dan", "cg": 3, "loai": "dan_duoc", "ten": "Hỏa Long Phá Triều Đan", "gia": 2400, "btCost": 380, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_ket_dan_ngung_than_dan", "cg": 3, "loai": "dan_duoc", "ten": "Chiến Doanh Ngưng Thần Đan", "gia": 2800, "btCost": 380, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_ket_dan_thuy_long_phu", "cg": 3, "loai": "phu_luc", "ten": "Thủy Long Trấn Ba Phù", "gia": 1900, "btCost": 500, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_ket_dan_giao_lan_tinh", "cg": 3, "loai": "nguyen_lieu", "ten": "Hải Giao Lân Tinh", "gia": 1240, "btCost": 340, "limit": "2/tuần"}, {"id": "item.nam_viet_bt_nguyen_anh_dinh_hai_thuong", "cg": 4, "loai": "phap_khi", "ten": "Định Hải Ngân Thương", "gia": 6700, "btCost": 1250, "limit": "1/run"}, {"id": "item.nam_viet_bt_nguyen_anh_huyen_vu_giap", "cg": 4, "loai": "phap_khi", "ten": "Huyền Vũ Thủy Giáp", "gia": 8110, "btCost": 1250, "limit": "1/run"}, {"id": "item.nam_viet_bt_nguyen_anh_long_dam_phap", "cg": 4, "loai": "cong_phap", "ten": "Bạch Đằng Long Đàm Pháp", "gia": 7150, "btCost": 1500, "limit": "1/run"}, {"id": "item.nam_viet_bt_nguyen_anh_tuy_hung_dan", "cg": 4, "loai": "dan_duoc", "ten": "Túy Hùng Bách Chiến Đan", "gia": 6800, "btCost": 550, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_nguyen_anh_an_phach_dan", "cg": 4, "loai": "dan_duoc", "ten": "Trấn Hồn Chiến Tâm Đan", "gia": 7500, "btCost": 550, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_nguyen_anh_phong_hai_phu", "cg": 4, "loai": "phu_luc", "ten": "Phong Hải Tỏa Trận Phù", "gia": 4200, "btCost": 750, "limit": "2/kỳ"}, {"id": "item.nam_viet_bt_nguyen_anh_tram_thiet_an", "cg": 4, "loai": "nguyen_lieu", "ten": "Trầm Thiết Quân Ấn Phôi", "gia": 3000, "btCost": 500, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_nhu_hai_kiem", "cg": 5, "loai": "phap_khi", "ten": "Nộ Hải Trảm Long Kiếm", "gia": 24060, "btCost": 1750, "limit": "1/run"}, {"id": "item.nam_viet_bt_hoa_than_long_trieu_chung", "cg": 5, "loai": "phap_khi", "ten": "Long Triều Hộ Quốc Chung", "gia": 27000, "btCost": 1750, "limit": "1/run"}, {"id": "item.nam_viet_bt_hoa_than_cuu_khuc_kinh", "cg": 5, "loai": "cong_phap", "ten": "Cửu Khúc Thủy Chiến Kinh", "gia": 21420, "btCost": 2100, "limit": "1/run"}, {"id": "item.nam_viet_bt_hoa_than_hoang_tri_dan", "cg": 5, "loai": "dan_duoc", "ten": "Hoàng Triều Hộ Đạo Đan", "gia": 30000, "btCost": 800, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_phuc_hai_dan", "cg": 5, "loai": "dan_duoc", "ten": "Phục Hải Chân Nguyên Đan", "gia": 30000, "btCost": 800, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_thien_loi_phu", "cg": 5, "loai": "phu_luc", "ten": "Dẫn Lôi Phá Hải Phù", "gia": 20000, "btCost": 1050, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_hoa_than_giao_vuong_hon", "cg": 5, "loai": "nguyen_lieu", "ten": "Giao Vương Tinh Hồn Châu", "gia": 11000, "btCost": 700, "limit": "1/tuần"}, {"id": "item.nam_viet_bt_luyen_hu_tran_bac_kich", "cg": 6, "loai": "phap_khi", "ten": "Trấn Bắc Đô Đốc Kích", "gia": 57000, "btCost": 2350, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_hai_nhan_kinh", "cg": 6, "loai": "phap_khi", "ten": "Hải Nhãn Chiếu Hồn Kính", "gia": 67840, "btCost": 2350, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_bach_thang_quyet", "cg": 6, "loai": "cong_phap", "ten": "Bạch Đằng Bách Thắng Quyết", "gia": 50400, "btCost": 2800, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_tam_huyet_dan", "cg": 6, "loai": "dan_duoc", "ten": "Bích Huyết Chiến Thần Đan", "gia": 60000, "btCost": 1050, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_thuy_linh_dan", "cg": 6, "loai": "dan_duoc", "ten": "Cửu Hải Tụ Linh Đan", "gia": 63000, "btCost": 1050, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_ho_menh_phu", "cg": 6, "loai": "phu_luc", "ten": "Trấn Quốc Hộ Mệnh Phù", "gia": 56500, "btCost": 1400, "limit": "1/run"}, {"id": "item.nam_viet_bt_luyen_hu_thien_cuong_thach", "cg": 6, "loai": "nguyen_lieu", "ten": "Thiên Cương Trấn Hải Thạch", "gia": 54000, "btCost": 950, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_kinh_long_kiem", "cg": 7, "loai": "phap_khi", "ten": "Kình Long Đoạn Hải Kiếm", "gia": 153500, "btCost": 3100, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_dai_viet_an", "cg": 7, "loai": "phap_khi", "ten": "Đại Việt Trấn Hải Bảo Ấn", "gia": 181500, "btCost": 3100, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_van_ly_binh_phap", "cg": 7, "loai": "cong_phap", "ten": "Vạn Lý Thủy Lục Binh Pháp", "gia": 135000, "btCost": 3700, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_chien_hon_dan", "cg": 7, "loai": "dan_duoc", "ten": "Chiến Hồn Phá Không Đan", "gia": 80000, "btCost": 1400, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_thai_am_dan", "cg": 7, "loai": "dan_duoc", "ten": "Thái Âm Định Hải Đan", "gia": 85000, "btCost": 1400, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_thai_at_phu", "cg": 7, "loai": "phu_luc", "ten": "Thái Ất Huyền Hải Phù", "gia": 80000, "btCost": 1850, "limit": "1/run"}, {"id": "item.nam_viet_bt_hop_the_hai_long_tuy", "cg": 7, "loai": "nguyen_lieu", "ten": "Thượng Cổ Hải Long Tủy", "gia": 80000, "btCost": 1250, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_bach_dang_kiem", "cg": 8, "loai": "phap_khi", "ten": "Bạch Đằng Chiến Thần Kiếm", "gia": 455000, "btCost": 3900, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_trung_hung_an", "cg": 8, "loai": "phap_khi", "ten": "Trùng Hưng Trấn Thế Ấn", "gia": 506000, "btCost": 3900, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_thuy_chien_dien", "cg": 8, "loai": "cong_phap", "ten": "Thiên Cổ Thủy Chiến Đạo Điển", "gia": 410000, "btCost": 4700, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_thien_menh_dan", "cg": 8, "loai": "dan_duoc", "ten": "Chiến Thần Thiên Mệnh Đan", "gia": 379000, "btCost": 1750, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_tinh_hai_dan", "cg": 8, "loai": "dan_duoc", "ten": "Tịnh Hải Vô Cực Đan", "gia": 396000, "btCost": 1750, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_van_co_phu", "cg": 8, "loai": "phu_luc", "ten": "Vạn Cổ Bất Bại Tiên Phù", "gia": 387000, "btCost": 2350, "limit": "1/run"}, {"id": "item.nam_viet_bt_dai_thua_dong_son_tam", "cg": 8, "loai": "nguyen_lieu", "ten": "Đông Sơn Chiến Hồn Tâm", "gia": 421000, "btCost": 1550, "limit": "1/run"}];
       const BT_REALM_LABELS = {
         2: 'Trúc Cơ',
         3: 'Kết Đan',
@@ -5493,7 +5656,7 @@
       btHead.className = 'nv-bt-head';
       const btTitleEl = document.createElement('div');
       btTitleEl.className = 'nv-bt-title';
-      btTitleEl.innerHTML = '<div>Bạch Đằng Thủy Chiến</div><div class="nv-bt-title-sub">11:00–11:10 &amp; 21:00–21:10 (giờ Việt Nam)</div>';
+      btTitleEl.innerHTML = '<div>Bạch Đằng Thủy Chiến</div><div class="nv-bt-title-sub">Báo danh 10:55 / 20:55 · Khai chiến 11:00–11:10 &amp; 21:00–21:10 (VN)</div>';
       const btCloseBtn = document.createElement('button');
       btCloseBtn.type = 'button';
       btCloseBtn.className = 'nv-gh-icon-btn nv-bt-close-btn';
@@ -6434,7 +6597,7 @@
         };
         tabs.appendChild(mkTab('battle', 'Chiến trường'));
         tabs.appendChild(mkTab('rank', 'Bảng xếp hạng'));
-        tabs.appendChild(mkTab('shop', 'Quân nhu doanh (49)'));
+        tabs.appendChild(mkTab('shop', 'Quân Nhu Doanh (49)'));
         btBody.appendChild(tabs);
 
         if (btState.notice) {
@@ -6462,7 +6625,7 @@
           campBox.className = 'nv-bt-box';
           const scoreA = (Number(status?.campaign?.score_a) || 0) + npcTotals.scoreA;
           const scoreB = (Number(status?.campaign?.score_b) || 0) + npcTotals.scoreB;
-          campBox.innerHTML = `<div style="font-size:11.5px;color:#665138;margin-bottom:6px">Lịch mở: <b>11:00–11:10</b> & <b>21:00–21:10</b> (giờ Việt Nam) · Trạng thái: <b>${phaseLabel}</b></div>`;
+          campBox.innerHTML = `<div style="font-size:11.5px;color:#665138;margin-bottom:6px">Báo danh: <b>10:55 / 20:55</b> · Khai chiến: <b>11:00–11:10</b> & <b>21:00–21:10</b> (giờ Việt Nam) · Trạng thái: <b>${phaseLabel}</b></div>`;
           const sc = document.createElement('div');
           sc.className = 'nv-bt-scores';
           const left = document.createElement('div');
@@ -7267,8 +7430,22 @@
 
       mountButtonInHudRow();
       syncPvpAutoButton();
+      nvDiagRefresher = () => {
+        nvDiagState.version = MOD_VERSION;
+        nvDiagState.wsOpen = Boolean(connected);
+        nvDiagState.btPhase = String(btState?.status?.campaign?.phase || btState?.status?.phase || '—');
+        try {
+          const snapRealm = readPlayerSnapshot()?.realm;
+          if (snapRealm) nvDiagState.realm = String(snapRealm);
+          else {
+            const stNow = safeState(tt);
+            if (stNow?.run?.nhanVat?.canhGioi !== undefined) {
+              nvDiagState.realm = String(getRealmName(tt, Number(stNow.run.nhanVat.canhGioi)));
+            }
+          }
+        } catch {}
+      };
       if (typeof MutationObserver !== 'undefined') {
-        const obsRoot = document.body || document.getElementById('hud');
         const syncIdentityIfReady = () => {
           if (!connected) return;
           const snap = readPlayerSnapshot();
@@ -7278,20 +7455,18 @@
           }
         };
         let ghObsTimer = 0;
-        const GH_OBS_SELECTOR = '.bnv-tt, .tran-hanh-dong, .hud-hanh-dong, .hud-hang, .hud-khung';
+        let skipTooltipInFlush = false;
         const runGhObsFlush = () => {
           ghObsTimer = 0;
+          const skipTip = skipTooltipInFlush;
+          skipTooltipInFlush = false;
           if (!btn.isConnected || !btn.parentElement?.classList.contains('hud-hanh-dong')) {
             mountButtonInHudRow();
           }
           syncPvpAutoButton();
-          scanNativeItemTooltips();
-          nvDiagState.wsOpen = Boolean(connected);
-          nvDiagState.btPhase = String(btState?.status?.campaign?.phase || btState?.status?.phase || '—');
+          if (!skipTip) scanNativeItemTooltips();
+          refreshNvDiagState();
           const stNow = safeState(tt);
-          if (stNow?.run?.nhanVat?.canhGioi !== undefined) {
-            nvDiagState.realm = String(getRealmName(tt, Number(stNow.run.nhanVat.canhGioi)));
-          }
           if (stNow?.run?.tran && !stNow.run.tran._nvPartyInjected) {
             injectPartyIntoSoloCombat(stNow.run.tran);
           }
@@ -7299,42 +7474,16 @@
             syncIdentityIfReady();
           }
         };
-        const ghObs = new MutationObserver((mutations) => {
-          if (document.hidden) return;
-          let relevant = false;
-          let hasTooltip = false;
-          for (let i = 0; i < mutations.length; i++) {
-            const m = mutations[i];
-            const t = m.target;
-            if (t && t.nodeType === 1 && (t.id === 'hud' || t.querySelector?.('#nv-gh-btn'))) {
-              relevant = true;
-            }
-            const added = m.addedNodes;
-            if (added && added.length) {
-              for (let j = 0; j < added.length; j++) {
-                const n = added[j];
-                if (!n || n.nodeType !== 1) continue;
-                if (n.matches?.('.bnv-tt') || n.querySelector?.('.bnv-tt')) {
-                  hasTooltip = true;
-                  relevant = true;
-                  break;
-                }
-                if (!relevant && (n.matches?.(GH_OBS_SELECTOR) || n.querySelector?.(GH_OBS_SELECTOR))) {
-                  relevant = true;
-                }
-              }
-            }
-            if (hasTooltip) break;
-          }
+        nvObsCallbacks.giangHo = ({ hasTooltip, ghRelevant }) => {
           if (hasTooltip) {
             try { scanNativeItemTooltips(); } catch {}
+            skipTooltipInFlush = true;
           }
-          if (!relevant) return;
+          if (!ghRelevant) return;
           if (ghObsTimer) clearTimeout(ghObsTimer);
           ghObsTimer = setTimeout(runGhObsFlush, 180);
-        });
-        ghObs.observe(obsRoot, { childList: true, subtree: true });
-        tt.__nvGiangHoObs = ghObs;
+        };
+        tt.__nvGiangHoObs = ensureSharedObserver();
       }
       sendBtn.addEventListener('click', doSend);
       input.addEventListener('keydown', (e) => {
@@ -7570,9 +7719,38 @@
         const b = document.createElement('b');
         b.textContent = 'Cách chơi: ';
         g.appendChild(b);
-        g.appendChild(document.createTextNode(guide));
+        const lines = Array.isArray(guide)
+          ? guide.map((s) => String(s || '').trim()).filter(Boolean)
+          : String(guide).split('\n').map((s) => s.trim()).filter(Boolean);
+        if (lines.length <= 1) {
+          g.appendChild(document.createTextNode(lines[0] || String(guide)));
+        } else {
+          const ul = document.createElement('ul');
+          ul.style.cssText = 'margin:4px 0 0;padding-left:16px;';
+          for (const line of lines) {
+            const li = document.createElement('li');
+            li.style.cssText = 'margin:2px 0;';
+            li.textContent = line;
+            ul.appendChild(li);
+          }
+          g.appendChild(ul);
+        }
         parent.appendChild(g);
       };
+
+      const diagRow = document.createElement('div');
+      diagRow.style.cssText = 'display:flex;justify-content:flex-end;margin:0 0 6px;';
+      const diagCopyBtn = document.createElement('button');
+      diagCopyBtn.type = 'button';
+      diagCopyBtn.className = 'nv-gh-diag-btn';
+      diagCopyBtn.textContent = 'Sao chép báo lỗi';
+      diagCopyBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        refreshNvDiagState();
+        copyNvDiagReport();
+      });
+      diagRow.appendChild(diagCopyBtn);
+      pane.appendChild(diagRow);
 
       pane.appendChild(makeSection('Lịch sử cập nhật', true, (body) => {
         NV_MAP_CHANGELOG.forEach((entry, idx) => {
@@ -7595,19 +7773,6 @@
           }
         });
       }));
-
-      const diagRow = document.createElement('div');
-      diagRow.style.cssText = 'display:flex;justify-content:flex-end;margin:6px 0 2px;';
-      const diagCopyBtn = document.createElement('button');
-      diagCopyBtn.type = 'button';
-      diagCopyBtn.className = 'nv-gh-diag-btn';
-      diagCopyBtn.textContent = 'Sao chép báo lỗi';
-      diagCopyBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        copyNvDiagReport();
-      });
-      diagRow.appendChild(diagCopyBtn);
-      pane.appendChild(diagRow);
 
       pane.appendChild(makeSection('Giới thiệu Nam Việt Châu', true, (body) => {
         addBullets(body, [
@@ -7830,22 +7995,11 @@
       if (!root) return;
       scanAll();
       if (typeof MutationObserver === 'function' && !tt?.__nvNhanGioiMO) {
-        const mo = new MutationObserver((mutations) => {
-          for (const m of mutations) {
-            if (!m.addedNodes || !m.addedNodes.length) continue;
-            for (const node of m.addedNodes) {
-              if (!node || node.nodeType !== 1) continue;
-              if (node.classList?.contains?.('hud-khung')) {
-                enhanceNhanGioiPanel(node);
-              } else if (node.querySelectorAll) {
-                const sub = node.querySelectorAll('.hud-khung');
-                for (const p of sub) enhanceNhanGioiPanel(p);
-              }
-            }
-          }
-        });
-        mo.observe(root, { childList: true, subtree: true });
-        if (tt) tt.__nvNhanGioiMO = mo;
+        nvObsCallbacks.nhanGioi = (addedKhungs) => {
+          for (const p of addedKhungs) enhanceNhanGioiPanel(p);
+        };
+        const mo = ensureSharedObserver();
+        if (tt && mo) tt.__nvNhanGioiMO = mo;
       }
     };
 
@@ -18451,29 +18605,6 @@ const patchLegacyCountryRefs = (mod) => {
     return Array.isArray(list) ? list : null;
   }
 
-  function resolveViewportScale(layer, mapApi, ttApi) {
-    const directCandidates = [
-      mapApi?.viewport?.scale?.x,
-      mapApi?.scale,
-      layer?.parent?.scale?.x,
-      ttApi?.app?.stage?.scale?.x,
-    ];
-    for (let i = 0; i < directCandidates.length; i++) {
-      const v = directCandidates[i];
-      if (typeof v === 'number' && Number.isFinite(v) && v > 0.01) {
-        return v;
-      }
-    }
-    const wt = layer?.worldTransform;
-    if (wt && typeof wt.a === 'number' && typeof wt.b === 'number') {
-      const worldScale = Math.hypot(wt.a, wt.b);
-      if (Number.isFinite(worldScale) && worldScale > 0.01) {
-        return worldScale;
-      }
-    }
-    return 1;
-  }
-
   function createLayerContainer(pixi, label, zIndex) {
     const c = new pixi.Container();
     c.label = label;
@@ -18626,156 +18757,6 @@ const patchLegacyCountryRefs = (mod) => {
     });
   }
 
-  // 3. Hiệu ứng Không khí (Atmosphere - Đom đóm & Linh khí tự nhiên)
-  function createAtmosphereMotes(pixi, container) {
-    const motes = [];
-    let seed = 202612;
-    const rand = () => {
-      seed = (seed * 1664525 + 1013904223) >>> 0;
-      return seed / 4294967296;
-    };
-
-    // Cụm tụ tự nhiên quanh rừng núi, ven sông và linh mạch (không rải đều khắp bản đồ)
-    const pockets = [
-      // Rừng núi Tây Bắc / Hoàng Liên Sơn (vàng lục ấm)
-      { cx: 520, cy: 360, rx: 110, ry: 85, count: 4, colors: [0xd9f28b, 0xe8f5a2] },
-      // Ven sông Hồng / Đồng bằng Bắc Bộ (vàng lục ấm pha ngọc dịu)
-      { cx: 1020, cy: 610, rx: 135, ry: 95, count: 5, colors: [0xd9f28b, 0xe8f5a2, 0xa8e6cf] },
-      // Linh mạch ven rừng Trường Sơn Bắc
-      { cx: 1080, cy: 1340, rx: 100, ry: 115, count: 4, colors: [0xd9f28b, 0xe8f5a2, 0xcbe878] },
-      // Ven sông & thung lũng miền Trung
-      { cx: 1460, cy: 1790, rx: 115, ry: 110, count: 5, colors: [0xe8f5a2, 0xd9f28b, 0xa8e6cf] },
-      // Rừng sâu Tây Nguyên / Biển Hồ
-      { cx: 1510, cy: 2340, rx: 120, ry: 110, count: 5, colors: [0xd9f28b, 0xcbe878, 0xe8f5a2] },
-      // Sông nước & rừng tràm Nam Bộ
-      { cx: 990, cy: 3020, rx: 150, ry: 125, count: 6, colors: [0xd9f28b, 0xe8f5a2, 0xa8e6cf] },
-      // Cửa biển / linh mạch Cửu Long
-      { cx: 1220, cy: 3210, rx: 95, ry: 85, count: 3, colors: [0xa8e6cf, 0xe8f5a2] },
-    ];
-
-    for (let pIdx = 0; pIdx < pockets.length; pIdx++) {
-      const pk = pockets[pIdx];
-      for (let i = 0; i < pk.count; i++) {
-        // Phân bố tụ tâm (sum of 2 uniforms) để hạt tập trung tự nhiên gần tâm cụm
-        const angle = rand() * Math.PI * 2;
-        const distNorm = (rand() + rand()) * 0.5;
-        const x = pk.cx + Math.cos(angle) * pk.rx * distNorm;
-        const y = pk.cy + Math.sin(angle) * pk.ry * distNorm;
-
-        const color = pk.colors[Math.floor(rand() * pk.colors.length)];
-        // Lõi nhỏ thanh mảnh ~0.85..1.35px (đường kính ~1.7..2.7px ở scale 1x)
-        const coreRadius = 0.85 + rand() * 0.50;
-        const baseAlpha = 0.28 + rand() * 0.27; // 0.28 .. 0.55
-
-        const g = new pixi.Graphics();
-        g.eventMode = 'none';
-        // Vầng sáng ngoài rất mờ, tan mềm thay vì vòng tròn gắt
-        g.circle(0, 0, coreRadius * 3.1).fill({ color, alpha: 0.045 });
-        g.circle(0, 0, coreRadius * 1.9).fill({ color, alpha: 0.13 });
-        g.circle(0, 0, coreRadius).fill({ color, alpha: 0.82 });
-        g.position.set(x, y);
-        g.alpha = baseAlpha * 0.25;
-        container.addChild(g);
-
-        motes.push({
-          gfx: g,
-          baseX: x,
-          baseY: y,
-          driftX: 8 + rand() * 14,
-          driftY: 6 + rand() * 11,
-          windBiasX: (rand() - 0.35) * 4.5,
-          windBiasY: (rand() - 0.55) * 3.2,
-          freq1: 0.18 + rand() * 0.22,
-          freq2: 0.31 + rand() * 0.29,
-          freq3: 0.53 + rand() * 0.37,
-          twinkleFreq: 0.55 + rand() * 0.75,
-          twinkleHarmonic: 1.35 + rand() * 0.85,
-          phase: rand() * Math.PI * 2,
-          phase2: rand() * Math.PI * 2,
-          phase3: rand() * Math.PI * 2,
-          sizeFactor: 0.88 + rand() * 0.24,
-          baseAlpha,
-        });
-      }
-    }
-
-    return motes;
-  }
-
-  // 4. Hiệu ứng Sinh vật (Đàn hạc bay chữ V & Sinh vật / gợn sóng Biển Đông)
-  function createCreatures(pixi, container) {
-    const flocks = [
-      { x: 420, y: 520, vx: 22, vy: -3.2, count: 5, scale: 1.0, phase: 0.0 },
-      { x: 1120, y: 1560, vx: 18, vy: -2.0, count: 6, scale: 0.92, phase: 1.7 },
-      { x: 860, y: 2820, vx: 24, vy: -3.8, count: 5, scale: 1.05, phase: 3.1 },
-    ].map((f) => {
-      const g = new pixi.Graphics();
-      g.eventMode = 'none';
-      g.position.set(f.x, f.y);
-      container.addChild(g);
-      return { ...f, gfx: g };
-    });
-
-    const seaCreatures = [
-      { x: 1860, y: 980, vx: 5.5, vy: 11.0, scale: 1.0, phase: 0.3 },
-      { x: 2140, y: 1860, vx: -4.5, vy: 12.5, scale: 1.15, phase: 1.8 },
-      { x: 1780, y: 2560, vx: 6.2, vy: -10.5, scale: 0.95, phase: 3.2 },
-      { x: 2220, y: 3040, vx: -5.0, vy: -11.5, scale: 1.05, phase: 4.6 },
-    ].map((s) => {
-      const g = new pixi.Graphics();
-      g.eventMode = 'none';
-      g.position.set(s.x, s.y);
-      container.addChild(g);
-      return { ...s, gfx: g };
-    });
-
-    return { flocks, seaCreatures };
-  }
-
-  function redrawFlock(flock, t) {
-    const g = flock.gfx;
-    g.clear();
-    const s = flock.scale;
-    for (let i = 0; i < flock.count; i++) {
-      const side = i === 0 ? 0 : i % 2 === 1 ? 1 : -1;
-      const rank = i === 0 ? 0 : Math.ceil(i / 2);
-      const bx = -rank * 12 * s;
-      const by = side * rank * 8 * s;
-      const flap = Math.sin(t * 5.2 + flock.phase + i * 0.55) * 3.2 * s;
-
-      g.moveTo(bx - 5.5 * s, by - flap)
-        .quadraticCurveTo(bx - 2.2 * s, by - 2.5 * s, bx, by)
-        .quadraticCurveTo(bx + 2.2 * s, by - 2.5 * s, bx + 5.5 * s, by - flap)
-        .stroke({ width: 1.35 * s, color: 0x3f362c, alpha: 0.52 });
-    }
-  }
-
-  function redrawSeaCreature(sc, t) {
-    const g = sc.gfx;
-    g.clear();
-    const s = sc.scale;
-    const angle = Math.atan2(sc.vy, sc.vx);
-    const cos = Math.cos(angle);
-    const sin = Math.sin(angle);
-    const sway = Math.sin(t * 2.2 + sc.phase) * 3.0 * s;
-
-    const px = (lx, ly) => lx * cos - ly * sin;
-    const py = (lx, ly) => lx * sin + ly * cos;
-
-    // Bóng sinh vật biển dịu (kình ngư / hải thú)
-    g.ellipse(px(0, 0), py(0, 0), 9 * s, 4.2 * s).fill({ color: 0x3b6e75, alpha: 0.24 });
-
-    // Gợn sóng chữ V phía sau
-    const wavePulse = 0.5 + 0.5 * Math.sin(t * 2.6 + sc.phase);
-    for (let r = 1; r <= 2; r++) {
-      const tailX = -9 * r * s;
-      const spread = (6 + r * 5) * s + sway * 0.3;
-      g.moveTo(px(tailX - 4 * s, -spread), py(tailX - 4 * s, -spread))
-        .quadraticCurveTo(px(tailX + 3 * s, 0), py(tailX + 3 * s, 0), px(tailX - 4 * s, spread), py(tailX - 4 * s, spread))
-        .stroke({ width: 1.1 * s, color: 0xd9ecee, alpha: (0.28 - r * 0.08) * (0.65 + 0.35 * wavePulse) });
-    }
-  }
-
   function createMapEffectsSlot(tt) {
     return {
       id: 'nam_viet_map_effects_layer',
@@ -18910,13 +18891,13 @@ const patchLegacyCountryRefs = (mod) => {
         if (ticker && typeof ticker.add === 'function' && typeof ticker.remove === 'function') {
           tickerFn = () => step(performance.now());
           ticker.add(tickerFn);
-        } else if (typeof requestAnimationFrame === 'function') {
-          const rafLoop = (ts) => {
+        } else {
+          const timerLoop = () => {
             if (destroyed || layer.destroyed) return;
-            step(ts || performance.now());
-            rafId = requestAnimationFrame(rafLoop);
+            step(performance.now());
+            rafId = setTimeout(timerLoop, 75);
           };
-          rafId = requestAnimationFrame(rafLoop);
+          rafId = setTimeout(timerLoop, 75);
         }
 
         return () => {
@@ -18932,8 +18913,8 @@ const patchLegacyCountryRefs = (mod) => {
               // Bỏ qua nếu ticker đã bị hủy trước đó
             }
           }
-          if (rafId && typeof cancelAnimationFrame === 'function') {
-            cancelAnimationFrame(rafId);
+          if (rafId) {
+            try { clearTimeout(rafId); } catch {}
             rafId = 0;
           }
           if (typeof unsubWorld === 'function') {
@@ -20009,18 +19990,16 @@ const patchLegacyCountryRefs = (mod) => {
       };
 
       const startTheCucObserver = () => {
-        const root = document.getElementById('hud') || document.body;
-        if (!root) return;
-        let theCucTimer = 0;
+        let theCucSubTimer = 0;
         const scheduleTheCucSync = () => {
-          if (theCucTimer) return;
-          theCucTimer = setTimeout(() => {
-            theCucTimer = 0;
+          if (theCucSubTimer) return;
+          theCucSubTimer = setTimeout(() => {
+            theCucSubTimer = 0;
             syncTheCucBossTab();
           }, 250);
         };
-        const obs = new MutationObserver(scheduleTheCucSync);
-        obs.observe(root, { childList: true, subtree: true });
+        nvObsCallbacks.theCuc = syncTheCucBossTab;
+        ensureSharedObserver();
         tt.subscribe?.(scheduleTheCucSync);
         syncTheCucBossTab();
       };
