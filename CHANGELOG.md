@@ -9,6 +9,22 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.9]
+
+### Sửa lỗi
+- **Chiến trường *Bạch Đằng* bị đứng trận & mở lại tự động đánh gốc**: đưa trận chiến trường về đúng cơ chế chiến đấu dã ngoại của trò chơi — đối thủ tự ra chiêu, dùng đan/ngự linh và hiển thị ý định bình thường; thanh **Tự động đánh** và **Tốc độ ×** hoạt động nguyên bản ngay khi vào trận mà vẫn bảo toàn an toàn *khí huyết, linh lực, thương thế, thọ nguyên* và *túi đồ* kiếp thật.
+- **Chống treo trận tỉ thí trực tiếp**: tự động kết thúc trận nếu một bên mất kết nối hoặc quá thời gian chờ hành động.
+
+### Thay đổi
+- **Chống lặp đối thủ & ghép ngẫu nhiên cùng *NPC bản đồ***: bắt buộc có ***NPC bản đồ*** trong danh sách đối thủ và **bốc ngẫu nhiên hoàn toàn** giữa đạo hữu đang trực tuyến, tàn ảnh đạo hữu đã rời mạng và *NPC bản đồ* (không ưu tiên bên nào, chỉ tránh lặp lại đúng người vừa đánh).
+- **7 chiến trường đồng thời theo đúng đại cảnh giới**: tách riêng **7 chiến trường** từ **Trúc Cơ đến Đại Thừa** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới); tự động xếp người chơi và đối thủ vào đúng chiến trường cảnh giới của mình.
+- **Đội hình đủ `25 vs 25` & *Tu sĩ dự bị (Bot)***: mỗi chiến trường ghép đủ **25 đấu 25** — ưu tiên người chơi cùng đại cảnh giới và các ***NPC bản đồ*** thật, thiếu chỗ sẽ tự động bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới cho đủ đội hình.
+- **Bảng xếp hạng tách riêng theo từng đại cảnh giới**: có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
+- **Hiển thị rõ trạng thái đối thủ**: gắn nhãn **Đạo hữu · Online**, **Tàn ảnh đạo hữu · Offline**, hoặc **NPC bản đồ** ngay trong bảng Chiến trường và góc màn hình trận đấu.
+- **Hiển thị danh sách mod đang dùng trong bảng *Xem thông tin* đạo hữu**: liệt kê rõ các bản mở rộng đối phương đang bật và tự đánh dấu nổi bật khi có mod khác ngoài **Nam Việt**.
+
+**Cách chơi:** Trong khung giờ **Bạch Đằng Thủy Chiến** (`11:00–11:10` & `21:00–21:10`), bấm báo danh để vào đúng chiến trường theo đại cảnh giới (*Trúc Cơ* → *Đại Thừa*, đội hình đủ **`25 vs 25`** gồm đạo hữu, **NPC bản đồ** và **Tu sĩ dự bị (Bot)** nếu thiếu chỗ). Có thể bật ngay **Tự động đánh** và **Tốc độ ×** nguyên bản mà không mất đồ hay khí huyết thật. Quan sát nhãn đối thủ (**Đạo hữu · Online** / **Tàn ảnh đạo hữu · Offline** / **NPC bản đồ**) ngay trong bảng Chiến trường và góc màn hình giao đấu; dùng thanh chuyển **7 cảnh giới** trên **Bảng xếp hạng** để xem thứ hạng từng bậc, hoặc chạm tên đạo hữu chọn **Xem thông tin** để kiểm tra cả danh sách mod đang dùng.
+
 ## [1.7.8]
 
 ### Sửa lỗi

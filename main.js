@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.8', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.9', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.8';
+    const ver = nvDiagState.version || '1.7.9';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,22 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.8',
+      version: 'v1.7.9',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi đứng hình chờ lượt ở Bạch Đằng Thủy Chiến: chuyển trận đấu sang giao chiến đối kháng trực tiếp như đánh dã ngoại để đối thủ tự ra chiêu linh hoạt, mở lại đầy đủ thanh Tự đánh, chỉnh tốc độ và các phép trận pháp.',
+        'Bảo toàn an toàn khí huyết, linh lực, thọ nguyên, thương thế và túi đồ sau khi kết thúc mỗi trận Bạch Đằng Thủy Chiến; bỏ dòng báo thương nặng giả sau khi đấu thử.',
+        'Mở 7 chiến trường song song theo đúng đại cảnh giới (Trúc Cơ đến Đại Thừa), mỗi chiến trường luôn đủ đội hình 25 vs 25 giữa Đại Việt và Nam Hải — ưu tiên các NPC thật đang có trên bản đồ, tự động bổ sung Tu sĩ · Bot cùng đại cảnh giới khi thiếu nhân số.',
+        'Hiển thị rõ loại đối thủ trên góc màn hình trận (Đạo hữu · Online, Tàn ảnh đạo hữu · Offline, NPC · Bản đồ, Tu sĩ · Bot); bảng xếp hạng tách riêng 7 đại cảnh giới kèm nút chọn nhanh.',
+        'Hiển thị danh sách mod đang bật trong bảng Xem thông tin đạo hữu, đánh dấu nổi bật khi có mod khác ngoài Nam Việt.',
+      ],
+      guide: 'Vào Bạch Đằng Thủy Chiến tìm trận: hệ thống ghép đối thủ cùng đại cảnh giới trong đội hình 25 vs 25. Mở mục Bảng xếp hạng để chuyển nhanh giữa 7 đại cảnh giới từ Trúc Cơ đến Đại Thừa.',
+    },
+    {
+      version: 'v1.7.8',
+      date: '',
+      open: false,
       items: [
         'Dọn bỏ mục Vừa rời mạng / Đã thấy gần đây — bảng Đạo hữu trực tuyến nay chỉ hiện những người thực sự đang chơi để dễ bắt chuyện.',
         'Đồng bộ tín hiệu giữ kết nối và báo rời phòng ngay khi đóng trang giúp số lượng và danh sách trực tuyến luôn khớp chính xác, không còn người đã thoát bị kẹt lại.',
@@ -758,7 +771,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.8');
+      const MOD_VERSION = String(mod?.version || '1.7.9');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -2590,6 +2603,38 @@
             color: #8f430b;
             border: 1px solid rgba(196, 98, 22, 0.55);
           }
+          .nv-gh-mod-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            align-items: center;
+            padding: 3px 0 2px;
+          }
+          .nv-gh-mod-chip {
+            display: inline-block;
+            padding: 2px 7px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1.3;
+            background: rgba(47, 138, 75, 0.14);
+            color: #245c36;
+            border: 1px solid rgba(47, 138, 75, 0.42);
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+          }
+          .nv-gh-mod-chip.other {
+            background: rgba(214, 132, 24, 0.18);
+            color: #824906;
+            border: 1px solid rgba(196, 118, 20, 0.58);
+          }
+          .nv-gh-mod-unknown {
+            font-size: 11px;
+            color: #8b7760;
+            font-style: italic;
+          }
           .nv-gh-badge.cheat {
             background: rgba(155, 36, 28, 0.18);
             color: #8a1d16;
@@ -4322,6 +4367,71 @@
         }
       };
 
+      const sanitizeModsList = (raw) => {
+        if (!Array.isArray(raw)) return [];
+        const out = [];
+        const seen = new Set();
+        for (const item of raw) {
+          let label = '';
+          if (typeof item === 'string') {
+            label = item;
+          } else if (item && typeof item === 'object') {
+            const id = String(item.id || item.name || '').trim();
+            const ver = String(item.version || '').trim();
+            label = id ? (ver ? `${id} (${ver})` : id) : '';
+          }
+          label = label.replace(/[\u0000-\u001f\u007f<>]/g, '').trim().slice(0, 48);
+          if (!label || seen.has(label.toLowerCase())) continue;
+          seen.add(label.toLowerCase());
+          out.push(label);
+          if (out.length >= 20) break;
+        }
+        return out;
+      };
+
+      const collectEnabledMods = () => {
+        const list = [];
+        const pushMod = (m) => {
+          if (!m) return;
+          if (typeof m === 'string') {
+            list.push(m);
+            return;
+          }
+          if (typeof m === 'object') {
+            if (m.enabled === false || m.disabled === true) return;
+            const id = String(m.id || m.name || '').trim();
+            const ver = String(m.version || '').trim();
+            if (id) list.push(ver ? `${id} (${ver})` : id);
+          }
+        };
+        try {
+          const st = safeState(tt);
+          const sources = [
+            globalThis.__tuTienMods,
+            tt?.mods,
+            st?.mods,
+            st?.content?.mods,
+            st?.enabledMods,
+          ];
+          for (const s of sources) {
+            if (Array.isArray(s)) {
+              for (const x of s) pushMod(x);
+            } else if (s instanceof Map) {
+              for (const [k, v] of s.entries()) {
+                if (v && typeof v === 'object') pushMod({ id: v.id || k, version: v.version, enabled: v.enabled, disabled: v.disabled });
+                else pushMod(String(k));
+              }
+            }
+          }
+        } catch {}
+        const selfLabel = `${MOD_ID} (${MOD_VERSION})`;
+        if (!list.some((x) => String(x).toLowerCase().includes(MOD_ID))) {
+          list.unshift(selfLabel);
+        }
+        const cleaned = sanitizeModsList(list);
+        return cleaned.length ? cleaned : [selfLabel];
+      };
+
       const syncOnlineBadgeCount = (cnt) => {
         const n = Math.max(0, Math.round(Number(cnt) || 0));
         currentOnlineCount = n;
@@ -4341,7 +4451,8 @@
           if (!name) continue;
           const realm = String(p.realm || '');
           const key = id || name;
-          onlinePeers.set(key, { fromId: id, name, realm, lastTs: Date.now() });
+          const mods = sanitizeModsList(p.mods);
+          onlinePeers.set(key, { fromId: id, name, realm, mods, lastTs: Date.now() });
           recordRecentPeer(id, name, realm, Date.now());
         }
         if (connected) renderOnlinePop();
@@ -4653,6 +4764,29 @@
           bodyWrap.appendChild(mkRow('Chiêu thức', s.chieuThuc || '—'));
           bodyWrap.appendChild(mkRow('Ngự linh', rNv?.nguLinh || s.nguLinh || '—'));
           bodyWrap.appendChild(mkRow('Chiến tích Tỉ thí', rNv?.duelRecord || s.duelRecord || '0 thắng · 0 thua'));
+
+          const peerModsRaw = Array.isArray(profile?.mods)
+            ? profile.mods
+            : (profile?.id && onlinePeers.get(String(profile.id))?.mods) || null;
+          const peerMods = sanitizeModsList(peerModsRaw);
+          bodyWrap.appendChild(mkSec('Mod đang dùng'));
+          const modsWrap = document.createElement('div');
+          modsWrap.className = 'nv-gh-mod-chips';
+          if (peerMods.length > 0) {
+            for (const mName of peerMods) {
+              const chip = document.createElement('span');
+              const isNamViet = /nam_viet|nam viet|nam việt/i.test(mName);
+              chip.className = isNamViet ? 'nv-gh-mod-chip' : 'nv-gh-mod-chip other';
+              chip.textContent = isNamViet ? mName.replace(/^nam_viet/i, 'Nam Việt') : mName;
+              modsWrap.appendChild(chip);
+            }
+          } else {
+            const unk = document.createElement('span');
+            unk.className = 'nv-gh-mod-unknown';
+            unk.textContent = 'Chưa rõ (bản cũ)';
+            modsWrap.appendChild(unk);
+          }
+          bodyWrap.appendChild(modsWrap);
         };
 
         const renderKm = () => {
@@ -5404,7 +5538,7 @@
             if (refreshed?.name) {
               lastJoinedName = refreshed.name;
               if (typeof connected !== 'undefined' && connected && typeof sendJson === 'function') {
-                sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: refreshed.id, name: refreshed.name, realm: refreshed.realm, stats: refreshed.stats });
+                sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: refreshed.id, name: refreshed.name, realm: refreshed.realm, stats: refreshed.stats, mods: collectEnabledMods() });
               }
             }
           } catch {}
@@ -6360,7 +6494,7 @@
         const snap = readPlayerSnapshot();
         if (snap.rawName && snap.name !== lastJoinedName) {
           lastJoinedName = snap.name;
-          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
         }
         const ok = sendJson({
           type: 'chat',
@@ -6687,7 +6821,7 @@
             const snap = readPlayerSnapshot();
             setStatus(true, 'Đã kết nối Kênh Thế Giới');
             if (snap.rawName) lastJoinedName = snap.name;
-            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
             startPing();
             renderMessages();
           };
@@ -6757,7 +6891,7 @@
                 type: 'inspect_res',
                 reqId: data.reqId,
                 toId: data.fromId,
-                profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv, stats: snap.stats },
+                profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv, stats: snap.stats, mods: collectEnabledMods() },
               });
             } else if (data.type === 'inspect_res' && data.profile) {
               openInspect(data.profile);
@@ -6879,11 +7013,15 @@
             currentTitle: '',
             lastResult: null,
             roster: null,
+            rostersByBracket: {},
+            botsByBracket: {},
             lastWorldNpcId: '',
+            lastDefenderId: '',
             playerToken: '',
             karmaLossSession: '',
             karmaLossByNpc: {},
             npcBoard: null,
+            npcBoardsByBracket: {},
           };
         }
         if (!r.modData || typeof r.modData !== 'object') r.modData = {};
@@ -6902,6 +7040,12 @@
         if (!bt.roster || typeof bt.roster !== 'object' || !Array.isArray(bt.roster.A) || !Array.isArray(bt.roster.B)) {
           bt.roster = null;
         }
+        if (!bt.rostersByBracket || typeof bt.rostersByBracket !== 'object' || Array.isArray(bt.rostersByBracket)) {
+          bt.rostersByBracket = {};
+        }
+        if (!bt.botsByBracket || typeof bt.botsByBracket !== 'object' || Array.isArray(bt.botsByBracket)) {
+          bt.botsByBracket = {};
+        }
         if (typeof bt.lastWorldNpcId !== 'string') bt.lastWorldNpcId = '';
         if (typeof bt.playerToken !== 'string') bt.playerToken = '';
         if (typeof bt.karmaLossSession !== 'string') bt.karmaLossSession = '';
@@ -6910,6 +7054,9 @@
         }
         if (!bt.npcBoard || typeof bt.npcBoard !== 'object' || !bt.npcBoard.entries || typeof bt.npcBoard.entries !== 'object') {
           bt.npcBoard = null;
+        }
+        if (!bt.npcBoardsByBracket || typeof bt.npcBoardsByBracket !== 'object' || Array.isArray(bt.npcBoardsByBracket)) {
+          bt.npcBoardsByBracket = {};
         }
         r.modData.nam_viet.bachDang = bt;
         return bt;
@@ -6981,6 +7128,7 @@
       const btState = {
         tab: 'battle',
         shopCg: 2,
+        btViewBracket: null,
         status: null,
         notice: '',
         cooldownUntil: 0,
@@ -7205,7 +7353,35 @@
         };
       };
 
+      const BT_BRACKETS = [2, 3, 4, 5, 6, 7, 8];
+      const clampBtRealmBracket = (cg) => Math.min(8, Math.max(2, Math.floor(Number(cg) || 2)));
       const BT_MAX_NPC_PER_SIDE = 25;
+      const BT_BOT_SURNAMES = ['Nguyễn', 'Trần', 'Lê', 'Phạm', 'Hoàng', 'Vũ', 'Phan', 'Trương', 'Đặng', 'Bùi', 'Đỗ', 'Hồ', 'Ngô', 'Dương', 'Lý', 'Lâm', 'Tô', 'Vương', 'Đoàn', 'Châu'];
+      const BT_BOT_MIDDLES = ['Thanh', 'Minh', 'Huyền', 'Vân', 'Thiên', 'Ngọc', 'Hạo', 'Tử', 'Linh', 'Hồng', 'Quang', 'Bảo', 'Nhất', 'Duy', 'Phong', 'Tĩnh'];
+      const BT_BOT_GIVENS = ['Nhiên', 'Vân', 'Kiếm', 'Phong', 'Long', 'Hải', 'Tâm', 'Nguyệt', 'Lôi', 'Sơn', 'Trần', 'Vũ', 'Hạc', 'Châu', 'Dao', 'Quân', 'Anh', 'Đạo', 'Tùng', 'Lan'];
+      const buildBtBotCombatant = (bracketCg, fac, idx, rng) => {
+        const b = clampBtRealmBracket(bracketCg);
+        const sideKey = fac === 'A' ? 'A' : 'B';
+        const id = `bot_bt_${b}_${sideKey}_${idx}`;
+        const h1 = Math.floor(rng() * BT_BOT_SURNAMES.length);
+        const h2 = Math.floor(rng() * BT_BOT_MIDDLES.length);
+        const h3 = Math.floor(rng() * BT_BOT_GIVENS.length);
+        const name = `${BT_BOT_SURNAMES[h1]} ${BT_BOT_MIDDLES[h2]} ${BT_BOT_GIVENS[h3]}`;
+        const tieuCg = Math.floor(rng() * 4);
+        return {
+          id,
+          isBot: true,
+          ten: name,
+          name,
+          canhGioi: b,
+          realm: b,
+          tieuCanhGioi: tieuCg,
+          song: true,
+          faction: sideKey,
+          role: 'Tu sĩ · Bot',
+          theLuc: sideKey === 'A' ? 'Đại Việt' : 'Nam Hải',
+        };
+      };
       const BT_PROTECTED_DANH_PHAN = new Set([
         'dao_lu', 'su_phu', 'de_tu', 'tri_ky', 'ket_nghia',
         'con', 'chau', 'ke_thu', 'tu_thu', 'bang_huu', 'phan_boi',
@@ -7231,32 +7407,21 @@
         };
       };
 
-      const ensureBtWorldRoster = (runObj, sessionKey, playerCg = 2) => {
-        const r = runObj || safeState(tt)?.run;
-        const bt = ensureBachDangState(r);
-        const sk = String(sessionKey || '').trim() || 'default';
-        if (bt.roster && bt.roster.sessionKey === sk && Array.isArray(bt.roster.A) && Array.isArray(bt.roster.B)) {
-          return bt.roster;
-        }
-        const npcMap = (r && r.npc && typeof r.npc === 'object' && !Array.isArray(r.npc)) ? r.npc : {};
-        const pCg = Math.max(2, Math.round(Number(playerCg ?? r?.nhanVat?.canhGioi ?? 2)));
-        const rng = btMulberry32(btHashSeed(sk));
+      const buildSingleBtBracketRoster = (r, bt, sk, b, npcMap) => {
+        const rng = btMulberry32(btHashSeed(`${sk}:${b}`));
         const scored = [];
         for (const [id, npc] of Object.entries(npcMap)) {
           if (!npc || typeof npc !== 'object') continue;
           if (npc.song !== true) continue;
-          const cg = Number(npc.canhGioi);
-          if (!Number.isFinite(cg) || cg < 2) continue;
+          const cgRaw = Number(npc.canhGioi);
+          if (!Number.isFinite(cgRaw) || Math.floor(cgRaw) !== b) continue;
           const metBonus = npc.chuaGap !== true ? 1000 : 0;
           const hasRel = Math.abs(Number(npc.haoCam) || 0) >= 15 || Boolean(npc.danhPhan && String(npc.danhPhan).trim());
           const relBonus = hasRel ? 500 : 0;
-          const dist = Math.abs(Math.round(cg) - pCg);
-          const realmBonus = dist <= 1 ? 300 : Math.max(0, 200 - dist * 40);
-          scored.push({ id, score: metBonus + relBonus + realmBonus + rng() * 100 });
+          scored.push({ id, score: metBonus + relBonus + rng() * 100 });
         }
         scored.sort((x, y) => y.score - x.score);
         const selected = scored.slice(0, BT_MAX_NPC_PER_SIDE * 2).map((x) => x.id);
-        // Xáo trộn ổn định theo sessionKey để chia đều 2 phe
         for (let i = selected.length - 1; i > 0; i--) {
           const j = Math.floor(rng() * (i + 1));
           const tmp = selected[i];
@@ -7270,18 +7435,55 @@
           else if (sideB.length < BT_MAX_NPC_PER_SIDE) sideB.push(selected[i]);
           else if (sideA.length < BT_MAX_NPC_PER_SIDE) sideA.push(selected[i]);
         }
-        bt.roster = { sessionKey: sk, A: sideA, B: sideB };
-        return bt.roster;
+        const botsMap = {};
+        let idxA = 1;
+        while (sideA.length < BT_MAX_NPC_PER_SIDE) {
+          const bot = buildBtBotCombatant(b, 'A', idxA++, rng);
+          botsMap[bot.id] = bot;
+          sideA.push(bot.id);
+        }
+        let idxB = 1;
+        while (sideB.length < BT_MAX_NPC_PER_SIDE) {
+          const bot = buildBtBotCombatant(b, 'B', idxB++, rng);
+          botsMap[bot.id] = bot;
+          sideB.push(bot.id);
+        }
+        bt.botsByBracket[b] = botsMap;
+        bt.rostersByBracket[b] = { sessionKey: sk, bracket: b, A: sideA, B: sideB };
+        return bt.rostersByBracket[b];
       };
 
-      const countLiveBtRoster = (runObj, roster) => {
-        const npcMap = (runObj && runObj.npc && typeof runObj.npc === 'object') ? runObj.npc : {};
+      const ensureBtWorldRoster = (runObj, sessionKey, bracketCg = 2) => {
+        const r = runObj || safeState(tt)?.run;
+        const bt = ensureBachDangState(r);
+        const sk = String(sessionKey || '').trim() || 'default';
+        const targetBracket = clampBtRealmBracket(bracketCg ?? r?.nhanVat?.canhGioi ?? 2);
+        const playerBracket = clampBtRealmBracket(r?.nhanVat?.canhGioi ?? targetBracket);
+        const npcMap = (r && r.npc && typeof r.npc === 'object' && !Array.isArray(r.npc)) ? r.npc : {};
+        for (const b of BT_BRACKETS) {
+          const cur = bt.rostersByBracket[b];
+          if (!cur || cur.sessionKey !== sk || !Array.isArray(cur.A) || !Array.isArray(cur.B) || cur.A.length !== BT_MAX_NPC_PER_SIDE || cur.B.length !== BT_MAX_NPC_PER_SIDE || !bt.botsByBracket[b]) {
+            buildSingleBtBracketRoster(r, bt, sk, b, npcMap);
+          }
+        }
+        bt.roster = bt.rostersByBracket[playerBracket] || bt.rostersByBracket[targetBracket];
+        return bt.rostersByBracket[targetBracket];
+      };
+
+      const countLiveBtRoster = (runObj, roster, bracketCg = null) => {
+        const r = runObj || safeState(tt)?.run;
+        const bt = ensureBachDangState(r);
+        const b = clampBtRealmBracket(bracketCg ?? roster?.bracket ?? r?.nhanVat?.canhGioi ?? 2);
+        const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : {};
+        const botsMap = (bt.botsByBracket && bt.botsByBracket[b] && typeof bt.botsByBracket[b] === 'object') ? bt.botsByBracket[b] : {};
         const countSide = (arr) => {
           if (!Array.isArray(arr)) return 0;
           let c = 0;
           for (const id of arr) {
             const n = npcMap[id];
-            if (n && n.song === true && Number(n.canhGioi) >= 2) c++;
+            if (n && n.song === true && Math.floor(Number(n.canhGioi)) === b) { c++; continue; }
+            const bot = botsMap[id];
+            if (bot && bot.isBot === true && Math.floor(Number(bot.canhGioi)) === b) { c++; }
           }
           return c;
         };
@@ -7290,16 +7492,23 @@
 
       const pickBtWorldNpcOpponent = (runObj, sessionKey, enemyFaction, playerCg = 2, avoidNpcId = '') => {
         const r = runObj || safeState(tt)?.run;
-        const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : null;
-        if (!npcMap) return null;
-        const roster = ensureBtWorldRoster(r, sessionKey, playerCg);
+        const b = clampBtRealmBracket(playerCg ?? r?.nhanVat?.canhGioi ?? 2);
+        const bt = ensureBachDangState(r);
+        const roster = ensureBtWorldRoster(r, sessionKey, b);
+        const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : {};
+        const botsMap = (bt.botsByBracket && bt.botsByBracket[b] && typeof bt.botsByBracket[b] === 'object') ? bt.botsByBracket[b] : {};
         const side = enemyFaction === 'A' ? 'A' : 'B';
         const ids = Array.isArray(roster?.[side]) ? roster[side] : [];
         let alive = [];
         for (const id of ids) {
+          const bot = botsMap[id];
+          if (bot && bot.isBot === true && Math.floor(Number(bot.canhGioi)) === b) {
+            alive.push({ npcId: id, npc: bot, isBot: true });
+            continue;
+          }
           const n = npcMap[id];
-          if (n && n.song === true && Number(n.canhGioi) >= 2) {
-            alive.push({ npcId: id, npc: n });
+          if (n && n.song === true && Math.floor(Number(n.canhGioi)) === b) {
+            alive.push({ npcId: id, npc: n, isBot: false });
           }
         }
         if (!alive.length) return null;
@@ -7307,11 +7516,7 @@
           const filtered = alive.filter((x) => x.npcId !== avoidNpcId);
           if (filtered.length) alive = filtered;
         }
-        const pCg = Math.max(2, Math.round(Number(playerCg ?? r?.nhanVat?.canhGioi ?? 2)));
-        alive.sort((a, b) => Math.abs(Math.round(Number(a.npc.canhGioi)) - pCg) - Math.abs(Math.round(Number(b.npc.canhGioi)) - pCg));
-        const minDist = Math.abs(Math.round(Number(alive[0].npc.canhGioi)) - pCg);
-        const bracket = alive.filter((x) => Math.abs(Math.round(Number(x.npc.canhGioi)) - pCg) <= minDist + 1);
-        return bracket[Math.floor(Math.random() * bracket.length)] || alive[0];
+        return alive[Math.floor(Math.random() * alive.length)] || alive[0];
       };
 
       const resolveBtFactionLabel = (raw, ttRef) => {
@@ -7359,49 +7564,87 @@
         return resolved || 'Nhân Sĩ';
       };
 
-      const ensureBtNpcBoard = (runObj, sessionKey, playerCg = 2) => {
+      const ensureBtNpcBoard = (runObj, sessionKey, bracketCg = 2) => {
         const r = runObj || safeState(tt)?.run;
         const bt = ensureBachDangState(r);
         const sk = String(sessionKey || '').trim() || 'default';
-        if (!bt.npcBoard || typeof bt.npcBoard !== 'object' || bt.npcBoard.sessionKey !== sk || !bt.npcBoard.entries || typeof bt.npcBoard.entries !== 'object') {
-          bt.npcBoard = { sessionKey: sk, entries: {}, lastSimAt: 0 };
+        const b = clampBtRealmBracket(bracketCg ?? r?.nhanVat?.canhGioi ?? 2);
+        const roster = ensureBtWorldRoster(r, sk, b);
+        const prev = bt.npcBoardsByBracket[b];
+        if (!prev || typeof prev !== 'object' || prev.sessionKey !== sk || !prev.entries || typeof prev.entries !== 'object') {
+          bt.npcBoardsByBracket[b] = { sessionKey: sk, bracket: b, entries: {}, lastSimAt: 0 };
         }
-        const roster = ensureBtWorldRoster(r, sk, playerCg);
+        const board = bt.npcBoardsByBracket[b];
         const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : {};
+        const botsMap = (bt.botsByBracket && bt.botsByBracket[b] && typeof bt.botsByBracket[b] === 'object') ? bt.botsByBracket[b] : {};
         const syncSide = (ids, fac) => {
           if (!Array.isArray(ids)) return;
           for (const id of ids) {
+            const bot = botsMap[id];
+            if (bot && bot.isBot === true) {
+              if (!board.entries[id]) {
+                board.entries[id] = {
+                  faction: fac,
+                  name: String(bot.ten || bot.name || 'Tu Sĩ'),
+                  realm: b,
+                  role: 'Tu sĩ · Bot',
+                  isBot: true,
+                  score: 0,
+                  wins: 0,
+                  matches: 0,
+                  streak: 0,
+                };
+              } else {
+                board.entries[id].name = String(bot.ten || bot.name || board.entries[id].name || 'Tu Sĩ');
+                board.entries[id].role = 'Tu sĩ · Bot';
+                board.entries[id].isBot = true;
+              }
+              continue;
+            }
             const n = npcMap[id];
-            if (!n || n.song !== true || Number(n.canhGioi) < 2) continue;
-            if (!bt.npcBoard.entries[id]) {
-              bt.npcBoard.entries[id] = {
+            if (!n || n.song !== true || Math.floor(Number(n.canhGioi)) !== b) continue;
+            if (!board.entries[id]) {
+              board.entries[id] = {
                 faction: fac,
                 name: String(n.ten || 'Nhân Sĩ'),
-                realm: Math.max(2, Math.round(Number(n.canhGioi) || 2)),
+                realm: b,
                 role: getBtNpcRoleLabel(n, tt),
+                isBot: false,
                 score: 0,
                 wins: 0,
                 matches: 0,
                 streak: 0,
               };
             } else {
-              bt.npcBoard.entries[id].name = String(n.ten || bt.npcBoard.entries[id].name || 'Nhân Sĩ');
-              bt.npcBoard.entries[id].role = getBtNpcRoleLabel(n, tt);
+              board.entries[id].name = String(n.ten || board.entries[id].name || 'Nhân Sĩ');
+              board.entries[id].role = getBtNpcRoleLabel(n, tt);
+              board.entries[id].isBot = false;
             }
           }
         };
         syncSide(roster?.A, 'A');
         syncSide(roster?.B, 'B');
-        return bt.npcBoard;
+        const playerBracket = clampBtRealmBracket(r?.nhanVat?.canhGioi ?? b);
+        if (b === playerBracket) bt.npcBoard = board;
+        return board;
       };
 
-      const simulateBtNpcSkirmishes = (runObj, sessionKey, playerCg = 2, rounds = 1) => {
+      const simulateBtNpcSkirmishes = (runObj, sessionKey, bracketCg = 2, rounds = 1) => {
         const r = runObj || safeState(tt)?.run;
-        const board = ensureBtNpcBoard(r, sessionKey, playerCg);
-        const roster = ensureBtWorldRoster(r, sessionKey, playerCg);
+        const b = clampBtRealmBracket(bracketCg ?? r?.nhanVat?.canhGioi ?? 2);
+        const bt = ensureBachDangState(r);
+        const board = ensureBtNpcBoard(r, sessionKey, b);
+        const roster = ensureBtWorldRoster(r, sessionKey, b);
         const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : {};
-        const liveA = (roster?.A || []).filter((id) => npcMap[id] && npcMap[id].song === true && Number(npcMap[id].canhGioi) >= 2 && board.entries[id]);
-        const liveB = (roster?.B || []).filter((id) => npcMap[id] && npcMap[id].song === true && Number(npcMap[id].canhGioi) >= 2 && board.entries[id]);
+        const botsMap = (bt.botsByBracket && bt.botsByBracket[b] && typeof bt.botsByBracket[b] === 'object') ? bt.botsByBracket[b] : {};
+        const isLive = (id) => Boolean(
+          board.entries[id] && (
+            (botsMap[id] && botsMap[id].isBot === true && Math.floor(Number(botsMap[id].canhGioi)) === b) ||
+            (npcMap[id] && npcMap[id].song === true && Math.floor(Number(npcMap[id].canhGioi)) === b)
+          )
+        );
+        const liveA = (roster?.A || []).filter(isLive);
+        const liveB = (roster?.B || []).filter(isLive);
         if (!liveA.length || !liveB.length) return board;
         const nRounds = Math.max(1, Math.min(8, Math.round(Number(rounds) || 1)));
         for (let rd = 0; rd < nRounds; rd++) {
@@ -7686,8 +7929,91 @@
         };
       };
 
-      const tryStartBtNativeFight = ({ pending, oppName, oppCg, oppTieuCg, oppCombatSnap, oppSnapshot = null, defender = null, roleLabel, oppTag }) => {
+      const resolveBtOpponentType = (def, usedNpcFallback, isBot = false) => {
+        if (isBot || def?.isBot === true || def?.opponentType === 'bot') {
+          return { type: 'bot', label: 'Tu sĩ · Bot' };
+        }
+        if (usedNpcFallback || def?.isNpc === true || def?.opponentType === 'npc') {
+          return { type: 'npc', label: 'NPC · Bản đồ' };
+        }
+        if (def?.opponentType === 'player_online' || def?.isOnline === true) {
+          return { type: 'player_online', label: 'Đạo hữu · Online' };
+        }
+        return { type: 'player_ghost', label: 'Tàn ảnh đạo hữu · Offline' };
+      };
+
+      const removeBtOppBadge = () => {
         try {
+          if (typeof document === 'undefined') return;
+          const old = document.getElementById('nv-bt-opp-badge');
+          if (old) old.remove();
+        } catch {}
+      };
+
+      const showBtOppBadge = (oppTypeLabel, oppName, oppType) => {
+        try {
+          if (typeof document === 'undefined' || !document.body) return;
+          removeBtOppBadge();
+          const b = document.createElement('div');
+          b.id = 'nv-bt-opp-badge';
+          b.style.cssText = 'position:fixed;top:max(10px,env(safe-area-inset-top,0px));left:10px;z-index:12060;padding:4px 9px;border-radius:8px;font-size:11px;font-weight:700;line-height:1.25;pointer-events:none;border:1px solid rgba(168,120,36,0.55);background:rgba(249,244,233,0.94);color:#5c3415;box-shadow:0 2px 8px rgba(0,0,0,0.18);max-width:min(260px,calc(100vw - 24px));white-space:nowrap;overflow:hidden;text-overflow:ellipsis;';
+          const dotColor = oppType === 'player_online' ? '#2f8a4b' : (oppType === 'player_ghost' ? '#9a6324' : (oppType === 'bot' ? '#4f6478' : '#7d241c'));
+          const d = document.createElement('span');
+          d.style.cssText = `display:inline-block;width:6px;height:6px;border-radius:50%;background:${dotColor};margin-right:5px;vertical-align:middle;`;
+          b.appendChild(d);
+          b.appendChild(document.createTextNode(`${oppTypeLabel}${oppName ? ` · ${oppName}` : ''}`));
+          document.body.appendChild(b);
+        } catch {}
+      };
+
+      const stripBtTranPvpFlags = (tran) => {
+        if (!tran || typeof tran !== 'object') return tran;
+        delete tran.pvp;
+        tran.choKhach = false;
+        if (Array.isArray(tran.dich)) {
+          for (const d of tran.dich) {
+            if (d && typeof d === 'object') {
+              delete d.pvp;
+              delete d.pvpTurn;
+            }
+          }
+        }
+        if (tran.req && typeof tran.req === 'object') {
+          tran.req.batBuoc = true;
+          tran.req.xem = false;
+        }
+        return tran;
+      };
+
+      let btLastEndedAt = 0;
+      const suppressBtInjuryDisplay = (tran) => {
+        if (!tran || typeof tran !== 'object') return;
+        if (tran.thuongThe !== undefined) tran.thuongThe = 0;
+        if (tran.ketQua && typeof tran.ketQua === 'object') tran.ketQua.thuongThe = 0;
+        if (tran.hauQua && typeof tran.hauQua === 'object') tran.hauQua.thuongThe = 0;
+        if (tran.ta && typeof tran.ta === 'object' && tran.ta.thuongThe !== undefined) tran.ta.thuongThe = 0;
+      };
+      const hideBtFakeInjuryLines = () => {
+        try {
+          if (typeof document === 'undefined' || !btLastEndedAt || (Date.now() - btLastEndedAt > 8000)) return;
+          const items = document.querySelectorAll('.hud-popup-duoc-mat li');
+          for (const li of items) {
+            const txt = String(li.textContent || '').trim();
+            if (/^(?:•\s*)?(?:Thương nhẹ|Thương nặng|Trọng thương)$/i.test(txt)) {
+              const box = li.closest?.('.hud-popup, .ui-modal, .hud-khung');
+              const boxTxt = String(box?.textContent || '');
+              if (/Bại trận|Thắng trận|Đóng trận|kết quả thử/i.test(boxTxt)) {
+                li.style.display = 'none';
+              }
+            }
+          }
+        } catch {}
+      };
+
+      const tryStartBtNativeFight = ({ pending, oppName, oppCg, oppTieuCg, oppCombatSnap, oppSnapshot = null, defender = null, roleLabel, oppTag, oppType = 'npc', oppTypeLabel = 'NPC · Bản đồ' }) => {
+        try {
+          const oppDisplayName = String(oppName || oppSnapshot?.name || defender?.name || 'Đối thủ Bạch Đằng').trim();
+          const safeOppTag = oppTag ? String(oppTag) : '';
           const game = tt?.game;
           const st = safeState(tt);
           if (!game || typeof game.pvpRun !== 'function' || !st?.run || st.run.ketThuc) return false;
@@ -7710,7 +8036,7 @@
             }
           }
           const oppSpec = buildBtNativeOpponentSpec({
-            oppName,
+            oppName: oppDisplayName,
             oppCg,
             oppTieuCg,
             oppCombatSnap,
@@ -7719,6 +8045,19 @@
             baseFighter,
             roleLabel,
           });
+          // Snapshot vitals & bag so switching to native PvE AI never kills player or drains life/items
+          const nvBefore = st.run.nhanVat || {};
+          const safeSnap = {
+            khiHuyet: nvBefore.khiHuyet,
+            linhLuc: nvBefore.linhLuc,
+            thuongThe: nvBefore.thuongThe ? JSON.parse(JSON.stringify(nvBefore.thuongThe)) : nvBefore.thuongThe,
+            tho: nvBefore.tho,
+            thoNguyen: nvBefore.thoNguyen,
+            linhThach: nvBefore.linhThach,
+            tuiDo: (nvBefore.tuiDo && typeof nvBefore.tuiDo === 'object') ? { ...nvBefore.tuiDo } : null,
+            ketThuc: st.run.ketThuc,
+            lyDoChet: st.run.lyDoChet,
+          };
           btOverlay.classList.remove('open');
           game.pvpRun((gState) => {
             const btRules = {
@@ -7735,23 +8074,57 @@
               ? { ...gState.run.nhanVat.tuiDo }
               : {};
             fighterMod.startPvp(gState, oppSpec, myBag, 'local', btRules);
+            stripBtTranPvpFlags(gState.run?.tran);
+            if (gState.run?.tran) {
+              gState.run.tran._nvBtMeta = { oppType, oppTypeLabel, oppName };
+            }
             combatMod.hanhDongTran(gState, { loai: 'giao_chien' });
             if (Array.isArray(gState.run?.tran?.nhatKy)) {
-              gState.run.tran.nhatKy.unshift(`Khai chiến Bạch Đằng Thủy Chiến: đối đầu ${oppName}${oppTag}.`);
+              gState.run.tran.nhatKy.unshift(`Khai chiến Bạch Đằng Thủy Chiến [${oppTypeLabel}]: đối đầu ${oppDisplayName}${safeOppTag}.`);
             }
           });
+          showBtOppBadge(oppTypeLabel, oppDisplayName, oppType);
+          if (typeof document !== 'undefined' && !btState.autoUserDisabled) {
+            setTimeout(() => {
+              try {
+                const autoBtn = document.querySelector('.combat-automation button[aria-pressed="false"], .combat-automation button.nut-tu-danh');
+                if (autoBtn && !autoBtn.disabled && autoBtn.getAttribute('aria-pressed') === 'false') {
+                  autoBtn.click();
+                }
+              } catch {}
+            }, 180);
+          }
           watchBtNativeFightEnd(pending, () => safeState(tt)?.run?.tran, ({ won, outcome }) => {
+            removeBtOppBadge();
+            btLastEndedAt = Date.now();
             const curRun = safeState(tt)?.run;
+            suppressBtInjuryDisplay(curRun?.tran);
+            hideBtFakeInjuryLines();
+            if (typeof setTimeout === 'function') {
+              setTimeout(hideBtFakeInjuryLines, 120);
+              setTimeout(hideBtFakeInjuryLines, 400);
+            }
+            if (curRun && curRun.nhanVat) {
+              if (safeSnap.khiHuyet !== undefined) curRun.nhanVat.khiHuyet = safeSnap.khiHuyet;
+              if (safeSnap.linhLuc !== undefined) curRun.nhanVat.linhLuc = safeSnap.linhLuc;
+              if (safeSnap.thuongThe !== undefined) curRun.nhanVat.thuongThe = safeSnap.thuongThe;
+              if (safeSnap.tho !== undefined) curRun.nhanVat.tho = safeSnap.tho;
+              if (safeSnap.thoNguyen !== undefined) curRun.nhanVat.thoNguyen = safeSnap.thoNguyen;
+              if (safeSnap.linhThach !== undefined) curRun.nhanVat.linhThach = safeSnap.linhThach;
+              if (safeSnap.tuiDo) curRun.nhanVat.tuiDo = { ...safeSnap.tuiDo };
+              curRun.ketThuc = safeSnap.ketThuc;
+              curRun.lyDoChet = safeSnap.lyDoChet;
+            }
             const karmaOutcome = won ? 'win' : (outcome === 'retreat' ? 'retreat' : 'loss');
             const karmaLine = applyBtWorldNpcKarma(curRun, pending, karmaOutcome);
             submitBtMatchResult(pending, won);
             const pCgNow = Math.max(2, Math.round(Number(curRun?.nhanVat?.canhGioi ?? pending?.playerCg ?? 2)));
             simulateBtNpcSkirmishes(curRun, pending?.sessionKey || '', pCgNow, 1);
             const resText = won
-              ? `Chiến thắng ${oppName} tại Bạch Đằng Thủy Chiến! Đang gửi chiến báo...`
+              ? `Chiến thắng ${oppDisplayName} [${oppTypeLabel}] tại Bạch Đằng Thủy Chiến! Đang gửi chiến báo...`
               : (outcome === 'retreat'
-                ? `Đạo hữu đã rút lui khỏi trận giao đấu với ${oppName}.`
-                : `Bại trận trước ${oppName}. Đang gửi chiến báo...`);
+                ? `Đạo hữu đã rút lui khỏi trận giao đấu với ${oppDisplayName} [${oppTypeLabel}].`
+                : `Bại trận trước ${oppDisplayName} [${oppTypeLabel}]. Đang gửi chiến báo...`);
             setBtNotice(karmaLine ? `${resText} ${karmaLine}` : resText);
             btState.tab = 'battle';
             btOverlay.classList.add('open');
@@ -7759,6 +8132,7 @@
           }, 250);
           return true;
         } catch {
+          removeBtOppBadge();
           btOverlay?.classList?.add('open');
           return false;
         }
@@ -7768,7 +8142,7 @@
         stopBtAutoBattle();
         const run = safeState(tt)?.run;
         const mySnap = readPlayerSnapshot(true);
-        const myCg = Math.max(2, Math.round(Number(run?.nhanVat?.canhGioi ?? mySnap?.realm ?? 2)));
+        const myCg = clampBtRealmBracket(run?.nhanVat?.canhGioi ?? mySnap?.realm ?? 2);
         const bt = ensureBachDangState(run);
         const def = matchData.defender || {};
         const normalizedShadow = def.isNpc ? null : normalizeBtShadowSnapshot(def);
@@ -7782,12 +8156,12 @@
           if (worldNpcPick) {
             oppSnap = buildBtNpcCombatSnap({
               ...def,
-              name: worldNpcPick.npc.ten || def.name,
-              realm: Math.max(2, Math.round(Number(worldNpcPick.npc.canhGioi) || def.realm || myCg)),
+              name: worldNpcPick.npc.ten || worldNpcPick.npc.name || def.name,
+              realm: myCg,
             }, mySnap.combat);
             bt.lastWorldNpcId = worldNpcPick.npcId;
           } else {
-            oppSnap = buildBtNpcCombatSnap(def, mySnap.combat);
+            oppSnap = buildBtNpcCombatSnap({ ...def, realm: myCg }, mySnap.combat);
           }
         }
 
@@ -7801,7 +8175,7 @@
           cd: {},
         };
         const opp = {
-          name: (worldNpcPick?.npc?.ten) || oppSnap.name || def.name || 'Địch thủ',
+          name: String((worldNpcPick?.npc?.ten) || oppSnap?.name || def?.name || 'Đối thủ Bạch Đằng').trim(),
           fullRealm: oppSnap.fullRealm || oppSnap.realm || '—',
           combat: oppSnap.combat,
           hp: oppSnap.combat.maxHp,
@@ -7809,17 +8183,26 @@
           tempGuard: 0,
           cd: {},
         };
-        const roleLabel = worldNpcPick
-          ? getBtNpcRoleLabel(worldNpcPick.npc, tt)
-          : (usedNpcFallback ? 'Quân Doanh' : 'Hư Ảnh Đạo Hữu');
+        const isBotOpp = Boolean(worldNpcPick?.isBot || def?.isBot);
+        const roleLabel = isBotOpp
+          ? 'Tu sĩ · Bot'
+          : (worldNpcPick
+            ? getBtNpcRoleLabel(worldNpcPick.npc, tt)
+            : (usedNpcFallback ? 'NPC · Bản đồ' : 'Hư Ảnh Đạo Hữu'));
         const oppTag = ` (${roleLabel})`;
-        const oppCg = Math.max(2, Math.round(Number(worldNpcPick?.npc?.canhGioi ?? def.realm ?? myCg)));
+        const oppCg = usedNpcFallback
+          ? myCg
+          : Math.max(2, Math.round(Number(worldNpcPick?.npc?.canhGioi ?? def.realm ?? myCg)));
         const oppTieuCg = Math.max(0, Math.min(3, Math.round(Number(worldNpcPick?.npc?.tieuCanhGioi ?? 0))));
+        const oppMeta = resolveBtOpponentType(def, usedNpcFallback, isBotOpp);
+        bt.lastDefenderId = String(def.defenderId || def.id || opp.name || '');
         bt.pendingMatch = {
           matchId: matchData.matchId,
           matchToken: matchData.matchToken,
           sessionKey: matchData.sessionKey,
           oppName: opp.name,
+          oppType: oppMeta.type,
+          oppTypeLabel: oppMeta.label,
           isNpc: usedNpcFallback,
           npcTier: def.npcTier || null,
           worldNpcId: worldNpcPick ? worldNpcPick.npcId : null,
@@ -7835,6 +8218,8 @@
           defender: def,
           roleLabel,
           oppTag,
+          oppType: oppMeta.type,
+          oppTypeLabel: oppMeta.label,
         })) {
           return;
         }
@@ -7845,10 +8230,11 @@
           ended: false,
           win: null,
           turn: 1,
-          log: [`Khai chiến Bạch Đằng: ${me.name} đối đầu ${opp.name}${oppTag}.`],
+          log: [`Khai chiến Bạch Đằng [${oppMeta.label}]: ${me.name} đối đầu ${opp.name}${oppTag}.`],
         };
         btState.tab = 'battle';
         renderBtModal();
+        startBtAutoBattle();
       };
 
       const startBtAutoBattle = () => {
@@ -8005,11 +8391,12 @@
           sc.appendChild(mid);
           sc.appendChild(right);
           campBox.appendChild(sc);
-          const curRoster = ensureBtWorldRoster(run, sessionKey, pCg);
-          const liveCnt = countLiveBtRoster(run, curRoster);
+          const curBracket = clampBtRealmBracket(pCg);
+          const curRoster = ensureBtWorldRoster(run, sessionKey, curBracket);
+          const liveCnt = countLiveBtRoster(run, curRoster, curBracket);
           const rosterLine = document.createElement('div');
           rosterLine.style.cssText = 'font-size:11px;color:#665138;margin-top:6px;text-align:center;';
-          rosterLine.textContent = `Quần hùng tham chiến kỳ này: ${liveCnt.A} Đại Việt · ${liveCnt.B} Nam Hải (tối đa 25/phe)`;
+          rosterLine.textContent = `Chiến trường ${BT_REALM_LABELS[curBracket]}: Đại Việt (${liveCnt.A}) vs Nam Hải (${liveCnt.B})`;
           campBox.appendChild(rosterLine);
           btBody.appendChild(campBox);
 
@@ -8128,7 +8515,7 @@
               npcBoard.lastSimAt = nowMs;
               simulateBtNpcSkirmishes(safeState(tt)?.run, sessionKey, pCg, 1);
             }
-            sendBtReq({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
+            sendBtReq({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), realmBracket: clampBtRealmBracket(btState.btViewBracket ?? pCg) });
             renderBtModal();
           });
 
@@ -8160,7 +8547,7 @@
             if (!isBattleOpen) { setBtNotice('Chiến trường hiện chưa trong giờ giao tranh (11:00–11:10 & 21:00–21:10).'); return; }
             stopBtAutoBattle();
             btState.activeFight = null;
-            sendBtReq({ type: 'bt_find_match', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
+            sendBtReq({ type: 'bt_find_match', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), lastDefenderId: bt.lastDefenderId || '' });
           });
 
           const claimBtn = document.createElement('button');
@@ -8195,22 +8582,59 @@
           btnRow.appendChild(claimBtn);
           btBody.appendChild(btnRow);
         } else if (btState.tab === 'rank') {
-          const pCg = Math.max(2, Math.round(Number(nv?.canhGioi ?? 2)));
-          const npcBoard = ensureBtNpcBoard(run, sessionKey, pCg);
-          if (!npcBoard.lastSimAt) simulateBtNpcSkirmishes(run, sessionKey, pCg, 3);
-          const realRows = (Array.isArray(status?.leaderboardTop10) ? status.leaderboardTop10 : []).map((r) => ({
-            name: String(r.name || 'Vô danh'),
-            sub: '',
-            faction: r.faction === 'A' ? 'A' : 'B',
-            score: Math.max(0, Math.round(Number(r.rankScore) || 0)),
-            streak: Math.max(0, Math.round(Number(r.streak) || 0)),
-            bountyActive: Boolean(r.bountyActive),
-          }));
+          const pCg = clampBtRealmBracket(nv?.canhGioi ?? 2);
+          const viewCg = clampBtRealmBracket(btState.btViewBracket ?? pCg);
+          btState.btViewBracket = viewCg;
+
+          const bRow = document.createElement('div');
+          bRow.className = 'nv-bt-tabs';
+          bRow.style.cssText = 'border-bottom:none;flex:0 0 auto;min-height:34px;align-items:center;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;gap:4px;padding:4px 0 6px;';
+          for (const cg of BT_BRACKETS) {
+            const pill = document.createElement('button');
+            pill.type = 'button';
+            pill.className = `nv-bt-tab${viewCg === cg ? ' active' : ''}`;
+            pill.style.cssText = 'white-space:nowrap;flex:0 0 auto;min-height:26px;line-height:1.2;font-size:11px;padding:4px 8px;';
+            pill.textContent = BT_REALM_LABELS[cg];
+            pill.addEventListener('click', () => {
+              btState.btViewBracket = cg;
+              sendBtReq({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), realmBracket: cg });
+              renderBtModal();
+            });
+            bRow.appendChild(pill);
+          }
+          btBody.appendChild(bRow);
+
+          const viewRoster = ensureBtWorldRoster(run, sessionKey, viewCg);
+          const viewLiveCnt = countLiveBtRoster(run, viewRoster, viewCg);
+          const npcBoard = ensureBtNpcBoard(run, sessionKey, viewCg);
+          if (!npcBoard.lastSimAt) simulateBtNpcSkirmishes(run, sessionKey, viewCg, 3);
+
+          const teamBar = document.createElement('div');
+          teamBar.style.cssText = 'font-size:11.5px;color:#665138;margin:4px 0 6px;text-align:center;font-weight:600;';
+          teamBar.textContent = `${BT_REALM_LABELS[viewCg]} · Đại Việt (${viewLiveCnt.A}) vs Nam Hải (${viewLiveCnt.B})`;
+          btBody.appendChild(teamBar);
+
+          const statusBracket = Number.isFinite(Number(status?.realmBracket)) ? clampBtRealmBracket(status.realmBracket) : null;
+          const realRows = (Array.isArray(status?.leaderboardTop10) ? status.leaderboardTop10 : [])
+            .filter((r) => {
+              if (Number.isFinite(Number(r?.realmBracket))) return clampBtRealmBracket(r.realmBracket) === viewCg;
+              if (Number.isFinite(Number(r?.realm))) return clampBtRealmBracket(r.realm) === viewCg;
+              if (statusBracket !== null) return statusBracket === viewCg;
+              return viewCg === pCg;
+            })
+            .map((r) => ({
+              name: String(r.name || 'Vô danh'),
+              sub: 'Đạo hữu',
+              faction: r.faction === 'A' ? 'A' : 'B',
+              score: Math.max(0, Math.round(Number(r.rankScore) || 0)),
+              streak: Math.max(0, Math.round(Number(r.streak) || 0)),
+              bountyActive: Boolean(r.bountyActive),
+            }));
           const npcRows = Object.values(npcBoard.entries || {})
             .filter((e) => e && e.score > 0)
             .map((e) => ({
               name: String(e.name || 'Nhân Sĩ'),
-              sub: String(e.role || ''),
+              sub: String(e.role || (e.isBot ? 'Tu sĩ · Bot' : '')),
               faction: e.faction === 'A' ? 'A' : 'B',
               score: Math.max(0, Math.round(Number(e.score) || 0)),
               streak: Math.max(0, Math.round(Number(e.streak) || 0)),
@@ -8359,7 +8783,7 @@
             btState.status.campaign = data.campaign || btState.status.campaign;
             const facTxt = data.signup?.faction === 'A' ? 'Đại Việt' : 'Nam Hải';
             setBtNotice(data.alreadySignedUp ? `Đạo hữu đã ghi danh phe ${facTxt}.` : `Ghi danh thành công! Gia nhập phe ${facTxt}.`);
-            if (connected && ws) sendJson({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
+            if (connected && ws) sendJson({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), realmBracket: clampBtRealmBracket(btState.btViewBracket ?? safeState(tt)?.run?.nhanVat?.canhGioi ?? 2) });
           } else {
             setBtNotice(data.message || 'Hiện chưa thể ghi danh.');
           }
@@ -8391,7 +8815,7 @@
             setBtNotice(data.result === 'win'
               ? `Chiến công đã ghi! +${delta} Điểm Chiến Trường (Liên trảm ${data.score?.newStreak || 0}).`
               : `Đã ghi nhận trận chiến! +${delta} Điểm an ủi.`);
-            if (connected && ws) sendJson({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
+            if (connected && ws) sendJson({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), realmBracket: clampBtRealmBracket(btState.btViewBracket ?? safeState(tt)?.run?.nhanVat?.canhGioi ?? 2) });
           } else if (data.error === 'already_settled') {
             setBtNotice('Chiến quả trận này đã được ghi nhận trước đó.');
           } else {
@@ -8428,12 +8852,13 @@
       const openBtModal = (initialTab = 'battle') => {
         const nv = safeState(tt)?.run?.nhanVat;
         ensureBachDangState();
-        const cg = Math.round(Number(nv?.canhGioi ?? 2));
-        btState.shopCg = Math.min(8, Math.max(2, cg));
+        const cg = clampBtRealmBracket(nv?.canhGioi ?? 2);
+        btState.shopCg = cg;
+        btState.btViewBracket = cg;
         btState.tab = initialTab === 'shop' ? 'shop' : (initialTab === 'rank' ? 'rank' : 'battle');
         btOverlay.classList.add('open');
         if (connected && ws) {
-          sendJson({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
+          sendJson({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), realmBracket: cg });
         } else {
           setBtNotice('Truyền âm chiến trường tạm chưa thông. Đạo hữu vẫn có thể xem Quân Nhu Doanh.');
         }
@@ -8444,15 +8869,19 @@
         e.stopPropagation();
         openBtModal('battle');
       });
-      btCloseBtn.addEventListener('click', () => {
+      const handleBtModalClose = () => {
         stopBtAutoBattle();
         btOverlay.classList.remove('open');
-      });
-      btOverlay.addEventListener('click', (e) => {
-        if (e.target === btOverlay) {
-          stopBtAutoBattle();
-          btOverlay.classList.remove('open');
+        if (!safeState(tt)?.run?.tran) {
+          const btNow = ensureBachDangState();
+          btNow.pendingMatch = null;
+          stopBtNativeWatch();
+          removeBtOppBadge();
         }
+      };
+      btCloseBtn.addEventListener('click', handleBtModalClose);
+      btOverlay.addEventListener('click', (e) => {
+        if (e.target === btOverlay) handleBtModalClose();
       });
 
       try {
@@ -8463,7 +8892,11 @@
           checkRealmGate: checkBtRealmGate,
           buyItem: tryBuyBtItem,
           parseLimit: parseBtLimit,
+          brackets: BT_BRACKETS,
+          clampBracket: clampBtRealmBracket,
           ensureRoster: ensureBtWorldRoster,
+          countLiveRoster: countLiveBtRoster,
+          ensureNpcBoard: ensureBtNpcBoard,
           pickOpponent: pickBtWorldNpcOpponent,
           applyKarma: applyBtWorldNpcKarma,
           buildNpcSnap: buildBtNpcCombatSnap,
@@ -8475,6 +8908,8 @@
           buildNativeOpponentSpec: buildBtNativeOpponentSpec,
           watchNativeFightEnd: watchBtNativeFightEnd,
           tryStartNativeFight: tryStartBtNativeFight,
+          stripTranPvpFlags: stripBtTranPvpFlags,
+          resolveOpponentType: resolveBtOpponentType,
           stopNativeWatch: stopBtNativeWatch,
         };
       } catch {}
@@ -8495,7 +8930,7 @@
         const snap = readPlayerSnapshot();
         if (snap.rawName && snap.name !== lastJoinedName) {
           lastJoinedName = snap.name;
-          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
         }
         let sent = false;
         if (whisperTarget && whisperTarget.toId) {
@@ -8844,7 +9279,7 @@
           const snap = readPlayerSnapshot();
           if (snap.rawName && snap.name !== lastJoinedName) {
             lastJoinedName = snap.name;
-            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
           }
         };
         let ghObsTimer = 0;

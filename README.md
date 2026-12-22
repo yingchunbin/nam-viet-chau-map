@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.8-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.9-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -141,13 +141,13 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Trao đổi:** Đổi *Linh thạch* và vật phẩm qua 2 bước xác nhận **Sẵn sàng** → **Trao đổi** (tự mở khóa lại nếu có chỉnh sửa). **Cấm giao dịch vật phẩm Bất diệt** (vật mang sang kiếp mới) để giữ sự công bằng giữa các kiếp tu luyện.
 - **Hồ Sơ đạo hữu (*Căn cơ* & *Kinh mạch*):** Chạm tên đạo hữu để xem cảnh giới, tư chất, 7 chỉ số gốc, trang bị và lưới **Kinh mạch** đồng bộ y như trong game (hình nhân ngồi thiền, chấm huyệt vàng và đúng hình dạng mảnh pháp khí).
 
-### 9. Bạch Đằng Thủy Chiến & Quân Nhu Doanh (`v1.7.0`–`v1.7.4`)
+### 9. Bạch Đằng Thủy Chiến & Quân Nhu Doanh (`v1.7.0`–`v1.7.9`)
 - **Điều kiện & lịch mở:** Dành cho đạo hữu từ **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày**, mỗi đợt **10 phút** theo giờ Việt Nam — **`11:00–11:10`** (mở báo danh từ `10:55`) và **`21:00–21:10`** (mở báo danh từ `20:55`). Hết giờ giao tranh, nút vào trận tự khóa thành **Chờ đợt kế**.
-- **Cách chơi & lôi đài:** Trong khung giờ, bấm báo danh để được chia vào phe *Đại Việt* hoặc *Nam Hải*. Mỗi trận bước thẳng vào **lôi đài Tỉ thí gốc** dùng đầy đủ *công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục* (nút **Tự** & **Kết lượt**, không tốc chiến, không mất đồ hay khí huyết thật). Bóng đối thủ giữ nguyên chiến lực thật.
-- **Quần hùng & Xếp hạng:** Hai phe luôn có **quần hùng `25 vs 25` tự giao chiến** cộng điểm phe sống động; **Bảng xếp hạng gộp** tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
+- **Cách chơi & lôi đài:** Trong khung giờ, bấm báo danh để được chia vào phe *Đại Việt* hoặc *Nam Hải*. Từ `v1.7.9`, mỗi trận vận hành theo đúng cơ chế chiến đấu dã ngoại của trò chơi — đối thủ tự ra chiêu, dùng đan/ngự linh và hiển thị ý định bình thường; thanh **Tự động đánh** và **Tốc độ ×** hoạt động nguyên bản ngay khi vào trận mà vẫn bảo toàn an toàn *khí huyết, linh lực, thương thế, thọ nguyên* và *túi đồ* kiếp thật. Danh sách đối thủ bắt buộc có ***NPC bản đồ*** và được **bốc ngẫu nhiên hoàn toàn** giữa đạo hữu đang trực tuyến, tàn ảnh đạo hữu đã rời mạng và *NPC bản đồ* (chỉ tránh lặp lại đúng người vừa đánh), gắn nhãn rõ **Đạo hữu · Online**, **Tàn ảnh đạo hữu · Offline** hoặc **NPC bản đồ**.
+- **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.8`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.9`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -165,6 +165,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.6`** | Sửa thông báo ***Hoàng Kim xuất thế*** không che bảng *Nhân vật* / *Túi đồ* (tự nhường chỗ, bấm tắt gọn); tối ưu độ mượt & giảm dung lượng (`~1.4 MB`, dọn `89` hình dùng chung thừa); cân bằng giá **6 cổ bảo *Phẩm 8*** (`32.000–42.000` linh thạch) và phí **Trận Bạch Đằng Thủy** (`3.493 → 5.200` linh thạch). |
 | **`v1.7.7`** | Hiển thị đầy đủ danh sách ***Đạo hữu trực tuyến*** (chấm xanh chung danh sách, khớp đúng nút **`● N`**); giữ nhãn **DevPanel** suốt kiếp hiện tại (tự làm mới khi luân hồi); gắn nhãn **DevPanel-F2** khi giao dịch thành công với người mang nhãn **DevPanel**. |
 | **`v1.7.8`** | Gọn gàng bảng ***Đạo hữu trực tuyến*** (bỏ mục *Vừa rời mạng / Đã thấy gần đây*, chỉ hiện người đang chơi chấm xanh); loại bỏ người chơi *"bóng ma"* khi thoát game để nút **`● N`** và danh sách khớp **1-1**. |
+| **`v1.7.9`** | Sửa đứng trận ***Bạch Đằng*** & mở lại **Tự động đánh** / **Tốc độ ×** nguyên bản (bảo toàn kiếp thật); chia **7 chiến trường đồng thời theo đại cảnh giới** (*Trúc Cơ → Đại Thừa*, đội hình đủ **`25 vs 25`** gồm đạo hữu, **NPC bản đồ** và **Tu sĩ dự bị (Bot)**); **bảng xếp hạng tách riêng 7 đại cảnh giới**; bắt buộc có **NPC bản đồ** và bốc ngẫu nhiên hoàn toàn đối thủ (tránh lặp người vừa đánh); gắn nhãn **Đạo hữu · Online** / **Tàn ảnh đạo hữu · Offline** / **NPC bản đồ**; chống treo trận tỉ thí trực tiếp; hiện danh sách mod đang dùng trong ***Xem thông tin*** đạo hữu (đánh dấu nổi bật khi có mod khác ngoài *Nam Việt*). |
 
 ---
 
