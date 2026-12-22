@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.4-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.5-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -85,7 +85,7 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 ### Kho tàng vật phẩm, tu luyện & mỹ thuật
 - **4.113 vật phẩm mới do mod thêm**: 1.844 công pháp, 1.632 pháp khí, 101 đan phương, 80 đan dược, 42 linh dược, 65 phù lục, 62 đặc sản vùng miền, 60 nguyên liệu, 39 yêu tài, 36 trận bàn, 30 trứng thú / ngự linh, 25 trận văn, 16 phương tiện di chuyển, cùng nhiều lệnh bài, dị hỏa, đồ trữ vật và dụng cụ.
 - **117 bộ kinh mạch**, **70 chiêu thức mới**, **18 công thức lĩnh ngộ Mật Tịch**, **12 công thức phù/trận**, **89 đạo pháp & đan phương mở rộng**.
-- **847 hình minh họa vật phẩm**, **6 ấn ký** và chân dung NPC vẽ riêng.
+- **847 hình minh họa vật phẩm**, **1.485 hình *Pháp khí* riêng biệt** (từ `v1.7.5`, tối ưu gọn nhẹ & chỉ nạp khi cần hiển thị), **6 ấn ký** và chân dung NPC vẽ riêng.
 
 ---
 
@@ -95,7 +95,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 
 ### 1. Bản đồ Nam Việt & Khởi đầu (từ `v1.0.0`)
 - Thế giới **Nam Việt Châu** gồm **5 vùng liền mạch** (*Đại Việt Cổ Quốc*, *Hoan Châu Thuận Hóa*, *Đại Ngàn Tây Nguyên*, *Gia Định Cửu Long*, *Nam Hải Hải Đảo*) nối liền qua **12 tuyến hải trình** tới Hoàng Sa – Trường Sa.
-- Từ bản `v1.7.0`, các điểm xuất phát **Phàm Nhân** đã được cân bằng thông thoáng hơn (hạ độ nguy hiểm ở các điểm khởi đầu và nới thoáng các ô lân cận), giúp đạo hữu mới yên tâm dạo quanh *thôn, trấn, thành, kinh đô* để làm quen, rèn luyện và tích lũy **Linh thạch**.
+- Từ bản `v1.7.0`, các điểm xuất phát **Phàm Nhân** đã được cân bằng thông thoáng hơn (hạ độ nguy hiểm ở các điểm khởi đầu và nới thoáng các ô lân cận), giúp đạo hữu mới yên tâm dạo quanh *thôn, trấn, thành, kinh đô* để làm quen, rèn luyện và tích lũy **Linh thạch**. Từ `v1.7.5`, bản đồ Nam Việt **kế thừa trực tiếp cơ chế chọn điểm xuất phát và phân tầng độ khó** (*Thuận Thiên*, *Trung Đạo*, *Nghịch Thiên*, *Tuyệt Mệnh*) từ bản gốc để tự động áp dụng các cập nhật sau này; riêng các ô *tử địa vượt trần* hay *vùng biển đảo cô lập* sẽ tự chuyển về khu vực định cư phù hợp hơn trong đất liền.
 - Để đi xa qua các vùng khác nhau, hãy mở bản đồ lớn, chọn địa danh hoặc tuyến hải trình khi đạt đủ tu vi và tốc độ di chuyển.
 
 ### 2. Nhiệm vụ, Kỳ ngộ & Chuỗi cốt truyện
@@ -131,9 +131,9 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Đại Thừa** (*thọ nguyên 18.000 năm*, *80.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *2%*) — mở khóa **Thượng Tiên phẩm**.
 - Để tiến xa ở 3 cảnh giới này, hãy tích lũy đủ tu vi, chuẩn bị *đan đột phá* đúng phẩm cấp, đồng thời mở rộng lưới **Kinh mạch** (hơn **117 bộ kinh mạch**, *dị hỏa*, *pháp bảo bản mệnh* và **70 chiêu thức mới**) để đủ sức vượt **Thiên Kiếp Đại Thừa**.
 
-### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.4`)
-- **Kênh chung, Đạo hữu trực tuyến, thẻ tin Mật & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; thanh tiêu đề **gọn 1 hàng** trên cả máy tính lẫn điện thoại (gồm **Bạch Đằng**, **Báo lỗi** và số người trực tuyến), đã bỏ dòng ghi chú lưu số liệu cũ để bảng tin trải dài thoáng đãng. Bấm **số người trực tuyến** để mở danh sách **Đạo hữu trực tuyến** và tương tác ngay (*Xem thông tin, Nhắn mật, Tỉ thí, Mời đội, Trao đổi*). Khi nhắn riêng, mở nhanh **thẻ tin Mật (`Tên#xxx`)** tách biệt khỏi **Thế Giới** để không trôi tin, có báo tin mới và dễ đóng thẻ khi xong. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
-- **24 biểu cảm động (`v1.7.4`):** Có nút chọn ngay cạnh nút **Gửi** và tự hóa động các ký hiệu quen thuộc (`=))`, `:))`, `:@`, `:((`, `:O`, `<3`, `;P`, `T_T`…), không phá vỡ thẻ vật phẩm khi trò chuyện.
+### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.5`)
+- **Kênh chung, Đạo hữu trực tuyến, thẻ tin Mật & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; thanh tiêu đề **gọn 1 hàng** trên cả máy tính lẫn điện thoại (gồm **Bạch Đằng**, **Báo lỗi** và nút **`● N`** số người trực tuyến), đã bỏ dòng ghi chú lưu số liệu cũ để bảng tin trải dài thoáng đãng. Bấm **`● N`** để mở bảng **Đạo hữu trực tuyến** — tách bạch rõ nhóm **đang trực tuyến (chấm xanh)** khớp đúng con số trên nút và nhóm **vừa rời mạng / đã thấy gần đây** (từ `v1.7.5`, menu tương tác *Xem thông tin, Nhắn mật, Tỉ thí, Mời đội, Trao đổi* hiện nổi rõ trên cả điện thoại lẫn máy tính và tự khóa các thao tác chỉ dùng khi trực tuyến cho người đã rời mạng). Khi nhắn riêng, mở nhanh **thẻ tin Mật (`Tên#xxx`)** tách biệt khỏi **Thế Giới** để không trôi tin, có báo tin mới và dễ đóng thẻ khi xong. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
+- **48 biểu cảm động (`v1.7.5`):** Nâng cấp từ `24` lên **`48` biểu cảm động**, chia làm **3 nhóm rõ ràng** (*Mặt biểu cảm chính*, *Biểu cảm tấu hài & đặc biệt*, *Bàn tay – thú – biểu tượng*) với chuyển động riêng cho từng biểu cảm; bảng chọn gọn gàng trên cả điện thoại lẫn máy tính và nhận diện mã gõ tắt an toàn, không ảnh hưởng đến thẻ khoe vật phẩm hay chữ viết thường.
 - **Khoe vật phẩm lên kênh Giang Hồ (`v1.7.2`–`v1.7.4`):** Nút **Khoe lên kênh** / **Khoe** chỉ hiện cho vật phẩm **trong túi hoặc đang trang bị** (ẩn trong tiệm) và xếp **ngang hàng** với dãy nút mặc định (*Khóa, Tháo, Vứt…*). Khi gửi lên kênh chung, chỉ hiện gọn tên bảo vật theo màu phẩm cấp; đạo hữu khác chạm vào thẻ sẽ xem được trọn vẹn thông tin như trong hành trang.
 - **Sao chép báo lỗi nhanh (`v1.7.2`):** Nút gọn gắn sẵn trong thẻ **Nam Việt** và thanh đầu bảng **Giang Hồ** — bấm 1 lần để sao chép bản tóm tắt lỗi ngắn gọn 3 dòng, tiện gửi báo lỗi trên điện thoại.
 - **Tỉ thí giao hữu:** Mời đạo hữu so tài trên **lôi đài gốc** của trò chơi với nút **Tự** đánh từng lượt và **Kết lượt** (không có tốc chiến). Hoàn toàn an toàn — không làm mất đồ, khí huyết hay thọ nguyên thật.
@@ -147,7 +147,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Quần hùng & Xếp hạng:** Hai phe luôn có **quần hùng `25 vs 25` tự giao chiến** cộng điểm phe sống động; **Bảng xếp hạng gộp** tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.4`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.5`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -161,6 +161,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.2`** | Thêm **Khoe vật phẩm lên kênh Giang Hồ** (thẻ `[Tên vật phẩm]` theo màu phẩm cấp, chạm để xem chi tiết) và **nút Sao chép báo lỗi nhanh** trong thẻ *Nam Việt* & thanh trên bảng *Giang Hồ*. |
 | **`v1.7.3`** | Sửa thẻ *Khoe lên kênh*, huy hiệu `99+` máy tính, vị trí nút *Sao chép báo lỗi*; cân bằng giá đổi **Quân Nhu Doanh** (`220–4.700` điểm). |
 | **`v1.7.4`** | Việt hóa đầy đủ loại vật phẩm/thuộc tính, chuẩn màu phẩm cấp **Hư / Đạo / Thượng Tiên phẩm**, **Giang Hồ** gọn 1 hàng mới, **Đạo hữu trực tuyến**, **24 biểu cảm động**, **Khoe lên kênh** ngang hàng nút mặc định, **Lĩnh ngộ & Hợp đồ** tại **Mục Dã Lão Nhân** và tối ưu hiển thị hình ảnh. |
+| **`v1.7.5`** | Nâng cấp **48 biểu cảm động** trong **Giang Hồ** (3 nhóm rõ ràng, bảng chọn gọn, nhận diện mã gõ tắt an toàn); thay mới **1.485 hình *Pháp khí* riêng biệt** tối ưu gọn nhẹ (dọn nhóm trống, gỡ trùng *Hoàng Kim*); sửa bảng **Đạo hữu trực tuyến** tách rõ chấm xanh / vừa rời mạng và mở mượt menu tương tác; đồng bộ điểm xuất phát khi luân hồi theo cơ chế ***Đạo lộ* gốc** (*Thuận Thiên, Trung Đạo, Nghịch Thiên, Tuyệt Mệnh*). |
 
 ---
 

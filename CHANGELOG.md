@@ -9,6 +9,21 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.5]
+
+### Sửa lỗi
+- **Bảng *Đạo hữu trực tuyến***: tách bạch rõ nhóm **đang trực tuyến** (có chấm xanh) với nhóm **vừa rời mạng / đã thấy gần đây** để khớp chính xác với con số trên nút **`● N`**.
+- **Menu tương tác khi bấm tên đạo hữu**: sửa lỗi không mở được menu trong bảng *Đạo hữu trực tuyến* — đảm bảo menu hiện nổi ngay trên bảng trên cả điện thoại lẫn máy tính, đồng thời khóa gọn các thao tác chỉ dùng khi trực tuyến cho người đã rời mạng.
+
+### Thay đổi
+- **48 biểu cảm động mới trong *Giang Hồ***: nâng cấp từ `24` lên **`48` biểu cảm động**, chia làm **3 nhóm rõ ràng** (*Mặt biểu cảm chính*, *Biểu cảm tấu hài & đặc biệt*, *Bàn tay – thú – biểu tượng*) với chuyển động riêng cho từng biểu cảm.
+- **Bảng chọn biểu cảm gọn gàng hơn**: hiển thị thoáng đẹp, dễ chạm trên cả điện thoại lẫn máy tính ngay trong khung trò chuyện.
+- **Nhận diện mã gõ tắt an toàn**: tự hóa động các mã gõ tắt quen thuộc khi truyền âm mà không làm ảnh hưởng đến thẻ khoe vật phẩm hay chữ viết thường.
+- **1.485 hình *Pháp khí* riêng biệt**: thay toàn bộ hình dùng chung của *Pháp khí* bằng **1.485 hình riêng biệt** đã tối ưu gọn nhẹ (giảm mạnh dung lượng tải, chỉ nạp khi cần hiển thị giúp mở túi và xem trang bị mượt mà hơn); đồng thời dọn gọn các nhóm hình trống và gỡ mục trùng bên bộ *Hoàng Kim*.
+- **Đồng bộ điểm xuất phát khi luân hồi theo cơ chế *Đạo lộ* gốc:** thay vì ghi đè cứng, bản đồ Nam Việt nay **kế thừa trực tiếp cơ chế chọn điểm xuất phát và phân tầng độ khó** (*Thuận Thiên*, *Trung Đạo*, *Nghịch Thiên*, *Tuyệt Mệnh*) từ bản gốc để mỗi bản cập nhật về sau của trò chơi đều tự động áp dụng theo. Riêng với các ô **tử địa vượt trần** hoặc **vùng biển đảo cô lập** đặc thù của bản đồ Nam Việt, hệ thống sẽ tự chuyển về khu vực định cư phù hợp hơn trong đất liền (ưu tiên các điểm xuất phát chuẩn và vẫn tôn trọng thử thách theo từng mức *Đạo lộ*).
+
+**Cách chơi:** Mở bảng **Giang Hồ**, bấm nút biểu cảm cạnh nút **Gửi** để chọn trong **48 biểu cảm động** theo **3 nhóm** (*Mặt biểu cảm chính*, *Biểu cảm tấu hài & đặc biệt*, *Bàn tay – thú – biểu tượng*), hoặc gõ trực tiếp mã tắt quen thuộc. Bấm nút **`● N`** để mở bảng **Đạo hữu trực tuyến** xem rõ ai đang trực tuyến (chấm xanh) hay vừa rời mạng, và chạm tên đạo hữu để mở menu tương tác (*Xem thông tin, Nhắn mật, Tỉ thí, Mời đội, Trao đổi*). Mở hành trang hoặc bảng trang bị để chiêm ngưỡng bộ **1.485 hình *Pháp khí* riêng biệt**. Khi luân hồi kiếp mới, chọn mức *Đạo lộ* (**Thuận Thiên / Trung Đạo / Nghịch Thiên / Tuyệt Mệnh**) để bắt đầu đúng độ an toàn và thử thách mong muốn.
+
 ## [1.7.4]
 
 ### Sửa lỗi
