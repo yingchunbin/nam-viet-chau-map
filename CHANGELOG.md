@@ -9,6 +9,18 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.10]
+
+### Sửa lỗi
+- **Đồng bộ thẻ xem vật phẩm trên *Kinh mạch* khi *Xem thông tin* đạo hữu**:
+  - Hiển thị đầy đủ mô tả vật phẩm (không còn bị cắt ngang giữa chừng).
+  - Đồng bộ bố cục, biểu tượng, trạng thái (*Hoạt động* / *Thông*), yêu cầu cảnh giới, *Hệ số*, nhóm chỉ số *Tác dụng*, *Phí · hồi*, *Hiệu ứng*, chi tiết *Hợp màu ô / Huyệt / Sinh khắc / Kinh lộ* và định dạng phần trăm chuẩn như khi xem trực tiếp trong **Kinh mạch · Túi đồ**.
+
+### Thay đổi
+- **Dễ hiểu hơn ở mục *Mod đang dùng***: đổi nhãn người chơi chưa cập nhật sang **`Chưa cập nhật bản mới`**.
+
+**Cách chơi:** Chạm tên đạo hữu chọn **Xem thông tin** → mở thẻ **Kinh mạch** rồi chạm từng vật phẩm để xem trọn vẹn mô tả, *Hệ số*, *Tác dụng*, *Phí · hồi*, *Hiệu ứng* và *Hợp màu ô / Huyệt / Sinh khắc / Kinh lộ* giống hệt trong **Kinh mạch · Túi đồ**; kiểm tra mục *Mod đang dùng* để thấy nhãn **`Chưa cập nhật bản mới`** rõ ràng hơn.
+
 ## [1.7.9]
 
 ### Sửa lỗi

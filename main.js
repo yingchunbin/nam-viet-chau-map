@@ -426,9 +426,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.9',
+      version: 'v1.7.10',
       date: '',
       open: true,
+      items: [
+        'Nâng cấp khung xem chi tiết vật phẩm Kinh mạch khi Xem thông tin đạo hữu: hiển thị đầy đủ mô tả không còn bị cắt chữ, định dạng phần trăm rõ ràng (+2%, +12%...), giữ đúng biểu tượng, trạng thái (Hoạt động / Thông), yêu cầu cảnh giới, chiêu thức đi kèm và bảng phân tích hệ số (Hợp màu ô, Huyệt, Sinh khắc, Kinh lộ).',
+        'Làm rõ nhãn trạng thái ở mục Mod đang dùng thành "Chưa cập nhật bản mới" cho người chơi dùng phiên bản cũ.',
+      ],
+      guide: 'Mở Xem thông tin đạo hữu → tab Kinh mạch rồi chạm vào bất kỳ pháp khí hay tâm pháp nào để xem thẻ chi tiết đầy đủ giống túi đồ bản thân.',
+    },
+    {
+      version: 'v1.7.9',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi đứng hình chờ lượt ở Bạch Đằng Thủy Chiến: chuyển trận đấu sang giao chiến đối kháng trực tiếp như đánh dã ngoại để đối thủ tự ra chiêu linh hoạt, mở lại đầy đủ thanh Tự đánh, chỉnh tốc độ và các phép trận pháp.',
         'Bảo toàn an toàn khí huyết, linh lực, thọ nguyên, thương thế và túi đồ sau khi kết thúc mỗi trận Bạch Đằng Thủy Chiến; bỏ dòng báo thương nặng giả sau khi đấu thử.',
@@ -1212,11 +1222,204 @@
         const kmOpen = kmArr.filter((s) => s === 'thong').length;
         const kinhMach = kmArr.length > 0 ? `${kmOpen}/${kmArr.length} huyệt thông` : '—';
 
+        const KM_REALM_NAMES = ['Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa', 'Độ Kiếp', 'Chân Tiên'];
+        const KM_PCT_KEYS = new Set([
+          'khi_huyet', 'phap_luc', 'ho_the', 'the_uy_luc', 'dot_pha', 'toc_do',
+          'tu_luyen', 'tu_vi', 'than_phap', 'khang_tam_ma', 'vu_khi_uy',
+          'be_quan_linh_khi', 'gia_ban', 'gia_mua', 'hai_duoc_them',
+          'linh_dien_toc', 'luyen_dan_them', 'nhin_hang', 'hoi_chieu',
+        ]);
+        const KM_FLAT_KEYS = new Set(['linh_luc_luot', 'linh_luc', 'an_tuc', 'than_thuc', 'can_cot', 'ngo_tinh']);
+        const fmtViDec = (n, maxDec = 2) => {
+          const num = Number(n);
+          if (!Number.isFinite(num)) return '';
+          const factor = Math.pow(10, maxDec);
+          const rounded = Math.round(num * factor) / factor;
+          return String(rounded).replace('.', ',');
+        };
+        const fmtKmBiDongVal = (bk, bv) => {
+          const bNum = Number(bv);
+          if (!Number.isFinite(bNum) || bNum === 0) return '';
+          const isPct = KM_PCT_KEYS.has(bk) || (!KM_FLAT_KEYS.has(bk) && Math.abs(bNum) < 1);
+          if (isPct) {
+            const pct = Math.round(bNum * 1000) / 10;
+            return `${pct > 0 ? '+' : ''}${fmtViDec(pct, 1)}%`;
+          }
+          return `${bNum > 0 ? '+' : ''}${fmtViDec(bNum, 2)}`;
+        };
+        const readKmComputed = (() => {
+          let cached = undefined;
+          return () => {
+            if (cached !== undefined) return cached;
+            cached = null;
+            try {
+              const entry = globalThis.__tuTienPatch?.['core/character/kinh_mach'];
+              if (!entry || typeof entry[1] !== 'function') return null;
+              const names = String(entry[0] || '').split(',').map((x) => x.trim());
+              const vals = entry[1]();
+              const cmIdx = names.indexOf('computeMeridians');
+              const kcIdx = names.indexOf('khuonCua');
+              const computeFn = cmIdx >= 0 ? vals[cmIdx] : null;
+              const khuonFn = kcIdx >= 0 ? vals[kcIdx] : null;
+              if (typeof computeFn !== 'function' || typeof khuonFn !== 'function' || !nv || !content) return null;
+              const khuon = khuonFn(content, nv);
+              if (!khuon) return null;
+              const res = computeFn(nv, content, khuon);
+              if (res && typeof res === 'object') cached = res;
+            } catch {}
+            return cached;
+          };
+        })();
+
+        const buildKmItemDetail = (itemId, extra, pieceObj, computedPiece = null) => {
+          const def = content?.items?.get?.(itemId);
+          const iName = String(def?.ten || '').trim();
+          if (!iName) return null;
+          const loaiRaw = String(def?.loai || '');
+          const gNum = Number(def?.pham_cap);
+          const gShort = gradeShortOf(def?.pham_cap);
+          const loai = TYPE_SHORT[loaiRaw] || loaiRaw || 'Bảo vật';
+          const heRaw = Array.isArray(def?.he) ? def.he : (def?.he ? [def.he] : []);
+          const he = heRaw.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join(' / ');
+          const reqCgRaw = Number(def?.canh_gioi ?? def?.yeu_cau_canh_gioi);
+          const canCanhGioi = Number.isFinite(reqCgRaw) && reqCgRaw >= 0
+            ? `Cần ${KM_REALM_NAMES[Math.floor(reqCgRaw)] || `Cảnh giới ${Math.floor(reqCgRaw)}`}`
+            : '';
+
+          let status = '';
+          let statusOk = true;
+          let heSoNum = NaN;
+          const breakdown = [];
+          try {
+            let cm = computedPiece;
+            if (!cm && pieceObj) {
+              const kmRes = readKmComputed();
+              const manhList = Array.isArray(kmRes?.manh) ? kmRes.manh : null;
+              const arrRef = Array.isArray(nv?.kinhMach?.manh) ? nv.kinhMach.manh : [];
+              const pIdx = arrRef.indexOf(pieceObj);
+              if (manhList && pIdx >= 0 && manhList[pIdx]) {
+                cm = manhList[pIdx];
+              } else if (manhList) {
+                cm = manhList.find((x) => x && (x.item?.id === itemId || x.item?.ten === iName)) || null;
+              }
+            }
+            if (cm && typeof cm === 'object') {
+              statusOk = Boolean(cm.thong);
+              status = cm.thong
+                ? (loaiRaw === 'phap_khi' ? 'Hoạt động' : 'Thông')
+                : 'Đứt mạch';
+              if (Number.isFinite(Number(cm.heSo))) heSoNum = Number(cm.heSo);
+              if (Number.isFinite(Number(cm.mau))) {
+                breakdown.push({ label: 'Hợp màu ô', value: `×${fmtViDec(cm.mau, 2)}`, max: '1,30' });
+              }
+              if (Number.isFinite(Number(cm.huyet))) {
+                const oLen = Array.isArray(cm.o) ? cm.o.length : 1;
+                const huyetCap = Number(cm.acupoints) > 0 ? (2 + 0.25 * Math.max(0, oLen - 1)) : 1;
+                breakdown.push({ label: 'Huyệt', value: `×${fmtViDec(cm.huyet, 2)}`, max: fmtViDec(huyetCap, 2) });
+              }
+              if (Number.isFinite(Number(cm.sinhKhac))) {
+                breakdown.push({ label: 'Sinh khắc', value: `×${fmtViDec(cm.sinhKhac, 2)}` });
+              }
+              if (Array.isArray(cm.cacHe) && cm.cacHe.length > 1 && Number.isFinite(Number(cm.noiTai))) {
+                breakdown.push({ label: 'Nội tại', value: `×${fmtViDec(cm.noiTai, 2)}` });
+              }
+              if (loaiRaw === 'phap_khi' && Number.isFinite(Number(cm.kinhLo))) {
+                const klCap = Number.isFinite(Number(cm.kinhLoCap)) && Number(cm.kinhLoCap) > 0
+                  ? fmtViDec(cm.kinhLoCap, 2)
+                  : '';
+                breakdown.push({ label: 'Kinh lộ', value: `×${fmtViDec(cm.kinhLo, 2)}`, ...(klCap ? { max: klCap } : {}) });
+              }
+            } else if (pieceObj) {
+              const rawHeSo = pieceObj?.heSo ?? pieceObj?.he_so ?? def?.he_so ?? def?.heSo;
+              if (Number.isFinite(Number(rawHeSo))) heSoNum = Number(rawHeSo);
+              const activeFlag = pieceObj?.hoatDong ?? pieceObj?.kichHoat;
+              if (activeFlag === false) { status = 'Đứt mạch'; statusOk = false; }
+              else { status = loaiRaw === 'phap_khi' ? 'Hoạt động' : 'Thông'; statusOk = true; }
+            } else {
+              const rawHeSo = def?.he_so ?? def?.heSo;
+              if (Number.isFinite(Number(rawHeSo))) heSoNum = Number(rawHeSo);
+            }
+          } catch {}
+
+          const itemStats = [];
+          const breakItems = [];
+          const linkedSkillRaw = skillsArr.find((sk) => String(sk?.id || '').startsWith(itemId + '#') || sk?.ten === iName);
+          let linkedSkill = null;
+          if (linkedSkillRaw) {
+            const uyReal = Number(linkedSkillRaw.uy);
+            const uyBase = Number(linkedSkillRaw.uyGoc ?? linkedSkillRaw.uy_goc ?? def?.chieu?.uy ?? def?.uy_luc);
+            const phiVal = Number(linkedSkillRaw.phi);
+            const hoiVal = Number(linkedSkillRaw.hoi);
+            const dmgVal = Number(linkedSkillRaw.satThuong ?? linkedSkillRaw.sat_thuong);
+            const ctrlPct = Number(linkedSkillRaw.tiLeKhongChe ?? linkedSkillRaw.khongChe);
+            const effs = [];
+            const rawEff = Array.isArray(linkedSkillRaw.hieuUng) ? linkedSkillRaw.hieuUng : (Array.isArray(def?.hieu_ung) ? def.hieu_ung : []);
+            for (const ef of rawEff.slice(0, 4)) {
+              const efTxt = typeof ef === 'string' ? ef.trim() : String(ef?.mo_ta || ef?.ten || ef?.note || '').trim();
+              if (efTxt) effs.push(efTxt.slice(0, 120));
+            }
+            linkedSkill = {
+              name: String(linkedSkillRaw.ten || iName).slice(0, 48),
+              uyBase: Number.isFinite(uyBase) && uyBase > 0 ? fmtViDec(uyBase, 1) : '',
+              uyReal: Number.isFinite(uyReal) && uyReal > 0 ? fmtViDec(uyReal, 1) : '',
+              phi: Number.isFinite(phiVal) ? Math.round(phiVal) : null,
+              hoi: Number.isFinite(hoiVal) ? Math.round(hoiVal) : null,
+              dmg: Number.isFinite(dmgVal) && dmgVal > 0 ? Math.round(dmgVal) : null,
+              ctrlPct: Number.isFinite(ctrlPct) && ctrlPct > 0 ? Math.round(ctrlPct <= 1 ? ctrlPct * 100 : ctrlPct) : null,
+              effects: effs,
+            };
+            if (linkedSkill.uyReal) itemStats.push({ label: 'Uy lực thực', value: linkedSkill.uyReal, base: linkedSkill.uyBase || '' });
+            if (linkedSkill.phi !== null) itemStats.push({ label: 'Phí · hồi', value: `${linkedSkill.phi} linh lực${linkedSkill.hoi ? ` · ${linkedSkill.hoi} lượt` : ''}` });
+          }
+
+          const biDong = def?.bi_dong && typeof def.bi_dong === 'object' ? def.bi_dong : null;
+          if (biDong) {
+            for (const [bk, bv] of Object.entries(biDong)) {
+              const valStr = fmtKmBiDongVal(bk, bv);
+              if (!valStr) continue;
+              const lbl = STAT_LABELS[bk] || bk;
+              if (bk === 'dot_pha') {
+                breakItems.push(`Đột phá ${valStr}`);
+              } else {
+                const effStr = Number.isFinite(heSoNum) && heSoNum > 0 && heSoNum !== 1 && (KM_PCT_KEYS.has(bk) || bk === 'linh_luc_luot')
+                  ? fmtKmBiDongVal(bk, Number(bv) * heSoNum)
+                  : '';
+                itemStats.push({ label: lbl, value: effStr || valStr, base: effStr && effStr !== valStr ? valStr : '' });
+              }
+              if (itemStats.length >= 10) break;
+            }
+          }
+
+          return {
+            id: String(itemId).slice(0, 64),
+            name: iName.slice(0, 48),
+            pham: gShort ? `${gShort} phẩm` : '—',
+            gradeNum: Number.isFinite(gNum) ? Math.floor(gNum) : 1,
+            loai: loai.slice(0, 24),
+            he: he.slice(0, 24),
+            canCanhGioi,
+            status,
+            statusOk,
+            heSo: Number.isFinite(heSoNum) && heSoNum > 0 ? `×${fmtViDec(heSoNum, 2)}` : '',
+            heSoNum: Number.isFinite(heSoNum) && heSoNum > 0 ? Math.round(heSoNum * 100) / 100 : null,
+            breakdown,
+            linkedSkill,
+            breakItems,
+            moTa: String(def?.mo_ta || '').trim().slice(0, 1200),
+            icon: resolveIconUrl(def, itemId),
+            stats: itemStats.slice(0, 10),
+            ...(extra || {}),
+          };
+        };
+
         const manhArr = Array.isArray(nv?.kinhMach?.manh) ? nv.kinhMach.manh : [];
         const seenManh = new Set();
         const manhLabels = [];
         const kinhMachItemDetails = [];
-        for (const piece of manhArr) {
+        const kmComputedRes = readKmComputed();
+        const kmComputedManh = Array.isArray(kmComputedRes?.manh) ? kmComputedRes.manh : [];
+        for (let pIdx = 0; pIdx < manhArr.length; pIdx++) {
+          const piece = manhArr[pIdx];
           const itemId = String(piece?.item || '');
           if (!itemId || seenManh.has(itemId)) continue;
           seenManh.add(itemId);
@@ -1225,46 +1428,8 @@
           if (!iName) continue;
           const gShort = gradeShortOf(def?.pham_cap);
           manhLabels.push(gShort ? `${iName} (${gShort})` : iName);
-
-          const loai = TYPE_SHORT[String(def?.loai || '')] || String(def?.loai || 'Bảo vật');
-          const heRaw = Array.isArray(def?.he) ? def.he : (def?.he ? [def.he] : []);
-          const he = heRaw.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join(' / ');
-          const itemStats = [];
-          const linkedSkill = skillsArr.find((sk) => String(sk?.id || '').startsWith(itemId + '#') || sk?.ten === iName);
-          if (linkedSkill) {
-            if (Number.isFinite(Number(linkedSkill.uy))) {
-              itemStats.push({ label: 'Uy lực thực', value: fmtNum(Number(linkedSkill.uy)) });
-            }
-            if (Number.isFinite(Number(linkedSkill.phi))) {
-              itemStats.push({ label: 'Tiêu hao', value: `${Math.round(Number(linkedSkill.phi))} linh` });
-            }
-            if (Number.isFinite(Number(linkedSkill.hoi)) && Number(linkedSkill.hoi) > 0) {
-              itemStats.push({ label: 'Hồi chiêu', value: `${Math.round(Number(linkedSkill.hoi))} lượt` });
-            }
-          }
-          const biDong = def?.bi_dong && typeof def.bi_dong === 'object' ? def.bi_dong : null;
-          if (biDong) {
-            for (const [bk, bv] of Object.entries(biDong)) {
-              const bNum = Number(bv);
-              if (!Number.isFinite(bNum) || bNum === 0) continue;
-              const lbl = STAT_LABELS[bk] || bk;
-              const valStr = Math.abs(bNum) < 5 && (bk === 'khi_huyet' || bk === 'phap_luc' || bk === 'ho_the' || bk === 'the_uy_luc')
-                ? `${bNum > 0 ? '+' : ''}${Math.round(bNum * 100)}%`
-                : `${bNum > 0 ? '+' : ''}${bNum}`;
-              itemStats.push({ label: lbl, value: valStr });
-              if (itemStats.length >= 6) break;
-            }
-          }
-          const heSoVal = def?.he_so ?? def?.heSo;
-          kinhMachItemDetails.push({
-            name: iName.slice(0, 36),
-            pham: gShort ? `${gShort} phẩm` : '—',
-            loai: loai.slice(0, 20),
-            he: he.slice(0, 20),
-            heSo: Number.isFinite(Number(heSoVal)) ? String(heSoVal) : '',
-            moTa: String(def?.mo_ta || '').trim().slice(0, 140),
-            stats: itemStats.slice(0, 6),
-          });
+          const det = buildKmItemDetail(itemId, null, piece, kmComputedManh[pIdx] || null);
+          if (det) kinhMachItemDetails.push(det);
           if (manhLabels.length >= 10) break;
         }
         const kinhMachItems = manhLabels.length > 0
@@ -1295,50 +1460,7 @@
 
         const chiSoSrc = nv?.chiSo && typeof nv.chiSo === 'object' ? nv.chiSo : {};
         // resolveIconUrl hoisted to shared scope below
-        const mapDetailFromDef = (itemId, extra) => {
-          const def = content?.items?.get?.(itemId);
-          const iName = String(def?.ten || '').trim();
-          if (!iName) return null;
-          const gNum = Number(def?.pham_cap);
-          const gShort = gradeShortOf(def?.pham_cap);
-          const loai = TYPE_SHORT[String(def?.loai || '')] || String(def?.loai || 'Bảo vật');
-          const heRaw = Array.isArray(def?.he) ? def.he : (def?.he ? [def.he] : []);
-          const he = heRaw.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join(' / ');
-          const itemStats = [];
-          const linkedSkill = skillsArr.find((sk) => String(sk?.id || '').startsWith(itemId + '#') || sk?.ten === iName);
-          if (linkedSkill) {
-            if (Number.isFinite(Number(linkedSkill.uy))) itemStats.push({ label: 'Uy lực thực', value: fmtNum(Number(linkedSkill.uy)) });
-            if (Number.isFinite(Number(linkedSkill.phi))) itemStats.push({ label: 'Tiêu hao', value: `${Math.round(Number(linkedSkill.phi))} linh` });
-            if (Number.isFinite(Number(linkedSkill.hoi)) && Number(linkedSkill.hoi) > 0) itemStats.push({ label: 'Hồi chiêu', value: `${Math.round(Number(linkedSkill.hoi))} lượt` });
-          }
-          const biDong = def?.bi_dong && typeof def.bi_dong === 'object' ? def.bi_dong : null;
-          if (biDong) {
-            for (const [bk, bv] of Object.entries(biDong)) {
-              const bNum = Number(bv);
-              if (!Number.isFinite(bNum) || bNum === 0) continue;
-              const lbl = STAT_LABELS[bk] || bk;
-              const valStr = Math.abs(bNum) < 5 && (bk === 'khi_huyet' || bk === 'phap_luc' || bk === 'ho_the' || bk === 'the_uy_luc')
-                ? `${bNum > 0 ? '+' : ''}${Math.round(bNum * 100)}%`
-                : `${bNum > 0 ? '+' : ''}${bNum}`;
-              itemStats.push({ label: lbl, value: valStr });
-              if (itemStats.length >= 6) break;
-            }
-          }
-          const heSoVal = def?.he_so ?? def?.heSo;
-          return {
-            id: String(itemId).slice(0, 64),
-            name: iName.slice(0, 36),
-            pham: gShort ? `${gShort} phẩm` : '—',
-            gradeNum: Number.isFinite(gNum) ? Math.floor(gNum) : 1,
-            loai: loai.slice(0, 20),
-            he: he.slice(0, 20),
-            heSo: Number.isFinite(Number(heSoVal)) ? String(heSoVal) : '',
-            moTa: String(def?.mo_ta || '').trim().slice(0, 140),
-            icon: resolveIconUrl(def, itemId),
-            stats: itemStats.slice(0, 6),
-            ...(extra || {}),
-          };
-        };
+        const mapDetailFromDef = (itemId, extra, pieceObj, computedPiece) => buildKmItemDetail(itemId, extra, pieceObj, computedPiece);
 
         const DEFAULT_KM_VUNG = [
           -1,-1, 4, 4, 4, 4, 5,-1,-1,
@@ -1407,7 +1529,8 @@
             return out;
           };
           const placed = [];
-          for (const p of manhArr.slice(0, 16)) {
+          for (let pGridIdx = 0; pGridIdx < Math.min(16, manhArr.length); pGridIdx++) {
+            const p = manhArr[pGridIdx];
             const itemId = String(p?.item || '');
             if (!itemId) continue;
             const def = content?.items?.get?.(itemId);
@@ -1435,7 +1558,7 @@
               if (cy > maxY) maxY = cy;
             }
             if (maxX < minX || maxY < minY || !pieceCells.length) continue;
-            const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1, cells: pieceCells });
+            const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1, cells: pieceCells }, p, kmComputedManh[pGridIdx] || null);
             if (det) placed.push(det);
           }
           kmGrid = { w: gridW, h: gridH, cells, mau: mauOut, placed };
@@ -3087,26 +3210,66 @@
           }
           #nv-gh-item-tip.open { display: flex; }
           .nv-gh-tip-card {
-            width: min(310px, calc(100vw - 32px));
-            max-height: calc(100dvh - 80px);
+            width: min(350px, calc(100vw - 24px));
+            max-height: calc(100dvh - 56px);
             display: flex;
             flex-direction: column;
             background: var(--giay, #f5efe0);
             border: 1px solid #9d825d;
             border-radius: 8px;
-            box-shadow: 0 8px 24px rgba(24, 14, 6, 0.38);
+            box-shadow: 0 8px 28px rgba(24, 14, 6, 0.42);
             color: #3d2b1a;
             overflow: hidden;
           }
           .nv-gh-tip-body {
-            padding: 10px 12px;
+            padding: 10px 13px 13px;
             font-size: 12px;
-            line-height: 1.4;
+            line-height: 1.42;
             overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
             display: flex;
             flex-direction: column;
-            gap: 5px;
+            gap: 6px;
           }
+          .nv-gh-tip-status {
+            margin-left: auto;
+            font-size: 10.5px;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 4px;
+            border: 1px solid #3c7d42;
+            color: #2f6e35;
+            background: rgba(60, 125, 66, 0.08);
+            white-space: nowrap;
+            flex: 0 0 auto;
+          }
+          .nv-gh-tip-status.off {
+            border-color: #9e8c72;
+            color: #70604a;
+            background: rgba(158, 140, 114, 0.12);
+          }
+          .nv-gh-tip-sec {
+            font-size: 11px;
+            font-weight: 700;
+            color: #7f2a1f;
+            margin-top: 3px;
+            padding-top: 4px;
+            border-top: 1px solid rgba(157, 130, 93, 0.28);
+          }
+          .nv-gh-tip-bullet {
+            font-size: 11.5px;
+            color: #3d2b1a;
+            padding-left: 12px;
+            position: relative;
+          }
+          .nv-gh-tip-bullet::before {
+            content: '•';
+            position: absolute;
+            left: 2px;
+            color: #7f2a1f;
+          }
+          .nv-gh-tip-val-good { color: #2f6e35; }
+          .nv-gh-tip-val-bad { color: #9c2b1e; }
           .nv-gh-tip-meta { font-size: 11px; color: #7a5c39; font-weight: 600; }
           .nv-gh-ins-tabs {
             display: grid;
@@ -3770,61 +3933,347 @@
         if (e.target === itemTipBackdrop) itemTipBackdrop.classList.remove('open');
       });
 
-      const openItemTip = (detail) => {
-        if (!detail) return;
-        itemTipTitle.textContent = String(detail.name || 'Bảo vật');
+      const NV_CHU_TRIEN = {
+        kim: '金', moc: '木', thuy: '水', hoa: '火', tho: '土',
+        loi: '雷', bang: '冰', phong: '風', am: '暗', vo_sac: '無',
+      };
+      const NV_HE_COLORS = {
+        kim: '#c8a84b', moc: '#4d9b56', thuy: '#3b82b6', hoa: '#c9503d', tho: '#9c7848',
+        loi: '#8b5cc4', bang: '#5fa9cc', phong: '#63a89a', am: '#5a4e6b', vo_sac: '#9a9284',
+      };
+      const getNativePatchFn = (modulePath, exportName) => {
+        try {
+          const entry = globalThis.__tuTienPatch?.[modulePath];
+          if (!entry || typeof entry[1] !== 'function') return null;
+          const names = String(entry[0] || '').split(',').map((x) => x.trim());
+          const vals = entry[1]();
+          const idx = names.indexOf(exportName);
+          return idx >= 0 && typeof vals[idx] === 'function' ? vals[idx] : null;
+        } catch {
+          return null;
+        }
+      };
+      const getNativeTileLook = (def) => {
+        try {
+          const fn = getNativePatchFn('hud/ui/itemTileLook', 'itemTileLook');
+          return fn && def ? (fn(def) || null) : null;
+        } catch { return null; }
+      };
+      const getNativeItemArtObj = (def, cObj) => {
+        try {
+          const fn = getNativePatchFn('hud/art/assets', 'itemArt');
+          if (!fn || !def) return null;
+          const res = fn(def, cObj);
+          if (typeof res === 'string') return { src: res };
+          return (res && typeof res === 'object' && res.src) ? res : null;
+        } catch { return null; }
+      };
+      const getNativeStyleSeal = (def) => {
+        try {
+          const fn = getNativePatchFn('hud/ui/styleSeal', 'styleSeal');
+          return fn && def ? (fn(def) || null) : null;
+        } catch { return null; }
+      };
+      const buildMiniShapeGrid = (hinh, heRaw) => {
+        if (!Array.isArray(hinh) || !hinh.length) return null;
+        const pts = [];
+        if (typeof hinh[0] === 'string') {
+          hinh.forEach((row, ry) => {
+            [...String(row || '')].forEach((ch, rx) => {
+              if (ch && ch !== '.' && ch !== ' ') pts.push([ry, rx]);
+            });
+          });
+        } else if (Array.isArray(hinh[0]) && hinh[0].length >= 2 && typeof hinh[0][0] === 'number') {
+          for (const p of hinh) {
+            if (Array.isArray(p) && Number.isFinite(Number(p[0])) && Number.isFinite(Number(p[1]))) {
+              pts.push([Math.round(Number(p[0])), Math.round(Number(p[1]))]);
+            }
+          }
+        } else if (Array.isArray(hinh[0])) {
+          hinh.forEach((row, ry) => {
+            if (!Array.isArray(row)) return;
+            row.forEach((v, rx) => { if (v) pts.push([ry, rx]); });
+          });
+        }
+        if (!pts.length) return null;
+        const minR = Math.min(...pts.map((q) => q[0]));
+        const maxR = Math.max(...pts.map((q) => q[0]));
+        const minC = Math.min(...pts.map((q) => q[1]));
+        const maxC = Math.max(...pts.map((q) => q[1]));
+        const rows = Math.max(1, maxR - minR + 1);
+        const cols = Math.max(1, maxC - minC + 1);
+        const filled = new Set(pts.map(([r, c]) => `${r - minR},${c - minC}`));
+        const firstHe = Array.isArray(heRaw) ? String(heRaw[0] || '') : String(heRaw || '');
+        const fillCol = NV_HE_COLORS[firstHe] || '#9a9284';
+        const grid = document.createElement('span');
+        grid.className = 'bnv-tt-khoi';
+        grid.style.cssText = `display:inline-grid;grid-template-columns:repeat(${cols},7px);grid-template-rows:repeat(${rows},7px);gap:1px;`;
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            const sq = document.createElement('span');
+            if (filled.has(`${r},${c}`)) {
+              sq.style.cssText = `width:7px;height:7px;border-radius:1px;background:${fillCol};border:1px solid rgba(255,255,255,0.65);box-sizing:border-box;`;
+            } else {
+              sq.style.cssText = 'width:7px;height:7px;';
+            }
+            grid.appendChild(sq);
+          }
+        }
+        return grid;
+      };
+
+      const openItemTip = (rawDetail) => {
+        if (!rawDetail) return;
+        const viewerContent = tt?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
+        const localDef = (rawDetail.id && viewerContent?.items?.get) ? viewerContent.items.get(String(rawDetail.id)) : null;
+        const artObj = localDef ? getNativeItemArtObj(localDef, viewerContent) : null;
+        const iconUrl = artObj?.src || (localDef ? resolveIconUrl(localDef, rawDetail.id, viewerContent) : '') || rawDetail.icon || '';
+        const tileLook = localDef ? getNativeTileLook(localDef) : null;
+        const sealObj = localDef ? getNativeStyleSeal(localDef) : null;
+        const nameTxt = String(rawDetail.name || localDef?.ten || 'Bảo vật');
+        const gShortLocal = localDef ? gradeShortOf(localDef.pham_cap) : '';
+        const phamTxt = (rawDetail.pham && rawDetail.pham !== '—') ? String(rawDetail.pham) : (gShortLocal ? `${gShortLocal} phẩm` : '');
+        const loaiTxt = rawDetail.loai || (localDef ? (TYPE_SHORT[String(localDef.loai || '')] || String(localDef.loai || 'Bảo vật')) : '');
+        const heRawLocal = localDef ? (Array.isArray(localDef.he) ? localDef.he : (localDef.he ? [localDef.he] : [])) : [];
+        const heTxt = rawDetail.he || heRawLocal.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join(' / ');
+        const fullMoTa = String((localDef?.mo_ta && (!rawDetail.moTa || String(localDef.mo_ta).length > String(rawDetail.moTa).length))
+          ? localDef.mo_ta
+          : (rawDetail.moTa || '')).trim();
+        const reqCgTxt = rawDetail.canCanhGioi || (Number.isFinite(Number(localDef?.canh_gioi))
+          ? `Cần ${(['Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa', 'Độ Kiếp', 'Chân Tiên'])[Math.floor(Number(localDef.canh_gioi))] || `Cảnh giới ${Math.floor(Number(localDef.canh_gioi))}`}`
+          : '');
+        const heSoTxt = String(rawDetail.heSo || '');
+        const heSoVal = Number(rawDetail.heSoNum ?? (heSoTxt.replace(/^×/, '').replace(',', '.')));
+        const heSoCls = Number.isFinite(heSoVal) ? (heSoVal < 1 ? 'nv-gh-tip-val-bad' : (heSoVal > 1 ? 'nv-gh-tip-val-good' : '')) : '';
+
+        itemTipTitle.textContent = nameTxt;
         itemTipBody.textContent = '';
-        const metaParts = [detail.pham, detail.loai, detail.he].filter((x) => x && x !== '—');
-        if (detail.icon || metaParts.length) {
-          const hdr = document.createElement('div');
-          hdr.className = 'nv-gh-tip-head-row';
-          if (detail.icon) {
+
+        const wrap = document.createElement('div');
+        wrap.className = 'bnv-tt';
+        wrap.style.cssText = 'max-height:75vh;overflow-y:auto;-webkit-overflow-scrolling:touch;';
+
+        // Native .bnv-tt-anh (64×64) with itemTileLook + itemArt composite + styleSeal + .bnv-tt-khoi
+        if (iconUrl || localDef?.hinh) {
+          const imgBox = document.createElement('div');
+          imgBox.className = `bnv-tt-anh${tileLook?.className ? ` ${tileLook.className}` : ''}`;
+          imgBox.style.position = 'relative';
+          if (tileLook?.style && typeof tileLook.style === 'object') {
+            try { Object.assign(imgBox.style, tileLook.style); } catch {}
+          }
+          if (iconUrl) {
+            const hasComposite = Boolean(artObj && (artObj.goc || artObj.chieu || artObj.trien));
+            const holder = hasComposite ? document.createElement('span') : imgBox;
+            if (hasComposite) {
+              holder.className = 'bnv-anh vat-anh-ghep';
+              holder.style.setProperty('--sz', '52px');
+              imgBox.appendChild(holder);
+            }
             const ic = document.createElement('img');
-            ic.className = 'nv-gh-tip-icon';
-            ic.src = String(detail.icon);
-            ic.alt = String(detail.name || '');
+            ic.style.cssText = 'max-width:92%;max-height:92%;object-fit:contain;';
+            ic.src = String(iconUrl);
+            ic.alt = nameTxt;
             ic.loading = 'lazy';
             ic.decoding = 'async';
             ic.onerror = () => { ic.style.display = 'none'; };
-            hdr.appendChild(ic);
+            holder.appendChild(ic);
+            if (hasComposite && artObj.goc) {
+              const gImg = document.createElement('img');
+              gImg.className = 'vat-anh-goc';
+              gImg.src = String(artObj.goc);
+              gImg.alt = '';
+              gImg.decoding = 'async';
+              holder.appendChild(gImg);
+            }
+            if (hasComposite && artObj.chieu) {
+              const chEl = document.createElement('i');
+              chEl.className = 'vat-chieu';
+              chEl.textContent = String(typeof artObj.chieu === 'string' ? artObj.chieu : '');
+              holder.appendChild(chEl);
+            }
+            if (hasComposite && artObj.trien) {
+              const trEl = document.createElement('i');
+              const trKey = String(artObj.trien);
+              trEl.className = `vat-trien he-${trKey}`;
+              trEl.textContent = NV_CHU_TRIEN[trKey] || '';
+              holder.appendChild(trEl);
+            }
           }
-          if (metaParts.length) {
-            const mt = document.createElement('div');
-            mt.className = 'nv-gh-tip-meta';
-            mt.textContent = metaParts.join(' · ');
-            hdr.appendChild(mt);
+          if (sealObj && sealObj.char) {
+            const slEl = document.createElement('i');
+            slEl.className = `vat-loi-tu ${sealObj.evil ? 'ta' : String(sealObj.style || '')}`;
+            slEl.textContent = String(sealObj.char);
+            imgBox.appendChild(slEl);
           }
-          itemTipBody.appendChild(hdr);
+          const miniGrid = localDef?.hinh ? buildMiniShapeGrid(localDef.hinh, localDef.he) : null;
+          if (miniGrid) imgBox.appendChild(miniGrid);
+          wrap.appendChild(imgBox);
         }
-        if (detail.heSo) {
-          const r = document.createElement('div');
-          r.className = 'nv-gh-stat-row';
-          const lb = document.createElement('span');
-          lb.textContent = 'Hệ số';
-          const vl = document.createElement('b');
-          vl.textContent = String(detail.heSo);
-          r.appendChild(lb);
-          r.appendChild(vl);
-          itemTipBody.appendChild(r);
+
+        // Native .bnv-tt-dau + .bnv-tt-nhan (tot/xau)
+        const dau = document.createElement('div');
+        dau.className = 'bnv-tt-dau';
+        const nmB = document.createElement('b');
+        nmB.className = 'bnv-tt-ten';
+        nmB.style.cssText = 'color:#352211;min-width:0;overflow:hidden;text-overflow:ellipsis;';
+        nmB.textContent = nameTxt;
+        dau.appendChild(nmB);
+        if (rawDetail.status) {
+          const isOk = rawDetail.statusOk !== undefined ? Boolean(rawDetail.statusOk) : (rawDetail.status !== 'Đứt mạch' && rawDetail.status !== 'Khóa');
+          const stPill = document.createElement('span');
+          stPill.className = `bnv-tt-nhan ${isOk ? 'tot' : 'xau'}`;
+          stPill.style.color = isOk ? '#2f6e35' : '#9c2b1e';
+          stPill.textContent = String(rawDetail.status);
+          dau.appendChild(stPill);
         }
-        const stArr = Array.isArray(detail.stats) ? detail.stats : [];
-        for (const stItem of stArr) {
-          const r = document.createElement('div');
-          r.className = 'nv-gh-stat-row';
-          const lb = document.createElement('span');
-          lb.textContent = String(stItem.label || '');
-          const vl = document.createElement('b');
-          vl.textContent = String(stItem.value || '');
-          r.appendChild(lb);
-          r.appendChild(vl);
-          itemTipBody.appendChild(r);
+        wrap.appendChild(dau);
+
+        const sub1 = [loaiTxt, phamTxt].filter(Boolean).join(' · ');
+        if (sub1) {
+          const mt1 = document.createElement('div');
+          mt1.className = 'bnv-tt-phu';
+          mt1.textContent = sub1;
+          wrap.appendChild(mt1);
         }
-        if (detail.moTa) {
+        const sub2 = document.createElement('div');
+        sub2.className = 'bnv-tt-phu';
+        sub2.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;';
+        if (heTxt) {
+          const sHe = document.createElement('span');
+          sHe.appendChild(document.createTextNode('Hệ: '));
+          const elKey = Array.isArray(localDef?.he) ? String(localDef.he[0] || '') : String(localDef?.he || '');
+          if (NV_HE_COLORS[elKey]) {
+            const sw = document.createElement('span');
+            sw.style.cssText = `display:inline-block;width:8px;height:8px;border-radius:2px;background:${NV_HE_COLORS[elKey]};margin-right:3px;vertical-align:middle;border:1px solid rgba(60,42,24,0.3);`;
+            sHe.appendChild(sw);
+          }
+          sHe.appendChild(document.createTextNode(heTxt));
+          sub2.appendChild(sHe);
+        }
+        if (reqCgTxt) {
+          const sReq = document.createElement('span');
+          sReq.textContent = reqCgTxt;
+          sub2.appendChild(sReq);
+        }
+        if (heSoTxt) {
+          const sHs = document.createElement('span');
+          sHs.textContent = 'Hệ số ';
+          const bHs = document.createElement('b');
+          if (heSoCls) bHs.className = heSoCls;
+          bHs.textContent = heSoTxt.startsWith('×') ? heSoTxt : `×${heSoTxt.replace('.', ',')}`;
+          sHs.appendChild(bHs);
+          sub2.appendChild(sHs);
+        }
+        if (sub2.childNodes.length) wrap.appendChild(sub2);
+
+        const bang = document.createElement('div');
+        bang.className = 'bnv-tt-bang';
+
+        const stArr = Array.isArray(rawDetail.stats) ? rawDetail.stats : [];
+        if (stArr.length) {
+          const sec = document.createElement('div');
+          sec.className = 'bnv-tt-muc';
+          sec.textContent = 'Tác dụng';
+          bang.appendChild(sec);
+          for (const stItem of stArr) {
+            const r = document.createElement('div');
+            r.className = 'nv-gh-stat-row';
+            const lb = document.createElement('span');
+            lb.textContent = String(stItem.label || '');
+            const vl = document.createElement('span');
+            vl.style.cssText = 'display:inline-flex;align-items:center;gap:4px;font-weight:700;';
+            if (stItem.base) {
+              const bs = document.createElement('span');
+              bs.className = 'bnv-tt-phu';
+              bs.textContent = `${stItem.base} →`;
+              vl.appendChild(bs);
+            }
+            const cur = document.createElement('b');
+            if (heSoCls && stItem.base) cur.className = heSoCls;
+            cur.textContent = String(stItem.value || '');
+            vl.appendChild(cur);
+            r.appendChild(lb);
+            r.appendChild(vl);
+            bang.appendChild(r);
+          }
+        }
+
+        const sk = rawDetail.linkedSkill && typeof rawDetail.linkedSkill === 'object' ? rawDetail.linkedSkill : null;
+        if (sk && (sk.dmg || sk.ctrlPct || (Array.isArray(sk.effects) && sk.effects.length))) {
+          const skHdr = document.createElement('div');
+          skHdr.className = 'bnv-tt-chieu';
+          skHdr.style.marginTop = '4px';
+          skHdr.textContent = `${sk.name || nameTxt}${sk.phi !== null && sk.phi !== undefined ? ` · ${sk.phi} linh lực` : ''}${sk.hoi ? ` · hồi ${sk.hoi} lượt` : ''}`;
+          bang.appendChild(skHdr);
+          if (sk.dmg) {
+            const bl = document.createElement('div');
+            bl.className = 'nv-gh-tip-bullet';
+            bl.textContent = `${sk.dmg} sát thương`;
+            bang.appendChild(bl);
+          }
+          if (sk.ctrlPct) {
+            const bl = document.createElement('div');
+            bl.className = 'nv-gh-tip-bullet';
+            bl.textContent = `${sk.ctrlPct}% khống chế`;
+            bang.appendChild(bl);
+          }
+          if (Array.isArray(sk.effects) && sk.effects.length) {
+            const efSec = document.createElement('div');
+            efSec.className = 'bnv-tt-muc';
+            efSec.textContent = 'Hiệu ứng';
+            bang.appendChild(efSec);
+            for (const ef of sk.effects) {
+              const bl = document.createElement('div');
+              bl.className = 'nv-gh-tip-bullet';
+              bl.textContent = String(ef);
+              bang.appendChild(bl);
+            }
+          }
+        }
+
+        const brkArr = Array.isArray(rawDetail.breakItems) ? rawDetail.breakItems : [];
+        if (brkArr.length) {
+          const bSec = document.createElement('div');
+          bSec.className = 'bnv-tt-muc';
+          bSec.textContent = 'Trợ đột phá';
+          bang.appendChild(bSec);
+          for (const txt of brkArr) {
+            const bl = document.createElement('div');
+            bl.className = 'nv-gh-tip-bullet';
+            bl.textContent = String(txt);
+            bang.appendChild(bl);
+          }
+        }
+
+        const bdArr = Array.isArray(rawDetail.breakdown) ? rawDetail.breakdown : [];
+        if (bdArr.length) {
+          const bdSec = document.createElement('div');
+          bdSec.className = 'bnv-tt-muc';
+          bdSec.textContent = `Hệ số ${heSoTxt.startsWith('×') ? heSoTxt : `×${heSoTxt}`}`;
+          bang.appendChild(bdSec);
+          for (const row of bdArr) {
+            const r = document.createElement('div');
+            r.className = 'nv-gh-stat-row';
+            const lb = document.createElement('span');
+            lb.textContent = String(row.label || '');
+            const vl = document.createElement('b');
+            vl.textContent = row.max ? `${row.value} / ${row.max}` : String(row.value || '');
+            r.appendChild(lb);
+            r.appendChild(vl);
+            bang.appendChild(r);
+          }
+        }
+
+        wrap.appendChild(bang);
+
+        if (fullMoTa) {
           const ds = document.createElement('div');
-          ds.className = 'nv-gh-tip-desc';
-          ds.textContent = String(detail.moTa);
-          itemTipBody.appendChild(ds);
+          ds.className = 'bnv-tt-vai';
+          ds.style.cssText = 'font-style:italic;color:#54402b;white-space:pre-line;';
+          ds.textContent = fullMoTa;
+          wrap.appendChild(ds);
         }
+        itemTipBody.appendChild(wrap);
         itemTipBackdrop.classList.add('open');
       };
 
@@ -4783,7 +5232,7 @@
           } else {
             const unk = document.createElement('span');
             unk.className = 'nv-gh-mod-unknown';
-            unk.textContent = 'Chưa rõ (bản cũ)';
+            unk.textContent = 'Chưa cập nhật bản mới';
             modsWrap.appendChild(unk);
           }
           bodyWrap.appendChild(modsWrap);
