@@ -9,6 +9,16 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.8]
+
+### Sửa lỗi
+- **Loại bỏ người chơi "bóng ma" khi thoát game (kèm cập nhật máy chủ)**: tự động báo rời phòng ngay khi đóng trang và định kỳ kiểm tra người chơi còn hoạt động (tự động dọn các kết nối đã tắt sau ít giây), đảm bảo con số trên nút **`● N`** và danh sách bên trong luôn khớp **1-1**.
+
+### Thay đổi
+- **Gọn gàng bảng *Đạo hữu trực tuyến***: bỏ hẳn mục *Vừa rời mạng / Đã thấy gần đây*, chỉ hiển thị đúng những đạo hữu thực sự đang chơi (chấm xanh) để bạn dễ nhìn và bắt chuyện ngay.
+
+**Cách chơi:** Bấm nút **`● N`** trong kênh **Giang Hồ** để xem đúng danh sách đạo hữu đang thực sự trực tuyến (chấm xanh, khớp **1-1** với con số trên nút) và chạm tên để tương tác ngay.
+
 ## [1.7.7]
 
 ### Sửa lỗi

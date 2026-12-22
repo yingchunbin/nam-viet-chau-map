@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.7', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.8', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.7';
+    const ver = nvDiagState.version || '1.7.8';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.7',
+      version: 'v1.7.8',
       date: '',
       open: true,
+      items: [
+        'Dọn bỏ mục Vừa rời mạng / Đã thấy gần đây — bảng Đạo hữu trực tuyến nay chỉ hiện những người thực sự đang chơi để dễ bắt chuyện.',
+        'Đồng bộ tín hiệu giữ kết nối và báo rời phòng ngay khi đóng trang giúp số lượng và danh sách trực tuyến luôn khớp chính xác, không còn người đã thoát bị kẹt lại.',
+      ],
+      guide: 'Bấm vào số người trực tuyến trên thanh đầu kênh Giang Hồ để xem đúng các đạo hữu đang trực tuyến cùng lúc và tương tác ngay.',
+    },
+    {
+      version: 'v1.7.7',
+      date: '',
+      open: false,
       items: [
         'Giữ cố định nhãn DevPanel cạnh tên trò chuyện trong suốt kiếp hiện tại cho ai từng bật (dù sau đó đã tắt đi); tự xóa sạch khi luân hồi sang kiếp mới.',
         'Gắn nhãn DevPanel-F2 cạnh tên trò chuyện trong kiếp hiện tại cho đạo hữu có giao dịch thành công với người mang nhãn DevPanel (nếu tự bật thì vẫn ưu tiên hiện nhãn DevPanel).',
@@ -748,7 +758,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.7');
+      const MOD_VERSION = String(mod?.version || '1.7.8');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -2076,15 +2086,20 @@
             min-height: 36px;
             box-sizing: border-box;
           }
+          .nv-gh-title-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            min-width: 0;
+            flex: 1 1 auto;
+            overflow: hidden;
+          }
           .nv-gh-title {
             font-size: 12.5px;
             font-weight: 700;
             color: #7d241c;
             white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            min-width: 0;
-            flex: 1 1 auto;
+            flex: 0 0 auto;
           }
           .nv-gh-title-short { display: none; }
           .nv-gh-head-lbl-short { display: none; }
@@ -2097,7 +2112,10 @@
           }
           @media (max-width: 520px) {
             #nv-gh-panel .nv-gh-head { padding: 5px 7px; gap: 4px; }
+            #nv-gh-panel .nv-gh-title-wrap { gap: 4px; }
             #nv-gh-panel .nv-gh-title { font-size: 12px; }
+            #nv-gh-panel .nv-gh-status { font-size: 10px; gap: 3px; }
+            #nv-gh-panel .nv-gh-status::before { width: 5px; height: 5px; }
             .nv-gh-title-full { display: none; }
             .nv-gh-title-short { display: inline; }
             .nv-gh-head-lbl-full { display: none; }
@@ -2485,12 +2503,38 @@
             padding: 0;
           }
           .nv-gh-status {
-            padding: 4px 10px;
-            font-size: 11.5px;
-            color: #6d5840;
-            border-bottom: 1px solid #e0d3bc;
-            background: rgba(249, 244, 233, 0.9);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            min-width: 0;
+            font-size: 10.5px;
+            font-weight: 500;
+            color: #8c3f34;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            flex: 0 1 auto;
+            line-height: 1.2;
+          }
+          .nv-gh-status::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #b94a3e;
             flex: 0 0 auto;
+          }
+          .nv-gh-status.is-online {
+            color: #2f6840;
+          }
+          .nv-gh-status.is-online::before {
+            background: #2f8a4b;
+          }
+          .nv-gh-status.is-connecting {
+            color: #8f6218;
+          }
+          .nv-gh-status.is-connecting::before {
+            background: #c88a22;
           }
           .nv-gh-list {
             flex: 1 1 auto;
@@ -3455,12 +3499,16 @@
       headActs.appendChild(diagBtn);
       headActs.appendChild(badge);
       headActs.appendChild(closeBtn);
-      head.appendChild(title);
-      head.appendChild(headActs);
-
-      const statusBar = document.createElement('div');
+      const titleWrap = document.createElement('div');
+      titleWrap.className = 'nv-gh-title-wrap';
+      const statusBar = document.createElement('span');
       statusBar.className = 'nv-gh-status';
-      statusBar.textContent = 'Tạm chưa thông truyền âm';
+      statusBar.textContent = 'Mất kết nối';
+      statusBar.title = 'Tạm chưa thông truyền âm';
+      titleWrap.appendChild(title);
+      titleWrap.appendChild(statusBar);
+      head.appendChild(titleWrap);
+      head.appendChild(headActs);
 
       const tabsBar = document.createElement('div');
       tabsBar.className = 'nv-gh-tabs';
@@ -3589,7 +3637,6 @@
       onlinePop.appendChild(onlinePopNote);
       onlinePop.appendChild(onlinePopList);
 
-      panel.appendChild(statusBar);
       panel.appendChild(tabsBar);
       panel.appendChild(onlinePop);
       panel.appendChild(partyBar);
@@ -3751,6 +3798,8 @@
       let lastJoinedName = '';
       let whisperTarget = null;
       let currentOnlineCount = 0;
+      let hasServerRoster = false;
+      let pingTimer = null;
       const onlinePeers = new Map(); // id -> { fromId, name, realm, lastTs }
       const recentPeers = new Map(); // id-or-name -> { fromId, name, realm, lastTs }
       let activeTab = 'world';
@@ -4273,8 +4322,17 @@
         }
       };
 
+      const syncOnlineBadgeCount = (cnt) => {
+        const n = Math.max(0, Math.round(Number(cnt) || 0));
+        currentOnlineCount = n;
+        badge.textContent = `● ${n}`;
+        badge.title = `Xem đạo hữu trực tuyến (${n})`;
+        badge.setAttribute('aria-label', `Xem đạo hữu trực tuyến, hiện có ${n} người`);
+      };
+
       const applyServerPeerList = (rawList) => {
         if (!Array.isArray(rawList)) return;
+        hasServerRoster = true;
         onlinePeers.clear();
         for (const p of rawList) {
           if (!p || typeof p !== 'object') continue;
@@ -4286,6 +4344,7 @@
           onlinePeers.set(key, { fromId: id, name, realm, lastTs: Date.now() });
           recordRecentPeer(id, name, realm, Date.now());
         }
+        if (connected) renderOnlinePop();
       };
 
       const closeOnlinePop = () => {
@@ -4297,12 +4356,10 @@
         const snap = readPlayerSnapshot();
         const selfId = String(myServerId || snap.id || '');
         const selfName = String(lastJoinedName || snap.name || 'Bạn');
-        const displayCount = connected ? Math.max(currentOnlineCount || 0, onlinePeers.size || 0, 1) : 0;
-        onlinePopTitle.textContent = `Đạo hữu trực tuyến (${displayCount})`;
         onlinePopList.textContent = '';
 
-        const hasFullRoster = onlinePeers.size > 0 && onlinePeers.size >= displayCount;
         if (!connected) {
+          onlinePopTitle.textContent = 'Đạo hữu trực tuyến (0)';
           onlinePopNote.style.display = 'block';
           onlinePopNote.textContent = 'Chưa kết nối Kênh Thế Giới.';
           const empty = document.createElement('div');
@@ -4312,67 +4369,56 @@
           return;
         }
 
-        const seen = new Set();
+        const seenIds = new Set();
         const onlineRows = [];
-        const recentRows = [];
-        const MAX_RECENT_SHOWN = 10;
         // Always put self first when connected
         onlineRows.push({
           fromId: selfId,
           name: selfName,
           realm: String(snap.realm || ''),
           isSelf: true,
-          status: 'online',
         });
-        if (selfId) seen.add(selfId);
-        if (selfName) seen.add(selfName);
+        if (selfId) seenIds.add(selfId);
 
-        const pushUnique = (targetArr, p, status) => {
-          if (!p || !p.name) return;
-          const isSelfPeer = (selfId && p.fromId && p.fromId === selfId) || (!p.fromId && selfName && p.name === selfName);
-          if (isSelfPeer) return;
-          const dedupKey = p.fromId || p.name;
-          if (seen.has(dedupKey) || seen.has(p.name)) return;
-          seen.add(dedupKey);
-          seen.add(p.name);
-          targetArr.push({
-            fromId: p.fromId || '',
+        for (const p of onlinePeers.values()) {
+          if (!p || !p.name) continue;
+          const pid = String(p.fromId || '');
+          const isSelfPeer = (selfId && pid && pid === selfId) || (!pid && selfName && p.name === selfName);
+          if (isSelfPeer) continue;
+          if (pid) {
+            if (seenIds.has(pid)) continue;
+            seenIds.add(pid);
+          } else {
+            const nameKey = `name:${p.name}`;
+            if (seenIds.has(nameKey)) continue;
+            seenIds.add(nameKey);
+          }
+          onlineRows.push({
+            fromId: pid,
             name: p.name,
             realm: p.realm || '',
             isSelf: false,
-            status,
-            lastTs: p.lastTs || 0,
           });
-        };
-
-        for (const p of onlinePeers.values()) pushUnique(onlineRows, p, 'online');
-
-        // Only place peers outside active roster into a clearly separated muted section
-        const sortedRecent = Array.from(recentPeers.values()).sort((a, b) => (b.lastTs || 0) - (a.lastTs || 0));
-        for (const p of sortedRecent) {
-          if (recentRows.length >= MAX_RECENT_SHOWN) break;
-          pushUnique(recentRows, p, hasFullRoster ? 'offline' : 'recent');
         }
 
-        if (hasFullRoster) {
-          onlinePopNote.style.display = 'none';
-        } else {
-          const unknownOthers = Math.max(0, displayCount - onlineRows.length);
-          onlinePopNote.style.display = 'block';
-          onlinePopNote.textContent = unknownOthers > 0
-            ? `Đang có ${displayCount} đạo hữu trực tuyến (${unknownOthers} ẩn danh sách trực tiếp)`
-            : `Đang có ${displayCount} đạo hữu trực tuyến`;
+        const displayCount = hasServerRoster
+          ? onlineRows.length
+          : Math.max(currentOnlineCount || 0, onlineRows.length, 1);
+        if (hasServerRoster) {
+          syncOnlineBadgeCount(onlineRows.length);
         }
+        onlinePopTitle.textContent = `Đạo hữu trực tuyến (${displayCount})`;
+        onlinePopNote.style.display = 'block';
+        onlinePopNote.textContent = `Đang có ${displayCount} đạo hữu trực tuyến`;
 
         const appendPeerRow = (r) => {
           const rowEl = document.createElement('button');
           rowEl.type = 'button';
-          const isMuted = r.status === 'offline' || r.status === 'recent';
-          rowEl.className = `nv-gh-online-row${r.isSelf ? ' is-self' : ''}${isMuted ? ' is-recent' : ''}`;
+          rowEl.className = `nv-gh-online-row${r.isSelf ? ' is-self' : ''}`;
           const nameWrap = document.createElement('span');
           nameWrap.className = 'nv-gh-online-name-wrap';
           const dotEl = document.createElement('span');
-          dotEl.className = `nv-gh-online-dot${isMuted ? ' off' : ''}`;
+          dotEl.className = 'nv-gh-online-dot';
           dotEl.setAttribute('aria-hidden', 'true');
           const nameEl = document.createElement('span');
           nameEl.className = 'nv-gh-online-name';
@@ -4398,7 +4444,7 @@
                 fromId: r.fromId,
                 name: r.name,
                 realm: r.realm,
-                isOffline: r.status === 'offline' || r.status === 'recent',
+                isOffline: false,
                 anchorRect: rect && rect.width > 0 ? rect : null,
               });
             });
@@ -4407,15 +4453,6 @@
         };
 
         for (const r of onlineRows) appendPeerRow(r);
-        if (recentRows.length > 0) {
-          const sec = document.createElement('div');
-          sec.className = 'nv-gh-online-sec';
-          sec.textContent = hasFullRoster
-            ? `Vừa rời mạng (${recentRows.length})`
-            : `Đã thấy gần đây (${recentRows.length})`;
-          onlinePopList.appendChild(sec);
-          for (const r of recentRows) appendPeerRow(r);
-        }
       };
 
       badge.addEventListener('click', (e) => {
@@ -4444,23 +4481,43 @@
         connected = !!isOn;
         dot.classList.toggle('online', connected);
         if (connected) {
-          if (typeof onlineCount === 'number') {
-            currentOnlineCount = Math.max(0, Math.round(onlineCount));
-          } else if (currentOnlineCount <= 0) {
-            currentOnlineCount = 1;
+          if (hasServerRoster) {
+            const rosterIds = new Set();
+            const selfIdNow = String(myServerId || readPlayerSnapshot()?.id || '');
+            if (selfIdNow) rosterIds.add(selfIdNow);
+            for (const p of onlinePeers.values()) {
+              if (p?.fromId) rosterIds.add(String(p.fromId));
+              else if (p?.name) rosterIds.add(`name:${p.name}`);
+            }
+            syncOnlineBadgeCount(Math.max(1, rosterIds.size));
+          } else {
+            if (typeof onlineCount === 'number') {
+              currentOnlineCount = Math.max(0, Math.round(onlineCount));
+            } else if (currentOnlineCount <= 0) {
+              currentOnlineCount = 1;
+            }
+            syncOnlineBadgeCount(currentOnlineCount);
           }
-          const cnt = currentOnlineCount;
-          badge.textContent = `● ${cnt}`;
-          badge.title = `Xem đạo hữu trực tuyến (${cnt})`;
-          badge.setAttribute('aria-label', `Xem đạo hữu trực tuyến, hiện có ${cnt} người`);
-          statusBar.textContent = text || 'Đã kết nối Kênh Thế Giới';
+          const fullOn = text || 'Đã kết nối Kênh Thế Giới';
+          statusBar.classList.add('is-online');
+          statusBar.classList.remove('is-connecting');
+          statusBar.textContent = 'Đã kết nối';
+          statusBar.title = fullOn;
+          statusBar.setAttribute('aria-label', fullOn);
         } else {
           currentOnlineCount = 0;
+          hasServerRoster = false;
           onlinePeers.clear();
           badge.textContent = '○';
           badge.title = 'Xem đạo hữu trực tuyến (Chưa kết nối)';
           badge.setAttribute('aria-label', 'Chưa kết nối');
-          statusBar.textContent = text || 'Tạm chưa thông truyền âm';
+          const fullOff = text || 'Tạm chưa thông truyền âm';
+          const isConnecting = /Đang kết nối|Đang nối/i.test(fullOff);
+          statusBar.classList.remove('is-online');
+          statusBar.classList.toggle('is-connecting', isConnecting);
+          statusBar.textContent = isConnecting ? 'Đang nối…' : 'Mất kết nối';
+          statusBar.title = fullOff;
+          statusBar.setAttribute('aria-label', fullOff);
         }
         if (onlinePop.classList.contains('open')) renderOnlinePop();
       };
@@ -6556,17 +6613,50 @@
         if (activeTab === 'world') renderMessages();
       };
 
+      const stopPing = () => {
+        if (pingTimer) {
+          clearInterval(pingTimer);
+          pingTimer = null;
+        }
+      };
+      const sendPingNow = () => {
+        if (ws && ws.readyState === 1) sendJson({ type: 'ping' });
+      };
+      const startPing = () => {
+        stopPing();
+        pingTimer = setInterval(sendPingNow, 20000);
+      };
+      if (typeof window !== 'undefined' && !window.__nvGhLeaveHooked) {
+        window.__nvGhLeaveHooked = true;
+        const leaveHandler = () => {
+          stopPing();
+          if (ws) {
+            try { ws.close(1000, 'leave'); } catch {}
+          }
+        };
+        window.addEventListener('pagehide', leaveHandler);
+        window.addEventListener('beforeunload', leaveHandler);
+      }
+      if (typeof document !== 'undefined' && !document.__nvGhVisHooked) {
+        document.__nvGhVisHooked = true;
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') sendPingNow();
+        });
+      }
+
       const disconnect = () => {
         if (reconnectTimer) {
           clearTimeout(reconnectTimer);
           reconnectTimer = null;
         }
+        stopPing();
         if (ws) {
           try { ws.onclose = null; ws.onerror = null; ws.onmessage = null; ws.close(); } catch {}
           ws = null;
         }
         myServerId = '';
         lastJoinedName = '';
+        hasServerRoster = false;
         setStatus(false, 'Tạm chưa thông truyền âm');
       };
 
@@ -6598,6 +6688,7 @@
             setStatus(true, 'Đã kết nối Kênh Thế Giới');
             if (snap.rawName) lastJoinedName = snap.name;
             sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats });
+            startPing();
             renderMessages();
           };
           sock.onmessage = (ev) => {
@@ -6605,6 +6696,7 @@
             let data;
             try { data = JSON.parse(String(ev?.data || '')); } catch { return; }
             if (!data || typeof data !== 'object') return;
+            if (data.type === 'pong') return;
             if (data.type === 'history' && Array.isArray(data.messages)) {
               if (typeof data.id === 'string' && data.id) myServerId = data.id;
               messages = data.messages.slice(-MAX_MESSAGES).map((m) => ({

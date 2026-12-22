@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.7-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.8-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -131,8 +131,8 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Đại Thừa** (*thọ nguyên 18.000 năm*, *80.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *2%*) — mở khóa **Thượng Tiên phẩm**.
 - Để tiến xa ở 3 cảnh giới này, hãy tích lũy đủ tu vi, chuẩn bị *đan đột phá* đúng phẩm cấp, đồng thời mở rộng lưới **Kinh mạch** (hơn **117 bộ kinh mạch**, *dị hỏa*, *pháp bảo bản mệnh* và **70 chiêu thức mới**) để đủ sức vượt **Thiên Kiếp Đại Thừa**.
 
-### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.5`)
-- **Kênh chung, Đạo hữu trực tuyến, thẻ tin Mật & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; thanh tiêu đề **gọn 1 hàng** trên cả máy tính lẫn điện thoại (gồm **Bạch Đằng**, **Báo lỗi** và nút **`● N`** số người trực tuyến), đã bỏ dòng ghi chú lưu số liệu cũ để bảng tin trải dài thoáng đãng. Bấm **`● N`** để mở bảng **Đạo hữu trực tuyến** — tách bạch rõ nhóm **đang trực tuyến (chấm xanh)** khớp đúng con số trên nút và nhóm **vừa rời mạng / đã thấy gần đây** (từ `v1.7.5`, menu tương tác *Xem thông tin, Nhắn mật, Tỉ thí, Mời đội, Trao đổi* hiện nổi rõ trên cả điện thoại lẫn máy tính và tự khóa các thao tác chỉ dùng khi trực tuyến cho người đã rời mạng). Khi nhắn riêng, mở nhanh **thẻ tin Mật (`Tên#xxx`)** tách biệt khỏi **Thế Giới** để không trôi tin, có báo tin mới và dễ đóng thẻ khi xong. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
+### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.8`)
+- **Kênh chung, Đạo hữu trực tuyến, thẻ tin Mật & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; thanh tiêu đề **gọn 1 hàng** trên cả máy tính lẫn điện thoại (gồm **Bạch Đằng**, **Báo lỗi** và nút **`● N`** số người trực tuyến), đã bỏ dòng ghi chú lưu số liệu cũ để bảng tin trải dài thoáng đãng. Bấm **`● N`** để mở bảng **Đạo hữu trực tuyến** — từ `v1.7.8` chỉ hiển thị đúng những đạo hữu **đang trực tuyến (chấm xanh)** khớp **1-1** với con số trên nút (đã bỏ mục *Vừa rời mạng / Đã thấy gần đây* và loại bỏ bóng ma khi thoát game); chạm tên đạo hữu để mở menu tương tác (*Xem thông tin, Nhắn mật, Tỉ thí, Mời đội, Trao đổi*) trên cả điện thoại lẫn máy tính. Khi nhắn riêng, mở nhanh **thẻ tin Mật (`Tên#xxx`)** tách biệt khỏi **Thế Giới** để không trôi tin, có báo tin mới và dễ đóng thẻ khi xong. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
 - **48 biểu cảm động (`v1.7.5`):** Nâng cấp từ `24` lên **`48` biểu cảm động**, chia làm **3 nhóm rõ ràng** (*Mặt biểu cảm chính*, *Biểu cảm tấu hài & đặc biệt*, *Bàn tay – thú – biểu tượng*) với chuyển động riêng cho từng biểu cảm; bảng chọn gọn gàng trên cả điện thoại lẫn máy tính và nhận diện mã gõ tắt an toàn, không ảnh hưởng đến thẻ khoe vật phẩm hay chữ viết thường.
 - **Khoe vật phẩm lên kênh Giang Hồ (`v1.7.2`–`v1.7.4`):** Nút **Khoe lên kênh** / **Khoe** chỉ hiện cho vật phẩm **trong túi hoặc đang trang bị** (ẩn trong tiệm) và xếp **ngang hàng** với dãy nút mặc định (*Khóa, Tháo, Vứt…*). Khi gửi lên kênh chung, chỉ hiện gọn tên bảo vật theo màu phẩm cấp; đạo hữu khác chạm vào thẻ sẽ xem được trọn vẹn thông tin như trong hành trang.
 - **Sao chép báo lỗi nhanh (`v1.7.2`):** Nút gọn gắn sẵn trong thẻ **Nam Việt** và thanh đầu bảng **Giang Hồ** — bấm 1 lần để sao chép bản tóm tắt lỗi ngắn gọn 3 dòng, tiện gửi báo lỗi trên điện thoại.
@@ -147,7 +147,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Quần hùng & Xếp hạng:** Hai phe luôn có **quần hùng `25 vs 25` tự giao chiến** cộng điểm phe sống động; **Bảng xếp hạng gộp** tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.7`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.8`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -164,6 +164,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.5`** | Nâng cấp **48 biểu cảm động** trong **Giang Hồ** (3 nhóm rõ ràng, bảng chọn gọn, nhận diện mã gõ tắt an toàn); thay mới **1.485 hình *Pháp khí* riêng biệt** tối ưu gọn nhẹ (dọn nhóm trống, gỡ trùng *Hoàng Kim*); sửa bảng **Đạo hữu trực tuyến** tách rõ chấm xanh / vừa rời mạng và mở mượt menu tương tác; đồng bộ điểm xuất phát khi luân hồi theo cơ chế ***Đạo lộ* gốc** (*Thuận Thiên, Trung Đạo, Nghịch Thiên, Tuyệt Mệnh*). |
 | **`v1.7.6`** | Sửa thông báo ***Hoàng Kim xuất thế*** không che bảng *Nhân vật* / *Túi đồ* (tự nhường chỗ, bấm tắt gọn); tối ưu độ mượt & giảm dung lượng (`~1.4 MB`, dọn `89` hình dùng chung thừa); cân bằng giá **6 cổ bảo *Phẩm 8*** (`32.000–42.000` linh thạch) và phí **Trận Bạch Đằng Thủy** (`3.493 → 5.200` linh thạch). |
 | **`v1.7.7`** | Hiển thị đầy đủ danh sách ***Đạo hữu trực tuyến*** (chấm xanh chung danh sách, khớp đúng nút **`● N`**); giữ nhãn **DevPanel** suốt kiếp hiện tại (tự làm mới khi luân hồi); gắn nhãn **DevPanel-F2** khi giao dịch thành công với người mang nhãn **DevPanel**. |
+| **`v1.7.8`** | Gọn gàng bảng ***Đạo hữu trực tuyến*** (bỏ mục *Vừa rời mạng / Đã thấy gần đây*, chỉ hiện người đang chơi chấm xanh); loại bỏ người chơi *"bóng ma"* khi thoát game để nút **`● N`** và danh sách khớp **1-1**. |
 
 ---
 
