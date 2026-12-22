@@ -30,7 +30,7 @@
     dia: 'Địa', dia_pham: 'Địa',
     thien: 'Thiên', thien_pham: 'Thiên',
     linh: 'Linh',
-    tien: 'Tiên', tien_pham: 'Tiên',
+    tien: 'Tiên', tien_pham: 'Thượng Tiên',
     thanh: 'Thánh',
     than: 'Thần',
     hu: 'Hư', hu_pham: 'Hư',
@@ -57,6 +57,28 @@
     if (!sh) return '';
     return /phẩm$/i.test(sh) ? sh : `${sh} phẩm`;
   };
+  const GRADE_NUM_MAP = {
+    pham: 1, pham_pham: 1,
+    hoang: 2, hoang_pham: 2,
+    huyen: 3, huyen_pham: 3,
+    dia: 4, dia_pham: 4,
+    thien: 5, thien_pham: 5,
+    linh: 6, tien: 6,
+    hu: 8, hu_pham: 8,
+    dao: 8, dao_pham: 8,
+    tien_pham: 8, thuong_tien: 8, thuong_tien_pham: 8,
+    thanh: 8, than: 8,
+  };
+  const gradeNumOf = (g) => {
+    if (typeof g === 'number' && Number.isFinite(g)) {
+      return Math.min(8, Math.max(1, Math.floor(g)));
+    }
+    const s = String(g ?? '').trim().toLowerCase();
+    if (/^\d+$/.test(s)) {
+      return Math.min(8, Math.max(1, Number(s)));
+    }
+    return GRADE_NUM_MAP[s] || 1;
+  };
   const TYPE_SHORT = {
     cong_phap: 'Công pháp',
     phap_khi: 'Pháp khí',
@@ -69,6 +91,23 @@
     yeu_dan: 'Yêu đan',
     dan_duoc: 'Đan dược',
     nguyen_lieu: 'Nguyên liệu',
+    dac_san: 'Hàng buôn',
+    di_hoa: 'Dị hỏa',
+    don_phuong: 'Bí phương',
+    dung_cu: 'Dụng cụ',
+    khac: 'Khác',
+    lenh_bai: 'Lệnh bài',
+    linh_duoc: 'Linh dược',
+    phuong_tien: 'Phương tiện',
+    tran_ban: 'Trận bàn',
+    tru_vat: 'Trữ vật',
+    trung_thu: 'Trứng thú',
+    yeu_tai: 'Yêu tài',
+    hon: 'Tàn hồn',
+    khoi_loi: 'Khôi lỗi',
+    linh_thu: 'Linh thú',
+    thi: 'Thi khôi',
+    thu: 'Yêu thú',
   };
   const ELEM_SHORT = {
     kim: 'Kim', moc: 'Mộc', thuy: 'Thủy', hoa: 'Hỏa', tho: 'Thổ',
@@ -80,10 +119,24 @@
     ho_the: 'Hộ thể',
     than_phap: 'Thân pháp',
     than_thuc: 'Thần thức',
+    toc_do: 'Tốc độ',
     linh_luc: 'Linh lực',
     can_cot: 'Căn cốt',
     ngo_tinh: 'Ngộ tính',
     the_uy_luc: 'Uy lực thể',
+    an_tuc: 'An tức',
+    chi_so: 'Chỉ số',
+    dot_pha: 'Tỉ lệ đột phá',
+    khang_tam_ma: 'Kháng tâm ma',
+    vu_khi_uy: 'Uy lực vũ khí',
+    be_quan_linh_khi: 'Linh khí bế quan',
+    gia_ban: 'Giá bán',
+    gia_mua: 'Giá mua',
+    hai_duoc_them: 'Hái dược thêm',
+    linh_dien_toc: 'Tốc độ linh điền',
+    luyen_dan_them: 'Luyện đan thêm',
+    mang_qua_kiep: 'Mang qua kiếp',
+    nhin_hang: 'Nhìn hàng',
   };
 
   let nvDiagRefresher = null;
@@ -110,6 +163,10 @@
       for (let i = 0; i < mutations.length; i++) {
         const m = mutations[i];
         const t = m.target;
+        if (!hasTooltip && t && t.nodeType === 1 && !t.closest?.('.nv-item-share-btn') && t.closest?.('.bnv-tt, .bnv-vat-modal')) {
+          hasTooltip = true;
+          ghRelevant = true;
+        }
         if (t && t.nodeType === 1 && (t.id === 'hud' || t.querySelector?.('#nv-gh-btn'))) {
           ghRelevant = true;
         }
@@ -268,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.3', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.4', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -297,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.3';
+    const ver = nvDiagState.version || '1.7.4';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -369,9 +426,25 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.3',
+      version: 'v1.7.4',
       date: '',
       open: true,
+      items: [
+        'Chuẩn hóa nhãn phẩm cấp Thượng Tiên phẩm cho các bảo vật bậc cao trong Quân Nhu Doanh và đồng bộ dữ liệu phẩm cấp của 14 bảo vật Luyện Hư – Hợp Thể – Đại Thừa.',
+        'Bổ sung hiển thị nhãn Tốc độ rõ ràng trên thẻ xem chi tiết vật phẩm đính kèm kênh Giang Hồ.',
+        'Nâng độ chính xác nút Khoe lên kênh khi chuyển nhanh vật phẩm ngay trên cùng một khung chi tiết.',
+        'Hoàn thiện các chi tiết nhỏ: bỏ qua mảnh nằm gọn trên ô Đan điền trong Kinh mạch hồ sơ, không kéo dài thời gian hồi chiêu Bạch Đằng khi gửi lại kết quả trận.',
+        'Chỉnh gọn toàn bộ ngôn từ trong Lịch sử cập nhật theo phong vị tu tiên thuần Việt.',
+        'Việt hóa trọn vẹn toàn bộ tên loại vật phẩm (Dụng cụ, Trận bàn, Trữ vật, Linh dược, Yêu tài…) cùng các tên thuộc tính và nội tại trên thẻ xem vật phẩm và hồ sơ.',
+        'Cải tiến khung Giang Hồ: thanh đầu thu gọn trên một hàng, mở rộng chiều cao dễ đọc, tách riêng mục Thế Giới và các thẻ nhắn mật, thẻ vật phẩm hiển thị gọn chữ và bổ sung 24 biểu cảm hoạt họa phong vị võ lâm.',
+        'Mở lại lối vào Lĩnh ngộ Tàn Quyển và Hợp/Nâng cấp Sơn Hà Tàng Bảo Đồ: đến Mục Dã Lão Nhân ở mọi thôn, trấn, thành, kinh đô chọn Lĩnh ngộ & Hợp đồ.',
+      ],
+      guide: 'Khi xem nhanh nhiều vật phẩm liên tiếp, bấm "Khoe lên kênh" sẽ luôn đính kèm đúng món đang mở; các bảo vật bậc Đại Thừa nay hiển thị trọn nhãn Thượng Tiên phẩm.',
+    },
+    {
+      version: 'v1.7.3',
+      date: '',
+      open: false,
       items: [
         'Hoàn thiện thẻ xem chi tiết vật phẩm đính kèm trên kênh Giang Hồ: hiển thị chuẩn xác loại, hệ, thuộc tính và đủ phẩm cấp từ Phàm đến Thượng Tiên phẩm (bao gồm Hư phẩm, Đạo phẩm, Tiên phẩm, Thượng Tiên phẩm), không còn nhầm lẫn khi khoe vật phẩm mới.',
         'Khắc phục nút Khoe lên kênh gửi nhầm món cũ khi chuyển nhanh giữa các vật phẩm; ưu tiên nhận diện đúng cả loại lẫn phẩm cấp khi trùng tên.',
@@ -390,7 +463,7 @@
       items: [
         'Đính kèm vật phẩm lên kênh Thế Giới: khi mở xem bất kỳ pháp khí, đan dược hay bảo vật nào trong túi đồ, bấm "Khoe lên kênh" để gửi thẻ vật phẩm lên kênh Giang Hồ; đạo hữu khác chỉ cần bấm vào tên vật phẩm là xem được đầy đủ chi tiết như trong túi đồ.',
         'Sao chép báo lỗi nhanh: bổ sung nút "Sao chép báo lỗi" trong thẻ Nam Việt và nút "Báo lỗi" ngay trên bảng Giang Hồ để rút gọn thông tin sự cố (3 dòng, không lộ dữ liệu riêng tư), thuận tiện gửi khi cần hỗ trợ.',
-        'Tối ưu độ mượt bản đồ & giao diện: lược bỏ các hiệu ứng tự vẽ nặng (đom đóm, đàn hạc, sinh vật biển) và mặc định tắt mây/sương chuyển động; tối ưu bộ quét giao diện để giảm giật lag trên cả máy tính lẫn điện thoại.',
+        'Tối ưu độ mượt bản đồ & giao diện: lược bỏ các hiệu ứng tự vẽ nặng (đom đóm, đàn hạc, sinh vật biển) và mặc định tắt mây/sương chuyển động; tối ưu bộ quét giao diện để giảm giật chậm trên cả máy tính lẫn điện thoại.',
       ],
       guide: 'Mở chi tiết bất kỳ vật phẩm nào rồi bấm "Khoe lên kênh" để gửi lên Giang Hồ; đạo hữu khác bấm thẻ [Tên] để xem trọn thông tin. Khi gặp trục trặc, bấm "Báo lỗi" trên bảng Giang Hồ hoặc "Sao chép báo lỗi" ngay dưới lịch sử này để chép 3 dòng ngắn gửi hỗ trợ.',
     },
@@ -428,7 +501,7 @@
       items: [
         'Đồng bộ 24 mục vật phẩm, sự kiện và vùng đất với bản cập nhật mới nhất của game gốc (giữ nguyên toàn bộ địa danh và thế lực Nam Việt).',
         'Tự động kế thừa hiệu ứng không khí bản đồ mới (Đêm Dài), cân bằng bị động 5 bộ công pháp, nhãn chướng ngại ở 12 kỳ ngộ và nhánh dự phòng khi công phá tông môn.',
-        'Kiểm chứng toàn bộ tính năng Giang Hồ, Tỉ thí, Mời đội, Trao đổi và nhãn DevPanel / Cheat hoạt động ổn định trên bản game mới.',
+        'Kiểm chứng toàn bộ tính năng Giang Hồ, Tỉ thí, Mời đội, Trao đổi và nhãn Thiên Công Ấn / Bất Thường hoạt động ổn định trên bản game mới.',
         'Cân bằng lại Cửu Trùng Huyền Tháp (sức mạnh thủ vệ từng tầng, thần pháp và phần thưởng Linh thạch, Tu vi theo cảnh giới), đảm bảo khiêu chiến và leo tầng mượt mà.',
         'Khắc phục lỗi khi mở và khai quật Sơn Hà Tàng Bảo Đồ: chỉ cho phép mở kho báu khi sử dụng đúng bản đồ từ hành trang, tránh nhận thưởng trùng lặp và đồng bộ phần thưởng kỳ ngộ địa mạch.',
         'Tự động đồng bộ tên vùng cũ ở các sự kiện và vật phẩm mới sang 5 vùng Nam Việt khi khởi động bản đồ.',
@@ -454,9 +527,9 @@
       open: false,
       items: [
         'Sửa lỗi thanh lời mời Mời đội và Trao đổi không hiển thị cho đối phương — tự mở khung Giang Hồ và không làm mất lời mời Tỉ thí.',
-        'Hiển thị nhãn DevPanel (khi nhân vật từng mở bảng thử nghiệm) và Cheat (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.',
+        'Hiển thị nhãn Thiên Công Ấn (khi nhân vật từng mở bảng thử nghiệm) và Bất Thường (khi phát hiện tài nguyên, vật phẩm hoặc chỉ số biến động bất thường trong cùng năm) ngay kế tên ở Giang Hồ và Hồ Sơ.',
       ],
-      guide: 'Khi có lời mời Mời đội, Trao đổi hoặc Tỉ thí, bảng Giang Hồ sẽ tự mở để bạn chấp nhận hoặc từ chối. Để ý nhãn DevPanel / Cheat cạnh tên đạo hữu trong Giang Hồ và Hồ Sơ.',
+      guide: 'Khi có lời mời Mời đội, Trao đổi hoặc Tỉ thí, bảng Giang Hồ sẽ tự mở để bạn chấp nhận hoặc từ chối. Để ý nhãn Thiên Công Ấn / Bất Thường cạnh tên đạo hữu trong Giang Hồ và Hồ Sơ.',
     },
     {
       version: 'v1.6.1',
@@ -638,7 +711,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.3');
+      const MOD_VERSION = String(mod?.version || '1.7.4');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -1612,14 +1685,12 @@
           }
           .nv-gh-diag-btn:hover { background: #efe0c2; color: #7d241c; border-color: #7d241c; }
           .nv-gh-item-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 3px;
-            padding: 0 5px;
+            display: inline;
+            padding: 0 3px;
             margin: 0 1px;
-            border-radius: 4px;
-            border: 1px solid #8a6c44;
-            background: rgba(248, 240, 222, 0.96);
+            border-radius: 3px;
+            border: 1px solid rgba(138, 108, 68, 0.45);
+            background: rgba(248, 240, 222, 0.55);
             color: #5a3c1f;
             font-size: inherit;
             font-weight: 700;
@@ -1627,39 +1698,43 @@
             cursor: pointer;
             vertical-align: baseline;
           }
-          .nv-gh-item-chip img {
-            width: 13px;
-            height: 13px;
-            object-fit: contain;
-            pointer-events: none;
-            display: inline-block;
-          }
-          .nv-gh-item-chip.g-1 { border-color: #7c6f59; color: #5f533f; }
-          .nv-gh-item-chip.g-2 { border-color: #3f7a46; color: #2b5f32; background: rgba(226, 241, 224, 0.92); }
-          .nv-gh-item-chip.g-3 { border-color: #3f6ea3; color: #29517f; background: rgba(222, 235, 248, 0.92); }
-          .nv-gh-item-chip.g-4 { border-color: #744a94; color: #583474; background: rgba(235, 226, 245, 0.92); }
-          .nv-gh-item-chip.g-5 { border-color: #b87320; color: #8c520e; background: rgba(250, 236, 212, 0.95); }
-          .nv-gh-item-chip.g-6 { border-color: #46789c; color: #2d5572; background: rgba(220, 235, 245, 0.95); }
-          .nv-gh-item-chip.g-7 { border-color: #7b42b8; color: #572a87; background: rgba(235, 222, 250, 0.95); }
+          .nv-gh-item-chip:hover { filter: brightness(0.95); text-decoration: underline; }
+          .nv-gh-item-chip.g-1 { border-color: rgba(124, 111, 89, 0.55); color: #5f533f; }
+          .nv-gh-item-chip.g-2 { border-color: rgba(63, 122, 70, 0.5); color: #2b5f32; background: rgba(226, 241, 224, 0.55); }
+          .nv-gh-item-chip.g-3 { border-color: rgba(63, 110, 163, 0.5); color: #29517f; background: rgba(222, 235, 248, 0.55); }
+          .nv-gh-item-chip.g-4 { border-color: rgba(116, 74, 148, 0.5); color: #583474; background: rgba(235, 226, 245, 0.55); }
+          .nv-gh-item-chip.g-5 { border-color: rgba(184, 115, 32, 0.55); color: #8c520e; background: rgba(250, 236, 212, 0.6); }
+          .nv-gh-item-chip.g-6 { border-color: rgba(70, 120, 156, 0.55); color: #2d5572; background: rgba(220, 235, 245, 0.6); }
+          .nv-gh-item-chip.g-7 { border-color: rgba(123, 66, 184, 0.55); color: #572a87; background: rgba(235, 222, 250, 0.6); }
           .nv-gh-item-chip.g-8 { border-color: #c96f2d; color: #8f4714; background: rgba(252, 234, 214, 0.96); }
           .nv-item-share-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 4px;
-            margin-top: 8px;
-            padding: 4px 10px;
-            border-radius: 5px;
-            border: 1px solid #8c6a3e;
+            margin: 0;
+            padding: 3px 9px;
+            min-height: 28px;
+            line-height: 1.2;
+            border-radius: 4px;
+            border: 1px solid #9c7e54;
             background: linear-gradient(180deg, #f6ead2 0%, #ead6b0 100%);
             color: #6d261d;
             font-size: 12px;
             font-weight: 700;
             font-family: inherit;
             cursor: pointer;
-            box-shadow: 0 1px 2px rgba(50, 30, 12, 0.14);
+            white-space: nowrap;
+            flex: 0 0 auto;
+            box-shadow: 0 1px 2px rgba(50, 30, 12, 0.12);
           }
           .nv-item-share-btn:hover { background: #e8cfa0; }
+          .nv-item-share-lbl-short { display: none; }
+          @media (max-width: 520px) {
+            .nv-item-share-btn { padding: 3px 7px; font-size: 11.5px; }
+            .nv-item-share-lbl-full { display: none; }
+            .nv-item-share-lbl-short { display: inline; }
+          }
           #nv-item-tip-overlay {
             position: fixed;
             inset: 0;
@@ -1823,7 +1898,7 @@
             top: 236px;
             z-index: 25;
             width: min(360px, calc(100vw - 24px));
-            height: min(410px, calc(100dvh - 256px));
+            height: calc(100dvh - 256px);
             display: none;
             flex-direction: column;
             box-sizing: border-box;
@@ -1909,62 +1984,185 @@
           @media (max-width: 899px) {
             #nv-gh-panel {
               width: calc(100vw - 24px);
-              height: min(390px, calc(100dvh - 348px));
             }
           }
           .nv-gh-head {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-wrap: nowrap;
             gap: 6px;
-            padding: 7px 10px;
+            padding: 6px 8px;
             border-bottom: 1px solid #c9b595;
             background: rgba(232, 219, 194, 0.65);
             flex: 0 0 auto;
+            min-height: 36px;
+            box-sizing: border-box;
           }
           .nv-gh-title {
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 700;
             color: #7d241c;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
+            min-width: 0;
+            flex: 1 1 auto;
           }
+          .nv-gh-title-short { display: none; }
+          .nv-gh-head-lbl-short { display: none; }
           .nv-gh-head-actions {
             display: inline-flex;
             align-items: center;
+            flex-wrap: nowrap;
             gap: 4px;
             flex: 0 0 auto;
           }
           @media (max-width: 520px) {
-            #nv-gh-panel .nv-gh-head {
-              flex-wrap: wrap;
-              gap: 4px 6px;
-              padding: 6px 8px;
-              justify-content: flex-start;
-            }
-            #nv-gh-panel .nv-gh-title {
-              order: 1;
-              flex: 1 1 calc(100% - 34px);
-              min-width: 0;
-              font-size: 12.5px;
-            }
-            #nv-gh-panel .nv-gh-head-actions {
-              display: contents;
-            }
-            #nv-gh-panel .nv-gh-head-actions .nv-gh-icon-btn {
-              order: 2;
-              flex: 0 0 auto;
-            }
+            #nv-gh-panel .nv-gh-head { padding: 5px 7px; gap: 4px; }
+            #nv-gh-panel .nv-gh-title { font-size: 12px; }
+            .nv-gh-title-full { display: none; }
+            .nv-gh-title-short { display: inline; }
+            .nv-gh-head-lbl-full { display: none; }
+            .nv-gh-head-lbl-short { display: inline; }
             #nv-gh-panel .nv-gh-head-actions .nv-bt-open-btn,
             #nv-gh-panel .nv-gh-head-actions .nv-gh-diag-btn,
             #nv-gh-panel .nv-gh-head-actions .nv-gh-badge {
-              order: 3;
-              flex: 0 0 auto;
               font-size: 10.5px;
-              padding: 2px 6px;
+              padding: 2px 5px;
+              margin-left: 0;
             }
           }
+          .nv-gh-tabs {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 8px;
+            background: rgba(244, 236, 219, 0.92);
+            border-bottom: 1px solid #d5c3a3;
+            overflow-x: auto;
+            overflow-y: hidden;
+            white-space: nowrap;
+            flex: 0 0 auto;
+            scrollbar-width: thin;
+            -webkit-overflow-scrolling: touch;
+          }
+          .nv-gh-tab {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            border: 1px solid #c7b28f;
+            background: rgba(255, 251, 242, 0.78);
+            color: #5c432b;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            flex: 0 0 auto;
+            line-height: 1.35;
+          }
+          .nv-gh-tab.active {
+            background: #7d241c;
+            border-color: #6b1f18;
+            color: #fdf7eb;
+          }
+          .nv-gh-tab-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #c83226;
+            flex: 0 0 auto;
+          }
+          .nv-gh-tab.active .nv-gh-tab-dot { background: #ffd47a; }
+          .nv-gh-tab-close {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            font-size: 11px;
+            line-height: 1;
+            opacity: 0.75;
+            margin-left: 1px;
+          }
+          .nv-gh-tab-close:hover { opacity: 1; background: rgba(0, 0, 0, 0.14); }
+          .nv-gh-foot { position: relative; }
+          .nv-gh-emote-btn {
+            flex: 0 0 auto;
+            width: 28px;
+            height: 28px;
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #b8a484;
+            border-radius: 4px;
+            background: #fff9e8;
+            cursor: pointer;
+          }
+          .nv-gh-emote-btn:hover { background: #f3e4bd; border-color: #9e7e4f; }
+          .nv-gh-emote-pop {
+            display: none;
+            position: absolute;
+            left: 6px;
+            right: 6px;
+            bottom: calc(100% + 4px);
+            z-index: 40;
+            background: #f8f1e2;
+            border: 1px solid #a99270;
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(34, 20, 10, 0.25);
+            padding: 6px;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 4px;
+            max-height: 176px;
+            overflow-y: auto;
+            box-sizing: border-box;
+          }
+          .nv-gh-emote-pop.open { display: grid; }
+          .nv-gh-emote-item {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 32px;
+            padding: 2px;
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: rgba(255, 252, 244, 0.65);
+            cursor: pointer;
+          }
+          .nv-gh-emote-item:hover { border-color: #c29e65; background: #f4e6c6; }
+          .nv-emote {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            vertical-align: -5px;
+            margin: 0 1px;
+            line-height: 1;
+          }
+          .nv-emote svg { width: 100%; height: 100%; overflow: visible; }
+          .nv-em-bounce { animation: nvEmBounce 0.65s ease-in-out infinite; }
+          .nv-em-shake { animation: nvEmShake 0.45s linear infinite; }
+          .nv-em-pulse { animation: nvEmPulse 0.85s ease-in-out infinite; }
+          .nv-em-nod { animation: nvEmNod 1.4s ease-in-out infinite; }
+          .nv-em-sway { animation: nvEmSway 1.5s ease-in-out infinite; }
+          .nv-em-float { animation: nvEmFloat 1.4s ease-in-out infinite; }
+          .nv-em-pop { animation: nvEmPop 0.9s ease-in-out infinite; }
+          .nv-em-wobble { animation: nvEmWobble 1.1s ease-in-out infinite; }
+          .nv-em-spin { animation: nvEmSpin 2.2s linear infinite; }
+          @keyframes nvEmBounce { 0%,100%{transform:translateY(0) scale(1)} 50%{transform:translateY(-2px) scale(1.08,0.94)} }
+          @keyframes nvEmShake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-1.5px) rotate(-4deg)} 75%{transform:translateX(1.5px) rotate(4deg)} }
+          @keyframes nvEmPulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.18)} }
+          @keyframes nvEmNod { 0%,100%{transform:rotate(0deg)} 50%{transform:rotate(10deg) translateY(1px)} }
+          @keyframes nvEmSway { 0%,100%{transform:rotate(-8deg)} 50%{transform:rotate(8deg)} }
+          @keyframes nvEmFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-2.5px)} }
+          @keyframes nvEmPop { 0%,100%{transform:scale(1)} 35%{transform:scale(1.14)} 70%{transform:scale(0.95)} }
+          @keyframes nvEmWobble { 0%,100%{transform:translateX(0) rotate(0)} 30%{transform:translateX(-1px) rotate(-6deg)} 60%{transform:translateX(1px) rotate(6deg)} }
+          @keyframes nvEmSpin { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
           .nv-gh-badge {
             font-size: 11px;
             color: #5c4630;
@@ -1973,6 +2171,122 @@
             border-radius: 999px;
             background: rgba(255, 252, 244, 0.75);
             white-space: nowrap;
+            font-family: inherit;
+            line-height: 1.3;
+          }
+          button.nv-gh-badge {
+            cursor: pointer;
+            transition: background 0.12s, border-color 0.12s;
+          }
+          button.nv-gh-badge:hover,
+          button.nv-gh-badge[aria-expanded="true"] {
+            background: #f3e4bd;
+            border-color: #9e7e4f;
+          }
+          .nv-gh-online-pop {
+            display: none;
+            position: absolute;
+            top: 38px;
+            right: 8px;
+            left: 8px;
+            max-width: 320px;
+            margin-left: auto;
+            max-height: 240px;
+            overflow-y: auto;
+            z-index: 45;
+            background: #fbf4e4;
+            border: 1px solid #b89867;
+            border-radius: 8px;
+            box-shadow: 0 8px 22px rgba(45, 26, 10, 0.28);
+            box-sizing: border-box;
+          }
+          .nv-gh-online-pop.open { display: block; }
+          .nv-gh-online-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            padding: 6px 8px;
+            border-bottom: 1px solid #d5c2a0;
+            background: rgba(232, 219, 194, 0.72);
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #7d241c;
+            position: sticky;
+            top: 0;
+          }
+          .nv-gh-online-close {
+            border: 1px solid #c2ab86;
+            background: rgba(255, 251, 242, 0.9);
+            color: #5c2a1e;
+            border-radius: 4px;
+            width: 20px;
+            height: 20px;
+            line-height: 1;
+            font-size: 12px;
+            cursor: pointer;
+            padding: 0;
+          }
+          .nv-gh-online-note {
+            font-size: 10.5px;
+            color: #6d5840;
+            padding: 5px 8px;
+            border-bottom: 1px dashed #dfd0b4;
+            background: rgba(247, 239, 222, 0.7);
+          }
+          .nv-gh-online-list {
+            display: flex;
+            flex-direction: column;
+            padding: 4px;
+            gap: 2px;
+          }
+          .nv-gh-online-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            width: 100%;
+            text-align: left;
+            padding: 5px 8px;
+            border: 1px solid transparent;
+            border-radius: 5px;
+            background: transparent;
+            color: #3f2d1b;
+            font-size: 12px;
+            font-family: inherit;
+            cursor: pointer;
+            box-sizing: border-box;
+          }
+          .nv-gh-online-row:hover {
+            background: #f2e4c5;
+            border-color: #d0b68a;
+          }
+          .nv-gh-online-row.is-self {
+            cursor: default;
+            background: rgba(236, 225, 200, 0.5);
+          }
+          .nv-gh-online-row.is-self:hover {
+            background: rgba(236, 225, 200, 0.5);
+            border-color: transparent;
+          }
+          .nv-gh-online-name {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            font-weight: 600;
+          }
+          .nv-gh-online-realm {
+            flex: 0 0 auto;
+            font-size: 10.5px;
+            color: #7c6346;
+            white-space: nowrap;
+          }
+          .nv-gh-online-empty {
+            font-size: 11px;
+            color: #7a664f;
+            padding: 8px;
+            text-align: center;
           }
           .nv-gh-icon-btn {
             border: 1px solid #c2ab86;
@@ -2896,29 +3210,48 @@
 
       const head = document.createElement('div');
       head.className = 'nv-gh-head';
+      const makeRespLabel = (fullTxt, shortTxt, fullCls, shortCls) => {
+        const frag = document.createDocumentFragment();
+        const sFull = document.createElement('span');
+        sFull.className = fullCls;
+        sFull.textContent = fullTxt;
+        const sShort = document.createElement('span');
+        sShort.className = shortCls;
+        sShort.textContent = shortTxt;
+        frag.appendChild(sFull);
+        frag.appendChild(sShort);
+        return frag;
+      };
       const title = document.createElement('div');
       title.className = 'nv-gh-title';
-      title.textContent = 'Kênh Thế Giới · Giang Hồ';
+      title.textContent = 'Giang Hồ';
       const headActs = document.createElement('div');
       headActs.className = 'nv-gh-head-actions';
-      const badge = document.createElement('span');
+      const badge = document.createElement('button');
+      badge.type = 'button';
       badge.className = 'nv-gh-badge';
-      badge.textContent = 'Chưa kết nối';
+      badge.title = 'Xem đạo hữu trực tuyến';
+      badge.setAttribute('aria-label', 'Xem đạo hữu trực tuyến');
+      badge.setAttribute('aria-expanded', 'false');
+      badge.textContent = '○';
       const closeBtn = document.createElement('button');
       closeBtn.type = 'button';
       closeBtn.className = 'nv-gh-icon-btn';
       closeBtn.title = 'Đóng';
+      closeBtn.setAttribute('aria-label', 'Đóng');
       closeBtn.textContent = '×';
       const btOpenBtn = document.createElement('button');
       btOpenBtn.type = 'button';
       btOpenBtn.className = 'nv-bt-open-btn';
       btOpenBtn.title = 'Bạch Đằng Thủy Chiến';
-      btOpenBtn.textContent = '⚔ Bạch Đằng';
+      btOpenBtn.setAttribute('aria-label', 'Bạch Đằng Thủy Chiến');
+      btOpenBtn.appendChild(makeRespLabel('⚔ Bạch Đằng', '⚔ BĐ', 'nv-gh-head-lbl-full', 'nv-gh-head-lbl-short'));
       const diagBtn = document.createElement('button');
       diagBtn.type = 'button';
       diagBtn.className = 'nv-gh-diag-btn';
       diagBtn.title = 'Sao chép báo lỗi nhanh';
-      diagBtn.textContent = 'Báo lỗi';
+      diagBtn.setAttribute('aria-label', 'Sao chép báo lỗi nhanh');
+      diagBtn.appendChild(makeRespLabel('Báo lỗi', 'Lỗi', 'nv-gh-head-lbl-full', 'nv-gh-head-lbl-short'));
       diagBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         refreshNvDiagState();
@@ -2934,6 +3267,11 @@
       const statusBar = document.createElement('div');
       statusBar.className = 'nv-gh-status';
       statusBar.textContent = 'Tạm chưa thông truyền âm';
+
+      const tabsBar = document.createElement('div');
+      tabsBar.className = 'nv-gh-tabs';
+      tabsBar.setAttribute('role', 'tablist');
+      tabsBar.setAttribute('aria-label', 'Kênh trò chuyện');
 
       const list = document.createElement('div');
       list.className = 'nv-gh-list';
@@ -2959,12 +3297,25 @@
       input.type = 'text';
       input.maxLength = MAX_LEN;
       input.placeholder = 'Nhập lời truyền âm…';
+      const emotePop = document.createElement('div');
+      emotePop.className = 'nv-gh-emote-pop';
+      emotePop.setAttribute('role', 'menu');
+      emotePop.setAttribute('aria-label', 'Biểu cảm');
+      const emoteBtn = document.createElement('button');
+      emoteBtn.type = 'button';
+      emoteBtn.className = 'nv-gh-emote-btn';
+      emoteBtn.title = 'Biểu cảm';
+      emoteBtn.setAttribute('aria-label', 'Mở biểu cảm');
+      emoteBtn.setAttribute('aria-expanded', 'false');
+      emoteBtn.textContent = '☺';
       const sendBtn = document.createElement('button');
       sendBtn.type = 'button';
       sendBtn.className = 'nv-gh-send';
       sendBtn.textContent = 'Gửi';
       foot.appendChild(input);
+      foot.appendChild(emoteBtn);
       foot.appendChild(sendBtn);
+      foot.appendChild(emotePop);
 
       const inviteBar = document.createElement('div');
       inviteBar.className = 'nv-gh-invite-bar';
@@ -3020,11 +3371,33 @@
       panel.appendChild(head);
       const partyBar = document.createElement('div');
       partyBar.className = 'nv-gh-party-bar';
-      const trustNote = document.createElement('div');
-      trustNote.style.cssText = 'font-size:10.5px;color:#6f5b43;padding:3px 10px;background:rgba(245,235,212,0.85);border-bottom:1px solid #d6c4a4;';
-      trustNote.textContent = 'Số liệu nhân vật lưu trên máy từng đạo hữu — hãy xem Hồ Sơ trước khi tỉ thí hoặc trao đổi.';
+      const onlinePop = document.createElement('div');
+      onlinePop.className = 'nv-gh-online-pop';
+      onlinePop.setAttribute('role', 'dialog');
+      onlinePop.setAttribute('aria-label', 'Đạo hữu trực tuyến');
+      const onlinePopHead = document.createElement('div');
+      onlinePopHead.className = 'nv-gh-online-head';
+      const onlinePopTitle = document.createElement('span');
+      onlinePopTitle.textContent = 'Đạo hữu trực tuyến (0)';
+      const onlinePopClose = document.createElement('button');
+      onlinePopClose.type = 'button';
+      onlinePopClose.className = 'nv-gh-online-close';
+      onlinePopClose.title = 'Đóng';
+      onlinePopClose.setAttribute('aria-label', 'Đóng danh sách trực tuyến');
+      onlinePopClose.textContent = '×';
+      onlinePopHead.appendChild(onlinePopTitle);
+      onlinePopHead.appendChild(onlinePopClose);
+      const onlinePopNote = document.createElement('div');
+      onlinePopNote.className = 'nv-gh-online-note';
+      const onlinePopList = document.createElement('div');
+      onlinePopList.className = 'nv-gh-online-list';
+      onlinePop.appendChild(onlinePopHead);
+      onlinePop.appendChild(onlinePopNote);
+      onlinePop.appendChild(onlinePopList);
+
       panel.appendChild(statusBar);
-      panel.appendChild(trustNote);
+      panel.appendChild(tabsBar);
+      panel.appendChild(onlinePop);
       panel.appendChild(partyBar);
       const pairInviteBar = document.createElement('div');
       pairInviteBar.className = 'nv-gh-invite-bar';
@@ -3032,7 +3405,6 @@
       panel.appendChild(pairInviteBar);
       panel.appendChild(list);
       panel.appendChild(duelOverlay);
-      panel.appendChild(whisperBar);
       panel.appendChild(noteBar);
       panel.appendChild(foot);
 
@@ -3125,6 +3497,8 @@
             ic.className = 'nv-gh-tip-icon';
             ic.src = String(detail.icon);
             ic.alt = String(detail.name || '');
+            ic.loading = 'lazy';
+            ic.decoding = 'async';
             ic.onerror = () => { ic.style.display = 'none'; };
             hdr.appendChild(ic);
           }
@@ -3182,6 +3556,13 @@
       let myServerId = '';
       let lastJoinedName = '';
       let whisperTarget = null;
+      let currentOnlineCount = 0;
+      const onlinePeers = new Map(); // id -> { fromId, name, realm, lastTs }
+      const recentPeers = new Map(); // id-or-name -> { fromId, name, realm, lastTs }
+      let activeTab = 'world';
+      const MAX_WHISPER_TABS = 8;
+      const MAX_TAB_MESSAGES = 80;
+      const whisperTabs = new Map(); // peerId -> { id, name, messages: [], unread: false, lastTs: 0 }
       let pendingInvite = null;
       let activeDuel = null;
       let duelAuto = false;
@@ -3548,25 +3929,122 @@
         renderDuel();
       });
 
-      const setWhisperTarget = (tgt) => {
-        if (tgt && tgt.toId) {
-          whisperTarget = { toId: String(tgt.toId), name: String(tgt.name || 'Đạo Hữu') };
-          whisperLabel.textContent = `Nhắn mật tới ${whisperTarget.name}`;
-          whisperBar.classList.add('show');
-          input.placeholder = `Nhắn mật tới ${whisperTarget.name}…`;
-        } else {
-          whisperTarget = null;
-          whisperLabel.textContent = '';
-          whisperBar.classList.remove('show');
-          input.placeholder = 'Nhập lời truyền âm…';
+      const formatTabLabel = (name) => {
+        const s = String(name || 'Đạo Hữu').trim();
+        return s.length > 16 ? s.slice(0, 15) + '…' : s;
+      };
+
+      const ensureWhisperTab = (peerId, peerName) => {
+        const id = String(peerId || '').trim();
+        if (!id) return null;
+        let tab = whisperTabs.get(id);
+        if (!tab) {
+          if (whisperTabs.size >= MAX_WHISPER_TABS) {
+            let oldestKey = null;
+            let oldestTs = Infinity;
+            for (const [k, v] of whisperTabs.entries()) {
+              if (k !== activeTab && (v.lastTs || 0) < oldestTs) {
+                oldestTs = v.lastTs || 0;
+                oldestKey = k;
+              }
+            }
+            if (oldestKey) whisperTabs.delete(oldestKey);
+          }
+          tab = { id, name: String(peerName || 'Đạo Hữu'), messages: [], unread: false, lastTs: Date.now() };
+          whisperTabs.set(id, tab);
+        } else if (peerName && String(peerName) !== 'Đạo Hữu') {
+          tab.name = String(peerName);
+        }
+        tab.lastTs = Date.now();
+        return tab;
+      };
+
+      const renderTabs = () => {
+        tabsBar.textContent = '';
+        const worldTab = document.createElement('button');
+        worldTab.type = 'button';
+        worldTab.className = `nv-gh-tab${activeTab === 'world' ? ' active' : ''}`;
+        worldTab.setAttribute('role', 'tab');
+        worldTab.setAttribute('aria-selected', activeTab === 'world' ? 'true' : 'false');
+        worldTab.textContent = 'Thế Giới';
+        worldTab.addEventListener('click', (e) => {
+          e.stopPropagation();
+          setActiveTab('world');
+        });
+        tabsBar.appendChild(worldTab);
+
+        for (const tab of whisperTabs.values()) {
+          const btnTab = document.createElement('button');
+          btnTab.type = 'button';
+          const isAct = activeTab === tab.id;
+          btnTab.className = `nv-gh-tab${isAct ? ' active' : ''}`;
+          btnTab.setAttribute('role', 'tab');
+          btnTab.setAttribute('aria-selected', isAct ? 'true' : 'false');
+          btnTab.title = `Nhắn mật với ${tab.name}`;
+          const lbl = document.createElement('span');
+          lbl.textContent = formatTabLabel(tab.name);
+          btnTab.appendChild(lbl);
+          if (tab.unread && !isAct) {
+            const dotEl = document.createElement('span');
+            dotEl.className = 'nv-gh-tab-dot';
+            dotEl.setAttribute('aria-label', 'Có tin mới');
+            btnTab.appendChild(dotEl);
+          }
+          const xBtn = document.createElement('span');
+          xBtn.className = 'nv-gh-tab-close';
+          xBtn.setAttribute('role', 'button');
+          xBtn.setAttribute('aria-label', `Đóng tab ${tab.name}`);
+          xBtn.textContent = '×';
+          xBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            closeWhisperTab(tab.id);
+          });
+          btnTab.appendChild(xBtn);
+          btnTab.addEventListener('click', (e) => {
+            e.stopPropagation();
+            setActiveTab(tab.id);
+          });
+          tabsBar.appendChild(btnTab);
         }
       };
 
-      whisperClearBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        setWhisperTarget(null);
-        input.focus();
-      });
+      const setActiveTab = (tabId) => {
+        const next = tabId && tabId !== 'world' && whisperTabs.has(String(tabId)) ? String(tabId) : 'world';
+        activeTab = next;
+        if (next === 'world') {
+          whisperTarget = null;
+          input.placeholder = 'Nhập lời truyền âm…';
+        } else {
+          const tab = whisperTabs.get(next);
+          tab.unread = false;
+          whisperTarget = { toId: tab.id, name: tab.name };
+          input.placeholder = `Mật gửi ${tab.name}…`;
+        }
+        renderTabs();
+        renderMessages();
+      };
+
+      const closeWhisperTab = (peerId) => {
+        const id = String(peerId || '');
+        if (!whisperTabs.has(id)) return;
+        whisperTabs.delete(id);
+        if (activeTab === id) {
+          setActiveTab('world');
+        } else {
+          renderTabs();
+        }
+      };
+
+      const setWhisperTarget = (tgt) => {
+        if (tgt && tgt.toId) {
+          const tab = ensureWhisperTab(tgt.toId, tgt.name);
+          if (tab) setActiveTab(tab.id);
+        } else {
+          setActiveTab('world');
+        }
+      };
+
+      renderTabs();
 
       const showNote = (txt) => {
         noteBar.textContent = String(txt || '');
@@ -3579,17 +4057,175 @@
         }
       };
 
+      const recordRecentPeer = (fromId, name, realm, ts) => {
+        const cleanName = String(name || '').trim();
+        const cleanId = String(fromId || '').trim();
+        if (!cleanName) return;
+        const key = cleanId || cleanName;
+        const prev = recentPeers.get(key);
+        recentPeers.set(key, {
+          fromId: cleanId || prev?.fromId || '',
+          name: cleanName,
+          realm: String(realm || prev?.realm || ''),
+          lastTs: Number(ts) || Date.now(),
+        });
+        if (recentPeers.size > 60) {
+          let oldestK = null;
+          let oldestT = Infinity;
+          for (const [k, v] of recentPeers.entries()) {
+            if ((v.lastTs || 0) < oldestT) { oldestT = v.lastTs || 0; oldestK = k; }
+          }
+          if (oldestK) recentPeers.delete(oldestK);
+        }
+      };
+
+      const applyServerPeerList = (rawList) => {
+        if (!Array.isArray(rawList)) return;
+        onlinePeers.clear();
+        for (const p of rawList) {
+          if (!p || typeof p !== 'object') continue;
+          const id = String(p.id || p.fromId || '').trim();
+          const name = String(p.name || 'Đạo Hữu').trim();
+          if (!name) continue;
+          const realm = String(p.realm || '');
+          const key = id || name;
+          onlinePeers.set(key, { fromId: id, name, realm, lastTs: Date.now() });
+          recordRecentPeer(id, name, realm, Date.now());
+        }
+      };
+
+      const closeOnlinePop = () => {
+        onlinePop.classList.remove('open');
+        badge.setAttribute('aria-expanded', 'false');
+      };
+
+      const renderOnlinePop = () => {
+        const snap = readPlayerSnapshot();
+        const selfId = String(myServerId || snap.id || '');
+        const selfName = String(lastJoinedName || snap.name || 'Bạn');
+        const displayCount = connected ? Math.max(currentOnlineCount || 0, onlinePeers.size || 0, 1) : 0;
+        onlinePopTitle.textContent = `Đạo hữu trực tuyến (${displayCount})`;
+        onlinePopList.textContent = '';
+
+        const hasFullRoster = onlinePeers.size > 0 && onlinePeers.size >= displayCount;
+        if (!connected) {
+          onlinePopNote.style.display = 'block';
+          onlinePopNote.textContent = 'Chưa kết nối Kênh Thế Giới.';
+          const empty = document.createElement('div');
+          empty.className = 'nv-gh-online-empty';
+          empty.textContent = 'Tạm chưa có danh sách trực tuyến.';
+          onlinePopList.appendChild(empty);
+          return;
+        }
+
+        if (hasFullRoster) {
+          onlinePopNote.style.display = 'none';
+        } else {
+          onlinePopNote.style.display = 'block';
+          onlinePopNote.textContent = `Đang có ${displayCount} đạo hữu trực tuyến · hiện các đạo hữu vừa thấy`;
+        }
+
+        const seen = new Set();
+        const rows = [];
+        // Always put self first when connected
+        rows.push({
+          fromId: selfId,
+          name: selfName,
+          realm: String(snap.realm || ''),
+          isSelf: true,
+        });
+        if (selfId) seen.add(selfId);
+        if (selfName) seen.add(selfName);
+
+        const pushPeer = (p) => {
+          if (!p || !p.name) return;
+          const isSelfPeer = (selfId && p.fromId && p.fromId === selfId) || (!p.fromId && selfName && p.name === selfName);
+          if (isSelfPeer) return;
+          const dedupKey = p.fromId || p.name;
+          if (seen.has(dedupKey) || seen.has(p.name)) return;
+          seen.add(dedupKey);
+          seen.add(p.name);
+          rows.push({ fromId: p.fromId || '', name: p.name, realm: p.realm || '', isSelf: false, lastTs: p.lastTs || 0 });
+        };
+
+        for (const p of onlinePeers.values()) pushPeer(p);
+        if (!hasFullRoster) {
+          const sortedRecent = Array.from(recentPeers.values()).sort((a, b) => (b.lastTs || 0) - (a.lastTs || 0));
+          for (const p of sortedRecent) pushPeer(p);
+        }
+
+        for (const r of rows) {
+          const rowEl = document.createElement('button');
+          rowEl.type = 'button';
+          rowEl.className = `nv-gh-online-row${r.isSelf ? ' is-self' : ''}`;
+          const nameEl = document.createElement('span');
+          nameEl.className = 'nv-gh-online-name';
+          nameEl.textContent = r.isSelf ? `${r.name} (bạn)` : r.name;
+          rowEl.appendChild(nameEl);
+          if (r.realm) {
+            const realmEl = document.createElement('span');
+            realmEl.className = 'nv-gh-online-realm';
+            realmEl.textContent = r.realm;
+            rowEl.appendChild(realmEl);
+          }
+          if (r.isSelf) {
+            rowEl.disabled = true;
+          } else {
+            rowEl.addEventListener('click', (e) => {
+              e.stopPropagation();
+              closeOnlinePop();
+              openPlayerMenu(badge, { fromId: r.fromId, name: r.name, realm: r.realm });
+            });
+          }
+          onlinePopList.appendChild(rowEl);
+        }
+      };
+
+      badge.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = !onlinePop.classList.contains('open');
+        if (willOpen) {
+          closeMenu();
+          renderOnlinePop();
+          onlinePop.classList.add('open');
+          badge.setAttribute('aria-expanded', 'true');
+        } else {
+          closeOnlinePop();
+        }
+      });
+      onlinePopClose.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeOnlinePop();
+      });
+      document.addEventListener('click', (e) => {
+        if (!onlinePop.classList.contains('open')) return;
+        if (onlinePop.contains(e.target) || badge.contains(e.target)) return;
+        closeOnlinePop();
+      });
+
       const setStatus = (isOn, text, onlineCount) => {
         connected = !!isOn;
         dot.classList.toggle('online', connected);
         if (connected) {
-          const cnt = typeof onlineCount === 'number' ? onlineCount : 1;
-          badge.textContent = `${cnt} trực tuyến`;
+          if (typeof onlineCount === 'number') {
+            currentOnlineCount = Math.max(0, Math.round(onlineCount));
+          } else if (currentOnlineCount <= 0) {
+            currentOnlineCount = 1;
+          }
+          const cnt = currentOnlineCount;
+          badge.textContent = `● ${cnt}`;
+          badge.title = `Xem đạo hữu trực tuyến (${cnt})`;
+          badge.setAttribute('aria-label', `Xem đạo hữu trực tuyến, hiện có ${cnt} người`);
           statusBar.textContent = text || 'Đã kết nối Kênh Thế Giới';
         } else {
-          badge.textContent = 'Chưa kết nối';
+          currentOnlineCount = 0;
+          onlinePeers.clear();
+          badge.textContent = '○';
+          badge.title = 'Xem đạo hữu trực tuyến (Chưa kết nối)';
+          badge.setAttribute('aria-label', 'Chưa kết nối');
           statusBar.textContent = text || 'Tạm chưa thông truyền âm';
         }
+        if (onlinePop.classList.contains('open')) renderOnlinePop();
       };
 
       const sendJson = (obj) => {
@@ -3761,6 +4397,8 @@
             bgImg.className = 'nv-gh-km-nguoi';
             bgImg.src = '/img/tinh-toa.webp';
             bgImg.alt = '';
+            bgImg.loading = 'lazy';
+            bgImg.decoding = 'async';
             bgImg.setAttribute('aria-hidden', 'true');
             bgImg.draggable = false;
             bgImg.onerror = () => { bgImg.remove(); };
@@ -3798,6 +4436,8 @@
                 const im = document.createElement('img');
                 im.src = String(p.icon);
                 im.alt = String(p.name || '');
+                im.loading = 'lazy';
+                im.decoding = 'async';
                 im.onerror = () => {
                   im.remove();
                   const sp = document.createElement('span');
@@ -3874,6 +4514,7 @@
                     else boxCells.push([rx, ry]);
                   }
                 }
+                if (hasDanInBox && boxCells.length === 0) continue;
                 if (hasDanInBox && boxCells.length > 0) {
                   const boxSet = new Set(boxCells.map(([x, y]) => `${x},${y}`));
                   let avgX = 0, avgY = 0;
@@ -3958,6 +4599,8 @@
                 const im = document.createElement('img');
                 im.src = String(slot.item.icon);
                 im.alt = String(slot.item.name || slot.label);
+                im.loading = 'lazy';
+                im.decoding = 'async';
                 el.appendChild(im);
               } else {
                 el.textContent = String(slot.item?.name || slot.label || '');
@@ -4513,6 +5156,8 @@
                 const im = document.createElement('img');
                 im.src = icUrl;
                 im.alt = '';
+                im.loading = 'lazy';
+                im.decoding = 'async';
                 row.appendChild(im);
               }
               const nm = document.createElement('span');
@@ -4613,6 +5258,8 @@
               const im = document.createElement('img');
               im.src = item.icon;
               im.alt = '';
+              im.loading = 'lazy';
+              im.decoding = 'async';
               pb.appendChild(im);
             }
             const tx = document.createElement('span');
@@ -4998,6 +5645,8 @@
           im.className = 'nv-item-tip-icon';
           im.src = String(iconUrl);
           im.alt = String(def.ten || '');
+          im.loading = 'lazy';
+          im.decoding = 'async';
           im.onerror = () => { im.style.display = 'none'; };
           headRow.appendChild(im);
         }
@@ -5095,6 +5744,121 @@
         overlay.classList.add('open');
       };
 
+      const NV_EMOTE_SVG_NS = 'http://www.w3.org/2000/svg';
+      const NV_EMOTES = [
+        { code: '=))', aliases: ['=)))'], title: 'Cười lăn', cls: 'nv-em-bounce', face: '#ffd94a', inner: '<path d="M6 9l3 2-3 2M18 9l-3 2 3 2" stroke="#4a2b0d" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M6.5 14.5q5.5 6 11 0z" fill="#b8291e" stroke="#4a2b0d" stroke-width="1.1"/><path d="M3.5 12.5l1.8 1.2M20.5 12.5l-1.8 1.2" stroke="#42a5f5" stroke-width="1.6" stroke-linecap="round"/>' },
+        { code: ':))', aliases: [':)))'], title: 'Cười lớn', cls: 'nv-em-bounce', face: '#ffde59', inner: '<path d="M7 10q1.5-2.5 3 0M14 10q1.5-2.5 3 0" stroke="#4a2b0d" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M7 14q5 5.5 10 0z" fill="#c62828" stroke="#4a2b0d" stroke-width="1"/>' },
+        { code: ':D', aliases: [], title: 'Cười tươi', cls: 'nv-em-pop', face: '#ffe169', inner: '<circle cx="8.5" cy="9.5" r="1.4" fill="#4a2b0d"/><circle cx="15.5" cy="9.5" r="1.4" fill="#4a2b0d"/><path d="M7.5 13.8q4.5 5 9 0z" fill="#fff" stroke="#4a2b0d" stroke-width="1.1"/>' },
+        { code: ':)', aliases: [':-)'], title: 'Mỉm cười', cls: 'nv-em-nod', face: '#ffe169', inner: '<circle cx="8.5" cy="9.8" r="1.4" fill="#4a2b0d"/><circle cx="15.5" cy="9.8" r="1.4" fill="#4a2b0d"/><path d="M8 14q4 3.8 8 0" stroke="#4a2b0d" stroke-width="1.7" fill="none" stroke-linecap="round"/>' },
+        { code: 'XD', aliases: ['xD'], title: 'Cười híp mắt', cls: 'nv-em-wobble', face: '#ffd94a', inner: '<path d="M6.5 8.5l3.2 2-3.2 2M17.5 8.5l-3.2 2 3.2 2" stroke="#4a2b0d" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M7.2 14.2q4.8 4.8 9.6 0z" fill="#c62828" stroke="#4a2b0d" stroke-width="1"/>' },
+        { code: '^^', aliases: ['^_^'], title: 'Vui vẻ', cls: 'nv-em-float', face: '#ffe47a', inner: '<path d="M6.8 11q2-3 4 0M13.2 11q2-3 4 0" stroke="#4a2b0d" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="6.2" cy="14" r="1.5" fill="#f48fb1" opacity="0.7"/><circle cx="17.8" cy="14" r="1.5" fill="#f48fb1" opacity="0.7"/><path d="M9.2 15q2.8 2 5.6 0" stroke="#4a2b0d" stroke-width="1.4" fill="none" stroke-linecap="round"/>' },
+        { code: ';)', aliases: [], title: 'Nháy mắt', cls: 'nv-em-nod', face: '#ffe169', inner: '<circle cx="8.5" cy="9.8" r="1.4" fill="#4a2b0d"/><path d="M13.5 10q2-2 3.8 0" stroke="#4a2b0d" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M8.5 14.2q3.8 3.2 7.2-.2" stroke="#4a2b0d" stroke-width="1.6" fill="none" stroke-linecap="round"/>' },
+        { code: ';P', aliases: [';p'], title: 'Trêu chọc', cls: 'nv-em-wobble', face: '#ffe169', inner: '<circle cx="8.5" cy="9.6" r="1.4" fill="#4a2b0d"/><path d="M13.5 9.8q2-2 3.8 0" stroke="#4a2b0d" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M8 14q4 2.5 8 0" stroke="#4a2b0d" stroke-width="1.5" fill="none"/><path d="M11 14.8v2.6a2 2 0 0 0 4 0v-2.8z" fill="#e91e63" stroke="#4a2b0d" stroke-width="0.9"/>' },
+        { code: ':P', aliases: [':p'], title: 'Lè lưỡi', cls: 'nv-em-wobble', face: '#ffe169', inner: '<circle cx="8.5" cy="9.6" r="1.4" fill="#4a2b0d"/><circle cx="15.5" cy="9.6" r="1.4" fill="#4a2b0d"/><path d="M7.8 14h8.4" stroke="#4a2b0d" stroke-width="1.6" stroke-linecap="round"/><path d="M10 14.2v3a2 2 0 0 0 4 0v-3z" fill="#ef5350" stroke="#4a2b0d" stroke-width="0.9"/>' },
+        { code: ':$', aliases: [], title: 'Ngại ngùng', cls: 'nv-em-sway', face: '#ffd080', inner: '<path d="M7 10.2q1.8-1.5 3.2 0M13.8 10.2q1.4-1.5 3.2 0" stroke="#4a2b0d" stroke-width="1.5" fill="none"/><circle cx="6.2" cy="13.8" r="2.2" fill="#f06292" opacity="0.65"/><circle cx="17.8" cy="13.8" r="2.2" fill="#f06292" opacity="0.65"/><path d="M9.8 15.6q2.2 1.2 4.4 0" stroke="#4a2b0d" stroke-width="1.4" fill="none" stroke-linecap="round"/>' },
+        { code: ':O', aliases: [':o'], title: 'Ngạc nhiên', cls: 'nv-em-pop', face: '#ffe169', inner: '<circle cx="8.5" cy="9.2" r="1.6" fill="#fff" stroke="#4a2b0d" stroke-width="1"/><circle cx="15.5" cy="9.2" r="1.6" fill="#fff" stroke="#4a2b0d" stroke-width="1"/><circle cx="8.5" cy="9.2" r="0.8" fill="#4a2b0d"/><circle cx="15.5" cy="9.2" r="0.8" fill="#4a2b0d"/><ellipse cx="12" cy="15.4" rx="2.6" ry="3.2" fill="#8b261d" stroke="#4a2b0d" stroke-width="1"/>' },
+        { code: 'o_O', aliases: ['O_o'], title: 'Hoang mang', cls: 'nv-em-wobble', face: '#ffe169', inner: '<circle cx="8.4" cy="10" r="1.5" fill="#fff" stroke="#4a2b0d" stroke-width="1"/><circle cx="8.4" cy="10" r="0.8" fill="#4a2b0d"/><circle cx="15.6" cy="9.4" r="2.4" fill="#fff" stroke="#4a2b0d" stroke-width="1.1"/><circle cx="15.6" cy="9.4" r="1" fill="#4a2b0d"/><path d="M8.5 16q3.5-1.2 7 .5" stroke="#4a2b0d" stroke-width="1.5" fill="none" stroke-linecap="round"/>' },
+        { code: '-_-', aliases: [], title: 'Cạn lời', cls: 'nv-em-sway', face: '#f5d76e', inner: '<path d="M6.8 10.5h3.8M13.4 10.5h3.8M8.5 15.6h7" stroke="#4a2b0d" stroke-width="1.7" stroke-linecap="round"/><path d="M18.2 5.2c1.2 1.8 1.2 3.2 0 3.2s-1.2-1.4 0-3.2z" fill="#42a5f5"/>' },
+        { code: ':(', aliases: [':-('], title: 'Buồn rầu', cls: 'nv-em-sway', face: '#f3cf62', inner: '<circle cx="8.5" cy="10" r="1.3" fill="#4a2b0d"/><circle cx="15.5" cy="10" r="1.3" fill="#4a2b0d"/><path d="M8.2 16.5q3.8-3.4 7.6 0" stroke="#4a2b0d" stroke-width="1.6" fill="none" stroke-linecap="round"/>' },
+        { code: ':((', aliases: [], title: 'Khóc nức nở', cls: 'nv-em-shake', face: '#ffd94a', inner: '<rect x="7" y="10.5" width="2.8" height="7.5" rx="1.2" fill="#42a5f5"/><rect x="14.2" y="10.5" width="2.8" height="7.5" rx="1.2" fill="#42a5f5"/><path d="M6.5 9.6l4 1M17.5 9.6l-4 1" stroke="#4a2b0d" stroke-width="1.7" stroke-linecap="round"/><ellipse cx="12" cy="15.8" rx="3" ry="2.2" fill="#b71c1c" stroke="#4a2b0d" stroke-width="1"/>' },
+        { code: 'T_T', aliases: ['t_t'], title: 'Rơi lệ', cls: 'nv-em-sway', face: '#ffe066', inner: '<path d="M6.6 10h3.6M13.8 10h3.6" stroke="#4a2b0d" stroke-width="1.7" stroke-linecap="round"/><path d="M8.4 10.8v7M15.6 10.8v7" stroke="#29b6f6" stroke-width="2.2" stroke-linecap="round"/><path d="M9.6 16.2h4.8" stroke="#4a2b0d" stroke-width="1.5" stroke-linecap="round"/>' },
+        { code: ';(', aliases: [], title: 'Sụt sùi', cls: 'nv-em-sway', face: '#f5d25d', inner: '<circle cx="8.5" cy="9.8" r="1.3" fill="#4a2b0d"/><circle cx="15.5" cy="9.8" r="1.3" fill="#4a2b0d"/><path d="M8.8 11.8c1 1.6 1 3 0 3s-1-1.4 0-3z" fill="#29b6f6"/><path d="M8.5 16.5q3.5-2.6 7 0" stroke="#4a2b0d" stroke-width="1.5" fill="none" stroke-linecap="round"/>' },
+        { code: ':@', aliases: [':-@'], title: 'Giận dữ', cls: 'nv-em-shake', face: '#ff7043', inner: '<path d="M6.5 8.5l4.2 2M17.5 8.5l-4.2 2" stroke="#4a1400" stroke-width="1.8" stroke-linecap="round"/><circle cx="8.8" cy="11.2" r="1.2" fill="#4a1400"/><circle cx="15.2" cy="11.2" r="1.2" fill="#4a1400"/><path d="M8 16q4-2.8 8 0" stroke="#4a1400" stroke-width="1.7" fill="none" stroke-linecap="round"/>' },
+        { code: '>:(', aliases: [], title: 'Nổi điên', cls: 'nv-em-shake', face: '#ef5350', inner: '<path d="M6 7.8l4.8 2.4M18 7.8l-4.8 2.4" stroke="#3b0a0a" stroke-width="2" stroke-linecap="round"/><circle cx="8.6" cy="11.2" r="1.2" fill="#fff"/><circle cx="15.4" cy="11.2" r="1.2" fill="#fff"/><path d="M7.8 16.2h8.4" stroke="#3b0a0a" stroke-width="2.2" stroke-linecap="round"/>' },
+        { code: 'x_x', aliases: ['X_X'], title: 'Ngất xỉu', cls: 'nv-em-spin', face: '#e0d68a', inner: '<path d="M7 8.4l3 3M10 8.4l-3 3M14 8.4l3 3M17 8.4l-3 3" stroke="#4a2b0d" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="12" cy="15.8" rx="2.8" ry="1.8" fill="#5d4037"/>' },
+        { code: '<3', aliases: [], title: 'Trái tim', cls: 'nv-em-pulse', face: '', inner: '<path d="M12 20.5s-8-4.9-8-10.6C4 6.6 6.7 4 9.5 4c1.7 0 2.5 1.1 2.5 1.1S12.8 4 14.5 4C17.3 4 20 6.6 20 9.9c0 5.7-8 10.6-8 10.6z" fill="#e53935" stroke="#8e1616" stroke-width="1.2"/><path d="M7.4 8.2a2.2 2.2 0 0 1 2.2-1.8" stroke="#ffcdd2" stroke-width="1.4" fill="none" stroke-linecap="round"/>' },
+        { code: '(y)', aliases: ['(Y)'], title: 'Tuyệt vời', cls: 'nv-em-pop', face: '', inner: '<path d="M4 11h4v9H4z" fill="#1e88e5" stroke="#0d47a1" stroke-width="1.1"/><path d="M8 11l3.2-6.2c.6-1 2.2-.8 2.2.8V10h5c1.3 0 2.1 1.2 1.8 2.4l-1.4 5.8c-.3 1.1-1.2 1.8-2.3 1.8H8z" fill="#ffd94a" stroke="#6d4c1d" stroke-width="1.2" stroke-linejoin="round"/>' },
+        { code: ':fire', aliases: ['(l)'], title: 'Hừng hực', cls: 'nv-em-pulse', face: '', inner: '<path d="M12.2 2.5c2.2 3.2 6.3 5.2 6.3 10.2A6.5 6.5 0 0 1 5.5 12.7c0-3 1.8-5.1 3-6.2-.1 1.8.6 2.9 1.6 3.2-.2-2.6.8-5.4 2.1-7.2z" fill="#ff5722" stroke="#8b1e00" stroke-width="1.1"/><path d="M12 10.5c1.2 1.5 2.8 2.6 2.8 5a2.8 2.8 0 0 1-5.6 0c0-1.6 1-3 2.8-5z" fill="#ffd54f"/>' },
+        { code: '(hoa)', aliases: ['(s)'], title: 'Tặng hoa', cls: 'nv-em-float', face: '', inner: '<path d="M12 13v8M12 17c-2.5 0-4-1.5-4-3 2.2 0 3.7 1.2 4 3M12 16c2.5 0 4-1.5 4-3-2.2 0-3.7 1.2-4 3" stroke="#2e7d32" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="12" cy="5.5" r="2.6" fill="#ec407a"/><circle cx="15.4" cy="8.1" r="2.6" fill="#f06292"/><circle cx="14.1" cy="11.8" r="2.6" fill="#ec407a"/><circle cx="9.9" cy="11.8" r="2.6" fill="#f06292"/><circle cx="8.6" cy="8.1" r="2.6" fill="#ec407a"/><circle cx="12" cy="8.7" r="2.4" fill="#ffeb3b" stroke="#8d6e00" stroke-width="0.9"/>' },
+      ];
+      const NV_EMOTE_MAP = new Map();
+      const nvEmoteTokens = [];
+      for (const em of NV_EMOTES) {
+        NV_EMOTE_MAP.set(em.code, em);
+        nvEmoteTokens.push(em.code);
+        for (const al of (em.aliases || [])) {
+          NV_EMOTE_MAP.set(al, em);
+          nvEmoteTokens.push(al);
+        }
+      }
+      nvEmoteTokens.sort((a, b) => b.length - a.length);
+      const NV_EMOTE_RE = new RegExp(
+        nvEmoteTokens.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'),
+        'g'
+      );
+      const buildEmoteEl = (em) => {
+        const wrap = document.createElement('span');
+        wrap.className = `nv-emote ${em.cls}`;
+        wrap.title = `${em.title} (${em.code})`;
+        wrap.setAttribute('aria-label', em.title);
+        const svg = document.createElementNS(NV_EMOTE_SVG_NS, 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.innerHTML = (em.face
+          ? `<circle cx="12" cy="12" r="10" fill="${em.face}" stroke="#6d4714" stroke-width="1.3"/>`
+          : '') + em.inner;
+        wrap.appendChild(svg);
+        return wrap;
+      };
+      const NV_WORD_CHAR_RE = /[a-zA-Z0-9_]/;
+      const appendTextWithEmotes = (parentEl, str) => {
+        const s = String(str || '');
+        if (!s) return;
+        NV_EMOTE_RE.lastIndex = 0;
+        let last = 0;
+        let m;
+        while ((m = NV_EMOTE_RE.exec(s)) !== null) {
+          const tok = m[0];
+          const needsWordBoundary = NV_WORD_CHAR_RE.test(tok[0]) || NV_WORD_CHAR_RE.test(tok[tok.length - 1]);
+          if (needsWordBoundary) {
+            const prevCh = m.index > 0 ? s[m.index - 1] : '';
+            const nextCh = m.index + tok.length < s.length ? s[m.index + tok.length] : '';
+            if ((prevCh && NV_WORD_CHAR_RE.test(prevCh)) || (nextCh && NV_WORD_CHAR_RE.test(nextCh))) {
+              continue;
+            }
+          }
+          if (m.index > last) parentEl.appendChild(document.createTextNode(s.slice(last, m.index)));
+          const em = NV_EMOTE_MAP.get(tok);
+          if (em) parentEl.appendChild(buildEmoteEl(em));
+          else parentEl.appendChild(document.createTextNode(tok));
+          last = m.index + tok.length;
+        }
+        if (last < s.length) parentEl.appendChild(document.createTextNode(s.slice(last)));
+      };
+
+      // Populate emote picker grid (24 inline SVG animated emotes)
+      emotePop.textContent = '';
+      for (const em of NV_EMOTES) {
+        const item = document.createElement('button');
+        item.type = 'button';
+        item.className = 'nv-gh-emote-item';
+        item.title = `${em.title} (${em.code})`;
+        item.setAttribute('aria-label', `${em.title} ${em.code}`);
+        item.appendChild(buildEmoteEl(em));
+        item.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const cur = String(input.value || '');
+          const pad = cur && !/\s$/.test(cur) ? ' ' : '';
+          input.value = `${cur}${pad}${em.code} `.slice(0, MAX_LEN);
+          emotePop.classList.remove('open');
+          emoteBtn.setAttribute('aria-expanded', 'false');
+          input.focus();
+        });
+        emotePop.appendChild(item);
+      }
+      emoteBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = !emotePop.classList.contains('open');
+        emotePop.classList.toggle('open', open);
+        emoteBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (!emotePop.classList.contains('open')) return;
+        if (emotePop.contains(e.target) || emoteBtn.contains(e.target)) return;
+        emotePop.classList.remove('open');
+        emoteBtn.setAttribute('aria-expanded', 'false');
+      });
+
       const renderChatTextWithItems = (parentEl, rawText) => {
         const text = String(rawText || '');
         NV_ITEM_LINK_RE.lastIndex = 0;
@@ -5102,7 +5866,7 @@
         let match;
         while ((match = NV_ITEM_LINK_RE.exec(text)) !== null) {
           if (match.index > lastIdx) {
-            parentEl.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+            appendTextWithEmotes(parentEl, text.slice(lastIdx, match.index));
           }
           const fullToken = match[0];
           const itemId = match[1];
@@ -5110,16 +5874,8 @@
           if (def) {
             const chip = document.createElement('button');
             chip.type = 'button';
-            const gNum = Math.min(8, Math.max(1, Math.floor(Number(def.pham_cap) || 1)));
+            const gNum = gradeNumOf(def.pham_cap);
             chip.className = `nv-gh-item-chip g-${gNum}`;
-            const iconUrl = resolveIconUrl(def, itemId);
-            if (iconUrl) {
-              const im = document.createElement('img');
-              im.src = String(iconUrl);
-              im.alt = '';
-              im.onerror = () => { im.remove(); };
-              chip.appendChild(im);
-            }
             chip.appendChild(document.createTextNode(`[${String(def.ten || itemId)}]`));
             chip.addEventListener('click', (e) => {
               e.stopPropagation();
@@ -5132,7 +5888,7 @@
           lastIdx = match.index + fullToken.length;
         }
         if (lastIdx < text.length) {
-          parentEl.appendChild(document.createTextNode(text.slice(lastIdx)));
+          appendTextWithEmotes(parentEl, text.slice(lastIdx));
         }
       };
 
@@ -5215,18 +5971,116 @@
         }
       };
 
+      const NV_OWNED_BTN_TEXT_RE = /^(Dùng|Trang bị|Tháo|Vứt|Cất|Mở|Luyện|Hợp|Ăn|Uống|Học|Khóa|Mở khóa|Lắp|Đặt|Thu hồi)$/i;
+      const NV_OWNED_BTN_ATTR_RE = /(khóa|mở khóa|vứt|dùng|trang bị|tháo|cất)/i;
+      const NV_SHOP_PRICE_RE = /Giá\s[\s\S]{0,40}\/\s*món/i;
+
+      const isPlayerOwningItem = (itemId) => {
+        if (!itemId) return false;
+        try {
+          const nv = safeState(tt)?.run?.nhanVat;
+          if (!nv) return false;
+          if ((Number(nv.tuiDo?.[itemId]) || 0) > 0) return true;
+          const tb = nv.trangBi;
+          if (tb && typeof tb === 'object') {
+            const vals = Array.isArray(tb) ? tb : Object.values(tb);
+            for (const v of vals) {
+              if (!v) continue;
+              if (v === itemId) return true;
+              if (typeof v === 'object' && (v.id === itemId || v.itemId === itemId)) return true;
+            }
+          }
+        } catch {}
+        return false;
+      };
+
+      const getItemModalRoot = (el) => el?.closest?.('.bnv-vat-modal, .ui-modal, .hud-popup') || null;
+
+      const hasOwnedActionBtn = (container) => {
+        const btns = container?.querySelectorAll?.('button');
+        if (!btns || !btns.length) return null;
+        for (const b of btns) {
+          if (!b || b.classList?.contains('nv-item-share-btn')) continue;
+          const txt = String(b.textContent || '').trim();
+          const titleAttr = String(b.getAttribute?.('title') || '');
+          const ariaAttr = String(b.getAttribute?.('aria-label') || '');
+          if (
+            NV_OWNED_BTN_TEXT_RE.test(txt)
+            || NV_OWNED_BTN_ATTR_RE.test(titleAttr)
+            || NV_OWNED_BTN_ATTR_RE.test(ariaAttr)
+          ) {
+            return b;
+          }
+        }
+        return null;
+      };
+
+      const findNativeActionRow = (el) => {
+        const modal = getItemModalRoot(el);
+        const footerRow = modal?.querySelector?.('footer.ui-modal-footer .hud-hanh-dong, .ui-modal-footer .hud-hanh-dong, .hud-hanh-dong');
+        if (footerRow && hasOwnedActionBtn(footerRow)) {
+          return footerRow;
+        }
+        const scope = modal || el;
+        const matchedBtn = hasOwnedActionBtn(scope);
+        if (!matchedBtn) return null;
+        let parent = matchedBtn.parentElement;
+        if (parent && String(parent.tagName || '').toUpperCase() === 'SPAN' && parent.parentElement) {
+          parent = parent.parentElement;
+        }
+        if (parent && parent !== el && parent !== modal) return parent;
+        return null;
+      };
+
+      const removeShareBtnFromTooltip = (el) => {
+        const modal = getItemModalRoot(el);
+        const roots = modal && modal !== el ? [el, modal] : [el];
+        for (const root of roots) {
+          const olds = root?.querySelectorAll?.('.nv-item-share-btn');
+          if (olds && olds.length) {
+            for (const old of olds) old.remove();
+          } else {
+            const single = root?.querySelector?.('.nv-item-share-btn');
+            if (single) single.remove();
+          }
+        }
+        if (el?.dataset) {
+          delete el.dataset.nvShareInjected;
+          delete el.dataset.nvShareItemId;
+        }
+      };
+
       const scanNativeItemTooltips = () => {
         try {
           if (typeof document === 'undefined' || !document.querySelectorAll) return;
           const nodes = document.querySelectorAll('.bnv-tt');
           for (const el of nodes) {
             if (!el) continue;
+            const modal = getItemModalRoot(el);
             const itemId = getNativeItemIdFromEl(el);
-            if (!itemId) continue;
+            const rawText = String(el.textContent || '');
+            const inShopUi = Boolean(
+              NV_SHOP_PRICE_RE.test(rawText)
+              || el.closest?.('.hud-tiem, .hud-shop, .cho, .phuong-thi, [data-shop]')
+            );
+            const actionRow = inShopUi ? null : findNativeActionRow(el);
+            const owned = itemId ? isPlayerOwningItem(itemId) : false;
+
+            // Remove stale button if DOM node/modal was reused for shop / unowned / non-action tooltip
+            if (!itemId || inShopUi || !actionRow || !owned) {
+              removeShareBtnFromTooltip(el);
+              continue;
+            }
+
             el.dataset.nvShareItemId = itemId;
-            let btnShare = el.querySelector?.('.nv-item-share-btn');
+            let btnShare = actionRow.querySelector?.('.nv-item-share-btn')
+              || modal?.querySelector?.('.nv-item-share-btn')
+              || el.querySelector?.('.nv-item-share-btn');
             if (btnShare) {
               btnShare.dataset.nvShareItemId = itemId;
+              if (btnShare.parentElement !== actionRow) {
+                actionRow.appendChild(btnShare);
+              }
               continue;
             }
             el.dataset.nvShareInjected = '1';
@@ -5234,29 +6088,45 @@
             btnShare.type = 'button';
             btnShare.className = 'nv-item-share-btn';
             btnShare.dataset.nvShareItemId = itemId;
-            btnShare.textContent = 'Khoe lên kênh';
+            btnShare.title = 'Khoe lên kênh Giang Hồ';
+            btnShare.setAttribute('aria-label', 'Khoe lên kênh Giang Hồ');
+            const lblFull = document.createElement('span');
+            lblFull.className = 'nv-item-share-lbl-full';
+            lblFull.textContent = 'Khoe lên kênh';
+            const lblShort = document.createElement('span');
+            lblShort.className = 'nv-item-share-lbl-short';
+            lblShort.textContent = 'Khoe';
+            btnShare.appendChild(lblFull);
+            btnShare.appendChild(lblShort);
             btnShare.addEventListener('click', (e) => {
               e.stopPropagation();
-              const latestId = el.dataset?.nvShareItemId || btnShare.dataset?.nvShareItemId || '';
-              if (latestId) shareItemToChat(latestId);
+              const latestId = getNativeItemIdFromEl(el) || btnShare.dataset?.nvShareItemId || el.dataset?.nvShareItemId || '';
+              if (latestId && isPlayerOwningItem(latestId)) shareItemToChat(latestId);
             });
-            el.appendChild(btnShare);
+            actionRow.appendChild(btnShare);
           }
         } catch {}
       };
 
       const renderMessages = () => {
         list.textContent = '';
-        if (!messages.length) {
+        const isWorld = activeTab === 'world' || !whisperTabs.has(activeTab);
+        const srcList = isWorld ? messages : (whisperTabs.get(activeTab)?.messages || []);
+        if (!srcList.length) {
           const empty = document.createElement('div');
           empty.className = 'nv-gh-msg sys';
-          empty.textContent = connected
-            ? 'Chưa có lời truyền âm nào. Hãy mở lời trước.'
-            : 'Tạm thời chưa thông truyền âm. Xin thử lại sau.';
+          if (isWorld) {
+            empty.textContent = connected
+              ? 'Chưa có lời truyền âm nào. Hãy mở lời trước.'
+              : 'Tạm thời chưa thông truyền âm. Xin thử lại sau.';
+          } else {
+            const tab = whisperTabs.get(activeTab);
+            empty.textContent = `Bắt đầu truyền âm mật với ${tab?.name || 'Đạo Hữu'}.`;
+          }
           list.appendChild(empty);
           return;
         }
-        for (const m of messages) {
+        for (const m of srcList) {
           const row = document.createElement('div');
           if (m.kind === 'sys') {
             row.className = 'nv-gh-msg sys';
@@ -5265,7 +6135,7 @@
             continue;
           }
           row.className = m.kind === 'whisper' ? 'nv-gh-msg whisper' : 'nv-gh-msg';
-          if (m.kind === 'whisper') {
+          if (m.kind === 'whisper' && isWorld) {
             const tag = document.createElement('span');
             tag.className = 'nv-gh-realm';
             tag.textContent = m.to ? `[Mật → ${m.to}]` : '[Mật]';
@@ -5290,18 +6160,52 @@
       };
 
       const pushMessage = (m) => {
+        if (!m) return;
+        const isMine = Boolean(
+          (myServerId && m.fromId && m.fromId === myServerId) ||
+          (lastJoinedName && m.name && m.name === lastJoinedName)
+        );
+        if (m.kind === 'chat' || m.kind === 'whisper') {
+          if (!isMine) recordRecentPeer(m.fromId, m.name, m.realm, m.ts);
+          else if (m.kind === 'whisper' && m.toId) recordRecentPeer(m.toId, m.to, '', m.ts);
+          if (onlinePop.classList.contains('open')) renderOnlinePop();
+        }
+        if (m.kind === 'whisper') {
+          const peerId = isMine ? String(m.toId || '') : String(m.fromId || m.id || '');
+          const peerName = isMine ? String(m.to || 'Đạo Hữu') : String(m.name || 'Đạo Hữu');
+          if (peerId) {
+            const tab = ensureWhisperTab(peerId, peerName);
+            if (tab) {
+              const dup = tab.messages.some((x) =>
+                (m.id && x.id && x.id === m.id) ||
+                (isMine && x.text === m.text && Math.abs((Number(m.ts) || Date.now()) - (Number(x.ts) || 0)) < 5000)
+              );
+              if (!dup) {
+                tab.messages.push(m);
+                if (tab.messages.length > MAX_TAB_MESSAGES) {
+                  tab.messages = tab.messages.slice(tab.messages.length - MAX_TAB_MESSAGES);
+                }
+              }
+              if (!isMine && (activeTab !== tab.id || !panel.classList.contains('open'))) {
+                tab.unread = true;
+              }
+              renderTabs();
+            }
+          }
+          if (!isMine && !panel.classList.contains('open')) {
+            unreadChatCount++;
+            updateUnreadBadge();
+          }
+          if (activeTab === peerId) renderMessages();
+          return;
+        }
         messages.push(m);
         if (messages.length > MAX_MESSAGES) messages = messages.slice(messages.length - MAX_MESSAGES);
-        const isChatOrWhisper = m && (m.kind === 'chat' || m.kind === 'whisper');
-        const isMine = Boolean(
-          (myServerId && m?.fromId && m.fromId === myServerId) ||
-          (lastJoinedName && m?.name && m.name === lastJoinedName)
-        );
-        if (isChatOrWhisper && !isMine && !panel.classList.contains('open')) {
+        if (m.kind === 'chat' && !isMine && !panel.classList.contains('open')) {
           unreadChatCount++;
           updateUnreadBadge();
         }
-        renderMessages();
+        if (activeTab === 'world') renderMessages();
       };
 
       const disconnect = () => {
@@ -5364,6 +6268,11 @@
                 text: String(m?.text ?? '').slice(0, MAX_LEN),
                 ts: m?.ts,
               }));
+              for (const hm of messages) {
+                if (hm.fromId !== myServerId) recordRecentPeer(hm.fromId, hm.name, hm.realm, hm.ts);
+              }
+              const histPeers = data.online_users || data.users || data.peers || data.roster;
+              if (Array.isArray(histPeers)) applyServerPeerList(histPeers);
               if (Number.isFinite(Number(data.online_count)) && Number(data.online_count) >= 0) {
                 setStatus(true, 'Đã kết nối Kênh Thế Giới', Math.round(Number(data.online_count)));
               }
@@ -5392,10 +6301,15 @@
                 text: String(m.text ?? '').slice(0, MAX_LEN),
                 ts: m.ts,
               });
-            } else if (data.type === 'online_count') {
-              const cnt = Number(data.count);
+            } else if (data.type === 'online_count' || data.type === 'presence' || data.type === 'online' || data.type === 'roster' || data.type === 'users' || data.type === 'welcome') {
+              const pList = data.online_users || data.users || data.peers || data.roster;
+              if (Array.isArray(pList)) applyServerPeerList(pList);
+              const rawCnt = data.count ?? data.online_count ?? (Array.isArray(pList) ? pList.length : undefined);
+              const cnt = Number(rawCnt);
               if (Number.isFinite(cnt) && cnt >= 0) {
                 setStatus(true, 'Đã kết nối Kênh Thế Giới', Math.round(cnt));
+              } else if (Array.isArray(pList)) {
+                setStatus(true, 'Đã kết nối Kênh Thế Giới', pList.length);
               }
             } else if (data.type === 'inspect_req') {
               const snap = readPlayerSnapshot();
@@ -5782,7 +6696,8 @@
         if (!pending || !pending.matchId || !pending.matchToken) return;
         const bt = ensureBachDangState();
         const mId = String(pending.matchId);
-        if (!submittedBtMatchIds.has(mId)) {
+        const isFirstSubmit = !submittedBtMatchIds.has(mId);
+        if (isFirstSubmit) {
           submittedBtMatchIds.add(mId);
           if (submittedBtMatchIds.size > 100) {
             const oldest = submittedBtMatchIds.values().next().value;
@@ -5805,7 +6720,7 @@
           result: win ? 'win' : 'loss',
         });
         // Chờ phản hồi ACK bt_submit_result (bao gồm already_settled) từ server mới xóa pendingMatch
-        startBtCooldown(win ? 2000 : 6000);
+        if (isFirstSubmit) startBtCooldown(win ? 2000 : 6000);
         if (!sent) {
           setBtNotice(win ? 'Chiến thắng! Truyền âm chiến trường tạm gián đoạn khi ghi chiến công.' : 'Thất thế! Đạo hữu cần dưỡng thương ít nhịp.');
         }
@@ -7160,13 +8075,37 @@
         if (!row) return;
         const rect = row.getBoundingClientRect();
         if (!rect || rect.bottom <= 0) return;
-        const topPx = Math.max(56, Math.min(Math.round(rect.bottom + 14), window.innerHeight - 240));
+        const vh = (window.visualViewport && window.visualViewport.height) ? window.visualViewport.height : window.innerHeight;
+        const topPx = Math.max(52, Math.min(Math.round(rect.bottom + 10), vh - 220));
         panel.style.top = `${topPx}px`;
         const isMobile = window.innerWidth < 900;
-        const bottomReserve = isMobile ? 112 : 20;
-        const maxH = Math.max(180, window.innerHeight - topPx - bottomReserve);
-        panel.style.height = `${Math.min(410, maxH)}px`;
+        let bottomReserve = 20;
+        if (isMobile) {
+          const vaoNoi = document.querySelector('.hud-vao-noi');
+          const congCu = document.querySelector('.hud-cong-cu');
+          const anchor = (vaoNoi && vaoNoi.offsetParent !== null) ? vaoNoi : (congCu && congCu.offsetParent !== null ? congCu : null);
+          if (anchor) {
+            const aRect = anchor.getBoundingClientRect();
+            if (aRect && aRect.top > topPx + 180) {
+              bottomReserve = Math.max(16, Math.round(vh - aRect.top + 8));
+            } else {
+              bottomReserve = vaoNoi ? 122 : 72;
+            }
+          } else {
+            bottomReserve = vaoNoi ? 122 : 72;
+          }
+        }
+        const maxH = Math.max(220, Math.round(vh - topPx - bottomReserve));
+        panel.style.height = `${Math.max(220, Math.min(720, maxH))}px`;
       };
+      window.addEventListener('resize', () => {
+        if (panel.classList.contains('open')) positionPanelBelowHud();
+      });
+      if (window.visualViewport && typeof window.visualViewport.addEventListener === 'function') {
+        window.visualViewport.addEventListener('resize', () => {
+          if (panel.classList.contains('open')) positionPanelBelowHud();
+        });
+      }
 
       const mountButtonInHudRow = () => {
         const rows = document.querySelectorAll('.hud-hanh-dong');
@@ -7201,6 +8140,7 @@
         e.stopPropagation();
         panel.classList.remove('open');
         btn.setAttribute('aria-expanded', 'false');
+        closeOnlinePop();
         closeMenu();
       });
 
@@ -14362,25 +15302,40 @@ const createTrackCSystems = (tt) => {
       return 'khong_tick';
     });
 
-    mod.addAction('mat_tich_craft', (ctx, args) => {
-      const run = ctx?.run;
+    const runMatTichCraft = (run, args) => {
       const nv = run?.nhanVat;
-      if (!run || !nv) return 'khong_tick';
+      if (!run || !nv) return { ok: false, message: 'Không tìm thấy nhân vật.' };
       const cfg = TRACK_C_CONFIG.matTichRecipes;
       const rec = cfg.recipes.find((r) => r.tqId === args?.tqId || r.mtId === args?.mtId);
-      if (!rec) return 'khong_tick';
+      if (!rec) return { ok: false, message: 'Không tìm thấy công thức lĩnh ngộ.' };
       if ((nv.tuiDo?.[rec.tqId] ?? 0) < 1) {
-        addJournal(run, `[Lĩnh Ngộ Mật Tịch] Không có Tàn Quyển: ${rec.name} trong túi.`);
-        return 'khong_tick';
+        const msg = `Không có Tàn Quyển: ${rec.name} trong túi.`;
+        addJournal(run, `[Lĩnh Ngộ Mật Tịch] ${msg}`);
+        return { ok: false, message: msg };
       }
       if ((nv.tuiDo?.[cfg.teaItemId] ?? 0) < 1) {
-        addJournal(run, `[Lĩnh Ngộ Mật Tịch] Cần 1 ${cfg.teaItemName} để lĩnh ngộ ${rec.name}.`);
-        return 'khong_tick';
+        const msg = `Cần 1 ${cfg.teaItemName} để lĩnh ngộ ${rec.name}.`;
+        addJournal(run, `[Lĩnh Ngộ Mật Tịch] ${msg}`);
+        return { ok: false, message: msg };
       }
-      consumeBagItem(nv, rec.tqId, 1);
-      consumeBagItem(nv, cfg.teaItemId, 1);
+      if (!consumeBagItem(nv, rec.tqId, 1)) {
+        const msg = `Không thể tiêu hao Tàn Quyển: ${rec.name}.`;
+        return { ok: false, message: msg };
+      }
+      if (!consumeBagItem(nv, cfg.teaItemId, 1)) {
+        addBagItem(nv, rec.tqId, 1);
+        const msg = `Cần 1 ${cfg.teaItemName} để lĩnh ngộ ${rec.name}.`;
+        return { ok: false, message: msg };
+      }
       addBagItem(nv, rec.mtId, 1);
-      addJournal(run, `[Lĩnh Ngộ Mật Tịch] Dùng ${cfg.teaItemName} lĩnh ngộ thành công ${rec.name}!`);
+      const msg = `Dùng ${cfg.teaItemName} lĩnh ngộ thành công ${rec.name}!`;
+      addJournal(run, `[Lĩnh Ngộ Mật Tịch] ${msg}`);
+      return { ok: true, message: msg, outItemId: rec.mtId, recipe: rec };
+    };
+    tt.__nvCraftActions = Object.assign(tt.__nvCraftActions || {}, { matTichCraft: runMatTichCraft });
+
+    mod.addAction('mat_tich_craft', (ctx, args) => {
+      runMatTichCraft(ctx?.run, args);
       return 'khong_tick';
     });
 
@@ -14542,14 +15497,15 @@ const createTrackCSystems = (tt) => {
     // -----------------------------------------------------------------
     // 3. Sơn Hà Tàng Bảo Đồ (khai quật qua modAction, KHÔNG dùng nút Dùng trong túi)
     // -----------------------------------------------------------------
-    mod.addAction('tang_bao_do_assemble', (ctx, args) => {
-      const run = ctx?.run;
+    const runTangBaoDoAssemble = (run, args) => {
       const nv = run?.nhanVat;
-      if (!run || !nv) return 'khong_tick';
+      if (!run || !nv) return { ok: false, message: 'Không tìm thấy nhân vật.' };
       const frags = TRACK_C_CONFIG.treasureMap.fragmentItemIds;
       const regFrags = TRACK_C_CONFIG.treasureMap.regionalFragmentItemIds ?? [];
       const hasMain = frags.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1);
       const hasReg = regFrags.length > 0 && regFrags.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1);
+      const mainCount = frags.filter((id) => (nv.tuiDo?.[id] ?? 0) >= 1).length;
+      const regCount = regFrags.filter((id) => (nv.tuiDo?.[id] ?? 0) >= 1).length;
       const soCount = (nv.tuiDo?.['item.nam_viet_lac_hong_tang_bao_do'] ?? 0) + (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_so'] ?? 0);
       const trungCount = (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_hoan_chinh'] ?? 0) + (nv.tuiDo?.['item.nam_viet_son_ha_bao_do_trung'] ?? 0);
 
@@ -14557,14 +15513,34 @@ const createTrackCSystems = (tt) => {
       let outLabel = 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       const mode = args?.mode;
 
-      if (mode === 'upgrade_cao' || (!hasMain && !hasReg && trungCount >= 5)) {
+      if (mode === 'main') {
+        if (!hasMain) {
+          const msg = `Chưa đủ 4 mảnh chính (hiện có ${mainCount}/${frags.length} mảnh).`;
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        for (const id of frags) consumeBagItem(nv, id, 1);
+        outMapId = 'item.nam_viet_son_ha_bao_do_so';
+        outLabel = 'Sơn Hà Tàng Bảo Đồ (Sơ)';
+      } else if (mode === 'regional') {
+        if (!hasReg) {
+          const msg = `Chưa đủ 3 mảnh vùng (hiện có ${regCount}/${regFrags.length} mảnh).`;
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        for (const id of regFrags) consumeBagItem(nv, id, 1);
+        outMapId = TRACK_C_CONFIG.treasureMap.fullMapItemId;
+        outLabel = 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
+      } else if (mode === 'upgrade_cao' || (!hasMain && !hasReg && trungCount >= 5)) {
         if (trungCount < 5) {
-          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần 5 bản đồ bậc Trung và 5.000 linh thạch để hợp thành 1 Thượng Cổ Bí Đồ (Cao).');
-          return 'khong_tick';
+          const msg = 'Cần 5 bản đồ bậc Trung và 5.000 linh thạch để hợp thành 1 Thượng Cổ Bí Đồ (Cao).';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
         }
         if ((Number(nv.linhThach) || 0) < 5000) {
-          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Không đủ 5.000 linh thạch làm phí hợp đồ bậc Cao.');
-          return 'khong_tick';
+          const msg = 'Không đủ 5.000 linh thạch làm phí hợp đồ bậc Cao.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
         }
         nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 5000);
         let need = 5;
@@ -14577,12 +15553,14 @@ const createTrackCSystems = (tt) => {
         outLabel = 'Thượng Cổ Bí Đồ (Cao)';
       } else if (mode === 'so_to_trung' || (!hasMain && !hasReg && soCount >= 3)) {
         if (soCount < 3) {
-          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần 3 bản đồ bậc Sơ và 200 linh thạch để hợp thành 1 Sơn Hà Tàng Bảo Đồ (Trung).');
-          return 'khong_tick';
+          const msg = 'Cần 3 bản đồ bậc Sơ và 200 linh thạch để hợp thành 1 Sơn Hà Tàng Bảo Đồ (Trung).';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
         }
         if ((Number(nv.linhThach) || 0) < 200) {
-          addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Không đủ 200 linh thạch làm phí hợp đồ bậc Trung.');
-          return 'khong_tick';
+          const msg = 'Không đủ 200 linh thạch làm phí hợp đồ bậc Trung.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
         }
         nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 200);
         let need = 3;
@@ -14598,8 +15576,9 @@ const createTrackCSystems = (tt) => {
         outMapId = hasMain ? 'item.nam_viet_son_ha_bao_do_so' : TRACK_C_CONFIG.treasureMap.fullMapItemId;
         outLabel = hasMain ? 'Sơn Hà Tàng Bảo Đồ (Sơ)' : 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       } else {
-        addJournal(run, '[Sơn Hà Tàng Bảo Đồ] Cần đủ 4 mảnh Bích Họa (bậc Sơ), 3 Cổ Đồ vùng (bậc Trung), hoặc 5 bản đồ Trung để nâng lên Thượng Cổ Bí Đồ (Cao).');
-        return 'khong_tick';
+        const msg = 'Cần đủ 4 mảnh Bích Họa (bậc Sơ), 3 Cổ Đồ vùng (bậc Trung), hoặc 5 bản đồ Trung để nâng lên Thượng Cổ Bí Đồ (Cao).';
+        addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+        return { ok: false, message: msg };
       }
 
       addBagItem(nv, outMapId, 1);
@@ -14613,7 +15592,14 @@ const createTrackCSystems = (tt) => {
         tb.activeTarget.mapItemId = outMapId;
         tb.activeTarget.tier = newTier;
       }
-      addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Đã ghép thành công ${outLabel}! Điểm chỉ dẫn: ${tb.activeTarget.placeName}.`);
+      const msg = `Đã ghép thành công ${outLabel}! Điểm chỉ dẫn: ${tb.activeTarget.placeName}.`;
+      addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+      return { ok: true, message: msg, outItemId: outMapId, outLabel };
+    };
+    tt.__nvCraftActions = Object.assign(tt.__nvCraftActions || {}, { tangBaoDoAssemble: runTangBaoDoAssemble });
+
+    mod.addAction('tang_bao_do_assemble', (ctx, args) => {
+      runTangBaoDoAssemble(ctx?.run, args);
       return 'khong_tick';
     });
 
@@ -15895,6 +16881,48 @@ const createTrackCSystems = (tt) => {
         return;
       }
 
+      if (menu === 'craft') {
+        if (idx === 399) {
+          active.vars.__nvMdMenu = 'main';
+          return;
+        }
+        const craftApi = tt.__nvCraftActions || {};
+        if (idx >= 301 && idx <= 304) {
+          const modeMap = { 301: 'main', 302: 'regional', 303: 'so_to_trung', 304: 'upgrade_cao' };
+          const labelMap = {
+            301: 'Ghép 4 mảnh chính → Sơn Hà Tàng Bảo Đồ (Sơ)',
+            302: 'Ghép 3 mảnh vùng → Sơn Hà Tàng Bảo Đồ (Trung)',
+            303: 'Hợp 3 Sơ + 200 LT → 1 Trung',
+            304: 'Hợp 5 Trung + 5.000 LT → 1 Thượng Cổ Bí Đồ (Cao)',
+          };
+          pushTranscript(active, 'choice', labelMap[idx]);
+          const res = craftApi.tangBaoDoAssemble
+            ? craftApi.tangBaoDoAssemble(run, { mode: modeMap[idx] })
+            : { ok: false, message: 'Chưa thể hợp bản đồ lúc này.' };
+          if (res?.ok && res.outItemId) {
+            pushTranscript(active, 'result', `Nhận được ${formatNativeItemToken(env, res.outItemId)}. ${res.message}`);
+          } else {
+            pushTranscript(active, 'result', String(res?.message || 'Chưa đủ nguyên liệu để hợp bản đồ.'));
+          }
+          return;
+        }
+        if (idx >= 310 && idx < 399) {
+          const rec = TRACK_C_CONFIG.matTichRecipes.recipes[idx - 310];
+          if (!rec) return;
+          pushTranscript(active, 'choice', `Lĩnh ngộ ${rec.name}`);
+          const res = craftApi.matTichCraft
+            ? craftApi.matTichCraft(run, { tqId: rec.tqId, mtId: rec.mtId })
+            : { ok: false, message: 'Chưa thể lĩnh ngộ lúc này.' };
+          if (res?.ok && res.outItemId) {
+            pushTranscript(active, 'result', `Lĩnh ngộ thành công ${formatNativeItemToken(env, res.outItemId)}!`);
+          } else {
+            pushTranscript(active, 'result', String(res?.message || 'Chưa đủ nguyên liệu để lĩnh ngộ.'));
+          }
+          return;
+        }
+        return;
+      }
+
       // Main menu
       if (idx === 100 && !q) {
         pushTranscript(active, 'choice', 'Tiếp nhận Thiên Cơ Lệnh');
@@ -16044,6 +17072,10 @@ const createTrackCSystems = (tt) => {
       }
       if (idx === 110) {
         active.vars.__nvMdMenu = 'shop';
+        return;
+      }
+      if (idx === 120) {
+        active.vars.__nvMdMenu = 'craft';
         return;
       }
       if (idx === 199) {
@@ -16598,6 +17630,86 @@ const createTrackCSystems = (tt) => {
         };
       }
 
+      if (menu === 'craft') {
+        const nvCur = env?.run?.nhanVat || {};
+        const bag = nvCur.tuiDo || {};
+        const lt = Math.max(0, Math.floor(Number(nvCur.linhThach) || 0));
+        const teaId = TRACK_C_CONFIG.matTichRecipes.teaItemId;
+        const teaName = TRACK_C_CONFIG.matTichRecipes.teaItemName;
+        const teaCount = Math.max(0, Math.floor(Number(bag[teaId]) || 0));
+        const frags = TRACK_C_CONFIG.treasureMap.fragmentItemIds || [];
+        const regFrags = TRACK_C_CONFIG.treasureMap.regionalFragmentItemIds || [];
+        const mainHave = frags.filter((id) => (bag[id] ?? 0) >= 1).length;
+        const regHave = regFrags.filter((id) => (bag[id] ?? 0) >= 1).length;
+        const soCount = (bag['item.nam_viet_lac_hong_tang_bao_do'] ?? 0) + (bag['item.nam_viet_son_ha_bao_do_so'] ?? 0);
+        const trungCount = (bag['item.nam_viet_son_ha_bao_do_hoan_chinh'] ?? 0) + (bag['item.nam_viet_son_ha_bao_do_trung'] ?? 0);
+        const allRecipes = TRACK_C_CONFIG.matTichRecipes.recipes || [];
+        const ownedRecipes = allRecipes
+          .map((rec, i) => ({ rec, i, qty: Math.max(0, Math.floor(Number(bag[rec.tqId]) || 0)) }))
+          .filter((x) => x.qty > 0);
+
+        const craftChoices = [
+          {
+            index: 301,
+            text: `Ghép 4 mảnh chính → Tàng Bảo Đồ (Sơ) [${mainHave}/${frags.length}]`,
+            available: mainHave >= frags.length && frags.length > 0,
+            lockedReason: mainHave >= frags.length ? undefined : `Cần đủ ${frags.length} mảnh chính (đang có ${mainHave}/${frags.length})`,
+            thoat: false,
+          },
+          {
+            index: 302,
+            text: `Ghép 3 mảnh vùng → Tàng Bảo Đồ (Trung) [${regHave}/${regFrags.length}]`,
+            available: regHave >= regFrags.length && regFrags.length > 0,
+            lockedReason: regHave >= regFrags.length ? undefined : `Cần đủ ${regFrags.length} mảnh vùng (đang có ${regHave}/${regFrags.length})`,
+            thoat: false,
+          },
+          {
+            index: 303,
+            text: `Hợp 3 Sơ + 200 LT → 1 Trung [${soCount}/3]`,
+            available: soCount >= 3 && lt >= 200,
+            lockedReason: (soCount >= 3 && lt >= 200) ? undefined : (soCount < 3 ? `Cần 3 bản đồ Sơ (đang có ${soCount})` : 'Cần 200 Linh thạch'),
+            thoat: false,
+          },
+          {
+            index: 304,
+            text: `Hợp 5 Trung + 5.000 LT → 1 Cao [${trungCount}/5]`,
+            available: trungCount >= 5 && lt >= 5000,
+            lockedReason: (trungCount >= 5 && lt >= 5000) ? undefined : (trungCount < 5 ? `Cần 5 bản đồ Trung (đang có ${trungCount})` : 'Cần 5.000 Linh thạch'),
+            thoat: false,
+          },
+        ];
+
+        for (const { rec, i, qty } of ownedRecipes) {
+          craftChoices.push({
+            index: 310 + i,
+            text: `Lĩnh ngộ ${rec.name} (1 Tàn Quyển + 1 Trà) [×${qty}]`,
+            available: teaCount >= 1,
+            lockedReason: teaCount >= 1 ? undefined : `Cần 1 ${teaName} (đang có 0)`,
+            thoat: false,
+          });
+        }
+
+        craftChoices.push({ index: 399, text: 'Quay lại', available: true, thoat: true });
+
+        const cLines = [
+          `Đang có: ${teaCount} ${formatNativeItemToken(env, teaId)} · ${lt.toLocaleString('vi-VN')} Linh thạch · mảnh chính ${mainHave}/${frags.length} · mảnh vùng ${regHave}/${regFrags.length} · Sơ: ${soCount} · Trung: ${trungCount}.`,
+        ];
+        if (!ownedRecipes.length) {
+          cLines.push('Chưa có Tàn Quyển trong túi. Hãy thu thập Tàn Quyển và Ngộ Đạo Thanh Tâm Trà (đổi ở Cửu Trùng Huyền Tháp) rồi quay lại đây lĩnh ngộ.');
+        } else {
+          cLines.push(`Phát hiện ${ownedRecipes.length} bộ Tàn Quyển có thể lĩnh ngộ (tỉ lệ 1 Tàn Quyển + 1 ${teaName}).`);
+        }
+
+        return {
+          ...origView,
+          ten: 'Mục Dã Lão Nhân · Lĩnh Ngộ & Hợp Đồ',
+          text: cLines.join('\n'),
+          transcript: cleanTranscript,
+          done: false,
+          choices: craftChoices,
+        };
+      }
+
       const lines = [];
       const choices = [];
       const ms = getNextMilestoneInfo(env, tc);
@@ -16646,7 +17758,19 @@ const createTrackCSystems = (tt) => {
           });
         }
       }
+      const nvMainBag = env?.run?.nhanVat?.tuiDo || {};
+      const tqReadyCount = (TRACK_C_CONFIG.matTichRecipes.recipes || []).reduce((acc, r) => acc + ((nvMainBag[r.tqId] ?? 0) > 0 ? 1 : 0), 0);
+      const tbMainFrags = TRACK_C_CONFIG.treasureMap.fragmentItemIds || [];
+      const tbRegFrags = TRACK_C_CONFIG.treasureMap.regionalFragmentItemIds || [];
+      const tbSoCnt = (nvMainBag['item.nam_viet_lac_hong_tang_bao_do'] ?? 0) + (nvMainBag['item.nam_viet_son_ha_bao_do_so'] ?? 0);
+      const tbTrungCnt = (nvMainBag['item.nam_viet_son_ha_bao_do_hoan_chinh'] ?? 0) + (nvMainBag['item.nam_viet_son_ha_bao_do_trung'] ?? 0);
+      const tbCraftReady = (tbMainFrags.length > 0 && tbMainFrags.every((id) => (nvMainBag[id] ?? 0) >= 1) ? 1 : 0)
+        + (tbRegFrags.length > 0 && tbRegFrags.every((id) => (nvMainBag[id] ?? 0) >= 1) ? 1 : 0)
+        + (tbSoCnt >= 3 ? 1 : 0)
+        + (tbTrungCnt >= 5 ? 1 : 0);
+      const craftBadgeCnt = tqReadyCount + tbCraftReady;
       choices.push({ index: 110, text: `Đổi bảo vật (${tokens} thẻ)`, available: true, thoat: false });
+      choices.push({ index: 120, text: craftBadgeCnt > 0 ? `Lĩnh ngộ & Hợp đồ (${craftBadgeCnt})` : 'Lĩnh ngộ & Hợp đồ', available: true, thoat: false });
       choices.push({ index: 199, text: 'Cáo từ', available: true, thoat: true });
       return {
         ...origView,
@@ -17024,7 +18148,9 @@ const patchLegacyCountryRefs = (mod) => {
     if (tt.assets?.set) {
       const ITEM_ICON_GROUPS = {"nv_icon_000.webp": ["item.nam_viet_dd_pk_am_cot_huyet_tram", "item.nam_viet_hk_pk_dan_cg5_b", "item.nam_viet_km2_phu_dong_du_long_tu_dien_thoa", "item.nam_viet_km6_loi_bang_phong_u_5_121", "item.nam_viet_km_r2e_47", "item.nam_viet_pm_quy_mon_chiet_hon_linh"], "nv_icon_001.webp": ["item.nam_viet_dd_cp_dao_thai_co_vo_sac_quyet", "item.nam_viet_dm_mt_lang_biang_tuyet_kiem", "item.nam_viet_hk_cp_am_cg5_a", "item.nam_viet_hk_cp_kiem_cg7_a", "item.nam_viet_km1_co_kiem_tu_tuong_phuong_kiem_quyet", "item.nam_viet_km2_huyen_thiet_tam_hoa_tu_dinh_kiem_dien", "item.nam_viet_km3_fill_j_4_loi", "item.nam_viet_km3_song_kim_tho_16", "item.nam_viet_km4_fill_l_5_vo_sac", "item.nam_viet_km4_mau_i_5_cp", "item.nam_viet_km5_fill_q_5_kim", "item.nam_viet_km6_cuu_tieu_than_loi_p1", "item.nam_viet_km8_dan_mach_kim_2x2_156", "item.nam_viet_km_f2_34", "item.nam_viet_km_f2_43", "item.nam_viet_km_f4_39", "item.nam_viet_km_r2c_49", "item.nam_viet_km_r3_097", "item.nam_viet_km_van_phap_quy_nhat_kiem_kinh", "item.nam_viet_mt_hanh_khat_tieu_dao", "item.nam_viet_mt_nhat_kiem_khai_thien"], "nv_icon_002.webp": ["item.nam_viet_bm_cuu_long_dinh_thuy_chau", "item.nam_viet_dd_pk_tram_huong_dan_dinh", "item.nam_viet_hk_pk_phong_phap_cg8_a", "item.nam_viet_km0_so_nhap_dia_hoa_chu_tuoc_linh", "item.nam_viet_km1_fill_s_4_bang", "item.nam_viet_km2_duoc_vuong_ngu_mach_lien_chau_huong_lu", "item.nam_viet_km2_truc_co_linh_dang_linh_ho_lo", "item.nam_viet_km4_mau_1x3_pk", "item.nam_viet_km5_fill_plus_5_loi", "item.nam_viet_km6_hoa_tho_bang_plus_5_123", "item.nam_viet_km8_hon_nguyen_vo_sac_p4", "item.nam_viet_km_r2b_16", "item.nam_viet_km_r2d_47", "item.nam_viet_km_r3_030", "item.nam_viet_pm_bach_cot_ma_dinh"], "nv_icon_003.webp": ["item.nam_viet_bm_hoa_lu_chinh_khi_kiem", "item.nam_viet_hk_pk_kiem_cg5_b", "item.nam_viet_km0_thai_am_khuc_xich_bang_phach_tram", "item.nam_viet_km2_fill_f_5_thuy", "item.nam_viet_km3_kim_kiem_p4", "item.nam_viet_km4_fill_l_5_bang", "item.nam_viet_km5_kim_kiem_p2", "item.nam_viet_km7_dan_mach_moc_1x2_139", "item.nam_viet_km8_dan_mach_loi_3x1_143", "item.nam_viet_km_r2d_70"], "nv_icon_004.webp": ["item.nam_viet_hk_pk_khoi_loi_cg5_b", "item.nam_viet_km4_tam_tho_am_moc_7", "item.nam_viet_km6_nam_viet_tran_quoc_p2", "item.nam_viet_km_r3_239"], "nv_icon_005.webp": ["item.nam_viet_cb_thai_co_hong_hoang_chi_bao", "item.nam_viet_hk_pk_khi_cg5_b", "item.nam_viet_km0_huyen_am_bach_ho_trao_quy_dien_giap", "item.nam_viet_km1_pha_ac_song_mach_ngang_chan_thien_kinh", "item.nam_viet_km3_fill_y_5_loi", "item.nam_viet_km3_mau_y_5_pk", "item.nam_viet_km4_mau_s_4_pk", "item.nam_viet_km5_mau_1x1_pk", "item.nam_viet_km6_phu_dong_loi_giap_p4", "item.nam_viet_km7_loi_phong_y_5_137", "item.nam_viet_km7_vosac_p_5", "item.nam_viet_km_hoan_kiem_tien_bao_tram", "item.nam_viet_than_kim_quy_giap", "item.nam_viet_bt_truc_co_thuy_giap_bai", "item.nam_viet_bt_nguyen_anh_huyen_vu_giap"], "nv_icon_006.webp": ["item.nam_viet_hk_pk_the_cg7_b", "item.nam_viet_km5_dn_kim_1x2_1", "item.nam_viet_km7_bach_long_hai_trieu_p4", "item.nam_viet_km_r3_241"], "nv_icon_007.webp": ["item.nam_viet_dd_pk_ho_tay_lien_hoa_tram", "item.nam_viet_hk_pk_dan_cg8_a", "item.nam_viet_km2_tat_phong_khuc_xich_bach_hac_vu", "item.nam_viet_km6_tu_tuong_bien_di_p2", "item.nam_viet_km_r2e_59", "item.nam_viet_tb_huyen_thiet_long_trao"], "nv_icon_008.webp": ["item.nam_viet_bm_hong_bang_than_dinh", "item.nam_viet_hk_pk_dan_cg5_a", "item.nam_viet_hk_pk_the_cg6_b", "item.nam_viet_km0_so_nhap_linh_dang_linh_ho_lo", "item.nam_viet_km1_fill_t_4_bang", "item.nam_viet_km2_fill_t_5_tho", "item.nam_viet_km3_fill_i_5_vo_sac", "item.nam_viet_km4_mau_t_5_pk", "item.nam_viet_km5_fill_t_5_loi", "item.nam_viet_km6_tu_tuong_bien_di_p5", "item.nam_viet_km_f2_06", "item.nam_viet_km_r2b_33", "item.nam_viet_km_r2d_53", "item.nam_viet_km_r3_040", "item.nam_viet_pm_co_trung_bat_quai_dinh"], "nv_icon_009.webp": ["item.nam_viet_bm_phoi_son_cuoc_doc_cham", "item.nam_viet_dd_pk_hu_thien_loi_chi_cham", "item.nam_viet_dd_pk_tien_dong_hai_dinh_hai_cham", "item.nam_viet_hk_pk_am_cg7_a", "item.nam_viet_hk_pk_khi_cg7_b", "item.nam_viet_hk_pk_kim_phap_cg7_b", "item.nam_viet_hk_pk_loi_phap_cg5_a", "item.nam_viet_hk_pk_tran_cg6_a", "item.nam_viet_km0_so_nhap_an_anh_vo_thanh_tieu", "item.nam_viet_km0_vo_anh_song_mach_ngang_lac_nhan_tieu", "item.nam_viet_km1_cuu_tieu_tu_tuong_phuong_tu_dien_thoa", "item.nam_viet_km1_fill_i_5_phong", "item.nam_viet_km1_fill_plus_5_phong", "item.nam_viet_km1_luyen_khi_am_ty_am_anh_sa", "item.nam_viet_km1_luyen_khi_lac_nhan_lac_nhan_tieu", "item.nam_viet_km1_luyen_khi_thao_duoc_thanh_tieu", "item.nam_viet_km1_thanh_moc_huyen_vu_giac_thanh_tieu", "item.nam_viet_km2_ban_nguyen_ngu_phuong_trung_cung_vo_tuong_boi", "item.nam_viet_km2_than_tieu_linh_dinh_thien_loi_phu", "item.nam_viet_km2_truc_co_thao_duoc_thanh_tieu", "item.nam_viet_km2_vo_khuyet_thanh_long_trao_kim_chung", "item.nam_viet_km3_fill_plus_5_loi", "item.nam_viet_km3_loi_tieu_p4", "item.nam_viet_km4_fill_3x1_am", "item.nam_viet_km4_mau_t_4_pk", "item.nam_viet_km4_song_kim_loi_17", "item.nam_viet_km5_fill_f_5_loi", "item.nam_viet_km5_fill_p_5_loi", "item.nam_viet_km5_mau_2x1_pk", "item.nam_viet_km6_dan_mach_loi_p_5_161", "item.nam_viet_km7_bang_1x1_83", "item.nam_viet_km7_kim_hoa_loi_2x2_101", "item.nam_viet_km8_bach_long_hai_trieu_p2", "item.nam_viet_km8_loi_bang_phong_u_5_121", "item.nam_viet_km_fan_si_pan_bang_cham", "item.nam_viet_km_r2b_55", "item.nam_viet_km_r2c_48", "item.nam_viet_km_r2e_27", "item.nam_viet_km_r2e_51", "item.nam_viet_km_r3_234", "item.nam_viet_nh_thanh_phong_truc_tieu", "item.nam_viet_tb_huyet_truc_doc_tieu"], "nv_icon_010.webp": ["item.nam_viet_chi_ton_thien_co_lenh", "item.nam_viet_da_tau_tin_vat"], "nv_icon_011.webp": ["item.nam_viet_bm_thang_long_ngu_nhac_dinh", "item.nam_viet_hk_pk_dan_cg7_a", "item.nam_viet_hk_pk_thi_cg7_a", "item.nam_viet_km0_so_nhap_thach_bich_ngoc_khue", "item.nam_viet_km1_luc_truc_thong_thien_truc_duoc_dinh", "item.nam_viet_km2_fill_u_5_tho", "item.nam_viet_km3_fill_l_5_vo_sac", "item.nam_viet_km4_tam_moc_tho_thuy_5", "item.nam_viet_km5_mau_plus_5_pk", "item.nam_viet_km7_bang_am_1x2_87", "item.nam_viet_km_nam_hai_hoa_chau_dinh", "item.nam_viet_km_r2b_45", "item.nam_viet_km_r2d_85", "item.nam_viet_km_r3_048", "item.nam_viet_pm_dong_dinh_bat_nha_chung", "item.nam_viet_bt_hoa_than_long_trieu_chung"], "nv_icon_012.webp": ["item.nam_viet_db_tan_vien_son_thanh_quyet", "item.nam_viet_hk_cp_am_phap_cg5_a", "item.nam_viet_hk_cp_doc_cg6_a", "item.nam_viet_hk_cp_moc_phap_cg7_a", "item.nam_viet_km0_so_nhap_truong_xuan_truong_sinh_quyet", "item.nam_viet_km2_fill_l_5_moc", "item.nam_viet_km2_truc_co_bach_thao_thao_kinh", "item.nam_viet_km3_fill_t_4_moc", "item.nam_viet_km4_dn_moc_1x2_1", "item.nam_viet_km4_fill_y_5_vo_sac", "item.nam_viet_km5_fill_i_4_moc", "item.nam_viet_km5_tam_tai_bo_p3", "item.nam_viet_km6_moc_thuy_hoa_y_5_136", "item.nam_viet_km7_thanh_de_truong_sinh_p1", "item.nam_viet_km_cuu_chuyen_tien_dan_kinh", "item.nam_viet_km_f1_09", "item.nam_viet_km_f1_33", "item.nam_viet_km_f1_51", "item.nam_viet_km_f2_44", "item.nam_viet_km_f4_15", "item.nam_viet_km_f5_56", "item.nam_viet_km_r2a_16", "item.nam_viet_km_r2a_49", "item.nam_viet_km_r2d_84", "item.nam_viet_km_r2e_37", "item.nam_viet_km_r3_010", "item.nam_viet_km_r3_023", "item.nam_viet_km_r3_041", "item.nam_viet_km_r3_057", "item.nam_viet_km_r3_069", "item.nam_viet_km_r3_099", "item.nam_viet_km_r3_267", "item.nam_viet_pm_cuong_thi_luyen_cot_quyet"], "nv_icon_013.webp": ["item.nam_viet_dd_xe_chim_lac_thien_dieu", "item.nam_viet_tp_xe_thuyen_rong_nhi_ha"], "nv_icon_014.webp": ["item.nam_viet_dm_mt_hoang_sa_thach_tran", "item.nam_viet_hk_cp_am_cg8_a", "item.nam_viet_hk_cp_am_phap_cg7_a", "item.nam_viet_hk_cp_khoi_loi_cg6_a", "item.nam_viet_hk_cp_ngu_thu_cg7_a", "item.nam_viet_hk_cp_thi_cg8_a", "item.nam_viet_km0_mac_uyen_linh_dinh_mat_dien", "item.nam_viet_km0_van_lang_cuu_le_tam_phap", "item.nam_viet_km1_fill_y_5_tho", "item.nam_viet_km1_luyen_khi_tich_tinh_vo_tuong_kinh", "item.nam_viet_km1_vo_khuyet_ngu_phuong_trung_cung_tam_phap", "item.nam_viet_km2_fill_u_5_moc", "item.nam_viet_km2_thuy_trieu_ngu_hanh_nghich_ky_trieu_tich_quyet", "item.nam_viet_km3_fill_s_4_vo_sac", "item.nam_viet_km3_mau_j_4_cp", "item.nam_viet_km4_am_uyen_p3", "item.nam_viet_km4_fill_y_5_moc", "item.nam_viet_km4_fill_z_4_kim", "item.nam_viet_km4_tam_kim_thuy_bang_6", "item.nam_viet_km5_dn_thuy_1x1_0", "item.nam_viet_km5_mau_j_4_cp", "item.nam_viet_km5_tho_nhac_p3", "item.nam_viet_km6_ngu_hanh_dao_tong_p5", "item.nam_viet_km7_dan_mach_kim_1x1_138", "item.nam_viet_km7_lac_viet_hoang_co_p4", "item.nam_viet_km7_vosac_l_4", "item.nam_viet_km8_hon_nguyen_vo_sac_p1", "item.nam_viet_km8_tho_loi_bang_f_5_134", "item.nam_viet_km8_vosac_t_4", "item.nam_viet_km_f1_28", "item.nam_viet_km_f2_23", "item.nam_viet_km_f3_01", "item.nam_viet_km_f3_16", "item.nam_viet_km_f4_09", "item.nam_viet_km_f5_14", "item.nam_viet_km_f5_47", "item.nam_viet_km_lam_son_hoa_van_quyet", "item.nam_viet_km_r2a_03", "item.nam_viet_km_r2b_13", "item.nam_viet_km_r2c_30", "item.nam_viet_km_r2e_18", "item.nam_viet_km_r3_080", "item.nam_viet_km_r3_107", "item.nam_viet_km_r3_152", "item.nam_viet_km_r3_257", "item.nam_viet_km_thien_nam_tien_kiem_kinh", "item.nam_viet_mr_am_u_minh_huyen_vu_quyet", "item.nam_viet_mr_phong_kiem_cuu_long_quyet", "item.nam_viet_pm_lam_son_co_trung_quyet", "item.nam_viet_thang_long_kiem_kinh", "item.nam_viet_bt_hop_the_van_ly_binh_phap"], "nv_icon_015.webp": ["item.nam_viet_banh_chung_ngu_hanh"], "nv_icon_016.webp": ["item.nam_viet_dp_phu_am_binh_truyen_lenh", "item.nam_viet_km0_bach_kim_don_huyet_kim_kinh", "item.nam_viet_km1_fill_j_4_loi", "item.nam_viet_km1_kinh_phong_tam_tai_ngang_kiem_y", "item.nam_viet_km2_thai_bach_ngu_hanh_ky_bi_luc", "item.nam_viet_km3_fill_y_5_kim", "item.nam_viet_km3_tam_kim_tho_hoa_0", "item.nam_viet_km4_song_kim_phong_0", "item.nam_viet_km5_kiem_cot_bo_p3", "item.nam_viet_km6_dan_mach_kim_1x1_138", "item.nam_viet_km6_dan_mach_kim_2x2_156", "item.nam_viet_km8_kim_moc_2x1_88", "item.nam_viet_km_f2_36", "item.nam_viet_km_f5_16", "item.nam_viet_km_f5_74", "item.nam_viet_km_r3_167", "item.nam_viet_km_r3_322"], "nv_icon_017.webp": ["item.nam_viet_dp_phu_do_duong_nam_quan", "item.nam_viet_dp_phu_ho_than_den_hung", "item.nam_viet_km0_huyen_thiet_song_mach_ngang_kiem_quyet", "item.nam_viet_km1_fill_l_4_moc", "item.nam_viet_km1_luyen_khi_thanh_kiem_kim_kinh", "item.nam_viet_km2_tich_lich_kim_tu_tuong_phuong_kiem_quyet", "item.nam_viet_km3_kiem_cot_bo_p1", "item.nam_viet_km3_tam_kim_tho_hoa_8", "item.nam_viet_km4_song_kim_tho_16", "item.nam_viet_km5_kiem_cot_bo_p5", "item.nam_viet_km6_ho_phach_am_hon_p1", "item.nam_viet_km7_ngu_hanh_dao_tong_p3", "item.nam_viet_km8_kim_moc_thuy_u_5_120", "item.nam_viet_km_f3_18", "item.nam_viet_km_f5_17", "item.nam_viet_km_f5_76", "item.nam_viet_km_r3_175", "item.nam_viet_km_r3_324"], "nv_icon_018.webp": ["item.nam_viet_bach_viet_van_co_chan_kinh", "item.nam_viet_dd_cp_am_ty_trieu_hon_quyet", "item.nam_viet_dd_cp_hu_u_minh_moc_linh_quyet", "item.nam_viet_dd_cp_linh_phu_chi_huyen", "item.nam_viet_dd_cp_truong_son_thiet_cot_cong", "item.nam_viet_hk_cp_am_phap_cg8_a", "item.nam_viet_hk_cp_am_sat_cg7_a", "item.nam_viet_hk_cp_khoi_loi_cg8_a", "item.nam_viet_hk_cp_nho_cg6_a", "item.nam_viet_hk_cp_tho_phap_cg5_a", "item.nam_viet_km0_so_nhap_bach_hac_phong_quyet", "item.nam_viet_km1_an_anh_ngu_phuong_trung_cung_u_minh_kinh", "item.nam_viet_km1_hau_tho_phuong_duc_ban_thach_cong", "item.nam_viet_km1_mac_uyen_bach_ho_trao_an_tuc_quyet", "item.nam_viet_km2_an_anh_song_mach_doc_am_anh_dien", "item.nam_viet_km2_fill_u_5_vo_sac", "item.nam_viet_km2_truc_co_hoang_tho_tran_nhac_quyet", "item.nam_viet_km3_fill_t_4_phong", "item.nam_viet_km3_mau_q_5_cp", "item.nam_viet_km4_dn_kim_1x1_0", "item.nam_viet_km4_fill_z_4_tho", "item.nam_viet_km4_mau_j_4_cp", "item.nam_viet_km4_thiet_hoang_bo_p1", "item.nam_viet_km5_fill_3x1_kim", "item.nam_viet_km5_mau_l_5_cp", "item.nam_viet_km5_vo_cuc_p3", "item.nam_viet_km6_thai_bach_kiem_p1", "item.nam_viet_km7_dan_mach_loi_2x1_152", "item.nam_viet_km7_loi_bang_am_i_4_104", "item.nam_viet_km7_vosac_l_5", "item.nam_viet_km8_hon_nguyen_vo_sac_p5", "item.nam_viet_km8_tho_loi_s_4_112", "item.nam_viet_km8_vosac_y_5", "item.nam_viet_km_f1_32", "item.nam_viet_km_f2_24", "item.nam_viet_km_f3_04", "item.nam_viet_km_f3_25", "item.nam_viet_km_f4_12", "item.nam_viet_km_f5_15", "item.nam_viet_km_f5_49", "item.nam_viet_km_hoan_kiem_tinh_y_quyet", "item.nam_viet_km_r2a_10", "item.nam_viet_km_r2b_20", "item.nam_viet_km_r2c_38", "item.nam_viet_km_r2e_29", "item.nam_viet_km_r3_082", "item.nam_viet_km_r3_111", "item.nam_viet_km_r3_160", "item.nam_viet_km_r3_269", "item.nam_viet_km_u_minh_van_co_quyet", "item.nam_viet_pm_han_thi_bat_hu_dao_kinh", "item.nam_viet_bt_dai_thua_thuy_chien_dien"], "nv_icon_019.webp": ["item.nam_viet_dd_tru_vat_dong_thien_lac_viet", "item.nam_viet_mr_tru_vat_tui_tho_cam_tay_bac"], "nv_icon_020.webp": ["item.nam_viet_hk_pk_am_phap_cg6_b", "item.nam_viet_hk_pk_hop_hoan_cg5_a", "item.nam_viet_km3_dn_phong_1x1_0", "item.nam_viet_km7_am_2x1_91", "item.nam_viet_km_r3_004", "item.nam_viet_thien_ly_bat_quai_ban"], "nv_icon_021.webp": ["item.nam_viet_bm_phoi_hong_mong_dao_thai", "item.nam_viet_hk_pk_kim_phap_cg6_a", "item.nam_viet_km2_fill_i_5_tho", "item.nam_viet_km4_fill_t_5_am", "item.nam_viet_km8_ngu_hanh_dao_tong_p4"], "nv_icon_022.webp": ["item.nam_viet_bm_lac_viet_cuu_chau_kiem", "item.nam_viet_hk_pk_kiem_cg6_a", "item.nam_viet_km0_thai_bach_bach_ho_trao_ho_tam_kinh", "item.nam_viet_km2_fill_l_3_thuy", "item.nam_viet_km3_mau_l_3_pk", "item.nam_viet_km4_kiem_cot_bo_p4", "item.nam_viet_km5_mau_1x3_pk", "item.nam_viet_km7_dan_mach_phong_1x2_163", "item.nam_viet_km8_kim_hoa_loi_2x2_101", "item.nam_viet_km_thang_long_tu_kiem"], "nv_icon_023.webp": ["item.nam_viet_dp_phu_ngu_loi_dinh_lang", "item.nam_viet_dp_tran_tam_tai_dong_son", "item.nam_viet_km0_so_nhap_thanh_kiem_kim_kinh", "item.nam_viet_km1_fill_l_4_phong", "item.nam_viet_km1_thanh_kiem_don_huyet_kim_kinh", "item.nam_viet_km2_truc_co_thanh_kiem_kim_kinh", "item.nam_viet_km3_mau_i_5_cp", "item.nam_viet_km4_kiem_cot_bo_p3", "item.nam_viet_km4_tam_kim_phong_loi_10", "item.nam_viet_km5_kim_kiem_p1", "item.nam_viet_km6_lac_viet_hoang_co_p4", "item.nam_viet_km7_thai_bach_kiem_p1", "item.nam_viet_km8_phu_dong_loi_giap_p1", "item.nam_viet_km_f3_22", "item.nam_viet_km_f5_18", "item.nam_viet_km_f5_77", "item.nam_viet_km_r3_183", "item.nam_viet_km_r3_326"], "nv_icon_024.webp": ["item.nam_viet_dm_tq_hoa_lu_long_quyen", "item.nam_viet_nl_hoang_lien_tinh_ngoc", "item.nam_viet_tq_hong_linh_kiem_y", "item.nam_viet_tq_trieu_tich_nhiep_hon"], "nv_icon_025.webp": ["item.nam_viet_hk_pk_am_sat_cg7_b", "item.nam_viet_hk_pk_hop_hoan_cg6_a", "item.nam_viet_km3_fill_1x3_vo_sac", "item.nam_viet_km7_am_3x1_97", "item.nam_viet_km_r3_006"], "nv_icon_026.webp": ["item.nam_viet_dd_phu_cuu_thien_loi_van"], "nv_icon_027.webp": ["item.nam_viet_bm_hung_vuong_bat_quai_an", "item.nam_viet_cb_thien_co_vo_cuc_an", "item.nam_viet_hk_pk_ma_huyet_cg7_b", "item.nam_viet_km1_dia_hoa_ngu_hanh_nghich_ky_chu_tuoc_linh", "item.nam_viet_km4_fill_2x2_vo_sac", "item.nam_viet_km5_song_thuy_phong_7", "item.nam_viet_km_ha_long_thuy_ngoc_an", "item.nam_viet_km_r2d_73", "item.nam_viet_km_r3_164", "item.nam_viet_km_r3_249", "item.nam_viet_km_r3_315", "item.nam_viet_bt_hop_the_dai_viet_an", "item.nam_viet_bt_dai_thua_trung_hung_an"], "nv_icon_028.webp": ["item.nam_viet_bm_au_co_ngu_sac_linh_cam", "item.nam_viet_hk_pk_hop_hoan_cg8_a", "item.nam_viet_km1_fill_plus_5_moc", "item.nam_viet_km2_truc_co_bich_ba_bich_thuy_phien", "item.nam_viet_km3_moc_linh_p4", "item.nam_viet_km5_fill_v_5_moc", "item.nam_viet_km6_moc_1x1_79", "item.nam_viet_km6_vosac_1x3", "item.nam_viet_km6_vosac_v_5", "item.nam_viet_km_son_tinh_ngu_linh_co"], "nv_icon_029.webp": ["item.nam_viet_bm_phoi_huyet_ngoc_kiem_thai", "item.nam_viet_hk_pk_kiem_cg6_b", "item.nam_viet_km0_than_tieu_khuc_xich_chan_thien_kinh", "item.nam_viet_km2_fill_l_5_kim", "item.nam_viet_km3_mau_v_5_pk", "item.nam_viet_km4_kim_kiem_p2", "item.nam_viet_km5_mau_p_5_pk", "item.nam_viet_km7_kim_hoa_tho_j_4_107", "item.nam_viet_km8_kim_hoa_tho_j_4_107", "item.nam_viet_nh_kim_quang_van_nhan_kiem"], "nv_icon_030.webp": ["item.nam_viet_bm_thanh_long_truc_kiem", "item.nam_viet_hk_pk_kiem_cg7_a", "item.nam_viet_km0_thanh_kiem_tam_tai_ngang_kim_tram", "item.nam_viet_km2_fill_q_5_kim", "item.nam_viet_km3_song_kim_loi_17", "item.nam_viet_km4_kim_kiem_p4", "item.nam_viet_km5_mau_s_4_pk", "item.nam_viet_km7_kim_moc_hoa_z_4_113", "item.nam_viet_km8_kim_moc_1x2_85", "item.nam_viet_nt_thuan_thien_than_kiem", "item.nam_viet_bt_truc_co_tranh_giang_kiem", "item.nam_viet_bt_hoa_than_nhu_hai_kiem", "item.nam_viet_bt_hop_the_kinh_long_kiem", "item.nam_viet_bt_dai_thua_bach_dang_kiem"], "nv_icon_031.webp": ["item.nam_viet_hk_lenh_cg5", "item.nam_viet_thien_co_lenh"], "nv_icon_032.webp": [], "nv_icon_033.webp": ["item.nam_viet_hk_lenh_cg6"], "nv_icon_034.webp": ["item.nam_viet_km0_van_vu_khuc_xich_long_lan_thuan", "item.nam_viet_km5_song_kim_loi_17", "item.nam_viet_km7_ho_phach_am_hon_p3", "item.nam_viet_km_r3_245", "item.nam_viet_bt_ket_dan_tran_hai_khien"], "nv_icon_035.webp": ["item.nam_viet_dd_duoc_huyet_linh_chi_truong_son", "item.nam_viet_ld_loi_kich_tu_truc", "item.nam_viet_bt_luyen_hu_tran_bac_kich"], "nv_icon_036.webp": ["item.nam_viet_km1_luyen_khi_cuu_dinh_dia_hoang_dinh", "item.nam_viet_km5_song_kim_tho_1", "item.nam_viet_km7_hon_nguyen_vo_sac_p2", "item.nam_viet_km_r3_247"], "nv_icon_037.webp": ["item.nam_viet_bm_phu_dong_thiet_tien", "item.nam_viet_dd_pk_tien_thuy_nguyet_tien_kinh", "item.nam_viet_hk_pk_am_sat_cg5_a", "item.nam_viet_hk_pk_ma_huyet_cg5_a", "item.nam_viet_hk_pk_phu_cg7_a", "item.nam_viet_km0_van_lang_cuu_le_dang_tien", "item.nam_viet_km3_fill_v_5_hoa", "item.nam_viet_km4_fill_2x2_hoa", "item.nam_viet_km5_dn_hoa_1x1_0", "item.nam_viet_km_r2a_02", "item.nam_viet_km_r2a_33", "item.nam_viet_km_r2b_67", "item.nam_viet_km_tan_vien_ngu_thu_tien_an"], "nv_icon_038.webp": ["item.nam_viet_ds_che_tan_cuong_thai_nguyen", "item.nam_viet_ds_tien_tra_yen_tu_8"], "nv_icon_039.webp": ["item.nam_viet_dd_pk_tien_phong_bo_van_ly_oa", "item.nam_viet_km7_tu_tuong_bien_di_p4"], "nv_icon_040.webp": ["item.nam_viet_km1_luyen_khi_thach_bich_ngoc_khue", "item.nam_viet_km5_tho_nhac_p2", "item.nam_viet_km7_hon_nguyen_vo_sac_p4", "item.nam_viet_km_r3_252"], "nv_icon_041.webp": ["item.nam_viet_dp_phu_tang_hinh_ho_tay", "item.nam_viet_km0_thiet_huyet_linh_dinh_chan_quyet", "item.nam_viet_km1_fill_q_5_kim", "item.nam_viet_km2_fill_1x2_kim", "item.nam_viet_km3_fill_2x1_loi", "item.nam_viet_km3_mau_t_4_cp", "item.nam_viet_km4_kiem_cot_bo_p5", "item.nam_viet_km4_tam_kim_phong_loi_2", "item.nam_viet_km5_kim_kiem_p3", "item.nam_viet_km6_nam_viet_tran_quoc_p1", "item.nam_viet_km7_thien_kiem_vo_cuc_p1", "item.nam_viet_km8_thai_bach_kiem_p1", "item.nam_viet_km_f3_55", "item.nam_viet_km_f5_20", "item.nam_viet_km_r2c_22", "item.nam_viet_km_r3_189", "item.nam_viet_km_r3_331"], "nv_icon_042.webp": ["item.nam_viet_tp_xe_hac_giay_yen_tu"], "nv_icon_043.webp": ["item.nam_viet_bm_linh_quy_tran_hai_an", "item.nam_viet_hk_pk_moc_phap_cg7_a", "item.nam_viet_km1_fill_3x1_moc", "item.nam_viet_km4_fill_3x1_bang", "item.nam_viet_km5_tam_thuy_bang_am_11", "item.nam_viet_km_nam_hai_bang_long_an", "item.nam_viet_km_r2d_79", "item.nam_viet_km_r3_170", "item.nam_viet_km_r3_262", "item.nam_viet_km_r3_318"], "nv_icon_044.webp": ["item.nam_viet_pt_liet_khong_than_si"], "nv_icon_045.webp": ["item.nam_viet_bm_lac_long_giao_kinh", "item.nam_viet_hk_pk_ma_cg8_b", "item.nam_viet_km1_fill_plus_5_loi", "item.nam_viet_km3_fill_t_5_loi", "item.nam_viet_km4_mau_q_5_pk", "item.nam_viet_km6_ho_phach_am_hon_p2", "item.nam_viet_km8_dan_mach_hoa_l_5_159", "item.nam_viet_km_r2e_39", "item.nam_viet_km_r3_168"], "nv_icon_046.webp": ["item.nam_viet_bao_do_manh_3", "item.nam_viet_dp_giai_doc_u_minh_phuong", "item.nam_viet_dp_phu_tran_ma_van_kiep", "item.nam_viet_km1_canh_kim_ngu_hanh_ky_bi_luc", "item.nam_viet_km1_fill_s_4_phong", "item.nam_viet_km2_fill_s_4_kim", "item.nam_viet_km3_fill_3x1_kim", "item.nam_viet_km3_song_kim_loi_2", "item.nam_viet_km4_kim_kiem_p1", "item.nam_viet_km4_tam_kim_tho_hoa_0", "item.nam_viet_km5_mau_1x1_cp", "item.nam_viet_km6_nam_viet_tran_quoc_p5", "item.nam_viet_km7_tu_tuong_bien_di_p3", "item.nam_viet_km8_thien_kiem_vo_cuc_p1", "item.nam_viet_km_f4_37", "item.nam_viet_km_f5_46", "item.nam_viet_km_r2c_36"], "nv_icon_047.webp": ["item.nam_viet_dc_cuu_cung_tran_ky_7", "item.nam_viet_dd_pk_bat_quai_tran_ky", "item.nam_viet_hk_pk_tran_cg5_b", "item.nam_viet_km2_fill_l_4_phong", "item.nam_viet_km5_fill_l_5_vo_sac", "item.nam_viet_km6_hon_nguyen_vo_sac_p2", "item.nam_viet_km7_vosac_1x3", "item.nam_viet_km_r2b_21", "item.nam_viet_km_r2c_17"], "nv_icon_048.webp": ["item.nam_viet_dd_pk_hu_cuu_long_thuy_an", "item.nam_viet_hk_pk_ngu_thu_cg7_a", "item.nam_viet_km1_fill_f_5_moc", "item.nam_viet_km4_fill_f_5_kim", "item.nam_viet_km5_tam_thuy_bang_am_3", "item.nam_viet_km_r2a_11", "item.nam_viet_km_r2d_93", "item.nam_viet_km_r3_178", "item.nam_viet_km_r3_270", "item.nam_viet_km_r3_320"], "nv_icon_049.webp": ["item.nam_viet_chu_tuoc_nam_hai_dinh", "item.nam_viet_dc_thai_cuc_dan_dinh", "item.nam_viet_hk_pk_doc_cg6_a", "item.nam_viet_hk_pk_tho_phap_cg6_a", "item.nam_viet_km0_so_nhap_thai_duong_liet_hoa_phien", "item.nam_viet_km1_luyen_khi_linh_dang_linh_ho_lo", "item.nam_viet_km2_fill_v_5_tho", "item.nam_viet_km3_fill_p_5_vo_sac", "item.nam_viet_km4_tho_nhac_p4", "item.nam_viet_km5_song_moc_am_5", "item.nam_viet_km7_dan_mach_bang_l_3_153", "item.nam_viet_km_r2a_06", "item.nam_viet_km_r2c_06", "item.nam_viet_km_r2d_97", "item.nam_viet_km_r3_056", "item.nam_viet_van_linh_ho_thien_dinh"], "nv_icon_050.webp": ["item.nam_viet_db_linh_son_ngu_nhac_kinh", "item.nam_viet_hk_pk_ma_huyet_cg8_b", "item.nam_viet_km1_fill_s_4_kim", "item.nam_viet_km3_fill_u_5_phong", "item.nam_viet_km5_dn_am_1x3_1", "item.nam_viet_km6_phong_f_5_135", "item.nam_viet_km8_moc_hoa_loi_p_5_115", "item.nam_viet_km_r2e_64", "item.nam_viet_km_r3_174"], "nv_icon_051.webp": ["item.nam_viet_db_hoang_sa_dinh_hai_chau", "item.nam_viet_dc_hu_khong_dan_lo", "item.nam_viet_dc_tien_tuyen_ho_lo_8", "item.nam_viet_hk_pk_hoa_phap_cg7_a", "item.nam_viet_hk_pk_tho_phap_cg7_a", "item.nam_viet_km0_thach_bich_song_mach_ngang_dia_hoang_dinh", "item.nam_viet_km1_quy_nhat_thien_tru_chan_nguyen_dinh", "item.nam_viet_km2_fill_z_4_hoa", "item.nam_viet_km3_thiet_hoang_bo_p2", "item.nam_viet_km4_vo_cuc_p2", "item.nam_viet_km5_song_moc_hoa_19", "item.nam_viet_km7_huyen_minh_han_ngoc_p2", "item.nam_viet_km_r2a_13", "item.nam_viet_km_r2c_14", "item.nam_viet_km_r3_002", "item.nam_viet_km_r3_062"], "nv_icon_052.webp": ["item.nam_viet_dd_phu_huyen_thien_hoi_xuan", "item.nam_viet_phu_thien_co_tam_bao", "item.nam_viet_pl_u_minh_toa_hon_phu"], "nv_icon_053.webp": ["item.nam_viet_dh_u_minh_co_diem"], "nv_icon_054.webp": ["item.nam_viet_dd_cp_hu_hop_hoan_mong_hoa_quyet", "item.nam_viet_hk_cp_am_cg6_a", "item.nam_viet_hk_cp_am_cg7_a", "item.nam_viet_hk_cp_dan_cg5_a", "item.nam_viet_hk_cp_ma_cg5_a", "item.nam_viet_hk_cp_ngu_thu_cg8_a", "item.nam_viet_hk_cp_tran_cg7_a", "item.nam_viet_km0_huyen_thuy_thanh_long_trao_thuy_kinh", "item.nam_viet_km0_so_nhap_tich_diet_an_tuc_quyet", "item.nam_viet_km1_fill_f_5_bang", "item.nam_viet_km1_fill_plus_5_bang", "item.nam_viet_km1_fill_y_5_kim", "item.nam_viet_km1_luyen_khi_han_nguc_bang_kinh", "item.nam_viet_km1_u_minh_ban_xa_da_hanh_luc", "item.nam_viet_km2_fill_2x1_thuy", "item.nam_viet_km2_fill_s_4_bang", "item.nam_viet_km2_quy_coc_tu_tuong_phuong_am_hon_quyet", "item.nam_viet_km3_bang_ngoc_p1", "item.nam_viet_km3_fill_3x1_am", "item.nam_viet_km3_fill_v_5_bang", "item.nam_viet_km3_song_thuy_am_8", "item.nam_viet_km4_dn_thuy_1x1_0", "item.nam_viet_km4_fill_s_4_am", "item.nam_viet_km4_mau_t_5_cp", "item.nam_viet_km4_song_moc_thuy_18", "item.nam_viet_km5_fill_3x1_bang", "item.nam_viet_km5_mau_2x2_cp", "item.nam_viet_km5_song_thuy_am_8", "item.nam_viet_km6_bach_long_hai_trieu_p1", "item.nam_viet_km6_huyen_minh_han_ngoc_p1", "item.nam_viet_km6_thien_kiem_vo_cuc_p3", "item.nam_viet_km7_bang_phong_p_5_116", "item.nam_viet_km7_phong_am_v_5_126", "item.nam_viet_km8_bach_long_hai_trieu_p1", "item.nam_viet_km8_dan_mach_phong_1x3_154", "item.nam_viet_km8_thien_kiem_vo_cuc_p3", "item.nam_viet_km_f1_54", "item.nam_viet_km_f2_39", "item.nam_viet_km_f3_05", "item.nam_viet_km_f3_38", "item.nam_viet_km_f5_29", "item.nam_viet_km_r2a_26", "item.nam_viet_km_r2d_03", "item.nam_viet_km_r2d_30", "item.nam_viet_km_r2d_54", "item.nam_viet_km_r2d_71", "item.nam_viet_km_r3_121", "item.nam_viet_km_r3_144", "item.nam_viet_km_r3_209", "item.nam_viet_km_r3_231", "item.nam_viet_km_truong_sa_han_hai_quyet", "item.nam_viet_nh_cuu_dinh_son_ha_dao_kinh", "item.nam_viet_nh_hoang_lien_tran_nhac_kinh", "item.nam_viet_bt_truc_co_thuy_tran_quyet"], "nv_icon_055.webp": ["item.nam_viet_hk_pk_am_cg8_b", "item.nam_viet_hk_pk_moc_phap_cg8_b", "item.nam_viet_km1_luyen_khi_bang_tam_bang_tam_kinh", "item.nam_viet_km3_tho_nhac_p2", "item.nam_viet_km5_fill_1x2_am", "item.nam_viet_km7_dan_mach_hoa_l_3_141", "item.nam_viet_km8_moc_hoa_tho_l_5_127", "item.nam_viet_km_r3_176", "item.nam_viet_nh_dong_thau_ho_tam_kinh", "item.nam_viet_tb_hon_nguyen_dai_tu_linh", "item.nam_viet_tb_tan_linh_hu_vo_tran"], "nv_icon_056.webp": ["item.nam_viet_cb_cuu_chau_van_ly_do", "item.nam_viet_hk_pk_loi_phap_cg5_b", "item.nam_viet_km2_fill_plus_5_tho", "item.nam_viet_km2_thien_loi_thanh_long_trao_loi_linh_chau", "item.nam_viet_km4_fill_2x1_moc", "item.nam_viet_km7_am_q_5_119", "item.nam_viet_km8_vosac_1x2", "item.nam_viet_km_f5_07", "item.nam_viet_km_r2e_07", "item.nam_viet_km_r3_130"], "nv_icon_057.webp": ["item.nam_viet_dd_cp_hu_hoa_diem_luyen_dan_quyet", "item.nam_viet_dd_cp_tien_cuu_phuong_phong_than_quyet", "item.nam_viet_dp_tran_bach_dang_thuy", "item.nam_viet_hk_cp_am_phap_cg6_a", "item.nam_viet_hk_cp_ma_cg8_a", "item.nam_viet_km1_co_kiem_tam_tai_ngang_kiem_dien", "item.nam_viet_km1_fill_t_5_tho", "item.nam_viet_km2_fill_z_4_kim", "item.nam_viet_km3_fill_f_5_kim", "item.nam_viet_km3_song_kim_phong_0", "item.nam_viet_km4_kim_kiem_p3", "item.nam_viet_km4_tam_kim_tho_hoa_8", "item.nam_viet_km5_song_kim_tho_16", "item.nam_viet_km6_thanh_de_truong_sinh_p1", "item.nam_viet_km8_dan_mach_kim_1x1_138", "item.nam_viet_km_f2_12", "item.nam_viet_km_f4_38", "item.nam_viet_km_f5_48", "item.nam_viet_km_r2c_42", "item.nam_viet_nh_cuu_thien_thang_phong_tien_kinh", "item.nam_viet_pm_cuu_vi_thien_ho_kinh"], "nv_icon_058.webp": ["item.nam_viet_bm_van_xuan_huyen_bang_kiem", "item.nam_viet_hk_pk_kiem_cg7_b", "item.nam_viet_km1_fill_1x3_phong", "item.nam_viet_km2_fill_u_5_kim", "item.nam_viet_km3_song_kim_phong_15", "item.nam_viet_km4_mau_3x1_pk", "item.nam_viet_km5_mau_t_4_pk", "item.nam_viet_km7_loi_bang_phong_u_5_121", "item.nam_viet_km8_kim_moc_hoa_i_5_131", "item.nam_viet_tb_bach_hac_thanh_suong"], "nv_icon_059.webp": ["item.nam_viet_hk_pk_bang_phap_cg6_b", "item.nam_viet_hk_pk_khi_cg7_a", "item.nam_viet_km3_fill_f_5_vo_sac", "item.nam_viet_km7_bach_long_hai_trieu_p2", "item.nam_viet_km_r3_013"], "nv_icon_060.webp": ["item.nam_viet_bach_dang_han_giang_kinh", "item.nam_viet_dd_cp_tien_vo_cuc_dao_tam_an", "item.nam_viet_hk_cp_am_sat_cg5_a", "item.nam_viet_hk_cp_hoa_phap_cg5_a", "item.nam_viet_hk_cp_hoa_phap_cg7_a", "item.nam_viet_hk_cp_ma_huyet_cg7_a", "item.nam_viet_km0_so_nhap_hoa_lan_hoa_quyet", "item.nam_viet_km2_fill_l_5_hoa", "item.nam_viet_km3_fill_1x2_hoa", "item.nam_viet_km3_song_hoa_tho_10", "item.nam_viet_km4_hoa_diem_p1", "item.nam_viet_km4_mau_y_5_cp", "item.nam_viet_km5_fill_2x1_hoa", "item.nam_viet_km6_dan_mach_hoa_1x1_150", "item.nam_viet_km8_cuu_tieu_than_loi_p3", "item.nam_viet_km_f1_40", "item.nam_viet_km_f3_06", "item.nam_viet_km_f3_40", "item.nam_viet_km_f5_35", "item.nam_viet_km_lac_viet_bat_diet_the_kinh", "item.nam_viet_km_r2b_24", "item.nam_viet_km_r3_129", "item.nam_viet_nh_thai_bach_canh_kim_tien_kinh", "item.nam_viet_pm_co_viet_huyet_hai_ma_kinh", "item.nam_viet_pm_huyet_sat_tam_quyet", "item.nam_viet_pm_thien_trung_doc_kinh"], "nv_icon_061.webp": ["item.nam_viet_dd_pk_tien_thien_kiep_loi_an", "item.nam_viet_hk_pk_ngu_thu_cg7_b", "item.nam_viet_km1_fill_l_5_phong", "item.nam_viet_km4_fill_u_5_thuy", "item.nam_viet_km5_vo_cuc_p4", "item.nam_viet_km_r2b_23", "item.nam_viet_km_r2e_44", "item.nam_viet_km_r3_180", "item.nam_viet_km_r3_279", "item.nam_viet_km_r3_323"], "nv_icon_062.webp": ["item.nam_viet_bm_phoi_chu_sa_hoa_linh", "item.nam_viet_bm_tan_vien_bach_ngoc_but", "item.nam_viet_hk_pk_quy_cg5_b", "item.nam_viet_km2_fill_z_4_moc", "item.nam_viet_km4_fill_j_4_moc", "item.nam_viet_km6_dan_mach_bang_l_3_153", "item.nam_viet_km_r2c_29", "item.nam_viet_km_r2c_35", "item.nam_viet_km_r3_042", "item.nam_viet_km_r3_281"], "nv_icon_063.webp": ["item.nam_viet_km1_luyen_khi_thuy_trieu_long_lan_thuan", "item.nam_viet_km5_tho_nhac_p4", "item.nam_viet_km8_chu_tuoc_dan_hoa_p4", "item.nam_viet_km_r3_254"], "nv_icon_064.webp": ["item.nam_viet_dd_pk_tien_xich_diem_than_thuong", "item.nam_viet_km0_luu_thuy_tam_tai_doc_ngoc_doi", "item.nam_viet_km1_fill_l_4_kim", "item.nam_viet_km2_hoa_lan_huyen_vu_giac_dan_lo", "item.nam_viet_km3_thuy_trieu_p2", "item.nam_viet_km5_fill_i_5_hoa", "item.nam_viet_km6_kim_moc_hoa_i_5_131", "item.nam_viet_km_r2d_02", "item.nam_viet_bt_nguyen_anh_dinh_hai_thuong"], "nv_icon_065.webp": ["item.nam_viet_tp_trung_ga_chin_cua"], "nv_icon_066.webp": ["item.nam_viet_ds_yen_sao_cu_lao_cham"], "nv_icon_067.webp": ["item.nam_viet_hk_pk_bang_phap_cg8_a", "item.nam_viet_km1_fill_3x1_loi", "item.nam_viet_km2_liet_duong_phuong_duc_xich_viem_luan", "item.nam_viet_km5_fill_t_5_hoa", "item.nam_viet_km7_hoa_1x1_81", "item.nam_viet_nh_phong_van_hoan_vu_luan"], "nv_icon_068.webp": ["item.nam_viet_hk_pk_am_cg6_b", "item.nam_viet_hk_pk_dan_cg6_b", "item.nam_viet_hk_pk_khoi_loi_cg5_a", "item.nam_viet_km3_fill_q_5_moc", "item.nam_viet_km7_cuu_u_van_doc_p2", "item.nam_viet_km_r3_019"], "nv_icon_069.webp": ["item.nam_viet_quan_luong_dan", "item.nam_viet_tra_thach_thuy"], "nv_icon_070.webp": ["item.nam_viet_dd_cp_dao_dai_phong_van_dao_quyet", "item.nam_viet_dd_cp_hu_nam_hai_phong_van_kinh", "item.nam_viet_dd_cp_tien_dong_hai_thuy_than_kinh", "item.nam_viet_dd_cp_van_kiep_tran_phu_luc", "item.nam_viet_dm_mt_hoa_lu_long_quyen", "item.nam_viet_dm_mt_thien_co_van_tuong", "item.nam_viet_dm_mt_u_minh_doc_kinh", "item.nam_viet_hk_cp_dan_cg7_a", "item.nam_viet_hk_cp_hop_hoan_cg6_a", "item.nam_viet_hk_cp_nho_cg5_a", "item.nam_viet_km4_phong_van_p1", "item.nam_viet_km_f3_09", "item.nam_viet_km_minh_phu_am_sat_chan_kinh", "item.nam_viet_km_nhi_ha_thuy_long_quyet", "item.nam_viet_km_r3_133", "item.nam_viet_pm_yen_tu_thien_tam_quyet", "item.nam_viet_bt_ket_dan_kinh_lang_kinh"], "nv_icon_071.webp": ["item.nam_viet_dd_pk_hu_hong_ha_thuy_chau", "item.nam_viet_hk_pk_ma_cg7_b", "item.nam_viet_km2_fill_q_5_bang", "item.nam_viet_km3_fill_j_4_bang", "item.nam_viet_km4_fill_t_4_phong", "item.nam_viet_km7_dan_mach_loi_p_5_161", "item.nam_viet_km8_vosac_1x3", "item.nam_viet_km_r2c_08", "item.nam_viet_km_r2e_24", "item.nam_viet_km_r3_134"], "nv_icon_072.webp": ["item.nam_viet_bm_dong_son_loi_co", "item.nam_viet_km1_fill_2x1_thuy", "item.nam_viet_km1_fill_q_5_phong", "item.nam_viet_km2_truc_co_dia_hoa_chu_tuoc_linh", "item.nam_viet_km3_phong_van_p2", "item.nam_viet_km5_fill_v_5_vo_sac", "item.nam_viet_km6_moc_hoa_loi_p_5_115", "item.nam_viet_km6_vosac_f_5", "item.nam_viet_km7_lac_viet_hoang_co_p3", "item.nam_viet_mr_ma_thien_ma_cuu_khuc_cam"], "nv_icon_073.webp": ["item.nam_viet_dd_tru_vat_hong_hoang_bao_am", "item.nam_viet_mr_tru_vat_hop_son_mai_ha_noi", "item.nam_viet_thien_co_bao_hap", "item.nam_viet_tv_hop_the_can_khon_ho_lo"], "nv_icon_074.webp": ["item.nam_viet_dd_phu_thai_co_tran_tien"], "nv_icon_075.webp": ["item.nam_viet_ds_ruou_lang_van"], "nv_icon_076.webp": ["item.nam_viet_bm_bach_ma_van_hai_chung", "item.nam_viet_km2_truc_co_canh_kim_kim_tram", "item.nam_viet_km6_lac_viet_hoang_co_p2"], "nv_icon_077.webp": ["item.nam_viet_hk_pk_am_sat_cg6_b", "item.nam_viet_km_hoang_lien_thiet_uy"], "nv_icon_078.webp": ["item.nam_viet_cb_lac_hong_tran_the_kiem", "item.nam_viet_hk_pk_kiem_cg8_a", "item.nam_viet_km1_fill_3x1_phong", "item.nam_viet_km2_fill_v_5_kim", "item.nam_viet_km3_song_kim_tho_1", "item.nam_viet_km4_mau_l_3_pk", "item.nam_viet_km5_song_kim_phong_15", "item.nam_viet_km7_thai_bach_kiem_p2", "item.nam_viet_km8_lac_viet_hoang_co_p2", "item.nam_viet_tb_tuyet_anh_tram_phong"], "nv_icon_079.webp": ["item.nam_viet_hk_pk_doc_cg6_b", "item.nam_viet_hk_pk_khoi_loi_cg7_a", "item.nam_viet_km3_fill_v_5_moc", "item.nam_viet_km7_ho_phach_am_hon_p2", "item.nam_viet_km_r3_026"], "nv_icon_080.webp": ["item.nam_viet_bm_bach_viet_thanh_phong_phien", "item.nam_viet_km0_so_nhap_thien_phong_phong_linh_doi", "item.nam_viet_km2_fill_t_5_bang", "item.nam_viet_km3_song_hoa_phong_11", "item.nam_viet_nh_bach_ngoc_bang_phien"], "nv_icon_081.webp": ["item.nam_viet_hk_pk_am_phap_cg7_a", "item.nam_viet_hk_pk_nho_cg7_a", "item.nam_viet_km1_hon_nguyen_ngu_hanh_ky_hu_khong_kinh", "item.nam_viet_km4_mau_i_4_pk", "item.nam_viet_km6_moc_thuy_hoa_3x1_95", "item.nam_viet_km_r2b_43", "item.nam_viet_km_r3_038", "item.nam_viet_km_r3_186", "item.nam_viet_km_r3_287", "item.nam_viet_km_r3_325"], "nv_icon_082.webp": ["item.nam_viet_db_cuu_long_thien_dao_kiem", "item.nam_viet_hk_pk_kiem_cg8_b", "item.nam_viet_km1_fill_3x1_vo_sac", "item.nam_viet_km2_nam_minh_tam_tai_doc_hoa_ho_lo", "item.nam_viet_km4_bang_ngoc_p2", "item.nam_viet_km4_mau_u_5_pk", "item.nam_viet_km6_chu_tuoc_dan_hoa_p2", "item.nam_viet_km7_thien_kiem_vo_cuc_p2", "item.nam_viet_km8_lac_viet_hoang_co_p3", "item.nam_viet_pt_phong_loi_phi_kiem_6", "item.nam_viet_thuan_thien_kiem"], "nv_icon_083.webp": ["item.nam_viet_dm_tq_hoang_sa_thach_tran", "item.nam_viet_nl_hon_don_hu_khong_thach", "item.nam_viet_tq_huyet_nguyet_tram_long", "item.nam_viet_tq_vo_hinh_thien_chu"], "nv_icon_084.webp": ["item.nam_viet_tb_hu_khong_tu_linh_tran", "item.nam_viet_tp_tran_bat_quai_co_loa", "item.nam_viet_tv_nam_hai_than_loi_van"], "nv_icon_085.webp": ["item.nam_viet_db_phu_dong_thiet_kiem", "item.nam_viet_km0_chan_thien_khuc_xich_kinh_loi_co", "item.nam_viet_km1_fill_z_4_kim", "item.nam_viet_km2_thai_duong_ngu_hanh_nghich_ky_chu_tuoc_linh", "item.nam_viet_km4_dn_kim_3x1_1", "item.nam_viet_km4_song_kim_phong_15", "item.nam_viet_km6_dan_mach_thuy_p_5_149", "item.nam_viet_km7_thien_kiem_vo_cuc_p4", "item.nam_viet_km8_thai_bach_kiem_p2", "item.nam_viet_thuong_lam_truc_kiem"], "nv_icon_086.webp": ["item.nam_viet_dd_di_hoa_nam_hai_tien_diem", "item.nam_viet_dh_bien_dong_thuy_viem", "item.nam_viet_dh_chu_dang_dia_hoa", "item.nam_viet_dh_hoang_lien_tinh_viem", "item.nam_viet_dh_hon_don_tien_hoa", "item.nam_viet_dh_huyen_bang_lanh_hoa", "item.nam_viet_dh_phuong_hoang_niet_ban_hoa", "item.nam_viet_dh_thai_duong_tien_diem", "item.nam_viet_dh_thien_loi_tu_hoa", "item.nam_viet_mr_di_hoa_lac_hong_tien_diem", "item.nam_viet_mr_di_hoa_ngu_hanh_chan_hoa", "item.nam_viet_mr_di_hoa_nui_lua_chu_dang_ya", "item.nam_viet_mr_di_hoa_tram_huong_linh_diem", "item.nam_viet_nt_nam_hai_chan_hoa"], "nv_icon_087.webp": ["item.nam_viet_hk_pk_hoa_phap_cg5_a", "item.nam_viet_km1_cuu_tieu_thanh_long_trao_loi_linh_chau", "item.nam_viet_km1_fill_s_4_thuy", "item.nam_viet_km2_loi_am_song_mach_ngang_chan_thien_kinh", "item.nam_viet_km4_dn_hoa_1x1_0", "item.nam_viet_km5_fill_s_4_kim", "item.nam_viet_km6_kim_moc_hoa_z_4_113", "item.nam_viet_km_r2d_62"], "nv_icon_088.webp": ["item.nam_viet_dd_pk_bach_viet_thanh_kiem", "item.nam_viet_km0_cuu_am_linh_dinh_suong_tinh_chau", "item.nam_viet_km1_luyen_khi_canh_kim_kim_tram", "item.nam_viet_km2_thien_phong_linh_dinh_vo_anh_cham", "item.nam_viet_km4_fill_f_5_am", "item.nam_viet_km5_fill_3x1_phong", "item.nam_viet_km6_kim_thuy_hoa_f_5_133", "item.nam_viet_km7_thuy_tho_loi_l_4_105", "item.nam_viet_km8_thien_kiem_vo_cuc_p2"], "nv_icon_089.webp": ["item.nam_viet_dd_pk_hu_bach_dieu_vu_phien", "item.nam_viet_km0_so_nhap_tuyet_linh_tuyet_hoa_phien", "item.nam_viet_km2_fill_v_5_bang", "item.nam_viet_km4_dn_phong_1x1_0", "item.nam_viet_pm_tram_huong_tinh_phien"], "nv_icon_090.webp": ["item.nam_viet_dd_cp_dao_thuy_nguyen_dao_kinh", "item.nam_viet_dd_cp_dao_van_loi_dao_kinh", "item.nam_viet_dd_cp_tien_hong_hoang_vo_sac_kinh", "item.nam_viet_dp_tran_bat_quai_co_loa", "item.nam_viet_hk_cp_hoa_phap_cg6_a", "item.nam_viet_hk_cp_khoi_loi_cg7_a", "item.nam_viet_hk_cp_phu_cg5_a", "item.nam_viet_hk_cp_phu_cg6_a", "item.nam_viet_hk_cp_phu_cg7_a", "item.nam_viet_hk_cp_phu_cg8_a", "item.nam_viet_hk_cp_the_cg5_a", "item.nam_viet_km1_fill_2x1_hoa", "item.nam_viet_km1_suong_hoa_song_mach_doc_bang_kinh", "item.nam_viet_km2_fill_p_5_hoa", "item.nam_viet_km3_fill_2x2_hoa", "item.nam_viet_km4_dn_hoa_l_3_1", "item.nam_viet_km4_mau_1x3_cp", "item.nam_viet_km5_fill_j_4_hoa", "item.nam_viet_km6_dan_mach_hoa_2x2_168", "item.nam_viet_km6_tho_loi_1x2_86", "item.nam_viet_km8_dan_mach_hoa_1x1_150", "item.nam_viet_km_f1_48", "item.nam_viet_km_f4_02", "item.nam_viet_km_f5_36", "item.nam_viet_km_f5_53", "item.nam_viet_km_r2d_94", "item.nam_viet_mr_thi_co_mo_truyen", "item.nam_viet_nh_thanh_moc_hoi_xuan_quyet", "item.nam_viet_nh_thien_kim_tram_ma_kinh", "item.nam_viet_pm_van_doc_phat_no_dao_kinh"], "nv_icon_091.webp": ["item.nam_viet_hoan_hon_phuc_mach_dan", "item.nam_viet_bt_luyen_hu_tam_huyet_dan", "item.nam_viet_bt_luyen_hu_thuy_linh_dan", "item.nam_viet_bt_hop_the_chien_hon_dan"], "nv_icon_092.webp": ["item.nam_viet_dd_cp_dao_linh_son_hoa_tho_kinh", "item.nam_viet_dp_tran_linh_nam_tu_linh", "item.nam_viet_hk_cp_hoa_phap_cg8_a", "item.nam_viet_hk_cp_kiem_cg5_a", "item.nam_viet_hk_cp_the_cg7_a", "item.nam_viet_hoa_son_tich_duong_quyet", "item.nam_viet_km1_fill_2x2_moc", "item.nam_viet_km1_tich_lich_kim_ngu_mach_lien_chau_chan_quyet", "item.nam_viet_km2_fill_t_5_hoa", "item.nam_viet_km3_fill_j_4_hoa", "item.nam_viet_km4_fill_i_5_hoa", "item.nam_viet_km4_mau_p_5_cp", "item.nam_viet_km5_hoa_diem_p1", "item.nam_viet_km6_nam_viet_tran_quoc_p3", "item.nam_viet_km6_tho_loi_s_4_112", "item.nam_viet_km8_dan_mach_hoa_2x2_168", "item.nam_viet_km_f2_20", "item.nam_viet_km_f4_03", "item.nam_viet_km_f5_58", "item.nam_viet_km_f5_72", "item.nam_viet_km_r2e_50", "item.nam_viet_km_thanh_long_kiem_tam"], "nv_icon_093.webp": ["item.nam_viet_dp_tran_ngu_hanh_son", "item.nam_viet_hk_cp_kiem_cg6_a", "item.nam_viet_hk_cp_phat_cg7_a", "item.nam_viet_hk_cp_the_cg8_a", "item.nam_viet_km1_luyen_khi_chu_tuoc_viem_kinh", "item.nam_viet_km2_am_anh_bach_ho_trao_an_tuc_quyet", "item.nam_viet_km2_fill_u_5_hoa", "item.nam_viet_km3_hoa_diem_p1", "item.nam_viet_km4_fill_q_5_hoa", "item.nam_viet_km4_mau_t_4_cp", "item.nam_viet_km5_mau_t_4_cp", "item.nam_viet_km6_tho_phong_am_z_4_114", "item.nam_viet_km7_chu_tuoc_dan_hoa_p1", "item.nam_viet_km8_nam_viet_tran_quoc_p3", "item.nam_viet_km_f2_49", "item.nam_viet_km_f4_18", "item.nam_viet_km_f5_66", "item.nam_viet_km_r2a_27", "item.nam_viet_km_r3_321"], "nv_icon_094.webp": ["item.nam_viet_bm_con_lon_huyen_hai_kinh", "item.nam_viet_hk_pk_the_cg6_a", "item.nam_viet_km1_chan_thien_truong_long_loi_cong_chuy", "item.nam_viet_km3_dn_kim_1x3_1", "item.nam_viet_km4_dn_moc_1x1_0", "item.nam_viet_km6_dan_mach_kim_l_3_165", "item.nam_viet_km7_tu_tuong_bien_di_p5", "item.nam_viet_km_r2d_87", "item.nam_viet_pm_am_ti_khoc_tang_bong"], "nv_icon_095.webp": ["item.nam_viet_dd_pk_hu_phat_mon_kim_cuong_xu", "item.nam_viet_hk_pk_tho_phap_cg8_a", "item.nam_viet_km1_fill_t_4_tho", "item.nam_viet_km3_dn_vo_sac_1x1_0", "item.nam_viet_km4_fill_i_5_tho", "item.nam_viet_km6_kim_thuy_tho_t_5_129", "item.nam_viet_km8_kim_moc_hoa_z_4_113", "item.nam_viet_km_r2e_08", "item.nam_viet_pm_moc_ngu_tinh_tam_chuy"], "nv_icon_096.webp": ["item.nam_viet_hk_pk_bang_phap_cg7_b", "item.nam_viet_hk_pk_nho_cg7_b", "item.nam_viet_km1_luyen_khi_ban_nguyen_linh_quy_boi", "item.nam_viet_km4_mau_l_4_pk", "item.nam_viet_km6_moc_thuy_hoa_i_4_103", "item.nam_viet_km_r2b_53", "item.nam_viet_km_r3_054", "item.nam_viet_km_r3_188", "item.nam_viet_km_r3_289", "item.nam_viet_km_r3_328"], "nv_icon_097.webp": ["item.nam_viet_bm_phoi_thien_dao_uan_linh", "item.nam_viet_hk_pk_ma_cg5_a", "item.nam_viet_km2_fill_l_4_hoa", "item.nam_viet_km4_fill_v_5_am", "item.nam_viet_km8_tho_loi_2x1_89"], "nv_icon_098.webp": ["item.nam_viet_pt_hoang_sa_hai_long_chu"], "nv_icon_099.webp": ["item.nam_viet_hk_pk_phong_phap_cg5_b"], "nv_icon_100.webp": ["item.nam_viet_km2_fill_1x3_tho", "item.nam_viet_km2_truc_co_thai_bach_chien_qua", "item.nam_viet_km6_tho_bang_phong_l_3_99"], "nv_icon_101.webp": ["item.nam_viet_ds_sam_ngoc_linh_dai_ngan", "item.nam_viet_ld_bach_hoa_tien_lo", "item.nam_viet_ld_phu_quoc_ho_phach_qua"], "nv_icon_102.webp": ["item.nam_viet_phu_tinh_than_so_nhap", "item.nam_viet_pl_cuu_linh_ho_menh_phu"], "nv_icon_103.webp": ["item.nam_viet_hk_pk_bang_phap_cg7_a", "item.nam_viet_km0_hau_tho_khuc_xich_tran_son_bi", "item.nam_viet_km1_linh_dang_ngu_hanh_ky_moc_truong", "item.nam_viet_km3_fill_i_5_moc", "item.nam_viet_km4_fill_l_3_tho", "item.nam_viet_km6_nam_viet_tran_quoc_p4", "item.nam_viet_km8_nam_viet_tran_quoc_p4", "item.nam_viet_km_r2e_12", "item.nam_viet_tb_kim_o_phuc_ma"], "nv_icon_104.webp": ["item.nam_viet_ds_tra_sen_ho_tay"], "nv_icon_105.webp": ["item.nam_viet_hk_pk_hop_hoan_cg5_b", "item.nam_viet_hk_pk_khoi_loi_cg8_a", "item.nam_viet_km3_mau_i_5_pk", "item.nam_viet_km8_dan_mach_bang_l_3_153", "item.nam_viet_km_r3_028"], "nv_icon_106.webp": ["item.nam_viet_hk_pk_bang_phap_cg6_a", "item.nam_viet_km1_cuc_duong_thong_thien_truc_liet_hoa_phien", "item.nam_viet_km2_lang_phong_bach_ho_trao_thanh_phong_phien", "item.nam_viet_km4_mau_2x1_pk", "item.nam_viet_pm_tu_la_huyet_phien"], "nv_icon_107.webp": ["item.nam_viet_hk_lenh_cg7"], "nv_icon_108.webp": ["item.nam_viet_ds_mat_ong_rung_u_minh"], "nv_icon_109.webp": ["item.nam_viet_ds_banh_pia_sen_vang"], "nv_icon_110.webp": ["item.nam_viet_dd_pk_hu_tuyet_ngoc_nhu_y", "item.nam_viet_km1_fill_u_5_hoa", "item.nam_viet_km1_thien_loi_phuong_duc_loi_am_an", "item.nam_viet_km3_fill_y_5_moc", "item.nam_viet_km4_fill_1x2_loi", "item.nam_viet_km4_mau_v_5_pk", "item.nam_viet_km5_mau_y_5_pk", "item.nam_viet_km6_thien_kiem_vo_cuc_p2", "item.nam_viet_km7_moc_thuy_bang_v_5_125", "item.nam_viet_km8_chu_tuoc_dan_hoa_p2", "item.nam_viet_mr_the_kiem_thanh_giong_giap"], "nv_icon_111.webp": ["item.nam_viet_hk_pk_kim_phap_cg5_a", "item.nam_viet_km1_fill_y_5_loi", "item.nam_viet_km2_fill_1x3_bang", "item.nam_viet_km3_fill_y_5_vo_sac", "item.nam_viet_km4_fill_2x1_loi", "item.nam_viet_km4_mau_y_5_pk", "item.nam_viet_km5_thiet_hoang_bo_p2", "item.nam_viet_km7_dan_mach_hoa_l_5_159", "item.nam_viet_km7_moc_thuy_hoa_q_5_117", "item.nam_viet_km8_kim_bang_phong_t_4_109", "item.nam_viet_mr_thi_thiet_giap_quan"], "nv_icon_112.webp": ["item.nam_viet_dp_tran_van_kiep_sat", "item.nam_viet_km0_chu_tuoc_song_mach_ngang_luyen_hoa_luc", "item.nam_viet_km2_da_hanh_ky_lan_giac_mat_dien", "item.nam_viet_km2_fill_1x1_hoa", "item.nam_viet_km2_liet_duong_bach_ho_trao_hoa_quyet", "item.nam_viet_km3_hoa_diem_p3", "item.nam_viet_km4_fill_q_5_moc", "item.nam_viet_km4_tam_hoa_loi_phong_4", "item.nam_viet_km5_tam_hoa_loi_phong_4", "item.nam_viet_km6_thuy_1x1_80", "item.nam_viet_km7_dan_mach_hoa_1x1_150", "item.nam_viet_km_f1_06", "item.nam_viet_km_f3_19", "item.nam_viet_km_f4_34", "item.nam_viet_km_f5_67", "item.nam_viet_km_r2a_29"], "nv_icon_113.webp": ["item.nam_viet_lb_truong_sa_long_cung_lenh", "item.nam_viet_lenh_bai_nam_quan"], "nv_icon_114.webp": ["item.nam_viet_hk_pk_am_phap_cg6_a", "item.nam_viet_hk_pk_ngu_thu_cg8_b", "item.nam_viet_km2_fill_j_4_moc", "item.nam_viet_km3_vo_cuc_p2", "item.nam_viet_km5_fill_2x1_am", "item.nam_viet_km7_dan_mach_moc_l_4_157", "item.nam_viet_km8_moc_thuy_bang_v_5_125", "item.nam_viet_km_r3_182", "item.nam_viet_nh_van_tai_huyen_bang_kinh"], "nv_icon_115.webp": ["item.nam_viet_dd_pk_hu_vo_sac_linh_chau", "item.nam_viet_hk_pk_ma_huyet_cg6_b", "item.nam_viet_km2_fill_z_4_loi", "item.nam_viet_km3_fill_l_4_bang", "item.nam_viet_km4_song_hoa_loi_9", "item.nam_viet_km7_dan_mach_phong_l_4_145", "item.nam_viet_km8_vosac_f_5", "item.nam_viet_km_r2c_39", "item.nam_viet_km_r2e_52", "item.nam_viet_km_r3_141"], "nv_icon_116.webp": ["item.nam_viet_hk_pk_ma_cg5_b", "item.nam_viet_km1_fill_y_5_moc", "item.nam_viet_km2_fill_y_5_kim", "item.nam_viet_km3_fill_z_4_tho", "item.nam_viet_km4_fill_2x2_loi", "item.nam_viet_km5_fill_y_5_loi", "item.nam_viet_km5_thiet_hoang_bo_p4", "item.nam_viet_km7_dan_mach_tho_1x2_151", "item.nam_viet_km7_phu_dong_loi_giap_p2", "item.nam_viet_km8_loi_phong_y_5_137", "item.nam_viet_nh_huyen_thiet_pha_giap_chuy"], "nv_icon_117.webp": ["item.nam_viet_hk_pk_khoi_loi_cg6_b", "item.nam_viet_hk_pk_ma_cg6_a", "item.nam_viet_km3_mau_l_4_pk", "item.nam_viet_km8_kim_thuy_hoa_s_4_111", "item.nam_viet_km_r3_032"], "nv_icon_118.webp": ["item.nam_viet_tb_that_son_huyen_ao_me_tran"], "nv_icon_119.webp": ["item.nam_viet_cb_thien_co_ngoc_boi", "item.nam_viet_km1_fill_2x2_bang", "item.nam_viet_km2_fill_1x1_am", "item.nam_viet_km2_truc_co_thai_duong_liet_hoa_phien", "item.nam_viet_km4_mau_1x2_pk", "item.nam_viet_km5_tam_moc_tho_thuy_5", "item.nam_viet_km6_moc_hoa_tho_l_5_127", "item.nam_viet_km6_vosac_j_4", "item.nam_viet_km7_moc_1x1_79", "item.nam_viet_pm_co_mo_tran_thi_phu"], "nv_icon_120.webp": ["item.nam_viet_dd_pk_dao_bach_thao_linh_ho", "item.nam_viet_hk_pk_ma_huyet_cg6_a", "item.nam_viet_km2_quy_nhat_tu_tuong_phuong_dao_phu", "item.nam_viet_km6_dan_mach_hoa_l_3_141", "item.nam_viet_km8_tho_loi_bang_1x3_93"], "nv_icon_121.webp": ["item.nam_viet_ld_bach_thao_suong_ngoc", "item.nam_viet_ld_thai_duong_kim_diem_thao"], "nv_icon_122.webp": ["item.nam_viet_hk_pk_am_phap_cg5_a", "item.nam_viet_hk_pk_moc_phap_cg7_b", "item.nam_viet_km2_lac_viet_long_quan_thien_loi_phu", "item.nam_viet_km3_fill_q_5_hoa", "item.nam_viet_km4_tho_nhac_p2", "item.nam_viet_km7_dan_mach_tho_l_4_169", "item.nam_viet_km8_vosac_j_4", "item.nam_viet_km_r2d_11", "item.nam_viet_km_r3_143", "item.nam_viet_nhi_ha_long_chau"], "nv_icon_123.webp": ["item.nam_viet_hk_pk_am_phap_cg7_b", "item.nam_viet_hk_pk_ngu_thu_cg6_b", "item.nam_viet_km3_am_uyen_p2", "item.nam_viet_km3_fill_s_4_am", "item.nam_viet_km5_dn_phong_1x1_0", "item.nam_viet_km7_kim_thuy_hoa_s_4_111", "item.nam_viet_km8_vosac_l_3", "item.nam_viet_km_r2d_17", "item.nam_viet_km_r3_149", "item.nam_viet_nt_lac_long_linh_chau"], "nv_icon_124.webp": ["item.nam_viet_hk_pk_loi_phap_cg6_b", "item.nam_viet_hk_pk_ngu_thu_cg5_a", "item.nam_viet_km3_mau_t_4_pk", "item.nam_viet_km8_kim_thuy_tho_t_5_129", "item.nam_viet_km_r3_034"], "nv_icon_125.webp": ["item.nam_viet_km2_fill_f_5_am", "item.nam_viet_km3_mau_p_5_pk", "item.nam_viet_km_r2b_25"], "nv_icon_126.webp": ["item.nam_viet_dm_tq_lang_biang_tuyet_kiem", "item.nam_viet_huyen_thap_tinh_thach", "item.nam_viet_nl_doan_thien_co_ngoc", "item.nam_viet_nl_nam_hai_long_cung_tien_ngoc", "item.nam_viet_tq_khon_tien_toa_than"], "nv_icon_127.webp": ["item.nam_viet_lb_truong_son_son_quan_lenh", "item.nam_viet_pha_ai_lenh"], "nv_icon_128.webp": ["item.nam_viet_bm_phoi_han_hai_bang_tinh", "item.nam_viet_dd_pk_chu_sa_phu_but", "item.nam_viet_hk_pk_quy_cg6_a", "item.nam_viet_km3_dn_hoa_1x1_0", "item.nam_viet_km4_fill_s_4_vo_sac", "item.nam_viet_km7_chu_tuoc_dan_hoa_p4", "item.nam_viet_km_r2c_33", "item.nam_viet_km_r2c_44", "item.nam_viet_km_r3_044", "item.nam_viet_km_r3_284"], "nv_icon_129.webp": ["item.nam_viet_bm_truc_lam_tinh_tam_tran", "item.nam_viet_hk_pk_doc_cg8_a", "item.nam_viet_km0_duoc_vuong_khuc_xich_dang_tien", "item.nam_viet_km3_mau_3x1_pk", "item.nam_viet_km4_moc_linh_p2", "item.nam_viet_km8_bang_am_1x2_87", "item.nam_viet_km_r2c_46", "item.nam_viet_km_r2d_15", "item.nam_viet_km_r3_050", "item.nam_viet_km_r3_295"], "nv_icon_130.webp": ["item.nam_viet_dd_cp_co_doc_tam_kinh", "item.nam_viet_hk_cp_khi_cg7_a", "item.nam_viet_hk_cp_loi_phap_cg5_a", "item.nam_viet_hk_cp_loi_phap_cg6_a", "item.nam_viet_hk_cp_loi_phap_cg7_a", "item.nam_viet_hk_cp_loi_phap_cg8_a", "item.nam_viet_hk_cp_quy_cg7_a", "item.nam_viet_km1_fill_2x1_loi", "item.nam_viet_km2_fill_3x1_loi", "item.nam_viet_km3_fill_1x2_loi", "item.nam_viet_km4_dn_loi_3x1_1", "item.nam_viet_km4_phong_van_p3", "item.nam_viet_km5_fill_j_4_loi", "item.nam_viet_km6_dan_mach_loi_2x1_152", "item.nam_viet_km6_tu_tuong_bien_di_p1", "item.nam_viet_km8_loi_1x1_82", "item.nam_viet_km_f2_28", "item.nam_viet_km_f3_14", "item.nam_viet_km_f5_45", "item.nam_viet_km_r2c_20", "item.nam_viet_km_r3_146", "item.nam_viet_km_r3_185", "item.nam_viet_km_thai_hoa_vo_cuc_the_kinh", "item.nam_viet_km_thien_co_van_loi_quyet", "item.nam_viet_mr_ma_huyet_sat_tam_kinh", "item.nam_viet_mr_phat_lien_hoa_chan_ngon", "item.nam_viet_mt_vo_hinh_thien_chu", "item.nam_viet_nho_van_mieu_chinh_khi_kinh", "item.nam_viet_pm_ho_tay_me_tam_quyet"], "nv_icon_131.webp": ["item.nam_viet_ds_sen_thap_muoi", "item.nam_viet_ld_cuu_chuyen_hoan_hon_lien", "item.nam_viet_ld_that_son_u_lan", "item.nam_viet_ld_thien_co_ngoc_nhuy"], "nv_icon_132.webp": ["item.nam_viet_hk_pk_ma_huyet_cg5_b", "item.nam_viet_hk_pk_ngu_thu_cg6_a", "item.nam_viet_km3_tam_tho_am_moc_7", "item.nam_viet_km8_moc_1x1_79", "item.nam_viet_km_r3_073"], "nv_icon_133.webp": ["item.nam_viet_cuu_thien_nam_hoa_dao_kinh", "item.nam_viet_dd_cp_dao_han_ngoc_bang_dao_quyet", "item.nam_viet_dd_cp_tien_ngu_hanh_lac_viet_kinh", "item.nam_viet_hk_cp_am_sat_cg6_a", "item.nam_viet_hk_cp_khoi_loi_cg5_a", "item.nam_viet_hk_cp_kim_phap_cg6_a", "item.nam_viet_hk_cp_nho_cg8_a", "item.nam_viet_hk_cp_tho_phap_cg6_a", "item.nam_viet_km0_so_nhap_hoang_tho_tran_nhac_quyet", "item.nam_viet_km1_bat_dong_thanh_long_trao_hau_tho_phap", "item.nam_viet_km1_hoang_tho_song_mach_ngang_cot_kinh", "item.nam_viet_km1_suong_hoa_song_mach_ngang_han_tam_quyet", "item.nam_viet_km2_bach_kim_ngu_phuong_trung_cung_tam_phap", "item.nam_viet_km2_fill_v_5_vo_sac", "item.nam_viet_km2_truc_co_son_nhac_tho_kinh", "item.nam_viet_km3_fill_t_5_am", "item.nam_viet_km3_song_tho_am_12", "item.nam_viet_km4_dn_tho_1x1_0", "item.nam_viet_km4_hoa_diem_p3", "item.nam_viet_km4_song_moc_hoa_4", "item.nam_viet_km4_thiet_hoang_bo_p5", "item.nam_viet_km5_fill_f_5_kim", "item.nam_viet_km5_mau_q_5_cp", "item.nam_viet_km6_dan_mach_tho_1x3_142", "item.nam_viet_km6_tho_bang_am_i_5_132", "item.nam_viet_km7_dan_mach_moc_v_5_148", "item.nam_viet_km7_loi_phong_t_5_130", "item.nam_viet_km7_vosac_q_5", "item.nam_viet_km8_lac_viet_hoang_co_p1", "item.nam_viet_km8_tho_phong_am_z_4_114", "item.nam_viet_km_f1_01", "item.nam_viet_km_f1_41", "item.nam_viet_km_f2_31", "item.nam_viet_km_f3_17", "item.nam_viet_km_f3_26", "item.nam_viet_km_f4_13", "item.nam_viet_km_f5_19", "item.nam_viet_km_f5_50", "item.nam_viet_km_r2a_12", "item.nam_viet_km_r2b_22", "item.nam_viet_km_r2c_51", "item.nam_viet_km_r2e_33", "item.nam_viet_km_r3_101", "item.nam_viet_km_r3_148", "item.nam_viet_km_r3_193", "item.nam_viet_km_r3_271", "item.nam_viet_km_tien_thien_linh_khi_tam", "item.nam_viet_km_u_minh_van_quy_tien_kinh", "item.nam_viet_mr_hop_hoan_phu_dung_mi_quyet", "item.nam_viet_mt_doan_nhac_ban_long", "item.nam_viet_mt_kim_cang_bat_hoai", "item.nam_viet_mt_luc_thuy_vo_ngan", "item.nam_viet_bt_nguyen_anh_long_dam_phap"], "nv_icon_134.webp": ["item.nam_viet_hk_pk_doc_cg7_b", "item.nam_viet_hk_pk_phat_cg7_b", "item.nam_viet_km2_dia_hoa_song_mach_ngang_hoa_ngoc_an", "item.nam_viet_km4_mau_plus_5_pk", "item.nam_viet_km8_cuu_u_van_doc_p4", "item.nam_viet_km_r2b_61", "item.nam_viet_km_r3_060", "item.nam_viet_km_r3_194", "item.nam_viet_km_r3_291", "item.nam_viet_km_r3_332"], "nv_icon_135.webp": ["item.nam_viet_hk_pk_bang_phap_cg5_b", "item.nam_viet_hk_pk_tho_phap_cg8_b", "item.nam_viet_km3_dn_loi_1x1_0", "item.nam_viet_km3_fill_t_4_am", "item.nam_viet_km5_fill_i_4_tho", "item.nam_viet_km7_moc_hoa_tho_l_5_127", "item.nam_viet_km8_vosac_p_5", "item.nam_viet_km_r2d_49", "item.nam_viet_km_r3_153"], "nv_icon_136.webp": [], "nv_icon_137.webp": ["item.nam_viet_km0_cuc_duong_don_huyet_duong_phap", "item.nam_viet_km2_fill_1x1_phong", "item.nam_viet_km2_fill_i_5_hoa", "item.nam_viet_km2_truc_co_chu_tuoc_viem_kinh", "item.nam_viet_km3_mau_1x3_cp", "item.nam_viet_km4_fill_t_5_hoa", "item.nam_viet_km5_dn_hoa_1x3_1", "item.nam_viet_km5_tam_kim_thuy_bang_6", "item.nam_viet_km6_vosac_2x1", "item.nam_viet_km7_nam_viet_tran_quoc_p3", "item.nam_viet_km_f1_24", "item.nam_viet_km_f3_35", "item.nam_viet_km_f5_32", "item.nam_viet_km_f5_75", "item.nam_viet_km_r2a_35"], "nv_icon_138.webp": ["item.nam_viet_mr_trung_bach_ma_chin_mao", "item.nam_viet_tt_trung_cu_kinh_nam_hai"], "nv_icon_139.webp": ["item.nam_viet_dd_pk_dao_thai_co_bang_hon_kiem", "item.nam_viet_km0_kim_cuong_don_huyet_doan_kiem", "item.nam_viet_km1_luyen_khi_thai_bach_chien_qua", "item.nam_viet_km3_fill_j_4_kim", "item.nam_viet_km4_fill_i_5_am", "item.nam_viet_km5_fill_f_5_vo_sac", "item.nam_viet_km6_ngu_hanh_dao_tong_p2", "item.nam_viet_km7_vosac_j_4", "item.nam_viet_km8_thien_kiem_vo_cuc_p4"], "nv_icon_140.webp": [], "nv_icon_141.webp": ["item.nam_viet_dd_pk_dao_cuu_u_thi_quan", "item.nam_viet_huyet_huyet_hai_phan_thien_dao", "item.nam_viet_km2_truc_co_am_ty_am_anh_sa", "item.nam_viet_km6_dan_mach_hoa_l_5_159", "item.nam_viet_km_r2c_37"], "nv_icon_142.webp": ["item.nam_viet_hk_pk_ma_cg7_a", "item.nam_viet_km1_fill_1x2_thuy", "item.nam_viet_km1_quang_minh_phuong_duc_xich_viem_luan", "item.nam_viet_km2_truc_co_loi_am_kinh_loi_co", "item.nam_viet_km4_dn_thuy_2x1_1", "item.nam_viet_km5_mau_i_5_pk", "item.nam_viet_km8_dan_mach_loi_p_5_161", "item.nam_viet_km_r3_196"], "nv_icon_143.webp": ["item.nam_viet_ds_linh_ngoc_truong_sa", "item.nam_viet_ds_tuyet_lien_mau_son", "item.nam_viet_ld_cuu_thien_loi_van_qua"], "nv_icon_144.webp": ["item.nam_viet_yt_giao_long_huyet_tinh"], "nv_icon_145.webp": ["item.nam_viet_db_lac_viet_thai_at_dinh", "item.nam_viet_dc_dong_son_khi_dinh", "item.nam_viet_hk_pk_khi_cg6_a", "item.nam_viet_km0_cam_lo_linh_dinh_ngoc_tinh_binh", "item.nam_viet_km0_xich_viem_khuc_xich_hoa_ho_lo", "item.nam_viet_km1_thai_duong_don_huyet_hoa_ho_lo", "item.nam_viet_km2_linh_dang_don_huyet_linh_ho_lo", "item.nam_viet_km3_thiet_hoang_bo_p4", "item.nam_viet_km5_dn_moc_1x1_0", "item.nam_viet_km5_song_moc_thuy_3", "item.nam_viet_km7_nam_viet_tran_quoc_p2", "item.nam_viet_km_r2a_23", "item.nam_viet_km_r2c_41", "item.nam_viet_km_r3_009", "item.nam_viet_km_r3_068"], "nv_icon_146.webp": ["item.nam_viet_dd_pk_doc_nhan_co_binh", "item.nam_viet_km1_fill_2x2_thuy", "item.nam_viet_km2_fill_1x3_am", "item.nam_viet_km2_truc_co_tuyet_linh_tuyet_hoa_phien", "item.nam_viet_km5_fill_j_4_bang", "item.nam_viet_km6_am_q_5_119", "item.nam_viet_km6_moc_thuy_bang_v_5_125", "item.nam_viet_km6_vosac_l_3", "item.nam_viet_km7_moc_thuy_hoa_3x1_95", "item.nam_viet_pm_u_minh_co_vuong_ho"], "nv_icon_147.webp": ["item.nam_viet_mr_tran_ban_me_tung_bach_dang"], "nv_icon_148.webp": ["item.nam_viet_km2_cuu_long_ngu_hanh_ky_long_lan_thuan", "item.nam_viet_km8_dan_mach_hoa_l_3_141", "item.nam_viet_km_dong_son_thiet_thuon", "item.nam_viet_km_r3_258"], "nv_icon_149.webp": ["item.nam_viet_hk_pk_ma_huyet_cg7_a", "item.nam_viet_km1_fill_1x3_hoa", "item.nam_viet_km2_fill_2x1_loi", "item.nam_viet_km2_truc_co_than_tieu_loi_am_an", "item.nam_viet_km4_fill_s_4_loi", "item.nam_viet_km5_song_loi_phong_13", "item.nam_viet_km_r2b_27", "item.nam_viet_mr_quy_vo_thuong_phan"], "nv_icon_150.webp": ["item.nam_viet_dd_pk_tien_thai_so_vo_hinh_kiem", "item.nam_viet_km0_kim_cuong_huyen_vu_giac_kim_chung", "item.nam_viet_km1_nam_minh_huyen_vu_giac_dan_lo", "item.nam_viet_km3_fill_s_4_kim", "item.nam_viet_km4_fill_i_5_bang", "item.nam_viet_km5_fill_i_5_vo_sac", "item.nam_viet_km6_thai_bach_kiem_p2", "item.nam_viet_km7_vosac_v_5", "item.nam_viet_km_chi_linh_kiem_hoan"], "nv_icon_151.webp": ["item.nam_viet_pt_hu_khong_van_thuyen"], "nv_icon_152.webp": ["item.nam_viet_hk_pk_dan_cg7_b", "item.nam_viet_km1_fill_z_4_tho", "item.nam_viet_km3_dn_tho_l_3_1", "item.nam_viet_km3_fill_t_5_hoa", "item.nam_viet_km5_hoa_diem_p2", "item.nam_viet_km7_moc_thuy_hoa_i_4_103", "item.nam_viet_km8_vosac_s_4", "item.nam_viet_km_r2d_55", "item.nam_viet_km_r3_155"], "nv_icon_153.webp": ["item.nam_viet_hk_pk_bang_phap_cg5_a", "item.nam_viet_km0_pha_ac_huyen_vu_giac_thien_loi_phu", "item.nam_viet_km1_phan_thien_du_long_xich_tieu_kiem", "item.nam_viet_km3_kiem_cot_bo_p2", "item.nam_viet_km4_fill_j_4_loi", "item.nam_viet_km5_fill_l_3_vo_sac", "item.nam_viet_km6_thien_kiem_vo_cuc_p4", "item.nam_viet_km8_am_q_5_119", "item.nam_viet_km_r2d_41"], "nv_icon_154.webp": ["item.nam_viet_km0_so_nhap_chu_tuoc_viem_kinh", "item.nam_viet_km2_fill_1x2_am", "item.nam_viet_km2_fill_l_3_hoa", "item.nam_viet_km2_truc_co_hoa_lan_hoa_quyet", "item.nam_viet_km3_mau_p_5_cp", "item.nam_viet_km4_fill_v_5_hoa", "item.nam_viet_km5_fill_1x2_hoa", "item.nam_viet_km6_chu_tuoc_dan_hoa_p1", "item.nam_viet_km6_vosac_3x1", "item.nam_viet_km8_chu_tuoc_dan_hoa_p1", "item.nam_viet_km_f1_38", "item.nam_viet_km_f3_36", "item.nam_viet_km_f5_33", "item.nam_viet_km_r2a_14", "item.nam_viet_km_r2b_15"], "nv_icon_155.webp": ["item.nam_viet_dm_tq_thien_co_van_tuong", "item.nam_viet_nl_thai_duong_tien_kim", "item.nam_viet_tq_kim_cang_bat_hoai"], "nv_icon_156.webp": ["item.nam_viet_dd_trung_than_quy_ho_guom", "item.nam_viet_tt_trung_hai_long_vuong_tien"], "nv_icon_157.webp": [], "nv_icon_158.webp": ["item.nam_viet_dm_tq_truong_son_loi_dao", "item.nam_viet_nl_tu_vi_tinh_huyen_ngoc", "item.nam_viet_tq_luc_thuy_vo_ngan"], "nv_icon_159.webp": ["item.nam_viet_dm_tq_u_minh_doc_kinh", "item.nam_viet_phoi_than_binh_thuong_co", "item.nam_viet_tq_nam_hai_long_ngam"], "nv_icon_160.webp": ["item.nam_viet_hk_pk_hoa_phap_cg7_b", "item.nam_viet_hk_pk_phu_cg5_b", "item.nam_viet_km2_thach_bich_don_huyet_thach_an", "item.nam_viet_km4_moc_linh_p4", "item.nam_viet_km8_dan_mach_thuy_3x1_167", "item.nam_viet_km_r2c_04", "item.nam_viet_km_r3_066", "item.nam_viet_km_r3_203", "item.nam_viet_km_r3_293", "item.nam_viet_nho_chu_van_an_luat_thu"], "nv_icon_161.webp": ["item.nam_viet_hk_pk_moc_phap_cg6_b", "item.nam_viet_hk_pk_nho_cg6_a", "item.nam_viet_km3_thuy_trieu_p4", "item.nam_viet_km8_tho_bang_phong_l_3_99", "item.nam_viet_km_r3_075"], "nv_icon_162.webp": ["item.nam_viet_hk_pk_ngu_thu_cg5_b", "item.nam_viet_hk_pk_nho_cg6_b", "item.nam_viet_km4_dn_am_l_3_1", "item.nam_viet_km_f2_19", "item.nam_viet_km_r3_077"], "nv_icon_163.webp": ["item.nam_viet_hk_pk_nho_cg5_b", "item.nam_viet_hk_pk_nho_cg8_a", "item.nam_viet_km4_fill_p_5_bang", "item.nam_viet_km_r2b_38", "item.nam_viet_km_r3_079"], "nv_icon_164.webp": ["item.nam_viet_dd_trung_phuong_hoang_lac_viet", "item.nam_viet_tt_trung_than_quy_luc_thuy"], "nv_icon_165.webp": ["item.nam_viet_dc_bat_quai_tran_ky_6", "item.nam_viet_hk_pk_hop_hoan_cg7_a", "item.nam_viet_km1_fill_f_5_vo_sac", "item.nam_viet_km2_fill_v_5_am", "item.nam_viet_km5_fill_p_5_vo_sac", "item.nam_viet_km6_hon_nguyen_vo_sac_p4", "item.nam_viet_km_r2a_42", "item.nam_viet_km_r2b_29", "item.nam_viet_tb_that_tinh_dan_loi"], "nv_icon_166.webp": ["item.nam_viet_hk_pk_the_cg5_b", "item.nam_viet_km1_fill_y_5_vo_sac", "item.nam_viet_km2_fill_y_5_tho", "item.nam_viet_km3_hoa_diem_p2", "item.nam_viet_km4_fill_f_5_tho", "item.nam_viet_km5_fill_y_5_moc", "item.nam_viet_km6_dan_mach_kim_l_5_147", "item.nam_viet_km7_dan_mach_thuy_3x1_167", "item.nam_viet_km7_phu_dong_loi_giap_p4", "item.nam_viet_km8_phu_dong_loi_giap_p2", "item.nam_viet_nh_thien_phong_truy_anh_giap"], "nv_icon_167.webp": ["item.nam_viet_ld_hai_van_phong_lan"], "nv_icon_168.webp": ["item.nam_viet_km2_fill_1x2_thuy", "item.nam_viet_km6_vosac_i_5", "item.nam_viet_km_r2b_03"], "nv_icon_169.webp": ["item.nam_viet_hk_pk_doc_cg5_a", "item.nam_viet_km0_so_nhap_loi_am_kinh_loi_co", "item.nam_viet_km1_truong_xuan_ngu_hanh_ky_thanh_tieu", "item.nam_viet_km3_fill_l_5_moc", "item.nam_viet_km4_fill_l_5_tho", "item.nam_viet_km6_thanh_de_truong_sinh_p2", "item.nam_viet_km8_thanh_de_truong_sinh_p2", "item.nam_viet_km_r2e_15", "item.nam_viet_tb_thiet_truc_dinh_hai"], "nv_icon_170.webp": ["item.nam_viet_km1_lang_phong_ky_lan_giac_tat_phong_ngoa"], "nv_icon_171.webp": ["item.nam_viet_dd_cp_hu_cuu_u_thi_vuong_kinh", "item.nam_viet_hk_cp_dan_cg6_a", "item.nam_viet_hk_cp_kim_phap_cg5_a", "item.nam_viet_hk_cp_ma_cg6_a", "item.nam_viet_hk_cp_phat_cg5_a", "item.nam_viet_hk_cp_tho_phap_cg8_a", "item.nam_viet_km0_so_nhap_son_nhac_tho_kinh", "item.nam_viet_km0_so_nhap_suong_hoa_han_tam_quyet", "item.nam_viet_km0_vo_cuc_song_mach_ngang_quy_nhat_dien", "item.nam_viet_km1_bich_ba_ngu_hanh_nghich_ky_trieu_tich_quyet", "item.nam_viet_km1_fill_l_3_thuy", "item.nam_viet_km1_fill_u_5_am", "item.nam_viet_km1_linh_tuyen_huyen_vu_giac_thanh_tuyen_luc", "item.nam_viet_km1_luyen_khi_bach_thao_thao_kinh", "item.nam_viet_km1_tan_vien_ngu_hanh_nghich_ky_hau_tho_phap", "item.nam_viet_km2_canh_kim_don_huyet_kim_kinh", "item.nam_viet_km2_fill_1x3_hoa", "item.nam_viet_km2_fill_y_5_moc", "item.nam_viet_km2_truc_co_tich_diet_an_tuc_quyet", "item.nam_viet_km2_vo_khuyet_tam_tai_ngang_kiem_y", "item.nam_viet_km3_fill_2x2_loi", "item.nam_viet_km3_fill_plus_5_am", "item.nam_viet_km3_fill_u_5_thuy", "item.nam_viet_km3_kiem_cot_bo_p3", "item.nam_viet_km3_tam_hoa_loi_phong_4", "item.nam_viet_km3_tam_kim_thuy_bang_6", "item.nam_viet_km4_dn_bang_1x1_0", "item.nam_viet_km4_dn_vo_sac_1x3_1", "item.nam_viet_km4_fill_f_5_phong", "item.nam_viet_km4_fill_s_4_kim", "item.nam_viet_km4_loi_tieu_p1", "item.nam_viet_km4_mau_3x1_cp", "item.nam_viet_km4_mau_u_5_cp", "item.nam_viet_km4_tho_nhac_p1", "item.nam_viet_km4_thuy_trieu_p1", "item.nam_viet_km5_dn_loi_1x2_1", "item.nam_viet_km5_fill_f_5_tho", "item.nam_viet_km5_fill_i_5_bang", "item.nam_viet_km5_fill_t_5_bang", "item.nam_viet_km5_mau_1x3_cp", "item.nam_viet_km5_mau_v_5_cp", "item.nam_viet_km5_moc_linh_p1", "item.nam_viet_km5_thiet_hoang_bo_p1", "item.nam_viet_km6_cuu_tieu_than_loi_p3", "item.nam_viet_km6_dan_mach_tho_v_5_160", "item.nam_viet_km6_hon_nguyen_vo_sac_p1", "item.nam_viet_km7_am_l_5_128", "item.nam_viet_km7_cuu_tieu_than_loi_p1", "item.nam_viet_km7_dan_mach_phong_1x3_154", "item.nam_viet_km7_moc_thuy_hoa_y_5_136", "item.nam_viet_km7_nam_viet_tran_quoc_p1", "item.nam_viet_km7_vosac_t_4", "item.nam_viet_km8_chu_tuoc_dan_hoa_p3", "item.nam_viet_km8_loi_bang_am_i_4_104", "item.nam_viet_km8_vosac_2x1", "item.nam_viet_km_cuu_thien_huyen_phu_luc", "item.nam_viet_km_f1_02", "item.nam_viet_km_f1_19", "item.nam_viet_km_f1_44", "item.nam_viet_km_f2_04", "item.nam_viet_km_f2_41", "item.nam_viet_km_f2_46", "item.nam_viet_km_f3_27", "item.nam_viet_km_f3_39", "item.nam_viet_km_f3_42", "item.nam_viet_km_f4_17", "item.nam_viet_km_f4_23", "item.nam_viet_km_f5_21", "item.nam_viet_km_f5_24", "item.nam_viet_km_f5_52", "item.nam_viet_km_f5_63", "item.nam_viet_km_hu_khong_kiem_tam_an", "item.nam_viet_km_r2a_21", "item.nam_viet_km_r2b_30", "item.nam_viet_km_r2c_52", "item.nam_viet_km_r2d_26", "item.nam_viet_km_r2e_13", "item.nam_viet_km_r2e_34", "item.nam_viet_km_r3_033", "item.nam_viet_km_r3_103", "item.nam_viet_km_r3_117", "item.nam_viet_km_r3_154", "item.nam_viet_km_r3_201", "item.nam_viet_km_r3_206", "item.nam_viet_km_r3_278", "item.nam_viet_km_r3_285", "item.nam_viet_km_r3_327", "item.nam_viet_mt_khon_tien_toa_than", "item.nam_viet_mt_thap_bo_nhat_sat", "item.nam_viet_mt_trieu_tich_nhiep_hon", "item.nam_viet_nt_hong_bang_thai_so_quyen", "item.nam_viet_son_tinh_ngu_thu_kinh", "item.nam_viet_truc_lam_kiem_quyet", "item.nam_viet_bt_hoa_than_cuu_khuc_kinh"], "nv_icon_172.webp": ["item.nam_viet_dd_pk_dao_hoa_diem_chu_tuoc_phien", "item.nam_viet_km0_am_anh_huyen_vu_giac_hac_ngoc_boi", "item.nam_viet_km0_vong_xuyen_khuc_xich_vo_thanh_tieu", "item.nam_viet_km2_truc_co_an_anh_vo_thanh_tieu", "item.nam_viet_km6_dan_mach_tho_1x2_151", "item.nam_viet_km_r3_214"], "nv_icon_173.webp": ["item.nam_viet_dd_cp_hong_lac_kiem_tam", "item.nam_viet_dd_cp_tien_cuu_thien_cuong_loi_kinh", "item.nam_viet_km0_bach_thao_song_mach_ngang_truong_sinh_quyet", "item.nam_viet_km0_liet_duong_tam_tai_doc_chan_kinh", "item.nam_viet_km1_fill_1x3_thuy", "item.nam_viet_km1_fill_l_4_hoa", "item.nam_viet_km1_fill_u_5_kim", "item.nam_viet_km2_am_ty_ngu_phuong_trung_cung_u_minh_kinh", "item.nam_viet_km2_fill_1x3_phong", "item.nam_viet_km2_fill_l_4_am", "item.nam_viet_km2_truc_co_bach_kim_kiem_quyet", "item.nam_viet_km3_am_uyen_p1", "item.nam_viet_km3_fill_2x2_vo_sac", "item.nam_viet_km3_fill_q_5_am", "item.nam_viet_km3_kiem_cot_bo_p5", "item.nam_viet_km3_tam_kim_phong_loi_2", "item.nam_viet_km4_fill_f_5_vo_sac", "item.nam_viet_km4_loi_tieu_p3", "item.nam_viet_km4_mau_v_5_cp", "item.nam_viet_km4_tam_tai_bo_p1", "item.nam_viet_km5_dn_moc_2x1_1", "item.nam_viet_km5_mau_2x1_cp", "item.nam_viet_km5_moc_linh_p3", "item.nam_viet_km5_thiet_hoang_bo_p3", "item.nam_viet_km6_hon_nguyen_vo_sac_p3", "item.nam_viet_km6_vosac_t_4", "item.nam_viet_km7_cuu_tieu_than_loi_p3", "item.nam_viet_km7_hon_nguyen_vo_sac_p1", "item.nam_viet_km8_cuu_tieu_than_loi_p1", "item.nam_viet_km8_moc_thuy_hoa_y_5_136", "item.nam_viet_km_f1_21", "item.nam_viet_km_f2_48", "item.nam_viet_km_f3_41", "item.nam_viet_km_f4_25", "item.nam_viet_km_f5_23", "item.nam_viet_km_f5_65", "item.nam_viet_km_r2a_30", "item.nam_viet_km_r2b_04", "item.nam_viet_km_r2d_28", "item.nam_viet_km_r2e_57", "item.nam_viet_km_r3_035", "item.nam_viet_km_r3_119", "item.nam_viet_km_r3_329", "item.nam_viet_km_tan_vien_son_than_the_kinh", "item.nam_viet_nh_u_minh_thuc_anh_kinh", "item.nam_viet_pm_thien_ma_doat_hon_kinh", "item.nam_viet_van_kiep_hoan_kiem_dao"], "nv_icon_174.webp": ["item.nam_viet_hk_pk_hop_hoan_cg7_b", "item.nam_viet_hk_pk_quy_cg7_b", "item.nam_viet_km3_fill_1x2_tho", "item.nam_viet_km4_vo_cuc_p4", "item.nam_viet_km8_dan_mach_thuy_p_5_149", "item.nam_viet_km_r2c_26", "item.nam_viet_km_r3_114", "item.nam_viet_km_r3_120", "item.nam_viet_km_r3_210", "item.nam_viet_km_r3_300", "item.nam_viet_km_r3_330", "item.nam_viet_pm_quan_tai_thiet_an"], "nv_icon_175.webp": ["item.nam_viet_dd_dung_cu_chu_tuoc_dan_lo", "item.nam_viet_loi_quang_chien_dan", "item.nam_viet_bt_hop_the_thai_am_dan", "item.nam_viet_bt_dai_thua_thien_menh_dan"], "nv_icon_176.webp": ["item.nam_viet_hk_pk_khi_cg5_a", "item.nam_viet_km0_so_nhap_than_tieu_loi_am_an", "item.nam_viet_km1_tung_lam_don_huyet_moc_truong", "item.nam_viet_km3_mau_u_5_pk", "item.nam_viet_km4_loi_tieu_p2", "item.nam_viet_km6_thanh_de_truong_sinh_p3", "item.nam_viet_km8_thanh_de_truong_sinh_p3", "item.nam_viet_km_r2e_60", "item.nam_viet_km_thanh_giong_thiet_bong", "item.nam_viet_truong_sa_hai_long_an"], "nv_icon_177.webp": ["item.nam_viet_dd_cp_dao_am_duong_quy_dao_kinh", "item.nam_viet_dd_cp_duong_thi_tieu_quyet", "item.nam_viet_dong_hai_thuy_phu_tien_kinh", "item.nam_viet_hk_cp_am_sat_cg8_a", "item.nam_viet_hk_cp_kim_phap_cg7_a", "item.nam_viet_hk_cp_quy_cg5_a", "item.nam_viet_huyet_co_viet_huyet_than_kinh", "item.nam_viet_huyet_u_minh_huyet_nang_kinh", "item.nam_viet_km0_bat_dong_song_mach_ngang_hau_tho_phap", "item.nam_viet_km0_ngung_suong_tam_tai_ngang_suong_tuyet_dien", "item.nam_viet_km0_thuy_trieu_tam_tai_ngang_tam_phap", "item.nam_viet_km1_ban_thach_tam_tai_doc_tran_nhac_quyet", "item.nam_viet_km1_fill_2x1_moc", "item.nam_viet_km1_fill_f_5_kim", "item.nam_viet_km1_fill_plus_5_thuy", "item.nam_viet_km1_fill_v_5_am", "item.nam_viet_km1_fill_y_5_thuy", "item.nam_viet_km1_luyen_khi_bach_kim_kiem_quyet", "item.nam_viet_km1_luyen_khi_hong_ha_thuy_kinh", "item.nam_viet_km1_van_vu_thong_thien_truc_hai_dien", "item.nam_viet_km2_fill_2x2_thuy", "item.nam_viet_km2_fill_s_4_thuy", "item.nam_viet_km2_loi_am_song_mach_ngang_than_tieu_kinh", "item.nam_viet_km2_thai_am_ky_lan_giac_ngung_bang_luc", "item.nam_viet_km3_bang_ngoc_p3", "item.nam_viet_km3_fill_f_5_am", "item.nam_viet_km3_fill_i_5_am", "item.nam_viet_km3_mau_2x1_cp", "item.nam_viet_km3_song_thuy_bang_6", "item.nam_viet_km4_fill_1x2_thuy", "item.nam_viet_km4_fill_t_4_tho", "item.nam_viet_km4_fill_u_5_phong", "item.nam_viet_km4_mau_1x2_cp", "item.nam_viet_km4_mau_z_4_cp", "item.nam_viet_km4_thuy_trieu_p3", "item.nam_viet_km4_vo_cuc_p1", "item.nam_viet_km5_fill_i_5_am", "item.nam_viet_km5_fill_v_5_bang", "item.nam_viet_km5_mau_3x1_cp", "item.nam_viet_km5_mau_plus_5_cp", "item.nam_viet_km5_phong_van_p3", "item.nam_viet_km5_song_thuy_bang_6", "item.nam_viet_km6_bach_long_hai_trieu_p3", "item.nam_viet_km6_huyen_minh_han_ngoc_p3", "item.nam_viet_km6_ngu_hanh_dao_tong_p3", "item.nam_viet_km6_thien_kiem_vo_cuc_p5", "item.nam_viet_km7_cuu_u_van_doc_p1", "item.nam_viet_km7_hon_nguyen_vo_sac_p5", "item.nam_viet_km7_ngu_hanh_dao_tong_p1", "item.nam_viet_km7_thai_bach_kiem_p3", "item.nam_viet_km7_vosac_2x1", "item.nam_viet_km8_bang_phong_2x1_90", "item.nam_viet_km8_dan_mach_thuy_t_4_158", "item.nam_viet_km8_hon_nguyen_vo_sac_p3", "item.nam_viet_km8_thien_kiem_vo_cuc_p5", "item.nam_viet_km_cuu_thien_xich_loi_chan_kinh", "item.nam_viet_km_cuu_u_linh_phu_quyet", "item.nam_viet_km_f1_25", "item.nam_viet_km_f1_57", "item.nam_viet_km_f2_10", "item.nam_viet_km_f2_42", "item.nam_viet_km_f3_03", "item.nam_viet_km_f3_34", "item.nam_viet_km_f3_45", "item.nam_viet_km_f3_47", "item.nam_viet_km_f4_29", "item.nam_viet_km_f5_27", "item.nam_viet_km_f5_30", "item.nam_viet_km_f5_69", "item.nam_viet_km_r2a_34", "item.nam_viet_km_r2b_11", "item.nam_viet_km_r2c_01", "item.nam_viet_km_r2c_43", "item.nam_viet_km_r2d_05", "item.nam_viet_km_r2d_32", "item.nam_viet_km_r2d_34", "item.nam_viet_km_r2d_56", "item.nam_viet_km_r2d_74", "item.nam_viet_km_r2d_82", "item.nam_viet_km_r2e_61", "item.nam_viet_km_r3_039", "item.nam_viet_km_r3_123", "item.nam_viet_km_r3_156", "item.nam_viet_km_r3_158", "item.nam_viet_km_r3_165", "item.nam_viet_km_r3_213", "item.nam_viet_km_r3_294", "item.nam_viet_km_truong_son_co_doc_kinh", "item.nam_viet_mt_thap_dien_mai_phuc", "item.nam_viet_nh_hau_tho_tai_vat_quyet", "item.nam_viet_nho_thang_long_ngoc_gian", "item.nam_viet_pm_co_mo_thi_sat_kinh"], "nv_icon_178.webp": [], "nv_icon_179.webp": ["item.nam_viet_hk_pk_the_cg7_a", "item.nam_viet_km0_so_nhap_thuy_trieu_long_lan_thuan", "item.nam_viet_km1_fill_j_4_kim", "item.nam_viet_km2_fill_2x2_loi", "item.nam_viet_km3_mau_1x1_pk", "item.nam_viet_km5_dn_loi_1x1_0", "item.nam_viet_km6_chu_tuoc_dan_hoa_p4", "item.nam_viet_km_r2c_23", "item.nam_viet_pm_ong_nua_kich_doc"], "nv_icon_180.webp": ["item.nam_viet_hk_pk_khi_cg8_a", "item.nam_viet_km0_so_nhap_canh_kim_kim_tram", "item.nam_viet_km2_dan_hoa_du_long_xich_tieu_kiem", "item.nam_viet_km3_kiem_cot_bo_p4", "item.nam_viet_km4_fill_l_3_bang", "item.nam_viet_km5_kiem_cot_bo_p2", "item.nam_viet_km7_dan_mach_am_3x1_155", "item.nam_viet_km8_dan_mach_kim_l_3_165", "item.nam_viet_km_r2d_35", "item.nam_viet_km_r2d_58"], "nv_icon_181.webp": ["item.nam_viet_bao_do_manh_4", "item.nam_viet_km0_canh_kim_tam_tai_doc_kiem_dien", "item.nam_viet_km0_nguyen_khi_don_huyet_chan_nguyen_phap", "item.nam_viet_km0_so_nhap_tich_tinh_vo_tuong_kinh", "item.nam_viet_km1_fill_2x2_hoa", "item.nam_viet_km1_fill_l_5_thuy", "item.nam_viet_km1_fill_v_5_tho", "item.nam_viet_km1_quy_coc_thien_tru_cuu_u_phap", "item.nam_viet_km2_bich_ba_don_huyet_luu_van_phap", "item.nam_viet_km2_fill_2x1_kim", "item.nam_viet_km2_fill_l_5_phong", "item.nam_viet_km2_fill_v_5_phong", "item.nam_viet_km2_truc_co_cuu_long_trieu_tich_quyet", "item.nam_viet_km3_fill_f_5_tho", "item.nam_viet_km4_fill_i_5_moc", "item.nam_viet_km4_fill_t_5_loi", "item.nam_viet_km4_mau_2x1_cp", "item.nam_viet_km4_moc_linh_p3", "item.nam_viet_km4_thiet_hoang_bo_p3", "item.nam_viet_km5_dn_vo_sac_3x1_1", "item.nam_viet_km5_fill_j_4_moc", "item.nam_viet_km5_fill_y_5_kim", "item.nam_viet_km5_mau_i_4_cp", "item.nam_viet_km5_song_hoa_tho_10", "item.nam_viet_km6_phong_am_plus_5_124", "item.nam_viet_km6_vosac_l_4", "item.nam_viet_km6_vosac_z_4", "item.nam_viet_km7_dan_mach_bang_1x1_162", "item.nam_viet_km7_kim_1x1_78", "item.nam_viet_km7_ngu_hanh_dao_tong_p5", "item.nam_viet_km8_ngu_hanh_dao_tong_p3", "item.nam_viet_km_f1_29", "item.nam_viet_km_f2_14", "item.nam_viet_km_f3_49", "item.nam_viet_km_f4_33", "item.nam_viet_km_f5_31", "item.nam_viet_km_f5_73", "item.nam_viet_km_r2a_38", "item.nam_viet_km_r2b_06", "item.nam_viet_km_r2c_05", "item.nam_viet_km_r2c_47", "item.nam_viet_km_r2d_36", "item.nam_viet_km_r2d_78", "item.nam_viet_km_r3_001", "item.nam_viet_km_r3_043", "item.nam_viet_km_r3_085", "item.nam_viet_km_r3_127", "item.nam_viet_km_r3_169", "item.nam_viet_km_r3_211", "item.nam_viet_km_r3_253"], "nv_icon_182.webp": [], "nv_icon_183.webp": ["item.nam_viet_dd_dung_cu_ngoc_but_thien_su", "item.nam_viet_dd_pk_tien_bach_quy_da_hanh_do", "item.nam_viet_hk_pk_khoi_loi_cg6_a", "item.nam_viet_km1_tan_vien_son_than_thuy_tinh_dang", "item.nam_viet_km3_dn_bang_3x1_1", "item.nam_viet_km3_mau_f_5_pk", "item.nam_viet_km4_song_thuy_phong_7", "item.nam_viet_km5_thuy_trieu_p4", "item.nam_viet_km6_kim_moc_1x2_85", "item.nam_viet_km8_dan_mach_moc_1x2_139", "item.nam_viet_km_f2_16", "item.nam_viet_km_r2d_06", "item.nam_viet_km_r2d_83", "item.nam_viet_km_r3_052", "item.nam_viet_km_thai_at_thien_phu_ban"], "nv_icon_184.webp": ["item.nam_viet_hk_pk_khi_cg6_b", "item.nam_viet_hk_pk_thi_cg8_a", "item.nam_viet_km1_chu_tuoc_song_mach_ngang_hoa_ngoc_an", "item.nam_viet_km3_fill_i_4_am", "item.nam_viet_km4_mau_2x2_pk", "item.nam_viet_km5_bang_ngoc_p4", "item.nam_viet_km8_ho_phach_am_hon_p3", "item.nam_viet_km_r2c_31", "item.nam_viet_km_r2d_39", "item.nam_viet_km_r3_046", "item.nam_viet_km_r3_126", "item.nam_viet_km_r3_172", "item.nam_viet_km_r3_216", "item.nam_viet_km_r3_256", "item.nam_viet_km_r3_298", "item.nam_viet_km_r3_302", "item.nam_viet_tb_bach_ngoc_tinh_the"], "nv_icon_185.webp": ["item.nam_viet_hk_pk_khoi_loi_cg7_b", "item.nam_viet_hk_pk_tho_phap_cg5_a", "item.nam_viet_km3_fill_i_4_tho", "item.nam_viet_km3_fill_p_5_loi", "item.nam_viet_km5_dn_thuy_l_3_1", "item.nam_viet_km5_vo_cuc_p2", "item.nam_viet_km8_nam_viet_tran_quoc_p2", "item.nam_viet_km_r2d_08", "item.nam_viet_km_r3_132", "item.nam_viet_km_r3_218", "item.nam_viet_km_r3_305"], "nv_icon_186.webp": ["item.nam_viet_km2_fill_i_5_am", "item.nam_viet_km5_mau_u_5_pk", "item.nam_viet_km_r2e_28"], "nv_icon_187.webp": ["item.nam_viet_hk_pk_phat_cg5_b", "item.nam_viet_hk_pk_phong_phap_cg6_b", "item.nam_viet_km4_dn_vo_sac_1x1_0", "item.nam_viet_km4_fill_t_5_bang", "item.nam_viet_km_r2b_47", "item.nam_viet_km_r3_081"], "nv_icon_188.webp": ["item.nam_viet_dd_pk_dao_hoang_sa_thuy_long_thuong", "item.nam_viet_km0_huyen_dieu_khuc_xich_dao_phu", "item.nam_viet_km2_truc_co_dai_dao_thai_cuc_ban", "item.nam_viet_km6_dan_mach_tho_l_4_169", "item.nam_viet_km_r3_222"], "nv_icon_189.webp": ["item.nam_viet_km0_cuu_long_don_huyet_luu_van_phap", "item.nam_viet_km0_so_nhap_bach_kim_kiem_quyet", "item.nam_viet_km0_thai_so_don_huyet_dao_tam_luc", "item.nam_viet_km1_cuu_am_thanh_long_trao_tam_phap", "item.nam_viet_km1_fill_z_4_hoa", "item.nam_viet_km1_luyen_khi_hoa_lan_hoa_quyet", "item.nam_viet_km2_cuu_dinh_song_mach_ngang_cot_kinh", "item.nam_viet_km2_fill_3x1_phong", "item.nam_viet_km2_fill_3x1_vo_sac", "item.nam_viet_km2_fill_plus_5_hoa", "item.nam_viet_km2_fill_y_5_vo_sac", "item.nam_viet_km2_truc_co_huyet_nguyet_u_minh_kinh", "item.nam_viet_km3_dn_loi_1x3_1", "item.nam_viet_km4_fill_1x2_am", "item.nam_viet_km4_mau_i_4_cp", "item.nam_viet_km4_song_hoa_tho_10", "item.nam_viet_km5_fill_1x3_thuy", "item.nam_viet_km5_fill_l_5_bang", "item.nam_viet_km5_fill_z_4_moc", "item.nam_viet_km5_mau_l_4_cp", "item.nam_viet_km6_am_1x3_94", "item.nam_viet_km6_vosac_y_5", "item.nam_viet_km7_am_1x3_94", "item.nam_viet_km7_dan_mach_kim_2x2_156", "item.nam_viet_km_f1_37", "item.nam_viet_km_f3_15", "item.nam_viet_km_f3_57", "item.nam_viet_km_f4_41", "item.nam_viet_km_f5_39", "item.nam_viet_km_r2a_46", "item.nam_viet_km_r2b_09", "item.nam_viet_km_r2b_39", "item.nam_viet_km_r2c_13", "item.nam_viet_km_r2d_44", "item.nam_viet_km_r2d_86", "item.nam_viet_km_r3_051", "item.nam_viet_km_r3_093", "item.nam_viet_km_r3_135", "item.nam_viet_km_r3_177", "item.nam_viet_km_r3_219", "item.nam_viet_km_r3_261", "item.nam_viet_km_r3_303"], "nv_icon_190.webp": ["item.nam_viet_hk_pk_doc_cg5_b", "item.nam_viet_km1_tan_vien_son_than_loi_linh_chau", "item.nam_viet_km3_dn_thuy_1x2_1", "item.nam_viet_km3_fill_v_5_vo_sac", "item.nam_viet_km5_hoa_diem_p4", "item.nam_viet_km5_mau_l_4_pk", "item.nam_viet_km6_am_2x1_91", "item.nam_viet_km7_phong_f_5_135", "item.nam_viet_km8_vosac_v_5", "item.nam_viet_km_r2d_75", "item.nam_viet_km_r3_094", "item.nam_viet_km_r3_136", "item.nam_viet_km_r3_159", "item.nam_viet_km_r3_220"], "nv_icon_191.webp": ["item.nam_viet_hk_pk_hoa_phap_cg5_b", "item.nam_viet_km1_vo_anh_khuc_xich_bach_hac_vu", "item.nam_viet_km3_fill_1x2_am", "item.nam_viet_km3_tho_nhac_p4", "item.nam_viet_km4_thuy_trieu_p4", "item.nam_viet_km6_am_3x1_97", "item.nam_viet_km6_ho_phach_am_hon_p3", "item.nam_viet_km8_dan_mach_phong_1x2_163", "item.nam_viet_km8_vosac_t_5", "item.nam_viet_km_f2_05", "item.nam_viet_km_r2a_48", "item.nam_viet_km_r2d_89", "item.nam_viet_km_r3_011", "item.nam_viet_km_r3_161"], "nv_icon_192.webp": [], "nv_icon_193.webp": ["item.nam_viet_hk_pk_thi_cg6_a", "item.nam_viet_km1_kinh_loi_khuc_xich_kinh_loi_co", "item.nam_viet_km2_da_hanh_linh_dinh_quy_dien_giap", "item.nam_viet_km2_fill_y_5_thuy", "item.nam_viet_km3_hoa_diem_p4", "item.nam_viet_km4_fill_y_5_kim", "item.nam_viet_km5_fill_y_5_vo_sac", "item.nam_viet_km6_loi_phong_y_5_137", "item.nam_viet_km7_dan_mach_loi_3x1_143", "item.nam_viet_km7_kim_bang_phong_t_4_109", "item.nam_viet_km7_kim_thuy_tho_t_5_129", "item.nam_viet_km7_vosac_f_5", "item.nam_viet_km8_phu_dong_loi_giap_p4", "item.nam_viet_phu_dong_thiet_ma_giap"], "nv_icon_194.webp": ["item.nam_viet_km0_dia_mach_tam_tai_doc_tho_kinh", "item.nam_viet_km1_fill_f_5_thuy", "item.nam_viet_km1_fill_q_5_am", "item.nam_viet_km1_fill_z_4_vo_sac", "item.nam_viet_km1_thanh_khe_ngu_mach_lien_chau_thuy_kinh", "item.nam_viet_km2_fill_f_5_vo_sac", "item.nam_viet_km2_fill_z_4_tho", "item.nam_viet_km2_thach_bich_ngu_hanh_nghich_ky_dia_mach_dien", "item.nam_viet_km2_truc_co_pha_ac_than_tieu_kinh", "item.nam_viet_km3_dn_tho_1x1_0", "item.nam_viet_km3_mau_f_5_cp", "item.nam_viet_km4_fill_l_4_bang", "item.nam_viet_km4_fill_z_4_am", "item.nam_viet_km4_vo_cuc_p3", "item.nam_viet_km5_fill_2x2_hoa", "item.nam_viet_km5_fill_p_5_bang", "item.nam_viet_km5_hoa_diem_p3", "item.nam_viet_km5_song_tho_am_12", "item.nam_viet_km6_dan_mach_moc_1x3_166", "item.nam_viet_km6_thien_kiem_vo_cuc_p1", "item.nam_viet_km7_am_l_3_100", "item.nam_viet_km7_bang_phong_am_2x2_102", "item.nam_viet_km7_lac_viet_hoang_co_p1", "item.nam_viet_km8_dan_mach_loi_2x1_152", "item.nam_viet_km8_thai_bach_kiem_p3", "item.nam_viet_km8_vosac_z_4", "item.nam_viet_km_f1_42", "item.nam_viet_km_f2_27", "item.nam_viet_km_f3_20", "item.nam_viet_km_f4_04", "item.nam_viet_km_f5_02", "item.nam_viet_km_f5_44", "item.nam_viet_km_r2b_02", "item.nam_viet_km_r2b_17", "item.nam_viet_km_r2b_44", "item.nam_viet_km_r2c_18", "item.nam_viet_km_r2d_07", "item.nam_viet_km_r3_014", "item.nam_viet_km_r3_140", "item.nam_viet_km_r3_308"], "nv_icon_195.webp": ["item.nam_viet_dd_pk_tien_cuong_phong_tien_phien", "item.nam_viet_dd_pk_tien_vo_sac_tien_ngoc_an", "item.nam_viet_hk_pk_dan_cg6_a", "item.nam_viet_hk_pk_moc_phap_cg6_a", "item.nam_viet_km0_dia_hoa_khuc_xich_hoa_ngoc_an", "item.nam_viet_km1_fill_i_5_hoa", "item.nam_viet_km4_fill_1x2_hoa", "item.nam_viet_km4_hoa_diem_p2", "item.nam_viet_km_hong_lac_tien_phu_ngoc", "item.nam_viet_km_r2a_15", "item.nam_viet_km_r2a_36", "item.nam_viet_km_r2c_10", "item.nam_viet_nh_u_anh_doat_menh_liem"], "nv_icon_196.webp": ["item.nam_viet_dd_pk_dao_hong_nhan_hop_hoan_linh", "item.nam_viet_km0_tieu_dao_khuc_xich_phi_hoang_luan", "item.nam_viet_km1_dai_dao_ngu_phuong_trung_cung_vo_tuong_boi", "item.nam_viet_km3_mau_j_4_pk", "item.nam_viet_km6_ngu_hanh_dao_tong_p4", "item.nam_viet_km_r3_230"], "nv_icon_197.webp": ["item.nam_viet_hk_pk_am_phap_cg8_a", "item.nam_viet_hk_pk_loi_phap_cg8_a", "item.nam_viet_hk_pk_phat_cg7_a", "item.nam_viet_km1_fill_1x1_vo_sac", "item.nam_viet_km1_fill_p_5_hoa", "item.nam_viet_km1_fill_plus_5_hoa", "item.nam_viet_km1_fill_t_5_hoa", "item.nam_viet_km1_fill_t_5_loi", "item.nam_viet_km1_fill_v_5_loi", "item.nam_viet_km1_quy_nhat_khuc_xich_thai_cuc_ban", "item.nam_viet_km2_chan_nguyen_bach_ho_trao_thai_cuc_ban", "item.nam_viet_km2_fill_1x1_bang", "item.nam_viet_km2_fill_1x2_moc", "item.nam_viet_km2_fill_1x3_thuy", "item.nam_viet_km2_fill_2x1_moc", "item.nam_viet_km2_fill_2x2_moc", "item.nam_viet_km2_fill_q_5_am", "item.nam_viet_km3_bang_ngoc_p2", "item.nam_viet_km3_bang_ngoc_p4", "item.nam_viet_km3_dn_am_2x1_1", "item.nam_viet_km3_mau_2x2_pk", "item.nam_viet_km3_mau_i_4_pk", "item.nam_viet_km4_fill_z_4_vo_sac", "item.nam_viet_km5_dn_tho_3x1_1", "item.nam_viet_km5_dn_vo_sac_1x1_0", "item.nam_viet_km5_fill_1x3_vo_sac", "item.nam_viet_km5_fill_v_5_hoa", "item.nam_viet_km5_tam_tho_am_moc_7", "item.nam_viet_km6_bang_1x1_83", "item.nam_viet_km6_dan_mach_moc_1x2_139", "item.nam_viet_km6_hoa_1x1_81", "item.nam_viet_km7_chu_tuoc_dan_hoa_p2", "item.nam_viet_km7_tu_tuong_bien_di_p2", "item.nam_viet_km8_dan_mach_tho_1x2_151", "item.nam_viet_km8_dan_mach_tho_l_4_169", "item.nam_viet_km8_huyen_minh_han_ngoc_p2", "item.nam_viet_km_cuu_thien_loi_hoa_thap", "item.nam_viet_km_dong_thap_bach_thu_linh", "item.nam_viet_km_r2b_35", "item.nam_viet_km_r2b_57", "item.nam_viet_km_r2c_27", "item.nam_viet_km_r2e_16", "item.nam_viet_pm_thap_dien_sinh_tu_bo"], "nv_icon_198.webp": ["item.nam_viet_dd_pk_dao_nam_hai_hai_quang_kinh", "item.nam_viet_km0_so_nhap_dai_dao_thai_cuc_ban", "item.nam_viet_km0_u_minh_tam_tai_ngang_am_anh_sa", "item.nam_viet_km3_mau_l_5_pk", "item.nam_viet_km7_ngu_hanh_dao_tong_p2", "item.nam_viet_pm_dao_hoa_linh_lung_dai", "item.nam_viet_bt_luyen_hu_hai_nhan_kinh"], "nv_icon_199.webp": ["item.nam_viet_hk_pk_thi_cg6_b", "item.nam_viet_km1_loi_am_linh_dinh_thien_loi_phu", "item.nam_viet_km2_tich_lich_kim_khuc_xich_kim_tram", "item.nam_viet_km3_mau_1x2_pk", "item.nam_viet_km4_fill_y_5_tho", "item.nam_viet_km5_kim_kiem_p4", "item.nam_viet_km6_phu_dong_loi_giap_p2", "item.nam_viet_km7_kim_thuy_hoa_f_5_133", "item.nam_viet_km7_vosac_l_3", "item.nam_viet_km8_tu_tuong_bien_di_p2", "item.nam_viet_pm_van_nam_ngoc_quan_giap"], "nv_icon_200.webp": [], "nv_icon_201.webp": ["item.nam_viet_km2_fill_i_5_phong", "item.nam_viet_km7_huyen_minh_han_ngoc_p1", "item.nam_viet_km_r2b_18"], "nv_icon_202.webp": ["item.nam_viet_chay_gia_gao_kim_cuong", "item.nam_viet_dd_pk_kim_quy_ho_tam_kinh", "item.nam_viet_hk_pk_am_cg5_a", "item.nam_viet_hk_pk_am_sat_cg6_a", "item.nam_viet_hk_pk_kim_phap_cg5_b", "item.nam_viet_hk_pk_kim_phap_cg8_a", "item.nam_viet_hk_pk_the_cg8_a", "item.nam_viet_km0_lac_nhan_huyen_vu_giac_vo_anh_cham", "item.nam_viet_km0_so_nhap_lac_nhan_lac_nhan_tieu", "item.nam_viet_km1_bach_hac_song_mach_doc_lac_nhan_tieu", "item.nam_viet_km1_fill_1x1_loi", "item.nam_viet_km1_fill_j_4_bang", "item.nam_viet_km1_fill_v_5_phong", "item.nam_viet_km1_luyen_khi_an_anh_vo_thanh_tieu", "item.nam_viet_km1_luyen_khi_loi_am_kinh_loi_co", "item.nam_viet_km1_phieu_dieu_song_mach_doc_phi_hoang_luan", "item.nam_viet_km2_bach_hac_thien_tru_lac_nhan_tieu", "item.nam_viet_km2_chan_thien_khuc_xich_kinh_loi_co", "item.nam_viet_km2_thanh_phong_ban_xa_phong_linh_doi", "item.nam_viet_km2_truc_co_thien_phong_phong_linh_doi", "item.nam_viet_km3_fill_1x3_moc", "item.nam_viet_km3_fill_z_4_am", "item.nam_viet_km3_mau_z_4_pk", "item.nam_viet_km4_fill_z_4_loi", "item.nam_viet_km4_mau_z_4_pk", "item.nam_viet_km4_thiet_hoang_bo_p4", "item.nam_viet_km5_fill_j_4_kim", "item.nam_viet_km5_loi_tieu_p2", "item.nam_viet_km5_mau_l_3_pk", "item.nam_viet_km6_tho_loi_2x1_89", "item.nam_viet_km7_cuu_tieu_than_loi_p2", "item.nam_viet_km8_am_2x1_91", "item.nam_viet_km8_cuu_tieu_than_loi_p2", "item.nam_viet_km_f1_04", "item.nam_viet_km_kim_quy_ho_tam_kinh", "item.nam_viet_km_r2c_02", "item.nam_viet_km_r2e_20", "item.nam_viet_km_r2e_32", "item.nam_viet_km_r2e_55", "item.nam_viet_mr_phat_bat_nha_kim_chung", "item.nam_viet_no_than_lien_chau"], "nv_icon_203.webp": ["item.nam_viet_hk_pk_phat_cg6_b", "item.nam_viet_hk_pk_phu_cg6_b", "item.nam_viet_hk_pk_tho_phap_cg6_b", "item.nam_viet_km4_fill_v_5_bang", "item.nam_viet_km_r2b_59", "item.nam_viet_km_r3_084"], "nv_icon_204.webp": ["item.nam_viet_mr_tru_vat_cuu_dinh_can_khon"], "nv_icon_205.webp": ["item.nam_viet_km2_fill_l_5_vo_sac", "item.nam_viet_km7_kim_moc_2x1_88", "item.nam_viet_km_r2b_28"], "nv_icon_206.webp": ["item.nam_viet_km2_fill_p_5_phong", "item.nam_viet_km7_loi_1x1_82", "item.nam_viet_km_r2b_32"], "nv_icon_207.webp": ["item.nam_viet_hk_pk_am_phap_cg8_b", "item.nam_viet_hk_pk_nho_cg8_b", "item.nam_viet_km2_fill_l_4_moc", "item.nam_viet_km3_vo_cuc_p4", "item.nam_viet_km5_fill_z_4_kim", "item.nam_viet_km7_dan_mach_thuy_p_5_149", "item.nam_viet_km8_moc_thuy_hoa_3x1_95", "item.nam_viet_km_r3_184"], "nv_icon_208.webp": ["item.nam_viet_hk_pk_am_sat_cg7_a", "item.nam_viet_hk_pk_phong_phap_cg7_a", "item.nam_viet_hk_pk_quy_cg6_b", "item.nam_viet_hk_pk_tran_cg5_a", "item.nam_viet_km4_song_kim_tho_1", "item.nam_viet_km_r2d_37", "item.nam_viet_km_r3_086"], "nv_icon_209.webp": [], "nv_icon_210.webp": [], "nv_icon_211.webp": ["item.nam_viet_km2_fill_plus_5_phong", "item.nam_viet_km7_phong_1x1_84", "item.nam_viet_km_r2b_36"], "nv_icon_212.webp": ["item.nam_viet_hk_pk_hoa_phap_cg6_a", "item.nam_viet_km1_fill_u_5_moc", "item.nam_viet_km2_quang_minh_thong_thien_truc_liet_hoa_phien", "item.nam_viet_km4_mau_l_5_pk", "item.nam_viet_quat_mo_cuong_phong"], "nv_icon_213.webp": ["item.nam_viet_hk_pk_hoa_phap_cg8_a", "item.nam_viet_km1_fill_l_3_hoa", "item.nam_viet_km3_fill_2x1_bang", "item.nam_viet_km5_mau_z_4_pk", "item.nam_viet_km8_dan_mach_phong_l_4_145"], "nv_icon_214.webp": ["item.nam_viet_dd_pk_dao_thai_hu_bat_quai_ban", "item.nam_viet_km1_dai_dao_thanh_long_trao_dao_phu", "item.nam_viet_km3_mau_t_5_pk", "item.nam_viet_km7_ngu_hanh_dao_tong_p4", "item.nam_viet_pm_huyet_ngoc_ma_dao", "item.nam_viet_bt_ket_dan_pha_hai_dao"], "nv_icon_215.webp": ["item.nam_viet_hk_pk_am_sat_cg8_b", "item.nam_viet_hk_pk_phat_cg8_b", "item.nam_viet_hk_pk_tran_cg8_b", "item.nam_viet_km3_mau_2x1_pk", "item.nam_viet_km4_dn_loi_1x1_0", "item.nam_viet_km5_mau_3x1_pk", "item.nam_viet_km7_hoa_tho_bang_plus_5_123", "item.nam_viet_km8_moc_thuy_hoa_i_4_103", "item.nam_viet_km_r3_190"], "nv_icon_216.webp": ["item.nam_viet_bm_phoi_huyen_hoang_ho_tam", "item.nam_viet_hong_ha_han_ngoc_kien", "item.nam_viet_km2_truc_co_thuy_trieu_long_lan_thuan", "item.nam_viet_km8_ho_phach_am_hon_p2", "item.nam_viet_km_r3_260"], "nv_icon_217.webp": ["item.nam_viet_hk_pk_phat_cg8_a", "item.nam_viet_km1_fill_l_5_hoa", "item.nam_viet_km3_mau_q_5_pk", "item.nam_viet_km6_kim_bang_phong_t_4_109", "item.nam_viet_km8_phong_f_5_135"], "nv_icon_218.webp": ["item.nam_viet_bm_phoi_linh_thach_ho_tam", "item.nam_viet_hk_pk_bang_phap_cg8_b", "item.nam_viet_hk_pk_phong_phap_cg8_b", "item.nam_viet_km3_mau_plus_5_pk", "item.nam_viet_km4_fill_2x2_phong", "item.nam_viet_km5_mau_i_4_pk", "item.nam_viet_km7_kim_moc_1x2_85", "item.nam_viet_km8_moc_thuy_hoa_q_5_117", "item.nam_viet_km_bach_ho_ngu_thu_phu", "item.nam_viet_km_r3_192"], "nv_icon_219.webp": [], "nv_icon_220.webp": ["item.nam_viet_bm_phoi_thai_at_loi_van", "item.nam_viet_hk_pk_am_cg7_b", "item.nam_viet_hk_pk_moc_phap_cg5_b", "item.nam_viet_km1_thien_dia_bach_ho_trao_thai_cuc_ban", "item.nam_viet_km3_mau_s_4_pk", "item.nam_viet_km4_tam_thuy_bang_am_11", "item.nam_viet_km8_thuy_tho_loi_l_4_105", "item.nam_viet_km_r2d_29", "item.nam_viet_km_r2e_11", "item.nam_viet_km_r3_058", "item.nam_viet_km_van_don_tran_hai_ban"], "nv_icon_221.webp": ["item.nam_viet_hk_cp_kim_phap_cg8_a", "item.nam_viet_km0_kinh_loi_song_mach_doc_than_tieu_kinh", "item.nam_viet_km1_fill_i_4_loi", "item.nam_viet_km2_fill_p_5_loi", "item.nam_viet_km3_fill_l_4_loi", "item.nam_viet_km4_fill_f_5_loi", "item.nam_viet_km5_fill_1x2_vo_sac", "item.nam_viet_km5_fill_l_4_loi", "item.nam_viet_km6_loi_1x1_82", "item.nam_viet_km6_tu_tuong_bien_di_p3", "item.nam_viet_km8_loi_bang_am_j_4_108", "item.nam_viet_km_f2_29", "item.nam_viet_km_f3_37", "item.nam_viet_km_r2c_03", "item.nam_viet_km_r2c_25", "item.nam_viet_km_r3_187"], "nv_icon_222.webp": ["item.nam_viet_huyen_thiet_phoi_kiem", "item.nam_viet_tq_doan_nhac_ban_long", "item.nam_viet_tq_nhat_kiem_khai_thien"], "nv_icon_223.webp": ["item.nam_viet_km2_fill_q_5_phong", "item.nam_viet_km7_phong_am_plus_5_124", "item.nam_viet_km_r2b_40"], "nv_icon_224.webp": ["item.nam_viet_km2_hong_ha_huyen_vu_giac_thanh_tuyen_luc", "item.nam_viet_km7_phu_dong_loi_giap_p1", "item.nam_viet_km_r2b_46"], "nv_icon_225.webp": ["item.nam_viet_dd_cp_dao_vo_cuc_thai_hu_cong", "item.nam_viet_dd_cp_tien_u_minh_thi_tien_kinh", "item.nam_viet_hk_cp_bang_phap_cg5_a", "item.nam_viet_hk_cp_ma_cg7_a", "item.nam_viet_hk_cp_thi_cg6_a", "item.nam_viet_km0_phieu_dieu_bach_ho_trao_phong_hanh_luc", "item.nam_viet_km1_bang_phach_khuc_xich_thai_am_phap", "item.nam_viet_km1_fill_i_4_vo_sac", "item.nam_viet_km1_fill_q_5_bang", "item.nam_viet_km1_han_giang_bach_ho_trao_thuy_kinh", "item.nam_viet_km1_luyen_khi_phieu_dieu_ngu_phong_kinh", "item.nam_viet_km1_vong_xuyen_tu_tuong_phuong_am_hon_quyet", "item.nam_viet_km2_fill_3x1_moc", "item.nam_viet_km2_han_giang_ngu_mach_lien_chau_thuy_kinh", "item.nam_viet_km2_thanh_khe_thong_thien_truc_hai_dien", "item.nam_viet_km3_dn_bang_1x1_0", "item.nam_viet_km3_fill_i_5_bang", "item.nam_viet_km3_mau_2x2_cp", "item.nam_viet_km3_tam_tai_bo_p1", "item.nam_viet_km4_fill_2x1_bang", "item.nam_viet_km4_fill_v_5_moc", "item.nam_viet_km5_am_uyen_p1", "item.nam_viet_km5_fill_2x2_loi", "item.nam_viet_km5_fill_i_5_thuy", "item.nam_viet_km5_mau_y_5_cp", "item.nam_viet_km5_tam_kim_tho_hoa_0", "item.nam_viet_km6_bang_phong_2x1_90", "item.nam_viet_km6_kim_moc_thuy_u_5_120", "item.nam_viet_km6_vosac_l_5", "item.nam_viet_km7_dan_mach_bang_2x2_144", "item.nam_viet_km7_thien_kiem_vo_cuc_p3", "item.nam_viet_km8_bang_phong_am_2x2_102", "item.nam_viet_km8_ho_phach_am_hon_p1", "item.nam_viet_km8_tho_bang_am_i_5_132", "item.nam_viet_km_cuu_thien_duong_loi_dao_kinh", "item.nam_viet_km_f2_09", "item.nam_viet_km_f2_45", "item.nam_viet_km_f3_48", "item.nam_viet_km_f3_53", "item.nam_viet_km_f5_42", "item.nam_viet_km_phuong_hoang_nam_hai_kinh", "item.nam_viet_km_r2b_26", "item.nam_viet_km_r2d_09", "item.nam_viet_km_r2d_38", "item.nam_viet_km_r2d_57", "item.nam_viet_km_r2d_90", "item.nam_viet_km_r3_162", "item.nam_viet_km_r3_191", "item.nam_viet_km_r3_215", "item.nam_viet_km_r3_301", "item.nam_viet_nh_cuu_u_huyen_bang_dao_kinh", "item.nam_viet_bt_luyen_hu_bach_thang_quyet"], "nv_icon_226.webp": ["item.nam_viet_db_bach_viet_tinh_than_quyen", "item.nam_viet_dd_cp_hu_nhi_ha_thuy_long_kinh", "item.nam_viet_dd_cp_tien_hop_hoan_tinh_hai_kinh", "item.nam_viet_hk_cp_bang_phap_cg6_a", "item.nam_viet_hk_cp_phat_cg6_a", "item.nam_viet_km0_bang_tam_don_huyet_bang_kinh", "item.nam_viet_km0_so_nhap_bach_thao_thao_kinh", "item.nam_viet_km1_cuu_long_don_huyet_luu_van_phap", "item.nam_viet_km1_fill_i_5_bang", "item.nam_viet_km1_fill_t_4_phong", "item.nam_viet_km1_han_vu_ky_lan_giac_ngung_bang_luc", "item.nam_viet_km1_luyen_khi_suong_hoa_han_tam_quyet", "item.nam_viet_km2_bang_ha_ban_xa_suong_tuyet_dien", "item.nam_viet_km2_fill_i_4_bang", "item.nam_viet_km2_han_nguc_truong_long_han_tam_quyet", "item.nam_viet_km2_truc_co_han_nguc_bang_kinh", "item.nam_viet_km3_dn_hoa_2x1_1", "item.nam_viet_km3_fill_i_5_thuy", "item.nam_viet_km3_mau_i_4_cp", "item.nam_viet_km3_thiet_hoang_bo_p3", "item.nam_viet_km4_fill_3x1_phong", "item.nam_viet_km4_fill_v_5_vo_sac", "item.nam_viet_km5_am_uyen_p3", "item.nam_viet_km5_fill_2x2_phong", "item.nam_viet_km5_fill_j_4_phong", "item.nam_viet_km5_mau_z_4_cp", "item.nam_viet_km5_thuy_trieu_p1", "item.nam_viet_km6_bang_phong_am_l_4_106", "item.nam_viet_km6_loi_bang_am_i_4_104", "item.nam_viet_km6_vosac_q_5", "item.nam_viet_km7_dan_mach_thuy_2x1_140", "item.nam_viet_km7_thien_kiem_vo_cuc_p5", "item.nam_viet_km8_bang_phong_am_l_4_106", "item.nam_viet_km8_huyen_minh_han_ngoc_p1", "item.nam_viet_km8_thuy_1x1_80", "item.nam_viet_km_bach_hoa_tu_linh_quyet", "item.nam_viet_km_f2_17", "item.nam_viet_km_f3_21", "item.nam_viet_km_f3_54", "item.nam_viet_km_f3_56", "item.nam_viet_km_f5_43", "item.nam_viet_km_r2b_34", "item.nam_viet_km_r2d_10", "item.nam_viet_km_r2d_40", "item.nam_viet_km_r2d_61", "item.nam_viet_km_r2e_62", "item.nam_viet_km_r3_195", "item.nam_viet_km_r3_199", "item.nam_viet_km_r3_217", "item.nam_viet_linh_nam_luyen_dan_kinh", "item.nam_viet_nh_bach_luyen_kim_khi_quyet"], "nv_icon_227.webp": ["item.nam_viet_km3_fill_t_4_tho", "item.nam_viet_km_bach_thu_hoan_hon_linh", "item.nam_viet_km_r3_264"], "nv_icon_228.webp": ["item.nam_viet_dp_hoi_xuan_thang_hai_thuong_phuong", "item.nam_viet_km2_linh_tuyen_tam_tai_doc_thuy_dao", "item.nam_viet_km7_tho_loi_1x2_86", "item.nam_viet_km_r2b_48"], "nv_icon_229.webp": ["item.nam_viet_hk_cp_dan_cg8_a", "item.nam_viet_hk_cp_ma_huyet_cg5_a", "item.nam_viet_hk_cp_phat_cg8_a", "item.nam_viet_hk_cp_phong_phap_cg8_a", "item.nam_viet_hk_cp_tran_cg5_a", "item.nam_viet_km0_tham_uyen_don_huyet_am_anh_dien", "item.nam_viet_km1_cuu_dinh_ngu_hanh_nghich_ky_dia_mach_dien", "item.nam_viet_km1_luyen_khi_hoang_tho_tran_nhac_quyet", "item.nam_viet_km1_tan_vien_son_than_ban_thach_cong", "item.nam_viet_km2_fill_i_5_vo_sac", "item.nam_viet_km2_hau_tho_thanh_long_trao_hau_tho_phap", "item.nam_viet_km3_fill_i_4_vo_sac", "item.nam_viet_km3_fill_v_5_am", "item.nam_viet_km3_thiet_hoang_bo_p1", "item.nam_viet_km4_fill_1x2_tho", "item.nam_viet_km4_mau_l_4_cp", "item.nam_viet_km4_tho_nhac_p3", "item.nam_viet_km5_fill_2x2_vo_sac", "item.nam_viet_km5_fill_i_5_tho", "item.nam_viet_km5_song_kim_phong_0", "item.nam_viet_km6_hon_nguyen_vo_sac_p5", "item.nam_viet_km7_am_t_4_110", "item.nam_viet_km7_dan_mach_tho_1x3_142", "item.nam_viet_km7_tho_bang_am_i_5_132", "item.nam_viet_km7_vosac_y_5", "item.nam_viet_km8_loi_bang_phong_3x1_96", "item.nam_viet_km8_vosac_3x1", "item.nam_viet_km_f1_05", "item.nam_viet_km_f1_45", "item.nam_viet_km_f3_02", "item.nam_viet_km_f3_43", "item.nam_viet_km_f3_58", "item.nam_viet_km_f4_27", "item.nam_viet_km_f5_34", "item.nam_viet_km_f5_55", "item.nam_viet_km_r2a_22", "item.nam_viet_km_r2b_37", "item.nam_viet_km_r2d_14", "item.nam_viet_km_r2e_38", "item.nam_viet_km_r3_105", "item.nam_viet_km_r3_227", "item.nam_viet_km_r3_237", "item.nam_viet_km_r3_297"], "nv_icon_230.webp": ["item.nam_viet_hk_cp_doc_cg5_a", "item.nam_viet_hk_cp_ma_huyet_cg6_a", "item.nam_viet_hk_cp_phong_phap_cg5_a", "item.nam_viet_hk_cp_quy_cg6_a", "item.nam_viet_hk_cp_tran_cg6_a", "item.nam_viet_km0_thien_dia_song_mach_doc_tam_kinh", "item.nam_viet_km1_cuu_dinh_song_mach_ngang_tran_nhac_quyet", "item.nam_viet_km1_luyen_khi_huyen_dieu_hon_nguyen_quyet", "item.nam_viet_km1_tan_vien_son_than_linh_quyen", "item.nam_viet_km2_fill_l_3_vo_sac", "item.nam_viet_km2_huyen_vu_phuong_duc_ban_thach_cong", "item.nam_viet_km3_fill_i_5_tho", "item.nam_viet_km3_fill_y_5_tho", "item.nam_viet_km3_thiet_hoang_bo_p5", "item.nam_viet_km4_fill_i_5_vo_sac", "item.nam_viet_km4_mau_l_5_cp", "item.nam_viet_km4_vo_cuc_p5", "item.nam_viet_km5_fill_3x1_am", "item.nam_viet_km5_fill_l_3_tho", "item.nam_viet_km5_tam_kim_phong_loi_10", "item.nam_viet_km6_kim_1x1_78", "item.nam_viet_km7_am_u_5_122", "item.nam_viet_km7_dan_mach_tho_v_5_160", "item.nam_viet_km7_tho_loi_bang_q_5_118", "item.nam_viet_km7_vosac_z_4", "item.nam_viet_km8_nam_viet_tran_quoc_p5", "item.nam_viet_km8_vosac_i_5", "item.nam_viet_km_f1_07", "item.nam_viet_km_f1_55", "item.nam_viet_km_f3_10", "item.nam_viet_km_f3_44", "item.nam_viet_km_f4_01", "item.nam_viet_km_f4_31", "item.nam_viet_km_f5_37", "item.nam_viet_km_f5_60", "item.nam_viet_km_r2a_39", "item.nam_viet_km_r2b_50", "item.nam_viet_km_r2d_96", "item.nam_viet_km_r2e_41", "item.nam_viet_km_r3_109", "item.nam_viet_km_r3_233", "item.nam_viet_km_r3_238"], "nv_icon_231.webp": [], "nv_icon_232.webp": ["item.nam_viet_hk_pk_ngu_thu_cg8_a", "item.nam_viet_km3_song_thuy_phong_7", "item.nam_viet_km_dong_hai_bang_ngoc_chi", "item.nam_viet_km_r3_266"], "nv_icon_233.webp": ["item.nam_viet_dd_cp_hu_sapa_bang_tam_kinh", "item.nam_viet_dd_cp_hu_thien_loi_co_quyet", "item.nam_viet_dd_cp_hu_tu_la_huyet_ma_kinh", "item.nam_viet_dd_cp_tien_thai_bach_bang_phach_kinh", "item.nam_viet_hk_cp_kiem_cg8_a", "item.nam_viet_hk_cp_phong_phap_cg6_a", "item.nam_viet_km1_kim_cuong_tam_hoa_tu_dinh_kiem_dien", "item.nam_viet_km2_lac_viet_long_quan_kiem_dien", "item.nam_viet_km3_fill_q_5_kim", "item.nam_viet_km3_tam_kim_phong_loi_10", "item.nam_viet_km4_song_kim_loi_2", "item.nam_viet_km5_fill_f_5_am", "item.nam_viet_km5_kiem_cot_bo_p1", "item.nam_viet_km6_dan_mach_bang_2x2_144", "item.nam_viet_km8_kim_1x1_78", "item.nam_viet_km_f2_35", "item.nam_viet_km_f4_05", "item.nam_viet_km_f4_40", "item.nam_viet_km_lac_hong_linh_tran_quyet", "item.nam_viet_km_r2d_50", "item.nam_viet_km_r3_244", "item.nam_viet_nh_suong_mu_han_quyet", "item.nam_viet_nh_van_moc_sinh_sinh_dao_kinh", "item.nam_viet_nh_vinh_da_thon_thien_dao_kinh", "item.nam_viet_thanh_giong_thiet_cot_dao"], "nv_icon_234.webp": ["item.nam_viet_hk_pk_phu_cg7_b", "item.nam_viet_hk_pk_thi_cg7_b", "item.nam_viet_km4_song_moc_am_5", "item.nam_viet_km_r2d_43", "item.nam_viet_km_r3_088"], "nv_icon_235.webp": ["item.nam_viet_km2_sac_ben_ngu_mach_lien_chau_chan_quyet", "item.nam_viet_km7_tho_loi_bang_f_5_134", "item.nam_viet_km_r2b_52"], "nv_icon_236.webp": ["item.nam_viet_km2_thai_so_tam_hoa_tu_dinh_quy_nhat_dien", "item.nam_viet_km8_am_1x3_94", "item.nam_viet_km_r2b_58"], "nv_icon_237.webp": ["item.nam_viet_dc_thai_co_tien_ky_8", "item.nam_viet_hk_pk_quy_cg5_a", "item.nam_viet_km1_fill_i_5_vo_sac", "item.nam_viet_km2_thai_so_ngu_hanh_ky_hu_khong_kinh", "item.nam_viet_km6_dan_mach_phong_1x2_163", "item.nam_viet_km7_cuu_u_van_doc_p4", "item.nam_viet_km_r2a_45", "item.nam_viet_km_r2b_49"], "nv_icon_238.webp": ["item.nam_viet_hk_cp_doc_cg7_a", "item.nam_viet_hk_cp_moc_phap_cg8_a", "item.nam_viet_hk_cp_phong_phap_cg7_a", "item.nam_viet_km0_u_minh_thao_song_mach_doc_truong_sinh_quyet", "item.nam_viet_km2_fill_plus_5_moc", "item.nam_viet_km2_truc_co_truong_xuan_truong_sinh_quyet", "item.nam_viet_km3_mau_s_4_cp", "item.nam_viet_km4_fill_1x3_moc", "item.nam_viet_km5_fill_i_4_vo_sac", "item.nam_viet_km5_mau_1x2_cp", "item.nam_viet_km6_chu_tuoc_dan_hoa_p3", "item.nam_viet_km6_thai_bach_kiem_p3", "item.nam_viet_km8_am_t_4_110", "item.nam_viet_km_f1_11", "item.nam_viet_km_f1_34", "item.nam_viet_km_f1_53", "item.nam_viet_km_f4_07", "item.nam_viet_km_f4_16", "item.nam_viet_km_f5_57", "item.nam_viet_km_r2a_18", "item.nam_viet_km_r2b_01", "item.nam_viet_km_r2d_88", "item.nam_viet_km_r2e_49", "item.nam_viet_km_r3_012", "item.nam_viet_km_r3_025", "item.nam_viet_km_r3_045", "item.nam_viet_km_r3_059", "item.nam_viet_km_r3_071", "item.nam_viet_km_r3_250", "item.nam_viet_km_r3_273"], "nv_icon_239.webp": ["item.nam_viet_hk_pk_hoa_phap_cg6_b", "item.nam_viet_hk_pk_quy_cg7_a", "item.nam_viet_hk_pk_tran_cg7_b", "item.nam_viet_km4_song_moc_hoa_19", "item.nam_viet_km_r2d_60", "item.nam_viet_km_r3_090"], "nv_icon_240.webp": ["item.nam_viet_hk_cp_bang_phap_cg7_a", "item.nam_viet_hk_cp_thi_cg7_a", "item.nam_viet_km0_cuu_dinh_don_huyet_cot_kinh", "item.nam_viet_km0_so_nhap_cuu_long_trieu_tich_quyet", "item.nam_viet_km1_fill_1x1_bang", "item.nam_viet_km1_fill_j_4_moc", "item.nam_viet_km1_fill_t_5_bang", "item.nam_viet_km1_huyen_thuy_tam_hoa_tu_dinh_tam_phap", "item.nam_viet_km1_ngoc_tuyet_truong_long_han_tam_quyet", "item.nam_viet_km2_bang_tam_linh_dinh_han_phach_quyet", "item.nam_viet_km2_fill_j_4_bang", "item.nam_viet_km2_han_vu_thanh_long_trao_tam_phap", "item.nam_viet_km2_truc_co_hong_ha_thuy_kinh", "item.nam_viet_km3_dn_moc_3x1_1", "item.nam_viet_km3_fill_l_3_bang", "item.nam_viet_km3_mau_plus_5_cp", "item.nam_viet_km3_thuy_trieu_p1", "item.nam_viet_km4_fill_i_4_am", "item.nam_viet_km4_mau_1x1_cp", "item.nam_viet_km5_bang_ngoc_p1", "item.nam_viet_km5_fill_l_3_bang", "item.nam_viet_km5_fill_l_4_vo_sac", "item.nam_viet_km5_phong_van_p1", "item.nam_viet_km5_thuy_trieu_p3", "item.nam_viet_km6_bang_phong_p_5_116", "item.nam_viet_km6_loi_bang_am_j_4_108", "item.nam_viet_km7_bach_long_hai_trieu_p1", "item.nam_viet_km7_dan_mach_thuy_t_4_158", "item.nam_viet_km7_thuy_1x1_80", "item.nam_viet_km8_bang_phong_p_5_116", "item.nam_viet_km8_huyen_minh_han_ngoc_p3", "item.nam_viet_km_f1_18", "item.nam_viet_km_f2_18", "item.nam_viet_km_f3_29", "item.nam_viet_km_f4_10", "item.nam_viet_km_f4_11", "item.nam_viet_km_f5_59", "item.nam_viet_km_r2b_42", "item.nam_viet_km_r2d_16", "item.nam_viet_km_r2d_42", "item.nam_viet_km_r2d_63", "item.nam_viet_km_r3_113", "item.nam_viet_km_r3_197", "item.nam_viet_km_r3_221", "item.nam_viet_km_r3_251"], "nv_icon_241.webp": ["item.nam_viet_dd_pk_hu_nam_hai_loi_co", "item.nam_viet_km1_fill_l_3_moc", "item.nam_viet_km2_fill_3x1_am", "item.nam_viet_km3_dn_moc_1x1_0", "item.nam_viet_km5_fill_l_5_moc", "item.nam_viet_km6_bach_long_hai_trieu_p4", "item.nam_viet_km6_moc_thuy_hoa_q_5_117", "item.nam_viet_km6_vosac_p_5", "item.nam_viet_km8_cuu_u_van_doc_p2", "item.nam_viet_tb_cam_thach_ngu_nhac"], "nv_icon_242.webp": ["item.nam_viet_hk_cp_tho_phap_cg7_a", "item.nam_viet_km0_loi_am_song_mach_ngang_loi_tam_quyet", "item.nam_viet_km1_fill_z_4_loi", "item.nam_viet_km2_fill_plus_5_loi", "item.nam_viet_km3_fill_s_4_loi", "item.nam_viet_km4_fill_p_5_loi", "item.nam_viet_km5_fill_plus_5_am", "item.nam_viet_km5_fill_s_4_loi", "item.nam_viet_km6_loi_bang_phong_3x1_96", "item.nam_viet_km7_loi_bang_am_j_4_108", "item.nam_viet_km8_loi_phong_t_5_130", "item.nam_viet_km_f3_50", "item.nam_viet_km_f4_19", "item.nam_viet_km_r2c_07", "item.nam_viet_km_r3_163", "item.nam_viet_km_r3_263"], "nv_icon_243.webp": ["item.nam_viet_km2_tieu_dao_khuc_xich_phong_hanh_luc", "item.nam_viet_km8_am_l_3_100", "item.nam_viet_km_r2c_24"], "nv_icon_244.webp": ["item.nam_viet_hk_cp_bang_phap_cg8_a", "item.nam_viet_km0_cuu_u_tam_tai_doc_da_hanh_luc", "item.nam_viet_km0_dai_dao_thanh_long_trao_vo_tuong_kinh", "item.nam_viet_km0_so_nhap_han_nguc_bang_kinh", "item.nam_viet_km1_fill_1x3_am", "item.nam_viet_km1_fill_l_5_kim", "item.nam_viet_km1_fill_t_5_kim", "item.nam_viet_km1_lanh_nguyet_khuc_xich_han_phach_quyet", "item.nam_viet_km1_ngung_suong_ban_xa_suong_tuyet_dien", "item.nam_viet_km2_cam_lo_tam_hoa_tu_dinh_tam_phap", "item.nam_viet_km2_fill_j_4_kim", "item.nam_viet_km2_huyet_nguyet_thien_tru_cuu_u_phap", "item.nam_viet_km2_truc_co_phieu_dieu_ngu_phong_kinh", "item.nam_viet_km3_dn_thuy_1x1_0", "item.nam_viet_km3_fill_l_5_thuy", "item.nam_viet_km3_mau_y_5_cp", "item.nam_viet_km3_thuy_trieu_p3", "item.nam_viet_km4_fill_j_4_bang", "item.nam_viet_km4_mau_2x2_cp", "item.nam_viet_km5_bang_ngoc_p3", "item.nam_viet_km5_fill_l_5_thuy", "item.nam_viet_km5_fill_q_5_am", "item.nam_viet_km5_song_bang_am_14", "item.nam_viet_km5_vo_cuc_p1", "item.nam_viet_km6_dan_mach_am_2x1_164", "item.nam_viet_km6_moc_thuy_hoa_1x3_92", "item.nam_viet_km7_bach_long_hai_trieu_p3", "item.nam_viet_km7_ho_phach_am_hon_p1", "item.nam_viet_km7_vosac_3x1", "item.nam_viet_km8_cuu_u_van_doc_p1", "item.nam_viet_km8_kim_moc_hoa_l_3_98", "item.nam_viet_km_f1_30", "item.nam_viet_km_f2_21", "item.nam_viet_km_f3_31", "item.nam_viet_km_f4_20", "item.nam_viet_km_f4_26", "item.nam_viet_km_f5_61", "item.nam_viet_km_r2b_60", "item.nam_viet_km_r2d_20", "item.nam_viet_km_r2d_46", "item.nam_viet_km_r2d_65", "item.nam_viet_km_r3_125", "item.nam_viet_km_r3_202", "item.nam_viet_km_r3_223", "item.nam_viet_km_r3_265"], "nv_icon_245.webp": ["item.nam_viet_km2_truc_co_huyen_dieu_hon_nguyen_quyet", "item.nam_viet_km8_bach_long_hai_trieu_p3", "item.nam_viet_km_r2c_32"], "nv_icon_246.webp": ["item.nam_viet_km2_truc_co_tich_tinh_vo_tuong_kinh", "item.nam_viet_km8_dan_mach_am_2x1_164", "item.nam_viet_km_r2c_34"], "nv_icon_247.webp": ["item.nam_viet_hk_pk_thi_cg5_a", "item.nam_viet_km0_ban_nguyen_huyen_vu_giac_vo_tuong_boi", "item.nam_viet_km4_song_moc_thuy_3", "item.nam_viet_km_r2d_66", "item.nam_viet_km_r3_092", "item.nam_viet_mr_hop_hoan_song_tinh_ngoc_boi"], "nv_icon_248.webp": ["item.nam_viet_hk_pk_thi_cg5_b", "item.nam_viet_km0_hon_nguyen_khuc_xich_linh_quy_boi", "item.nam_viet_km4_tam_moc_thuy_hoa_1", "item.nam_viet_km_r2d_77", "item.nam_viet_km_r3_096"], "nv_icon_249.webp": ["item.nam_viet_hk_pk_tho_phap_cg5_b", "item.nam_viet_km0_so_nhap_ban_nguyen_linh_quy_boi", "item.nam_viet_km4_tam_moc_thuy_hoa_9", "item.nam_viet_km_r2d_91", "item.nam_viet_km_r3_098"], "nv_icon_250.webp": ["item.nam_viet_hk_pk_dan_cg8_b", "item.nam_viet_hk_pk_phu_cg8_b", "item.nam_viet_km4_bang_ngoc_p4", "item.nam_viet_km4_fill_j_4_hoa", "item.nam_viet_km5_mau_l_5_pk", "item.nam_viet_km7_kim_moc_hoa_i_5_131", "item.nam_viet_km_r2b_19", "item.nam_viet_km_r3_200"], "nv_icon_251.webp": ["item.nam_viet_dd_pk_dong_son_thi_linh", "item.nam_viet_km3_tam_thuy_bang_am_11", "item.nam_viet_km_r2a_04", "item.nam_viet_km_r3_268"], "nv_icon_252.webp": ["item.nam_viet_km3_am_uyen_p3", "item.nam_viet_km8_dan_mach_am_t_4_146", "item.nam_viet_km_r2c_40"], "nv_icon_253.webp": [], "nv_icon_254.webp": [], "nv_icon_255.webp": ["item.nam_viet_hk_pk_phong_phap_cg7_b", "item.nam_viet_hk_pk_tran_cg7_a", "item.nam_viet_km1_fill_1x1_phong", "item.nam_viet_km4_thiet_hoang_bo_p2", "item.nam_viet_km_r3_100", "item.nam_viet_km_u_minh_huyet_ngoc_tram"], "nv_icon_256.webp": [], "nv_icon_257.webp": [], "nv_icon_258.webp": ["item.nam_viet_nl_bac_hai_van_nien_han_thiet", "item.nam_viet_tq_hang_long_kinh_hai", "item.nam_viet_tq_thap_bo_nhat_sat"], "nv_icon_259.webp": ["item.nam_viet_hk_pk_doc_cg8_b", "item.nam_viet_hk_pk_khi_cg8_b", "item.nam_viet_hk_pk_quy_cg8_b", "item.nam_viet_km4_fill_i_4_vo_sac", "item.nam_viet_km4_mau_1x1_pk", "item.nam_viet_km5_mau_q_5_pk", "item.nam_viet_km7_moc_hoa_loi_p_5_115", "item.nam_viet_km_r2c_19", "item.nam_viet_km_r3_205"], "nv_icon_260.webp": ["item.nam_viet_hk_pk_kim_phap_cg6_b", "item.nam_viet_hk_pk_tran_cg6_b", "item.nam_viet_km3_fill_z_4_kim", "item.nam_viet_km5_fill_i_5_moc", "item.nam_viet_km8_tu_tuong_bien_di_p5", "item.nam_viet_km_r2d_25", "item.nam_viet_km_r3_138", "item.nam_viet_km_r3_224", "item.nam_viet_km_r3_307"], "nv_icon_261.webp": ["item.nam_viet_dd_pk_dao_truong_son_linh_moc_truong", "item.nam_viet_km1_luyen_khi_dai_dao_thai_cuc_ban", "item.nam_viet_km4_am_uyen_p2", "item.nam_viet_km8_dan_mach_am_3x1_155", "item.nam_viet_tb_bich_ngoc_tieu_dao"], "nv_icon_262.webp": ["item.nam_viet_dd_pk_dao_vo_sac_dao_tam_ngoc", "item.nam_viet_km1_nguyen_khi_tu_tuong_phuong_dao_phu", "item.nam_viet_km4_fill_plus_5_am", "item.nam_viet_km8_hoa_tho_bang_plus_5_123", "item.nam_viet_tb_uong_duong_doan_lang"], "nv_icon_263.webp": ["item.nam_viet_mr_tru_vat_ho_lo_dong_son"], "nv_icon_264.webp": ["item.nam_viet_dd_pk_hu_hoa_dinh_thien_lu", "item.nam_viet_hk_pk_ma_huyet_cg8_a", "item.nam_viet_km0_quang_minh_song_mach_ngang_dan_lo", "item.nam_viet_km1_bich_diep_tam_tai_ngang_dang_tien", "item.nam_viet_km1_u_minh_thao_tam_hoa_tu_dinh_luc_ngoc_boi", "item.nam_viet_km2_luu_thuy_don_huyet_ti_thuy_chau", "item.nam_viet_km4_fill_t_4_moc", "item.nam_viet_km5_fill_1x2_thuy", "item.nam_viet_km5_tam_moc_thuy_hoa_1", "item.nam_viet_km7_nam_viet_tran_quoc_p4", "item.nam_viet_km_r2a_31", "item.nam_viet_km_r2d_04", "item.nam_viet_km_r3_015", "item.nam_viet_lac_hong_linh_lo"], "nv_icon_265.webp": ["item.nam_viet_tv_hon_nguyen_tien_gioi"], "nv_icon_266.webp": ["item.nam_viet_tv_hu_khong_tu_linh_dai"], "nv_icon_267.webp": ["item.nam_viet_tv_son_thuy_ngoc_gioi"], "nv_icon_268.webp": ["item.nam_viet_thien_co_bi_hap", "item.nam_viet_tv_tai_than_tien_dinh"], "nv_icon_269.webp": ["item.nam_viet_tv_van_thuong_kim_gioi"], "nv_icon_270.webp": [], "nv_icon_271.webp": [], "nv_icon_272.webp": ["item.nam_viet_hk_pk_tran_cg8_a", "item.nam_viet_km1_fill_l_4_am", "item.nam_viet_km5_dn_bang_2x1_1", "item.nam_viet_km_r3_102", "item.nam_viet_mr_bang_tuyet_son_ngoc_tram"], "nv_icon_273.webp": ["item.nam_viet_km3_tam_thuy_bang_am_3", "item.nam_viet_km_r2a_09", "item.nam_viet_km_r3_272"], "nv_icon_274.webp": ["item.nam_viet_km0_hoa_lan_huyen_vu_giac_chu_tuoc_linh", "item.nam_viet_km1_fill_s_4_am", "item.nam_viet_km5_fill_s_4_am", "item.nam_viet_km_r3_104", "item.nam_viet_nh_anh_ma_vo_hinh_nhan"], "nv_icon_275.webp": ["item.nam_viet_km4_fill_q_5_kim", "item.nam_viet_km_r2a_17", "item.nam_viet_km_r3_275"], "nv_icon_276.webp": ["item.nam_viet_km3_dn_am_1x1_0", "item.nam_viet_km8_lac_viet_hoang_co_p4", "item.nam_viet_km_r2c_45"], "nv_icon_277.webp": ["item.nam_viet_hk_pk_phong_phap_cg5_a", "item.nam_viet_km1_kinh_hong_bach_ho_trao_thanh_phong_phien", "item.nam_viet_km3_fill_3x1_phong", "item.nam_viet_km4_phong_van_p2"], "nv_icon_278.webp": ["item.nam_viet_db_hong_mong_au_lac_kinh", "item.nam_viet_dd_cp_dao_lac_hong_tam_gioi_kinh", "item.nam_viet_dd_cp_hu_linh_nam_vo_tuong_cong", "item.nam_viet_dd_cp_tinh_tam_phat_an", "item.nam_viet_hk_cp_hop_hoan_cg7_a", "item.nam_viet_km0_dong_hai_song_mach_ngang_hai_dien", "item.nam_viet_km0_kim_thach_linh_dinh_ban_thach_cong", "item.nam_viet_km0_so_nhap_hong_ha_thuy_kinh", "item.nam_viet_km1_fill_1x3_bang", "item.nam_viet_km1_fill_p_5_bang", "item.nam_viet_km1_fill_t_5_thuy", "item.nam_viet_km1_luyen_khi_bach_hac_phong_quyet", "item.nam_viet_km1_tich_diet_song_mach_doc_am_anh_dien", "item.nam_viet_km2_cuu_u_ban_xa_da_hanh_luc", "item.nam_viet_km2_fill_j_4_thuy", "item.nam_viet_km2_lac_viet_long_quan_hai_dien", "item.nam_viet_km2_truc_co_suong_hoa_han_tam_quyet", "item.nam_viet_km3_dn_vo_sac_l_3_1", "item.nam_viet_km3_fill_p_5_bang", "item.nam_viet_km3_phong_van_p3", "item.nam_viet_km4_bang_ngoc_p1", "item.nam_viet_km4_fill_l_5_moc", "item.nam_viet_km4_mau_plus_5_cp", "item.nam_viet_km5_dn_bang_1x1_0", "item.nam_viet_km5_fill_s_4_vo_sac", "item.nam_viet_km5_fill_u_5_thuy", "item.nam_viet_km5_song_kim_loi_2", "item.nam_viet_km6_am_l_5_128", "item.nam_viet_km6_dan_mach_bang_1x1_162", "item.nam_viet_km6_phong_1x1_84", "item.nam_viet_km7_bang_phong_2x1_90", "item.nam_viet_km7_huyen_minh_han_ngoc_p3", "item.nam_viet_km8_am_l_5_128", "item.nam_viet_km8_dan_mach_bang_1x1_162", "item.nam_viet_km8_ngu_hanh_dao_tong_p1", "item.nam_viet_km_f1_36", "item.nam_viet_km_f2_26", "item.nam_viet_km_f3_32", "item.nam_viet_km_f4_21", "item.nam_viet_km_f4_28", "item.nam_viet_km_f5_64", "item.nam_viet_km_r2b_62", "item.nam_viet_km_r2d_22", "item.nam_viet_km_r2d_48", "item.nam_viet_km_r2d_67", "item.nam_viet_km_r3_131", "item.nam_viet_km_r3_204", "item.nam_viet_km_r3_225", "item.nam_viet_km_r3_274", "item.nam_viet_nh_nam_phong_tan_van_quyet", "item.nam_viet_pm_phat_hoang_ban_nhuoc_kinh", "item.nam_viet_pm_u_minh_van_quy_kinh"], "nv_icon_279.webp": ["item.nam_viet_km3_dn_kim_1x1_0", "item.nam_viet_km8_nam_viet_tran_quoc_p1", "item.nam_viet_km_r2d_12"], "nv_icon_280.webp": ["item.nam_viet_km0_so_nhap_am_ty_am_anh_sa", "item.nam_viet_km1_huyen_dieu_tam_tai_ngang_linh_quy_boi", "item.nam_viet_km5_fill_t_4_am", "item.nam_viet_km_r3_106", "item.nam_viet_nh_han_thuy_ngoc_tram"], "nv_icon_281.webp": ["item.nam_viet_km3_dn_phong_1x2_1", "item.nam_viet_km8_tho_loi_1x2_86", "item.nam_viet_km_r2d_18"], "nv_icon_282.webp": ["item.nam_viet_km3_fill_1x3_thuy", "item.nam_viet_km8_tu_tuong_bien_di_p1", "item.nam_viet_km_r2e_01"], "nv_icon_283.webp": ["item.nam_viet_hk_pk_phong_phap_cg6_a", "item.nam_viet_km2_cuu_am_tu_tuong_phuong_han_ngoc_luan", "item.nam_viet_km4_dn_bang_1x2_1", "item.nam_viet_km6_kim_hoa_loi_2x2_101", "item.nam_viet_km_r2b_31"], "nv_icon_284.webp": ["item.nam_viet_km0_loi_dinh_thanh_long_trao_kinh_loi_phap", "item.nam_viet_km0_nam_minh_bach_ho_trao_viem_kinh", "item.nam_viet_km1_luyen_khi_loi_dinh_loi_quyet", "item.nam_viet_km2_fill_t_5_loi", "item.nam_viet_km3_fill_z_4_loi", "item.nam_viet_km4_fill_plus_5_loi", "item.nam_viet_km5_fill_t_4_moc", "item.nam_viet_km5_loi_tieu_p1", "item.nam_viet_km6_loi_phong_t_5_130", "item.nam_viet_km7_loi_bang_phong_3x1_96", "item.nam_viet_km8_phu_dong_loi_giap_p3", "item.nam_viet_km_f3_51", "item.nam_viet_km_f4_22", "item.nam_viet_km_r2c_09", "item.nam_viet_km_r3_171", "item.nam_viet_km_r3_280"], "nv_icon_285.webp": ["item.nam_viet_km3_fill_2x2_phong", "item.nam_viet_km_f1_03", "item.nam_viet_km_r2e_02"], "nv_icon_286.webp": ["item.nam_viet_hk_pk_am_cg8_a", "item.nam_viet_hk_pk_nho_cg5_a", "item.nam_viet_km2_fill_2x1_vo_sac", "item.nam_viet_km3_tam_moc_tho_thuy_5", "item.nam_viet_km4_tam_thuy_bang_am_3", "item.nam_viet_km_f2_22", "item.nam_viet_km_r2e_04", "item.nam_viet_km_r2e_19", "item.nam_viet_km_r3_064", "item.nam_viet_km_van_kiep_bat_quai_phu"], "nv_icon_287.webp": [], "nv_icon_288.webp": [], "nv_icon_289.webp": [], "nv_icon_290.webp": [], "nv_icon_291.webp": ["item.nam_viet_hk_cp_doc_cg8_a", "item.nam_viet_hk_cp_nho_cg7_a", "item.nam_viet_km0_so_nhap_huyet_nguyet_u_minh_kinh", "item.nam_viet_km1_fill_1x2_moc", "item.nam_viet_km2_fill_t_5_moc", "item.nam_viet_km2_u_minh_thao_huyen_vu_giac_tam_quyet", "item.nam_viet_km3_moc_linh_p3", "item.nam_viet_km4_mau_f_5_cp", "item.nam_viet_km5_fill_t_4_phong", "item.nam_viet_km5_mau_f_5_cp", "item.nam_viet_km6_cuu_u_van_doc_p3", "item.nam_viet_km7_chu_tuoc_dan_hoa_p3", "item.nam_viet_km8_dan_mach_moc_1x3_166", "item.nam_viet_km_f1_16", "item.nam_viet_km_f1_39", "item.nam_viet_km_f2_47", "item.nam_viet_km_f4_24", "item.nam_viet_km_f5_22", "item.nam_viet_km_r2a_01", "item.nam_viet_km_r2a_24", "item.nam_viet_km_r2b_66", "item.nam_viet_km_r2d_92", "item.nam_viet_km_r3_003", "item.nam_viet_km_r3_016", "item.nam_viet_km_r3_027", "item.nam_viet_km_r3_047", "item.nam_viet_km_r3_061", "item.nam_viet_km_r3_235", "item.nam_viet_km_r3_282", "item.nam_viet_km_r3_288"], "nv_icon_292.webp": ["item.nam_viet_bao_do_manh_1", "item.nam_viet_km3_kim_kiem_p1", "item.nam_viet_km_f1_12", "item.nam_viet_km_r2e_06"], "nv_icon_293.webp": ["item.nam_viet_km3_loi_tieu_p3", "item.nam_viet_km_f1_14", "item.nam_viet_km_r2e_17", "item.nam_viet_lac_hong_tang_bao_do"], "nv_icon_294.webp": ["item.nam_viet_km0_bich_ba_song_mach_doc_thuy_tinh_dang", "item.nam_viet_km1_luyen_khi_bich_ba_bich_thuy_phien", "item.nam_viet_km3_fill_f_5_phong", "item.nam_viet_km8_bach_long_hai_trieu_p4"], "nv_icon_295.webp": ["item.nam_viet_km0_so_nhap_bang_tam_bang_tam_kinh", "item.nam_viet_km1_luyen_khi_thai_duong_liet_hoa_phien", "item.nam_viet_km3_fill_i_5_hoa", "item.nam_viet_km8_tu_tuong_bien_di_p4"], "nv_icon_296.webp": ["item.nam_viet_km0_so_nhap_bich_ba_bich_thuy_phien", "item.nam_viet_km1_luyen_khi_tuyet_linh_tuyet_hoa_phien", "item.nam_viet_km3_song_hoa_loi_9", "item.nam_viet_km_hai_van_cuong_phong_phien"], "nv_icon_297.webp": ["item.nam_viet_km3_mau_1x2_cp", "item.nam_viet_km_f1_15", "item.nam_viet_km_r2e_21", "item.nam_viet_son_ha_bao_do_so"], "nv_icon_298.webp": ["item.nam_viet_dd_dung_cu_thien_cong_bao_chuy", "item.nam_viet_hk_pk_loi_phap_cg6_a", "item.nam_viet_km0_thach_bich_tam_tai_ngang_thach_chuy", "item.nam_viet_km2_fill_l_4_vo_sac", "item.nam_viet_km3_song_moc_am_5", "item.nam_viet_km4_loi_tieu_p4", "item.nam_viet_km7_lac_viet_hoang_co_p2", "item.nam_viet_km_r2b_12", "item.nam_viet_km_thien_loi_tu_kim_chu", "item.nam_viet_u_minh_thien_xa_truong"], "nv_icon_299.webp": ["item.nam_viet_km3_mau_3x1_cp", "item.nam_viet_km_f1_20", "item.nam_viet_km_r2e_25", "item.nam_viet_son_ha_bao_do_trung"], "nv_icon_300.webp": ["item.nam_viet_dd_pk_hu_van_co_moc_trung_sap", "item.nam_viet_km1_fill_l_5_moc", "item.nam_viet_km2_truc_co_ban_nguyen_linh_quy_boi", "item.nam_viet_km3_mau_1x3_pk", "item.nam_viet_km5_fill_q_5_moc", "item.nam_viet_km6_bang_am_1x2_87", "item.nam_viet_km6_tu_tuong_bien_di_p4", "item.nam_viet_km6_vosac_s_4", "item.nam_viet_km_co_loa_huyen_tran_ky", "item.nam_viet_tb_huyen_moc_co_tranh"], "nv_icon_301.webp": ["item.nam_viet_km3_mau_l_5_cp", "item.nam_viet_km_f1_26", "item.nam_viet_km_r2e_30"], "nv_icon_302.webp": ["item.nam_viet_km3_mau_t_5_cp", "item.nam_viet_km_f1_27", "item.nam_viet_km_r2e_42", "item.nam_viet_son_ha_bao_do_cao"], "nv_icon_303.webp": ["item.nam_viet_km3_mau_v_5_cp", "item.nam_viet_km_f1_43", "item.nam_viet_km_r2e_45", "item.nam_viet_son_ha_bao_do_hoan_chinh"], "nv_icon_304.webp": ["item.nam_viet_lb_hoang_sa_thuy_su_lenh"], "nv_icon_305.webp": ["item.nam_viet_hk_pk_ma_cg8_a", "item.nam_viet_km0_thai_son_huyen_vu_giac_ngoc_khue", "item.nam_viet_km2_loi_dinh_truong_long_loi_cong_chuy", "item.nam_viet_km3_song_moc_hoa_19", "item.nam_viet_km4_tam_tai_bo_p2", "item.nam_viet_km7_thanh_de_truong_sinh_p2", "item.nam_viet_km_r2b_63", "item.nam_viet_km_truong_an_linh_dan_dinh"], "nv_icon_306.webp": [], "nv_icon_307.webp": ["item.nam_viet_hk_cp_hop_hoan_cg8_a", "item.nam_viet_km0_han_vu_song_mach_ngang_tam_phap", "item.nam_viet_km0_so_nhap_phieu_dieu_ngu_phong_kinh", "item.nam_viet_km0_tat_phong_tam_tai_doc_kinh_hong_dien", "item.nam_viet_km1_fill_3x1_am", "item.nam_viet_km1_fill_p_5_thuy", "item.nam_viet_km1_fill_v_5_bang", "item.nam_viet_km1_luyen_khi_cuu_long_trieu_tich_quyet", "item.nam_viet_km1_tuyet_linh_linh_dinh_han_phach_quyet", "item.nam_viet_km2_fill_1x2_bang", "item.nam_viet_km2_fill_l_3_moc", "item.nam_viet_km2_ngoc_tuyet_khuc_xich_thai_am_phap", "item.nam_viet_km2_tuyet_linh_song_mach_doc_bang_kinh", "item.nam_viet_km3_fill_1x3_bang", "item.nam_viet_km3_fill_t_5_bang", "item.nam_viet_km3_song_bang_am_14", "item.nam_viet_km4_bang_ngoc_p3", "item.nam_viet_km4_fill_p_5_vo_sac", "item.nam_viet_km4_song_bang_am_14", "item.nam_viet_km5_fill_1x3_bang", "item.nam_viet_km5_fill_t_5_am", "item.nam_viet_km5_fill_v_5_am", "item.nam_viet_km5_song_moc_thuy_18", "item.nam_viet_km6_am_u_5_122", "item.nam_viet_km6_dan_mach_thuy_t_4_158", "item.nam_viet_km6_phong_am_v_5_126", "item.nam_viet_km7_bang_phong_am_l_4_106", "item.nam_viet_km7_nam_viet_tran_quoc_p5", "item.nam_viet_km8_am_u_5_122", "item.nam_viet_km8_dan_mach_bang_2x2_144", "item.nam_viet_km8_phong_am_v_5_126", "item.nam_viet_km_f1_46", "item.nam_viet_km_f2_38", "item.nam_viet_km_f3_33", "item.nam_viet_km_f4_30", "item.nam_viet_km_f5_28", "item.nam_viet_km_f5_71", "item.nam_viet_km_r2d_01", "item.nam_viet_km_r2d_24", "item.nam_viet_km_r2d_52", "item.nam_viet_km_r2d_69", "item.nam_viet_km_r3_137", "item.nam_viet_km_r3_208", "item.nam_viet_km_r3_229", "item.nam_viet_km_r3_290"], "nv_icon_308.webp": [], "nv_icon_309.webp": ["item.nam_viet_co_loa_bat_quai_tran_quyet", "item.nam_viet_cuu_long_thuy_trieu_quyet", "item.nam_viet_km0_so_nhap_loi_dinh_loi_quyet", "item.nam_viet_km1_am_anh_ky_lan_giac_mat_dien", "item.nam_viet_km1_luyen_khi_pha_ac_than_tieu_kinh", "item.nam_viet_km2_fill_v_5_loi", "item.nam_viet_km3_loi_tieu_p1", "item.nam_viet_km4_fill_y_5_loi", "item.nam_viet_km5_fill_z_4_loi", "item.nam_viet_km5_loi_tieu_p3", "item.nam_viet_km6_phu_dong_loi_giap_p1", "item.nam_viet_km7_phu_dong_loi_giap_p3", "item.nam_viet_km8_tho_loi_bang_q_5_118", "item.nam_viet_km_f3_52", "item.nam_viet_km_f4_32", "item.nam_viet_km_r2c_11", "item.nam_viet_km_r3_173", "item.nam_viet_km_r3_292", "item.nam_viet_lac_viet_kim_than_kinh", "item.nam_viet_mr_quy_da_xoa_trieu_hon", "item.nam_viet_mt_hang_long_kinh_hai", "item.nam_viet_mt_huyet_nguyet_tram_long", "item.nam_viet_pm_truc_lam_kim_cuong_chuong", "item.nam_viet_thien_loi_dong_dinh_kinh"], "nv_icon_310.webp": ["item.nam_viet_km1_cuu_u_tam_hoa_tu_dinh_am_anh_dien", "item.nam_viet_km5_fill_z_4_vo_sac", "item.nam_viet_km_f4_35", "item.nam_viet_km_r3_296"], "nv_icon_311.webp": [], "nv_icon_312.webp": ["item.nam_viet_hk_pk_hop_hoan_cg6_b", "item.nam_viet_km2_fill_t_5_thuy", "item.nam_viet_km3_fill_f_5_loi", "item.nam_viet_km4_dn_tho_1x3_1", "item.nam_viet_km6_tho_loi_bang_1x3_93", "item.nam_viet_km8_hoa_1x1_81", "item.nam_viet_km_f3_08", "item.nam_viet_km_r2d_95", "item.nam_viet_km_r3_166"], "nv_icon_313.webp": ["item.nam_viet_km3_mau_z_4_cp", "item.nam_viet_km_f1_56", "item.nam_viet_km_r2e_53", "item.nam_viet_tan_phien_tay_nguyen"], "nv_icon_314.webp": ["item.nam_viet_nl_cuu_thien_huyen_loi_ngoc", "item.nam_viet_tq_hanh_khat_tieu_dao", "item.nam_viet_tq_thap_dien_mai_phuc"], "nv_icon_315.webp": ["item.nam_viet_bao_do_manh_2", "item.nam_viet_km3_moc_linh_p1", "item.nam_viet_km_f2_01", "item.nam_viet_km_r3_072"], "nv_icon_316.webp": ["item.nam_viet_hk_pk_loi_phap_cg7_a", "item.nam_viet_km0_lac_dong_khuc_xich_linh_an", "item.nam_viet_km4_fill_1x2_vo_sac", "item.nam_viet_km5_fill_p_5_phong", "item.nam_viet_km_f2_25", "item.nam_viet_km_r2d_31", "item.nam_viet_km_r3_145", "item.nam_viet_km_r3_226", "item.nam_viet_km_r3_309"], "nv_icon_317.webp": ["item.nam_viet_tam_thanh_ho_tam_dan", "item.nam_viet_bt_truc_co_chien_y_dan", "item.nam_viet_bt_dai_thua_tinh_hai_dan"], "nv_icon_318.webp": ["item.nam_viet_km1_fill_2x1_kim", "item.nam_viet_km1_huyen_loi_du_long_tu_dien_thoa", "item.nam_viet_km5_fill_t_4_tho", "item.nam_viet_km_r3_108", "item.nam_viet_ong_tre_doc_tram"], "nv_icon_319.webp": ["item.nam_viet_hk_pk_am_phap_cg5_b", "item.nam_viet_hk_pk_phu_cg5_a", "item.nam_viet_km2_fill_f_5_bang", "item.nam_viet_km3_tam_tai_bo_p2", "item.nam_viet_km5_mau_2x2_pk", "item.nam_viet_km_r2a_20", "item.nam_viet_km_r2e_31", "item.nam_viet_km_r2e_48", "item.nam_viet_km_r3_070", "item.nam_viet_ngu_ho_thu_hoan"], "nv_icon_320.webp": ["item.nam_viet_km4_mau_j_4_pk", "item.nam_viet_km_r2a_37", "item.nam_viet_km_r3_277"], "nv_icon_321.webp": ["item.nam_viet_km2_kim_thach_tam_tai_doc_tho_linh_chau", "item.nam_viet_km6_dan_mach_am_3x1_155"], "nv_icon_322.webp": ["item.nam_viet_hk_pk_am_sat_cg5_b", "item.nam_viet_hk_pk_phu_cg6_a", "item.nam_viet_km2_fill_i_5_bang", "item.nam_viet_km4_fill_1x3_thuy", "item.nam_viet_km5_tam_tai_bo_p2", "item.nam_viet_km_r2a_44", "item.nam_viet_km_r2e_35", "item.nam_viet_km_r2e_63", "item.nam_viet_nh_bach_thao_linh_ho"], "nv_icon_323.webp": [], "nv_icon_324.webp": ["item.nam_viet_db_co_loa_than_no_an", "item.nam_viet_dd_pk_moc_nhu_chi_tieu", "item.nam_viet_hk_pk_am_cg5_b", "item.nam_viet_hk_pk_doc_cg7_a", "item.nam_viet_hk_pk_kim_phap_cg7_a", "item.nam_viet_hk_pk_kim_phap_cg8_b", "item.nam_viet_hk_pk_the_cg8_b", "item.nam_viet_km0_luc_truc_song_mach_ngang_thanh_tieu", "item.nam_viet_km0_so_nhap_thao_duoc_thanh_tieu", "item.nam_viet_km1_cuong_phong_linh_dinh_tat_phong_ngoa", "item.nam_viet_km1_fill_i_4_bang", "item.nam_viet_km1_fill_p_5_phong", "item.nam_viet_km1_lac_nhan_linh_dinh_vo_anh_cham", "item.nam_viet_km1_luyen_khi_dia_hoa_chu_tuoc_linh", "item.nam_viet_km1_luyen_khi_than_tieu_loi_am_an", "item.nam_viet_km1_tat_phong_thien_tru_lac_nhan_tieu", "item.nam_viet_km2_bach_thao_huyen_vu_giac_thanh_tieu", "item.nam_viet_km2_huyet_nguyet_song_mach_doc_vo_thanh_tieu", "item.nam_viet_km2_truc_co_lac_nhan_lac_nhan_tieu", "item.nam_viet_km2_tu_dien_phuong_duc_loi_am_an", "item.nam_viet_km3_fill_p_5_phong", "item.nam_viet_km3_loi_tieu_p2", "item.nam_viet_km3_song_loi_phong_13", "item.nam_viet_km4_mau_i_5_pk", "item.nam_viet_km4_song_hoa_phong_11", "item.nam_viet_km5_am_uyen_p2", "item.nam_viet_km5_fill_l_4_bang", "item.nam_viet_km5_loi_tieu_p4", "item.nam_viet_km6_cuu_tieu_than_loi_p2", "item.nam_viet_km6_thuy_tho_loi_l_4_105", "item.nam_viet_km7_dan_mach_kim_l_3_165", "item.nam_viet_km8_am_3x1_97", "item.nam_viet_km8_kim_thuy_hoa_f_5_133", "item.nam_viet_km_f2_13", "item.nam_viet_km_r2a_28", "item.nam_viet_km_r2c_21", "item.nam_viet_km_r2e_23", "item.nam_viet_km_r2e_40", "item.nam_viet_km_r2e_56", "item.nam_viet_nh_hac_ngoc_am_cham", "item.nam_viet_pm_xa_loi_kim_lien_dai"], "nv_icon_325.webp": ["item.nam_viet_km0_bach_hac_khuc_xich_bach_hac_vu", "item.nam_viet_km2_fill_i_4_vo_sac", "item.nam_viet_km4_fill_j_4_phong", "item.nam_viet_km6_kim_hoa_tho_j_4_107", "item.nam_viet_km_r2c_50"], "nv_icon_326.webp": ["item.nam_viet_dd_cp_huyet_sat_doan_quyet", "item.nam_viet_dd_cp_tien_bach_viet_than_moc_kinh", "item.nam_viet_dd_cp_tien_tan_vien_son_than_kinh", "item.nam_viet_dm_mt_truong_son_loi_dao", "item.nam_viet_dong_son_dong_co_quyet", "item.nam_viet_hk_cp_khi_cg5_a", "item.nam_viet_hk_cp_ma_huyet_cg8_a", "item.nam_viet_hk_cp_quy_cg8_a", "item.nam_viet_hk_cp_tran_cg8_a", "item.nam_viet_km0_thien_phong_song_mach_ngang_phong_quyet", "item.nam_viet_km1_fill_1x1_am", "item.nam_viet_km1_fill_1x1_tho", "item.nam_viet_km1_luyen_khi_huyet_nguyet_u_minh_kinh", "item.nam_viet_km1_tan_vien_truong_long_tam_quyet", "item.nam_viet_km2_fill_s_4_am", "item.nam_viet_km2_kim_thach_du_long_tho_kinh", "item.nam_viet_km3_fill_j_4_phong", "item.nam_viet_km3_fill_z_4_vo_sac", "item.nam_viet_km3_tho_nhac_p1", "item.nam_viet_km4_fill_j_4_kim", "item.nam_viet_km4_mau_q_5_cp", "item.nam_viet_km5_dn_kim_1x1_0", "item.nam_viet_km5_fill_l_5_tho", "item.nam_viet_km5_mau_p_5_cp", "item.nam_viet_km5_tam_kim_phong_loi_2", "item.nam_viet_km6_kim_moc_hoa_l_3_98", "item.nam_viet_km7_dan_mach_am_2x1_164", "item.nam_viet_km7_hon_nguyen_vo_sac_p3", "item.nam_viet_km7_tho_loi_s_4_112", "item.nam_viet_km8_cuu_u_van_doc_p3", "item.nam_viet_km8_ngu_hanh_dao_tong_p5", "item.nam_viet_km8_vosac_l_4", "item.nam_viet_km_f1_08", "item.nam_viet_km_f2_02", "item.nam_viet_km_f3_11", "item.nam_viet_km_f3_46", "item.nam_viet_km_f4_36", "item.nam_viet_km_f4_44", "item.nam_viet_km_f5_38", "item.nam_viet_km_f5_62", "item.nam_viet_km_r2b_05", "item.nam_viet_km_r2b_56", "item.nam_viet_km_r2e_09", "item.nam_viet_km_r2e_54", "item.nam_viet_km_r3_115", "item.nam_viet_km_r3_242", "item.nam_viet_km_r3_299", "item.nam_viet_u_minh_doc_chuong_quyet"], "nv_icon_327.webp": ["item.nam_viet_hk_cp_khi_cg6_a", "item.nam_viet_hk_cp_ngu_thu_cg5_a", "item.nam_viet_hk_cp_the_cg6_a", "item.nam_viet_km0_cuong_phong_don_huyet_ngu_phong_kinh", "item.nam_viet_km0_tich_tinh_song_mach_doc_thai_so_quyet", "item.nam_viet_km1_fill_1x2_vo_sac", "item.nam_viet_km1_fill_1x3_tho", "item.nam_viet_km1_luyen_khi_son_nhac_tho_kinh", "item.nam_viet_km1_thuong_hai_tam_tai_doc_thuy_dao", "item.nam_viet_km2_fill_t_4_am", "item.nam_viet_km2_son_nhac_truong_long_tam_quyet", "item.nam_viet_km3_fill_l_4_vo_sac", "item.nam_viet_km3_kim_kiem_p3", "item.nam_viet_km3_tho_nhac_p3", "item.nam_viet_km4_fill_l_3_vo_sac", "item.nam_viet_km4_song_tho_am_12", "item.nam_viet_km5_dn_phong_l_3_1", "item.nam_viet_km5_fill_y_5_tho", "item.nam_viet_km5_mau_t_5_cp", "item.nam_viet_km5_tam_kim_tho_hoa_8", "item.nam_viet_km6_lac_viet_hoang_co_p1", "item.nam_viet_km7_dan_mach_am_t_4_146", "item.nam_viet_km7_kim_moc_hoa_l_3_98", "item.nam_viet_km7_tho_phong_am_z_4_114", "item.nam_viet_km8_dan_mach_tho_1x3_142", "item.nam_viet_km8_phong_1x1_84", "item.nam_viet_km8_vosac_l_5", "item.nam_viet_km_f1_13", "item.nam_viet_km_f2_03", "item.nam_viet_km_f3_12", "item.nam_viet_km_f4_06", "item.nam_viet_km_f5_01", "item.nam_viet_km_f5_10", "item.nam_viet_km_f5_40", "item.nam_viet_km_f5_68", "item.nam_viet_km_r2b_07", "item.nam_viet_km_r2b_64", "item.nam_viet_km_r2e_10", "item.nam_viet_km_r2e_58", "item.nam_viet_km_r3_139", "item.nam_viet_km_r3_248", "item.nam_viet_km_r3_304"], "nv_icon_328.webp": ["item.nam_viet_km0_so_nhap_pha_ac_than_tieu_kinh", "item.nam_viet_km1_fill_2x1_vo_sac", "item.nam_viet_km2_chan_thien_ngu_hanh_nghich_ky_chan_loi_luc", "item.nam_viet_km2_fill_y_5_loi", "item.nam_viet_km3_mau_l_3_cp", "item.nam_viet_km4_mau_l_3_cp", "item.nam_viet_km5_mau_l_3_cp", "item.nam_viet_km5_thiet_hoang_bo_p5", "item.nam_viet_km6_phu_dong_loi_giap_p3", "item.nam_viet_km7_tu_tuong_bien_di_p1", "item.nam_viet_km8_tu_tuong_bien_di_p3", "item.nam_viet_km_f4_42", "item.nam_viet_km_f5_03", "item.nam_viet_km_r2c_15", "item.nam_viet_km_r3_179", "item.nam_viet_km_r3_310"], "nv_icon_329.webp": ["item.nam_viet_km0_thien_loi_don_huyet_dao_phap", "item.nam_viet_km1_fill_2x2_phong", "item.nam_viet_km2_fill_1x1_loi", "item.nam_viet_km2_truc_co_loi_dinh_loi_quyet", "item.nam_viet_km3_mau_u_5_cp", "item.nam_viet_km5_fill_2x1_loi", "item.nam_viet_km5_mau_u_5_cp", "item.nam_viet_km5_vo_cuc_p5", "item.nam_viet_km6_tho_loi_bang_q_5_118", "item.nam_viet_km8_dan_mach_thuy_2x1_140", "item.nam_viet_km_f1_35", "item.nam_viet_km_f4_43", "item.nam_viet_km_f5_04", "item.nam_viet_km_r2c_16", "item.nam_viet_km_r3_181", "item.nam_viet_km_r3_312"], "nv_icon_330.webp": ["item.nam_viet_hk_pk_hoa_phap_cg8_b", "item.nam_viet_hk_pk_thi_cg8_b", "item.nam_viet_km4_fill_i_5_thuy", "item.nam_viet_km4_song_loi_phong_13", "item.nam_viet_km5_song_hoa_loi_9", "item.nam_viet_km7_tho_bang_phong_l_3_99", "item.nam_viet_km_r2d_13", "item.nam_viet_km_r3_207"], "nv_icon_331.webp": ["item.nam_viet_dc_ngoc_cuoc_linh_dien_6", "item.nam_viet_dd_pk_tien_hoa_phung_thien_lu", "item.nam_viet_hk_pk_moc_phap_cg8_a", "item.nam_viet_km0_quy_nhat_song_mach_ngang_chan_nguyen_dinh", "item.nam_viet_km1_doc_dang_ngu_mach_lien_chau_huong_lu", "item.nam_viet_km1_xich_viem_tam_tai_doc_hoa_ho_lo", "item.nam_viet_km2_sinh_co_tam_hoa_tu_dinh_luc_ngoc_boi", "item.nam_viet_km4_fill_z_4_moc", "item.nam_viet_km5_fill_1x3_moc", "item.nam_viet_km5_tam_moc_thuy_hoa_9", "item.nam_viet_km8_dan_mach_moc_l_4_157", "item.nam_viet_km_r2a_40", "item.nam_viet_km_r2d_21", "item.nam_viet_km_r3_017", "item.nam_viet_nh_dong_son_dia_mau_dinh"], "nv_icon_332.webp": ["item.nam_viet_hk_cp_khi_cg8_a", "item.nam_viet_hk_cp_ngu_thu_cg6_a", "item.nam_viet_hk_cp_thi_cg5_a", "item.nam_viet_km0_da_hanh_song_mach_ngang_an_tuc_quyet", "item.nam_viet_km0_van_lang_cuu_le_dia_mach_dien", "item.nam_viet_km1_fill_f_5_am", "item.nam_viet_km1_fill_u_5_tho", "item.nam_viet_km1_luyen_khi_tich_diet_an_tuc_quyet", "item.nam_viet_km1_tran_nhac_du_long_tho_kinh", "item.nam_viet_km2_fill_t_4_tho", "item.nam_viet_km2_tan_vien_tam_tai_doc_tran_nhac_quyet", "item.nam_viet_km3_fill_l_5_tho", "item.nam_viet_km3_mau_1x1_cp", "item.nam_viet_km3_vo_cuc_p3", "item.nam_viet_km4_fill_t_4_am", "item.nam_viet_km4_song_thuy_am_8", "item.nam_viet_km5_dn_tho_1x1_0", "item.nam_viet_km5_mau_i_5_cp", "item.nam_viet_km5_tho_nhac_p1", "item.nam_viet_km6_am_l_3_100", "item.nam_viet_km6_ngu_hanh_dao_tong_p1", "item.nam_viet_km7_dan_mach_hoa_2x2_168", "item.nam_viet_km7_kim_moc_thuy_u_5_120", "item.nam_viet_km7_vosac_i_5", "item.nam_viet_km8_dan_mach_tho_v_5_160", "item.nam_viet_km8_phong_am_plus_5_124", "item.nam_viet_km8_vosac_q_5", "item.nam_viet_km_f1_22", "item.nam_viet_km_f2_15", "item.nam_viet_km_f3_13", "item.nam_viet_km_f4_08", "item.nam_viet_km_f5_05", "item.nam_viet_km_f5_13", "item.nam_viet_km_f5_41", "item.nam_viet_km_f5_70", "item.nam_viet_km_r2b_08", "item.nam_viet_km_r2b_68", "item.nam_viet_km_r2e_14", "item.nam_viet_km_r3_078", "item.nam_viet_km_r3_142", "item.nam_viet_km_r3_255", "item.nam_viet_km_r3_314"], "nv_icon_333.webp": ["item.nam_viet_hk_pk_quy_cg8_a", "item.nam_viet_km2_fill_i_4_phong", "item.nam_viet_km4_mau_p_5_pk", "item.nam_viet_km6_dan_mach_phong_l_4_145", "item.nam_viet_km7_vosac_1x2", "item.nam_viet_km_r2b_10", "item.nam_viet_km_r2b_65"], "nv_icon_334.webp": ["item.nam_viet_hk_pk_loi_phap_cg7_b", "item.nam_viet_km0_van_lang_cuu_le_hoa_ngoc_an", "item.nam_viet_km4_fill_1x3_bang", "item.nam_viet_km5_mau_1x2_pk", "item.nam_viet_km_f3_07", "item.nam_viet_km_r2d_33", "item.nam_viet_km_r3_151", "item.nam_viet_km_r3_232", "item.nam_viet_km_r3_311"], "nv_icon_335.webp": ["item.nam_viet_km2_cuong_phong_ky_lan_giac_tat_phong_ngoa"], "nv_icon_336.webp": [], "nv_icon_337.webp": ["item.nam_viet_dd_cp_dao_truong_sinh_moc_dao_kinh", "item.nam_viet_hk_cp_hop_hoan_cg5_a", "item.nam_viet_hoan_vu_linh_tran_dao_kinh", "item.nam_viet_km0_bich_diep_thanh_long_trao_tam_quyet", "item.nam_viet_km1_fill_i_4_phong", "item.nam_viet_km1_fill_z_4_moc", "item.nam_viet_km2_luc_truc_tam_tai_ngang_linh_quyen", "item.nam_viet_km3_fill_2x1_moc", "item.nam_viet_km3_song_moc_hoa_4", "item.nam_viet_km4_mau_s_4_cp", "item.nam_viet_km5_mau_s_4_cp", "item.nam_viet_km6_am_t_4_110", "item.nam_viet_km6_dan_mach_moc_v_5_148", "item.nam_viet_km7_cuu_u_van_doc_p3", "item.nam_viet_km8_dan_mach_moc_v_5_148", "item.nam_viet_km_bach_viet_han_bang_dao_kinh", "item.nam_viet_km_f1_17", "item.nam_viet_km_f1_47", "item.nam_viet_km_f3_23", "item.nam_viet_km_f5_06", "item.nam_viet_km_f5_25", "item.nam_viet_km_r2a_05", "item.nam_viet_km_r2a_32", "item.nam_viet_km_r2d_72", "item.nam_viet_km_r2e_05", "item.nam_viet_km_r3_005", "item.nam_viet_km_r3_018", "item.nam_viet_km_r3_029", "item.nam_viet_km_r3_049", "item.nam_viet_km_r3_063", "item.nam_viet_km_r3_240", "item.nam_viet_km_r3_283", "item.nam_viet_km_r3_316", "item.nam_viet_km_thien_dia_ngu_linh_tam_quyet", "item.nam_viet_nh_da_hanh_am_quyet", "item.nam_viet_nh_truong_son_co_thu_kinh", "item.nam_viet_pm_diem_la_phan_quan_dao_kinh"], "nv_icon_338.webp": ["item.nam_viet_km1_fill_u_5_vo_sac", "item.nam_viet_km2_fill_2x1_hoa", "item.nam_viet_km5_fill_z_4_am", "item.nam_viet_km_r3_110", "item.nam_viet_pm_ho_ly_ngoc_tram"], "nv_icon_339.webp": ["item.nam_viet_hk_cp_moc_phap_cg5_a", "item.nam_viet_km0_co_thu_don_huyet_moc_dien", "item.nam_viet_km1_fill_i_5_am", "item.nam_viet_km1_luyen_khi_truong_xuan_truong_sinh_quyet", "item.nam_viet_km2_phieu_dieu_song_mach_ngang_ngu_phong_kinh", "item.nam_viet_km3_fill_i_4_moc", "item.nam_viet_km3_song_moc_thuy_18", "item.nam_viet_km4_moc_linh_p1", "item.nam_viet_km5_song_moc_hoa_4", "item.nam_viet_km6_cuu_u_van_doc_p1", "item.nam_viet_km6_dan_mach_phong_1x3_154", "item.nam_viet_km7_dan_mach_moc_1x3_166", "item.nam_viet_km8_moc_thuy_hoa_1x3_92", "item.nam_viet_km_f1_23", "item.nam_viet_km_f1_49", "item.nam_viet_km_f3_24", "item.nam_viet_km_f5_09", "item.nam_viet_km_f5_26", "item.nam_viet_km_r2a_07", "item.nam_viet_km_r2a_41", "item.nam_viet_km_r2d_76", "item.nam_viet_km_r2e_22", "item.nam_viet_km_r3_007", "item.nam_viet_km_r3_020", "item.nam_viet_km_r3_031", "item.nam_viet_km_r3_053", "item.nam_viet_km_r3_065", "item.nam_viet_km_r3_246", "item.nam_viet_km_r3_286", "item.nam_viet_km_r3_317"], "nv_icon_340.webp": ["item.nam_viet_hai_do_nam_hai", "item.nam_viet_km3_phong_van_p1", "item.nam_viet_km_f2_07", "item.nam_viet_km_r3_074"], "nv_icon_341.webp": ["item.nam_viet_km1_fill_v_5_vo_sac", "item.nam_viet_km2_fill_2x2_hoa", "item.nam_viet_km5_mau_f_5_pk", "item.nam_viet_km_r3_112", "item.nam_viet_tb_ngan_ti_xa_anh"], "nv_icon_342.webp": ["item.nam_viet_hk_pk_moc_phap_cg5_a", "item.nam_viet_km0_thanh_moc_huyen_vu_giac_moc_truong", "item.nam_viet_km2_thao_duoc_ngu_hanh_ky_moc_truong", "item.nam_viet_km3_song_moc_thuy_3", "item.nam_viet_km5_fill_z_4_tho", "item.nam_viet_km7_thanh_de_truong_sinh_p3", "item.nam_viet_km_r2c_12", "item.nam_viet_nh_con_lon_bat_dong_ban"], "nv_icon_343.webp": ["item.nam_viet_km3_vo_cuc_p1", "item.nam_viet_km_f2_08", "item.nam_viet_km_r3_076", "item.nam_viet_thuong_co_bi_do"], "nv_icon_344.webp": [], "nv_icon_345.webp": ["item.nam_viet_tv_lac_viet_tu_bao_nang"], "nv_icon_346.webp": ["item.nam_viet_dd_cp_hu_bach_viet_vo_anh_quyet", "item.nam_viet_dd_cp_xuan_phong_hop_hoan_khuc", "item.nam_viet_hk_cp_moc_phap_cg6_a", "item.nam_viet_km0_doc_dang_song_mach_doc_duong_sinh_phap", "item.nam_viet_km1_fill_i_5_tho", "item.nam_viet_km2_fill_f_5_moc", "item.nam_viet_km2_truc_co_bach_hac_phong_quyet", "item.nam_viet_km3_fill_j_4_moc", "item.nam_viet_km3_tam_tai_bo_p3", "item.nam_viet_km4_tam_tai_bo_p3", "item.nam_viet_km5_tam_tai_bo_p1", "item.nam_viet_km6_dan_mach_am_t_4_146", "item.nam_viet_km6_kim_moc_2x1_88", "item.nam_viet_km7_moc_thuy_hoa_1x3_92", "item.nam_viet_km8_thanh_de_truong_sinh_p1", "item.nam_viet_km_f1_31", "item.nam_viet_km_f1_50", "item.nam_viet_km_f3_28", "item.nam_viet_km_f5_11", "item.nam_viet_km_f5_51", "item.nam_viet_km_r2a_08", "item.nam_viet_km_r2a_43", "item.nam_viet_km_r2d_80", "item.nam_viet_km_r2e_26", "item.nam_viet_km_r3_008", "item.nam_viet_km_r3_022", "item.nam_viet_km_r3_037", "item.nam_viet_km_r3_055", "item.nam_viet_km_r3_067", "item.nam_viet_km_r3_259", "item.nam_viet_km_r3_306", "item.nam_viet_km_r3_319", "item.nam_viet_nh_cuong_phong_pha_lang_kinh", "item.nam_viet_nh_tuyet_son_ngung_bang_kinh", "item.nam_viet_pm_hong_tran_nhu_mong_tien_kinh", "item.nam_viet_pm_quy_mon_dan_hon_quyet"], "nv_icon_347.webp": [], "nv_icon_348.webp": ["item.nam_viet_km3_vo_cuc_p5", "item.nam_viet_km_f2_11", "item.nam_viet_km_r3_083"], "nv_icon_349.webp": ["item.nam_viet_hk_pk_ma_cg6_b", "item.nam_viet_km1_dan_hoa_tam_tai_doc_hoa_ngoc_an", "item.nam_viet_km4_fill_2x1_hoa", "item.nam_viet_km5_mau_v_5_pk", "item.nam_viet_km_f5_08", "item.nam_viet_km_r2d_68", "item.nam_viet_km_r3_157", "item.nam_viet_km_r3_243", "item.nam_viet_km_r3_313"], "nv_icon_350.webp": ["item.nam_viet_km4_dn_am_1x1_0", "item.nam_viet_km_f2_30", "item.nam_viet_km_r3_087"], "nv_icon_351.webp": ["item.nam_viet_hong_linh_co_do", "item.nam_viet_km4_dn_phong_2x1_1", "item.nam_viet_km_f2_32", "item.nam_viet_km_r3_089"], "nv_icon_352.webp": [], "nv_icon_353.webp": ["item.nam_viet_hk_pk_hop_hoan_cg8_b", "item.nam_viet_hk_pk_tho_phap_cg7_b", "item.nam_viet_km4_fill_l_4_vo_sac", "item.nam_viet_km4_thuy_trieu_p2", "item.nam_viet_km5_song_hoa_phong_11", "item.nam_viet_km7_vosac_s_4", "item.nam_viet_km_r2d_19", "item.nam_viet_km_r3_212"], "nv_icon_354.webp": ["item.nam_viet_km0_lanh_nguyet_song_mach_doc_han_ngoc_luan", "item.nam_viet_km2_lac_nhan_song_mach_doc_phi_hoang_luan", "item.nam_viet_km5_fill_q_5_hoa", "item.nam_viet_km6_kim_thuy_hoa_s_4_111", "item.nam_viet_km_r2e_43"], "nv_icon_355.webp": [], "nv_icon_356.webp": ["item.nam_viet_hk_pk_phat_cg6_a", "item.nam_viet_km0_tran_nhac_bach_ho_trao_huyen_vu_thuan", "item.nam_viet_km2_truc_co_cuu_dinh_dia_hoang_dinh", "item.nam_viet_km3_tam_moc_thuy_hoa_1", "item.nam_viet_km5_mau_j_4_pk", "item.nam_viet_km7_tho_loi_2x1_89", "item.nam_viet_km_r2c_53", "item.nam_viet_nh_than_moc_truong_sinh_an"], "nv_icon_357.webp": ["item.nam_viet_dd_pk_hu_thanh_khong_vo_anh_dao", "item.nam_viet_km2_dai_dao_tam_tai_ngang_linh_quy_boi", "item.nam_viet_km4_fill_q_5_am", "item.nam_viet_km8_ngu_hanh_dao_tong_p2", "item.nam_viet_tb_xich_huyet_nghich_lan"], "nv_icon_358.webp": ["item.nam_viet_km1_hoi_phong_ban_xa_phong_linh_doi", "item.nam_viet_km2_fill_i_4_loi", "item.nam_viet_km5_moc_linh_p2", "item.nam_viet_km_r3_116"], "nv_icon_359.webp": ["item.nam_viet_km1_luyen_khi_thien_phong_phong_linh_doi", "item.nam_viet_km2_fill_j_4_loi", "item.nam_viet_km5_moc_linh_p4", "item.nam_viet_km_r3_118"], "nv_icon_360.webp": ["item.nam_viet_km2_fill_l_5_thuy", "item.nam_viet_km2_fill_s_4_phong", "item.nam_viet_km6_cuu_u_van_doc_p4", "item.nam_viet_km_r3_122"], "nv_icon_361.webp": ["item.nam_viet_km4_fill_2x1_am", "item.nam_viet_km_f2_33", "item.nam_viet_km_r3_091"], "nv_icon_362.webp": ["item.nam_viet_km2_fill_p_5_bang", "item.nam_viet_km2_fill_t_4_phong", "item.nam_viet_km6_dan_mach_loi_3x1_143", "item.nam_viet_km_r3_124"], "nv_icon_363.webp": ["item.nam_viet_tv_dong_hai_long_cung_thap"], "nv_icon_364.webp": ["item.nam_viet_km2_fill_plus_5_bang", "item.nam_viet_km2_fill_z_4_vo_sac", "item.nam_viet_km6_huyen_minh_han_ngoc_p2", "item.nam_viet_km_r3_128"], "nv_icon_365.webp": ["item.nam_viet_hk_pk_khoi_loi_cg8_b", "item.nam_viet_km0_bang_ha_tam_tai_doc_bang_tam_kinh", "item.nam_viet_km4_fill_l_5_thuy", "item.nam_viet_km5_fill_1x2_tho", "item.nam_viet_km6_cuu_u_van_doc_p2", "item.nam_viet_km7_vosac_t_5", "item.nam_viet_km_r2d_45", "item.nam_viet_km_r3_228"], "nv_icon_366.webp": [], "nv_icon_367.webp": ["item.nam_viet_km2_lac_viet_long_quan_tat_phong_ngoa"], "nv_icon_368.webp": [], "nv_icon_369.webp": ["item.nam_viet_hk_pk_loi_phap_cg8_b", "item.nam_viet_km1_fill_p_5_loi", "item.nam_viet_km4_mau_f_5_pk", "item.nam_viet_km5_bang_ngoc_p2", "item.nam_viet_km5_phong_van_p2", "item.nam_viet_km6_dan_mach_moc_l_4_157", "item.nam_viet_km8_bang_1x1_83", "item.nam_viet_km_r2b_51", "item.nam_viet_km_r2d_51", "item.nam_viet_km_r3_021", "item.nam_viet_km_r3_147", "item.nam_viet_km_r3_236"], "nv_icon_370.webp": ["item.nam_viet_dd_pk_tien_van_duoc_than_nong_dinh", "item.nam_viet_hk_pk_phat_cg5_a", "item.nam_viet_km0_hu_khong_song_mach_ngang_hu_khong_kinh", "item.nam_viet_km0_so_nhap_cuu_dinh_dia_hoang_dinh", "item.nam_viet_km1_fill_i_5_loi", "item.nam_viet_km2_doc_dang_thong_thien_truc_duoc_dinh", "item.nam_viet_km2_thanh_moc_tam_tai_ngang_dang_tien", "item.nam_viet_km2_tich_tinh_thien_tru_chan_nguyen_dinh", "item.nam_viet_km4_hoa_diem_p4", "item.nam_viet_km5_fill_i_4_am", "item.nam_viet_km6_bach_long_hai_trieu_p2", "item.nam_viet_km8_hon_nguyen_vo_sac_p2", "item.nam_viet_km_r2b_14", "item.nam_viet_km_r2d_27", "item.nam_viet_km_r3_024", "item.nam_viet_nt_trong_dong_ngoc_lu"], "nv_icon_371.webp": ["item.nam_viet_hk_pk_the_cg5_a", "item.nam_viet_km0_truong_xuan_khuc_xich_linh_ho_lo", "item.nam_viet_km0_tu_dien_song_mach_ngang_loi_cong_chuy", "item.nam_viet_km1_truong_xuan_don_huyet_linh_ho_lo", "item.nam_viet_km2_truc_co_thach_bich_ngoc_khue", "item.nam_viet_km3_tam_moc_thuy_hoa_9", "item.nam_viet_km5_mau_t_5_pk", "item.nam_viet_km7_tho_loi_bang_1x3_93", "item.nam_viet_km_r2d_81", "item.nam_viet_km_r2e_03", "item.nam_viet_nh_tram_huong_moc_truong"], "nv_icon_372.webp": ["item.nam_viet_km0_huyen_bang_thanh_long_trao_ngung_bang_luc", "item.nam_viet_km0_so_nhap_huyen_dieu_hon_nguyen_quyet", "item.nam_viet_km1_fill_t_4_hoa", "item.nam_viet_km1_kim_cuong_huyen_vu_giac_bi_luc", "item.nam_viet_km2_fill_1x1_vo_sac", "item.nam_viet_km2_fill_t_4_bang", "item.nam_viet_km3_fill_1x2_vo_sac", "item.nam_viet_km3_fill_l_5_bang", "item.nam_viet_km3_fill_z_4_moc", "item.nam_viet_km3_mau_l_4_cp", "item.nam_viet_km4_am_uyen_p1", "item.nam_viet_km4_fill_i_4_tho", "item.nam_viet_km4_fill_p_5_phong", "item.nam_viet_km4_kiem_cot_bo_p1", "item.nam_viet_km4_song_thuy_bang_6", "item.nam_viet_km5_dn_am_1x1_0", "item.nam_viet_km6_bang_phong_am_2x2_102", "item.nam_viet_km6_dan_mach_thuy_2x1_140", "item.nam_viet_km6_tho_loi_bang_f_5_134", "item.nam_viet_km_f1_10", "item.nam_viet_km_f1_52", "item.nam_viet_km_f2_37", "item.nam_viet_km_f2_40", "item.nam_viet_km_f3_30", "item.nam_viet_km_f4_14", "item.nam_viet_km_f5_12", "item.nam_viet_km_f5_54", "item.nam_viet_km_r2a_19", "item.nam_viet_km_r2b_54", "item.nam_viet_km_r2c_28", "item.nam_viet_km_r2d_59", "item.nam_viet_km_r2e_46", "item.nam_viet_km_r3_095", "item.nam_viet_km_r3_150", "item.nam_viet_km_r3_276", "item.nam_viet_tan_do_pham_pham"], "nv_icon_373.webp": ["item.nam_viet_hk_pk_kiem_cg5_a", "item.nam_viet_km0_so_nhap_thai_bach_chien_qua", "item.nam_viet_km2_fill_f_5_kim", "item.nam_viet_km3_kim_kiem_p2", "item.nam_viet_km4_fill_l_4_loi", "item.nam_viet_km4_kiem_cot_bo_p2", "item.nam_viet_km5_fill_f_5_phong", "item.nam_viet_km5_kiem_cot_bo_p4", "item.nam_viet_km6_dan_mach_thuy_3x1_167", "item.nam_viet_km7_dan_mach_kim_l_5_147", "item.nam_viet_km8_dan_mach_kim_l_5_147", "item.nam_viet_km_r2d_64"], "nv_icon_374.webp": [], "nv_icon_375.webp": [], "nv_icon_376.webp": ["item.nam_viet_hk_pk_am_cg6_a", "item.nam_viet_km1_fill_l_5_vo_sac", "item.nam_viet_km2_truc_co_bang_tam_bang_tam_kinh", "item.nam_viet_km3_moc_linh_p2", "item.nam_viet_km5_fill_u_5_phong", "item.nam_viet_km6_lac_viet_hoang_co_p3", "item.nam_viet_km6_vosac_1x2", "item.nam_viet_km6_vosac_t_5", "item.nam_viet_km_r2b_41", "item.nam_viet_trong_dong_loi_co"], "nv_icon_377.webp": [], "nv_icon_378.webp": ["item.nam_viet_hk_pk_am_sat_cg8_a", "item.nam_viet_hk_pk_phu_cg8_a", "item.nam_viet_km2_fill_1x2_vo_sac", "item.nam_viet_km2_fill_t_4_hoa", "item.nam_viet_km4_fill_i_4_moc", "item.nam_viet_km5_thuy_trieu_p2", "item.nam_viet_km_r2a_25", "item.nam_viet_km_r2a_47", "item.nam_viet_km_r2d_23", "item.nam_viet_km_r2e_36", "item.nam_viet_km_r3_036", "item.nam_viet_km_r3_198", "item.nam_viet_nh_da_nui_ho_than_thach"], "nv_icon_379.webp": ["item.nam_viet_dd_tran_ban_cuu_dinh_hong_bang"], "nv_u_tp_trung_giao_long_ha_long.webp": ["item.nam_viet_tp_trung_giao_long_ha_long"], "nv_u_tp_trung_ho_ly_ho_tay.webp": ["item.nam_viet_tp_trung_ho_ly_ho_tay"], "nv_u_tt_trung_bach_tuoc_hoang_sa.webp": ["item.nam_viet_tt_trung_bach_tuoc_hoang_sa"], "nv_u_tt_trung_co_trung_vuong.webp": ["item.nam_viet_tt_trung_co_trung_vuong"], "nv_u_tt_trung_giao_long_ha_long.webp": ["item.nam_viet_tt_trung_giao_long_ha_long"], "nv_u_tt_trung_hoa_long_chu_dang_ya.webp": ["item.nam_viet_tt_trung_hoa_long_chu_dang_ya"], "nv_u_tt_trung_phuong_hoang_lac_viet.webp": ["item.nam_viet_tt_trung_phuong_hoang_lac_viet"], "nv_u_tp_trung_thuong_luong_song_hong.webp": ["item.nam_viet_tp_trung_thuong_luong_song_hong"], "nv_u_tt_trung_bach_ma_chin_hong_mao.webp": ["item.nam_viet_tt_trung_bach_ma_chin_hong_mao"], "nv_u_tt_trung_hoa_xa_that_son.webp": ["item.nam_viet_tt_trung_hoa_xa_that_son"], "nv_u_tt_trung_mang_xa_u_minh.webp": ["item.nam_viet_tt_trung_mang_xa_u_minh"], "nv_u_tt_trung_da_nhan_ngoc_linh.webp": ["item.nam_viet_tt_trung_da_nhan_ngoc_linh"], "nv_u_tt_trung_ga_chin_cua.webp": ["item.nam_viet_tt_trung_ga_chin_cua"], "nv_u_mr_trung_hai_long_vuong.webp": ["item.nam_viet_mr_trung_hai_long_vuong"], "nv_u_mr_trung_mang_xa_u_minh.webp": ["item.nam_viet_mr_trung_mang_xa_u_minh"], "nv_u_mr_trung_moc_tinh_truong_son.webp": ["item.nam_viet_mr_trung_moc_tinh_truong_son"], "nv_u_mr_trung_voi_chin_nga.webp": ["item.nam_viet_mr_trung_voi_chin_nga"], "nv_u_tp_trung_cop_xam_u_minh.webp": ["item.nam_viet_tp_trung_cop_xam_u_minh"], "nv_u_tt_trung_moc_tinh_thai_co.webp": ["item.nam_viet_tt_trung_moc_tinh_thai_co"], "nv_u_tt_trung_te_giac_mot_sung.webp": ["item.nam_viet_tt_trung_te_giac_mot_sung"], "nv_u_tt_trung_thanh_quy_ho_kiem.webp": ["item.nam_viet_tt_trung_thanh_quy_ho_kiem"], "nv_u_tt_trung_thien_hoa_long.webp": ["item.nam_viet_tt_trung_thien_hoa_long"], "nv_u_tt_trung_voi_chin_nga.webp": ["item.nam_viet_tt_trung_voi_chin_nga"], "nv_u_hk_lenh_cg8.webp": ["item.nam_viet_hk_lenh_cg8"], "nv_u_lb_ai_nam_quan_thong_hanh.webp": ["item.nam_viet_lb_ai_nam_quan_thong_hanh"], "nv_u_lb_lac_viet_tien_su_lenh.webp": ["item.nam_viet_lb_lac_viet_tien_su_lenh"], "nv_u_lb_nam_hai_thuong_lenh.webp": ["item.nam_viet_lb_nam_hai_thuong_lenh"], "nv_u_dd_xe_cuu_long_tien_chu.webp": ["item.nam_viet_dd_xe_cuu_long_tien_chu"], "nv_u_pt_bach_ma_than_xa.webp": ["item.nam_viet_pt_bach_ma_than_xa"], "nv_u_pt_cuu_cung_ban_dao_xa.webp": ["item.nam_viet_pt_cuu_cung_ban_dao_xa"], "nv_u_pt_khai_thien_na_di_chu.webp": ["item.nam_viet_pt_khai_thien_na_di_chu"], "nv_u_pt_phuong_hoang_tien_lien.webp": ["item.nam_viet_pt_phuong_hoang_tien_lien"], "nv_u_pt_than_quy_thuong_khung_xa.webp": ["item.nam_viet_pt_than_quy_thuong_khung_xa"], "nv_u_tp_xe_kim_quy_linh_chu.webp": ["item.nam_viet_tp_xe_kim_quy_linh_chu"], "nv_u_tp_xe_tan_vien_van_xa.webp": ["item.nam_viet_tp_xe_tan_vien_van_xa"], "nv_u_tv_thai_co_son_ha_do.webp": ["item.nam_viet_tv_thai_co_son_ha_do"], "nv_u_dc_hon_nguyen_tien_dinh.webp": ["item.nam_viet_dc_hon_nguyen_tien_dinh"], "nv_u_dc_khai_thien_than_lo.webp": ["item.nam_viet_dc_khai_thien_than_lo"], "nv_u_dc_loi_truc_phu_but.webp": ["item.nam_viet_dc_loi_truc_phu_but"], "nv_u_dc_long_tu_than_but.webp": ["item.nam_viet_dc_long_tu_than_but"], "nv_u_dc_phuong_vu_tien_but.webp": ["item.nam_viet_dc_phuong_vu_tien_but"], "nv_u_dc_than_moc_binh_tuoi_7.webp": ["item.nam_viet_dc_than_moc_binh_tuoi_7"], "nv_u_dc_van_linh_luyen_bao_lo.webp": ["item.nam_viet_dc_van_linh_luyen_bao_lo"], "nv_u_dd_dung_cu_lac_thu_tran_ban_thuoc.webp": ["item.nam_viet_dd_dung_cu_lac_thu_tran_ban_thuoc"], "nv_u_tp_xe_canh_chim_lac.webp": ["item.nam_viet_tp_xe_canh_chim_lac"], "nv_u_ds_banh_gai_tu_tru.webp": ["item.nam_viet_ds_banh_gai_tu_tru"], "nv_u_ds_ca_phe_co_thu_tay_nguyen.webp": ["item.nam_viet_ds_ca_phe_co_thu_tay_nguyen"], "nv_u_ds_chau_sa_hong_linh.webp": ["item.nam_viet_ds_chau_sa_hong_linh"], "nv_u_ds_com_lang_vong.webp": ["item.nam_viet_ds_com_lang_vong"], "nv_u_ds_da_non_nuoc_ngu_hanh.webp": ["item.nam_viet_ds_da_non_nuoc_ngu_hanh"], "nv_u_ds_da_thach_anh_da_lat.webp": ["item.nam_viet_ds_da_thach_anh_da_lat"], "nv_u_ds_dua_sap_cau_ke.webp": ["item.nam_viet_ds_dua_sap_cau_ke"], "nv_u_ds_gao_nang_huong_cho_dao.webp": ["item.nam_viet_ds_gao_nang_huong_cho_dao"], "nv_u_ds_hai_sam_con_lon.webp": ["item.nam_viet_ds_hai_sam_con_lon"], "nv_u_ds_hoang_ngoc_phu_sa_cuu_long.webp": ["item.nam_viet_ds_hoang_ngoc_phu_sa_cuu_long"], "nv_u_ds_hong_hoang_tien_tuy.webp": ["item.nam_viet_ds_hong_hoang_tien_tuy"], "nv_u_ds_huyen_moc_tra_tay_nguyen.webp": ["item.nam_viet_ds_huyen_moc_tra_tay_nguyen"], "nv_u_ds_huyet_ngoc_truong_sa.webp": ["item.nam_viet_ds_huyet_ngoc_truong_sa"], "nv_u_ds_keo_cu_do_ha_tinh.webp": ["item.nam_viet_ds_keo_cu_do_ha_tinh"], "nv_u_ds_ky_nam_khanh_hoa_6.webp": ["item.nam_viet_ds_ky_nam_khanh_hoa_6"], "nv_u_ds_linh_can_u_minh_co.webp": ["item.nam_viet_ds_linh_can_u_minh_co"], "nv_u_ds_long_chau_bach_long_vi.webp": ["item.nam_viet_ds_long_chau_bach_long_vi"], "nv_u_ds_long_dien_huong_truong_sa.webp": ["item.nam_viet_ds_long_dien_huong_truong_sa"], "nv_u_ds_long_dien_tien_huong_8.webp": ["item.nam_viet_ds_long_dien_tien_huong_8"], "nv_u_ds_mang_rung_kon_tum.webp": ["item.nam_viet_ds_mang_rung_kon_tum"], "nv_u_ds_mat_ong_ngan_nam_u_minh.webp": ["item.nam_viet_ds_mat_ong_ngan_nam_u_minh"], "nv_u_ds_mat_ong_rung_tram.webp": ["item.nam_viet_ds_mat_ong_rung_tram"], "nv_u_ds_muoi_bien_sa_huynh.webp": ["item.nam_viet_ds_muoi_bien_sa_huynh"], "nv_u_ds_ngoc_trai_co_to.webp": ["item.nam_viet_ds_ngoc_trai_co_to"], "nv_u_ds_ngoc_trai_ha_long_6.webp": ["item.nam_viet_ds_ngoc_trai_ha_long_6"], "nv_u_ds_ngoc_trai_phu_quoc.webp": ["item.nam_viet_ds_ngoc_trai_phu_quoc"], "nv_u_ds_ngoc_tuy_con_lon.webp": ["item.nam_viet_ds_ngoc_tuy_con_lon"], "nv_u_ds_nhua_thong_lang_biang.webp": ["item.nam_viet_ds_nhua_thong_lang_biang"], "nv_u_ds_nuoc_che_xanh_nghe_an.webp": ["item.nam_viet_ds_nuoc_che_xanh_nghe_an"], "nv_u_ds_nuoc_mam_nhi_phu_quoc.webp": ["item.nam_viet_ds_nuoc_mam_nhi_phu_quoc"], "nv_u_ds_que_tra_my.webp": ["item.nam_viet_ds_que_tra_my"], "nv_u_ds_ruou_bau_da.webp": ["item.nam_viet_ds_ruou_bau_da"], "nv_u_ds_ruou_can_buon_don.webp": ["item.nam_viet_ds_ruou_can_buon_don"], "nv_u_ds_ruou_nep_cai_hoa_vang.webp": ["item.nam_viet_ds_ruou_nep_cai_hoa_vang"], "nv_u_ds_ruou_sim_phu_quoc_6.webp": ["item.nam_viet_ds_ruou_sim_phu_quoc_6"], "nv_u_ds_sam_ngoc_linh_ngan_nam.webp": ["item.nam_viet_ds_sam_ngoc_linh_ngan_nam"], "nv_u_ds_san_ho_huyet_hoang_sa.webp": ["item.nam_viet_ds_san_ho_huyet_hoang_sa"], "nv_u_ds_thach_nhu_tam_coc.webp": ["item.nam_viet_ds_thach_nhu_tam_coc"], "nv_u_ds_thach_tinh_hoang_sa.webp": ["item.nam_viet_ds_thach_tinh_hoang_sa"], "nv_u_ds_thien_tuu_kinh_ky_8.webp": ["item.nam_viet_ds_thien_tuu_kinh_ky_8"], "nv_u_ds_tien_tram_ngoc_linh.webp": ["item.nam_viet_ds_tien_tram_ngoc_linh"], "nv_u_ds_to_sa_hoang_sa.webp": ["item.nam_viet_ds_to_sa_hoang_sa"], "nv_u_ds_tra_cung_dinh_phu_xuan.webp": ["item.nam_viet_ds_tra_cung_dinh_phu_xuan"], "nv_u_ds_tra_la_voi_ben_do.webp": ["item.nam_viet_ds_tra_la_voi_ben_do"], "nv_u_ds_tra_sen_ho_luc_thuy_7.webp": ["item.nam_viet_ds_tra_sen_ho_luc_thuy_7"], "nv_u_ds_tra_shantuyet_hoang_lien.webp": ["item.nam_viet_ds_tra_shantuyet_hoang_lien"], "nv_u_ds_tram_huong_khanh_hoa.webp": ["item.nam_viet_ds_tram_huong_khanh_hoa"], "nv_u_ds_tram_huong_thien_an.webp": ["item.nam_viet_ds_tram_huong_thien_an"], "nv_u_ds_vai_thieu_luc_ngan.webp": ["item.nam_viet_ds_vai_thieu_luc_ngan"], "nv_u_ds_vo_cam_van_don_7.webp": ["item.nam_viet_ds_vo_cam_van_don_7"], "nv_u_ds_yen_sao_cu_lao_cham_7.webp": ["item.nam_viet_ds_yen_sao_cu_lao_cham_7"], "nv_u_bang_tam_tien_linh_dan.webp": ["item.nam_viet_bang_tam_tien_linh_dan"], "nv_u_bich_lan_hoa_doc_dan.webp": ["item.nam_viet_bich_lan_hoa_doc_dan"], "nv_u_bo_huyet_linh_cao.webp": ["item.nam_viet_bo_huyet_linh_cao"], "nv_u_chan_long_chien_thien_dan.webp": ["item.nam_viet_chan_long_chien_thien_dan", "item.nam_viet_bt_ket_dan_ngung_than_dan", "item.nam_viet_bt_nguyen_anh_tuy_hung_dan"], "nv_u_chu_dang_ya_duong_viem_dan.webp": ["item.nam_viet_chu_dang_ya_duong_viem_dan"], "nv_u_con_lon_khi_van_dan.webp": ["item.nam_viet_con_lon_khi_van_dan"], "nv_u_cuu_chuyen_bat_tu_dan.webp": ["item.nam_viet_cuu_chuyen_bat_tu_dan"], "nv_u_cuu_chuyen_tien_dan.webp": ["item.nam_viet_cuu_chuyen_tien_dan"], "nv_u_cuu_long_duong_mach_dan.webp": ["item.nam_viet_cuu_long_duong_mach_dan"], "nv_u_cuu_tho_bat_lao_dan.webp": ["item.nam_viet_cuu_tho_bat_lao_dan"], "nv_u_dai_thua_tien_ngoc_dan.webp": ["item.nam_viet_dai_thua_tien_ngoc_dan", "item.nam_viet_bt_hoa_than_phuc_hai_dan"], "nv_u_dai_thua_van_co_dan.webp": ["item.nam_viet_dai_thua_van_co_dan"], "nv_u_dai_thua_vo_thuong_dan.webp": ["item.nam_viet_dai_thua_vo_thuong_dan"], "nv_u_dinh_than_an_phach_dan.webp": ["item.nam_viet_dinh_than_an_phach_dan"], "nv_u_dp_boi_nguyen_dan.webp": ["item.nam_viet_dp_boi_nguyen_dan", "item.nam_viet_bt_truc_co_huyet_tam_dan", "item.nam_viet_bt_ket_dan_hoa_long_dan"], "nv_u_dp_dai_thua_tien_dan.webp": ["item.nam_viet_dp_dai_thua_tien_dan"], "nv_u_dp_giai_doc_u_minh.webp": ["item.nam_viet_dp_giai_doc_u_minh"], "nv_u_dp_hoi_xuan_thang_hai_thuong.webp": ["item.nam_viet_dp_hoi_xuan_thang_hai_thuong"], "nv_u_dp_hop_the_bao_dan.webp": ["item.nam_viet_dp_hop_the_bao_dan"], "nv_u_dp_hu_linh_dan.webp": ["item.nam_viet_dp_hu_linh_dan"], "nv_u_dp_thanh_tam_ngo_dao_dan.webp": ["item.nam_viet_dp_thanh_tam_ngo_dao_dan"], "nv_u_dp_tinh_hon_tram_dan.webp": ["item.nam_viet_dp_tinh_hon_tram_dan"], "nv_u_dp_truong_sinh_thao_dan.webp": ["item.nam_viet_dp_truong_sinh_thao_dan"], "nv_u_dp_tu_linh_pha_quan_dan.webp": ["item.nam_viet_dp_tu_linh_pha_quan_dan"], "nv_u_hai_long_tai_sinh_dan.webp": ["item.nam_viet_hai_long_tai_sinh_dan", "item.nam_viet_bt_nguyen_anh_an_phach_dan", "item.nam_viet_bt_hoa_than_hoang_tri_dan"], "nv_u_ho_tam_tieu_hoan.webp": ["item.nam_viet_ho_tam_tieu_hoan"], "nv_u_hoa_hu_dan.webp": ["item.nam_viet_hoa_hu_dan"], "nv_u_hoa_long_diet_the_dan.webp": ["item.nam_viet_hoa_long_diet_the_dan"], "nv_u_hoa_xa_cuong_huyet_dan.webp": ["item.nam_viet_hoa_xa_cuong_huyet_dan"], "nv_u_hon_don_ma_than_dan.webp": ["item.nam_viet_hon_don_ma_than_dan"], "nv_u_hong_ha_long_mach_dan.webp": ["item.nam_viet_hong_ha_long_mach_dan"], "nv_u_hong_linh_kiem_y_dan.webp": ["item.nam_viet_hong_linh_kiem_y_dan"], "nv_u_hop_dao_linh_dan.webp": ["item.nam_viet_hop_dao_linh_dan"], "nv_u_hop_the_an_than_hoan.webp": ["item.nam_viet_hop_the_an_than_hoan"], "nv_u_hop_the_ngu_dao_dan.webp": ["item.nam_viet_hop_the_ngu_dao_dan"], "nv_u_hop_the_pha_gioi_than_dan.webp": ["item.nam_viet_hop_the_pha_gioi_than_dan"], "nv_u_hop_the_vien_man_dan.webp": ["item.nam_viet_hop_the_vien_man_dan"], "nv_u_huyet_lien_tay_tuy_dan.webp": ["item.nam_viet_huyet_lien_tay_tuy_dan"], "nv_u_khi_van_phuc_duyen_dan.webp": ["item.nam_viet_khi_van_phuc_duyen_dan"], "nv_u_kim_than_ho_the_dan.webp": ["item.nam_viet_kim_than_ho_the_dan"], "nv_u_kim_tu_bat_hoai_dan.webp": ["item.nam_viet_kim_tu_bat_hoai_dan"], "nv_u_luu_van_vo_anh_dan.webp": ["item.nam_viet_luu_van_vo_anh_dan"], "nv_u_luyen_hu_cuu_chuyen_hoi_huyet_dan.webp": ["item.nam_viet_luyen_hu_cuu_chuyen_hoi_huyet_dan"], "nv_u_luyen_hu_cuu_khi_dan.webp": ["item.nam_viet_luyen_hu_cuu_khi_dan"], "nv_u_ky_lan_thuy_duyen_dan.webp": ["item.nam_viet_ky_lan_thuy_duyen_dan"], "nv_u_luyen_hu_pha_gioi_dan.webp": ["item.nam_viet_luyen_hu_pha_gioi_dan"], "nv_u_nam_hai_tinh_than_dan.webp": ["item.nam_viet_nam_hai_tinh_than_dan"], "nv_u_ngo_dao_thanh_tam_tra.webp": ["item.nam_viet_ngo_dao_thanh_tam_tra"], "nv_u_ngu_co_giai_chuong_hoan.webp": ["item.nam_viet_ngu_co_giai_chuong_hoan"], "nv_u_nguyen_anh_tu_tinh_dan.webp": ["item.nam_viet_nguyen_anh_tu_tinh_dan"], "nv_u_nt_bach_viet_can_khon_dan.webp": ["item.nam_viet_nt_bach_viet_can_khon_dan"], "nv_u_pha_khong_dot_pha_dan.webp": ["item.nam_viet_pha_khong_dot_pha_dan"], "nv_u_tan_vien_bo_khi_hoan.webp": ["item.nam_viet_tan_vien_bo_khi_hoan"], "nv_u_thai_duong_chan_duong_dan.webp": ["item.nam_viet_thai_duong_chan_duong_dan"], "nv_u_thai_hu_tu_vi_dan.webp": ["item.nam_viet_thai_hu_tu_vi_dan"], "nv_u_thai_thuong_vo_cuc_dan.webp": ["item.nam_viet_thai_thuong_vo_cuc_dan"], "nv_u_thanh_van_than_phap_dan.webp": ["item.nam_viet_thanh_van_than_phap_dan"], "nv_u_that_son_hoa_pham_hoan.webp": ["item.nam_viet_that_son_hoa_pham_hoan"], "nv_u_thien_bang_phien_than_dan.webp": ["item.nam_viet_thien_bang_phien_than_dan"], "nv_u_that_son_than_thuc_dan.webp": ["item.nam_viet_that_son_than_thuc_dan"], "nv_u_thien_dao_ngo_chan_dan.webp": ["item.nam_viet_thien_dao_ngo_chan_dan"], "nv_u_thien_kiep_thanh_tien_dan.webp": ["item.nam_viet_thien_kiep_thanh_tien_dan"], "nv_u_thien_tinh_khai_tri_dan.webp": ["item.nam_viet_thien_tinh_khai_tri_dan"], "nv_u_thuong_luong_thuy_ngoc_dan.webp": ["item.nam_viet_thuong_luong_thuy_ngoc_dan"], "nv_u_tinh_tam_tru_ma_dao_dan.webp": ["item.nam_viet_tinh_tam_tru_ma_dao_dan"], "nv_u_truong_sinh_van_co_dan.webp": ["item.nam_viet_truong_sinh_van_co_dan"], "nv_u_truong_son_than_moc_dan.webp": ["item.nam_viet_truong_son_than_moc_dan"], "nv_u_tu_khi_an_than_dan.webp": ["item.nam_viet_tu_khi_an_than_dan"], "nv_u_tu_nguyen_hoa_than_dan.webp": ["item.nam_viet_tu_nguyen_hoa_than_dan"], "nv_u_ty_chuong_giai_doc_hoan.webp": ["item.nam_viet_ty_chuong_giai_doc_hoan"], "nv_u_u_minh_tien_de_than_dan.webp": ["item.nam_viet_u_minh_tien_de_than_dan"], "nv_u_van_tho_truc_cot_dan.webp": ["item.nam_viet_van_tho_truc_cot_dan"], "nv_u_yen_tu_trieu_suong_dan.webp": ["item.nam_viet_yen_tu_trieu_suong_dan"], "nv_u_u_minh_giai_doc_than_dan.webp": ["item.nam_viet_u_minh_giai_doc_than_dan"], "nv_u_dd_phu_van_linh_ho_menh.webp": ["item.nam_viet_dd_phu_van_linh_ho_menh"], "nv_u_mr_phu_am_binh_truyen_lenh.webp": ["item.nam_viet_mr_phu_am_binh_truyen_lenh"], "nv_u_mr_phu_bang_phong_fan_si_pan.webp": ["item.nam_viet_mr_phu_bang_phong_fan_si_pan"], "nv_u_mr_phu_cuong_phong_hoai_pho.webp": ["item.nam_viet_mr_phu_cuong_phong_hoai_pho"], "nv_u_mr_phu_ho_tam_phat_tich.webp": ["item.nam_viet_mr_phu_ho_tam_phat_tich"], "nv_u_mr_phu_huyet_du_truong_son.webp": ["item.nam_viet_mr_phu_huyet_du_truong_son"], "nv_u_phu_bach_dang_tran_thuy.webp": ["item.nam_viet_phu_bach_dang_tran_thuy", "item.nam_viet_bt_truc_co_pha_lang_phu", "item.nam_viet_bt_ket_dan_thuy_long_phu"], "nv_u_phu_bat_quai_dinh_than.webp": ["item.nam_viet_phu_bat_quai_dinh_than"], "nv_u_phu_chuoc_hoa_pha_chuong.webp": ["item.nam_viet_phu_chuoc_hoa_pha_chuong"], "nv_u_phu_cuu_long_pha_song.webp": ["item.nam_viet_phu_cuu_long_pha_song"], "nv_u_phu_dao_van_pha_khong.webp": ["item.nam_viet_phu_dao_van_pha_khong"], "nv_u_phu_hai_van_phong_an.webp": ["item.nam_viet_phu_hai_van_phong_an", "item.nam_viet_bt_nguyen_anh_phong_hai_phu"], "nv_u_phu_hong_linh_kiem_khi.webp": ["item.nam_viet_phu_hong_linh_kiem_khi"], "nv_u_phu_huyen_thien_diet_ma.webp": ["item.nam_viet_phu_huyen_thien_diet_ma"], "nv_u_phu_huyen_thiet_pha_tran.webp": ["item.nam_viet_phu_huyen_thiet_pha_tran"], "nv_u_phu_lac_hong_ho_than.webp": ["item.nam_viet_phu_lac_hong_ho_than"], "nv_u_phu_ngu_co_ti_doc.webp": ["item.nam_viet_phu_ngu_co_ti_doc"], "nv_u_phu_nguyen_anh_ho_menh.webp": ["item.nam_viet_phu_nguyen_anh_ho_menh", "item.nam_viet_bt_luyen_hu_ho_menh_phu"], "nv_u_phu_tam_thanh_tru_ta.webp": ["item.nam_viet_phu_tam_thanh_tru_ta"], "nv_u_phu_thai_co_kim_cang.webp": ["item.nam_viet_phu_thai_co_kim_cang"], "nv_u_phu_than_hanh_do_thuy.webp": ["item.nam_viet_phu_than_hanh_do_thuy"], "nv_u_phu_tien_gioi_van_ly_don.webp": ["item.nam_viet_phu_tien_gioi_van_ly_don"], "nv_u_phu_tran_hai_bao_ho.webp": ["item.nam_viet_phu_tran_hai_bao_ho"], "nv_u_phu_truong_son_dan_loi.webp": ["item.nam_viet_phu_truong_son_dan_loi"], "nv_u_phu_tu_phuong_tranh_hiem.webp": ["item.nam_viet_phu_tu_phuong_tranh_hiem"], "nv_u_pl_bat_diet_tien_thuan_phu.webp": ["item.nam_viet_pl_bat_diet_tien_thuan_phu", "item.nam_viet_bt_dai_thua_van_co_phu"], "nv_u_pl_bat_hoai_kim_cang_phu.webp": ["item.nam_viet_pl_bat_hoai_kim_cang_phu"], "nv_u_pl_chu_dang_ya_tinh_hoa_phu.webp": ["item.nam_viet_pl_chu_dang_ya_tinh_hoa_phu"], "nv_u_pl_cuu_tieu_than_loi_phu.webp": ["item.nam_viet_pl_cuu_tieu_than_loi_phu", "item.nam_viet_bt_hoa_than_thien_loi_phu"], "nv_u_pl_cuu_u_hoang_tuyen_phu.webp": ["item.nam_viet_pl_cuu_u_hoang_tuyen_phu"], "nv_u_pl_dao_van_kiem_trieu_phu.webp": ["item.nam_viet_pl_dao_van_kiem_trieu_phu"], "nv_u_pl_hai_trieu_phan_thien_phu.webp": ["item.nam_viet_pl_hai_trieu_phan_thien_phu"], "nv_u_pl_han_bang_tinh_vuc_phu.webp": ["item.nam_viet_pl_han_bang_tinh_vuc_phu"], "nv_u_pl_hoa_nguc_phong_an_phu.webp": ["item.nam_viet_pl_hoa_nguc_phong_an_phu"], "nv_u_pl_hon_don_phong_thien_phu.webp": ["item.nam_viet_pl_hon_don_phong_thien_phu"], "nv_u_pl_hu_khong_don_hanh_phu.webp": ["item.nam_viet_pl_hu_khong_don_hanh_phu"], "nv_u_pl_hu_khong_tram_phu.webp": ["item.nam_viet_pl_hu_khong_tram_phu"], "nv_u_pl_huyen_vu_ho_giap_phu.webp": ["item.nam_viet_pl_huyen_vu_ho_giap_phu"], "nv_u_pl_khai_thien_nhat_kich_phu.webp": ["item.nam_viet_pl_khai_thien_nhat_kich_phu"], "nv_u_pl_long_than_ho_the_phu.webp": ["item.nam_viet_pl_long_than_ho_the_phu"], "nv_u_pl_moc_de_hoi_xuan_phu.webp": ["item.nam_viet_pl_moc_de_hoi_xuan_phu"], "nv_u_pl_pha_gioi_than_quang_phu.webp": ["item.nam_viet_pl_pha_gioi_than_quang_phu"], "nv_u_pl_pha_tran_kim_cham_phu.webp": ["item.nam_viet_pl_pha_tran_kim_cham_phu"], "nv_u_pl_phuong_hoang_tai_tao_phu.webp": ["item.nam_viet_pl_phuong_hoang_tai_tao_phu"], "nv_u_pl_thai_at_phong_yeu_phu.webp": ["item.nam_viet_pl_thai_at_phong_yeu_phu", "item.nam_viet_bt_hop_the_thai_at_phu"], "nv_u_pl_thai_co_tien_menh_phu.webp": ["item.nam_viet_pl_thai_co_tien_menh_phu"], "nv_u_pl_thanh_long_trieu_hoi_phu.webp": ["item.nam_viet_pl_thanh_long_trieu_hoi_phu"], "nv_u_pl_that_son_trieu_than_phu.webp": ["item.nam_viet_pl_that_son_trieu_than_phu"], "nv_u_pl_thien_loi_giang_phu.webp": ["item.nam_viet_pl_thien_loi_giang_phu"], "nv_u_pl_tien_quang_pha_ma_phu.webp": ["item.nam_viet_pl_tien_quang_pha_ma_phu"], "nv_u_pl_van_hai_trieu_long_phu.webp": ["item.nam_viet_pl_van_hai_trieu_long_phu"], "nv_u_pl_van_ly_na_di_phu.webp": ["item.nam_viet_pl_van_ly_na_di_phu"], "nv_u_pl_xe_rach_hu_khong_phu.webp": ["item.nam_viet_pl_xe_rach_hu_khong_phu"], "nv_u_tp_phu_do_duong_nam_quan.webp": ["item.nam_viet_tp_phu_do_duong_nam_quan"], "nv_u_tp_phu_ho_than_den_hung.webp": ["item.nam_viet_tp_phu_ho_than_den_hung"], "nv_u_tp_phu_ngu_loi_dinh_lang.webp": ["item.nam_viet_tp_phu_ngu_loi_dinh_lang"], "nv_u_tp_phu_tang_hinh_ho_tay.webp": ["item.nam_viet_tp_phu_tang_hinh_ho_tay"], "nv_u_tp_phu_tran_ma_van_kiep.webp": ["item.nam_viet_tp_phu_tran_ma_van_kiep"], "nv_u_dd_tran_ban_thai_hu_duc_linh.webp": ["item.nam_viet_dd_tran_ban_thai_hu_duc_linh"], "nv_u_mr_tran_ban_phong_ho_co_loa.webp": ["item.nam_viet_mr_tran_ban_phong_ho_co_loa"], "nv_u_mr_tran_ban_tam_tai_dong_son.webp": ["item.nam_viet_mr_tran_ban_tam_tai_dong_son"], "nv_u_mr_tran_ban_tu_linh_van_chay.webp": ["item.nam_viet_mr_tran_ban_tu_linh_van_chay"], "nv_u_mr_tran_ban_tuyet_sinh_nam_hai.webp": ["item.nam_viet_mr_tran_ban_tuyet_sinh_nam_hai"], "nv_u_tb_bach_dang_thuy_sat_tran.webp": ["item.nam_viet_tb_bach_dang_thuy_sat_tran"], "nv_u_tb_bat_hoai_tien_cuong_tran.webp": ["item.nam_viet_tb_bat_hoai_tien_cuong_tran"], "nv_u_tb_dan_linh_van_hai_tran.webp": ["item.nam_viet_tb_dan_linh_van_hai_tran"], "nv_u_tb_duc_linh_tam_duoc_tran.webp": ["item.nam_viet_tb_duc_linh_tam_duoc_tran"], "nv_u_tb_duc_linh_tien_vien_tran.webp": ["item.nam_viet_tb_duc_linh_tien_vien_tran"], "nv_u_tb_hoang_lien_van_nhac_tran.webp": ["item.nam_viet_tb_hoang_lien_van_nhac_tran"], "nv_u_tb_hop_the_thai_cuc_tu_linh.webp": ["item.nam_viet_tb_hop_the_thai_cuc_tu_linh"], "nv_u_tb_khai_thien_tru_ma_sat_tran.webp": ["item.nam_viet_tb_khai_thien_tru_ma_sat_tran"], "nv_u_tb_khon_thien_toa_dao_tran.webp": ["item.nam_viet_tb_khon_thien_toa_dao_tran"], "nv_u_tb_nam_hai_khon_long_tran.webp": ["item.nam_viet_tb_nam_hai_khon_long_tran"], "nv_u_tb_ngu_hanh_dao_van_tran.webp": ["item.nam_viet_tb_ngu_hanh_dao_van_tran"], "nv_u_tb_ngu_hanh_lac_viet_tran.webp": ["item.nam_viet_tb_ngu_hanh_lac_viet_tran"], "nv_u_tb_ngu_hanh_tien_thien_tran.webp": ["item.nam_viet_tb_ngu_hanh_tien_thien_tran"], "nv_u_tb_pha_thuan_kim_quang_tran.webp": ["item.nam_viet_tb_pha_thuan_kim_quang_tran"], "nv_u_tb_tan_vien_phong_ho_tran.webp": ["item.nam_viet_tb_tan_vien_phong_ho_tran"], "nv_u_tb_thai_co_cau_hon_tran.webp": ["item.nam_viet_tb_thai_co_cau_hon_tran"], "nv_u_tb_toa_linh_thien_la_tran.webp": ["item.nam_viet_tb_toa_linh_thien_la_tran"], "nv_u_tb_truong_sa_cuu_cung_sat_tran.webp": ["item.nam_viet_tb_truong_sa_cuu_cung_sat_tran"], "nv_u_tb_tuyet_sinh_huyet_sat_tran.webp": ["item.nam_viet_tb_tuyet_sinh_huyet_sat_tran"], "nv_u_tb_u_minh_me_tung_tran.webp": ["item.nam_viet_tb_u_minh_me_tung_tran"], "nv_u_tp_tran_bach_dang_thuy.webp": ["item.nam_viet_tp_tran_bach_dang_thuy"], "nv_u_tp_tran_linh_nam_tu_linh.webp": ["item.nam_viet_tp_tran_linh_nam_tu_linh"], "nv_u_tp_tran_ngu_hanh_son.webp": ["item.nam_viet_tp_tran_ngu_hanh_son"], "nv_u_tp_tran_van_kiep_sat.webp": ["item.nam_viet_tp_tran_van_kiep_sat"], "nv_u_dd_tran_van_bat_diet_lac_hong.webp": ["item.nam_viet_dd_tran_van_bat_diet_lac_hong"], "nv_u_dd_tran_van_tat_phuong_hoa_vu.webp": ["item.nam_viet_dd_tran_van_tat_phuong_hoa_vu"], "nv_u_mr_tran_van_giap_da_truong_son.webp": ["item.nam_viet_mr_tran_van_giap_da_truong_son"], "nv_u_mr_tran_van_ho_chu_dong_son.webp": ["item.nam_viet_mr_tran_van_ho_chu_dong_son"], "nv_u_mr_tran_van_liet_diem_chi_linh.webp": ["item.nam_viet_mr_tran_van_liet_diem_chi_linh"], "nv_u_mr_tran_van_loi_giac_ba_vi.webp": ["item.nam_viet_mr_tran_van_loi_giac_ba_vi"], "nv_u_mr_tran_van_phan_chan_kim_quy.webp": ["item.nam_viet_mr_tran_van_phan_chan_kim_quy"], "nv_u_tv_bach_dang_thuy_van.webp": ["item.nam_viet_tv_bach_dang_thuy_van"], "nv_u_tv_bay_dan_co_van.webp": ["item.nam_viet_tv_bay_dan_co_van"], "nv_u_tv_chiem_thanh_hoa_van.webp": ["item.nam_viet_tv_chiem_thanh_hoa_van"], "nv_u_tv_cuong_bao_tien_van.webp": ["item.nam_viet_tv_cuong_bao_tien_van"], "nv_u_tv_dai_ngan_moc_van.webp": ["item.nam_viet_tv_dai_ngan_moc_van"], "nv_u_tv_dong_tam_ket_tran_van.webp": ["item.nam_viet_tv_dong_tam_ket_tran_van"], "nv_u_tv_giap_da_huyen_van.webp": ["item.nam_viet_tv_giap_da_huyen_van"], "nv_u_tv_ho_chu_trung_van.webp": ["item.nam_viet_tv_ho_chu_trung_van"], "nv_u_tv_hoang_sa_hai_trieu_van.webp": ["item.nam_viet_tv_hoang_sa_hai_trieu_van"], "nv_u_tv_hoanh_son_phong_van.webp": ["item.nam_viet_tv_hoanh_son_phong_van"], "nv_u_tv_hu_anh_kiem_van.webp": ["item.nam_viet_tv_hu_anh_kiem_van"], "nv_u_tv_hut_huyet_ma_van.webp": ["item.nam_viet_tv_hut_huyet_ma_van"], "nv_u_tv_kiem_y_vo_thuong_van.webp": ["item.nam_viet_tv_kiem_y_vo_thuong_van"], "nv_u_tv_nam_quoc_son_ha_van.webp": ["item.nam_viet_tv_nam_quoc_son_ha_van"], "nv_u_tv_phan_chan_dong_van.webp": ["item.nam_viet_tv_phan_chan_dong_van"], "nv_u_tv_tan_vien_thuan_van.webp": ["item.nam_viet_tv_tan_vien_thuan_van"], "nv_u_tv_tat_phuong_lieu_nguyen_van.webp": ["item.nam_viet_tv_tat_phuong_lieu_nguyen_van"], "nv_u_dd_duoc_sam_ngoc_linh_ngan_nam.webp": ["item.nam_viet_dd_duoc_sam_ngoc_linh_ngan_nam"], "nv_u_dd_duoc_thien_lien_hoang_lien.webp": ["item.nam_viet_dd_duoc_thien_lien_hoang_lien"], "nv_u_dd_duoc_tram_huong_thuy_ngoc.webp": ["item.nam_viet_dd_duoc_tram_huong_thuy_ngoc"], "nv_u_ld_ba_vi_van_linh_chi.webp": ["item.nam_viet_ld_ba_vi_van_linh_chi"], "nv_u_ld_bach_ma_cuu_diep_thao.webp": ["item.nam_viet_ld_bach_ma_cuu_diep_thao"], "nv_u_ld_chu_dang_ya_phuong_hoa.webp": ["item.nam_viet_ld_chu_dang_ya_phuong_hoa"], "nv_u_ld_con_lon_huyen_hai_qua.webp": ["item.nam_viet_ld_con_lon_huyen_hai_qua"], "nv_u_ld_cuu_long_thuy_thao.webp": ["item.nam_viet_ld_cuu_long_thuy_thao"], "nv_u_ld_dao_nguyen_phan_dao.webp": ["item.nam_viet_ld_dao_nguyen_phan_dao"], "nv_u_ld_dong_hai_tien_san_ho_chi.webp": ["item.nam_viet_ld_dong_hai_tien_san_ho_chi"], "nv_u_ld_dong_nai_kim_tu_qua.webp": ["item.nam_viet_ld_dong_nai_kim_tu_qua"], "nv_u_ld_hoang_lien_ngoc_chi.webp": ["item.nam_viet_ld_hoang_lien_ngoc_chi"], "nv_u_ld_hoang_sa_thien_nham_sam.webp": ["item.nam_viet_ld_hoang_sa_thien_nham_sam"], "nv_u_ld_hong_ha_long_tu_thao.webp": ["item.nam_viet_ld_hong_ha_long_tu_thao"], "nv_u_ld_hong_hoang_bat_tu_thao.webp": ["item.nam_viet_ld_hong_hoang_bat_tu_thao"], "nv_u_ld_huyen_bang_tien_tinh_thao.webp": ["item.nam_viet_ld_huyen_bang_tien_tinh_thao"], "nv_u_ld_huyen_linh_hoa_lien.webp": ["item.nam_viet_ld_huyen_linh_hoa_lien"], "nv_u_ld_huyet_ngoc_linh_chi.webp": ["item.nam_viet_ld_huyet_ngoc_linh_chi"], "nv_u_ld_lac_viet_thai_tue.webp": ["item.nam_viet_ld_lac_viet_thai_tue"], "nv_u_ld_nam_viet_long_mach_sam.webp": ["item.nam_viet_ld_nam_viet_long_mach_sam"], "nv_u_ld_ngoc_linh_thien_sam.webp": ["item.nam_viet_ld_ngoc_linh_thien_sam"], "nv_u_ld_tay_nguyen_co_thu_tam.webp": ["item.nam_viet_ld_tay_nguyen_co_thu_tam"], "nv_u_ld_thai_co_niet_ban_qua.webp": ["item.nam_viet_ld_thai_co_niet_ban_qua"], "nv_u_ld_thien_dao_ngo_dao_tra.webp": ["item.nam_viet_ld_thien_dao_ngo_dao_tra"], "nv_u_ld_thien_nam_linh_sam.webp": ["item.nam_viet_ld_thien_nam_linh_sam"], "nv_u_ld_thien_son_tuyet_ngoc_lien.webp": ["item.nam_viet_ld_thien_son_tuyet_ngoc_lien"], "nv_u_ld_truong_sa_hai_lien.webp": ["item.nam_viet_ld_truong_sa_hai_lien"], "nv_u_ld_tu_sam_ngan_nam.webp": ["item.nam_viet_ld_tu_sam_ngan_nam"], "nv_u_ld_u_minh_huyet_tram.webp": ["item.nam_viet_ld_u_minh_huyet_tram"], "nv_u_ld_u_minh_tien_de_linh_chi.webp": ["item.nam_viet_ld_u_minh_tien_de_linh_chi"], "nv_u_ds_thien_loi_thach_truong_son.webp": ["item.nam_viet_ds_thien_loi_thach_truong_son"], "nv_u_nl_bat_quai_huyen_hoang_thach.webp": ["item.nam_viet_nl_bat_quai_huyen_hoang_thach", "item.nam_viet_bt_luyen_hu_thien_cuong_thach"], "nv_u_nl_bien_dong_han_ngoc.webp": ["item.nam_viet_nl_bien_dong_han_ngoc"], "nv_u_nl_chiem_thanh_huyet_kim.webp": ["item.nam_viet_nl_chiem_thanh_huyet_kim"], "nv_u_nl_cuu_long_thuy_tinh_khoang.webp": ["item.nam_viet_nl_cuu_long_thuy_tinh_khoang", "item.nam_viet_bt_ket_dan_giao_lan_tinh", "item.nam_viet_bt_hoa_than_giao_vuong_hon"], "nv_u_nl_cuu_u_tien_bang_tinh.webp": ["item.nam_viet_nl_cuu_u_tien_bang_tinh"], "nv_u_nl_dia_tam_duong_viem_tinh.webp": ["item.nam_viet_nl_dia_tam_duong_viem_tinh"], "nv_u_nl_dong_son_than_dong.webp": ["item.nam_viet_nl_dong_son_than_dong", "item.nam_viet_bt_dai_thua_dong_son_tam"], "nv_u_nl_hoang_sa_long_cot_thach.webp": ["item.nam_viet_nl_hoang_sa_long_cot_thach"], "nv_u_nl_hon_nguyen_tien_ngoc.webp": ["item.nam_viet_nl_hon_nguyen_tien_ngoc", "item.nam_viet_bt_hop_the_hai_long_tuy"], "nv_u_nl_hu_khong_huyen_thiet.webp": ["item.nam_viet_nl_hu_khong_huyen_thiet"], "nv_u_nl_khai_thien_than_thiet.webp": ["item.nam_viet_nl_khai_thien_than_thiet", "item.nam_viet_bt_nguyen_anh_tram_thiet_an"], "nv_u_nl_loi_am_dong_moc.webp": ["item.nam_viet_nl_loi_am_dong_moc"], "nv_u_nl_ngoc_son_linh_luu_ly.webp": ["item.nam_viet_nl_ngoc_son_linh_luu_ly"], "nv_u_nl_phong_bao_chi_tinh.webp": ["item.nam_viet_nl_phong_bao_chi_tinh"], "nv_u_nl_phong_linh_thanh_sa.webp": ["item.nam_viet_nl_phong_linh_thanh_sa"], "nv_u_ld_kim_tuyen_huyet_thao.webp": ["item.nam_viet_ld_kim_tuyen_huyet_thao"], "nv_u_nl_phuong_hoang_kim_tinh_sa.webp": ["item.nam_viet_nl_phuong_hoang_kim_tinh_sa"], "nv_u_nl_tay_nguyen_xich_dong.webp": ["item.nam_viet_nl_tay_nguyen_xich_dong"], "nv_u_nl_thai_at_tinh_kim.webp": ["item.nam_viet_nl_thai_at_tinh_kim"], "nv_u_nl_thien_dao_van_thach.webp": ["item.nam_viet_nl_thien_dao_van_thach"], "nv_u_nl_thien_ha_ngan_ty.webp": ["item.nam_viet_nl_thien_ha_ngan_ty"], "nv_u_nl_thien_kiep_than_loi_thach.webp": ["item.nam_viet_nl_thien_kiep_than_loi_thach"], "nv_u_nl_thien_moc_than_tam.webp": ["item.nam_viet_nl_thien_moc_than_tam"], "nv_u_nl_thien_tinh_ngan_sa.webp": ["item.nam_viet_nl_thien_tinh_ngan_sa"], "nv_u_nl_tinh_khong_van_van_sa.webp": ["item.nam_viet_nl_tinh_khong_van_van_sa"], "nv_u_nl_truong_sa_ngoc_trai_co.webp": ["item.nam_viet_nl_truong_sa_ngoc_trai_co"], "nv_u_nl_truong_sinh_tien_moc.webp": ["item.nam_viet_nl_truong_sinh_tien_moc", "item.nam_viet_bt_truc_co_thiet_moc_loi"], "nv_u_nl_u_minh_huyen_am_thach.webp": ["item.nam_viet_nl_u_minh_huyen_am_thach"], "nv_u_nl_van_ly_thanh_van_ngoc.webp": ["item.nam_viet_nl_van_ly_thanh_van_ngoc"], "nv_u_yeu_dan_6.webp": ["item.nam_viet_yeu_dan_6"], "nv_u_yeu_dan_7.webp": ["item.nam_viet_yeu_dan_7"], "nv_u_yeu_dan_8.webp": ["item.nam_viet_yeu_dan_8"], "nv_u_yt_bach_ma_hong_mao.webp": ["item.nam_viet_yt_bach_ma_hong_mao"], "nv_u_yt_bach_trach_linh_giac.webp": ["item.nam_viet_yt_bach_trach_linh_giac"], "nv_u_yt_bich_lan_mang_dam.webp": ["item.nam_viet_yt_bich_lan_mang_dam"], "nv_u_yt_chan_long_nghich_lan.webp": ["item.nam_viet_yt_chan_long_nghich_lan"], "nv_u_yt_chu_dang_ya_hoa_long_lan.webp": ["item.nam_viet_yt_chu_dang_ya_hoa_long_lan"], "nv_u_yt_cu_kinh_long_tu.webp": ["item.nam_viet_yt_cu_kinh_long_tu"], "nv_u_yt_cu_kinh_than_cot.webp": ["item.nam_viet_yt_cu_kinh_than_cot"], "nv_u_yt_cuu_vi_thien_ho_vinh_mao.webp": ["item.nam_viet_yt_cuu_vi_thien_ho_vinh_mao"], "nv_u_yt_ga_chin_cua_kim_cua.webp": ["item.nam_viet_yt_ga_chin_cua_kim_cua"], "nv_u_yt_hai_long_vuong_long_can.webp": ["item.nam_viet_yt_hai_long_vuong_long_can"], "nv_u_yt_hai_long_vuong_ngoc_chau.webp": ["item.nam_viet_yt_hai_long_vuong_ngoc_chau"], "nv_u_yt_hoa_long_nham_tinh.webp": ["item.nam_viet_yt_hoa_long_nham_tinh"], "nv_u_yt_hoa_xa_xich_lan.webp": ["item.nam_viet_yt_hoa_xa_xich_lan"], "nv_u_yt_hoang_sa_cu_tuoc_tuc.webp": ["item.nam_viet_yt_hoang_sa_cu_tuoc_tuc"], "nv_u_yt_hon_don_ma_nguu_giac.webp": ["item.nam_viet_yt_hon_don_ma_nguu_giac"], "nv_u_yt_kim_o_tan_vu.webp": ["item.nam_viet_yt_kim_o_tan_vu"], "nv_u_yt_ky_lan_thuy_ngoc_tinh.webp": ["item.nam_viet_yt_ky_lan_thuy_ngoc_tinh"], "nv_u_yt_liet_khong_ung_trao.webp": ["item.nam_viet_yt_liet_khong_ung_trao"], "nv_u_yt_mang_xa_doc_nang.webp": ["item.nam_viet_yt_mang_xa_doc_nang"], "nv_u_yt_moc_tinh_chi_le.webp": ["item.nam_viet_yt_moc_tinh_chi_le"], "nv_u_yt_ngoc_linh_da_nhan_cot.webp": ["item.nam_viet_yt_ngoc_linh_da_nhan_cot"], "nv_u_yt_ngu_doc_co_vuong_chau.webp": ["item.nam_viet_yt_ngu_doc_co_vuong_chau"], "nv_u_yt_phan_son_ho_vuong_cot.webp": ["item.nam_viet_yt_phan_son_ho_vuong_cot"], "nv_u_yt_phuong_hoang_lac_viet_chan_vu.webp": ["item.nam_viet_yt_phuong_hoang_lac_viet_chan_vu"], "nv_u_yt_phuong_hoang_niet_ban_huyet.webp": ["item.nam_viet_yt_phuong_hoang_niet_ban_huyet"], "nv_u_yt_thai_co_bang_tam_ti.webp": ["item.nam_viet_yt_thai_co_bang_tam_ti"], "nv_u_yt_than_quy_luc_thuy_giap.webp": ["item.nam_viet_yt_than_quy_luc_thuy_giap"], "nv_u_yt_thien_bang_vuong_tuc.webp": ["item.nam_viet_yt_thien_bang_vuong_tuc"], "nv_u_yt_thien_yeu_hoang_cot.webp": ["item.nam_viet_yt_thien_yeu_hoang_cot"], "nv_u_yt_than_quy_nguyen_linh_tinh.webp": ["item.nam_viet_yt_than_quy_nguyen_linh_tinh"], "nv_u_yt_thiet_giap_te_giac_giac.webp": ["item.nam_viet_yt_thiet_giap_te_giac_giac"], "nv_u_yt_thuong_luong_thuy_giac.webp": ["item.nam_viet_yt_thuong_luong_thuy_giac"], "nv_u_yt_truong_son_moc_tinh_hach.webp": ["item.nam_viet_yt_truong_son_moc_tinh_hach"], "nv_u_yt_u_minh_co_trung_xac.webp": ["item.nam_viet_yt_u_minh_co_trung_xac"], "nv_u_yt_voi_chin_nga_bach_ngoc.webp": ["item.nam_viet_yt_voi_chin_nga_bach_ngoc"], "nv_u_bm_cuu_long_dinh_thuy_chau_phuong.webp": ["item.nam_viet_bm_cuu_long_dinh_thuy_chau_phuong"], "nv_u_bm_dong_son_loi_co_phuong.webp": ["item.nam_viet_bm_dong_son_loi_co_phuong"], "nv_u_bm_hoa_lu_chinh_khi_kiem_phuong.webp": ["item.nam_viet_bm_hoa_lu_chinh_khi_kiem_phuong"], "nv_u_bm_hong_bang_than_dinh_phuong.webp": ["item.nam_viet_bm_hong_bang_than_dinh_phuong"], "nv_u_bm_hung_vuong_bat_quai_an_phuong.webp": ["item.nam_viet_bm_hung_vuong_bat_quai_an_phuong"], "nv_u_bm_lac_long_giao_kinh_phuong.webp": ["item.nam_viet_bm_lac_long_giao_kinh_phuong"], "nv_u_bm_lac_viet_cuu_chau_kiem_phuong.webp": ["item.nam_viet_bm_lac_viet_cuu_chau_kiem_phuong"], "nv_u_bm_linh_quy_tran_hai_an_phuong.webp": ["item.nam_viet_bm_linh_quy_tran_hai_an_phuong"], "nv_u_bm_phoi_huyet_ngoc_kiem_thai_phuong.webp": ["item.nam_viet_bm_phoi_huyet_ngoc_kiem_thai_phuong"], "nv_u_bm_phu_dong_thiet_tien_phuong.webp": ["item.nam_viet_bm_phu_dong_thiet_tien_phuong"], "nv_u_bm_tan_vien_bach_ngoc_but_phuong.webp": ["item.nam_viet_bm_tan_vien_bach_ngoc_but_phuong"], "nv_u_bm_thang_long_ngu_nhac_dinh_phuong.webp": ["item.nam_viet_bm_thang_long_ngu_nhac_dinh_phuong"], "nv_u_bm_thanh_long_truc_kiem_phuong.webp": ["item.nam_viet_bm_thanh_long_truc_kiem_phuong"], "nv_u_bm_van_xuan_huyen_bang_kiem_phuong.webp": ["item.nam_viet_bm_van_xuan_huyen_bang_kiem_phuong"], "nv_u_co_co_dan_phuong.webp": ["item.nam_viet_co_co_dan_phuong"], "nv_u_cuu_chuyen_tien_dan_phuong.webp": ["item.nam_viet_cuu_chuyen_tien_dan_phuong"], "nv_u_cuu_long_duong_mach_dan_phuong.webp": ["item.nam_viet_cuu_long_duong_mach_dan_phuong"], "nv_u_dp_bang_tam_tien_linh_dan.webp": ["item.nam_viet_dp_bang_tam_tien_linh_dan"], "nv_u_dp_bich_lan_hoa_doc_dan.webp": ["item.nam_viet_dp_bich_lan_hoa_doc_dan"], "nv_u_dp_boi_nguyen_dan_phuong.webp": ["item.nam_viet_dp_boi_nguyen_dan_phuong"], "nv_u_dp_chan_long_chien_thien_dan.webp": ["item.nam_viet_dp_chan_long_chien_thien_dan"], "nv_u_dp_chu_dang_ya_duong_viem_dan.webp": ["item.nam_viet_dp_chu_dang_ya_duong_viem_dan"], "nv_u_dp_con_lon_khi_van_dan.webp": ["item.nam_viet_dp_con_lon_khi_van_dan"], "nv_u_dp_cuu_chuyen_bat_tu_dan.webp": ["item.nam_viet_dp_cuu_chuyen_bat_tu_dan"], "nv_u_dp_cuu_tho_bat_lao_dan.webp": ["item.nam_viet_dp_cuu_tho_bat_lao_dan"], "nv_u_dp_dai_thua_tien_dan_phuong.webp": ["item.nam_viet_dp_dai_thua_tien_dan_phuong"], "nv_u_dp_dai_thua_tien_ngoc_dan.webp": ["item.nam_viet_dp_dai_thua_tien_ngoc_dan"], "nv_u_dp_dai_thua_vo_thuong_dan.webp": ["item.nam_viet_dp_dai_thua_vo_thuong_dan"], "nv_u_dp_hai_long_tai_sinh_dan.webp": ["item.nam_viet_dp_hai_long_tai_sinh_dan"], "nv_u_dp_hoa_long_diet_the_dan.webp": ["item.nam_viet_dp_hoa_long_diet_the_dan"], "nv_u_dp_hoa_xa_cuong_huyet_dan.webp": ["item.nam_viet_dp_hoa_xa_cuong_huyet_dan"], "nv_u_dp_hoan_hon_phuc_mach_dan.webp": ["item.nam_viet_dp_hoan_hon_phuc_mach_dan"], "nv_u_dp_hon_don_ma_than_dan.webp": ["item.nam_viet_dp_hon_don_ma_than_dan"], "nv_u_dp_hong_ha_long_mach_dan.webp": ["item.nam_viet_dp_hong_ha_long_mach_dan"], "nv_u_dp_hop_the_bao_dan_phuong.webp": ["item.nam_viet_dp_hop_the_bao_dan_phuong"], "nv_u_dp_hop_the_ngu_dao_dan.webp": ["item.nam_viet_dp_hop_the_ngu_dao_dan"], "nv_u_dp_hop_the_pha_gioi_than_dan.webp": ["item.nam_viet_dp_hop_the_pha_gioi_than_dan"], "nv_u_dp_hop_the_vien_man_dan.webp": ["item.nam_viet_dp_hop_the_vien_man_dan"], "nv_u_dp_hu_linh_dan_phuong.webp": ["item.nam_viet_dp_hu_linh_dan_phuong"], "nv_u_dp_khi_van_phuc_duyen_dan.webp": ["item.nam_viet_dp_khi_van_phuc_duyen_dan"], "nv_u_dp_kim_than_ho_the_dan.webp": ["item.nam_viet_dp_kim_than_ho_the_dan"], "nv_u_dp_kim_tu_bat_hoai_dan.webp": ["item.nam_viet_dp_kim_tu_bat_hoai_dan"], "nv_u_dp_ky_lan_thuy_duyen_dan.webp": ["item.nam_viet_dp_ky_lan_thuy_duyen_dan"], "nv_u_dp_loi_quang_chien_dan.webp": ["item.nam_viet_dp_loi_quang_chien_dan"], "nv_u_dp_luu_van_vo_anh_dan.webp": ["item.nam_viet_dp_luu_van_vo_anh_dan"], "nv_u_dp_luyen_hu_cuu_chuyen_hoi_huyet_dan.webp": ["item.nam_viet_dp_luyen_hu_cuu_chuyen_hoi_huyet_dan"], "nv_u_dp_luyen_hu_cuu_khi_dan.webp": ["item.nam_viet_dp_luyen_hu_cuu_khi_dan"], "nv_u_dp_pha_khong_dot_pha_dan.webp": ["item.nam_viet_dp_pha_khong_dot_pha_dan"], "nv_u_dp_tam_thanh_ho_tam_dan.webp": ["item.nam_viet_dp_tam_thanh_ho_tam_dan"], "nv_u_dp_thai_duong_chan_duong_dan.webp": ["item.nam_viet_dp_thai_duong_chan_duong_dan"], "nv_u_dp_thai_hu_tu_vi_dan.webp": ["item.nam_viet_dp_thai_hu_tu_vi_dan"], "nv_u_dp_thai_thuong_vo_cuc_dan.webp": ["item.nam_viet_dp_thai_thuong_vo_cuc_dan"], "nv_u_dp_thanh_tam_ngo_dao_dan_phuong.webp": ["item.nam_viet_dp_thanh_tam_ngo_dao_dan_phuong"], "nv_u_dp_thanh_van_than_phap_dan.webp": ["item.nam_viet_dp_thanh_van_than_phap_dan"], "nv_u_dp_that_son_than_thuc_dan.webp": ["item.nam_viet_dp_that_son_than_thuc_dan"], "nv_u_dp_thien_bang_phien_than_dan.webp": ["item.nam_viet_dp_thien_bang_phien_than_dan"], "nv_u_dp_thien_dao_ngo_chan_dan.webp": ["item.nam_viet_dp_thien_dao_ngo_chan_dan"], "nv_u_dp_thien_kiep_thanh_tien_dan.webp": ["item.nam_viet_dp_thien_kiep_thanh_tien_dan"], "nv_u_dp_thien_tinh_khai_tri_dan.webp": ["item.nam_viet_dp_thien_tinh_khai_tri_dan"], "nv_u_dp_thuong_luong_thuy_ngoc_dan.webp": ["item.nam_viet_dp_thuong_luong_thuy_ngoc_dan"], "nv_u_dp_tinh_hon_tram_dan_phuong.webp": ["item.nam_viet_dp_tinh_hon_tram_dan_phuong"], "nv_u_dp_tinh_tam_tru_ma_dao_dan.webp": ["item.nam_viet_dp_tinh_tam_tru_ma_dao_dan"], "nv_u_dp_truong_sinh_thao_dan_phuong.webp": ["item.nam_viet_dp_truong_sinh_thao_dan_phuong"], "nv_u_dp_truong_sinh_van_co_dan.webp": ["item.nam_viet_dp_truong_sinh_van_co_dan"], "nv_u_dp_truong_son_than_moc_dan.webp": ["item.nam_viet_dp_truong_son_than_moc_dan"], "nv_u_dp_tu_khi_an_than_dan.webp": ["item.nam_viet_dp_tu_khi_an_than_dan"], "nv_u_dp_tu_linh_pha_quan_dan_phuong.webp": ["item.nam_viet_dp_tu_linh_pha_quan_dan_phuong"], "nv_u_dp_u_minh_giai_doc_than_dan.webp": ["item.nam_viet_dp_u_minh_giai_doc_than_dan"], "nv_u_dp_u_minh_tien_de_than_dan.webp": ["item.nam_viet_dp_u_minh_tien_de_than_dan"], "nv_u_dp_van_tho_truc_cot_dan.webp": ["item.nam_viet_dp_van_tho_truc_cot_dan"], "nv_u_hoa_hu_dan_phuong.webp": ["item.nam_viet_hoa_hu_dan_phuong"], "nv_u_hoi_nguyen_tan_phuong.webp": ["item.nam_viet_hoi_nguyen_tan_phuong"], "nv_u_hong_linh_kiem_y_dan_phuong.webp": ["item.nam_viet_hong_linh_kiem_y_dan_phuong"], "nv_u_hop_dao_linh_dan_phuong.webp": ["item.nam_viet_hop_dao_linh_dan_phuong"], "nv_u_huyen_giap_cao_phuong.webp": ["item.nam_viet_huyen_giap_cao_phuong"], "nv_u_huyet_lien_tay_tuy_dan_phuong.webp": ["item.nam_viet_huyet_lien_tay_tuy_dan_phuong"], "nv_u_nam_hai_tinh_than_dan_phuong.webp": ["item.nam_viet_nam_hai_tinh_than_dan_phuong"], "nv_u_nghich_menh_dan_phuong.webp": ["item.nam_viet_nghich_menh_dan_phuong"], "nv_u_ngo_dao_thanh_tam_tra_phuong.webp": ["item.nam_viet_ngo_dao_thanh_tam_tra_phuong"], "nv_u_ngu_co_giai_chuong_hoan_phuong.webp": ["item.nam_viet_ngu_co_giai_chuong_hoan_phuong"], "nv_u_quan_luong_dan_phuong.webp": ["item.nam_viet_quan_luong_dan_phuong"], "nv_u_song_bo_hoan_phuong.webp": ["item.nam_viet_song_bo_hoan_phuong"], "nv_u_tan_vien_bo_khi_hoan_phuong.webp": ["item.nam_viet_tan_vien_bo_khi_hoan_phuong"], "nv_u_that_son_hoa_pham_hoan_phuong.webp": ["item.nam_viet_that_son_hoa_pham_hoan_phuong"], "nv_u_thiet_huyet_tan_phuong.webp": ["item.nam_viet_thiet_huyet_tan_phuong"], "nv_u_xa_dam_hoan_phuong.webp": ["item.nam_viet_xa_dam_hoan_phuong"], "nv_u_yen_tu_trieu_suong_dan_phuong.webp": ["item.nam_viet_yen_tu_trieu_suong_dan_phuong"], "nv_u_hu_khong_linh_chau.webp": ["item.nam_viet_hu_khong_linh_chau"]};
       const itemIconUrls = (tt.__nvItemIconUrls ??= Object.create(null));
+      // Bỏ qua nhóm rỗng; ảnh Công pháp / Pháp khí mở rộng sẽ đăng ký theo nhu cầu (lazy) về sau.
       for (const [fn, ids] of Object.entries(ITEM_ICON_GROUPS)) {
+        if (!Array.isArray(ids) || ids.length === 0) continue;
         const url = typeof mod.assetUrl === 'function' ? mod.assetUrl(`img/vat/${fn}`) : '';
         if (!url) continue;
         for (const id of ids) {

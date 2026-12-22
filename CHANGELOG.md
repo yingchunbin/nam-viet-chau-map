@@ -9,6 +9,26 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.4]
+
+### Sửa lỗi
+- **Phẩm cấp *Thượng Tiên phẩm* chuẩn xác**: sửa nhãn hiển thị từ *Tiên phẩm* sang ***Thượng Tiên phẩm*** khớp đúng dữ liệu và đồng nhất bậc phẩm cấp cho toàn bộ bảo vật **Bạch Đằng** bậc cao.
+- **Nút *Khoe lên kênh* nhận diện tức thì**: khi đổi nhanh giữa các vật phẩm trong cùng một khung xem, nút luôn gửi đúng món đồ đang hiển thị.
+- **Việt hóa thẻ xem vật phẩm**: hiển thị rõ tên tiếng Việt **“Tốc độ”** thay cho ký hiệu cũ.
+- **An toàn Kinh mạch & thời gian chờ Bạch Đằng**: tự bỏ qua mảnh kinh mạch hỏng nằm trọn trên ô *Đan điền* và không đặt lại thời gian chờ **Bạch Đằng Thủy Chiến** khi gửi lại kết quả trận.
+
+### Thay đổi
+- **Việt hóa đầy đủ loại vật phẩm & thuộc tính**: hiển thị tên tiếng Việt cho toàn bộ loại vật phẩm (*Dụng cụ, Trận bàn, Trữ vật, Linh dược, Yêu tài, Dị hỏa, Lệnh bài, Bí phương, Phương tiện, Trứng thú, Hàng buôn…*) và tên thuộc tính/nội tại trên thẻ xem vật phẩm cùng hồ sơ (không còn sót tên mã không dấu).
+- **Gọn giao diện *Giang Hồ***: gom gọn nút **Bạch Đằng**, **Báo lỗi** và số người trực tuyến lên cùng thanh đầu bảng; kéo dài bảng tin xuống sát dàn nút phía dưới trên cả máy tính lẫn điện thoại cho dễ theo dõi.
+- **Thẻ tin Mật riêng (`Tên#xxx`)**: chuyển nhanh giữa **Thế Giới** và từng cuộc truyền âm riêng không lo trôi tin, báo tin mới rõ ràng và dễ đóng thẻ khi trò chuyện xong.
+- **Khoe vật phẩm thanh thoát**: trên kênh chung chỉ hiển thị gọn tên bảo vật theo đúng màu phẩm cấp; chạm vào để xem trọn vẹn thông tin như trong hành trang.
+- **Biểu cảm động kiểu võ lâm**: thêm nút biểu cảm ngay cạnh nút **Gửi** và tự hóa động các ký hiệu quen thuộc (`=))`, `:))`, `:@`, `:((`, `:O`, `<3`, `;P`, `T_T`…) cho lời truyền âm thêm sinh động.
+- **Tối ưu hiển thị hình ảnh**: sẵn sàng mở rộng thêm hình *công pháp* và *pháp khí* về sau mà trò chơi vẫn giữ độ mượt mà.
+- **Mở lại *Lĩnh ngộ & Hợp đồ* tại *Mục Dã Lão Nhân***: có mặt ở mọi *thôn, trấn, thành, kinh đô* và *phường thị* — hỗ trợ **Lĩnh ngộ Tàn Quyển** (`1 Tàn Quyển + 1 Ngộ Đạo Thanh Tâm Trà → 1 Mật Tịch hoàn chỉnh`, đủ `18 bộ`) và **Hợp & nâng cấp Sơn Hà Tàng Bảo Đồ** (`4 mảnh chính → 1 bản đồ Sơ`, `3 mảnh vùng → 1 bản đồ Trung`, `3 bản đồ Sơ + 200 Linh thạch → 1 bản đồ Trung`, `5 bản đồ Trung + 5.000 Linh thạch → 1 Thượng Cổ Bí Đồ`).
+- **Rà soát lịch sử cập nhật**: dọn sạch vài từ mượn cũ để câu chữ gọn gàng, thuần Việt hơn.
+
+**Cách chơi:** Mở bảng **Giang Hồ** để thấy thanh đầu bảng mới gọn gàng (gồm nút **Bạch Đằng**, **Báo lỗi** và số người trực tuyến); chuyển giữa **Thế Giới** và từng thẻ **tin Mật (`Tên#xxx`)** khi nhắn riêng, đóng thẻ ngay khi trò chuyện xong. Bấm nút biểu cảm cạnh nút **Gửi** hoặc gõ trực tiếp `=))`, `:))`, `:O`, `<3`, `T_T`… để gửi biểu cảm động; chạm thẻ tên bảo vật trên kênh để xem trọn thông tin, và mở **Quân Nhu Doanh** để kiểm tra đúng nhãn **Thượng Tiên phẩm**. Khi cần ghép **Mật Tịch** hay hợp/nâng cấp **Sơn Hà Tàng Bảo Đồ**, hãy ghé gặp **Mục Dã Lão Nhân** ở bất kỳ *thôn, trấn, thành, kinh đô* hoặc *phường thị* nào và chọn **Lĩnh ngộ & Hợp đồ**.
+
 ## [1.7.3]
 
 ### Sửa lỗi

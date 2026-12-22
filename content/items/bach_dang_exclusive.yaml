@@ -562,7 +562,7 @@
 - id: item.nam_viet_bt_luyen_hu_hai_nhan_kinh
   ten: Hải Nhãn Chiếu Hồn Kính
   loai: phap_khi
-  pham_cap: 10
+  pham_cap: hu_pham
   canh_gioi: 6
   he:
   - vo_sac
@@ -607,7 +607,7 @@
 - id: item.nam_viet_bt_luyen_hu_tam_huyet_dan
   ten: Bích Huyết Chiến Thần Đan
   loai: dan_duoc
-  pham_cap: 10
+  pham_cap: hu_pham
   canh_gioi: 6
   he:
   - hoa
@@ -624,7 +624,7 @@
 - id: item.nam_viet_bt_luyen_hu_thuy_linh_dan
   ten: Cửu Hải Tụ Linh Đan
   loai: dan_duoc
-  pham_cap: 10
+  pham_cap: hu_pham
   canh_gioi: 6
   he:
   - kim
@@ -643,7 +643,7 @@
 - id: item.nam_viet_bt_luyen_hu_ho_menh_phu
   ten: Trấn Quốc Hộ Mệnh Phù
   loai: phu_luc
-  pham_cap: 10
+  pham_cap: hu_pham
   canh_gioi: 6
   he:
   - moc
@@ -667,7 +667,7 @@
 - id: item.nam_viet_bt_luyen_hu_thien_cuong_thach
   ten: Thiên Cương Trấn Hải Thạch
   loai: nguyen_lieu
-  pham_cap: 10
+  pham_cap: hu_pham
   canh_gioi: 6
   he:
   - tho
@@ -773,7 +773,7 @@
 - id: item.nam_viet_bt_hop_the_chien_hon_dan
   ten: Chiến Hồn Phá Không Đan
   loai: dan_duoc
-  pham_cap: 11
+  pham_cap: dao_pham
   canh_gioi: 7
   he:
   - thuy
@@ -789,7 +789,7 @@
 - id: item.nam_viet_bt_hop_the_thai_am_dan
   ten: Thái Âm Định Hải Đan
   loai: dan_duoc
-  pham_cap: 11
+  pham_cap: dao_pham
   canh_gioi: 7
   he:
   - tho
@@ -806,7 +806,7 @@
 - id: item.nam_viet_bt_hop_the_thai_at_phu
   ten: Thái Ất Huyền Hải Phù
   loai: phu_luc
-  pham_cap: 11
+  pham_cap: dao_pham
   canh_gioi: 7
   he:
   - loi
@@ -827,7 +827,7 @@
 - id: item.nam_viet_bt_hop_the_hai_long_tuy
   ten: Thượng Cổ Hải Long Tủy
   loai: nguyen_lieu
-  pham_cap: 11
+  pham_cap: dao_pham
   canh_gioi: 7
   he:
   - moc
@@ -919,7 +919,7 @@
 - id: item.nam_viet_bt_dai_thua_thuy_chien_dien
   ten: Thiên Cổ Thủy Chiến Đạo Điển
   loai: cong_phap
-  pham_cap: 12
+  pham_cap: tien_pham
   canh_gioi: 8
   he:
   - am
@@ -942,7 +942,7 @@
 - id: item.nam_viet_bt_dai_thua_thien_menh_dan
   ten: Chiến Thần Thiên Mệnh Đan
   loai: dan_duoc
-  pham_cap: 12
+  pham_cap: tien_pham
   canh_gioi: 8
   he:
   - kim
@@ -963,7 +963,7 @@
 - id: item.nam_viet_bt_dai_thua_tinh_hai_dan
   ten: Tịnh Hải Vô Cực Đan
   loai: dan_duoc
-  pham_cap: 12
+  pham_cap: tien_pham
   canh_gioi: 8
   he:
   - tho
@@ -978,7 +978,7 @@
 - id: item.nam_viet_bt_dai_thua_van_co_phu
   ten: Vạn Cổ Bất Bại Tiên Phù
   loai: phu_luc
-  pham_cap: 12
+  pham_cap: tien_pham
   canh_gioi: 8
   he:
   - hoa
@@ -1004,7 +1004,7 @@
 - id: item.nam_viet_bt_dai_thua_dong_son_tam
   ten: Đông Sơn Chiến Hồn Tâm
   loai: nguyen_lieu
-  pham_cap: 12
+  pham_cap: tien_pham
   canh_gioi: 8
   he:
   - loi
