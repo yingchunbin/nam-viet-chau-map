@@ -188,19 +188,6 @@ nam-viet-chau-map/
 
 ---
 
-## Bạch Đằng Thủy Chiến (v1.7.1)
-
-- **Lịch mở Bạch Đằng Thủy Chiến**: mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày**, mỗi đợt **10 phút** theo giờ Việt Nam — **`11:00–11:10`** (mở báo danh từ `10:55`) và **`21:00–21:10`** (mở báo danh từ `20:55`).
-- **Giao tranh trên lôi đài Tỉ thí gốc**: bước thẳng vào màn hình giao tranh gốc của game với đầy đủ *công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục*, kèm nút **Tự** đánh từng lượt và **Kết lượt** — không làm mất đồ, khí huyết hay thọ nguyên thật (không có tốc chiến).
-- **Bóng đối thủ mang đủ chiến lực thật**: khi gặp bóng của đạo hữu khác, đối thủ giữ đúng trang bị, đồ dùng, linh thú xuất trận và túi đan dược/phù lục đang mang, giúp giao tranh công bằng hơn.
-- **Đồng bộ hiển thị Kinh mạch người chơi khác**: hồ sơ đạo hữu giờ hiển thị đúng hình nhân ngồi thiền, lưới ô vuông, chấm huyệt vàng và đúng hình dạng các mảnh pháp khí (không còn phóng to hay che khuất ô Đan điền).
-- **Quần hùng `25 vs 25` tự giao tranh & Bảng xếp hạng gộp**: cả hai phe *Đại Việt* và *Nam Hải* đều có quần hùng tự giao chiến cộng điểm phe sống động; Bảng xếp hạng gộp tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
-- **Tên môn phái tiếng Việt rõ ràng & khóa nút ngoài giờ**: hiển thị đầy đủ tên môn phái, thế lực, không lộ mã lạ; tự khóa nút thành **Chờ đợt kế** khi hết giờ giao tranh, đồng thời chống gửi trùng và giữ an toàn kết quả trận khi mạng chập chờn.
-- Phát **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận; khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** (chỉ đổi trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
-- Kèm đầy đủ các bản vá từ `v1.6.4` và cân bằng lại vùng xuất phát tân thủ Phàm Nhân (thông thoáng, không rơi vào tử địa).
-
----
-
 ## Ủng hộ tác giả
 
 Mọi sự ủng hộ đều hoàn toàn **tự nguyện**. Nếu bạn yêu thích **Nam Việt Châu** và muốn tiếp thêm động lực phát triển nội dung mới, bạn có thể ủng hộ qua mã QR bên dưới. Xin chân thành cảm ơn!
