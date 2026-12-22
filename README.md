@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.6-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.7-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -147,7 +147,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Quần hùng & Xếp hạng:** Hai phe luôn có **quần hùng `25 vs 25` tự giao chiến** cộng điểm phe sống động; **Bảng xếp hạng gộp** tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.6`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.7`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -163,6 +163,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.4`** | Việt hóa đầy đủ loại vật phẩm/thuộc tính, chuẩn màu phẩm cấp **Hư / Đạo / Thượng Tiên phẩm**, **Giang Hồ** gọn 1 hàng mới, **Đạo hữu trực tuyến**, **24 biểu cảm động**, **Khoe lên kênh** ngang hàng nút mặc định, **Lĩnh ngộ & Hợp đồ** tại **Mục Dã Lão Nhân** và tối ưu hiển thị hình ảnh. |
 | **`v1.7.5`** | Nâng cấp **48 biểu cảm động** trong **Giang Hồ** (3 nhóm rõ ràng, bảng chọn gọn, nhận diện mã gõ tắt an toàn); thay mới **1.485 hình *Pháp khí* riêng biệt** tối ưu gọn nhẹ (dọn nhóm trống, gỡ trùng *Hoàng Kim*); sửa bảng **Đạo hữu trực tuyến** tách rõ chấm xanh / vừa rời mạng và mở mượt menu tương tác; đồng bộ điểm xuất phát khi luân hồi theo cơ chế ***Đạo lộ* gốc** (*Thuận Thiên, Trung Đạo, Nghịch Thiên, Tuyệt Mệnh*). |
 | **`v1.7.6`** | Sửa thông báo ***Hoàng Kim xuất thế*** không che bảng *Nhân vật* / *Túi đồ* (tự nhường chỗ, bấm tắt gọn); tối ưu độ mượt & giảm dung lượng (`~1.4 MB`, dọn `89` hình dùng chung thừa); cân bằng giá **6 cổ bảo *Phẩm 8*** (`32.000–42.000` linh thạch) và phí **Trận Bạch Đằng Thủy** (`3.493 → 5.200` linh thạch). |
+| **`v1.7.7`** | Hiển thị đầy đủ danh sách ***Đạo hữu trực tuyến*** (chấm xanh chung danh sách, khớp đúng nút **`● N`**); giữ nhãn **DevPanel** suốt kiếp hiện tại (tự làm mới khi luân hồi); gắn nhãn **DevPanel-F2** khi giao dịch thành công với người mang nhãn **DevPanel**. |
 
 ---
 

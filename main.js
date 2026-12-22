@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.6', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.7', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.6';
+    const ver = nvDiagState.version || '1.7.7';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,20 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.6',
+      version: 'v1.7.7',
       date: '',
       open: true,
+      items: [
+        'Giữ cố định nhãn DevPanel cạnh tên trò chuyện trong suốt kiếp hiện tại cho ai từng bật (dù sau đó đã tắt đi); tự xóa sạch khi luân hồi sang kiếp mới.',
+        'Gắn nhãn DevPanel-F2 cạnh tên trò chuyện trong kiếp hiện tại cho đạo hữu có giao dịch thành công với người mang nhãn DevPanel (nếu tự bật thì vẫn ưu tiên hiện nhãn DevPanel).',
+        'Phối hợp máy chủ hiển thị đầy đủ tất cả đạo hữu đang trực tuyến (chấm xanh) chung một danh sách trong bảng Đạo hữu trực tuyến.',
+      ],
+      guide: 'Khi giao dịch thành công với người mang nhãn DevPanel, nhãn DevPanel-F2 sẽ xuất hiện ngay cạnh tên bạn ở các tin nhắn tiếp theo và chỉ tự mất khi luân hồi sang kiếp mới.',
+    },
+    {
+      version: 'v1.7.6',
+      date: '',
+      open: false,
       items: [
         'Sửa lỗi thông báo Hoàng Kim xuất thế đè giữa màn hình che mất bảng Nhân vật và Túi đồ: nay đặt gọn sát cạnh trên, chạm để tắt nhanh và tự nhường chỗ khi mở các bảng.',
         'Tối ưu độ mượt khi vào trò chơi, mở túi đồ và khi tự đánh tỷ thí; dọn gọn tài nguyên dư thừa và tối ưu ảnh mã QR ủng hộ (giảm gần 1,4 MB).',
@@ -737,7 +748,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.6');
+      const MOD_VERSION = String(mod?.version || '1.7.7');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -849,12 +860,12 @@
       const appendTaggedName = (container, fullName) => {
         let str = String(fullName || 'Đạo Hữu').trim();
         let badgeCode = '';
-        const bmTrail = str.match(/\s*\[(DC|D|C)\]$/);
+        const bmTrail = str.match(/\s*\[(DCF|DC|DF|CF|D|C|F)\]$/);
         if (bmTrail) {
           badgeCode = bmTrail[1];
           str = str.slice(0, -bmTrail[0].length).trim();
         }
-        const m = str.match(/^(.*?)(?:\s*\[(DC|D|C)\])?(#\d{4})$/);
+        const m = str.match(/^(.*?)(?:\s*\[(DCF|DC|DF|CF|D|C|F)\])?(#\d{4})$/);
         if (m && m[1]) {
           if (m[2] && !badgeCode) badgeCode = m[2];
           container.appendChild(document.createTextNode(m[1].trim()));
@@ -870,6 +881,11 @@
           dEl.className = 'nv-gh-badge dev';
           dEl.textContent = 'DevPanel';
           container.appendChild(dEl);
+        } else if (badgeCode.includes('F')) {
+          const fEl = document.createElement('span');
+          fEl.className = 'nv-gh-badge dev-f2';
+          fEl.textContent = 'DevPanel-F2';
+          container.appendChild(fEl);
         }
         if (badgeCode.includes('C')) {
           const cEl = document.createElement('span');
@@ -947,7 +963,16 @@
 
       const INTEGRITY_KEY = 'nv_gh_integrity_v1';
       let lastTradeOrBreakthroughAt = 0;
-      const stripIntegrityMarker = (s) => String(s || '').replace(/\s*\[(DC|D|C)\]/g, '').trim();
+      const stripIntegrityMarker = (s) => String(s || '').replace(/\s*\[(DCF|DC|DF|CF|D|C|F)\]/g, '').trim();
+      const extractIntegrityCode = (s) => {
+        const str = String(s || '');
+        const mTrail = str.match(/\s*\[(DCF|DC|DF|CF|D|C|F)\]$/);
+        if (mTrail) return mTrail[1];
+        const mTag = str.match(/\s*\[(DCF|DC|DF|CF|D|C|F)\](?=#\d{4}$)/);
+        return mTag ? mTag[1] : '';
+      };
+      const hasDevBadgeMarker = (s) => extractIntegrityCode(s).includes('D');
+      const getIntegrityRunKey = (run, nv) => `${String(run?.seed ?? '')}|${String(nv?.ten ?? '')}|${String(nv?.gioiTinh ?? '')}|${String(nv?.xuatThan ?? '')}`;
       const loadIntegrityMap = () => {
         try {
           const raw = localStorage.getItem(INTEGRITY_KEY);
@@ -963,9 +988,14 @@
       const detectPlayerBadges = (st) => {
         const run = st?.run;
         const nv = run?.nhanVat;
-        if (!run || !nv) return { dev: false, cheat: false, reason: '' };
-        const dev = Boolean(run.devUsed || run.dev?.infinite || run.dev?.immortal);
-        const runKey = `${String(run.seed ?? '')}|${String(nv.ten ?? '')}|${String(nv.gioiTinh ?? '')}|${String(nv.xuatThan ?? '')}`;
+        if (!run || !nv) return { dev: false, devF2: false, cheat: false, reason: '' };
+        const liveDev = Boolean(
+          run.devUsed
+          || run.dev?.infinite
+          || run.dev?.immortal
+          || (typeof document !== 'undefined' && document.querySelector?.('.dev-panel, [data-dev-panel]'))
+        );
+        const runKey = getIntegrityRunKey(run, nv);
         const nam = Number(run.nam) || 0;
         const lt = Number(nv.linhThach);
         const cg = Number(nv.canhGioi);
@@ -995,11 +1025,13 @@
         const store = loadIntegrityMap();
         let rec = store[runKey];
         if (!rec || typeof rec !== 'object' || (Number(rec.nam) || 0) > nam) {
-          rec = { nam, cg, tcg, lt: Number.isFinite(lt) ? lt : 0, totalBag, stats: curStats, cheat: false, reason: '' };
+          rec = { nam, cg, tcg, lt: Number.isFinite(lt) ? lt : 0, totalBag, stats: curStats, dev: false, devF2: false, cheat: false, reason: '' };
         }
         if (rec.cg !== cg || rec.tcg !== tcg) {
           lastTradeOrBreakthroughAt = Date.now();
         }
+        const dev = Boolean(rec.dev || liveDev);
+        const devF2 = Boolean(rec.devF2);
         let cheat = Boolean(rec.cheat);
         let reason = String(rec.reason || '');
         if (!cheat && badValue) {
@@ -1038,15 +1070,34 @@
           lt: Number.isFinite(lt) ? lt : 0,
           totalBag,
           stats: curStats,
+          dev,
+          devF2,
           cheat,
           reason,
         };
         saveIntegrityMap(store);
-        return { dev, cheat, reason };
+        return { dev, devF2, cheat, reason };
+      };
+      const markLifeDevF2 = (st, reason = '') => {
+        const run = st?.run;
+        const nv = run?.nhanVat;
+        if (!run || !nv) return false;
+        const runKey = getIntegrityRunKey(run, nv);
+        const store = loadIntegrityMap();
+        const prev = (store[runKey] && typeof store[runKey] === 'object') ? store[runKey] : {};
+        if (prev.dev || run.devUsed || run.dev?.infinite || run.dev?.immortal) return false;
+        if (prev.devF2) return false;
+        store[runKey] = {
+          ...prev,
+          devF2: true,
+          reason: prev.reason || reason || 'Giao dịch với người mang nhãn DevPanel.',
+        };
+        saveIntegrityMap(store);
+        return true;
       };
       const encodeBadgeName = (baseTaggedName, badges) => {
         const clean = stripIntegrityMarker(baseTaggedName);
-        const code = (badges?.dev ? 'D' : '') + (badges?.cheat ? 'C' : '');
+        const code = (badges?.dev ? 'D' : '') + (badges?.cheat ? 'C' : '') + (!badges?.dev && badges?.devF2 ? 'F' : '');
         if (!code) return clean.slice(0, 40);
         const suffix = ` [${code}]`;
         const maxBase = Math.max(4, 40 - suffix.length);
@@ -2489,6 +2540,11 @@
             background: rgba(184, 134, 45, 0.22);
             color: #7c5210;
             border: 1px solid rgba(168, 120, 36, 0.55);
+          }
+          .nv-gh-badge.dev-f2 {
+            background: rgba(214, 110, 30, 0.20);
+            color: #8f430b;
+            border: 1px solid rgba(196, 98, 22, 0.55);
           }
           .nv-gh-badge.cheat {
             background: rgba(155, 36, 28, 0.18);
@@ -5277,7 +5333,26 @@
         nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) + peerLt);
 
         lastTradeOrBreakthroughAt = Date.now();
-        return { ok: true, gaveLt: myLt, gotLt: peerLt, gotItems: (tradeObj.peerOffer?.items || []).length };
+        const peerId = tradeObj.peerId;
+        const peerHasDev = Boolean(
+          tradeObj.peerHasDev
+          || hasDevBadgeMarker(tradeObj.peerRawName)
+          || hasDevBadgeMarker(tradeObj.peerName)
+          || (peerId && typeof onlinePeers !== 'undefined' && hasDevBadgeMarker(onlinePeers.get(peerId)?.name))
+          || (peerId && typeof recentPeers !== 'undefined' && hasDevBadgeMarker(recentPeers.get(peerId)?.name))
+        );
+        if (peerHasDev && markLifeDevF2(st, 'Giao dịch với người mang nhãn DevPanel.')) {
+          try {
+            const refreshed = readPlayerSnapshot();
+            if (refreshed?.name) {
+              lastJoinedName = refreshed.name;
+              if (typeof connected !== 'undefined' && connected && typeof sendJson === 'function') {
+                sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: refreshed.id, name: refreshed.name, realm: refreshed.realm, stats: refreshed.stats });
+              }
+            }
+          } catch {}
+        }
+        return { ok: true, gaveLt: myLt, gotLt: peerLt, gotItems: (tradeObj.peerOffer?.items || []).length, peerHasDev };
       };
 
       const renderTradeModal = () => {
@@ -5483,7 +5558,7 @@
             if (activeTrade.myConfirm && activeTrade.peerConfirm) {
               const res = commitTradeAtomic(activeTrade);
               if (res.ok) {
-                sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_done', tradeId: activeTrade.id });
+                sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_done', tradeId: activeTrade.id, fromDev: hasDevBadgeMarker(readPlayerSnapshot()?.name) });
                 showNote(`Giao dịch thành công! Nhận ${res.gotItems} vật phẩm và ${res.gotLt} Linh thạch.`);
                 closeTradeModal(false);
               } else {
@@ -5551,6 +5626,8 @@
                 id: tradeId,
                 peerId: fromId,
                 peerName: fromName,
+                peerRawName: fromName,
+                peerHasDev: Boolean(msg.fromDev || hasDevBadgeMarker(fromName)),
                 rev: 0,
                 hash: '',
                 myOffer: { items: [], linhThach: 0 },
@@ -5561,7 +5638,7 @@
                 peerConfirm: false,
               };
               activeTrade.hash = computeOfferHash(activeTrade.myOffer, activeTrade.peerOffer);
-              sendRelay(`trade:${tradeId}`, fromId, { kind: 'trade_accept', tradeId, fromName: mySnap.name });
+              sendRelay(`trade:${tradeId}`, fromId, { kind: 'trade_accept', tradeId, fromName: mySnap.name, fromDev: hasDevBadgeMarker(mySnap.name) });
               renderTradeModal();
             },
             () => {
@@ -5569,10 +5646,13 @@
             }
           );
         } else if (kind === 'trade_accept') {
+          const acceptName = String(msg.fromName || 'Đạo hữu');
           activeTrade = {
             id: tradeId,
             peerId: fromId,
-            peerName: String(msg.fromName || 'Đạo hữu'),
+            peerName: acceptName,
+            peerRawName: acceptName,
+            peerHasDev: Boolean(msg.fromDev || hasDevBadgeMarker(acceptName)),
             rev: 0,
             hash: '',
             myOffer: { items: [], linhThach: 0 },
@@ -5626,7 +5706,7 @@
           if (activeTrade.myConfirm && activeTrade.peerConfirm) {
             const res = commitTradeAtomic(activeTrade);
             if (res.ok) {
-              sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_done', tradeId: activeTrade.id });
+              sendRelay(`trade:${activeTrade.id}`, activeTrade.peerId, { kind: 'trade_done', tradeId: activeTrade.id, fromDev: hasDevBadgeMarker(readPlayerSnapshot()?.name) });
               showNote(`Giao dịch thành công! Nhận ${res.gotItems} vật phẩm và ${res.gotLt} Linh thạch.`);
               closeTradeModal(false);
             } else {
@@ -5637,6 +5717,7 @@
             renderTradeModal();
           }
         } else if (kind === 'trade_done') {
+          if (activeTrade && msg.fromDev) activeTrade.peerHasDev = true;
           if (activeTrade && !committedTradeIds.has(activeTrade.id)) {
             const res = commitTradeAtomic(activeTrade);
             if (res.ok) showNote(`Giao dịch thành công! Nhận ${res.gotItems} vật phẩm và ${res.gotLt} Linh thạch.`);
@@ -5775,7 +5856,7 @@
           }
           const mySnap = readPlayerSnapshot();
           const tid = 'tr_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
-          if (sendRelay(`trade:${tid}`, tgt.fromId, { kind: 'trade_invite', tradeId: tid, fromName: mySnap.name })) {
+          if (sendRelay(`trade:${tid}`, tgt.fromId, { kind: 'trade_invite', tradeId: tid, fromName: mySnap.name, fromDev: hasDevBadgeMarker(mySnap.name) })) {
             showNote(`Đã gửi lời mời trao đổi tới ${tgt.name}.`);
           } else {
             showNote('Tạm thời chưa thông truyền âm.');

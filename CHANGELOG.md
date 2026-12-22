@@ -9,6 +9,17 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.7]
+
+### Sửa lỗi
+- **Hiển thị đầy đủ danh sách *Đạo hữu trực tuyến* (kèm cập nhật máy chủ)**: toàn bộ đạo hữu đang trực tuyến cùng có chấm xanh xếp chung một danh sách với bạn, khớp chính xác với con số trên nút **`● N`** thay vì chỉ hiện mỗi bạn và đẩy người khác xuống mục đã thấy gần đây.
+
+### Thay đổi
+- **Giữ nhãn *DevPanel* suốt kiếp hiện tại**: ai đã từng bật *DevPanel* trong kiếp này vẫn giữ nhãn **DevPanel** cạnh tên trên kênh *Giang Hồ* dù sau đó đã tắt đi; tự làm mới khi luân hồi sang kiếp mới.
+- **Gắn nhãn *DevPanel-F2* khi giao dịch**: người chơi hoàn tất giao dịch với người mang nhãn **DevPanel** sẽ hiển thị nhãn **DevPanel-F2** cạnh tên trong suốt kiếp đó (chỉ tính giao dịch thành công; người đã tự bật vẫn ưu tiên hiển thị **DevPanel**).
+
+**Cách chơi:** Bấm nút **`● N`** trong kênh **Giang Hồ** để xem đủ toàn bộ đạo hữu đang trực tuyến (cùng có chấm xanh với bạn); khi giao dịch thành công với đạo hữu mang nhãn **DevPanel**, tên bạn sẽ hiện nhãn **DevPanel-F2** suốt kiếp này và tự làm mới khi luân hồi sang kiếp mới.
+
 ## [1.7.6]
 
 ### Sửa lỗi
