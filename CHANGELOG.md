@@ -9,6 +9,17 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.6]
+
+### Sửa lỗi
+- **Thông báo *Hoàng Kim xuất thế***: không còn đè chính giữa che khuất bảng *Nhân vật*, *Túi đồ* hay các khung thao tác khác; tự nhường chỗ khi người chơi mở bảng và có thể bấm tắt gọn.
+
+### Thay đổi
+- **Tối ưu độ mượt & giảm dung lượng (`~1.4 MB`)**: giảm khựng khi tự đánh tỷ thí, khi mở túi/kiểm tra vật phẩm liên tục và khi vào game; dọn gọn `89` hình dùng chung không còn sử dụng và nén gọn ảnh mã QR ủng hộ.
+- **Cân bằng kinh tế & chế tạo**: điều chỉnh giá **6 cổ bảo *Phẩm 8*** lên mức hợp lý (`32.000 – 42.000` linh thạch, nằm mượt giữa *Phẩm 7* và *Phẩm 10*) và chỉnh phí **Trận Bạch Đằng Thủy** (`3.493 → 5.200` linh thạch) để đồng đều với các trận pháp cùng bậc.
+
+**Cách chơi:** Khi *Hoàng Kim* xuất thế lúc bạn đang mở bảng *Nhân vật* hoặc *Túi đồ*, thông báo sẽ tự nhường chỗ và có thể bấm tắt gọn ngay khi cần; đồng thời cảm nhận tốc độ mở túi, kiểm tra vật phẩm và tự đánh tỷ thí mượt mà hơn.
+
 ## [1.7.5]
 
 ### Sửa lỗi

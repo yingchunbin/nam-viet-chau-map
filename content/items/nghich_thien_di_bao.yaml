@@ -15,7 +15,7 @@
   - AB.
   - ABC
   - .BC
-  gia: 10000
+  gia: 35000
   chieu:
     ten: Ngọc Lũ Thần Âm
     dang: cong
@@ -53,7 +53,7 @@
   - AA
   - .B
   - .B
-  gia: 11000
+  gia: 38000
   chieu:
     ten: Thuận Thiên Trảm Long
     dang: cong
@@ -89,7 +89,7 @@
   - .A
   - AB
   - B.
-  gia: 9000
+  gia: 32000
   linh_luc: 4.2
   bi_dong:
     khi_huyet: 0.028
@@ -114,7 +114,7 @@
   - XXX
   - .X.
   - XXX
-  gia: 11000
+  gia: 38000
   linh_luc: 5.5
   bi_dong:
     toc_do: 0.69
@@ -137,7 +137,7 @@
   goi_y: Ngọn chân hỏa bất diệt cháy từ lòng đất núi lửa đáy Nam Hải.
   he:
   - hoa
-  gia: 12000
+  gia: 42000
   mo_ta: Dị hỏa nghịch thiên sinh ra từ mạch dung nham đáy Nam Hải, ngọn lửa xanh tím không tắt qua vạn cổ, có thể dùng để
     luyện đan, rèn khí và thiêu đốt vạn vật. [Vật phẩm Mod Nam Việt]
   kieu_di_hoa: soul
@@ -154,7 +154,7 @@
   he:
   - moc
   - tho
-  gia: 9000
+  gia: 32000
   dung:
   - tu_vi: 12
   - heal: 8

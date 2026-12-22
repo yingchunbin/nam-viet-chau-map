@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.5', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.6', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.5';
+    const ver = nvDiagState.version || '1.7.6';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,20 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.5',
+      version: 'v1.7.6',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi thông báo Hoàng Kim xuất thế đè giữa màn hình che mất bảng Nhân vật và Túi đồ: nay đặt gọn sát cạnh trên, chạm để tắt nhanh và tự nhường chỗ khi mở các bảng.',
+        'Tối ưu độ mượt khi vào trò chơi, mở túi đồ và khi tự đánh tỷ thí; dọn gọn tài nguyên dư thừa và tối ưu ảnh mã QR ủng hộ (giảm gần 1,4 MB).',
+        'Cân bằng giá nhóm Phẩm 8 (Nghịch Thiên di bảo) và phí chế tạo Trận Bạch Đằng Thủy cho hợp lý hơn với mặt bằng chung.',
+      ],
+      guide: 'Chạm vào thông báo Hoàng Kim phía trên để ẩn nhanh khi không cần xem; mở bảng Nhân vật, Túi đồ hoặc Mục Dã Lão Nhân sẽ không còn bị che khuất.',
+    },
+    {
+      version: 'v1.7.5',
+      date: '',
+      open: false,
       items: [
         'Bổ sung 1.485 hình Pháp khí riêng biệt được tối ưu gọn nhẹ, giúp mở túi đồ và xem trang bị mượt mà, dễ phân biệt từng bảo vật hơn.',
         'Nâng cấp bộ biểu cảm kênh Giang Hồ lên 48 biểu cảm động mới, chia gọn thành 3 nhóm dễ chọn: Mặt biểu cảm chính (16), Tấu hài & đặc biệt (16) và Bàn tay, thú & biểu tượng (16).',
@@ -465,7 +476,7 @@
         'Khắc phục nút Khoe lên kênh gửi nhầm món cũ khi chuyển nhanh giữa các vật phẩm; ưu tiên nhận diện đúng cả loại lẫn phẩm cấp khi trùng tên.',
         'Cân chỉnh chấm đỏ số tin chưa đọc ("99+") không bị cắt trên cả máy tính lẫn điện thoại; đưa thông báo nhỏ lên cao hơn trên điện thoại để không che thanh địa điểm.',
         'Đưa nút Sao chép báo lỗi lên ngay đầu thẻ Nam Việt và tự làm mới tình trạng trước khi chép ở cả hai nơi.',
-        'Hiển thị rõ giờ mở báo danh Bạch Đằng Thủy Chiến (10:55 / 20:55), đổi tên thẻ đổi đồ thành Quân Nhu Doanh (49), hoàn thiện hiển thị ô Đan điền trong Kinh mạch hồ sơ và tách nhỏ phần Cách chơi của bản v1.0.0 cho dễ đọc trên điện thoại.',
+        'Hiển thị rõ giờ mở báo danh Bạch Đằng Thủy Chiến (10:55 / 20:55), đổi tên thẻ đổi đồ thành Quân Nhu Doanh (49 vật phẩm), hoàn thiện hiển thị ô Đan điền trong Kinh mạch hồ sơ và tách nhỏ phần Cách chơi của bản v1.0.0 cho dễ đọc trên điện thoại.',
         'Hợp nhất các bộ theo dõi giao diện và dọn bỏ phần vẽ dư thừa để bản đồ vận hành mượt mà, nhẹ nhàng hơn.',
         'Điều chỉnh lại giá đổi bảo vật Quân Nhu Doanh dễ tiếp cận hơn từ Trúc Cơ (220–650) đến Đại Thừa (1.550–4.700), cân lại giá nguyên liệu và đan dược.',
       ],
@@ -726,7 +737,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.5');
+      const MOD_VERSION = String(mod?.version || '1.7.6');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -7796,7 +7807,18 @@
           campBox.className = 'nv-bt-box';
           const scoreA = (Number(status?.campaign?.score_a) || 0) + npcTotals.scoreA;
           const scoreB = (Number(status?.campaign?.score_b) || 0) + npcTotals.scoreB;
-          campBox.innerHTML = `<div style="font-size:11.5px;color:#665138;margin-bottom:6px">Báo danh: <b>10:55 / 20:55</b> · Khai chiến: <b>11:00–11:10</b> & <b>21:00–21:10</b> (giờ Việt Nam) · Trạng thái: <b>${phaseLabel}</b></div>`;
+          const campMeta = document.createElement('div');
+          campMeta.style.cssText = 'font-size:11.5px;color:#665138;margin-bottom:6px';
+          const addB = (txt) => { const b = document.createElement('b'); b.textContent = txt; campMeta.appendChild(b); };
+          campMeta.appendChild(document.createTextNode('Báo danh: '));
+          addB('10:55 / 20:55');
+          campMeta.appendChild(document.createTextNode(' · Khai chiến: '));
+          addB('11:00–11:10');
+          campMeta.appendChild(document.createTextNode(' & '));
+          addB('21:00–21:10');
+          campMeta.appendChild(document.createTextNode(' (giờ Việt Nam) · Trạng thái: '));
+          addB(String(phaseLabel ?? ''));
+          campBox.appendChild(campMeta);
           const sc = document.createElement('div');
           sc.className = 'nv-bt-scores';
           const left = document.createElement('div');
@@ -8509,8 +8531,9 @@
           return;
         }
         const endTurnBtn = findEndTurnBtn(bar);
-        const turnText = String(document.body?.innerText || '');
-        const isMyTurn = (endTurnBtn && !endTurnBtn.disabled) || turnText.includes('Lượt của ngươi');
+        const turnScope = bar.closest?.('.tran, .tran-man, .tran-khung, .ui-modal') || bar.parentElement || bar;
+        const turnText = String(turnScope?.textContent || '');
+        const isMyTurn = Boolean(endTurnBtn && !endTurnBtn.disabled) || turnText.includes('Lượt của ngươi');
         if (!isMyTurn) return;
 
         const openPopBtn = document.querySelector('.tran-pop button.nut-chinh.tran-pop-nut');
@@ -8653,6 +8676,14 @@
         };
         let ghObsTimer = 0;
         let skipTooltipInFlush = false;
+        let tipScanTimer = 0;
+        const scheduleTooltipScan = () => {
+          if (tipScanTimer) return;
+          tipScanTimer = setTimeout(() => {
+            tipScanTimer = 0;
+            try { scanNativeItemTooltips(); } catch {}
+          }, 70);
+        };
         const runGhObsFlush = () => {
           ghObsTimer = 0;
           const skipTip = skipTooltipInFlush;
@@ -8673,7 +8704,7 @@
         };
         nvObsCallbacks.giangHo = ({ hasTooltip, ghRelevant }) => {
           if (hasTooltip) {
-            try { scanNativeItemTooltips(); } catch {}
+            scheduleTooltipScan();
             skipTooltipInFlush = true;
           }
           if (!ghRelevant) return;
@@ -18286,9 +18317,19 @@ const patchLegacyCountryRefs = (mod) => {
           if (nv !== v) changed = true;
           out[k] = nv;
         } else if (Array.isArray(v)) {
-          const nextArr = v.map((it) => (typeof it === 'string' ? remapCountryId(it) : walkRemap(it).value));
-          if (JSON.stringify(nextArr) !== JSON.stringify(v)) changed = true;
-          out[k] = nextArr;
+          let arrChanged = false;
+          const nextArr = v.map((it) => {
+            if (typeof it === 'string') {
+              const ni = remapCountryId(it);
+              if (ni !== it) arrChanged = true;
+              return ni;
+            }
+            const res = walkRemap(it);
+            if (res.changed) arrChanged = true;
+            return res.value;
+          });
+          if (arrChanged) changed = true;
+          out[k] = arrChanged ? nextArr : v;
         } else {
           const res = walkRemap(v);
           if (res.changed) changed = true;
@@ -18300,16 +18341,35 @@ const patchLegacyCountryRefs = (mod) => {
           if (nv !== v) changed = true;
           out[k] = nv;
         } else if (Array.isArray(v)) {
-          const nextArr = v.map((it) => (typeof it === 'string' ? remapTongMonToken(it) : walkRemap(it).value));
-          if (JSON.stringify(nextArr) !== JSON.stringify(v)) changed = true;
-          out[k] = nextArr;
+          let arrChanged = false;
+          const nextArr = v.map((it) => {
+            if (typeof it === 'string') {
+              const ni = remapTongMonToken(it);
+              if (ni !== it) arrChanged = true;
+              return ni;
+            }
+            const res = walkRemap(it);
+            if (res.changed) arrChanged = true;
+            return res.value;
+          });
+          if (arrChanged) changed = true;
+          out[k] = arrChanged ? nextArr : v;
         } else if (v && typeof v === 'object') {
           const nextObj = {};
           let objChanged = false;
           for (const [sk, sv] of Object.entries(v)) {
             const nsk = remapTongMonToken(sk);
-            const nsv = typeof sv === 'string' ? remapTongMonToken(sv) : walkRemap(sv).value;
-            if (nsk !== sk || JSON.stringify(nsv) !== JSON.stringify(sv)) objChanged = true;
+            let nsv;
+            let valChanged = false;
+            if (typeof sv === 'string') {
+              nsv = remapTongMonToken(sv);
+              valChanged = nsv !== sv;
+            } else {
+              const res = walkRemap(sv);
+              nsv = res.value;
+              valChanged = res.changed;
+            }
+            if (nsk !== sk || valChanged) objChanged = true;
             nextObj[nsk] = nsv;
           }
           if (objChanged) changed = true;
@@ -18334,13 +18394,12 @@ const patchLegacyCountryRefs = (mod) => {
     let raw = null;
     try { raw = mod.original(id); } catch { continue; }
     if (!raw || typeof raw !== 'object') continue;
-    const cloned = cloneObj(raw);
-    const { value: mapped, changed } = walkRemap(cloned);
+    const { value: mapped, changed } = walkRemap(raw);
     if (!changed) continue;
     const patchEntry = {};
     for (const k of Object.keys(mapped)) {
-      if (JSON.stringify(mapped[k]) !== JSON.stringify(raw[k])) {
-        patchEntry[k] = mapped[k];
+      if (mapped[k] !== raw[k]) {
+        patchEntry[k] = cloneObj(mapped[k]);
       }
     }
     if (Object.keys(patchEntry).length > 0) patches[id] = patchEntry;
@@ -19027,17 +19086,22 @@ const patchLegacyCountryRefs = (mod) => {
           .nv-boss-toast {
             position: fixed;
             left: 50%;
-            top: max(88px, calc(env(safe-area-inset-top, 0px) + 84px));
+            top: max(12px, calc(env(safe-area-inset-top, 0px) + 10px));
             transform: translateX(-50%);
-            z-index: 940;
+            z-index: 15;
             width: max-content;
-            max-width: min(440px, calc(100vw - 28px));
-            padding: 9px 16px 10px;
+            max-width: min(400px, calc(100vw - 24px));
+            padding: 6px 14px 7px;
             pointer-events: auto;
             cursor: pointer;
-            box-shadow: 0 6px 20px rgba(40, 24, 10, 0.22);
+            box-shadow: 0 4px 14px rgba(40, 24, 10, 0.18);
             animation: nv-boss-toast-in 0.22s ease-out;
             text-align: center;
+          }
+          body:has(.hud-man, .ui-modal-backdrop, .ui-modal) .nv-boss-toast {
+            opacity: 0;
+            pointer-events: none;
+            visibility: hidden;
           }
           .nv-boss-toast-title {
             font-size: calc(11.5px * var(--co-chu, 1));
@@ -19091,6 +19155,7 @@ const patchLegacyCountryRefs = (mod) => {
         box.id = 'nv-boss-toast-box';
         box.className = 'hud-khung nv-boss-toast' + (next.tone === 'danger' ? ' is-danger' : '');
         box.setAttribute('role', 'status');
+        box.setAttribute('title', 'Chạm để ẩn');
 
         const titleEl = document.createElement('div');
         titleEl.className = 'nv-boss-toast-title';
