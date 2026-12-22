@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.0-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.1-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -12,17 +12,17 @@
 
 ## Cài đặt & Tự cập nhật trong game
 
-### Cách khuyên dùng: Cài bằng link cố định (tự cập nhật)
+### Cách khuyên dùng: Cài bằng đường dẫn tự cập nhật
 
-Dán **1 lần duy nhất** đường link CORS-safe dưới đây vào ô **`"Dán link tới .zip / .js"`** trong mục **Mods** của game:
+Dán **1 lần duy nhất** đường dẫn dưới đây vào ô **`"Dán link tới .zip / .js"`** trong mục **Mods** của game:
 
 ```text
 https://yingchunbin.github.io/nam-viet-chau-map/nam_viet_tu_tien.zip
 ```
 
-Sau khi cài bằng link này, mỗi khi có phiên bản mới bạn chỉ cần bấm **cập nhật** ngay trong game — game sẽ tự kiểm tra phiên bản (`version` trong `mod.yaml`) và tải bản mới nhất, không cần tải tay lại file `.zip`.
+Sau khi cài bằng đường dẫn này, mỗi khi có phiên bản mới bạn chỉ cần bấm **cập nhật** ngay trong game — trò chơi sẽ tự kiểm tra và tải bản mới nhất, không cần tải tay lại.
 
-- Trang copy link nhanh & checksum: **[yingchunbin.github.io/nam-viet-chau-map](https://yingchunbin.github.io/nam-viet-chau-map/)**
+- Trang lấy nhanh đường dẫn & kiểm tra tệp tải: **[yingchunbin.github.io/nam-viet-chau-map](https://yingchunbin.github.io/nam-viet-chau-map/)**
 
 ### Cách dự phòng: Tải tay qua GitHub Releases
 
@@ -30,11 +30,11 @@ Sau khi cài bằng link này, mỗi khi có phiên bản mới bạn chỉ cầ
 - [Xem toàn bộ lịch sử phát hành](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 - [Nhật ký thay đổi chi tiết (CHANGELOG.md)](CHANGELOG.md)
 
-1. Tải file `nam_viet_tu_tien.zip` từ GitHub Releases (có thể đối chiếu toàn vẹn bằng `nam_viet_tu_tien.zip.sha256`).
-2. Nạp file `.zip` vào trình quản lý mod của trò chơi (hoặc giải nén đảm bảo 5 thành phần cốt lõi `mod.yaml`, `main.js`, `content/`, `img/`, `map/` nằm cùng cấp).
-3. Bật mod **Nam Việt Tu Tiên** (`nam_viet`) và bắt đầu hành trình mới tại Nam Việt Châu.
+1. Tải tệp `nam_viet_tu_tien.zip` từ GitHub Releases.
+2. Nạp tệp `.zip` vào mục **Mods** của trò chơi (hoặc giải nén giữ nguyên 5 thư mục/tệp chính nằm cùng cấp).
+3. Bật bản mở rộng **Nam Việt Tu Tiên** và bắt đầu hành trình mới tại Nam Việt Châu.
 
-> Gói phát hành chỉ gồm 5 thành phần cốt lõi của mod (`mod.yaml`, `main.js`, `content/`, `img/`, `map/`) để cài đặt gọn nhẹ và nhanh chóng.
+> Gói cài đặt gọn nhẹ, chỉ gồm dữ liệu và hình ảnh cần thiết cho bản đồ **Nam Việt Châu**.
 
 ---
 
@@ -72,7 +72,11 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 - Các vùng tân thủ được cân bằng an toàn, dễ tiếp cận.
 
 ### Hoạt động & Tính năng đặc sắc
-- **Kênh Thế Giới (Giang Hồ)**: Truyền âm trò chuyện cùng đạo hữu Nam Việt ngay trong giao diện game; chạm vào tên đạo hữu để xem thông tin hồ sơ hoặc nhắn mật. Có thể bật/tắt tùy ý trong phần cài đặt bản mở rộng (chỉ áp dụng cho bản đồ Nam Việt Tu Tiên).
+- **Kênh Giang Hồ & Báo tin chưa đọc**: Truyền âm trò chuyện kênh chung hoặc nhắn mật riêng cùng đạo hữu Nam Việt ngay trong game; chạm vào tên đạo hữu để xem hồ sơ hoặc mở lời mời. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** sẽ hiện số tin chưa đọc (tối đa `99+`) và tự xóa khi bạn mở xem. Có thể bật/tắt tùy ý trong cài đặt bản mở rộng.
+- **Tỉ thí giao hữu**: Chạm tên đạo hữu trong *Giang Hồ* để mời so tài trực tiếp trên lôi đài gốc của game — có nút **Tự** đánh từng lượt (không có tốc chiến), an toàn hoàn toàn không mất đồ, khí huyết hay thọ nguyên thật.
+- **Mời đội**: Lập đội tối đa **3 đồng hành** cùng đạo hữu khác để sát cánh trong các trận chiến đơn; thanh đội hình hiện rõ khí huyết từng thành viên.
+- **Trao đổi**: Giao dịch linh thạch và vật phẩm an toàn qua 2 bước cùng xác nhận (**Sẵn sàng** → **Trao đổi**), tự mở khóa lại nếu có chỉnh sửa. **Cấm giao dịch vật phẩm Bất diệt** (vật mang sang kiếp mới) để giữ sự công bằng giữa các kiếp tu luyện.
+- **Hồ Sơ đạo hữu (Căn cơ & Kinh mạch)**: Chạm tên đạo hữu để xem cảnh giới, tư chất, chỉ số gốc, trang bị và lưới **Kinh mạch** đồng bộ đúng hình nhân ngồi thiền, chấm huyệt vàng và hình dạng mảnh pháp khí như trong game.
 - **Mục Dã Lão Nhân (Thiên Cơ Lệnh)**: 207 nhiệm vụ (91 thu thập đặc sản, 48 cung ứng đan phù, 48 săn yêu, 10 dò la bí cảnh/địa danh, 5 mật thư đường biển, 5 hộ tống); 12 mốc thưởng chuỗi lớn + 2 mốc chu kỳ tăng dần theo cảnh giới; cửa hàng Đổi bảo vật (7 món); nhấn trực tiếp vào thanh tiến độ trên bản đồ để mở xem hướng dẫn ngay.
 - **Cửu Trùng Huyền Tháp**: 3 bậc (Hạ – Trung – Thượng) cùng chế độ vượt tháp vô tận, 7 hệ hộ tháp, dùng Phá Ải Lệnh (thua hoàn trả 1 lệnh), tích Tinh Thạch đổi 15 bảo vật quý ngay trong giao diện tháp.
 - **Sơn Hà Tàng Bảo Đồ**: 4 mảnh ghép chính + 3 mảnh vùng, 7 bản đồ chia 3 bậc, 90 điểm đào kho báu và 2 loại hạp bảo vật.
@@ -82,6 +86,74 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 - **4.113 vật phẩm mới do mod thêm**: 1.844 công pháp, 1.632 pháp khí, 101 đan phương, 80 đan dược, 42 linh dược, 65 phù lục, 62 đặc sản vùng miền, 60 nguyên liệu, 39 yêu tài, 36 trận bàn, 30 trứng thú / ngự linh, 25 trận văn, 16 phương tiện di chuyển, cùng nhiều lệnh bài, dị hỏa, đồ trữ vật và dụng cụ.
 - **117 bộ kinh mạch**, **70 chiêu thức mới**, **18 công thức lĩnh ngộ Mật Tịch**, **12 công thức phù/trận**, **89 đạo pháp & đan phương mở rộng**.
 - **847 hình minh họa vật phẩm**, **6 ấn ký** và chân dung NPC vẽ riêng.
+
+---
+
+## Cẩm nang cách chơi toàn tập (từ v1.0.0 đến v1.7.1)
+
+Dưới đây là cẩm nang tóm gọn giúp tân thủ nắm bắt toàn bộ hành trình từ **Phàm Nhân** đến **Đại Thừa** và mọi hoạt động nổi bật tại **Nam Việt Châu**.
+
+### 1. Bản đồ Nam Việt & Khởi đầu (từ `v1.0.0`)
+- Thế giới **Nam Việt Châu** gồm **5 vùng liền mạch** (*Đại Việt Cổ Quốc*, *Hoan Châu Thuận Hóa*, *Đại Ngàn Tây Nguyên*, *Gia Định Cửu Long*, *Nam Hải Hải Đảo*) nối liền qua **12 tuyến hải trình** tới Hoàng Sa – Trường Sa.
+- Từ bản `v1.7.0`, các điểm xuất phát **Phàm Nhân** đã được cân bằng thông thoáng hơn (hạ độ nguy hiểm ở các điểm khởi đầu và nới thoáng các ô lân cận), giúp đạo hữu mới yên tâm dạo quanh *thôn, trấn, thành, kinh đô* để làm quen, rèn luyện và tích lũy **Linh thạch**.
+- Để đi xa qua các vùng khác nhau, hãy mở bản đồ lớn, chọn địa danh hoặc tuyến hải trình khi đạt đủ tu vi và tốc độ di chuyển.
+
+### 2. Nhiệm vụ, Kỳ ngộ & Chuỗi cốt truyện
+- **Nam Việt Châu** quy tụ **607 sự kiện/kỳ ngộ** (**274** sự kiện, **333** kỳ ngộ) và **113 chuỗi nhiệm vụ** đan xen khắp các kinh đô, phường thị, tông môn, bí cảnh, di tích và hải đảo.
+- Trong quá trình du ngoạn, bế quan hay ghé *phường thị*, bạn sẽ tự nhiên gặp các kỳ ngộ mở ra *Linh thạch, Tu vi, đan dược, phù lục, công pháp* hoặc dẫn vào mạch truyện dài kỳ.
+- Nhiều sự kiện thế giới và lễ hội đặc trưng từng vùng (như *Đêm Dài*, *Đăng hội Lưu Liên*, *Hội Rước Thần*, *Triều Khư*) tạo điểm nhấn khám phá liên tục suốt nhiều kiếp tu luyện.
+
+### 3. Boss Hoàng Kim & Săn bảo vật
+- Khắp 5 vùng đất và hải vực xuất hiện **104 Boss Hoàng Kim** cùng **264 kẻ địch riêng**.
+- Trước khi khiêu chiến Boss, hãy xem kỹ cảnh giới khu vực và chuẩn bị sẵn *pháp khí, đan dược hồi phục, phù lục* cùng *công pháp/kinh mạch* phù hợp.
+- Hạ gục Boss và quái tinh anh đem lại nguyên liệu hiếm, yêu tài, bí tịch, đan phương và bảo vật giá trị cao để luyện chế hoặc nâng sức mạnh nhân vật.
+
+### 4. Mục Dã Lão Nhân (Thiên Cơ Lệnh)
+- Hệ thống gồm **207 nhiệm vụ** đa dạng: *thu thập đặc sản (91), cung ứng đan phù (48), săn yêu (48), dò la bí cảnh/địa danh (10), mật thư đường biển (5) và hộ tống (5)*.
+- Nhấn trực tiếp vào **thanh tiến độ trên bản đồ** để xem nhanh yêu cầu, tiến trình và hướng dẫn làm nhiệm vụ.
+- Hoàn thành nhiệm vụ để nhận thưởng theo **12 mốc chuỗi lớn** cùng **2 mốc chu kỳ** tăng dần theo cảnh giới, đồng thời tích điểm đổi **7 món bảo vật** trong cửa hàng riêng của lão nhân.
+
+### 5. Cửu Trùng Huyền Tháp
+- Gồm **3 bậc** (*Hạ – Trung – Thượng*) cùng chế độ **vượt tháp vô tận** với **7 hệ hộ tháp**.
+- Khiêu chiến từng tầng bằng **Phá Ải Lệnh** (thua trận được hoàn trả **1 lệnh** để chuẩn bị thử lại).
+- Vượt các tầng **Tinh Anh lẻ** (*5, 15, 25…*) có cơ hội nhận thêm **Phá Ải Lệnh**; sau mỗi lần vượt ải **Thủ Lĩnh**, bạn được chọn **1 trong 3 đạo vận** (**Kiếm Tâm** / **Huyền Giáp** / **Tụ Bảo**) hỗ trợ leo tầng.
+- Tích **Tinh Thạch** để đổi **15 bảo vật quý** ngay trong giao diện tháp.
+
+### 6. Sơn Hà Tàng Bảo Đồ
+- Thu thập **4 mảnh ghép chính** và **3 mảnh vùng** để hợp thành **7 bản đồ kho báu** chia làm **3 bậc**.
+- Sử dụng đúng bản đồ từ **hành trang** để mở chỉ dẫn tới **90 điểm đào kho báu** (nhận vật phẩm quý và **2 loại hạp bảo vật**).
+- Cứ mỗi **10 lần khai quật** sẽ kích hoạt **Cơ duyên địa mạch**, đi kèm phúc duyên riêng theo địa vực **5 vùng Nam Việt**. Quái hộ bảo bậc sơ cũng tự điều chỉnh sức mạnh tương xứng khi đạo hữu đạt cảnh giới cao.
+
+### 7. Ba Đại Cảnh Giới mới & Ba Phẩm Cấp mới
+- **Luyện Hư** (*thọ nguyên 4.500 năm*, *12.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *4%*) — mở khóa **Hư phẩm**.
+- **Hợp Thể** (*thọ nguyên 9.000 năm*, *32.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *3%*) — mở khóa **Đạo phẩm**.
+- **Đại Thừa** (*thọ nguyên 18.000 năm*, *80.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *2%*) — mở khóa **Thượng Tiên phẩm**.
+- Để tiến xa ở 3 cảnh giới này, hãy tích lũy đủ tu vi, chuẩn bị *đan đột phá* đúng phẩm cấp, đồng thời mở rộng lưới **Kinh mạch** (hơn **117 bộ kinh mạch**, *dị hỏa*, *pháp bảo bản mệnh* và **70 chiêu thức mới**) để đủ sức vượt **Thiên Kiếp Đại Thừa**.
+
+### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.1`)
+- **Kênh chung, mật đàm & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; chạm vào tên đạo hữu để nhắn mật hoặc mở lời mời. Khi bạn chưa mở bảng mà có tin nhắn mới ở kênh chung hoặc mật đàm, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
+- **Tỉ thí giao hữu:** Mời đạo hữu so tài trên **lôi đài gốc** của trò chơi với nút **Tự** đánh từng lượt và **Kết lượt** (không có tốc chiến). Hoàn toàn an toàn — không làm mất đồ, khí huyết hay thọ nguyên thật.
+- **Mời đội:** Rủ đạo hữu lập đội tối đa **3 đồng hành** để sát cánh trong các trận chiến đơn; thanh đội hình hiển thị rõ khí huyết của từng thành viên.
+- **Trao đổi:** Đổi *Linh thạch* và vật phẩm qua 2 bước xác nhận **Sẵn sàng** → **Trao đổi** (tự mở khóa lại nếu có chỉnh sửa). **Cấm giao dịch vật phẩm Bất diệt** (vật mang sang kiếp mới) để giữ sự công bằng giữa các kiếp tu luyện.
+- **Hồ Sơ đạo hữu (*Căn cơ* & *Kinh mạch*):** Chạm tên đạo hữu để xem cảnh giới, tư chất, 7 chỉ số gốc, trang bị và lưới **Kinh mạch** đồng bộ y như trong game (hình nhân ngồi thiền, chấm huyệt vàng và đúng hình dạng mảnh pháp khí).
+
+### 9. Bạch Đằng Thủy Chiến & Quân Nhu Doanh (`v1.7.0`–`v1.7.1`)
+- **Điều kiện & lịch mở:** Dành cho đạo hữu từ **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày**, mỗi đợt **10 phút** theo giờ Việt Nam — **`11:00–11:10`** (mở báo danh từ `10:55`) và **`21:00–21:10`** (mở báo danh từ `20:55`). Hết giờ giao tranh, nút vào trận tự khóa thành **Chờ đợt kế**.
+- **Cách chơi & lôi đài:** Trong khung giờ, bấm báo danh để được chia vào phe *Đại Việt* hoặc *Nam Hải*. Mỗi trận bước thẳng vào **lôi đài Tỉ thí gốc** dùng đầy đủ *công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục* (nút **Tự** & **Kết lượt**, không tốc chiến, không mất đồ hay khí huyết thật). Bóng đối thủ giữ nguyên chiến lực thật.
+- **Quần hùng & Xếp hạng:** Hai phe luôn có **quần hùng `25 vs 25` tự giao chiến** cộng điểm phe sống động; **Bảng xếp hạng gộp** tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
+- **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
+
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.1`)
+
+| Giai đoạn | Điểm nhấn chính cho người chơi |
+| :--- | :--- |
+| **`v1.0.0 – v1.0.1`** | Tích hợp *Mục Dã Lão Nhân*, *Cửu Trùng Huyền Tháp*, *Sơn Hà Tàng Bảo Đồ*; cân bằng từ Phàm Nhân đến Đại Thừa và kinh tế 5 vùng. |
+| **`v1.1.0 – v1.1.2`** | Khai mở **Kênh Thế Giới (Giang Hồ)**, nhắn mật, xem hồ sơ đạo hữu cơ bản. |
+| **`v1.2.0 – v1.4.1`** | Ra mắt **Tỉ thí giao hữu**, nâng cấp **Hồ Sơ** giấy cổ 2 thẻ (*Căn cơ* \| *Kinh mạch*) và nối thẳng lôi đài gốc. |
+| **`v1.5.0 – v1.5.3`** | Hoàn thiện lưới **Kinh mạch** co giãn đa cảnh giới, nút **Tự** giao đấu (không tốc chiến), sửa tên tiếng Việt phần Căn cơ. |
+| **`v1.6.0 – v1.6.4`** | Thêm **Mời đội**, **Trao đổi** 2 bước xác nhận, đồng bộ game gốc, nâng cấp **Huyền Tháp** (đạo vận, Phá Ải Lệnh) & **Tàng Bảo Đồ** (cơ duyên địa mạch). |
+| **`v1.7.0`** | Ra mắt **Bạch Đằng Thủy Chiến** (`11:00–11:10` & `21:00–21:10`), **Quân Nhu Doanh** (**49 bảo vật độc quyền**), cân bằng vùng xuất phát tân thủ Phàm Nhân. |
+| **`v1.7.1`** | Đưa **Bạch Đằng** lên **lôi đài Tỉ thí gốc**, bóng đối thủ đủ chiến lực thật, đồng bộ **Kinh mạch** người khác, quần hùng `25 vs 25`, BXH 20 vị trí, **nút Giang Hồ báo tin chưa đọc (`99+`)** và **cấm giao dịch vật phẩm Bất diệt**. |
 
 ---
 
@@ -113,13 +185,16 @@ nam-viet-chau-map/
 
 ---
 
-## Bạch Đằng Thủy Chiến (v1.7.0)
+## Bạch Đằng Thủy Chiến (v1.7.1)
 
-- Mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày** (`11:00–11:10` và `21:00–21:10` giờ Việt Nam).
-- Giao chiến liên tiếp 10 phút với bóng người chơi phe đối lập và 3 hạng tướng sĩ hộ chiến; đua **Liên Trảm**, **Thưởng Đầu**, **Bảng Xếp Hạng**.
-- Phát **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận.
-- Khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** (chỉ đổi trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
-- Kèm đầy đủ các bản vá từ `v1.6.4`.
+- **Lịch mở Bạch Đằng Thủy Chiến**: mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày**, mỗi đợt **10 phút** theo giờ Việt Nam — **`11:00–11:10`** (mở báo danh từ `10:55`) và **`21:00–21:10`** (mở báo danh từ `20:55`).
+- **Giao tranh trên lôi đài Tỉ thí gốc**: bước thẳng vào màn hình giao tranh gốc của game với đầy đủ *công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục*, kèm nút **Tự** đánh từng lượt và **Kết lượt** — không làm mất đồ, khí huyết hay thọ nguyên thật (không có tốc chiến).
+- **Bóng đối thủ mang đủ chiến lực thật**: khi gặp bóng của đạo hữu khác, đối thủ giữ đúng trang bị, đồ dùng, linh thú xuất trận và túi đan dược/phù lục đang mang, giúp giao tranh công bằng hơn.
+- **Đồng bộ hiển thị Kinh mạch người chơi khác**: hồ sơ đạo hữu giờ hiển thị đúng hình nhân ngồi thiền, lưới ô vuông, chấm huyệt vàng và đúng hình dạng các mảnh pháp khí (không còn phóng to hay che khuất ô Đan điền).
+- **Quần hùng `25 vs 25` tự giao tranh & Bảng xếp hạng gộp**: cả hai phe *Đại Việt* và *Nam Hải* đều có quần hùng tự giao chiến cộng điểm phe sống động; Bảng xếp hạng gộp tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
+- **Tên môn phái tiếng Việt rõ ràng & khóa nút ngoài giờ**: hiển thị đầy đủ tên môn phái, thế lực, không lộ mã lạ; tự khóa nút thành **Chờ đợt kế** khi hết giờ giao tranh, đồng thời chống gửi trùng và giữ an toàn kết quả trận khi mạng chập chờn.
+- Phát **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận; khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** (chỉ đổi trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
+- Kèm đầy đủ các bản vá từ `v1.6.4` và cân bằng lại vùng xuất phát tân thủ Phàm Nhân (thông thoáng, không rơi vào tử địa).
 
 ---
 

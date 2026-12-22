@@ -4,21 +4,38 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 
 Định dạng tuân theo chuẩn [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/) và đánh số phiên bản theo [Semantic Versioning](https://semver.org/lang/vi/).
 
-> Ghi chú đồng bộ: Các mục dưới đây được đồng bộ từ mảng `NV_MAP_CHANGELOG` trong `main.js`.
-
 ## [Unreleased]
 
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.1]
+
+### Thêm mới
+- **Nút Giang Hồ báo số tin nhắn chưa đọc**: khi có đạo hữu gửi lời truyền âm trên kênh chung hoặc mật đàm trong lúc bạn chưa mở bảng, nút **Giang Hồ** sẽ hiển thị số tin chưa đọc (tối đa `99+`) và tự xóa khi bạn mở vào xem.
+- **Cấm giao dịch vật phẩm Bất diệt**: không thể đưa vật phẩm **Bất diệt** (vật mang sang kiếp mới) vào bàn trao đổi hoặc nhận từ đối phương để giữ sự công bằng giữa các kiếp tu luyện.
+
+### Thay đổi
+- **Giao tranh trên lôi đài Tỉ thí gốc**: **Bạch Đằng Thủy Chiến** bước thẳng vào màn hình giao tranh gốc của game với đầy đủ *công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục*, kèm nút **Tự** đánh từng lượt và **Kết lượt** — không làm mất đồ, khí huyết hay thọ nguyên thật (không có tốc chiến).
+- **Bóng đối thủ mang đủ chiến lực thật**: khi gặp bóng của đạo hữu khác, đối thủ giữ đúng trang bị, đồ dùng, linh thú xuất trận và túi đan dược/phù lục đang mang, giúp giao tranh công bằng hơn.
+- **Quần hùng `25 vs 25` tự giao tranh & Bảng xếp hạng gộp**: cả hai phe *Đại Việt* và *Nam Hải* đều có quần hùng tự giao chiến cộng điểm phe sống động; Bảng xếp hạng gộp tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*.
+- **Lịch mở Bạch Đằng Thủy Chiến**: diễn ra **2 đợt mỗi ngày** theo giờ Việt Nam — **`11:00–11:10`** (mở báo danh `10:55`) và **`21:00–21:10`** (mở báo danh `20:55`).
+
+### Sửa lỗi
+- **Đồng bộ hiển thị Kinh mạch người chơi khác**: hồ sơ đạo hữu giờ hiển thị đúng hình nhân ngồi thiền, lưới ô vuông, chấm huyệt vàng và đúng hình dạng các mảnh pháp khí (không còn phóng to hay che khuất ô Đan điền).
+- **Tên môn phái tiếng Việt rõ ràng & khóa nút ngoài giờ**: hiển thị đầy đủ tên môn phái, thế lực, không lộ mã lạ; tự khóa nút thành **Chờ đợt kế** khi hết giờ giao tranh, đồng thời chống gửi trùng và giữ an toàn kết quả trận khi mạng chập chờn.
+
 ## [1.7.0]
 
 ### Thêm mới
-- Ra mắt **Bạch Đằng Thủy Chiến**: mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày** (`11:00–11:10` và `20:00–20:10` giờ Việt Nam). Tu sĩ giao chiến liên tiếp 10 phút với bóng người chơi phe đối lập cùng 3 hạng tướng sĩ hộ chiến, tranh tài **Liên Trảm**, **Thưởng Đầu** và **Bảng Xếp Hạng**; nhận **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận.
+- Ra mắt **Bạch Đằng Thủy Chiến**: mở từ cảnh giới **Trúc Cơ** trở lên, diễn ra **2 đợt mỗi ngày**, mỗi đợt **10 phút** theo giờ Việt Nam — **`11:00–11:10`** (mở báo danh từ `10:55`) và **`21:00–21:10`** (mở báo danh từ `20:55`). Tu sĩ tranh tài **Liên Trảm**, **Thưởng Đầu** và **Bảng Xếp Hạng**; nhận **Điểm Chiến Trường** cố định theo hạng (`300 / 220 / 170 / 110 / 50`) cùng `30` điểm thưởng cho phe thắng trận.
 - Khai mở **Quân Nhu Doanh** với **49 bảo vật độc quyền** trải đều từ **Trúc Cơ đến Đại Thừa** (chỉ đổi bằng Điểm Chiến Trường trong chiến trường, không bày bán, không rơi và không đấu giá bên ngoài).
 
 ### Thay đổi
 - Kế thừa đầy đủ toàn bộ các bản sửa lỗi, cân bằng **Cửu Trùng Huyền Tháp**, **Sơn Hà Tàng Bảo Đồ** và đồng bộ 5 vùng Nam Việt từ bản `v1.6.4`.
+
+### Sửa lỗi
+- Cân bằng lại vùng xuất phát tân thủ Phàm Nhân: hạ độ nguy hiểm ở các điểm khởi đầu và nới thoáng các ô lân cận để đạo hữu mới không bị vây kín trong tử địa.
 
 ## [1.6.4]
 

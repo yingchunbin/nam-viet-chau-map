@@ -134,13 +134,43 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.0',
+      version: 'v1.7.1',
       date: '',
       open: true,
+      items: [
+        'Nút Giang Hồ báo số tin nhắn chưa đọc: khi có đạo hữu nhắn trên kênh chung hoặc mật đàm lúc bạn chưa mở bảng, nút Giang Hồ hiển thị số tin chưa đọc (tối đa 99+) và tự xóa khi bạn mở vào xem.',
+        'Cấm giao dịch vật phẩm Bất diệt: không thể đưa vật phẩm Bất diệt (vật mang sang kiếp mới) vào bàn trao đổi hay nhận từ đối phương, giữ sự công bằng giữa các kiếp tu luyện.',
+        'Giao tranh trên lôi đài Tỉ thí gốc: Bạch Đằng Thủy Chiến bước thẳng vào màn hình giao tranh gốc của game với đầy đủ công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục, kèm nút Tự đánh từng lượt và Kết lượt — không làm mất đồ, khí huyết hay thọ nguyên thật (không có tốc chiến).',
+        'Bóng đối thủ mang đủ chiến lực thật: khi gặp bóng của đạo hữu khác, đối thủ giữ đúng trang bị, đồ dùng, linh thú xuất trận và túi đan dược/phù lục đang mang để giao tranh công bằng hơn.',
+        'Đồng bộ hiển thị Kinh mạch người chơi khác: hồ sơ đạo hữu giờ hiển thị đúng hình nhân ngồi thiền, lưới ô vuông, chấm huyệt vàng và đúng hình dạng các mảnh pháp khí (không còn phóng to hay che khuất ô Đan điền).',
+        'Quần hùng 25 vs 25 tự giao tranh & Bảng xếp hạng gộp: cả hai phe Đại Việt và Nam Hải đều có quần hùng tự giao chiến cộng điểm phe sống động; Bảng xếp hạng gộp tối đa 20 vị trí kèm huy hiệu Thưởng Đầu.',
+        'Tên môn phái tiếng Việt rõ ràng & khóa nút ngoài giờ: hiển thị đầy đủ tên môn phái, thế lực, không lộ mã lạ; tự khóa nút thành Chờ đợt kế khi hết giờ giao tranh, đồng thời chống gửi trùng và giữ an toàn kết quả trận khi mạng chập chờn.',
+        'Lịch mở Bạch Đằng Thủy Chiến: 2 đợt mỗi ngày theo giờ Việt Nam — 11:00–11:10 (mở báo danh 10:55) và 21:00–21:10 (mở báo danh 20:55).',
+      ],
+    },
+    {
+      version: 'v1.7.0',
+      date: '',
+      open: false,
+      items: [
+        'Ra mắt Bạch Đằng Thủy Chiến cho tu sĩ từ Trúc Cơ trở lên, mở 2 đợt mỗi ngày theo giờ Việt Nam: 11:00–11:10 (mở báo danh 10:55) và 21:00–21:10 (mở báo danh 20:55), tranh tài Liên Trảm, Thưởng Đầu và Bảng xếp hạng.',
+        'Khai mở Quân Nhu Doanh với 49 bảo vật độc quyền từ Trúc Cơ đến Đại Thừa, chỉ đổi bằng Điểm Chiến Trường trong Bạch Đằng Thủy Chiến.',
+        'Cân bằng lại vùng xuất phát tân thủ Phàm Nhân, đồng thời kế thừa toàn bộ nội dung đồng bộ và sửa lỗi từ bản v1.6.4.',
+      ],
+    },
+    {
+      version: 'v1.6.4',
+      date: '',
+      open: false,
       items: [
         'Đồng bộ 24 mục vật phẩm, sự kiện và vùng đất với bản cập nhật mới nhất của game gốc (giữ nguyên toàn bộ địa danh và thế lực Nam Việt).',
         'Tự động kế thừa hiệu ứng không khí bản đồ mới (Đêm Dài), cân bằng bị động 5 bộ công pháp, nhãn chướng ngại ở 12 kỳ ngộ và nhánh dự phòng khi công phá tông môn.',
         'Kiểm chứng toàn bộ tính năng Giang Hồ, Tỉ thí, Mời đội, Trao đổi và nhãn DevPanel / Cheat hoạt động ổn định trên bản game mới.',
+        'Cân bằng lại Cửu Trùng Huyền Tháp (sức mạnh thủ vệ từng tầng, thần pháp và phần thưởng Linh thạch, Tu vi theo cảnh giới), đảm bảo khiêu chiến và leo tầng mượt mà.',
+        'Khắc phục lỗi khi mở và khai quật Sơn Hà Tàng Bảo Đồ: chỉ cho phép mở kho báu khi sử dụng đúng bản đồ từ hành trang, tránh nhận thưởng trùng lặp và đồng bộ phần thưởng kỳ ngộ địa mạch.',
+        'Tự động đồng bộ tên vùng cũ ở các sự kiện và vật phẩm mới sang 5 vùng Nam Việt khi khởi động bản đồ.',
+        'Cửu Trùng Huyền Tháp: bổ sung thưởng Phá Ải Lệnh ở các tầng Tinh Anh lẻ (5, 15, 25...) và mở chọn 3 đạo vận (Kiếm Tâm / Huyền Giáp / Tụ Bảo) sau mỗi lần vượt ải Thủ Lĩnh.',
+        'Sơn Hà Tàng Bảo Đồ: bổ sung Cơ duyên địa mạch mỗi 10 lần khai quật, phúc duyên riêng theo địa vực 5 nước Nam Việt, và tự động điều chỉnh sức mạnh quái hộ bảo bậc sơ khi tu sĩ đạt cảnh giới cao.',
       ],
     },
     {
@@ -322,7 +352,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.0');
+      const MOD_VERSION = String(mod?.version || '1.7.1');
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
       const MAX_LEN = 250;
@@ -981,16 +1011,19 @@
             }
             if (!Array.isArray(oArr) || !oArr.length) continue;
             let minX = gridW, maxX = -1, minY = gridH, maxY = -1;
+            const pieceCells = [];
             for (const idx of oArr) {
               const cx = idx % gridW;
               const cy = Math.floor(idx / gridW);
+              if (cx < 0 || cy < 0 || cx >= gridW || cy >= gridH) continue;
+              pieceCells.push([cx, cy]);
               if (cx < minX) minX = cx;
               if (cx > maxX) maxX = cx;
               if (cy < minY) minY = cy;
               if (cy > maxY) maxY = cy;
             }
-            if (maxX < minX || maxY < minY) continue;
-            const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1 });
+            if (maxX < minX || maxY < minY || !pieceCells.length) continue;
+            const det = mapDetailFromDef(itemId, { x: minX, y: minY, w: maxX - minX + 1, h: maxY - minY + 1, cells: pieceCells });
             if (det) placed.push(det);
           }
           kmGrid = { w: gridW, h: gridH, cells, mau: mauOut, placed };
@@ -1147,6 +1180,117 @@
             spiritMax: numSpMax,
             skills: combatSkills,
           };
+
+          const jsonByteLen = (obj) => {
+            try {
+              const s = JSON.stringify(obj);
+              if (typeof TextEncoder === 'function') return new TextEncoder().encode(s).length;
+              return s.length;
+            } catch {
+              return 0;
+            }
+          };
+          const cleanShadowVal = (v, stripText = false, depth = 0) => {
+            if (depth > 5) return undefined;
+            if (v === null || v === undefined) return v;
+            if (typeof v === 'string') {
+              if (v.startsWith('data:') && v.length > 128) return undefined;
+              return stripText && v.length > 64 ? v.slice(0, 64) : v;
+            }
+            if (typeof v === 'number' || typeof v === 'boolean') return v;
+            if (Array.isArray(v)) {
+              const arr = [];
+              for (const it of v.slice(0, 32)) {
+                const cv = cleanShadowVal(it, stripText, depth + 1);
+                if (cv !== undefined) arr.push(cv);
+              }
+              return arr;
+            }
+            if (typeof v === 'object') {
+              const out = {};
+              for (const [k, val] of Object.entries(v)) {
+                if (stripText && (k === 'moTa' || k === 'mieuTa' || k === 'mo_ta' || k === 'desc' || k === 'description' || k === 'icon')) continue;
+                const cv = cleanShadowVal(val, stripText, depth + 1);
+                if (cv !== undefined) out[k] = cv;
+              }
+              return out;
+            }
+            return undefined;
+          };
+
+          let pvpFighter = null;
+          try {
+            const patchEntry = globalThis.__tuTienPatch?.['core/pvp/fighter'];
+            if (patchEntry && typeof patchEntry[1] === 'function' && content) {
+              const pNames = String(patchEntry[0] || '').split(',').map((x) => x.trim());
+              const pVals = patchEntry[1]();
+              const fIdx = pNames.indexOf('fighterOf');
+              const fighterOfFn = fIdx >= 0 ? pVals[fIdx] : null;
+              if (typeof fighterOfFn === 'function') {
+                pvpFighter = fighterOfFn(nv, content);
+              }
+            }
+          } catch {
+            pvpFighter = null;
+          }
+
+          const rawGear = Array.isArray(pvpFighter?.gear)
+            ? pvpFighter.gear
+            : (Array.isArray(nv?.kinhMach?.manh) ? nv.kinhMach.manh.map((m) => m?.item).filter(Boolean) : []);
+          const rawDoDung = Array.isArray(pvpFighter?.doDung) ? pvpFighter.doDung : [];
+          let rawPets = Array.isArray(pvpFighter?.pets) ? pvpFighter.pets : [];
+          if (!rawPets.length) {
+            const petSrc = Array.isArray(nv?.nguLinh?.pets)
+              ? nv.nguLinh.pets
+              : (Array.isArray(st?.run?.nguLinh?.pets) ? st.run.nguLinh.pets : (Array.isArray(st?.run?.nguLinh) ? st.run.nguLinh : []));
+            rawPets = petSrc.filter((pt) => pt && (pt.state === 'field' || pt.trangThai === 'field'));
+          }
+
+          const rawBagSrc = (nv?.tuiDo && typeof nv.tuiDo === 'object' && !Array.isArray(nv.tuiDo)) ? nv.tuiDo : {};
+          const bagOut = {};
+          const bagKeys = Object.keys(rawBagSrc);
+          const priorityIds = new Set();
+          for (const d of rawDoDung) {
+            const id = typeof d === 'string' ? d : (d?.item || d?.id);
+            if (id) priorityIds.add(String(id));
+          }
+          const orderedBagKeys = [
+            ...bagKeys.filter((k) => priorityIds.has(k)),
+            ...bagKeys.filter((k) => !priorityIds.has(k)),
+          ];
+          let bagCount = 0;
+          for (const bk of orderedBagKeys) {
+            if (bagCount >= 24) break;
+            const qty = Math.floor(Number(rawBagSrc[bk]));
+            if (!Number.isFinite(qty) || qty <= 0) continue;
+            bagOut[String(bk).slice(0, 64)] = Math.min(999, qty);
+            bagCount++;
+          }
+
+          result.gear = cleanShadowVal(rawGear, false) || [];
+          result.doDung = cleanShadowVal(rawDoDung, false) || [];
+          result.pets = cleanShadowVal(rawPets, false) || [];
+          result.bag = bagOut;
+
+          if (jsonByteLen(result) > 18000) {
+            result.gear = cleanShadowVal(rawGear, true) || [];
+            result.doDung = cleanShadowVal(rawDoDung, true) || [];
+            result.pets = cleanShadowVal(rawPets, true) || [];
+            if (Array.isArray(result.stats?.kinhMachItemDetails)) {
+              result.stats.kinhMachItemDetails = result.stats.kinhMachItemDetails.map((d) => {
+                if (!d || typeof d !== 'object') return d;
+                const { moTa, mieuTa, ...rest } = d;
+                return rest;
+              });
+            }
+          }
+          if (jsonByteLen(result) > 26000) {
+            const bKeys = Object.keys(result.bag || {});
+            for (const bk of bKeys.slice(12)) delete result.bag[bk];
+            if (Array.isArray(result.stats?.kinhMachItemDetails) && result.stats.kinhMachItemDetails.length > 8) {
+              result.stats.kinhMachItemDetails = result.stats.kinhMachItemDetails.slice(0, 8);
+            }
+          }
         }
 
         return result;
@@ -1189,6 +1333,23 @@
             border-color: #7d241c !important;
             color: #7d241c !important;
           }
+          #nv-gh-btn .nv-gh-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 17px;
+            height: 17px;
+            padding: 0 4px;
+            border-radius: 999px;
+            background: #b92d2d;
+            color: #fff;
+            font-size: 10px;
+            font-weight: 700;
+            line-height: 1;
+            margin-left: 3px;
+            box-sizing: border-box;
+          }
+          #nv-gh-btn .nv-gh-badge[hidden] { display: none !important; }
           #nv-pvp-auto-btn {
             display: inline-flex !important;
             align-items: center !important;
@@ -1318,8 +1479,11 @@
           .nv-bt-item-name { font-weight: 700; color: #3d2c1b; }
           .nv-bt-item-meta { font-size: 11px; color: #6e5940; }
           .nv-bt-fight-log { max-height: 120px; overflow-y: auto; background: #efe6d5; border-radius: 6px; padding: 6px 8px; font-size: 11.5px; line-height: 1.45; }
+          .nv-bt-turn { font-size: 11.5px; font-weight: 700; color: #5b1a14; margin-bottom: 4px; }
+          .nv-bt-btn.active { background: #3f7a4c; border-color: #2f5e39; color: #fff8ee; }
+          .nv-bt-board-sub { font-size: 10.5px; color: #6e5940; display: block; }
           .nv-bt-hpbar { height: 7px; background: #dfd1b8; border-radius: 999px; overflow: hidden; margin: 3px 0; }
-          .nv-bt-hpfill { height: 100%; background: #3f7a4c; }
+          .nv-bt-hpfill { height: 100%; background: #3f7a4c; transition: width 0.25s ease; }
           .nv-bt-hpfill.enemy { background: #8f2d24; }
           @media (max-width: 899px) {
             #nv-gh-panel {
@@ -1930,19 +2094,35 @@
           .nv-gh-km-board {
             position: relative;
             width: 100%;
-            max-width: 288px;
+            max-width: min(100%, 340px);
             margin: 6px auto 4px;
             aspect-ratio: 1 / 1;
             display: grid;
             grid-template-columns: repeat(9, 1fr);
             grid-template-rows: repeat(9, 1fr);
             gap: 2px;
+            flex-shrink: 0;
+            box-sizing: border-box;
+          }
+          .nv-gh-km-nguoi {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            opacity: 0.22;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
           }
           .nv-gh-km-cell {
             position: relative;
+            z-index: 1;
+            min-width: 0;
+            min-height: 0;
             border-radius: 3px;
             background: rgba(212, 198, 173, 0.45);
-            border: 1px dashed rgba(154, 134, 102, 0.45);
+            border: 1px dashed rgba(130, 110, 82, 0.52);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1973,6 +2153,7 @@
             border: 1px solid rgba(118, 104, 84, 0.45);
           }
           .nv-gh-km-cell.dan {
+            z-index: 5;
             background: rgba(249, 240, 224, 0.95);
             border: 1.5px solid #9b2c22;
             font-weight: 700;
@@ -1981,39 +2162,68 @@
           }
           .nv-gh-km-dot {
             position: absolute;
-            top: 2px;
-            right: 2px;
-            width: 5px;
-            height: 5px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 7px;
+            height: 7px;
             border-radius: 50%;
             background: #e5b832;
             border: 1px solid rgba(90, 64, 20, 0.6);
+            z-index: 4;
+            pointer-events: none;
           }
           .nv-gh-km-piece {
-            position: absolute;
+            position: relative;
             z-index: 3;
+            width: 100%;
+            height: 100%;
+            min-width: 0;
+            min-height: 0;
+            box-sizing: border-box;
             display: flex;
             align-items: center;
             justify-content: center;
             border-radius: 4px;
             border: 1.5px solid #8a6c44;
-            background: rgba(248, 240, 222, 0.94);
+            background: rgba(248, 240, 222, 0.92);
             box-shadow: 0 1px 4px rgba(34, 20, 10, 0.22);
             cursor: pointer;
             padding: 1px;
             overflow: hidden;
           }
-          .nv-gh-km-piece.g-2 { border-color: #4f8c55; background: rgba(226, 241, 224, 0.95); }
-          .nv-gh-km-piece.g-3 { border-color: #4a7db5; background: rgba(222, 235, 248, 0.95); }
-          .nv-gh-km-piece.g-4 { border-color: #8458a6; background: rgba(235, 226, 245, 0.95); }
-          .nv-gh-km-piece.g-5 { border-color: #c98632; background: rgba(250, 236, 212, 0.95); }
-          .nv-gh-km-piece img {
+          .nv-gh-km-piece-cell {
+            position: relative;
+            z-index: 3;
             width: 100%;
             height: 100%;
+            min-width: 0;
+            min-height: 0;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 3px;
+            border: 1.5px solid #8a6c44;
+            background: rgba(248, 240, 222, 0.90);
+            cursor: pointer;
+            padding: 1px;
+            overflow: hidden;
+          }
+          .nv-gh-km-piece.g-2, .nv-gh-km-piece-cell.g-2 { border-color: #4f8c55; background: rgba(226, 241, 224, 0.94); }
+          .nv-gh-km-piece.g-3, .nv-gh-km-piece-cell.g-3 { border-color: #4a7db5; background: rgba(222, 235, 248, 0.94); }
+          .nv-gh-km-piece.g-4, .nv-gh-km-piece-cell.g-4 { border-color: #8458a6; background: rgba(235, 226, 245, 0.94); }
+          .nv-gh-km-piece.g-5, .nv-gh-km-piece-cell.g-5 { border-color: #c98632; background: rgba(250, 236, 212, 0.94); }
+          .nv-gh-km-piece img, .nv-gh-km-piece-cell img {
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            max-height: 100%;
             object-fit: contain;
+            display: block;
             pointer-events: none;
           }
-          .nv-gh-km-piece span {
+          .nv-gh-km-piece span, .nv-gh-km-piece-cell span {
             font-size: 9px;
             font-weight: 700;
             color: #5c2a1e;
@@ -2212,8 +2422,22 @@
       dot.className = 'nv-gh-dot';
       const btnText = document.createElement('span');
       btnText.textContent = 'Giang Hồ';
+      const unreadBadge = document.createElement('span');
+      unreadBadge.className = 'nv-gh-badge';
+      unreadBadge.hidden = true;
+      let unreadChatCount = 0;
+      const updateUnreadBadge = () => {
+        if (unreadChatCount > 0) {
+          unreadBadge.textContent = unreadChatCount > 99 ? '99+' : String(unreadChatCount);
+          unreadBadge.hidden = false;
+        } else {
+          unreadBadge.textContent = '';
+          unreadBadge.hidden = true;
+        }
+      };
       btn.appendChild(dot);
       btn.appendChild(btnText);
+      btn.appendChild(unreadBadge);
 
       const panel = document.createElement('div');
       panel.id = 'nv-gh-panel';
@@ -3069,16 +3293,29 @@
             board.style.gridTemplateColumns = `repeat(${gridW}, 1fr)`;
             board.style.gridTemplateRows = `repeat(${gridH}, 1fr)`;
             board.style.aspectRatio = `${gridW} / ${gridH}`;
-            const maxDim = Math.max(gridW, gridH);
-            const cellPx = Math.max(20, Math.min(32, Math.floor(300 / maxDim)));
-            const isDesktop = (typeof window !== 'undefined' && window.innerWidth >= 900); const targetMax = isDesktop ? 340 : 300; const dCellPx = Math.max(20, Math.min(34, Math.floor(targetMax / maxDim))); board.style.maxWidth = `${Math.min(isDesktop ? 340 : 316, dCellPx * gridW + (gridW - 1) * 2)}px`;
+            board.style.maxWidth = 'min(100%, 340px)';
+            board.style.flexShrink = '0';
+            board.style.boxSizing = 'border-box';
+            const bgImg = document.createElement('img');
+            bgImg.className = 'nv-gh-km-nguoi';
+            bgImg.src = '/img/tinh-toa.webp';
+            bgImg.alt = '';
+            bgImg.setAttribute('aria-hidden', 'true');
+            bgImg.draggable = false;
+            bgImg.onerror = () => { bgImg.remove(); };
+            board.appendChild(bgImg);
             for (let i = 0; i < gridCells.length; i++) {
+              const cx = i % gridW;
+              const cy = Math.floor(i / gridW);
               const cellCode = gridCells[i];
               const cell = document.createElement('div');
+              cell.style.gridColumn = String(cx + 1);
+              cell.style.gridRow = String(cy + 1);
               if (!cellCode) {
                 cell.className = 'nv-gh-km-cell empty';
               } else if (cellCode === 'd') {
                 cell.className = 'nv-gh-km-cell dan';
+                cell.style.zIndex = '5';
                 cell.textContent = '丹';
               } else {
                 const isOpen = cellCode[0] === 'o';
@@ -3095,31 +3332,92 @@
               board.appendChild(cell);
             }
             const placed = hasValidGrid && Array.isArray(rawGrid.placed) ? rawGrid.placed : [];
-            for (const p of placed) {
-              const btnP = document.createElement('button');
-              btnP.type = 'button';
-              const gNum = Number(p.gradeNum) || 1;
-              btnP.className = `nv-gh-km-piece g-${Math.min(5, Math.max(1, gNum))}`;
-              btnP.style.left = `${(p.x / gridW) * 100}%`;
-              btnP.style.top = `${(p.y / gridH) * 100}%`;
-              btnP.style.width = `${(p.w / gridW) * 100}%`;
-              btnP.style.height = `${(p.h / gridH) * 100}%`;
+            const appendPieceVisual = (el, p) => {
               if (p.icon) {
                 const im = document.createElement('img');
                 im.src = String(p.icon);
                 im.alt = String(p.name || '');
-                im.onerror = () => { im.remove(); const sp = document.createElement('span'); sp.textContent = String(p.name || ''); btnP.appendChild(sp); };
-                btnP.appendChild(im);
+                im.onerror = () => {
+                  im.remove();
+                  const sp = document.createElement('span');
+                  sp.textContent = String(p.name || '');
+                  el.appendChild(sp);
+                };
+                el.appendChild(im);
               } else {
                 const sp = document.createElement('span');
                 sp.textContent = String(p.name || '');
-                btnP.appendChild(sp);
+                el.appendChild(sp);
               }
-              btnP.addEventListener('click', (e) => {
-                e.stopPropagation();
-                openItemTip(p);
-              });
-              board.appendChild(btnP);
+            };
+            for (const p of placed) {
+              const gNum = Math.min(5, Math.max(1, Number(p.gradeNum) || 1));
+              const seenPCells = new Set();
+              const rawPCells = Array.isArray(p.cells)
+                ? p.cells
+                    .filter((pt) => Array.isArray(pt) && pt.length >= 2)
+                    .map(([x, y]) => [Math.round(Number(x)), Math.round(Number(y))])
+                    .filter(([x, y]) => {
+                      if (!Number.isFinite(x) || !Number.isFinite(y) || x < 0 || y < 0 || x >= gridW || y >= gridH) return false;
+                      const k = `${x},${y}`;
+                      if (seenPCells.has(k)) return false;
+                      seenPCells.add(k);
+                      return true;
+                    })
+                : [];
+              if (rawPCells.length > 0) {
+                const cellSet = new Set(rawPCells.map(([x, y]) => `${x},${y}`));
+                const nonDanCells = rawPCells.filter(([x, y]) => gridCells[y * gridW + x] !== 'd');
+                const drawCells = nonDanCells.length > 0 ? nonDanCells : rawPCells;
+                let avgX = 0, avgY = 0;
+                for (const [x, y] of drawCells) { avgX += x; avgY += y; }
+                avgX /= drawCells.length;
+                avgY /= drawCells.length;
+                let iconCell = drawCells[0];
+                let bestDist = Infinity;
+                for (const pt of drawCells) {
+                  const d = (pt[0] - avgX) * (pt[0] - avgX) + (pt[1] - avgY) * (pt[1] - avgY);
+                  if (d < bestDist) { bestDist = d; iconCell = pt; }
+                }
+                for (const [cx, cy] of drawCells) {
+                  const btnC = document.createElement('button');
+                  btnC.type = 'button';
+                  btnC.className = `nv-gh-km-piece-cell g-${gNum}`;
+                  btnC.style.gridColumn = String(cx + 1);
+                  btnC.style.gridRow = String(cy + 1);
+                  btnC.style.zIndex = '3';
+                  btnC.title = String(p.name || '');
+                  if (cellSet.has(`${cx},${cy - 1}`)) btnC.style.borderTopWidth = '0';
+                  if (cellSet.has(`${cx},${cy + 1}`)) btnC.style.borderBottomWidth = '0';
+                  if (cellSet.has(`${cx - 1},${cy}`)) btnC.style.borderLeftWidth = '0';
+                  if (cellSet.has(`${cx + 1},${cy}`)) btnC.style.borderRightWidth = '0';
+                  if (cx === iconCell[0] && cy === iconCell[1]) {
+                    appendPieceVisual(btnC, p);
+                  }
+                  btnC.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    openItemTip(p);
+                  });
+                  board.appendChild(btnC);
+                }
+              } else {
+                const px = Math.max(0, Math.min(gridW - 1, Math.round(Number(p.x) || 0)));
+                const py = Math.max(0, Math.min(gridH - 1, Math.round(Number(p.y) || 0)));
+                const pw = Math.max(1, Math.min(gridW - px, Math.round(Number(p.w) || 1)));
+                const ph = Math.max(1, Math.min(gridH - py, Math.round(Number(p.h) || 1)));
+                const btnP = document.createElement('button');
+                btnP.type = 'button';
+                btnP.className = `nv-gh-km-piece g-${gNum}`;
+                btnP.style.gridColumn = `${px + 1} / span ${pw}`;
+                btnP.style.gridRow = `${py + 1} / span ${ph}`;
+                btnP.style.zIndex = '3';
+                appendPieceVisual(btnP, p);
+                btnP.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  openItemTip(p);
+                });
+                board.appendChild(btnP);
+              }
             }
             bodyWrap.appendChild(board);
           } else if (detailsArr.length > 0) {
@@ -3535,6 +3833,9 @@
         return JSON.stringify(pairs);
       };
 
+      const IMMORTAL_TRADE_MSG = 'Vật phẩm Bất diệt (mang sang kiếp mới) không thể giao dịch.';
+      const isImmortalTradeItem = (def) => Boolean(def && (def.theo_kiep || def.noi_tai?.mang_qua_kiep));
+
       const getTradableInventory = (nvArg, contentArg) => {
         const st = safeState(tt);
         const nv = nvArg || st?.run?.nhanVat;
@@ -3557,6 +3858,7 @@
           if (natalId && id === natalId) continue;
           const def = content?.items?.get?.(id);
           if (!def) continue;
+          if (isImmortalTradeItem(def)) continue;
           if (String(def.loai || '') === 'nhiem_vu') continue;
           const avail = qtyTotal - (eqCount.get(id) || 0);
           if (avail <= 0) continue;
@@ -3597,6 +3899,10 @@
         if (myLt > curLt) return { ok: false, reason: 'Linh thạch không đủ.' };
         for (const it of (tradeObj.myOffer?.items || [])) {
           const qty = Number(it?.qty);
+          const def = content?.items?.get?.(it?.id);
+          if (isImmortalTradeItem(def)) {
+            return { ok: false, reason: IMMORTAL_TRADE_MSG };
+          }
           if (!it?.id || !content?.items?.has?.(it.id) || !Number.isInteger(qty) || qty <= 0 || qty > 1e7 || qty > (availMap.get(it.id) || 0)) {
             return { ok: false, reason: 'Vật phẩm hoặc số lượng không hợp lệ.' };
           }
@@ -3607,6 +3913,10 @@
         }
         for (const it of (tradeObj.peerOffer?.items || [])) {
           const qty = Number(it?.qty);
+          const def = content?.items?.get?.(it?.id);
+          if (isImmortalTradeItem(def)) {
+            return { ok: false, reason: IMMORTAL_TRADE_MSG };
+          }
           if (!it?.id || !content?.items?.has?.(it.id) || !Number.isInteger(qty) || qty <= 0 || qty > 1e7) {
             return { ok: false, reason: 'Vật phẩm của đối phương không hợp lệ.' };
           }
@@ -3951,10 +4261,23 @@
         } else if (kind === 'trade_update') {
           const nextRev = Number(msg.rev) || (activeTrade.rev + 1);
           activeTrade.rev = Math.max(activeTrade.rev + 1, nextRev);
+          const rawPeerItems = Array.isArray(msg.offer?.items) ? msg.offer.items.slice(0, 20) : [];
+          let blockedImmortal = false;
+          const filteredPeerItems = rawPeerItems.filter((it) => {
+            const def = tt?.content?.items?.get?.(it?.id);
+            if (isImmortalTradeItem(def)) {
+              blockedImmortal = true;
+              return false;
+            }
+            return true;
+          });
           activeTrade.peerOffer = {
             linhThach: Math.max(0, Math.floor(Number(msg.offer?.linhThach) || 0)),
-            items: Array.isArray(msg.offer?.items) ? msg.offer.items.slice(0, 20) : [],
+            items: filteredPeerItems,
           };
+          if (blockedImmortal) {
+            showNote(IMMORTAL_TRADE_MSG);
+          }
           activeTrade.myReady = false;
           activeTrade.peerReady = false;
           activeTrade.myConfirm = false;
@@ -4179,6 +4502,15 @@
       const pushMessage = (m) => {
         messages.push(m);
         if (messages.length > MAX_MESSAGES) messages = messages.slice(messages.length - MAX_MESSAGES);
+        const isChatOrWhisper = m && (m.kind === 'chat' || m.kind === 'whisper');
+        const isMine = Boolean(
+          (myServerId && m?.fromId && m.fromId === myServerId) ||
+          (lastJoinedName && m?.name && m.name === lastJoinedName)
+        );
+        if (isChatOrWhisper && !isMine && !panel.classList.contains('open')) {
+          unreadChatCount++;
+          updateUnreadBadge();
+        }
         renderMessages();
       };
 
@@ -4296,6 +4628,8 @@
                 if (!panel.classList.contains('open')) {
                   panel.classList.add('open');
                   btn.setAttribute('aria-expanded', 'true');
+                  unreadChatCount = 0;
+                  updateUnreadBadge();
                   positionPanelBelowHud();
                 }
               }
@@ -4405,6 +4739,7 @@
             playerToken: '',
             karmaLossSession: '',
             karmaLossByNpc: {},
+            npcBoard: null,
           };
         }
         if (!r.modData || typeof r.modData !== 'object') r.modData = {};
@@ -4428,6 +4763,9 @@
         if (typeof bt.karmaLossSession !== 'string') bt.karmaLossSession = '';
         if (!bt.karmaLossByNpc || typeof bt.karmaLossByNpc !== 'object' || Array.isArray(bt.karmaLossByNpc)) {
           bt.karmaLossByNpc = {};
+        }
+        if (!bt.npcBoard || typeof bt.npcBoard !== 'object' || !bt.npcBoard.entries || typeof bt.npcBoard.entries !== 'object') {
+          bt.npcBoard = null;
         }
         r.modData.nam_viet.bachDang = bt;
         return bt;
@@ -4504,6 +4842,17 @@
         cooldownUntil: 0,
         cooldownTimer: null,
         activeFight: null,
+        autoBattle: false,
+        autoTimer: null,
+        nativeWatchTimer: null,
+      };
+
+      const stopBtAutoBattle = () => {
+        if (btState.autoTimer) {
+          clearInterval(btState.autoTimer);
+          btState.autoTimer = null;
+        }
+        btState.autoBattle = false;
       };
 
       const btOverlay = document.createElement('div');
@@ -4517,7 +4866,7 @@
       btHead.className = 'nv-bt-head';
       const btTitleEl = document.createElement('div');
       btTitleEl.className = 'nv-bt-title';
-      btTitleEl.innerHTML = '<div>Bạch Đằng Thủy Chiến</div><div class="nv-bt-title-sub">11:00–11:10 &amp; 20:00–20:10 (giờ Việt Nam)</div>';
+      btTitleEl.innerHTML = '<div>Bạch Đằng Thủy Chiến</div><div class="nv-bt-title-sub">11:00–11:10 &amp; 21:00–21:10 (giờ Việt Nam)</div>';
       const btCloseBtn = document.createElement('button');
       btCloseBtn.type = 'button';
       btCloseBtn.className = 'nv-gh-icon-btn nv-bt-close-btn';
@@ -4583,7 +4932,7 @@
         return bt.playerToken || undefined;
       };
 
-      const buildBtNpcCombatSnap = (defender) => {
+      const buildBtNpcCombatSnap = (defender, playerCombatSnap) => {
         const tier = String(defender?.npcTier || 'thuong');
         const facKey = defender?.faction === 'A' ? 'dai_viet' : 'nam_hai';
         const enemyId = `enemy.nam_viet_bt_${facKey}_${tier}`;
@@ -4595,6 +4944,17 @@
         const atkMult = tier === 'manh' ? 1.08 : tier === 'tinh_anh' ? 0.96 : 0.78;
         const baseHp = Math.round((85 + realm * 55 + realm * realm * 14) * hpMult);
         const basePow = Math.round((12 + realm * 9 + realm * realm * 1.8) * atkMult);
+        const pMaxHp = Number(playerCombatSnap?.maxHp ?? defender?.playerMaxHp ?? 0);
+        const hasPlayerHp = Number.isFinite(pMaxHp) && pMaxHp > 0;
+        const tierHpRatio = tier === 'manh' ? 1.05 : tier === 'tinh_anh' ? 0.85 : 0.65;
+        const finalHp = hasPlayerHp
+          ? Math.max(baseHp, Math.round(pMaxHp * tierHpRatio))
+          : baseHp;
+        const targetDmgRatio = tier === 'manh' ? 0.145 : tier === 'tinh_anh' ? 0.115 : 0.09;
+        const rawScaledPow = hasPlayerHp ? Math.round(pMaxHp * targetDmgRatio) : 0;
+        // Giữ sát thương chiêu mạnh (1.28x) không vượt 35% máu người chơi để tránh one-shot
+        const maxSafePow = hasPlayerHp ? Math.max(basePow, Math.round((pMaxHp * 0.35) / 1.28)) : Infinity;
+        const finalPow = Math.min(maxSafePow, Math.max(basePow, rawScaledPow));
         const spdMult = tier === 'manh' ? 1.08 : tier === 'tinh_anh' ? 0.96 : 0.85;
         const speed = Math.round((8 + realm * 2) * spdMult);
         const guard = tier === 'manh' ? 0.19 : tier === 'tinh_anh' ? 0.16 : 0.11;
@@ -4604,15 +4964,15 @@
           fullRealm: `${BT_REALM_LABELS[Math.min(8, Math.max(2, realm))] || `Cảnh giới ${realm}`}`,
           enemyId,
           combat: {
-            maxHp: baseHp,
-            spellPower: basePow,
+            maxHp: finalHp,
+            spellPower: finalPow,
             spiritMax: 60 + realm * 10,
             spiritPerTurn: 14 + realm * 2,
             speed,
             guard,
             skills: [
-              { name: tier === 'manh' ? 'Kình Lãng Phá Trận' : 'Thủy Tiễn Xung Kích', dmg: basePow, cost: 16, cd: 1 },
-              { name: 'Trấn Hải Nhất Kích', dmg: Math.round(basePow * 1.28), cost: 28, cd: 2 },
+              { name: tier === 'manh' ? 'Kình Lãng Phá Trận' : 'Thủy Tiễn Xung Kích', dmg: finalPow, cost: 16, cd: 1 },
+              { name: 'Trấn Hải Nhất Kích', dmg: Math.round(finalPow * 1.28), cost: 28, cd: 2 },
             ],
           },
         };
@@ -4626,17 +4986,27 @@
         return sendJson(payload);
       };
 
+      const submittedBtMatchIds = new Set();
+
       const submitBtMatchResult = (pending, win) => {
         if (!pending || !pending.matchId || !pending.matchToken) return;
         const bt = ensureBachDangState();
-        bt.matchesTotal = (bt.matchesTotal || 0) + 1;
-        if (win) bt.winsTotal = (bt.winsTotal || 0) + 1;
-        bt.lastResult = {
-          matchId: pending.matchId,
-          win: Boolean(win),
-          oppName: pending.oppName || 'Địch thủ',
-          ts: Date.now(),
-        };
+        const mId = String(pending.matchId);
+        if (!submittedBtMatchIds.has(mId)) {
+          submittedBtMatchIds.add(mId);
+          if (submittedBtMatchIds.size > 100) {
+            const oldest = submittedBtMatchIds.values().next().value;
+            if (oldest !== undefined) submittedBtMatchIds.delete(oldest);
+          }
+          bt.matchesTotal = (bt.matchesTotal || 0) + 1;
+          if (win) bt.winsTotal = (bt.winsTotal || 0) + 1;
+          bt.lastResult = {
+            matchId: pending.matchId,
+            win: Boolean(win),
+            oppName: pending.oppName || 'Địch thủ',
+            ts: Date.now(),
+          };
+        }
         const sent = sendJson({
           type: 'bt_submit_result',
           matchId: pending.matchId,
@@ -4644,10 +5014,7 @@
           win: Boolean(win),
           result: win ? 'win' : 'loss',
         });
-        // Chỉ xóa pendingMatch khi gửi thành công (hoặc khi nhận phản hồi bt_submit_result / already_settled)
-        if (sent === true) {
-          bt.pendingMatch = null;
-        }
+        // Chờ phản hồi ACK bt_submit_result (bao gồm already_settled) từ server mới xóa pendingMatch
         startBtCooldown(win ? 2000 : 6000);
         if (!sent) {
           setBtNotice(win ? 'Chiến thắng! Truyền âm chiến trường tạm gián đoạn khi ghi chiến công.' : 'Thất thế! Đạo hữu cần dưỡng thương ít nhịp.');
@@ -4802,11 +5169,135 @@
         return bracket[Math.floor(Math.random() * bracket.length)] || alive[0];
       };
 
-      const getBtNpcRoleLabel = (npc) => {
+      const resolveBtFactionLabel = (raw, ttRef) => {
+        const key = String(raw || '').trim();
+        if (!key) return '';
+        const t = ttRef || tt;
+        const winTt = (typeof window !== 'undefined' ? window.tuTien : null);
+        const content = t?.content || winTt?.content;
+        const lookupMap = (m, k) => {
+          if (!m || !k) return null;
+          if (typeof m.get === 'function') return m.get(k) || null;
+          if (typeof m === 'object' && Object.prototype.hasOwnProperty.call(m, k)) return m[k];
+          return null;
+        };
+        const sources = [
+          content?.dia_danh,
+          content?.diaDanh,
+          content?.factions,
+          content?.theLuc,
+          content?.the_luc,
+          content?.places,
+        ];
+        for (const src of sources) {
+          const hit = lookupMap(src, key);
+          if (hit && typeof hit === 'object') {
+            const label = String(hit.ten || hit.name || '').trim();
+            if (label) return label;
+          } else if (typeof hit === 'string' && hit.trim()) {
+            return hit.trim();
+          }
+        }
+        // Fallback: không bao giờ lộ mã thô dd.* / fac.* / tl.*
+        if (/^[a-z]{2,4}\./i.test(key) || key.includes('_')) {
+          const stripped = key.replace(/^[a-z]{2,4}\./i, '').replace(/[_-]+/g, ' ').trim();
+          if (!stripped) return 'Nhân Sĩ';
+          return stripped.split(/\s+/).map((w) => w ? (w.charAt(0).toUpperCase() + w.slice(1)) : '').join(' ');
+        }
+        return key;
+      };
+
+      const getBtNpcRoleLabel = (npc, ttRef) => {
         if (!npc || typeof npc !== 'object') return 'Quân Doanh';
         if (npc.chuaGap !== true) return 'Cố Nhân';
-        const tl = String(npc.theLuc || '').trim();
-        return tl || 'Nhân Sĩ';
+        const resolved = resolveBtFactionLabel(npc.theLuc, ttRef);
+        return resolved || 'Nhân Sĩ';
+      };
+
+      const ensureBtNpcBoard = (runObj, sessionKey, playerCg = 2) => {
+        const r = runObj || safeState(tt)?.run;
+        const bt = ensureBachDangState(r);
+        const sk = String(sessionKey || '').trim() || 'default';
+        if (!bt.npcBoard || typeof bt.npcBoard !== 'object' || bt.npcBoard.sessionKey !== sk || !bt.npcBoard.entries || typeof bt.npcBoard.entries !== 'object') {
+          bt.npcBoard = { sessionKey: sk, entries: {}, lastSimAt: 0 };
+        }
+        const roster = ensureBtWorldRoster(r, sk, playerCg);
+        const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : {};
+        const syncSide = (ids, fac) => {
+          if (!Array.isArray(ids)) return;
+          for (const id of ids) {
+            const n = npcMap[id];
+            if (!n || n.song !== true || Number(n.canhGioi) < 2) continue;
+            if (!bt.npcBoard.entries[id]) {
+              bt.npcBoard.entries[id] = {
+                faction: fac,
+                name: String(n.ten || 'Nhân Sĩ'),
+                realm: Math.max(2, Math.round(Number(n.canhGioi) || 2)),
+                role: getBtNpcRoleLabel(n, tt),
+                score: 0,
+                wins: 0,
+                matches: 0,
+                streak: 0,
+              };
+            } else {
+              bt.npcBoard.entries[id].name = String(n.ten || bt.npcBoard.entries[id].name || 'Nhân Sĩ');
+              bt.npcBoard.entries[id].role = getBtNpcRoleLabel(n, tt);
+            }
+          }
+        };
+        syncSide(roster?.A, 'A');
+        syncSide(roster?.B, 'B');
+        return bt.npcBoard;
+      };
+
+      const simulateBtNpcSkirmishes = (runObj, sessionKey, playerCg = 2, rounds = 1) => {
+        const r = runObj || safeState(tt)?.run;
+        const board = ensureBtNpcBoard(r, sessionKey, playerCg);
+        const roster = ensureBtWorldRoster(r, sessionKey, playerCg);
+        const npcMap = (r && r.npc && typeof r.npc === 'object') ? r.npc : {};
+        const liveA = (roster?.A || []).filter((id) => npcMap[id] && npcMap[id].song === true && Number(npcMap[id].canhGioi) >= 2 && board.entries[id]);
+        const liveB = (roster?.B || []).filter((id) => npcMap[id] && npcMap[id].song === true && Number(npcMap[id].canhGioi) >= 2 && board.entries[id]);
+        if (!liveA.length || !liveB.length) return board;
+        const nRounds = Math.max(1, Math.min(8, Math.round(Number(rounds) || 1)));
+        for (let rd = 0; rd < nRounds; rd++) {
+          const pairs = Math.min(liveA.length, liveB.length, 6);
+          for (let p = 0; p < pairs; p++) {
+            const idA = liveA[Math.floor(Math.random() * liveA.length)];
+            const idB = liveB[Math.floor(Math.random() * liveB.length)];
+            const eA = board.entries[idA];
+            const eB = board.entries[idB];
+            if (!eA || !eB) continue;
+            const diff = Math.max(-3, Math.min(3, (eA.realm || 2) - (eB.realm || 2)));
+            const winProbA = 0.5 + diff * 0.08;
+            const aWins = Math.random() < winProbA;
+            const w = aWins ? eA : eB;
+            const l = aWins ? eB : eA;
+            w.matches += 1;
+            w.wins += 1;
+            w.streak += 1;
+            w.score += 14 + Math.min(6, w.streak);
+            l.matches += 1;
+            l.streak = 0;
+            l.score += 4;
+          }
+        }
+        board.lastSimAt = Date.now();
+        return board;
+      };
+
+      const getBtNpcBoardTotals = (board) => {
+        let scoreA = 0;
+        let scoreB = 0;
+        let countA = 0;
+        let countB = 0;
+        const entries = board?.entries || {};
+        for (const e of Object.values(entries)) {
+          if (!e) continue;
+          const sc = Math.max(0, Math.round(Number(e.score) || 0));
+          if (e.faction === 'A') { scoreA += sc; countA++; }
+          else { scoreB += sc; countB++; }
+        }
+        return { scoreA, scoreB, countA, countB };
       };
 
       const BT_MAX_KARMA_LOSS_PER_SESSION = -12;
@@ -4878,7 +5369,258 @@
         return `Nhân quả: ${nm} (${deltaTxt}${dpChanged ? `, ${dpChanged}` : ''}).`;
       };
 
+      const readBtPatchMod = (modulePath) => {
+        try {
+          const entry = globalThis.__tuTienPatch?.[modulePath];
+          if (!entry || typeof entry[1] !== 'function') return null;
+          const names = String(entry[0] || '').split(',').map((x) => x.trim());
+          const vals = entry[1]();
+          const out = {};
+          for (let i = 0; i < names.length; i++) out[names[i]] = vals[i];
+          return out;
+        } catch {
+          return null;
+        }
+      };
+
+      const stopBtNativeWatch = () => {
+        if (btState.nativeWatchTimer) {
+          clearInterval(btState.nativeWatchTimer);
+          btState.nativeWatchTimer = null;
+        }
+      };
+
+      const buildBtNativeOpponentSpec = ({
+        oppName,
+        oppCg,
+        oppTieuCg = 0,
+        oppCombatSnap = null,
+        oppSnapshot = null,
+        defender = null,
+        baseFighter = null,
+        roleLabel = '',
+      } = {}) => {
+        const cg = Math.max(2, Math.min(12, Math.round(Number(oppCg) || Number(baseFighter?.canhGioi) || 2)));
+        const tieuCg = Math.max(0, Math.min(3, Math.round(Number(oppTieuCg) || 0)));
+        const safeRole = roleLabel && !/^dd\./i.test(String(roleLabel).trim())
+          ? String(roleLabel).trim()
+          : (roleLabel ? resolveBtFactionLabel(roleLabel, tt) : '');
+        const cleanBaseName = String(oppName || baseFighter?.ten || 'Địch thủ').trim();
+        const displayName = safeRole && !cleanBaseName.includes(`(${safeRole})`)
+          ? `${cleanBaseName} (${safeRole})`
+          : cleanBaseName;
+
+        const maxHpRaw = Number(oppCombatSnap?.maxHp ?? baseFighter?.khiHuyetToiDa ?? (140 + 60 * cg + 15 * cg * cg));
+        const maxHp = Number.isFinite(maxHpRaw) && maxHpRaw > 0 ? Math.max(120, Math.round(maxHpRaw)) : 260;
+
+        const guardRaw = Number(oppCombatSnap?.guard ?? baseFighter?.hoThe ?? 0.14);
+        const hoThe = Number.isFinite(guardRaw) ? Math.max(0, Math.min(0.45, guardRaw)) : 0.14;
+
+        const spdRaw = Number(oppCombatSnap?.speed ?? baseFighter?.toc ?? (8 + 2 * cg));
+        const toc = Number.isFinite(spdRaw) && spdRaw > 0 ? Math.max(5, Math.round(spdRaw)) : (8 + 2 * cg);
+
+        const spRaw = Number(oppCombatSnap?.spellPower ?? baseFighter?.spellPower ?? (14 + 10 * cg));
+        const spellPower = Number.isFinite(spRaw) && spRaw > 0 ? Math.max(8, Math.round(spRaw)) : (14 + 10 * cg);
+
+        const llMaxRaw = Number(oppCombatSnap?.spiritMax ?? baseFighter?.linhLucToiDa ?? (40 + 18 * cg));
+        const linhLucToiDa = Number.isFinite(llMaxRaw) && llMaxRaw > 0 ? Math.max(30, Math.round(llMaxRaw)) : 60;
+
+        const llTurnRaw = Number(oppCombatSnap?.spiritPerTurn ?? baseFighter?.linhLucMoiLuot ?? (8 + 3 * cg));
+        const linhLucMoiLuot = Number.isFinite(llTurnRaw) && llTurnRaw > 0 ? Math.max(6, Math.round(llTurnRaw)) : 12;
+
+        const thanThucRaw = Number(baseFighter?.thanThuc ?? (8 + cg * 2));
+        const thanThuc = Number.isFinite(thanThucRaw) && thanThucRaw >= 0 ? Math.round(thanThucRaw) : 10;
+
+        const he = (Array.isArray(baseFighter?.he) && baseFighter.he.length) ? [...baseFighter.he] : ['thuy'];
+        const chieu = (Array.isArray(baseFighter?.chieu) && baseFighter.chieu.length)
+          ? (typeof structuredClone === 'function' ? structuredClone(baseFighter.chieu) : JSON.parse(JSON.stringify(baseFighter.chieu)))
+          : [
+            { id: 'bt_truy_kich', ten: 'Truy Kích Thủy Tiễn', dang: 'cong', he: he[0], uy: 1.0, phi: 0, hoi: 0 },
+            { id: 'bt_tram_hai', ten: 'Trảm Hải Kích', dang: 'cong', he: he[0], uy: 1.28, phi: Math.max(6, Math.round(linhLucMoiLuot * 0.8)), hoi: 1 },
+          ];
+
+        const base = baseFighter && typeof baseFighter === 'object' ? baseFighter : {};
+        const snapSrc = (oppSnapshot && typeof oppSnapshot === 'object')
+          ? oppSnapshot
+          : ((defender?.snapshot && typeof defender.snapshot === 'object') ? defender.snapshot : null);
+        const gearSrc = Array.isArray(snapSrc?.gear)
+          ? snapSrc.gear
+          : (Array.isArray(oppCombatSnap?.gear) ? oppCombatSnap.gear : null);
+        const doDungSrc = Array.isArray(snapSrc?.doDung)
+          ? snapSrc.doDung
+          : (Array.isArray(oppCombatSnap?.doDung) ? oppCombatSnap.doDung : null);
+        const petsSrc = Array.isArray(snapSrc?.pets)
+          ? snapSrc.pets
+          : (Array.isArray(oppCombatSnap?.pets) ? oppCombatSnap.pets : null);
+        const bagSrc = (snapSrc?.bag && typeof snapSrc.bag === 'object' && !Array.isArray(snapSrc.bag))
+          ? snapSrc.bag
+          : ((oppCombatSnap?.bag && typeof oppCombatSnap.bag === 'object' && !Array.isArray(oppCombatSnap.bag))
+            ? oppCombatSnap.bag
+            : null);
+
+        const spec = {
+          ...base,
+          ten: displayName,
+          canhGioi: cg,
+          tieuCanhGioi: tieuCg,
+          bac: cg * 4 + tieuCg,
+          he,
+          chung: base.chung || 'nhan',
+          khiHuyetToiDa: maxHp,
+          hoThe,
+          toc,
+          spellPower,
+          linhLucToiDa,
+          linhLucMoiLuot,
+          thanThuc,
+          chieu,
+          gear: gearSrc ? [...gearSrc] : [],
+          doDung: doDungSrc
+            ? doDungSrc.map((x) => (x && typeof x === 'object' ? { ...x } : x))
+            : (Array.isArray(baseFighter?.doDung) ? [...baseFighter.doDung] : []),
+        };
+        if (petsSrc) {
+          spec.pets = [...petsSrc];
+        }
+        if (bagSrc) {
+          spec.bag = { ...bagSrc };
+        }
+        return spec;
+      };
+
+      const watchBtNativeFightEnd = (pending, getTranFn, onSettle, intervalMs = 250) => {
+        stopBtNativeWatch();
+        let settled = false;
+        let sawTran = Boolean(typeof getTranFn === 'function' ? getTranFn() : null);
+        let timerId = null;
+
+        const finish = (won, outcome) => {
+          if (settled) return;
+          settled = true;
+          if (timerId) {
+            clearInterval(timerId);
+            timerId = null;
+          }
+          if (btState.nativeWatchTimer) {
+            clearInterval(btState.nativeWatchTimer);
+            btState.nativeWatchTimer = null;
+          }
+          if (typeof onSettle === 'function') {
+            onSettle({ won: Boolean(won), outcome: String(outcome || ''), pending });
+          }
+        };
+
+        timerId = setInterval(() => {
+          const tran = typeof getTranFn === 'function' ? getTranFn() : null;
+          if (tran) sawTran = true;
+          const res = tran?.ketThuc;
+          if (res === 'thang' || res === 'ban_thang') {
+            finish(true, res);
+            return;
+          }
+          if (res === 'thua' || res === 'ban_thua') {
+            finish(false, res);
+            return;
+          }
+          if (!tran && sawTran) {
+            finish(false, 'retreat');
+          }
+        }, Math.max(50, Number(intervalMs) || 250));
+        btState.nativeWatchTimer = timerId;
+
+        return () => {
+          settled = true;
+          if (timerId) {
+            clearInterval(timerId);
+            timerId = null;
+          }
+          if (btState.nativeWatchTimer) {
+            clearInterval(btState.nativeWatchTimer);
+            btState.nativeWatchTimer = null;
+          }
+        };
+      };
+
+      const tryStartBtNativeFight = ({ pending, oppName, oppCg, oppTieuCg, oppCombatSnap, oppSnapshot = null, defender = null, roleLabel, oppTag }) => {
+        try {
+          const game = tt?.game;
+          const st = safeState(tt);
+          if (!game || typeof game.pvpRun !== 'function' || !st?.run || st.run.ketThuc) return false;
+          if (st.run.tran) {
+            setBtNotice('Hãy kết thúc trận đang giao chiến trước khi vào Bạch Đằng Thủy Chiến.');
+            renderBtModal();
+            return true;
+          }
+          const fighterMod = readBtPatchMod('core/pvp/fighter');
+          const combatMod = readBtPatchMod('core/combat/combat');
+          if (!fighterMod || typeof fighterMod.startPvp !== 'function' || !combatMod || typeof combatMod.hanhDongTran !== 'function') {
+            return false;
+          }
+          let baseFighter = null;
+          if (typeof fighterMod.fighterOf === 'function' && st.content) {
+            try {
+              baseFighter = fighterMod.fighterOf(st.run.nhanVat, st.content);
+            } catch {
+              baseFighter = null;
+            }
+          }
+          const oppSpec = buildBtNativeOpponentSpec({
+            oppName,
+            oppCg,
+            oppTieuCg,
+            oppCombatSnap,
+            oppSnapshot,
+            defender,
+            baseFighter,
+            roleLabel,
+          });
+          btOverlay.classList.remove('open');
+          game.pvpRun((gState) => {
+            const btRules = {
+              pills: true,
+              talismans: true,
+              source: 'own',
+              ownKinds: 6,
+              ownCopies: 5,
+              maxRounds: 30,
+              pressure: true,
+              familiars: true,
+            };
+            const myBag = (gState.run?.nhanVat?.tuiDo && typeof gState.run.nhanVat.tuiDo === 'object')
+              ? { ...gState.run.nhanVat.tuiDo }
+              : {};
+            fighterMod.startPvp(gState, oppSpec, myBag, 'local', btRules);
+            combatMod.hanhDongTran(gState, { loai: 'giao_chien' });
+            if (Array.isArray(gState.run?.tran?.nhatKy)) {
+              gState.run.tran.nhatKy.unshift(`Khai chiến Bạch Đằng Thủy Chiến: đối đầu ${oppName}${oppTag}.`);
+            }
+          });
+          watchBtNativeFightEnd(pending, () => safeState(tt)?.run?.tran, ({ won, outcome }) => {
+            const curRun = safeState(tt)?.run;
+            const karmaOutcome = won ? 'win' : (outcome === 'retreat' ? 'retreat' : 'loss');
+            const karmaLine = applyBtWorldNpcKarma(curRun, pending, karmaOutcome);
+            submitBtMatchResult(pending, won);
+            const pCgNow = Math.max(2, Math.round(Number(curRun?.nhanVat?.canhGioi ?? pending?.playerCg ?? 2)));
+            simulateBtNpcSkirmishes(curRun, pending?.sessionKey || '', pCgNow, 1);
+            const resText = won
+              ? `Chiến thắng ${oppName} tại Bạch Đằng Thủy Chiến! Đang gửi chiến báo...`
+              : (outcome === 'retreat'
+                ? `Đạo hữu đã rút lui khỏi trận giao đấu với ${oppName}.`
+                : `Bại trận trước ${oppName}. Đang gửi chiến báo...`);
+            setBtNotice(karmaLine ? `${resText} ${karmaLine}` : resText);
+            btState.tab = 'battle';
+            btOverlay.classList.add('open');
+            renderBtModal();
+          }, 250);
+          return true;
+        } catch {
+          btOverlay?.classList?.add('open');
+          return false;
+        }
+      };
+
       const startBtLocalFight = (matchData) => {
+        stopBtAutoBattle();
         const run = safeState(tt)?.run;
         const mySnap = readPlayerSnapshot(true);
         const myCg = Math.max(2, Math.round(Number(run?.nhanVat?.canhGioi ?? mySnap?.realm ?? 2)));
@@ -4897,10 +5639,10 @@
               ...def,
               name: worldNpcPick.npc.ten || def.name,
               realm: Math.max(2, Math.round(Number(worldNpcPick.npc.canhGioi) || def.realm || myCg)),
-            });
+            }, mySnap.combat);
             bt.lastWorldNpcId = worldNpcPick.npcId;
           } else {
-            oppSnap = buildBtNpcCombatSnap(def);
+            oppSnap = buildBtNpcCombatSnap(def, mySnap.combat);
           }
         }
 
@@ -4922,9 +5664,12 @@
           tempGuard: 0,
           cd: {},
         };
-        const oppTag = worldNpcPick
-          ? ` (${getBtNpcRoleLabel(worldNpcPick.npc)})`
-          : (usedNpcFallback ? ' (Quân Doanh)' : ' (Hư Ảnh Đạo Hữu)');
+        const roleLabel = worldNpcPick
+          ? getBtNpcRoleLabel(worldNpcPick.npc, tt)
+          : (usedNpcFallback ? 'Quân Doanh' : 'Hư Ảnh Đạo Hữu');
+        const oppTag = ` (${roleLabel})`;
+        const oppCg = Math.max(2, Math.round(Number(worldNpcPick?.npc?.canhGioi ?? def.realm ?? myCg)));
+        const oppTieuCg = Math.max(0, Math.min(3, Math.round(Number(worldNpcPick?.npc?.tieuCanhGioi ?? 0))));
         bt.pendingMatch = {
           matchId: matchData.matchId,
           matchToken: matchData.matchToken,
@@ -4935,6 +5680,19 @@
           worldNpcId: worldNpcPick ? worldNpcPick.npcId : null,
           playerCg: myCg,
         };
+        if (tryStartBtNativeFight({
+          pending: bt.pendingMatch,
+          oppName: opp.name,
+          oppCg,
+          oppTieuCg,
+          oppCombatSnap: opp.combat,
+          oppSnapshot: normalizedShadow,
+          defender: def,
+          roleLabel,
+          oppTag,
+        })) {
+          return;
+        }
         btState.activeFight = {
           match: bt.pendingMatch,
           me,
@@ -4948,9 +5706,29 @@
         renderBtModal();
       };
 
+      const startBtAutoBattle = () => {
+        const f = btState.activeFight;
+        if (!f || f.ended) { stopBtAutoBattle(); return; }
+        if (btState.autoTimer) clearInterval(btState.autoTimer);
+        btState.autoBattle = true;
+        btState.autoTimer = setInterval(() => {
+          const cur = btState.activeFight;
+          if (!cur || cur.ended || !btOverlay.classList.contains('open')) {
+            stopBtAutoBattle();
+            if (btOverlay.classList.contains('open')) renderBtModal();
+            return;
+          }
+          const sks = (cur.me.combat.skills || []).slice(0, 3)
+            .filter((s) => cur.me.spirit >= (s.cost || 0))
+            .sort((a, b) => (Number(b.dmg) || 0) - (Number(a.dmg) || 0));
+          runBtFightTurn(sks.length ? sks[0] : 'gather');
+        }, 650);
+        renderBtModal();
+      };
+
       const runBtFightTurn = (choice) => {
         const f = btState.activeFight;
-        if (!f || f.ended) return;
+        if (!f || f.ended) { stopBtAutoBattle(); return; }
         const doStrike = (atk, def, mode) => {
           if (mode === 'gather') {
             const gain = Math.max(10, Math.round((atk.combat.spiritPerTurn || 10) * 1.4));
@@ -4984,6 +5762,7 @@
           if (doStrike(atk, def, act)) {
             f.ended = true;
             f.win = who === 'me';
+            stopBtAutoBattle();
             f.log.push(f.win ? `Toàn thắng! ${def.name} đã bị đánh lui.` : `Thất thế! Đạo hữu cần tạm lui dưỡng thương.`);
             const karmaLine = applyBtWorldNpcKarma(safeState(tt)?.run, f.match, f.win ? 'win' : 'loss');
             if (karmaLine) f.log.push(karmaLine);
@@ -5046,11 +5825,17 @@
         btBody.appendChild(myStatBox);
 
         if (btState.tab === 'battle') {
+          const pCg = Math.max(2, Math.round(Number(nv?.canhGioi ?? 2)));
+          const npcBoard = ensureBtNpcBoard(run, sessionKey, pCg);
+          if (phase === 'battle' && (!npcBoard.lastSimAt || (Date.now() - npcBoard.lastSimAt) > 15000)) {
+            simulateBtNpcSkirmishes(run, sessionKey, pCg, npcBoard.lastSimAt ? 1 : 3);
+          }
+          const npcTotals = getBtNpcBoardTotals(npcBoard);
           const campBox = document.createElement('div');
           campBox.className = 'nv-bt-box';
-          const scoreA = Number(status?.campaign?.score_a) || 0;
-          const scoreB = Number(status?.campaign?.score_b) || 0;
-          campBox.innerHTML = `<div style="font-size:11.5px;color:#665138;margin-bottom:6px">Lịch mở: <b>11:00–11:10</b> & <b>20:00–20:10</b> (giờ Việt Nam) · Trạng thái: <b>${phaseLabel}</b></div>`;
+          const scoreA = (Number(status?.campaign?.score_a) || 0) + npcTotals.scoreA;
+          const scoreB = (Number(status?.campaign?.score_b) || 0) + npcTotals.scoreB;
+          campBox.innerHTML = `<div style="font-size:11.5px;color:#665138;margin-bottom:6px">Lịch mở: <b>11:00–11:10</b> & <b>21:00–21:10</b> (giờ Việt Nam) · Trạng thái: <b>${phaseLabel}</b></div>`;
           const sc = document.createElement('div');
           sc.className = 'nv-bt-scores';
           const left = document.createElement('div');
@@ -5064,7 +5849,7 @@
           sc.appendChild(mid);
           sc.appendChild(right);
           campBox.appendChild(sc);
-          const curRoster = ensureBtWorldRoster(run, sessionKey, Math.max(2, Math.round(Number(nv?.canhGioi ?? 2))));
+          const curRoster = ensureBtWorldRoster(run, sessionKey, pCg);
           const liveCnt = countLiveBtRoster(run, curRoster);
           const rosterLine = document.createElement('div');
           rosterLine.style.cssText = 'font-size:11px;color:#665138;margin-top:6px;text-align:center;';
@@ -5083,6 +5868,14 @@
             const f = btState.activeFight;
             const fBox = document.createElement('div');
             fBox.className = 'nv-bt-box';
+            const turnEl = document.createElement('div');
+            turnEl.className = 'nv-bt-turn';
+            turnEl.textContent = f.ended
+              ? `Trận đấu kết thúc sau ${f.turn} lượt · ${f.win ? 'Đại thắng!' : 'Thất thế!'}`
+              : (btState.autoBattle
+                ? `Lượt ${f.turn} · Đang tự động giao chiến...`
+                : `Lượt ${f.turn} · Đến lượt đạo hữu`);
+            fBox.appendChild(turnEl);
             const mkBar = (p, isE) => {
               const w = document.createElement('div');
               const pct = Math.max(0, Math.min(100, Math.round((p.hp / Math.max(1, p.combat.maxHp)) * 100)));
@@ -5119,7 +5912,7 @@
                 const sb = document.createElement('button');
                 sb.type = 'button';
                 sb.className = 'nv-bt-btn';
-                sb.disabled = f.me.spirit < (sk.cost || 0);
+                sb.disabled = btState.autoBattle || f.me.spirit < (sk.cost || 0);
                 sb.textContent = `${sk.name} (${sk.cost || 0} LL)`;
                 sb.addEventListener('click', () => runBtFightTurn(sk));
                 acts.appendChild(sb);
@@ -5127,15 +5920,30 @@
               const gb = document.createElement('button');
               gb.type = 'button';
               gb.className = 'nv-bt-btn ghost';
+              gb.disabled = btState.autoBattle;
               gb.textContent = 'Tụ khí';
               gb.addEventListener('click', () => runBtFightTurn('gather'));
               acts.appendChild(gb);
+              const autoBtn = document.createElement('button');
+              autoBtn.type = 'button';
+              autoBtn.className = `nv-bt-btn${btState.autoBattle ? ' active' : ' ghost'}`;
+              autoBtn.textContent = btState.autoBattle ? 'Dừng tự động' : 'Tự động';
+              autoBtn.addEventListener('click', () => {
+                if (btState.autoBattle) {
+                  stopBtAutoBattle();
+                  renderBtModal();
+                } else {
+                  startBtAutoBattle();
+                }
+              });
+              acts.appendChild(autoBtn);
               const fleeBtn = document.createElement('button');
               fleeBtn.type = 'button';
               fleeBtn.className = 'nv-bt-btn ghost';
               fleeBtn.textContent = 'Rút lui';
               fleeBtn.addEventListener('click', () => {
                 if (f.ended) return;
+                stopBtAutoBattle();
                 f.ended = true;
                 f.win = false;
                 f.log.push('Đạo hữu chủ động rút lui khỏi chiến trận để dưỡng thương.');
@@ -5158,7 +5966,15 @@
           statusBtn.type = 'button';
           statusBtn.className = 'nv-bt-btn ghost';
           statusBtn.textContent = 'Cập nhật chiến báo';
-          statusBtn.addEventListener('click', () => sendBtReq({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() }));
+          statusBtn.addEventListener('click', () => {
+            const nowMs = Date.now();
+            if (phase === 'battle' && (nowMs - (npcBoard.lastSimAt || 0)) > 15000) {
+              npcBoard.lastSimAt = nowMs;
+              simulateBtNpcSkirmishes(safeState(tt)?.run, sessionKey, pCg, 1);
+            }
+            sendBtReq({ type: 'bt_status', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
+            renderBtModal();
+          });
 
           const signupBtn = document.createElement('button');
           signupBtn.type = 'button';
@@ -5171,14 +5987,22 @@
             sendBtReq({ type: 'bt_signup', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), name: snap.name, realm: gate.cg, snapshot: snap });
           });
 
+          const isBattleOpen = phase === 'battle' || phase === 'offline';
           const findBtn = document.createElement('button');
           findBtn.type = 'button';
           findBtn.className = 'nv-bt-btn';
           findBtn.setAttribute('data-nv-bt-find', '1');
-          findBtn.disabled = !gate.ok || cdMs > 0 || Boolean(btState.activeFight && !btState.activeFight.ended);
-          findBtn.textContent = cdMs > 0 ? `Đánh tiếp (${(cdMs / 1000).toFixed(1)}s)` : (bt.matchesTotal > 0 ? 'Đánh tiếp' : 'Tìm trận');
+          findBtn.disabled = !gate.ok || !isBattleOpen || cdMs > 0 || Boolean(btState.activeFight && !btState.activeFight.ended);
+          if (!isBattleOpen) {
+            findBtn.textContent = 'Chờ đợt kế';
+            findBtn.title = 'Chiến trường mở lúc 11:00–11:10 & 21:00–21:10 (giờ Việt Nam).';
+          } else {
+            findBtn.textContent = cdMs > 0 ? `Đánh tiếp (${(cdMs / 1000).toFixed(1)}s)` : (bt.matchesTotal > 0 ? 'Đánh tiếp' : 'Tìm trận');
+          }
           findBtn.addEventListener('click', () => {
             if (!gate.ok) { setBtNotice(gate.message); return; }
+            if (!isBattleOpen) { setBtNotice('Chiến trường hiện chưa trong giờ giao tranh (11:00–11:10 & 21:00–21:10).'); return; }
+            stopBtAutoBattle();
             btState.activeFight = null;
             sendBtReq({ type: 'bt_find_match', playerId: getBtPlayerId(), playerToken: getBtPlayerToken() });
           });
@@ -5215,7 +6039,31 @@
           btnRow.appendChild(claimBtn);
           btBody.appendChild(btnRow);
         } else if (btState.tab === 'rank') {
-          const rows = Array.isArray(status?.leaderboardTop10) ? status.leaderboardTop10 : [];
+          const pCg = Math.max(2, Math.round(Number(nv?.canhGioi ?? 2)));
+          const npcBoard = ensureBtNpcBoard(run, sessionKey, pCg);
+          if (!npcBoard.lastSimAt) simulateBtNpcSkirmishes(run, sessionKey, pCg, 3);
+          const realRows = (Array.isArray(status?.leaderboardTop10) ? status.leaderboardTop10 : []).map((r) => ({
+            name: String(r.name || 'Vô danh'),
+            sub: '',
+            faction: r.faction === 'A' ? 'A' : 'B',
+            score: Math.max(0, Math.round(Number(r.rankScore) || 0)),
+            streak: Math.max(0, Math.round(Number(r.streak) || 0)),
+            bountyActive: Boolean(r.bountyActive),
+          }));
+          const npcRows = Object.values(npcBoard.entries || {})
+            .filter((e) => e && e.score > 0)
+            .map((e) => ({
+              name: String(e.name || 'Nhân Sĩ'),
+              sub: String(e.role || ''),
+              faction: e.faction === 'A' ? 'A' : 'B',
+              score: Math.max(0, Math.round(Number(e.score) || 0)),
+              streak: Math.max(0, Math.round(Number(e.streak) || 0)),
+              bountyActive: (Number(e.streak) || 0) >= 3,
+            }));
+          const rows = [...realRows, ...npcRows]
+            .sort((a, b) => b.score - a.score || b.streak - a.streak)
+            .slice(0, 20)
+            .map((r, idx) => ({ ...r, rank: idx + 1 }));
           const box = document.createElement('div');
           box.className = 'nv-bt-box';
           if (!rows.length) {
@@ -5238,19 +6086,25 @@
               const tdRank = document.createElement('td');
               tdRank.textContent = `#${r.rank}`;
               const tdName = document.createElement('td');
-              tdName.textContent = String(r.name || 'Vô danh');
+              tdName.textContent = r.name;
               if (r.bountyActive) {
                 const sp = document.createElement('span');
                 sp.className = 'nv-bt-bounty';
                 sp.textContent = 'Thưởng Đầu';
                 tdName.appendChild(sp);
               }
+              if (r.sub) {
+                const subEl = document.createElement('span');
+                subEl.className = 'nv-bt-board-sub';
+                subEl.textContent = r.sub;
+                tdName.appendChild(subEl);
+              }
               const tdFac = document.createElement('td');
               tdFac.textContent = r.faction === 'A' ? 'Đại Việt' : 'Nam Hải';
               const tdScore = document.createElement('td');
-              tdScore.textContent = String(r.rankScore || 0);
+              tdScore.textContent = String(r.score);
               const tdStreak = document.createElement('td');
-              tdStreak.textContent = String(r.streak || 0);
+              tdStreak.textContent = String(r.streak);
               tr.appendChild(tdRank);
               tr.appendChild(tdName);
               tr.appendChild(tdFac);
@@ -5373,6 +6227,10 @@
             if (Number(data.cooldownMs) > 0) startBtCooldown(Number(data.cooldownMs));
             if (data.campaign && btState.status) btState.status.campaign = data.campaign;
             if (data.signup && btState.status) btState.status.mySignup = data.signup;
+            const runNow = safeState(tt)?.run;
+            const pCgNow = Math.max(2, Math.round(Number(runNow?.nhanVat?.canhGioi ?? 2)));
+            const skNow = btState.status?.sessionKey || bt.roster?.sessionKey || '';
+            simulateBtNpcSkirmishes(runNow, skNow, pCgNow, 1);
             setBtNotice(data.result === 'win'
               ? `Chiến công đã ghi! +${delta} Điểm Chiến Trường (Liên trảm ${data.score?.newStreak || 0}).`
               : `Đã ghi nhận trận chiến! +${delta} Điểm an ủi.`);
@@ -5429,8 +6287,16 @@
         e.stopPropagation();
         openBtModal('battle');
       });
-      btCloseBtn.addEventListener('click', () => btOverlay.classList.remove('open'));
-      btOverlay.addEventListener('click', (e) => { if (e.target === btOverlay) btOverlay.classList.remove('open'); });
+      btCloseBtn.addEventListener('click', () => {
+        stopBtAutoBattle();
+        btOverlay.classList.remove('open');
+      });
+      btOverlay.addEventListener('click', (e) => {
+        if (e.target === btOverlay) {
+          stopBtAutoBattle();
+          btOverlay.classList.remove('open');
+        }
+      });
 
       try {
         tt.__nvOpenBachDang = openBtModal;
@@ -5444,6 +6310,15 @@
           pickOpponent: pickBtWorldNpcOpponent,
           applyKarma: applyBtWorldNpcKarma,
           buildNpcSnap: buildBtNpcCombatSnap,
+          resolveFactionLabel: resolveBtFactionLabel,
+          getNpcRoleLabel: getBtNpcRoleLabel,
+          simulateNpcSkirmishes: simulateBtNpcSkirmishes,
+          getNpcBoardTotals: getBtNpcBoardTotals,
+          stopAutoBattle: stopBtAutoBattle,
+          buildNativeOpponentSpec: buildBtNativeOpponentSpec,
+          watchNativeFightEnd: watchBtNativeFightEnd,
+          tryStartNativeFight: tryStartBtNativeFight,
+          stopNativeWatch: stopBtNativeWatch,
         };
       } catch {}
       /* === BACH_DANG_V170_END === */
@@ -5525,6 +6400,8 @@
         btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
         closeMenu();
         if (willOpen) {
+          unreadChatCount = 0;
+          updateUnreadBadge();
           positionPanelBelowHud();
           if (!connected && !ws) connect();
           renderMessages();
@@ -6041,6 +6918,47 @@
           {
             label: 'Kế thừa trọn vẹn trò chơi & bản cập nhật mới: ',
             text: 'bản mở rộng giữ nguyên và tương thích đầy đủ với các tính năng sẵn có. Khi trò chơi có cập nhật nội dung hay tính năng mới, bạn vẫn tiếp tục tận hưởng trọn vẹn song song với toàn bộ thế giới Nam Việt Châu.',
+          },
+        ]);
+      }));
+
+      pane.appendChild(makeSection('Cẩm nang cách chơi (v1.0.0 → v1.7.1)', false, (body) => {
+        addBullets(body, [
+          {
+            label: 'Bản đồ Nam Việt & Khởi đầu (v1.0.0 → v1.7.0): ',
+            text: '5 vùng liền mạch (Đại Việt Cổ Quốc, Hoan Châu Thuận Hóa, Đại Ngàn Tây Nguyên, Gia Định Cửu Long, Nam Hải Hải Đảo) nối qua 12 tuyến hải trình tới Hoàng Sa – Trường Sa. Vùng xuất phát Phàm Nhân đã được cân bằng thông thoáng để đạo hữu mới yên tâm rèn luyện, tích lũy Linh thạch quanh thôn, trấn, thành, kinh đô rồi mở rộng hành trình khi đủ tu vi.',
+          },
+          {
+            label: 'Nhiệm vụ, Kỳ ngộ & Chuỗi cốt truyện: ',
+            text: '607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ) và 113 chuỗi nhiệm vụ rải khắp kinh đô, phường thị, tông môn, bí cảnh, di tích và hải đảo. Khi du ngoạn, bế quan hoặc dự lễ hội vùng miền (Đêm Dài, Đăng hội Lưu Liên, Hội Rước Thần, Triều Khư), bạn sẽ gặp các cơ duyên nhận Linh thạch, Tu vi, đan dược, phù lục và công pháp.',
+          },
+          {
+            label: 'Boss Hoàng Kim & Săn bảo vật: ',
+            text: '104 Boss Hoàng Kim và 264 kẻ địch riêng trấn giữ các vùng đất và hải vực. Hãy xem kỹ cảnh giới khu vực, chuẩn bị pháp khí, đan dược hồi phục, phù lục và kinh mạch trước khi khiêu chiến để săn nguyên liệu hiếm, yêu tài, bí tịch, đan phương và bảo vật quý.',
+          },
+          {
+            label: 'Mục Dã Lão Nhân (Thiên Cơ Lệnh): ',
+            text: '207 nhiệm vụ (thu thập đặc sản, cung ứng đan phù, săn yêu, dò la bí cảnh/địa danh, mật thư đường biển, hộ tống). Nhấn trực tiếp thanh tiến độ trên bản đồ để xem hướng dẫn, hoàn thành theo 12 mốc chuỗi lớn + 2 mốc chu kỳ và đổi 7 món bảo vật riêng.',
+          },
+          {
+            label: 'Cửu Trùng Huyền Tháp: ',
+            text: '3 bậc (Hạ – Trung – Thượng) cùng chế độ vượt tháp vô tận, 7 hệ hộ tháp. Dùng Phá Ải Lệnh để khiêu chiến (thua hoàn trả 1 lệnh), vượt tầng Tinh Anh lẻ (5, 15, 25…) nhận thêm Phá Ải Lệnh; hạ Thủ Lĩnh được chọn 1 trong 3 đạo vận (Kiếm Tâm / Huyền Giáp / Tụ Bảo). Tích Tinh Thạch đổi 15 bảo vật quý ngay trong giao diện tháp.',
+          },
+          {
+            label: 'Sơn Hà Tàng Bảo Đồ: ',
+            text: 'Ghép 4 mảnh chính và 3 mảnh vùng thành 7 bản đồ chia 3 bậc. Dùng đúng bản đồ từ hành trang để dò 90 điểm đào kho báu (kèm 2 loại hạp bảo vật). Mỗi 10 lần khai quật kích hoạt Cơ duyên địa mạch cùng phúc duyên riêng theo 5 vùng Nam Việt.',
+          },
+          {
+            label: 'Ba Đại Cảnh Giới mới & Ba Phẩm Cấp mới: ',
+            text: 'Luyện Hư (thọ 4.500 năm, 12.000 tu vi/tiểu cảnh, đột phá 4% — Hư phẩm), Hợp Thể (thọ 9.000 năm, 32.000 tu vi/tiểu cảnh, đột phá 3% — Đạo phẩm) và Đại Thừa (thọ 18.000 năm, 80.000 tu vi/tiểu cảnh, đột phá 2% — Thượng Tiên phẩm). Tích đủ đan đột phá và mở rộng kinh mạch (117 bộ kinh mạch, dị hỏa, pháp bảo bản mệnh, 70 chiêu thức mới) để vượt Thiên Kiếp Đại Thừa.',
+          },
+          {
+            label: 'Kênh Giang Hồ & Tương tác đạo hữu (v1.2.0 → v1.7.1): ',
+            text: 'Nút Giang Hồ báo số tin chưa đọc (tối đa 99+) khi có tin mới ở kênh chung hoặc mật đàm và tự xóa khi mở xem. Chạm tên đạo hữu để nhắn mật; mời Tỉ thí giao hữu trên lôi đài gốc (nút Tự & Kết lượt, không tốc chiến, không mất đồ/khí huyết/thọ nguyên thật); Mời đội tối đa 3 đồng hành; Trao đổi 2 bước (Sẵn sàng → Trao đổi, cấm giao dịch vật phẩm Bất diệt mang sang kiếp mới); xem Hồ Sơ (Căn cơ & Kinh mạch đồng bộ như trong game).',
+          },
+          {
+            label: 'Bạch Đằng Thủy Chiến & Quân Nhu Doanh (v1.7.0 – v1.7.1): ',
+            text: 'Mở từ Trúc Cơ trở lên, 2 đợt mỗi ngày theo giờ Việt Nam: 11:00–11:10 (mở báo danh 10:55) và 21:00–21:10 (mở báo danh 20:55), hết giờ tự khóa nút thành Chờ đợt kế. Giao chiến trên lôi đài Tỉ thí gốc với đầy đủ công pháp, pháp khí, pháp bảo, kinh mạch, dị hỏa, pháp bảo bản mệnh, ngự thú, khôi lỗi, trùng thú, đan dược và phù lục; bóng đối thủ giữ đủ chiến lực thật. Hai phe có quần hùng 25 vs 25 tự giao chiến, Bảng xếp hạng gộp tối đa 20 vị trí kèm huy hiệu Thưởng Đầu. Nhận Điểm Chiến Trường (300 / 220 / 170 / 110 / 50, cộng 30 điểm cho phe thắng) đổi 49 bảo vật độc quyền tại Quân Nhu Doanh.',
           },
         ]);
       }));
@@ -15145,8 +16063,6 @@ const patchLegacyCountryRefs = (mod) => {
     'ev.mortal_event_snow_guest',
     'ev.mortal_event_snake_shrine',
     'ev.mortal_plot_exam_2',
-    'item.immortal_he_herb_staff',
-    'world.blood_rite_night',
   ];
   const remapCountryId = (val) => (typeof val === 'string' && OLD_COUNTRY_MAP[val] ? OLD_COUNTRY_MAP[val] : val);
   const remapTongMonToken = (val) => {
