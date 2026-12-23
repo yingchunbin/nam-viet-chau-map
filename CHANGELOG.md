@@ -1,3 +1,8 @@
+## v1.7.22 (2026-12-23)
+
+- Sửa 120 lỗi vượt trần hồi chiêu ở cảnh giới thấp (Luyện Khí, Trúc Cơ) trong bộ mảnh kinh mạch bổ sung, đồng thời cân chỉnh lại uy lực và phí linh lực đúng chuẩn.
+- Sửa 10 lỗi hiệu ứng tàn ảnh trên chiêu có hồi chiêu dưới 2 lượt (gồm nhóm bí điển ám sát Hoàng Kim từ Hóa Thần tới Đại Thừa).
+
 ## v1.7.21 (2026-12-23)
 
 - Khắc phục 212 lỗi kiểm định trên 23 tệp vật phẩm:

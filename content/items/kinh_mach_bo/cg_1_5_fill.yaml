@@ -22,9 +22,9 @@
   chieu:
     ten: Thái Sơn Thủ · Kiếm Quyết
     dang: cong
-    uy: 0.77
+    uy: 0.736
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -52,9 +52,9 @@
   chieu:
     ten: Thần Tiêu Chấn · Hộ Thân Kích
     dang: cong
-    uy: 0.79
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -93,9 +93,9 @@
   chieu:
     ten: Tịch Tuyết Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.85
+    uy: 0.709
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -128,9 +128,9 @@
   chieu:
     ten: Hồi Phong Khinh · Hộ Thân Kích
     dang: cong
-    uy: 1.014
+    uy: 0.709
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -165,9 +165,9 @@
   chieu:
     ten: Thâm Uyên Tịch · Kiếm Quyết
     dang: cong
-    uy: 0.8
+    uy: 0.74
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -203,9 +203,9 @@
   chieu:
     ten: Chân Nguyên Huyền · Hộ Thân Kích
     dang: cong
-    uy: 0.77
+    uy: 0.729
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -241,9 +241,9 @@
   chieu:
     ten: Thần Nông Trường · Kiếm Quyết
     dang: cong
-    uy: 1.017
+    uy: 0.732
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -271,9 +271,9 @@
   chieu:
     ten: Thương Hải Lưu · Hộ Thân Kích
     dang: cong
-    uy: 0.922
+    uy: 0.733
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -306,9 +306,9 @@
   chieu:
     ten: Thông Thiên Bản · Kiếm Quyết
     dang: cong
-    uy: 0.74
+    uy: 0.736
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -340,9 +340,9 @@
   chieu:
     ten: Thanh Giang Tụ · Kiếm Quyết
     dang: cong
-    uy: 1.024
+    uy: 0.716
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -376,9 +376,9 @@
   chieu:
     ten: Đan Hỏa Luyện · Hộ Thân Kích
     dang: cong
-    uy: 0.82
+    uy: 0.73
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -405,9 +405,9 @@
   chieu:
     ten: Sơn Tinh Địa · Kiếm Quyết
     dang: cong
-    uy: 0.74
+    uy: 0.722
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -448,9 +448,9 @@
   chieu:
     ten: Thanh Sương Tuyết · Kiếm Quyết
     dang: cong
-    uy: 0.76
+    uy: 0.722
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -490,9 +490,9 @@
   chieu:
     ten: Cuồng Phong Phi · Hộ Thân Kích
     dang: cong
-    uy: 1.001
+    uy: 0.713
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -520,9 +520,9 @@
   chieu:
     ten: Dạ Tức Phệ · Kiếm Quyết
     dang: cong
-    uy: 0.94
+    uy: 0.74
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -557,9 +557,9 @@
   chieu:
     ten: Tinh Thiết Cương · Hộ Thân Kích
     dang: cong
-    uy: 1.054
+    uy: 0.737
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -588,9 +588,9 @@
   chieu:
     ten: Thanh Mộc Tụ · Kiếm Quyết
     dang: cong
-    uy: 0.85
+    uy: 0.73
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -624,9 +624,9 @@
   chieu:
     ten: Thủy Nguyệt Nhu · Hộ Thân Kích
     dang: cong
-    uy: 0.82
+    uy: 0.727
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -665,9 +665,9 @@
   chieu:
     ten: Xích Tiêu Viêm · Kiếm Quyết
     dang: cong
-    uy: 0.78
+    uy: 0.754
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -703,9 +703,9 @@
   chieu:
     ten: Lôi Âm Kinh · Kiếm Quyết
     dang: cong
-    uy: 0.85
+    uy: 0.738
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -739,9 +739,9 @@
   chieu:
     ten: Văn Lang Thông · Kiếm Quyết
     dang: cong
-    uy: 0.9
+    uy: 0.709
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -772,9 +772,9 @@
   chieu:
     ten: Thanh Dương Thảo · Kiếm Quyết
     dang: cong
-    uy: 0.8
+    uy: 0.749
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -802,9 +802,9 @@
   chieu:
     ten: Nhược Thủy Hải · Hộ Thân Kích
     dang: cong
-    uy: 0.929
+    uy: 0.718
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -848,9 +848,9 @@
   chieu:
     ten: Nam Minh Hỏa · Kiếm Quyết
     dang: cong
-    uy: 0.955
+    uy: 0.73
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -888,9 +888,9 @@
   chieu:
     ten: Sương Nguyệt Hàn · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.729
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -918,9 +918,9 @@
   chieu:
     ten: Cửu Phong Thanh · Kiếm Quyết
     dang: cong
-    uy: 0.76
+    uy: 0.736
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -954,9 +954,9 @@
   chieu:
     ten: Trường Xuân Tẩy · Hộ Thân Kích
     dang: cong
-    uy: 0.8
+    uy: 0.749
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -990,9 +990,9 @@
   chieu:
     ten: U Lôi Luân · Hộ Thân Kích
     dang: cong
-    uy: 1.033
+    uy: 0.722
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -1029,9 +1029,9 @@
   chieu:
     ten: Hồi Phong Vũ · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.733
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1066,9 +1066,9 @@
   chieu:
     ten: Thâm Uyên Dạ · Kiếm Quyết
     dang: cong
-    uy: 0.77
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -1105,9 +1105,9 @@
   chieu:
     ten: Chân Nguyên Minh · Hộ Thân Kích
     dang: cong
-    uy: 0.8
+    uy: 0.718
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1137,9 +1137,9 @@
   chieu:
     ten: Phá Quân Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.958
+    uy: 0.762
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -1174,9 +1174,9 @@
   chieu:
     ten: Cổ Thụ Linh · Hộ Thân Kích
     dang: cong
-    uy: 0.962
+    uy: 0.758
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -1213,9 +1213,9 @@
   chieu:
     ten: Hải Triều Long · Kiếm Quyết
     dang: cong
-    uy: 1.014
+    uy: 0.709
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -1248,9 +1248,9 @@
   chieu:
     ten: Hàn Vũ Băng · Kiếm Quyết
     dang: cong
-    uy: 0.75
+    uy: 0.64
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -1286,9 +1286,9 @@
   chieu:
     ten: Tịch Diệt Chú · Kiếm Quyết
     dang: cong
-    uy: 0.84
+    uy: 0.711
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -1317,9 +1317,9 @@
   chieu:
     ten: Càn Khôn Hỗn · Hộ Thân Kích
     dang: cong
-    uy: 0.73
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1351,9 +1351,9 @@
   chieu:
     ten: Chấn Thiên Phá · Kiếm Quyết
     dang: cong
-    uy: 0.74
+    uy: 0.716
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -1391,9 +1391,9 @@
   chieu:
     ten: Hàn Ngọc Tịch · Hộ Thân Kích
     dang: cong
-    uy: 0.81
+    uy: 0.72
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -1423,9 +1423,9 @@
   chieu:
     ten: Bạch Vũ Vô · Kiếm Quyết
     dang: cong
-    uy: 0.92
+    uy: 0.718
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1458,9 +1458,9 @@
   chieu:
     ten: Nguyên Thủy Vô · Kiếm Quyết
     dang: cong
-    uy: 0.955
+    uy: 0.738
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1499,9 +1499,9 @@
   chieu:
     ten: Viêm Hoàng Xích · Hộ Thân Kích
     dang: cong
-    uy: 0.75
+    uy: 0.746
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -1532,9 +1532,9 @@
   chieu:
     ten: Cửu Châu Hậu · Kiếm Quyết
     dang: cong
-    uy: 0.84
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -1569,9 +1569,9 @@
   chieu:
     ten: Cuồng Lôi Đỉnh · Hộ Thân Kích
     dang: cong
-    uy: 0.82
+    uy: 0.724
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -1603,9 +1603,9 @@
   chieu:
     ten: Băng Phách Thái · Kiếm Quyết
     dang: cong
-    uy: 0.79
+    uy: 0.621
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -1638,9 +1638,9 @@
   chieu:
     ten: Hồng Lĩnh Tiêu · Hộ Thân Kích
     dang: cong
-    uy: 1.014
+    uy: 0.709
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1668,9 +1668,9 @@
   chieu:
     ten: Tàng Ảnh Quỷ · Kiếm Quyết
     dang: cong
-    uy: 0.81
+    uy: 0.72
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -1700,9 +1700,9 @@
   chieu:
     ten: Thượng Thanh Tự · Hộ Thân Kích
     dang: cong
-    uy: 0.956
+    uy: 0.731
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -1747,9 +1747,9 @@
   chieu:
     ten: Canh Kim Sát · Hộ Thân Kích
     dang: cong
-    uy: 0.945
+    uy: 0.759
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -1786,9 +1786,9 @@
   chieu:
     ten: Hồi Xuân Cam · Kiếm Quyết
     dang: cong
-    uy: 0.79
+    uy: 0.778
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -1816,9 +1816,9 @@
   chieu:
     ten: Thanh Tiêu Oanh · Kiếm Quyết
     dang: cong
-    uy: 0.937
+    uy: 0.738
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -1849,9 +1849,9 @@
   chieu:
     ten: Quảng Hàn Phong · Hộ Thân Kích
     dang: cong
-    uy: 0.77
+    uy: 0.613
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -1889,9 +1889,9 @@
   chieu:
     ten: Linh Chi Xuân · Hộ Thân Kích
     dang: cong
-    uy: 0.79
+    uy: 0.676
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -1929,9 +1929,9 @@
   chieu:
     ten: Cam Tuyền Thủy · Kiếm Quyết
     dang: cong
-    uy: 0.77
+    uy: 0.724
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -1960,9 +1960,9 @@
   chieu:
     ten: Liệt Hỏa Luân · Hộ Thân Kích
     dang: cong
-    uy: 0.953
+    uy: 0.766
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -1991,9 +1991,9 @@
   chieu:
     ten: Tuyết Ảnh Kim · Hộ Thân Kích
     dang: cong
-    uy: 0.97
+    uy: 0.772
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -2025,9 +2025,9 @@
   chieu:
     ten: Thần Nông Tẩy · Kiếm Quyết
     dang: cong
-    uy: 0.82
+    uy: 0.737
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -2055,9 +2055,9 @@
   chieu:
     ten: Liệt Hỏa Chước · Kiếm Quyết
     dang: cong
-    uy: 0.77
+    uy: 0.766
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -2091,9 +2091,9 @@
   chieu:
     ten: Thanh Vân Vũ · Kiếm Quyết
     dang: cong
-    uy: 1.05
+    uy: 0.727
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -2127,9 +2127,9 @@
   chieu:
     ten: Mặc Ảnh Dạ · Hộ Thân Kích
     dang: cong
-    uy: 1.034
+    uy: 0.709
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -2164,9 +2164,9 @@
   chieu:
     ten: Huyền Thiết Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.79
+    uy: 0.757
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -2197,9 +2197,9 @@
   chieu:
     ten: Thanh Loan Dưỡng · Hộ Thân Kích
     dang: cong
-    uy: 0.78
+    uy: 0.758
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -2239,9 +2239,9 @@
   chieu:
     ten: Tứ Hải Đồ · Kiếm Quyết
     dang: cong
-    uy: 0.81
+    uy: 0.655
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -2277,9 +2277,9 @@
   chieu:
     ten: Địa Hỏa Viêm · Hộ Thân Kích
     dang: cong
-    uy: 0.96
+    uy: 0.749
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -2322,9 +2322,9 @@
   chieu:
     ten: Bạch Vũ Phong · Hộ Thân Kích
     dang: cong
-    uy: 1.024
+    uy: 0.709
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -2358,9 +2358,9 @@
   chieu:
     ten: Đạo Tâm Cầm · Hộ Thân Kích
     dang: cong
-    uy: 0.738
+    uy: 0.633
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -2394,9 +2394,9 @@
   chieu:
     ten: Bắc Hải Lưu · Kiếm Quyết
     dang: cong
-    uy: 0.73
+    uy: 0.657
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -2429,9 +2429,9 @@
   chieu:
     ten: Thiên Hỏa Liêu · Hộ Thân Kích
     dang: cong
-    uy: 1.038
+    uy: 0.74
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -2463,9 +2463,9 @@
   chieu:
     ten: Cuồng Lôi Kính · Hộ Thân Kích
     dang: cong
-    uy: 0.76
+    uy: 0.716
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -2502,9 +2502,9 @@
   chieu:
     ten: Băng Phách Thanh · Kiếm Quyết
     dang: cong
-    uy: 0.78
+    uy: 0.729
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -2534,9 +2534,9 @@
   chieu:
     ten: Hồng Lĩnh Thanh · Hộ Thân Kích
     dang: cong
-    uy: 0.71
+    uy: 0.63
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -2570,9 +2570,9 @@
   chieu:
     ten: Hồi Xuân Cầm · Hộ Thân Kích
     dang: cong
-    uy: 0.73
+    uy: 0.646
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -2610,9 +2610,9 @@
   chieu:
     ten: Nhược Thủy Thanh · Kiếm Quyết
     dang: cong
-    uy: 0.77
+    uy: 0.736
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -2647,9 +2647,9 @@
   chieu:
     ten: Nam Minh Chân · Hộ Thân Kích
     dang: cong
-    uy: 0.954
+    uy: 0.759
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -2679,9 +2679,9 @@
   chieu:
     ten: Huyền Lôi Thần · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.722
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -2710,19 +2710,15 @@
   chieu:
     ten: Thái Âm Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.83
+    uy: 0.724
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
       turns: 2
       ratio: 0.14
       chance: 0.78
-    - kind: haste
-      turns: 2
-      chance: 0.49
-      ratio: 0.2
     bonusIf:
       when: *id002
       add: 0.28
@@ -2748,9 +2744,9 @@
   chieu:
     ten: Tiêu Dao Truy · Hộ Thân Kích
     dang: cong
-    uy: 1.03
+    uy: 0.713
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -2784,9 +2780,9 @@
   chieu:
     ten: Ngân Hà Duệ · Kiếm Quyết
     dang: cong
-    uy: 0.967
+    uy: 0.74
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -2824,9 +2820,9 @@
   chieu:
     ten: Ngọc Tuyết Tĩnh · Kiếm Quyết
     dang: cong
-    uy: 0.882
+    uy: 0.709
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -2863,9 +2859,9 @@
   chieu:
     ten: Lạc Nhạn Lăng · Hộ Thân Kích
     dang: cong
-    uy: 0.894
+    uy: 0.711
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -2902,9 +2898,9 @@
   chieu:
     ten: Ngưng Phách Tàng · Kiếm Quyết
     dang: cong
-    uy: 0.83
+    uy: 0.718
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -2935,9 +2931,9 @@
   chieu:
     ten: Phá Quân Đoạn · Hộ Thân Kích
     dang: cong
-    uy: 0.973
+    uy: 0.759
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -2966,9 +2962,9 @@
   chieu:
     ten: Thương Hải Thủy · Hộ Thân Kích
     dang: cong
-    uy: 0.8
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -3002,9 +2998,9 @@
   chieu:
     ten: Tuyết Hoa Đỉnh · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -3032,9 +3028,9 @@
   chieu:
     ten: Ngự Phong Thanh · Kiếm Quyết
     dang: cong
-    uy: 0.91
+    uy: 0.731
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -3070,9 +3066,9 @@
   chieu:
     ten: Tịch Diệt Trâm · Hộ Thân Kích
     dang: cong
-    uy: 0.868
+    uy: 0.619
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -3103,9 +3099,9 @@
   chieu:
     ten: Tinh Hỏa Minh · Kiếm Quyết
     dang: cong
-    uy: 0.83
+    uy: 0.754
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -3138,9 +3134,9 @@
   chieu:
     ten: Thạch Tâm Kiên · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.72
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -3168,9 +3164,9 @@
   chieu:
     ten: Hàn Ngọc Lãnh · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.642
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -3201,9 +3197,9 @@
   chieu:
     ten: Bạch Vũ Tốc · Kiếm Quyết
     dang: cong
-    uy: 0.76
+    uy: 0.742
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -3237,9 +3233,9 @@
   chieu:
     ten: Tinh Thiết Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.94
+    uy: 0.756
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -3273,9 +3269,9 @@
   chieu:
     ten: Bắc Hải Long · Kiếm Quyết
     dang: cong
-    uy: 0.8
+    uy: 0.641
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -3312,9 +3308,9 @@
   chieu:
     ten: Thiên Hỏa Dương · Hộ Thân Kích
     dang: cong
-    uy: 0.71
+    uy: 0.658
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -3359,9 +3355,9 @@
   chieu:
     ten: Đất Tổ Vững · Kiếm Quyết
     dang: cong
-    uy: 0.75
+    uy: 0.709
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -3390,9 +3386,9 @@
   chieu:
     ten: Lôi Âm Chấn · Hộ Thân Kích
     dang: cong
-    uy: 0.853
+    uy: 0.738
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -3428,9 +3424,9 @@
   chieu:
     ten: Huyền Băng Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.82
+    uy: 0.731
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -3465,9 +3461,9 @@
   chieu:
     ten: Tây Phương Kiếm · Kiếm Quyết
     dang: cong
-    uy: 1.027
+    uy: 0.74
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -3495,9 +3491,9 @@
   chieu:
     ten: Cam Lộ Sinh · Hộ Thân Kích
     dang: cong
-    uy: 0.74
+    uy: 0.658
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -3529,9 +3525,9 @@
   chieu:
     ten: Nam Minh Luyện · Hộ Thân Kích
     dang: cong
-    uy: 0.77
+    uy: 0.773
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -3574,9 +3570,9 @@
   chieu:
     ten: Kim Thạch Địa · Kiếm Quyết
     dang: cong
-    uy: 0.914
+    uy: 0.713
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -3607,9 +3603,9 @@
   chieu:
     ten: Vô Thanh Pháp · Kiếm Quyết
     dang: cong
-    uy: 1.059
+    uy: 0.733
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -3648,9 +3644,9 @@
   chieu:
     ten: Thái Cực Lô · Hộ Thân Kích
     dang: cong
-    uy: 1.037
+    uy: 0.711
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -3686,9 +3682,9 @@
   chieu:
     ten: Nham Thạch Kim · Kiếm Quyết
     dang: cong
-    uy: 1.025
+    uy: 0.738
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -3724,9 +3720,9 @@
   chieu:
     ten: Thái Ất Thần · Hộ Thân Kích
     dang: cong
-    uy: 0.78
+    uy: 0.64
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -3759,9 +3755,9 @@
   chieu:
     ten: Sương Hoa Hàn · Kiếm Quyết
     dang: cong
-    uy: 0.874
+    uy: 0.617
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -3794,9 +3790,9 @@
   chieu:
     ten: Lạc Anh Tiêu · Hộ Thân Kích
     dang: cong
-    uy: 0.949
+    uy: 0.74
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -3832,9 +3828,9 @@
   chieu:
     ten: Âm Ty Huyễn · Kiếm Quyết
     dang: cong
-    uy: 0.79
+    uy: 0.711
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: decay
@@ -3868,9 +3864,9 @@
   chieu:
     ten: Vô Cực Viên · Hộ Thân Kích
     dang: cong
-    uy: 0.944
+    uy: 0.722
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -3909,9 +3905,9 @@
   chieu:
     ten: Hàn Quang Sát · Kiếm Quyết
     dang: cong
-    uy: 0.75
+    uy: 0.749
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -3943,9 +3939,9 @@
   chieu:
     ten: Bích Ngọc Thảo · Hộ Thân Kích
     dang: cong
-    uy: 0.79
+    uy: 0.741
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -3979,9 +3975,9 @@
   chieu:
     ten: Huyền Thủy Hải · Kiếm Quyết
     dang: cong
-    uy: 0.83
+    uy: 0.718
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: chill
@@ -4017,9 +4013,9 @@
   chieu:
     ten: Sơn Tinh An · Kiếm Quyết
     dang: cong
-    uy: 0.78
+    uy: 0.642
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -4062,9 +4058,9 @@
   chieu:
     ten: Chấn Thiên Tụ · Hộ Thân Kích
     dang: cong
-    uy: 0.79
+    uy: 0.709
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -4098,9 +4094,9 @@
   chieu:
     ten: Bản Nguyên Trường · Hộ Thân Kích
     dang: cong
-    uy: 1.05
+    uy: 0.72
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: mark
@@ -4135,9 +4131,9 @@
   chieu:
     ten: Cửu Kiếm Kim · Hộ Thân Kích
     dang: cong
-    uy: 0.938
+    uy: 0.754
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: bleed
@@ -4165,9 +4161,9 @@
   chieu:
     ten: Xuân Phong Tẩy · Kiếm Quyết
     dang: cong
-    uy: 0.75
+    uy: 0.7
     phi: 2
-    hoi: 1
+    hoi: 0
     scope: single
     effects:
     - kind: poison
@@ -4199,9 +4195,9 @@
   chieu:
     ten: Viêm Hoàng Chước · Kiếm Quyết
     dang: cong
-    uy: 0.955
+    uy: 0.752
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: burn
@@ -4236,9 +4232,9 @@
   chieu:
     ten: Cửu Châu Kiên · Hộ Thân Kích
     dang: cong
-    uy: 1.04
+    uy: 0.727
     phi: 2
-    hoi: 3
+    hoi: 0
     scope: single
     effects:
     - kind: sunder
@@ -4266,9 +4262,9 @@
   chieu:
     ten: Bôn Lôi Khai · Kiếm Quyết
     dang: cong
-    uy: 0.79
+    uy: 0.644
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: shieldBreak
@@ -4300,9 +4296,9 @@
   chieu:
     ten: Ngọc Thanh Kiến · Kiếm Quyết
     dang: cong
-    uy: 0.82
+    uy: 0.718
     phi: 2
-    hoi: 2
+    hoi: 0
     scope: single
     effects:
     - kind: mark

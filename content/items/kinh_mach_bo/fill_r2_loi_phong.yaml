@@ -1223,7 +1223,7 @@
   gia: 173000
   chieu:
     ten: Phong Linh Hộ Thể
-    hoi: 1
+    hoi: 2
     dang: thu
     scope: self
     shieldTurns: 2
@@ -1232,8 +1232,8 @@
       turns: 1
       chance: 0.85
       ratio: 0.4
-    uy: 1.15
-    phi: 31
+    uy: 1.0
+    phi: 27
   bi_dong:
     chi_so:
       than_phap: 9
