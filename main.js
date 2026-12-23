@@ -37,7 +37,7 @@
     dao: 'Đạo', dao_pham: 'Đạo',
     thuong_tien: 'Thượng Tiên', thuong_tien_pham: 'Thượng Tiên',
   };
-  const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Hư', 'Đạo', 'Thượng Tiên', 'Hư', 'Đạo', 'Thượng Tiên'];
+  const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Thần', 'Đạo', 'Thượng Tiên', 'Hư', 'Đạo', 'Thượng Tiên'];
   const gradeShortOf = (g) => {
     if (typeof g === 'number' && Number.isFinite(g)) {
       const idx = Math.floor(g);
@@ -426,9 +426,21 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.10',
+      version: 'v1.7.11',
       date: '',
       open: true,
+      items: [
+        'Sửa lỗi kẹt nút Thăng phẩm / Dưỡng giai Bản mệnh pháp bảo: ở Hóa Thần đạt Viên mãn (359 tâm huyết) nay thăng được lên Thần phẩm; ở Luyện Hư mở khóa Hư phẩm, Hợp Thể mở khóa Đạo phẩm, Đại Thừa mở khóa Thượng Tiên phẩm.',
+        'Chặn nút Huyết luyện khi tâm huyết đã chạm trần ở cảnh giới hiện tại để không bị đốt thọ nguyên vô ích.',
+        'Cân chỉnh đúng chi phí linh thạch khi dưỡng giai lên Hư phẩm, Đạo phẩm, Thượng Tiên phẩm và bù đầy đủ phụ phẩm rèn chế.',
+        'Hiển thị rõ lý do khóa ngay dưới nút khi chưa đủ điều kiện Huyết luyện / Dưỡng giai, khôi phục thanh 6 tầng (1 · 2 · 3 · Viên mãn · Thông Linh · Đạo Thành), biểu tượng thật của pháp bảo và nhãn phẩm cấp chính xác (Thần phẩm, Hư phẩm, Đạo phẩm, Thượng Tiên phẩm).',
+      ],
+      guide: 'Mở Bản mệnh pháp bảo → tab Thân để xem tiến trình 6 tầng, lý do mở khóa từng mốc thăng phẩm và dùng Huyết luyện / Dưỡng giai đúng trần cảnh giới.',
+    },
+    {
+      version: 'v1.7.10',
+      date: '',
+      open: false,
       items: [
         'Nâng cấp khung xem chi tiết vật phẩm Kinh mạch khi Xem thông tin đạo hữu: hiển thị đầy đủ mô tả không còn bị cắt chữ, định dạng phần trăm rõ ràng (+2%, +12%...), giữ đúng biểu tượng, trạng thái (Hoạt động / Thông), yêu cầu cảnh giới, chiêu thức đi kèm và bảng phân tích hệ số (Hợp màu ô, Huyệt, Sinh khắc, Kinh lộ).',
         'Làm rõ nhãn trạng thái ở mục Mod đang dùng thành "Chưa cập nhật bản mới" cho người chơi dùng phiên bản cũ.',
@@ -10347,8 +10359,879 @@
     }
   }
 
+  // =========================================================================
+  // --- Pha 2: Mô-đun Thủ Pháp Kết Ấn (KetAnEngine + 45 thủ ấn cổ thư) ---
+  // =========================================================================
+  const NV_THU_AN_SEALS = [
+    { id: 'nv_seal_01', name: 'Huyền Châu' },
+    { id: 'nv_seal_02', name: 'Kim Cương Luân' },
+    { id: 'nv_seal_03', name: 'Ngoại Sư' },
+    { id: 'nv_seal_04', name: 'Nội Sư' },
+    { id: 'nv_seal_05', name: 'Ngoại Phược' },
+    { id: 'nv_seal_06', name: 'Nội Phược' },
+    { id: 'nv_seal_07', name: 'Trí Quyền' },
+    { id: 'nv_seal_08', name: 'Nhật Luân' },
+    { id: 'nv_seal_09', name: 'Tàng Hình' },
+    { id: 'nv_seal_10', name: 'Bình Chưởng' },
+    { id: 'nv_seal_11', name: 'Thập Khóa' },
+    { id: 'nv_seal_12', name: 'Thanh Tiêu' },
+    { id: 'nv_seal_13', name: 'Bảo Tháp' },
+    { id: 'nv_seal_14', name: 'Thiết Bích' },
+    { id: 'nv_seal_15', name: 'Giao Thập' },
+    { id: 'nv_seal_16', name: 'Phủ Quyền' },
+    { id: 'nv_seal_17', name: 'Tam Tài' },
+    { id: 'nv_seal_18', name: 'Hợp Kiếm' },
+    { id: 'nv_seal_19', name: 'Phục Hổ' },
+    { id: 'nv_seal_20', name: 'Hợp Thập' },
+    { id: 'nv_seal_21', name: 'Phiến Diệp' },
+    { id: 'nv_seal_22', name: 'Song Kiếm' },
+    { id: 'nv_seal_23', name: 'Hư Không' },
+    { id: 'nv_seal_24', name: 'Liên Hoa' },
+    { id: 'nv_seal_25', name: 'Giao Oản' },
+    { id: 'nv_seal_26', name: 'Âm Dương' },
+    { id: 'nv_seal_27', name: 'Tụ Linh' },
+    { id: 'nv_seal_28', name: 'Song Đao' },
+    { id: 'nv_seal_29', name: 'Liên Hoàn' },
+    { id: 'nv_seal_30', name: 'Thái Cực' },
+    { id: 'nv_seal_31', name: 'Phược Long' },
+    { id: 'nv_seal_32', name: 'Hoành Lan' },
+    { id: 'nv_seal_33', name: 'Song Quyền' },
+    { id: 'nv_seal_34', name: 'Ngưng Đan' },
+    { id: 'nv_seal_35', name: 'Song Giác' },
+    { id: 'nv_seal_36', name: 'Phản Chuyển' },
+    { id: 'nv_seal_37', name: 'Thiên La' },
+    { id: 'nv_seal_38', name: 'Song Chưởng' },
+    { id: 'nv_seal_39', name: 'Ẩn Long' },
+    { id: 'nv_seal_40', name: 'Ưng Trảo' },
+    { id: 'nv_seal_41', name: 'Minh Kính' },
+    { id: 'nv_seal_42', name: 'Bình Hải' },
+    { id: 'nv_seal_43', name: 'Lôi Điện' },
+    { id: 'nv_seal_44', name: 'Quy Nguyên' },
+    { id: 'nv_seal_45', name: 'Khai Môn' },
+  ];
+
+  const KET_AN_MAX_FOCUS_WARNINGS = 3;
+  const KET_AN_QUIT_SCALE = 0.5;
+  const KET_AN_PROFILES = {
+    ban_menh_so_ky: {
+      id: 'ban_menh_so_ky',
+      label: 'Sơ Khai Dưỡng Khí',
+      lockKey: 'ban_menh',
+      // Game gốc phôi thấp nhất là grade = 2 (Hoàng) nên nextG thực tế nhỏ nhất là 3 (Hoàng -> Huyền); giữ 2 để dự phòng.
+      nextGrades: [2, 3],
+      ordered: true,
+      hideNames: false,
+      counts: [2, 3],
+      memBase: 2.2,
+      memStep: 0.7,
+      pickBase: 6.5,
+      pickStep: 1.5,
+      poolSize: 6,
+      penaltyScale: 1,
+      daoLo: 'chung',
+      penalty: { feeLossPct: 0.05, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
+    },
+    ban_menh_kim_dan: {
+      id: 'ban_menh_kim_dan',
+      label: 'Kết Đan Ngưng Ấn',
+      lockKey: 'ban_menh',
+      nextGrades: [4, 5],
+      ordered: true,
+      hideNames: false,
+      counts: [2, 3, 4],
+      memBase: 2.1,
+      memStep: 0.7,
+      pickBase: 6.0,
+      pickStep: 1.3,
+      poolSize: 8,
+      penaltyScale: 1,
+      daoLo: 'chung',
+      penalty: { feeLossPct: 0.08, lifePenalty: 1, expLossPct: 0.05, injury: false, cooldownYears: 1 },
+    },
+    ban_menh_nguyen_anh: {
+      id: 'ban_menh_nguyen_anh',
+      label: 'Nguyên Anh Khắc Pháp',
+      lockKey: 'ban_menh',
+      nextGrades: [6, 7],
+      ordered: true,
+      hideNames: false,
+      counts: [2, 3, 4, 5],
+      memBase: 2.0,
+      memStep: 0.68,
+      pickBase: 5.5,
+      pickStep: 1.25,
+      poolSize: 9,
+      penaltyScale: 1,
+      daoLo: 'chung',
+      penalty: { feeLossPct: 0.12, lifePenalty: 2, expLossPct: 0.08, injury: false, cooldownYears: 2 },
+    },
+    ban_menh_luyen_hu: {
+      id: 'ban_menh_luyen_hu',
+      label: 'Luyện Hư · Hư Phẩm',
+      lockKey: 'ban_menh',
+      nextGrades: [10],
+      ordered: true,
+      hideNames: false,
+      counts: [2, 3, 4, 5, 6, 7],
+      memBase: 2.0,
+      memStep: 0.7,
+      pickBase: 5.0,
+      pickStep: 1.2,
+      poolSize: 10,
+      penaltyScale: 1,
+      daoLo: 'chung',
+      penalty: { feeLossPct: 0.18, lifePenalty: 4, expLossPct: 0.12, injury: false, cooldownYears: 3 },
+    },
+    ban_menh_hop_the: {
+      id: 'ban_menh_hop_the',
+      label: 'Hợp Thể · Đạo Phẩm',
+      lockKey: 'ban_menh',
+      nextGrades: [11],
+      ordered: true,
+      hideNames: false,
+      counts: [3, 4, 5, 6, 7, 8, 9],
+      memBase: 2.5,
+      memStep: 0.65,
+      pickBase: 5.5,
+      pickStep: 1.1,
+      poolSize: 12,
+      penaltyScale: 1,
+      daoLo: 'chung',
+      penalty: { feeLossPct: 0.22, lifePenalty: 7, expLossPct: 0.15, injury: true, cooldownYears: 4 },
+    },
+    ban_menh_dai_thua: {
+      id: 'ban_menh_dai_thua',
+      label: 'Đại Thừa · Thượng Tiên Phẩm',
+      lockKey: 'ban_menh',
+      nextGrades: [12],
+      ordered: true,
+      hideNames: false,
+      counts: [4, 5, 6, 7, 8, 9, 10, 11],
+      memBase: 3.0,
+      memStep: 0.6,
+      pickBase: 6.0,
+      pickStep: 1.0,
+      poolSize: 14,
+      poolSizeLate: 16,
+      poolLateFromRound: 4,
+      penaltyScale: 1,
+      daoLo: 'chung',
+      penalty: { feeLossPct: 0.25, lifePenalty: 12, expLossPct: 0.18, injury: true, cooldownYears: 5 },
+    },
+  };
+
+  const KET_AN_TEXT = {
+    focusWarnings: [
+      'Đạo tâm khẽ dao động! Vui lòng giữ yên trong trận kết ấn (nhắc nhở 1/3).',
+      'Linh lực tán loạn nhẹ! Chớ rời tâm khỏi thủ ấn (nhắc nhở 2/3).',
+      'Cảnh báo cuối! Chỉ một lần phân tâm nữa, trận ấn sẽ vỡ tan (nhắc nhở 3/3).',
+    ],
+    focusFail: 'Đạo tâm đứt đoạn, thủ ấn phản phệ! Đợt tế luyện thất bại.',
+    quitTitle: 'Thu hồi linh lực giữa chừng?',
+    quitBody: 'Đang giữa nghi thức kết ấn. Nếu rời đi lúc này, đạo hữu sẽ tính là bỏ cuộc và chịu phạt nhẹ (giảm linh thạch, hao thọ nguyên và tạm khóa tế luyện).',
+    quitStay: 'Tiếp tục kết ấn',
+    quitLeave: 'Chấp nhận bỏ cuộc',
+    win: 'Ấn thành đạo hợp! Pháp bảo bừng sáng, chính thức thăng phẩm.',
+    wrong: 'Sai lệch thủ ấn, linh quang tiêu tán! Tế luyện thất bại.',
+    timeout: 'Chu thiên đã hết, thủ ấn chưa thành! Pháp bảo tạm lắng xuống.',
+  };
+
+  const ensureKetAnData = (runObj) => {
+    if (!runObj || typeof runObj !== 'object') return null;
+    if (!runObj.modData || typeof runObj.modData !== 'object') runObj.modData = {};
+    if (!runObj.modData.nam_viet || typeof runObj.modData.nam_viet !== 'object') runObj.modData.nam_viet = {};
+    const nvData = runObj.modData.nam_viet;
+    if (!nvData.ketAn || typeof nvData.ketAn !== 'object') {
+      nvData.ketAn = { locks: { ban_menh: 0 }, stats: { total: 0, wins: 0, fails: 0 } };
+    }
+    if (!nvData.ketAn.locks || typeof nvData.ketAn.locks !== 'object') nvData.ketAn.locks = { ban_menh: 0 };
+    if (!nvData.ketAn.stats || typeof nvData.ketAn.stats !== 'object') nvData.ketAn.stats = { total: 0, wins: 0, fails: 0 };
+    return nvData.ketAn;
+  };
+
+  const getKetAnLockRemaining = (runObj, ch, lockKey = 'ban_menh') => {
+    const lockUntil = Number(runObj?.modData?.nam_viet?.ketAn?.locks?.[lockKey] || 0);
+    if (!lockUntil) return 0;
+    const nowAge = Number(ch?.tuoi ?? 0);
+    return Math.max(0, Math.ceil(lockUntil - nowAge));
+  };
+
+  const formatKetAnLockReason = (remain) =>
+    `Pháp bảo đang tĩnh dưỡng sau phản phệ. Mở lại tế luyện sau ${remain} năm nữa.`;
+
+  const ensureKetAnStyles = () => {
+    if (typeof document === 'undefined' || document.getElementById('nv-ket-an-style')) return;
+    const style = document.createElement('style');
+    style.id = 'nv-ket-an-style';
+    style.textContent = `
+      .nv-ka-overlay {
+        position: fixed; inset: 0; z-index: 99990;
+        background: rgba(24, 18, 12, 0.72);
+        display: flex; align-items: center; justify-content: center;
+        padding: 10px; overflow-y: auto;
+        font-family: "Noto Serif", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+        color: #241f1a;
+      }
+      .nv-ka-card {
+        width: 100%; max-width: 680px; max-height: 96vh; overflow-y: auto;
+        background: #f4ecda;
+        background-image: radial-gradient(ellipse at 50% 0%, rgba(255,252,244,0.7), rgba(235,224,200,0.6));
+        border: 2px solid #877153;
+        box-shadow: 0 12px 38px rgba(0,0,0,0.45), inset 0 0 0 3px #f4ecda, inset 0 0 0 4px rgba(180,160,129,0.5);
+        padding: 12px 13px 14px; border-radius: 3px; position: relative;
+      }
+      .nv-ka-head {
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
+        border-bottom: 1px solid #b4a081; padding-bottom: 8px; margin-bottom: 10px;
+      }
+      .nv-ka-title { margin: 0; font-size: 16.5px; font-weight: 700; color: #241f1a; line-height: 1.2; }
+      .nv-ka-sub { font-size: 11.5px; color: #594e40; margin-top: 2px; }
+      .nv-ka-actions { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+      .nv-ka-btn {
+        font-family: inherit; font-size: 12.5px; color: #241f1a;
+        background: #f8f2e4; border: 1px solid #877153; border-radius: 2px;
+        padding: 5px 10px; min-height: 36px;
+        display: inline-flex; align-items: center; justify-content: center;
+        cursor: pointer; touch-action: manipulation;
+      }
+      .nv-ka-btn:hover:not(:disabled) { background: #efe4cb; border-color: #241f1a; }
+      .nv-ka-btn-primary {
+        background: #8e2c22; border-color: #6b1d15; color: #f9f3e6; font-weight: 700;
+        padding: 8px 16px; font-size: 13.5px;
+      }
+      .nv-ka-btn-primary:hover:not(:disabled) { background: #772219; }
+      .nv-ka-btn-danger {
+        border-color: #8e2c22; color: #8e2c22; background: rgba(142,44,34,0.08);
+      }
+      .nv-ka-phase {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+        margin-bottom: 4px;
+      }
+      .nv-ka-phase-h { font-size: 14.5px; font-weight: 700; color: #8e2c22; }
+      .nv-ka-phase-h.recall { color: #241f1a; }
+      .nv-ka-phase-h.pass { color: #3c5f4c; }
+      .nv-ka-timer-txt { font-size: 12.5px; font-weight: 700; color: #241f1a; white-space: nowrap; }
+      .nv-ka-bar {
+        width: 100%; height: 8px; background: rgba(180,160,129,0.35);
+        border: 1px solid #877153; overflow: hidden; margin-bottom: 10px;
+      }
+      .nv-ka-fill { height: 100%; width: 100%; background: #856837; transform-origin: left center; }
+      .nv-ka-fill.recall { background: #241f1a; }
+      .nv-ka-fill.urgent { background: #8e2c22; }
+      .nv-ka-fill.pass { background: #3c5f4c; }
+      .nv-ka-mem-grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+        gap: 8px; justify-items: center; padding: 10px;
+        border: 1.5px solid #877153; background: rgba(255,252,244,0.72);
+      }
+      .nv-ka-mem-card {
+        position: relative; width: 100%; max-width: 104px;
+        background: #f8f2e4; border: 1px solid #b4a081; padding: 8px 4px 6px;
+        display: flex; flex-direction: column; align-items: center; gap: 3px;
+      }
+      .nv-ka-mem-num {
+        position: absolute; top: 2px; left: 5px; font-size: 10px; font-weight: 700; color: #8e2c22;
+      }
+      .nv-ka-img {
+        width: 58px; height: 58px; object-fit: contain; display: block;
+        pointer-events: none; user-select: none; -webkit-user-drag: none;
+      }
+      .nv-ka-name {
+        font-size: 12px; font-weight: 700; color: #594e40; text-align: center;
+        line-height: 1.15; max-width: 100%;
+      }
+      .nv-ka-hide-names .nv-ka-name { display: none; }
+      .nv-ka-slots {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(46px, 1fr));
+        gap: 5px; padding: 7px; margin-bottom: 10px;
+        border: 1px solid #b4a081; background: rgba(235,224,200,0.45);
+      }
+      .nv-ka-slot {
+        height: 50px; border: 1px dashed #877153; background: rgba(248,242,228,0.75);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 11px; font-weight: 700; color: #7d6e58; padding: 2px;
+      }
+      .nv-ka-slot.next { border-style: solid; border-color: #8e2c22; background: rgba(142,44,34,0.08); color: #8e2c22; }
+      .nv-ka-slot.filled { border-style: solid; border-color: #3c5f4c; background: rgba(60,95,76,0.1); }
+      .nv-ka-slot img { width: 40px; height: 40px; object-fit: contain; pointer-events: none; }
+      .nv-ka-picker {
+        display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px;
+      }
+      .nv-ka-picker.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .nv-ka-picker.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .nv-ka-tile {
+        min-height: 70px; padding: 5px 2px; background: #f8f2e4;
+        border: 1px solid #877153; border-radius: 2px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+        cursor: pointer; touch-action: manipulation; user-select: none;
+      }
+      .nv-ka-tile:hover:not(:disabled) { background: #efe4cb; border-color: #241f1a; }
+      .nv-ka-tile:active:not(:disabled) { transform: scale(0.96); }
+      .nv-ka-tile.picked { opacity: 0.34; border-style: dashed; border-color: #3c5f4c; background: rgba(60,95,76,0.09); }
+      .nv-ka-tile img { width: 50px; height: 50px; object-fit: contain; pointer-events: none; }
+      .nv-ka-pass-box {
+        text-align: center; padding: 22px 10px; border: 1.5px solid #3c5f4c;
+        background: rgba(60,95,76,0.1); color: #3c5f4c; font-size: 20px; font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+      .nv-ka-feedback {
+        text-align: center; font-size: 12px; min-height: 18px; margin-top: 8px; color: #594e40;
+      }
+      .nv-ka-result {
+        border: 1.5px solid #877153; padding: 12px; background: #f8f2e4;
+      }
+      .nv-ka-result.win { border-color: #3c5f4c; background: rgba(60,95,76,0.09); }
+      .nv-ka-result.fail { border-color: #8e2c22; background: rgba(142,44,34,0.08); }
+      .nv-ka-result h3 { margin: 0 0 6px; font-size: 17px; color: #241f1a; }
+      .nv-ka-result.win h3 { color: #3c5f4c; }
+      .nv-ka-result.fail h3 { color: #8e2c22; }
+      .nv-ka-result ul { margin: 8px 0 0; padding-left: 20px; font-size: 12.5px; }
+      .nv-ka-result li { margin-bottom: 3px; }
+      .nv-ka-result .neg { color: #8e2c22; font-weight: 700; }
+      .nv-ka-result .pos { color: #3c5f4c; font-weight: 700; }
+      .nv-ka-modal-sub {
+        position: absolute; inset: 0; z-index: 5;
+        background: rgba(24,18,12,0.58);
+        display: flex; align-items: center; justify-content: center; padding: 14px;
+      }
+      .nv-ka-dialog {
+        width: 100%; max-width: 390px; background: #f4ecda;
+        border: 2px solid #8e2c22; padding: 14px; border-radius: 3px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      }
+      .nv-ka-dialog h4 { margin: 0 0 6px; font-size: 15px; color: #8e2c22; }
+      .nv-ka-dialog p { margin: 0 0 12px; font-size: 12.5px; line-height: 1.45; color: #241f1a; }
+      .nv-ka-dialog-btns { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+      @media (max-width: 520px) {
+        .nv-ka-card { padding: 9px 9px 11px; }
+        .nv-ka-picker.cols-5 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .nv-ka-tile { min-height: 62px; }
+        .nv-ka-tile img { width: 42px; height: 42px; }
+        .nv-ka-img { width: 48px; height: 48px; }
+        .nv-ka-mem-grid { grid-template-columns: repeat(auto-fit, minmax(58px, 1fr)); gap: 5px; padding: 7px; }
+      }
+    `;
+    document.head.appendChild(style);
+  };
+
+  const createKetAnEngine = (modRef) => {
+    let audioCtx = null;
+    let soundOn = true;
+    let activeOverlay = null;
+    let activeCleanup = null;
+
+    const sealUrl = (id) => {
+      const rel = `img/thu_an/${id}.webp`;
+      try {
+        if (typeof modRef?.assetUrl === 'function') return modRef.assetUrl(rel);
+      } catch {}
+      return rel;
+    };
+
+    const ensureAudio = () => {
+      if (!soundOn) return null;
+      try {
+        if (!audioCtx && typeof window !== 'undefined') {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) audioCtx = new AC();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+      } catch {}
+      return audioCtx;
+    };
+
+    const playTone = (type, f0, f1, dur, vol) => {
+      try {
+        const ctx = ensureAudio();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(f0, now);
+        if (f1 !== f0) osc.frequency.exponentialRampToValueAtTime(f1, now + dur * 0.7);
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(vol, now + 0.01);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + dur + 0.02);
+      } catch {}
+    };
+
+    const playWoodTap = () => playTone('triangle', 520, 300, 0.1, 0.18);
+    const playRoundPass = () => playTone('triangle', 320, 240, 0.2, 0.2);
+    const playBellWin = () => {
+      playTone('sine', 220, 220, 1.3, 0.16);
+      playTone('sine', 440, 440, 1.0, 0.08);
+      playTone('sine', 587.3, 587.3, 0.8, 0.04);
+    };
+    const playCrackFail = () => playTone('sawtooth', 165, 62, 0.28, 0.13);
+
+    const shuffle = (arr) => {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+
+    const getProfileForNextGrade = (nextG) => {
+      const g = Number(nextG);
+      if (!Number.isFinite(g) || g <= 3) return KET_AN_PROFILES.ban_menh_so_ky;
+      const vals = Object.values(KET_AN_PROFILES);
+      const exact = vals.find((p) => Array.isArray(p.nextGrades) && p.nextGrades.includes(g));
+      if (exact) return exact;
+      if (g >= 12) return KET_AN_PROFILES.ban_menh_dai_thua;
+      if (g >= 8) return KET_AN_PROFILES.ban_menh_luyen_hu;
+      if (g >= 6) return KET_AN_PROFILES.ban_menh_nguyen_anh;
+      return KET_AN_PROFILES.ban_menh_kim_dan;
+    };
+
+    const close = () => {
+      if (activeCleanup) {
+        try { activeCleanup(); } catch {}
+        activeCleanup = null;
+      }
+      if (activeOverlay && activeOverlay.parentNode) {
+        activeOverlay.parentNode.removeChild(activeOverlay);
+      }
+      activeOverlay = null;
+    };
+
+    const open = (opts = {}) => {
+      if (typeof document === 'undefined') return null;
+      close();
+      ensureKetAnStyles();
+
+      const profile = (opts.profileId && KET_AN_PROFILES[opts.profileId])
+        || (typeof opts.nextGrade === 'number' ? getProfileForNextGrade(opts.nextGrade) : KET_AN_PROFILES.ban_menh_so_ky);
+      const counts = Array.isArray(opts.counts) ? opts.counts : profile.counts;
+      const ordered = typeof opts.ordered === 'boolean' ? opts.ordered : (profile.ordered !== false);
+      const hideNames = typeof opts.hideNames === 'boolean' ? opts.hideNames : !!profile.hideNames;
+      const memBase = opts.memBase ?? profile.memBase ?? 2.0;
+      const memStep = opts.memStep ?? profile.memStep ?? 0.7;
+      const pickBase = opts.pickBase ?? profile.pickBase ?? 5.5;
+      const pickStep = opts.pickStep ?? profile.pickStep ?? 1.2;
+      const maxWarnings = opts.maxFocusWarnings ?? KET_AN_MAX_FOCUS_WARNINGS;
+      const strictFocus = opts.strictFocus !== false;
+
+      const getPoolSize = (roundIdx) => {
+        if (typeof profile.poolForRound === 'function') return profile.poolForRound(roundIdx);
+        if (profile.poolSizeLate && roundIdx >= (profile.poolLateFromRound ?? 4)) return profile.poolSizeLate;
+        return profile.poolSize ?? 10;
+      };
+
+      const overlay = document.createElement('div');
+      overlay.className = 'nv-ka-overlay' + (hideNames ? ' nv-ka-hide-names' : '');
+      overlay.innerHTML = `
+        <div class="nv-ka-card" role="dialog" aria-modal="true">
+          <div class="nv-ka-head">
+            <div>
+              <h2 class="nv-ka-title"></h2>
+              <div class="nv-ka-sub"></div>
+            </div>
+            <div class="nv-ka-actions">
+              <button type="button" class="nv-ka-btn" data-ka-sound>Tiếng: ${soundOn ? 'Bật' : 'Tắt'}</button>
+              <button type="button" class="nv-ka-btn nv-ka-btn-danger" data-ka-quit>Rời trận</button>
+            </div>
+          </div>
+          <div data-ka-body></div>
+          <div class="nv-ka-feedback" data-ka-fb></div>
+          <div class="nv-ka-modal-sub" data-ka-submodal style="display:none"></div>
+        </div>
+      `;
+      document.body.appendChild(overlay);
+      activeOverlay = overlay;
+
+      const elTitle = overlay.querySelector('.nv-ka-title');
+      const elSub = overlay.querySelector('.nv-ka-sub');
+      const elSoundBtn = overlay.querySelector('[data-ka-sound]');
+      const elQuitBtn = overlay.querySelector('[data-ka-quit]');
+      const elBody = overlay.querySelector('[data-ka-body]');
+      const elFb = overlay.querySelector('[data-ka-fb]');
+      const elSubModal = overlay.querySelector('[data-ka-submodal]');
+
+      elTitle.textContent = opts.title || `Thủ Pháp Kết Ấn — ${profile.label}`;
+      elSub.textContent = `${counts.length} lượt · ${ordered ? 'Đúng thứ tự' : 'Tự do thứ tự'} · ${hideNames ? 'Ẩn tên ấn' : 'Hiện tên ấn'}`;
+
+      const state = {
+        roundIdx: 0,
+        phase: 'memorize', // 'memorize' | 'recall' | 'pass' | 'done'
+        targets: [],
+        pool: [],
+        picked: [],
+        pickedIds: new Set(),
+        phaseStart: 0,
+        phaseMs: 0,
+        pausedElapsed: 0,
+        paused: false,
+        finished: false,
+        focusWarnings: 0,
+        lastFocusEventAt: 0,
+        rafId: null,
+        passTimerId: null,
+      };
+
+      const stopTimers = () => {
+        if (state.rafId !== null) { cancelAnimationFrame(state.rafId); state.rafId = null; }
+        if (state.passTimerId !== null) { clearTimeout(state.passTimerId); state.passTimerId = null; }
+      };
+
+      const fmtSec = (ms) => `${(Math.max(0, ms) / 1000).toFixed(1).replace('.', ',')}s`;
+
+      let elFill = null;
+      let elTimerTxt = null;
+
+      const pauseRitual = () => {
+        if (state.finished || state.paused || state.phase === 'pass') return;
+        state.paused = true;
+        state.pausedElapsed = Math.max(0, performance.now() - state.phaseStart);
+        stopTimers();
+      };
+
+      const resumeRitual = () => {
+        if (state.finished || !state.paused) return;
+        state.paused = false;
+        state.phaseStart = performance.now() - state.pausedElapsed;
+        elSubModal.style.display = 'none';
+        elSubModal.innerHTML = '';
+        state.rafId = requestAnimationFrame(tick);
+      };
+
+      const finish = (outcome, reason, isQuit = false) => {
+        if (state.finished) return;
+        state.finished = true;
+        state.phase = 'done';
+        stopTimers();
+        elSubModal.style.display = 'none';
+        elQuitBtn.style.display = 'none';
+        detachListeners();
+
+        let lines = [];
+        if (outcome === 'win') {
+          playBellWin();
+          try {
+            const ret = opts.onSuccess?.({ profile, rounds: counts.length, focusWarnings: state.focusWarnings });
+            if (Array.isArray(ret)) lines = ret;
+          } catch (err) {
+            console.warn('[mod_nam_viet] KetAn onSuccess lỗi:', err);
+          }
+          elBody.innerHTML = `
+            <div class="nv-ka-result win">
+              <h3>Kết Ấn Viên Mãn</h3>
+              <div>${KET_AN_TEXT.win}</div>
+              ${lines.length ? `<ul>${lines.map((l) => `<li class="pos">${l}</li>`).join('')}</ul>` : ''}
+              <div style="margin-top:12px;text-align:right">
+                <button type="button" class="nv-ka-btn nv-ka-btn-primary" data-ka-close>Hoàn tất</button>
+              </div>
+            </div>
+          `;
+        } else {
+          playCrackFail();
+          try {
+            const ret = opts.onFail?.(reason, { profile, isQuit, roundIdx: state.roundIdx, focusWarnings: state.focusWarnings });
+            if (Array.isArray(ret)) lines = ret;
+          } catch (err) {
+            console.warn('[mod_nam_viet] KetAn onFail lỗi:', err);
+          }
+          elBody.innerHTML = `
+            <div class="nv-ka-result fail">
+              <h3>${isQuit ? 'Bỏ Cuộc Giữa Chừng' : 'Tẩu Hỏa Nhập Ma'}</h3>
+              <div>${reason}</div>
+              ${lines.length ? `<ul>${lines.map((l) => `<li class="neg">${l}</li>`).join('')}</ul>` : ''}
+              <div style="margin-top:12px;text-align:right">
+                <button type="button" class="nv-ka-btn nv-ka-btn-primary" data-ka-close>Đóng lại</button>
+              </div>
+            </div>
+          `;
+        }
+        elFb.textContent = '';
+        const btnClose = elBody.querySelector('[data-ka-close]');
+        if (btnClose) btnClose.addEventListener('click', close);
+      };
+
+      const renderMemorize = () => {
+        if (state.finished) return;
+        stopTimers();
+        const idx = state.roundIdx;
+        const total = counts.length;
+        const k = counts[idx];
+        const poolSize = Math.max(k, Math.min(NV_THU_AN_SEALS.length, getPoolSize(idx)));
+
+        const pickedPool = shuffle(NV_THU_AN_SEALS).slice(0, poolSize);
+        state.targets = shuffle(pickedPool).slice(0, k);
+        state.pool = shuffle(pickedPool);
+        state.picked = [];
+        state.pickedIds = new Set();
+        state.phase = 'memorize';
+        state.phaseMs = (memBase + (k - counts[0]) * memStep) * 1000;
+        state.phaseStart = performance.now();
+        state.paused = false;
+
+        elBody.innerHTML = `
+          <div class="nv-ka-phase">
+            <span class="nv-ka-phase-h">Lượt ${idx + 1} / ${total} — Ghi nhớ ${k} ấn</span>
+            <span class="nv-ka-timer-txt" data-ka-tt>${fmtSec(state.phaseMs)}</span>
+          </div>
+          <div class="nv-ka-bar"><div class="nv-ka-fill" data-ka-fill></div></div>
+          <div class="nv-ka-mem-grid">
+            ${state.targets.map((s, i) => `
+              <div class="nv-ka-mem-card">
+                <span class="nv-ka-mem-num">${i + 1}</span>
+                <img class="nv-ka-img" src="${sealUrl(s.id)}" alt="${s.name}" draggable="false">
+                <span class="nv-ka-name">${s.name}</span>
+              </div>
+            `).join('')}
+          </div>
+        `;
+        elFill = elBody.querySelector('[data-ka-fill]');
+        elTimerTxt = elBody.querySelector('[data-ka-tt]');
+        elFb.textContent = ordered ? 'Ghi nhớ đúng thứ tự từ trái sang phải' : 'Ghi nhớ đủ các thủ ấn';
+        state.rafId = requestAnimationFrame(tick);
+      };
+
+      const renderRecall = () => {
+        if (state.finished) return;
+        const idx = state.roundIdx;
+        const total = counts.length;
+        const k = counts[idx];
+        state.phase = 'recall';
+        state.phaseMs = (pickBase + idx * pickStep) * 1000;
+        state.phaseStart = performance.now();
+        state.paused = false;
+
+        const colsCls = state.pool.length === 6 ? 'cols-3' : (state.pool.length === 10 || state.pool.length === 15) ? 'cols-5' : '';
+        elBody.innerHTML = `
+          <div class="nv-ka-phase">
+            <span class="nv-ka-phase-h recall">Lượt ${idx + 1} / ${total} — Kết lại ${k} ấn</span>
+            <span class="nv-ka-timer-txt" data-ka-tt>${fmtSec(state.phaseMs)}</span>
+          </div>
+          <div class="nv-ka-bar"><div class="nv-ka-fill recall" data-ka-fill></div></div>
+          <div class="nv-ka-slots" data-ka-slots></div>
+          <div class="nv-ka-picker ${colsCls}" data-ka-picker></div>
+        `;
+        elFill = elBody.querySelector('[data-ka-fill]');
+        elTimerTxt = elBody.querySelector('[data-ka-tt]');
+        elFb.textContent = '';
+
+        const updateRecallDom = () => {
+          const slotsHost = elBody.querySelector('[data-ka-slots]');
+          const pickerHost = elBody.querySelector('[data-ka-picker]');
+          if (!slotsHost || !pickerHost) return;
+          slotsHost.innerHTML = '';
+          for (let i = 0; i < k; i++) {
+            const cell = document.createElement('div');
+            const s = state.picked[i];
+            if (s) {
+              cell.className = 'nv-ka-slot filled';
+              cell.innerHTML = `<img src="${sealUrl(s.id)}" alt="${s.name}" draggable="false">`;
+            } else {
+              const isNext = ordered && i === state.picked.length;
+              cell.className = 'nv-ka-slot' + (isNext ? ' next' : '');
+              cell.textContent = String(i + 1);
+            }
+            slotsHost.appendChild(cell);
+          }
+          pickerHost.innerHTML = '';
+          state.pool.forEach((s) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            const already = state.pickedIds.has(s.id);
+            btn.className = 'nv-ka-tile' + (already ? ' picked' : '');
+            btn.disabled = already;
+            btn.innerHTML = `<img src="${sealUrl(s.id)}" alt="${s.name}" draggable="false"><span class="nv-ka-name">${s.name}</span>`;
+            btn.addEventListener('pointerdown', (ev) => {
+              ev.preventDefault();
+              if (state.finished || state.paused || state.phase !== 'recall' || btn.disabled || state.pickedIds.has(s.id)) return;
+              const ok = ordered
+                ? s.id === state.targets[state.picked.length].id
+                : state.targets.some((t) => t.id === s.id);
+              if (!ok) {
+                finish('fail', KET_AN_TEXT.wrong, false);
+                return;
+              }
+              btn.disabled = true;
+              btn.classList.add('picked');
+              playWoodTap();
+              state.picked.push(s);
+              state.pickedIds.add(s.id);
+              if (state.picked.length >= k) {
+                onRoundPass();
+              } else {
+                elFb.textContent = `Đã kết ${state.picked.length} / ${k} ấn`;
+                updateRecallDom();
+              }
+            });
+            pickerHost.appendChild(btn);
+          });
+        };
+        updateRecallDom();
+      };
+
+      const onRoundPass = () => {
+        if (state.finished) return;
+        stopTimers();
+        playRoundPass();
+        state.phase = 'pass';
+        const idx = state.roundIdx;
+        const total = counts.length;
+        elBody.innerHTML = `
+          <div class="nv-ka-phase">
+            <span class="nv-ka-phase-h pass">Lượt ${idx + 1} / ${total} — Thông ấn</span>
+            <span class="nv-ka-timer-txt">Đạt</span>
+          </div>
+          <div class="nv-ka-bar"><div class="nv-ka-fill pass" style="transform:scaleX(1)"></div></div>
+          <div class="nv-ka-pass-box">Thông ấn</div>
+        `;
+        elFb.textContent = idx + 1 >= total ? 'Hoàn thành toàn bộ chu thiên!' : 'Chuẩn bị lượt tiếp theo…';
+        state.passTimerId = setTimeout(() => {
+          if (state.finished) return;
+          state.roundIdx += 1;
+          if (state.roundIdx >= total) {
+            finish('win', '', false);
+          } else {
+            renderMemorize();
+          }
+        }, 650);
+      };
+
+      const tick = (now) => {
+        if (state.finished || state.paused || state.phase === 'pass') return;
+        const elapsed = now - state.phaseStart;
+        const remain = Math.max(0, state.phaseMs - elapsed);
+        const ratio = state.phaseMs > 0 ? remain / state.phaseMs : 0;
+        if (elFill) {
+          elFill.style.transform = `scaleX(${ratio})`;
+          if (state.phase === 'memorize') {
+            elFill.className = 'nv-ka-fill' + (ratio < 0.3 ? ' urgent' : '');
+          } else {
+            elFill.className = 'nv-ka-fill recall' + (ratio < 0.28 ? ' urgent' : '');
+          }
+        }
+        if (elTimerTxt) elTimerTxt.textContent = fmtSec(remain);
+
+        if (elapsed >= state.phaseMs) {
+          if (state.phase === 'memorize') {
+            renderRecall();
+          } else if (state.phase === 'recall') {
+            finish('fail', KET_AN_TEXT.timeout, false);
+            return;
+          }
+        }
+        state.rafId = requestAnimationFrame(tick);
+      };
+
+      const showQuitConfirm = () => {
+        if (state.finished) return;
+        pauseRitual();
+        elSubModal.style.display = 'flex';
+        elSubModal.innerHTML = `
+          <div class="nv-ka-dialog">
+            <h4>${KET_AN_TEXT.quitTitle}</h4>
+            <p>${KET_AN_TEXT.quitBody}</p>
+            <div class="nv-ka-dialog-btns">
+              <button type="button" class="nv-ka-btn" data-ka-stay>${KET_AN_TEXT.quitStay}</button>
+              <button type="button" class="nv-ka-btn nv-ka-btn-danger" data-ka-leave>${KET_AN_TEXT.quitLeave}</button>
+            </div>
+          </div>
+        `;
+        elSubModal.querySelector('[data-ka-stay]')?.addEventListener('click', resumeRitual);
+        elSubModal.querySelector('[data-ka-leave]')?.addEventListener('click', () => {
+          finish('fail', 'Chủ động thu hồi linh lực, bỏ cuộc giữa nghi thức.', true);
+        });
+      };
+
+      const onFocusLoss = () => {
+        if (!strictFocus || state.finished || state.phase === 'pass' || state.paused) return;
+        const now = Date.now();
+        if (now - state.lastFocusEventAt < 180) return;
+        state.lastFocusEventAt = now;
+        state.focusWarnings += 1;
+        if (state.focusWarnings > maxWarnings) {
+          finish('fail', KET_AN_TEXT.focusFail, false);
+          return;
+        }
+        pauseRitual();
+        const msg = KET_AN_TEXT.focusWarnings[state.focusWarnings - 1]
+          || `Đạo tâm dao động! Vui lòng giữ yên trong trận (nhắc nhở ${state.focusWarnings}/${maxWarnings}).`;
+        elSubModal.style.display = 'flex';
+        elSubModal.innerHTML = `
+          <div class="nv-ka-dialog">
+            <h4>Nhắc nhở (${state.focusWarnings}/${maxWarnings})</h4>
+            <p>${msg}</p>
+            <div class="nv-ka-dialog-btns">
+              <button type="button" class="nv-ka-btn nv-ka-btn-primary" data-ka-resume>${KET_AN_TEXT.quitStay}</button>
+            </div>
+          </div>
+        `;
+        elSubModal.querySelector('[data-ka-resume]')?.addEventListener('click', resumeRitual);
+      };
+
+      const onVisibility = () => { if (document.hidden) onFocusLoss(); };
+      const onBlur = () => { onFocusLoss(); };
+      const onKeyDown = (ev) => {
+        if (ev.key === 'Escape' && !state.finished) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          showQuitConfirm();
+        }
+      };
+
+      const detachListeners = () => {
+        document.removeEventListener('visibilitychange', onVisibility);
+        window.removeEventListener('blur', onBlur);
+        window.removeEventListener('keydown', onKeyDown, true);
+      };
+
+      document.addEventListener('visibilitychange', onVisibility);
+      window.addEventListener('blur', onBlur);
+      window.addEventListener('keydown', onKeyDown, true);
+
+      elSoundBtn.addEventListener('click', () => {
+        soundOn = !soundOn;
+        elSoundBtn.textContent = `Tiếng: ${soundOn ? 'Bật' : 'Tắt'}`;
+        if (soundOn) playWoodTap();
+      });
+      elQuitBtn.addEventListener('click', showQuitConfirm);
+
+      activeCleanup = () => {
+        stopTimers();
+        detachListeners();
+        state.finished = true;
+      };
+
+      ensureAudio();
+      renderMemorize();
+      return { close };
+    };
+
+    const api = {
+      seals: NV_THU_AN_SEALS,
+      profiles: KET_AN_PROFILES,
+      registerProfile: (id, preset) => { if (id && preset) KET_AN_PROFILES[id] = preset; },
+      getProfile: (id) => KET_AN_PROFILES[id] ?? null,
+      getProfileForNextGrade,
+      listSeals: () => NV_THU_AN_SEALS.slice(),
+      isOpen: () => !!activeOverlay,
+      open,
+      close,
+    };
+
+    try {
+      if (typeof window !== 'undefined') window.nvKetAn = api;
+    } catch {}
+    return api;
+  };
+
   function setupBanMenhMoRong(mod, tt) {
     if (!mod || !tt) return;
+    const KetAnEngine = createKetAnEngine(mod);
+    try { tt.__nvKetAn = KetAnEngine; } catch {}
 
     const getSrc = (modulePath) => {
       try {
@@ -10768,13 +11651,31 @@
     safePatch('core/character/natal', 'addNatalExp', (orig) => (ch, amount) => {
       if (!ch?.natal) return 0;
       const prev = ch.natal.exp ?? 0;
-      orig(ch, amount);
       const cg = ch.canhGioi ?? 0;
-      if (cg < 6 && ch.natal.exp > 359) ch.natal.exp = 359;
-      else if (cg < 7 && ch.natal.exp > 579) ch.natal.exp = 579;
+      const cap = cg < 6 ? 359 : cg < 7 ? 579 : Infinity;
+      if (prev >= cap) {
+        ch.natal.exp = prev;
+        return 0;
+      }
+      orig(ch, amount);
+      if (ch.natal.exp > cap) ch.natal.exp = cap;
       return ch.natal.exp - prev;
     });
 
+    safePatch('core/character/natal', 'temperBlock', (orig) => (ch) => {
+      const baseErr = orig(ch);
+      if (baseErr) return baseErr;
+      const n = ch?.natal;
+      if (!n) return 'Chưa có bản mệnh pháp bảo.';
+      const cg = ch.canhGioi ?? 0;
+      const exp = n.exp ?? 0;
+      if ((cg < 6 && exp >= 359) || (cg === 6 && exp >= 579) || exp >= 580) {
+        return 'Đạt trần tâm huyết ở cảnh giới hiện tại — đột phá để tiếp tục.';
+      }
+      return null;
+    });
+
+    const EXT_ASCEND_HESO = { 7: 7.5, 10: 9, 11: 14, 12: 22 };
     safePatch('core/character/natal', 'ascendQuote', (orig) => (ch, natal) => {
       const nextG = gStep(natal.grade, 1);
       if (nextG < 10) return orig(ch, natal);
@@ -10788,13 +11689,18 @@
       const essenceMult = bal.NATAL_CRAFT_ESSENCE_MULT ?? [1, 0.9, 0.8, 0.7, 0.6, 0.5];
       const failArr = bal.NATAL_CRAFT_FAIL ?? [30, 25, 20, 15, 10, 5];
       const refineCost = bal.NATAL_REFINE_COST ?? 40;
-      let heSo = 1;
+      let heSo = 0;
       try {
-        const gObj = tt.core?.['character/grade']?.gradeOf?.(nextG) ?? tt.core?.['character/gradeOrder'];
-        if (typeof gObj?.heSo === 'number') heSo = gObj.heSo;
+        const gObj = tt.core?.['character/grade']?.gradeOf?.(nextG);
+        if (typeof gObj?.heSo === 'number' && gObj.heSo > 1) heSo = gObj.heSo;
       } catch {}
       const gradesArr = tt.core?.['character/grade']?.GRADES;
-      if (Array.isArray(gradesArr) && gradesArr[nextG - 1]?.heSo) heSo = gradesArr[nextG - 1].heSo;
+      if (!(heSo > 1) && Array.isArray(gradesArr) && typeof gradesArr[nextG - 1]?.heSo === 'number' && gradesArr[nextG - 1].heSo > 1) {
+        heSo = gradesArr[nextG - 1].heSo;
+      }
+      if (!(heSo > 1)) {
+        heSo = EXT_ASCEND_HESO[nextG] ?? 9;
+      }
       return {
         years: refineYears[Math.min(i, refineYears.length - 1)] ?? 50,
         essence: (ascendYears[Math.min(i, ascendYears.length - 1)] ?? 240) * (essenceMult[Math.min(r, essenceMult.length - 1)] ?? 1),
@@ -10803,21 +11709,43 @@
       };
     });
 
-    safePatch('core/character/natal', 'ascendBlock', (orig) => (ch) => {
+    safePatch('core/character/natal', 'ascendBlock', () => (ch) => {
       const n = ch?.natal;
-      const nextG0 = n ? gStep(n.grade, 1) : 0;
-      if (!n || (nextG0 < 10 && gRank(n.grade) < gRank(7))) return orig(ch);
+      if (!n) return 'Chưa có bản mệnh pháp bảo.';
       const statsSrc = getSrc('core/character/natalStats');
       const natalSrc = getSrc('core/character/natal');
       const bal = tt.core?.['balance/natal'] ?? {};
-      const tier = typeof statsSrc?.natalTier === 'function' ? statsSrc.natalTier(n.exp ?? 0) : 0;
-      if (tier < 3) return 'Cần tầng Viên mãn.';
+      const placeErr = typeof natalSrc?.natalPlaceError === 'function' ? natalSrc.natalPlaceError(ch) : null;
+      if (placeErr) return placeErr;
+      const runObjAb = safeState(tt)?.run;
+      const lockRemainAb = getKetAnLockRemaining(runObjAb, ch, 'ban_menh');
+      if (lockRemainAb > 0) return formatKetAnLockReason(lockRemainAb);
       const cap = bal.NATAL_GRADE_CAP ?? 10;
       const maxG = bal.NATAL_MAX_GRADE ?? 12;
       if (gRank(n.grade) >= gRank(n.base) + cap || gRank(n.grade) >= gRank(maxG)) return 'Đã tới trần giai.';
       const nextG = gStep(n.grade, 1);
-      const maxForRealm = typeof statsSrc?.maxGradeForRealm === 'function' ? statsSrc.maxGradeForRealm(ch.canhGioi) : 7;
-      if (nextG === n.grade || gRank(nextG) > gRank(maxForRealm)) return 'Cảnh giới chưa đủ cho phẩm kế tiếp.';
+      if (nextG === n.grade) return 'Đã tới trần giai.';
+      const cg = ch.canhGioi ?? 0;
+      const maxForRealm = typeof statsSrc?.maxGradeForRealm === 'function'
+        ? statsSrc.maxGradeForRealm(cg)
+        : (cg >= 8 ? 12 : cg >= 7 ? 11 : cg >= 6 ? 10 : cg >= 5 ? 7 : 6);
+      if (gRank(nextG) > gRank(maxForRealm)) return 'Cảnh giới chưa đủ cho phẩm kế tiếp.';
+      const exp = n.exp ?? 0;
+      const tier = typeof statsSrc?.natalTier === 'function'
+        ? statsSrc.natalTier(exp)
+        : (exp >= 580 ? 5 : exp >= 360 ? 4 : exp >= 200 ? 3 : exp >= 90 ? 2 : exp >= 30 ? 1 : 0);
+      if (gRank(nextG) <= gRank(7)) {
+        if (tier < 3) return 'Cần tầng Viên mãn.';
+      } else if (nextG === 10) {
+        if (cg < 6) return 'Cần cảnh giới Luyện Hư để lên Hư phẩm.';
+        if (exp < 360) return 'Cần tầng Thông Linh (360 tâm huyết) để lên Hư phẩm.';
+      } else if (nextG === 11) {
+        if (cg < 7) return 'Cần cảnh giới Hợp Thể để lên Đạo phẩm.';
+        if (exp < 580) return 'Cần tầng Đạo Thành (580 tâm huyết) để lên Đạo phẩm.';
+      } else if (nextG === 12) {
+        if (cg < 8) return 'Cần cảnh giới Đại Thừa để lên Thượng Tiên phẩm.';
+        if (exp < 580) return 'Cần tầng Đạo Thành (580 tâm huyết) để lên Thượng Tiên phẩm.';
+      }
       const quote = natalSrc?.ascendQuote?.(ch, n);
       if (!quote) return null;
       if ((ch.linhThach ?? 0) < quote.stone) return 'Thiếu linh thạch.';
@@ -10901,8 +11829,11 @@
       if (!natal) return orig(ctx);
       const prevGrade = natal.grade;
       const res = orig(ctx);
-      // Nếu dưỡng giai từ 7 -> 10, orig đã gọi grantByproducts với (10 - 1 = 9) không hợp lệ; bù phụ phẩm phẩm 7
-      if (prevGrade === 7 && natal.grade === 10 && !res) {
+      // Nếu dưỡng giai qua mốc phẩm mở rộng (7->10, 10->11, 11->12), bù phụ phẩm tương ứng phẩm trước
+      const isExtendedAscend = (prevGrade === 7 && natal.grade === 10)
+        || (prevGrade === 10 && natal.grade === 11)
+        || (prevGrade === 11 && natal.grade === 12);
+      if (isExtendedAscend && !res) {
         try {
           const actSrc = getSrc('core/progress/natal_act');
           const natalSrc = getSrc('core/character/natal');
@@ -10920,12 +11851,17 @@
     });
 
     // 8. Patch UI: hud/screens/character/NatalModal
+    const EXT_PHAM_NAMES = { 10: 'Hư phẩm', 11: 'Đạo phẩm', 12: 'Thượng Tiên phẩm' };
     safePatch('hud/screens/character/NatalModal', 'phamTag', (orig) => (grade) => {
+      if (EXT_PHAM_NAMES[grade]) {
+        const R = tt.React;
+        return R ? R.createElement('span', { className: `bm-pham pham-${grade}` }, EXT_PHAM_NAMES[grade]) : null;
+      }
       try {
         return orig(grade);
       } catch {
         const R = tt.React;
-        return R ? R.createElement('span', { className: `bm-pham pham-${grade}` }, `Phẩm ${grade}`) : null;
+        return R ? R.createElement('span', { className: `bm-pham pham-${grade}` }, gradeLabelOf(grade) || `Phẩm ${grade}`) : null;
       }
     });
 
@@ -11058,28 +11994,29 @@
       const statsSrc = getSrc('core/character/natalStats');
       const outSrc = getSrc('core/character/natalOutput');
       const actSrc = getSrc('core/progress/natal_act');
+      const artSrc = getSrc('hud/art/assets');
       const st = safeState(tt);
       const nv = st?.run?.nhanVat;
       const natal = nv?.natal;
       if (!R || !nv || !natal) return orig(props);
 
       const tier = statsSrc?.natalTier?.(natal.exp ?? 0) ?? 0;
-      // Chỉ dùng orig khi chưa vượt tầng 3 và chưa chạm trần grade 7->10
-      if (tier <= 3 && gRank(natal.grade) < gRank(7)) {
-        return orig(props);
-      }
-
       const h = R.createElement;
       const act = props?.act;
       const item = props?.item;
-      const phamTag = modalSrc?.phamTag ?? ((g) => h('span', { className: `bm-pham pham-${g}` }, `Phẩm ${g}`));
+      const phamTag = modalSrc?.phamTag ?? ((g) => h('span', { className: `bm-pham pham-${g}` }, gradeLabelOf(g) || `Phẩm ${g}`));
       const RuneRow = modalSrc?.RuneRow;
       const fmt = modalSrc?.fmt ?? fmtNum;
       const activeList = outSrc?.activeRunes?.(nv) ?? [];
       const slotCount = statsSrc?.natalSlotCount?.(natal) ?? 0;
       const damaged = statsSrc?.isNatalDamaged?.(nv) ?? false;
       const maxBar = TIER_EXP[TIER_EXP.length - 1] + 20;
-      const temperErr = natalSrc?.temperBlock?.(nv);
+      const cg = nv.canhGioi ?? 0;
+      const expNow = natal.exp ?? 0;
+      const temperCapErr = ((cg < 6 && expNow >= 359) || (cg === 6 && expNow >= 579) || expNow >= 580)
+        ? 'Đạt trần tâm huyết ở cảnh giới hiện tại — đột phá để tiếp tục.'
+        : null;
+      const temperErr = natalSrc?.temperBlock?.(nv) ?? temperCapErr;
       const temperY = natalSrc?.temperYears?.(natal) ?? 1;
       const ascendErr = natalSrc?.ascendBlock?.(nv);
       const nextG = gStep(natal.grade, 1);
@@ -11088,13 +12025,31 @@
       const blood = tier >= 3 ? outSrc?.bloodSacrificeSkill?.(nv, { dang: 'cong', ten: '', uy: 1, uyLuc: 1, hoi: 0, phi: 0, item: natal.item, he: [] }) : null;
       const tierMarks = ['2', '3', 'Mãn', 'Linh', 'Đạo'];
 
+      let iconChild = item?.ten?.slice?.(0, 2) ?? 'Bảo';
+      try {
+        const artFn = typeof artSrc?.itemArt === 'function' ? artSrc.itemArt : null;
+        const artObj = artFn && item ? artFn(item, st?.content) : null;
+        const artUrl = (typeof artObj === 'string' ? artObj : artObj?.src) || (typeof item?.anh === 'string' ? item.anh : '');
+        if (artUrl) {
+          iconChild = h('img', {
+            src: artUrl,
+            alt: item?.ten ?? '',
+            style: { width: '100%', height: '100%', objectFit: 'contain', display: 'block' },
+          });
+        }
+      } catch {}
+
+      const lockReasons = [];
+      if (temperErr) lockReasons.push(`Huyết luyện: ${temperErr}`);
+      if (ascendErr) lockReasons.push(`Dưỡng giai: ${ascendErr}`);
+
       return h(
         R.Fragment,
         null,
         h(
           'div',
           { className: 'bm-dau' },
-          h('span', { className: `bnv-o bm-o bm-o-lon pham-${natal.grade}` }, item?.ten?.slice?.(0, 2) ?? 'Bảo'),
+          h('span', { className: `bnv-o bm-o bm-o-lon pham-${natal.grade}` }, iconChild),
           h(
             'div',
             null,
@@ -11164,12 +12119,87 @@
               type: 'button',
               className: 'nut-phu',
               disabled: !!ascendErr || !ascQuote,
-              title: ascendErr ?? (ascQuote ? `Ôn dưỡng lên phẩm ${nextG}: ${fmt(ascQuote.years)} năm, hỏng ${ascQuote.failPercent}%, ${ascQuote.stone} linh thạch.` : ''),
-              onClick: () => act?.((d) => actSrc?.ascendNatalAct?.(d)),
+              title: ascendErr ?? (ascQuote ? `Ôn dưỡng lên ${gradeLabelOf(nextG) || `phẩm ${nextG}`}: ${fmt(ascQuote.years)} năm, hỏng ${ascQuote.failPercent}%, ${ascQuote.stone} linh thạch.` : ''),
+              onClick: () => {
+                if (ascendErr || !ascQuote || !nextG) return;
+                if (nextG >= 2 && KetAnEngine?.open) {
+                  const kaProf = KetAnEngine.getProfileForNextGrade(nextG);
+                  const quoteSnap = { ...ascQuote };
+                  KetAnEngine.open({
+                    profileId: kaProf.id,
+                    nextGrade: nextG,
+                    title: `Thủ Pháp Kết Ấn — Lên ${gradeLabelOf(nextG) || `Phẩm ${nextG}`}`,
+                    onSuccess: () => {
+                      let msgErr = null;
+                      act?.((d) => {
+                        const kaData = ensureKetAnData(d?.run);
+                        if (kaData) {
+                          kaData.stats.total = (kaData.stats.total || 0) + 1;
+                          kaData.stats.wins = (kaData.stats.wins || 0) + 1;
+                        }
+                        msgErr = actSrc?.ascendNatalAct?.(d);
+                      });
+                      return msgErr ? [String(msgErr)] : [`Chính thức thăng lên ${gradeLabelOf(nextG) || `Phẩm ${nextG}`}.`];
+                    },
+                    onFail: (_reason, meta) => {
+                      const pen = kaProf.penalty || {};
+                      const scale = (meta?.isQuit ? KET_AN_QUIT_SCALE : 1) * (kaProf.penaltyScale ?? 1);
+                      const stoneLoss = Math.max(0, Math.round((quoteSnap.stone || 0) * (pen.feeLossPct || 0) * scale));
+                      const lifeLoss = Math.max(0, Math.round((pen.lifePenalty || 0) * scale));
+                      const applyInjury = !!pen.injury && !(meta?.isQuit && !['ban_menh_luyen_hu', 'ban_menh_hop_the', 'ban_menh_dai_thua'].includes(kaProf.id));
+                      const lockYears = Math.max(1, Math.round((pen.cooldownYears || 1) * (meta?.isQuit ? 1 : 1)));
+                      let expLoss = 0;
+                      act?.((d) => {
+                        const ch = d?.run?.nhanVat;
+                        if (!ch) return;
+                        if (stoneLoss > 0) ch.linhThach = Math.max(0, (ch.linhThach ?? 0) - stoneLoss);
+                        if (lifeLoss > 0) ch.lifespanLost = (ch.lifespanLost ?? 0) + lifeLoss;
+                        if (ch.natal && (pen.expLossPct || 0) > 0) {
+                          const curExp = Math.max(0, ch.natal.exp ?? 0);
+                          const tierThresholds = (Array.isArray(TIER_EXP) && TIER_EXP.length > 0) ? TIER_EXP : [0, 30, 90, 200, 360, 580];
+                          let floorExp = 0;
+                          for (const thr of tierThresholds) {
+                            if (thr <= curExp) floorExp = thr;
+                            else break;
+                          }
+                          const rawLoss = Math.round(curExp * pen.expLossPct * scale);
+                          if (rawLoss > 0) {
+                            ch.natal.exp = Math.max(floorExp, curExp - rawLoss);
+                            expLoss = curExp - ch.natal.exp;
+                          }
+                        }
+                        if (applyInjury) {
+                          ch.thuongThe = Math.max(ch.thuongThe ?? 0, 2);
+                        }
+                        const kaData = ensureKetAnData(d?.run);
+                        if (kaData) {
+                          kaData.locks.ban_menh = Math.floor(ch.tuoi ?? 0) + lockYears;
+                          kaData.stats.total = (kaData.stats.total || 0) + 1;
+                          kaData.stats.fails = (kaData.stats.fails || 0) + 1;
+                        }
+                      });
+                      const out = [];
+                      if (stoneLoss > 0) out.push(`Hao tổn ${fmtNum(stoneLoss)} linh thạch.`);
+                      if (lifeLoss > 0) out.push(`Tổn thọ ${fmtNum(lifeLoss)} năm.`);
+                      if (expLoss > 0) out.push(`Giảm ${fmtNum(expLoss)} tâm huyết bản mệnh.`);
+                      if (applyInjury) out.push('Chịu Trọng thương.');
+                      out.push(`Khóa tế luyện trong ${lockYears} năm.`);
+                      return out;
+                    },
+                  });
+                } else {
+                  act?.((d) => actSrc?.ascendNatalAct?.(d));
+                }
+              },
             },
             'Dưỡng giai',
             ascQuote && !ascendErr && h('span', { className: 'red' }, ` −${fmt(ascQuote.essence)} năm`)
           )
+        ),
+        lockReasons.length > 0 && h(
+          'div',
+          { className: 'hud-phu', style: { marginTop: '4px', fontSize: '12px', lineHeight: '1.35', opacity: 0.9 } },
+          lockReasons.join(' · ')
         ),
         RuneRow && h(
           'section',

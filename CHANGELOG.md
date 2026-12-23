@@ -9,6 +9,26 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.11]
+
+### Tính năng mới — Thủ Pháp Kết Ấn
+- **Nghi thức *Thủ Pháp Kết Ấn* (45 thủ ấn cổ thư mực tàu)**: đưa bộ **45 thủ ấn cổ thư** vào nghi thức **Dưỡng giai / Thăng phẩm** của *Bản mệnh pháp bảo*, áp dụng từ các bậc đầu lên tới *Hư phẩm / Đạo phẩm / Thượng Tiên phẩm* với độ khó leo thang theo phẩm cấp & cảnh giới.
+- **Lối chơi *Ghi nhớ → Ẩn đi → Chọn lại theo lượt***: mỗi lần thử đều ngẫu nhiên hoàn toàn, rèn sự tập trung đúng chất tế luyện tu tiên.
+- **Cân bằng dễ thở ở giai đoạn đầu**: mức phạt thất bại các bậc thấp được **nới lỏng** để đạo hữu làm quen dần (giảm nhẹ phí *linh thạch*, *thọ nguyên*, *tâm huyết* và thời gian khóa tế luyện; 3 bậc đầu không bị *Trọng thương*), và tăng dần độ thử thách ở các bậc *Luyện Hư / Hợp Thể / Đại Thừa*.
+- **Nhắc nhở khi mất tập trung**: khi rời màn hình / chuyển chỗ khác trong lúc kết ấn sẽ có **3 lần nhắc nhở** rõ ràng trước khi xử thất bại ở lần thứ 4; bấm thoát giữa chừng cũng có hộp xác nhận riêng.
+- **Nền tảng dùng chung cho chặng đường sau**: mở đường tiếp tục đưa thủ ấn vào các hoạt động tu luyện khác trong những bản cập nhật tới.
+
+### Sửa lỗi
+- **Sửa lỗi kẹt thăng phẩm *Bản mệnh pháp bảo***: khắc phục tình trạng không thăng phẩm được ở *Hóa Thần* (và *Luyện Hư*) dù đã đạt tầng *Viên mãn*.
+- **Khóa nút *Huyết luyện* khi chạm trần tâm huyết cảnh giới**: tự động khóa nút và kèm ghi chú rõ ràng để tránh tốn thọ nguyên vô ích khi tâm huyết đã đạt mức tối đa của cảnh giới hiện tại.
+- **Chuẩn hóa nhãn phẩm cấp & phí thăng phẩm bậc cao**: sửa nhãn *Thần phẩm* (không còn ghi nhầm *Hư*), hiển thị đúng nhãn *Hư phẩm / Đạo phẩm / Thượng Tiên phẩm* và tính đúng phí *linh thạch* khi thăng phẩm bậc cao.
+
+### Thay đổi
+- **Đồng bộ giao diện thẻ *Thân* của *Bản mệnh pháp bảo***: hiển thị đầy đủ các mốc tâm huyết, hình pháp bảo thật và lý do khóa nút *Thăng phẩm* trực tiếp trên màn hình điện thoại.
+- **Đồng bộ mô tả dữ liệu pháp khí bản mệnh**: chỉnh lại mô tả *Hồng Mông Đạo Thai Phôi* thành *"văn cấp bảy"* cho khớp đúng giới hạn thực tế trong trò chơi.
+
+**Cách chơi:** Mở **Bản mệnh pháp bảo** → thẻ **Thân** để xem đủ các mốc tâm huyết, hình pháp bảo thật, nhãn phẩm cấp đúng (*Thần phẩm*, *Hư phẩm*, *Đạo phẩm*, *Thượng Tiên phẩm*) và lý do nếu nút *Thăng phẩm* hoặc *Huyết luyện* đang tạm khóa. Khi bấm **Dưỡng giai / Thăng phẩm**, hoàn thành nghi thức **Thủ Pháp Kết Ấn** (*Ghi nhớ → Ẩn đi → Chọn lại theo lượt* — nhớ giữ yên màn hình, quá **3 lần nhắc nhở** sẽ xử thất bại). Đột phá lên **Luyện Hư**, **Hợp Thể**, **Đại Thừa** để mở tiếp tầng *Thông Linh*, *Đạo Thành*, các bậc phẩm mới và cấp văn cao hơn (tối đa cấp **7**).
+
 ## [1.7.10]
 
 ### Sửa lỗi

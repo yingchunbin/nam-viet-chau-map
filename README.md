@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.10-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.11-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -130,6 +130,11 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **Hợp Thể** (*thọ nguyên 9.000 năm*, *32.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *3%*) — mở khóa **Đạo phẩm**.
 - **Đại Thừa** (*thọ nguyên 18.000 năm*, *80.000 tu vi/tiểu cảnh*, tỷ lệ đột phá *2%*) — mở khóa **Thượng Tiên phẩm**.
 - Để tiến xa ở 3 cảnh giới này, hãy tích lũy đủ tu vi, chuẩn bị *đan đột phá* đúng phẩm cấp, đồng thời mở rộng lưới **Kinh mạch** (hơn **117 bộ kinh mạch**, *dị hỏa*, *pháp bảo bản mệnh* và **70 chiêu thức mới**) để đủ sức vượt **Thiên Kiếp Đại Thừa**.
+- **Hướng dẫn *Bản mệnh pháp bảo* (4 bước dễ hiểu):**
+  1. **Nhận bản mệnh (từ *Trúc Cơ*):** chọn 1 pháp khí mình ưng ý (*Hoàng* đến *Tiên phẩm*) để gắn bó lâu dài; sau này vẫn đổi món khác được *(tốn thọ nguyên, thương nhẹ, vẫn giữ nguyên **Văn** đã học)*.
+  2. **Nuôi lớn (*Huyết luyện* & *Thôn phệ*):** mỗi lần *Huyết luyện* (tối đa **3 lần/cảnh giới**) hoặc *Thôn phệ* đồ thừa (tối đa **5 món/năm**) tăng **Tâm huyết** — đầy thì lên tầng và mở thêm ô gắn **Văn**.
+  3. **Gắn *Văn* cho mạnh:** bản gốc có **4 ô (*Văn cấp 4*)**; bản mod mở rộng thành **6 ô (*Văn cấp 7*)** và thêm **7 *Văn* Nam Việt**.
+  4. **Lên đời (*Dưỡng giai / Thăng phẩm*):** đạt **Viên mãn** thì kết ấn qua **Thủ Pháp Kết Ấn (45 thủ ấn cổ thư)** để lên phẩm mới (*Hoàng → Huyền → Địa → Thiên → Tiên → Thần → Hư → Đạo → Thượng Tiên*). Bậc đầu phạt rất nhẹ để làm quen, rời màn hình được nhắc **3 lần**, và thua không bị tụt xuống dưới mốc tầng hiện tại.
 
 ### 8. Kênh Giang Hồ & Tương tác đạo hữu (từ `v1.2.0` → `v1.7.8`)
 - **Kênh chung, Đạo hữu trực tuyến, thẻ tin Mật & báo tin chưa đọc:** Nhấn nút **Giang Hồ** để truyền âm với đạo hữu Nam Việt; thanh tiêu đề **gọn 1 hàng** trên cả máy tính lẫn điện thoại (gồm **Bạch Đằng**, **Báo lỗi** và nút **`● N`** số người trực tuyến), đã bỏ dòng ghi chú lưu số liệu cũ để bảng tin trải dài thoáng đãng. Bấm **`● N`** để mở bảng **Đạo hữu trực tuyến** — từ `v1.7.8` chỉ hiển thị đúng những đạo hữu **đang trực tuyến (chấm xanh)** khớp **1-1** với con số trên nút (đã bỏ mục *Vừa rời mạng / Đã thấy gần đây* và loại bỏ bóng ma khi thoát game); chạm tên đạo hữu để mở menu tương tác (*Xem thông tin, Nhắn mật, Tỉ thí, Mời đội, Trao đổi*) trên cả điện thoại lẫn máy tính. Khi nhắn riêng, mở nhanh **thẻ tin Mật (`Tên#xxx`)** tách biệt khỏi **Thế Giới** để không trôi tin, có báo tin mới và dễ đóng thẻ khi xong. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** hiện **số tin chưa đọc (tối đa `99+`)** và tự xóa khi bạn mở xem.
@@ -147,7 +152,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.10`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.11`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -167,6 +172,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.8`** | Gọn gàng bảng ***Đạo hữu trực tuyến*** (bỏ mục *Vừa rời mạng / Đã thấy gần đây*, chỉ hiện người đang chơi chấm xanh); loại bỏ người chơi *"bóng ma"* khi thoát game để nút **`● N`** và danh sách khớp **1-1**. |
 | **`v1.7.9`** | Sửa đứng trận ***Bạch Đằng*** & mở lại **Tự động đánh** / **Tốc độ ×** nguyên bản (bảo toàn kiếp thật); chia **7 chiến trường đồng thời theo đại cảnh giới** (*Trúc Cơ → Đại Thừa*, đội hình đủ **`25 vs 25`** gồm đạo hữu, **NPC bản đồ** và **Tu sĩ dự bị (Bot)**); **bảng xếp hạng tách riêng 7 đại cảnh giới**; bắt buộc có **NPC bản đồ** và bốc ngẫu nhiên hoàn toàn đối thủ (tránh lặp người vừa đánh); gắn nhãn **Đạo hữu · Online** / **Tàn ảnh đạo hữu · Offline** / **NPC bản đồ**; chống treo trận tỉ thí trực tiếp; hiện danh sách mod đang dùng trong ***Xem thông tin*** đạo hữu (đánh dấu nổi bật khi có mod khác ngoài *Nam Việt*). |
 | **`v1.7.10`** | Đồng bộ thẻ xem vật phẩm trên ***Kinh mạch*** khi ***Xem thông tin*** đạo hữu (đủ mô tả, bố cục, *Hoạt động / Thông*, *Hệ số*, *Tác dụng*, *Phí · hồi*, *Hiệu ứng*, *Hợp màu ô / Huyệt / Sinh khắc / Kinh lộ* và định dạng phần trăm chuẩn); đổi nhãn mục *Mod đang dùng* sang **`Chưa cập nhật bản mới`**. |
+| **`v1.7.11`** | Ra mắt **Thủ Pháp Kết Ấn** (**45 thủ ấn cổ thư mực tàu**, *Ghi nhớ → Ẩn đi → Chọn lại*, nới lỏng phạt 3 bậc đầu, **3 lần nhắc nhở** rời màn hình) cho mọi bậc *Dưỡng giai / Thăng phẩm*; sửa lỗi kẹt thăng phẩm ***Bản mệnh pháp bảo*** ở *Hóa Thần / Luyện Hư*; khóa nút *Huyết luyện* khi chạm trần tâm huyết; đồng bộ thẻ *Thân* trên điện thoại; chuẩn hóa nhãn *Thần / Hư / Đạo / Thượng Tiên phẩm* & phí *linh thạch*; đồng bộ mô tả *"văn cấp bảy"*. |
 
 ---
 
