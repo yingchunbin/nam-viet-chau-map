@@ -9,6 +9,17 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.12]
+
+### Sửa lỗi
+- **Vượt qua *Thủ Pháp Kết Ấn* là thăng phẩm thành công chắc chắn**: khắc phục tình trạng vẫn bị xui rớt phẩm dù đạo hữu đã hoàn thành đúng toàn bộ thủ ấn.
+- **Sửa lỗi phát dư phụ phẩm khi thăng phẩm bậc cao**: chỉ bù đúng phụ phẩm cho bước chuyển lên *Hư phẩm*, không còn phát trùng ở các bậc *Đạo phẩm* và *Thượng Tiên phẩm*.
+- **Thông báo rõ ràng khi *Bản mệnh pháp bảo* đạt đỉnh *Đạo Thành***: hiển thị đúng lời nhắc đã chạm đỉnh thay vì nhắc đột phá cảnh giới.
+- **Sửa chính tả tên văn *"Đông Sơn"*** và **dọn sạch trạng thái khóa tế luyện đã hết hạn**.
+
+### Cải tiến
+- **Ghi nhớ tùy chọn bật/tắt âm thanh** trong nghi thức *Thủ Pháp Kết Ấn* cho những lần chơi sau.
+
 ## [1.7.11]
 
 ### Tính năng mới — Thủ Pháp Kết Ấn

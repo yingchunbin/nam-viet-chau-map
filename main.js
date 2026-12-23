@@ -10550,9 +10550,14 @@
   };
 
   const getKetAnLockRemaining = (runObj, ch, lockKey = 'ban_menh') => {
-    const lockUntil = Number(runObj?.modData?.nam_viet?.ketAn?.locks?.[lockKey] || 0);
+    const locks = runObj?.modData?.nam_viet?.ketAn?.locks;
+    const lockUntil = Number(locks?.[lockKey] || 0);
     if (!lockUntil) return 0;
     const nowAge = Number(ch?.tuoi ?? 0);
+    if (nowAge >= lockUntil) {
+      try { locks[lockKey] = 0; } catch {}
+      return 0;
+    }
     return Math.max(0, Math.ceil(lockUntil - nowAge));
   };
 
@@ -10717,6 +10722,10 @@
   const createKetAnEngine = (modRef) => {
     let audioCtx = null;
     let soundOn = true;
+    try {
+      const savedSound = typeof localStorage !== 'undefined' ? localStorage.getItem('nv_ket_an_sound') : null;
+      if (savedSound === '0' || savedSound === 'false') soundOn = false;
+    } catch {}
     let activeOverlay = null;
     let activeCleanup = null;
 
@@ -11194,6 +11203,9 @@
 
       elSoundBtn.addEventListener('click', () => {
         soundOn = !soundOn;
+        try {
+          if (typeof localStorage !== 'undefined') localStorage.setItem('nv_ket_an_sound', soundOn ? '1' : '0');
+        } catch {}
         elSoundBtn.textContent = `Tiếng: ${soundOn ? 'Bật' : 'Tắt'}`;
         if (soundOn) playWoodTap();
       });
@@ -11441,7 +11453,7 @@
       },
       'van.dong_son': {
         id: 'van.dong_son',
-        name: 'Đồng Sơn',
+        name: 'Đông Sơn',
         group: 'form',
         attackOnly: true,
         needTier: 5,
@@ -11483,7 +11495,7 @@
       const isAttack = skill?.dang === 'cong';
       const isAttackOrCtrl = isAttack || skill?.dang === 'khong_che';
 
-      // Chạy orig trước (bỏ qua form nếu có Đồng Sơn để tự xử lý form Đồng Sơn)
+      // Chạy orig trước (bỏ qua form nếu có Đông Sơn để tự xử lý form Đông Sơn)
       const baseRunes = hasDongSon && isAttackOrCtrl
         ? list.filter((r) => r?.id !== 'van.dong_son')
         : list;
@@ -11669,6 +11681,9 @@
       if (!n) return 'Chưa có bản mệnh pháp bảo.';
       const cg = ch.canhGioi ?? 0;
       const exp = n.exp ?? 0;
+      if (cg >= 7 && exp >= 580) {
+        return 'Pháp bảo đã đạt đỉnh Đạo Thành — không thể tăng thêm tâm huyết.';
+      }
       if ((cg < 6 && exp >= 359) || (cg === 6 && exp >= 579) || exp >= 580) {
         return 'Đạt trần tâm huyết ở cảnh giới hiện tại — đột phá để tiếp tục.';
       }
@@ -11828,11 +11843,19 @@
       const natal = nv?.natal;
       if (!natal) return orig(ctx);
       const prevGrade = natal.grade;
-      const res = orig(ctx);
-      // Nếu dưỡng giai qua mốc phẩm mở rộng (7->10, 10->11, 11->12), bù phụ phẩm tương ứng phẩm trước
-      const isExtendedAscend = (prevGrade === 7 && natal.grade === 10)
-        || (prevGrade === 10 && natal.grade === 11)
-        || (prevGrade === 11 && natal.grade === 12);
+      const guaranteed = !!ctx?.__nvKetAnGuaranteed;
+      if (guaranteed) {
+        try { delete ctx.__nvKetAnGuaranteed; } catch {}
+      }
+      const callCtx = guaranteed && typeof ctx?.rngFor === 'function'
+        ? {
+            ...ctx,
+            rngFor: (stream) => (stream === 'natal:ascend' ? { next: () => 0.999999 } : ctx.rngFor(stream)),
+          }
+        : ctx;
+      const res = orig(callCtx);
+      // Game gốc chỉ bỏ sót phụ phẩm ở mốc 7->10 (bậc 9 trống); 10->11 và 11->12 đã phát sẵn qua Enn(i.grade - 1)
+      const isExtendedAscend = (prevGrade === 7 && natal.grade === 10);
       if (isExtendedAscend && !res) {
         try {
           const actSrc = getSrc('core/progress/natal_act');
@@ -12013,9 +12036,11 @@
       const maxBar = TIER_EXP[TIER_EXP.length - 1] + 20;
       const cg = nv.canhGioi ?? 0;
       const expNow = natal.exp ?? 0;
-      const temperCapErr = ((cg < 6 && expNow >= 359) || (cg === 6 && expNow >= 579) || expNow >= 580)
-        ? 'Đạt trần tâm huyết ở cảnh giới hiện tại — đột phá để tiếp tục.'
-        : null;
+      const temperCapErr = (cg >= 7 && expNow >= 580)
+        ? 'Pháp bảo đã đạt đỉnh Đạo Thành — không thể tăng thêm tâm huyết.'
+        : ((cg < 6 && expNow >= 359) || (cg === 6 && expNow >= 579) || expNow >= 580)
+          ? 'Đạt trần tâm huyết ở cảnh giới hiện tại — đột phá để tiếp tục.'
+          : null;
       const temperErr = natalSrc?.temperBlock?.(nv) ?? temperCapErr;
       const temperY = natalSrc?.temperYears?.(natal) ?? 1;
       const ascendErr = natalSrc?.ascendBlock?.(nv);
@@ -12137,7 +12162,14 @@
                           kaData.stats.total = (kaData.stats.total || 0) + 1;
                           kaData.stats.wins = (kaData.stats.wins || 0) + 1;
                         }
-                        msgErr = actSrc?.ascendNatalAct?.(d);
+                        if (d && typeof d === 'object') d.__nvKetAnGuaranteed = true;
+                        try {
+                          msgErr = actSrc?.ascendNatalAct?.(d);
+                        } finally {
+                          if (d && typeof d === 'object') {
+                            try { delete d.__nvKetAnGuaranteed; } catch {}
+                          }
+                        }
                       });
                       return msgErr ? [String(msgErr)] : [`Chính thức thăng lên ${gradeLabelOf(nextG) || `Phẩm ${nextG}`}.`];
                     },
