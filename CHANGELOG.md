@@ -1,3 +1,10 @@
+## v1.7.24 (2026-12-24)
+
+- Sửa nốt 2 mục bị loại khi nạp: điều chỉnh cảnh giới chữa sẹo đột phá của Thiên Liên Hoàng Liên Sơn về Đại Thừa và cập nhật dòng trùng của Thiên Hỏa Kim Tằm Mẫu sang Kim Trùng.
+- Cân chỉnh lại chỉ số bị động của 463 công pháp tâm pháp và bảo vật nằm trong đúng hạn mức sức mạnh theo từng phẩm cấp (từ Phàm phẩm tới Thượng Tiên phẩm).
+- Hạ linh lực của 533 công pháp đấu pháp và pháp khí có chiêu thức về đúng ngưỡng cân bằng, đồng thời chỉnh tốc độ tu luyện của 9 món bảo vật và tâm pháp về mức chuẩn.
+- Đưa giá bán của 15 vật phẩm (Địa phẩm, Thiên phẩm, Tiên phẩm và Nghịch Thiên) về đúng khung giá từng phẩm cấp để không còn cảnh báo nào khi nạp.
+
 ## v1.7.23 (2026-12-24)
 
 - Cân chỉnh lại phí linh lực của 1.038 chiêu thức trên 27 tệp công pháp, pháp khí và mảnh kinh mạch (từ Luyện Hư tới Đại Thừa) cho khớp đúng bậc linh lực chuẩn của cảnh giới cao.

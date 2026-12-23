@@ -3597,7 +3597,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 15000
+  gia: 10000
   mo_ta: Quả trứng đá rêu phong bọc lớp lông vàng óng, ẩn chứa sinh cơ man hoang vùng Ngọc Linh. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_ga_chin_cua
   ten: Trứng Gà Chín Cựa Hùng Sơn (Cổ Linh)
@@ -3611,7 +3611,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 15000
+  gia: 10000
   mo_ta: Quả trứng vỏ vàng óng ánh kim loại, gõ nhẹ nghe tiếng vang như chuông đồng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_voi_chin_nga
   ten: Trứng Voi Chín Ngà Tây Nguyên (Cổ Linh)
@@ -3624,7 +3624,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 15000
+  gia: 10000
   mo_ta: Quả trứng đá nặng hàng trăm cân, đặt xuống đất khiến mặt đất xung quanh khẽ rung chuyển. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_hoa_long_chu_dang_ya
   ten: Trứng Hỏa Long Chư Đăng Ya
@@ -3651,7 +3651,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 5500
+  gia: 4000
   mo_ta: Trứng Giao Long vỏ ngọc bích có vân rồng uốn lượn, hút sương mù vịnh Hạ Long mà lớn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_te_giac_mot_sung
   ten: Trứng Tê Giác Một Sừng
@@ -3665,7 +3665,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 5500
+  gia: 4000
   mo_ta: Quả trứng vỏ dày như giáp sắt, trên đỉnh vỏ nhô lên một chiếc sừng nhỏ sắc nhọn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_bach_tuoc_hoang_sa
   ten: Trứng Hải Quái Hoàng Sa
@@ -3679,7 +3679,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 5500
+  gia: 4000
   mo_ta: Quả trứng trong suốt lơ lửng trong bình nước biển, thấy rõ tám xúc tu nhỏ bên trong. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_mang_xa_u_minh
   ten: Trứng Mãng Xà Vương U Minh
@@ -3693,7 +3693,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 2400
+  gia: 1200
   mo_ta: Trứng rắn khổng lồ màu lục sẫm, vỏ mềm nhưng dai bền vô cùng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_co_trung_vuong
   ten: Trứng Cổ Trùng Vương U Minh
@@ -3706,7 +3706,7 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 2400
+  gia: 1200
   mo_ta: Kén trứng đen bóng phát ra tiếng rít nhỏ, ấp nở ra Cổ Trùng vương cực kỳ hung hãn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_phuong_hoang_lac_viet
   ten: Trứng Phượng Hoàng Lạc Việt (Thánh Linh)
@@ -4701,11 +4701,11 @@
   gia: 52000
   linh_luc: 9.0
   bi_dong:
-    khi_huyet: 0.128
+    khi_huyet: 0.076
     chi_so:
-      can_cot: 5
-      dao_tam: 4
-    khang_tam_ma: 0.16
+      can_cot: 3
+      dao_tam: 2
+    khang_tam_ma: 0.096
   mo_ta: Ma công nhánh huyết tu luyện nơi đầm lầy U Minh, mở rộng huyết nang chứa huyết nguyên vượt quá khí huyết bình thường. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_huyet_huyet_hai_phan_thien_dao
   ten: Huyết Hải Phần Thiên Đao

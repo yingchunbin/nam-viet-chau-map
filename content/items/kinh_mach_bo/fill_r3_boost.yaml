@@ -15,9 +15,9 @@
   linh_luc: 4
   bi_dong:
     chi_so:
-      dao_tam: 5
+      dao_tam: 2
     toc_do: 0.54
-    khi_huyet: 0.16
+    khi_huyet: 0.076
   canh_gioi: 3
   gia: 2500
   net:
@@ -614,8 +614,8 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 10
-      ngo_tinh: 6
+      dao_tam: 7
+      ngo_tinh: 4
     toc_do: 1.02
     phap_luc: 0.17
   canh_gioi: 5
@@ -642,9 +642,9 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
+      dao_tam: 5
     toc_do: 1.04
-    ho_the: 0.14
+    ho_the: 0.085
   canh_gioi: 6
   gia: 49000
   net:
@@ -725,9 +725,9 @@
   linh_luc: 7.18
   bi_dong:
     chi_so:
-      dao_tam: 2
-    toc_do: 0.19
-    ho_the: 0.126
+      dao_tam: 1
+    toc_do: 0.108
+    ho_the: 0.072
   canh_gioi: 6
   gia: 39000
 - id: item.nam_viet_km_r3_027
@@ -801,7 +801,7 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
+      dao_tam: 13
       than_thuc: 9
     toc_do: 1.75
   canh_gioi: 7
@@ -891,9 +891,9 @@
   linh_luc: 11.17
   bi_dong:
     chi_so:
-      dao_tam: 3
-    toc_do: 0.3
-    ho_the: 0.153
+      dao_tam: 2
+    toc_do: 0.2
+    ho_the: 0.102
   canh_gioi: 7
   gia: 117000
   net:
@@ -1274,10 +1274,10 @@
   linh_luc: 5.98
   bi_dong:
     chi_so:
-      dao_tam: 2
-    toc_do: 0.16
+      dao_tam: 1
+    toc_do: 0.109
     vu_khi_uy:
-      kiem: 0.15
+      kiem: 0.102
   canh_gioi: 5
   gia: 12160
   net:
@@ -1352,9 +1352,9 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 8
+      dao_tam: 5
     toc_do: 0.81
-    khi_huyet: 0.23
+    khi_huyet: 0.138
   canh_gioi: 5
   gia: 16200
   net:
@@ -1402,9 +1402,9 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 22
+      dao_tam: 19
     toc_do: 2.75
-    khi_huyet: 0.35
+    khi_huyet: 0.304
   canh_gioi: 8
   gia: 435000
   net:
@@ -1642,8 +1642,8 @@
   linh_luc: 17.56
   bi_dong:
     chi_so:
-      dao_tam: 17
-    khi_huyet: 0.35
+      dao_tam: 13
+    khi_huyet: 0.274
   canh_gioi: 8
   gia: 435000
   net:
@@ -1725,10 +1725,10 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 22
-      khi_van: 10
+      dao_tam: 20
+      khi_van: 9
     toc_do: 2.75
-    dot_pha: 0.12
+    dot_pha: 0.108
   canh_gioi: 8
   gia: 435000
 - id: item.nam_viet_km_r3_064
@@ -1807,9 +1807,9 @@
   linh_luc: 17.56
   bi_dong:
     chi_so:
-      dao_tam: 17
-      khi_van: 10
-    khi_huyet: 0.35
+      dao_tam: 10
+      khi_van: 6
+    khi_huyet: 0.213
   canh_gioi: 8
   gia: 398000
   net:
@@ -1976,10 +1976,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      can_cot: 8
+      dao_tam: 4
+      can_cot: 4
     toc_do: 0.98
-    khi_huyet: 0.27
+    khi_huyet: 0.124
   canh_gioi: 6
   gia: 44000
   net:
@@ -2234,8 +2234,8 @@
   linh_luc: 7
   bi_dong:
     chi_so:
-      dao_tam: 8
-      can_cot: 8
+      dao_tam: 6
+      can_cot: 6
   canh_gioi: 6
   gia: 54000
   net:
@@ -2288,8 +2288,8 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 16
-      can_cot: 9
+      dao_tam: 14
+      can_cot: 8
     toc_do: 1.92
   canh_gioi: 7
   gia: 182500
@@ -2368,9 +2368,9 @@
   linh_luc: 10.0
   bi_dong:
     chi_so:
-      dao_tam: 16
-    ho_the: 0.16
-    toc_do: 0.58
+      dao_tam: 7
+    ho_the: 0.072
+    toc_do: 0.264
   canh_gioi: 7
   gia: 182500
   net:
@@ -2462,10 +2462,10 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
+      dao_tam: 13
     toc_do: 1.62
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.182
   canh_gioi: 7
   gia: 143000
 - id: item.nam_viet_km_r3_090
@@ -2805,9 +2805,9 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 22
+      dao_tam: 19
     toc_do: 2.98
-    khi_huyet: 0.35
+    khi_huyet: 0.304
   canh_gioi: 8
   gia: 472000
   net:
@@ -2977,9 +2977,9 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 22
+      dao_tam: 19
     toc_do: 2.75
-    ho_the: 0.18
+    ho_the: 0.154
   canh_gioi: 8
   gia: 413250
   net:
@@ -3032,9 +3032,9 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 8
+      dao_tam: 5
     toc_do: 0.94
-    khi_huyet: 0.23
+    khi_huyet: 0.138
   canh_gioi: 5
   gia: 17800
   net:
@@ -3122,9 +3122,9 @@
   linh_luc: 5.98
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 6
-    toc_do: 0.16
+      dao_tam: 1
+      than_thuc: 4
+    toc_do: 0.118
   canh_gioi: 5
   gia: 12480
   net:
@@ -3207,9 +3207,9 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 8
+      dao_tam: 5
     toc_do: 0.81
-    khi_huyet: 0.23
+    khi_huyet: 0.138
   canh_gioi: 5
   gia: 15390
   net:
@@ -3298,9 +3298,9 @@
   linh_luc: 5.36
   bi_dong:
     chi_so:
-      dao_tam: 10
-      than_thuc: 6
-    khi_huyet: 0.23
+      dao_tam: 4
+      than_thuc: 2
+    khi_huyet: 0.094
   canh_gioi: 5
   gia: 17800
   net:
@@ -3392,11 +3392,11 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 8
-      ngo_tinh: 6
+      dao_tam: 4
+      ngo_tinh: 3
     toc_do: 0.94
-    khi_huyet: 0.23
-    an_tuc: 0.17
+    khi_huyet: 0.101
+    an_tuc: 0
   canh_gioi: 5
   gia: 17800
 - id: item.nam_viet_km_r3_122
@@ -3481,9 +3481,9 @@
   linh_luc: 5.36
   bi_dong:
     chi_so:
-      dao_tam: 10
-      ngo_tinh: 6
-    ho_the: 0.12
+      dao_tam: 4
+      ngo_tinh: 2
+    ho_the: 0.048
   canh_gioi: 5
   gia: 19600
 - id: item.nam_viet_km_r3_125
@@ -3658,8 +3658,8 @@
   linh_luc: 7
   bi_dong:
     chi_so:
-      dao_tam: 8
-      than_thuc: 8
+      dao_tam: 6
+      than_thuc: 6
   canh_gioi: 6
   gia: 49000
   net:
@@ -3927,11 +3927,11 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
+      dao_tam: 7
     toc_do: 1.13
     vu_khi_uy:
-      kiem: 0.17
-    an_tuc: 0.19
+      kiem: 0.136
+    an_tuc: 0.1
   canh_gioi: 6
   gia: 54000
 - id: item.nam_viet_km_r3_140
@@ -4035,11 +4035,11 @@
   linh_luc: 11.17
   bi_dong:
     chi_so:
-      dao_tam: 3
-    toc_do: 0.3
-    ho_the: 0.147
-    khi_huyet: 0.31
-    an_tuc: 0.21
+      dao_tam: 1
+    toc_do: 0.127
+    ho_the: 0.062
+    khi_huyet: 0.131
+    an_tuc: 0
   canh_gioi: 7
   gia: 117000
 - id: item.nam_viet_km_r3_144
@@ -4216,8 +4216,8 @@
   linh_luc: 11
   bi_dong:
     chi_so:
-      dao_tam: 12
-      than_thuc: 9
+      dao_tam: 10
+      than_thuc: 8
   canh_gioi: 7
   gia: 148680
   net:
@@ -4601,9 +4601,9 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 11
+      dao_tam: 8
     toc_do: 1.24
-    khang_tam_ma: 0.16
+    khang_tam_ma: 0.118
   canh_gioi: 6
   gia: 60800
   net:
@@ -4687,9 +4687,9 @@
   linh_luc: 7.18
   bi_dong:
     chi_so:
-      dao_tam: 2
-    toc_do: 0.19
-    ho_the: 0.132
+      dao_tam: 1
+    toc_do: 0.105
+    ho_the: 0.073
   canh_gioi: 6
   gia: 39000
   net:
@@ -4825,7 +4825,7 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
+      dao_tam: 13
       than_thuc: 9
     toc_do: 1.75
   canh_gioi: 7
@@ -4907,9 +4907,9 @@
   linh_luc: 11.17
   bi_dong:
     chi_so:
-      dao_tam: 3
-    toc_do: 0.3
-    ho_the: 0.158
+      dao_tam: 2
+    toc_do: 0.196
+    ho_the: 0.103
   canh_gioi: 7
   gia: 117000
   net:
@@ -5285,10 +5285,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      khi_van: 8
+      dao_tam: 6
+      khi_van: 5
     toc_do: 0.98
-    dot_pha: 0.1
+    dot_pha: 0.063
   canh_gioi: 6
   gia: 44000
   net:
@@ -5370,9 +5370,9 @@
   linh_luc: 7.18
   bi_dong:
     chi_so:
-      dao_tam: 2
-    toc_do: 0.19
-    ho_the: 0.12
+      dao_tam: 1
+    toc_do: 0.112
+    ho_the: 0.071
     phap_luc: 0.19
   canh_gioi: 6
   gia: 39000
@@ -5453,10 +5453,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 8
+      dao_tam: 5
+      than_thuc: 4
     toc_do: 1.04
-    khang_tam_ma: 0.16
+    khang_tam_ma: 0.089
   canh_gioi: 6
   gia: 49000
   net:
@@ -5516,9 +5516,9 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
+      dao_tam: 10
     toc_do: 1.62
-    khi_huyet: 0.31
+    khi_huyet: 0.229
   canh_gioi: 7
   gia: 143000
   net:
@@ -5596,9 +5596,9 @@
   linh_luc: 11.17
   bi_dong:
     chi_so:
-      dao_tam: 3
-    toc_do: 0.3
-    ho_the: 0.157
+      dao_tam: 2
+    toc_do: 0.197
+    ho_the: 0.103
   canh_gioi: 7
   gia: 117000
   net:
@@ -5693,10 +5693,10 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
-      than_thuc: 9
+      dao_tam: 8
+      than_thuc: 5
     toc_do: 1.62
-    khi_huyet: 0.31
+    khi_huyet: 0.175
   canh_gioi: 7
   gia: 143000
   net:
@@ -5904,10 +5904,10 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 22
-      ngo_tinh: 10
+      dao_tam: 15
+      ngo_tinh: 7
     toc_do: 2.55
-    khi_huyet: 0.35
+    khi_huyet: 0.242
   canh_gioi: 8
   gia: 388050
   net:
@@ -5933,10 +5933,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 8
+      dao_tam: 4
+      than_thuc: 4
     toc_do: 1.13
-    khi_huyet: 0.27
+    khi_huyet: 0.124
   canh_gioi: 6
   gia: 54000
   net:
@@ -6031,10 +6031,10 @@
   linh_luc: 7.18
   bi_dong:
     chi_so:
-      dao_tam: 2
-    toc_do: 0.19
-    ho_the: 0.127
-    khang_tam_ma: 0.16
+      dao_tam: 1
+    toc_do: 0.076
+    ho_the: 0.051
+    khang_tam_ma: 0.064
   canh_gioi: 6
   gia: 39000
 - id: item.nam_viet_km_r3_213
@@ -6127,10 +6127,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 8
+      dao_tam: 4
+      than_thuc: 4
     toc_do: 1.04
-    khi_huyet: 0.27
+    khi_huyet: 0.124
   canh_gioi: 6
   gia: 49000
   net:
@@ -6286,9 +6286,9 @@
   linh_luc: 11
   bi_dong:
     chi_so:
-      dao_tam: 12
-    khang_tam_ma: 0.18
-    toc_do: 0.58
+      dao_tam: 6
+    khang_tam_ma: 0.09
+    toc_do: 0.291
   canh_gioi: 7
   gia: 130000
 - id: item.nam_viet_km_r3_221
@@ -6372,10 +6372,10 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
+      dao_tam: 13
     toc_do: 1.62
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.182
   canh_gioi: 7
   gia: 143030
   net:
@@ -6430,9 +6430,9 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 24
+      dao_tam: 20
     toc_do: 3.02
-    ho_the: 0.18
+    ho_the: 0.147
   canh_gioi: 8
   gia: 509000
   net:
@@ -6677,12 +6677,12 @@
   linh_luc: 2
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 2
+      dao_tam: 1
+      than_thuc: 1
     toc_do: 0.19
     vu_khi_uy:
-      kiem: 0.05
-    an_tuc: 0.07
+      kiem: 0.016
+    an_tuc: 0
   canh_gioi: 1
   gia: 170
 - id: item.nam_viet_km_r3_234
@@ -6765,10 +6765,10 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức kim thạch vang vọng, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
   linh_luc: 1.4
   bi_dong:
-    toc_do: 0.04
-    ho_the: 0.023
+    toc_do: 0.015
+    ho_the: 0.008
     chi_so:
-      than_phap: 2
+      than_phap: 1
   canh_gioi: 1
   gia: 135
 - id: item.nam_viet_km_r3_237
@@ -6908,9 +6908,9 @@
   linh_luc: 3
   bi_dong:
     chi_so:
-      dao_tam: 5
-    ho_the: 0.09
-    toc_do: 0.29
+      dao_tam: 1
+    ho_the: 0.024
+    toc_do: 0.072
   canh_gioi: 3
   gia: 2250
   net:
@@ -6997,11 +6997,11 @@
   linh_luc: 5.61
   bi_dong:
     chi_so:
-      dao_tam: 6
-      than_thuc: 5
+      dao_tam: 2
+      than_thuc: 2
     toc_do: 0.6
-    khi_huyet: 0.2
-    an_tuc: 0.14
+    khi_huyet: 0.081
+    an_tuc: 0
   canh_gioi: 4
   gia: 5050
   net:
@@ -7092,9 +7092,9 @@
   linh_luc: 4.39
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_phap: 5
-    toc_do: 0.12
+      dao_tam: 1
+      than_phap: 3
+    toc_do: 0.081
   canh_gioi: 4
   gia: 6200
   net:
@@ -7189,8 +7189,8 @@
   linh_luc: 5.61
   bi_dong:
     chi_so:
-      dao_tam: 6
-      than_thuc: 5
+      dao_tam: 4
+      than_thuc: 4
     toc_do: 0.64
   canh_gioi: 4
   gia: 5460
@@ -7213,8 +7213,8 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 8
-      khi_van: 6
+      dao_tam: 7
+      khi_van: 5
     toc_do: 0.81
   canh_gioi: 5
   gia: 15800
@@ -7400,10 +7400,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 8
+      dao_tam: 4
+      than_thuc: 4
     toc_do: 0.98
-    ho_the: 0.14
+    ho_the: 0.063
   canh_gioi: 6
   gia: 41800
   net:
@@ -7490,9 +7490,9 @@
   linh_luc: 7.18
   bi_dong:
     chi_so:
-      dao_tam: 2
-    toc_do: 0.19
-    ho_the: 0.134
+      dao_tam: 1
+    toc_do: 0.104
+    ho_the: 0.073
     phap_luc: 0.19
   canh_gioi: 6
   gia: 39000
@@ -7577,9 +7577,9 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
+      dao_tam: 5
     toc_do: 1.04
-    ho_the: 0.14
+    ho_the: 0.085
   canh_gioi: 6
   gia: 49000
   net:
@@ -7733,9 +7733,9 @@
   linh_luc: 11.17
   bi_dong:
     chi_so:
-      dao_tam: 3
-    toc_do: 0.3
-    ho_the: 0.158
+      dao_tam: 2
+    toc_do: 0.196
+    ho_the: 0.103
   canh_gioi: 7
   gia: 117000
   net:
@@ -7817,7 +7817,7 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 14
+      dao_tam: 13
       ngo_tinh: 9
     toc_do: 1.9
     phap_luc: 0.21
@@ -7912,10 +7912,10 @@
   linh_luc: 22.44
   bi_dong:
     chi_so:
-      dao_tam: 22
+      dao_tam: 19
     toc_do: 2.98
-    ho_the: 0.18
-    an_tuc: 0.24
+    ho_the: 0.154
+    an_tuc: 0.2
   canh_gioi: 8
   gia: 448400
   net:
@@ -8187,10 +8187,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 8
+      dao_tam: 7
+      than_thuc: 7
     toc_do: 1.22
-    an_tuc: 0.19
+    an_tuc: 0.1
   canh_gioi: 6
   gia: 56050
   net:
@@ -8287,9 +8287,9 @@
   linh_luc: 5.61
   bi_dong:
     chi_so:
-      dao_tam: 6
+      dao_tam: 5
     toc_do: 0.69
-    dot_pha: 0.07
+    dot_pha: 0.063
   canh_gioi: 4
   gia: 6150
   net:
@@ -8391,10 +8391,10 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 11
-      than_thuc: 6
+      dao_tam: 5
+      than_thuc: 2
     toc_do: 1.03
-    khi_huyet: 0.23
+    khi_huyet: 0.094
   canh_gioi: 5
   gia: 20140
   net:
@@ -8478,9 +8478,9 @@
   linh_luc: 5.98
   bi_dong:
     chi_so:
-      dao_tam: 2
-      khi_van: 6
-    toc_do: 0.16
+      dao_tam: 1
+      khi_van: 4
+    toc_do: 0.118
   canh_gioi: 5
   gia: 12830
   net:
@@ -8502,10 +8502,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 8
+      dao_tam: 4
+      than_thuc: 4
     toc_do: 1.13
-    khi_huyet: 0.27
+    khi_huyet: 0.124
   canh_gioi: 6
   gia: 51300
   net:
@@ -8605,9 +8605,9 @@
   linh_luc: 4
   bi_dong:
     chi_so:
-      dao_tam: 4
+      dao_tam: 2
     toc_do: 0.44
-    ho_the: 0.09
+    ho_the: 0.043
   canh_gioi: 3
   gia: 2400
 - id: item.nam_viet_km_r3_298
@@ -8798,9 +8798,9 @@
   linh_luc: 5.61
   bi_dong:
     chi_so:
-      dao_tam: 6
+      dao_tam: 4
     toc_do: 0.6
-    khang_tam_ma: 0.12
+    khang_tam_ma: 0.085
   canh_gioi: 4
   gia: 5050
   net:
@@ -8966,8 +8966,8 @@
   linh_luc: 5.61
   bi_dong:
     chi_so:
-      dao_tam: 6
-      can_cot: 5
+      dao_tam: 4
+      can_cot: 4
     toc_do: 0.6
   canh_gioi: 4
   gia: 4800
@@ -9022,8 +9022,8 @@
   linh_luc: 7.65
   bi_dong:
     chi_so:
-      dao_tam: 10
-      than_phap: 6
+      dao_tam: 7
+      than_phap: 4
     toc_do: 1.02
   canh_gioi: 5
   gia: 18620
@@ -9160,10 +9160,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 9
-      ngo_tinh: 8
+      dao_tam: 4
+      ngo_tinh: 4
     toc_do: 1.13
-    khi_huyet: 0.27
+    khi_huyet: 0.124
   canh_gioi: 6
   gia: 54000
   net:
@@ -9258,8 +9258,8 @@
   linh_luc: 7
   bi_dong:
     chi_so:
-      dao_tam: 8
-      than_phap: 8
+      dao_tam: 6
+      than_phap: 6
     phap_luc: 0.19
   canh_gioi: 6
   gia: 44000
@@ -9308,10 +9308,10 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 16
+      dao_tam: 11
     toc_do: 1.92
-    khi_huyet: 0.31
-    an_tuc: 0.21
+    khi_huyet: 0.214
+    an_tuc: 0.1
   canh_gioi: 7
   gia: 182500
   net:
@@ -9400,8 +9400,8 @@
   linh_luc: 11
   bi_dong:
     chi_so:
-      dao_tam: 12
-      ngo_tinh: 9
+      dao_tam: 10
+      ngo_tinh: 8
   canh_gioi: 7
   gia: 152590
   net:

@@ -12,7 +12,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -43,7 +43,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.4
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.0
     ho_the: 0.021
@@ -83,7 +83,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
     chi_so:
@@ -119,7 +119,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.4
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.0
     ho_the: 0.021
@@ -155,7 +155,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
     chi_so:
@@ -194,7 +194,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.4
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.0
     ho_the: 0.021
@@ -231,7 +231,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -262,7 +262,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 1.4
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.04
     ho_the: 0.025
@@ -298,7 +298,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 280
@@ -332,7 +332,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 260
@@ -366,7 +366,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     chi_so:
@@ -397,7 +397,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 250
@@ -440,7 +440,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 270
@@ -480,7 +480,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     vu_khi_uy:
@@ -512,7 +512,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 280
@@ -548,7 +548,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.4
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.04
     ho_the: 0.024
@@ -580,7 +580,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 310
@@ -615,7 +615,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.4
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.04
     ho_the: 0.022
@@ -657,7 +657,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 290
@@ -695,7 +695,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 300
@@ -729,7 +729,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
     vu_khi_uy:
@@ -762,7 +762,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
     chi_so:
@@ -794,7 +794,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 310
@@ -840,7 +840,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 290
@@ -878,7 +878,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     chi_so:
@@ -910,7 +910,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 280
@@ -946,7 +946,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 310
@@ -982,7 +982,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 250
@@ -1021,7 +1021,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 310
@@ -1058,7 +1058,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
   gia: 260
@@ -1093,7 +1093,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     vu_khi_uy:
@@ -1129,7 +1129,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 290
@@ -1166,7 +1166,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 280
@@ -1203,7 +1203,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     vu_khi_uy:
@@ -1240,7 +1240,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 290
@@ -1276,7 +1276,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -1309,7 +1309,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 300
@@ -1343,7 +1343,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 280
@@ -1383,7 +1383,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -1415,7 +1415,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 280
@@ -1450,7 +1450,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 280
@@ -1491,7 +1491,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 300
@@ -1524,7 +1524,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -1561,7 +1561,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 260
@@ -1594,7 +1594,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     an_tuc: 0.07
@@ -1629,7 +1629,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -1660,7 +1660,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 310
@@ -1692,7 +1692,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 270
@@ -1738,7 +1738,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -1776,7 +1776,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
     vu_khi_uy:
@@ -1808,7 +1808,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 270
@@ -1841,7 +1841,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 300
@@ -1881,7 +1881,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 280
@@ -1919,7 +1919,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.19
     vu_khi_uy:
@@ -1951,7 +1951,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -1982,7 +1982,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -2013,7 +2013,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
     vu_khi_uy:
@@ -2047,7 +2047,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 300
@@ -2081,7 +2081,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
     chi_so:
@@ -2119,7 +2119,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -2156,7 +2156,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 290
@@ -2189,7 +2189,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 260
@@ -2231,7 +2231,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 310
@@ -2269,7 +2269,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -2314,7 +2314,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 280
@@ -2350,7 +2350,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 260
@@ -2386,7 +2386,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 260
@@ -2421,7 +2421,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 280
@@ -2455,7 +2455,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 260
@@ -2490,7 +2490,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     vu_khi_uy:
@@ -2525,7 +2525,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     an_tuc: 0.07
@@ -2562,7 +2562,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -2602,7 +2602,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 290
@@ -2636,7 +2636,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -2670,7 +2670,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -2702,7 +2702,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 270
@@ -2736,7 +2736,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 270
@@ -2772,7 +2772,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -2810,7 +2810,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -2851,7 +2851,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 270
@@ -2888,7 +2888,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     vu_khi_uy:
@@ -2920,7 +2920,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -2953,7 +2953,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -2988,7 +2988,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     chi_so:
@@ -3020,7 +3020,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 310
@@ -3058,7 +3058,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 310
@@ -3091,7 +3091,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 270
@@ -3125,7 +3125,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     phap_luc: 0.07
@@ -3156,7 +3156,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -3189,7 +3189,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 290
@@ -3225,7 +3225,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -3260,7 +3260,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     an_tuc: 0.07
@@ -3300,7 +3300,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -3345,7 +3345,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     vu_khi_uy:
@@ -3378,7 +3378,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 300
@@ -3414,7 +3414,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -3451,7 +3451,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -3483,7 +3483,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 310
@@ -3517,7 +3517,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 300
@@ -3562,7 +3562,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -3595,7 +3595,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 290
@@ -3636,7 +3636,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 280
@@ -3674,7 +3674,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 280
@@ -3712,7 +3712,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 300
@@ -3747,7 +3747,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -3782,7 +3782,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 260
@@ -3820,7 +3820,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 280
@@ -3856,7 +3856,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 1.24
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 250
@@ -3897,7 +3897,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -3931,7 +3931,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 1.26
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 260
@@ -3967,7 +3967,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 310
@@ -4005,7 +4005,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.22
   gia: 300
@@ -4050,7 +4050,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 290
@@ -4086,7 +4086,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 1.21
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
   gia: 270
@@ -4121,7 +4121,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 1.22
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     chi_so:
@@ -4153,7 +4153,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 280
@@ -4187,7 +4187,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 250
@@ -4222,7 +4222,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 1.23
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.11
     chi_so:
@@ -4254,7 +4254,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 300
@@ -4288,7 +4288,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 2
+  linh_luc: 0.43
   bi_dong:
     toc_do: 0.2
   gia: 290
@@ -4327,7 +4327,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.019
@@ -4376,7 +4376,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.021
@@ -4414,7 +4414,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.03
     ho_the: 0.043
@@ -4446,7 +4446,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.022
@@ -4479,7 +4479,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.03
     ho_the: 0.038
@@ -4511,7 +4511,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.02
@@ -4550,7 +4550,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.025
@@ -4591,7 +4591,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.06
     ho_the: 0.038
@@ -4629,7 +4629,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 950
@@ -4664,7 +4664,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 1090
@@ -4701,7 +4701,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.026
@@ -4735,7 +4735,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.06
     ho_the: 0.043
@@ -4772,7 +4772,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.75
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.17
     khi_huyet: 0.06
@@ -4810,7 +4810,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
   gia: 1010
@@ -4843,7 +4843,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.75
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.17
     khi_huyet: 0.061
@@ -4876,7 +4876,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.75
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.17
     khi_huyet: 0.059
@@ -4917,7 +4917,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.019
@@ -4953,7 +4953,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 1.75
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.17
   gia: 1020
@@ -4986,7 +4986,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 1010
@@ -5023,7 +5023,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.06
     ho_the: 0.042
@@ -5068,7 +5068,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.026
@@ -5111,7 +5111,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.06
     ho_the: 0.043
@@ -5146,7 +5146,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.06
     ho_the: 0.039
@@ -5177,7 +5177,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.19
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.06
     ho_the: 0.04
@@ -5219,7 +5219,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.06
@@ -5264,7 +5264,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.021
@@ -5297,7 +5297,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.058
@@ -5339,7 +5339,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.064
@@ -5375,7 +5375,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.024
@@ -5415,7 +5415,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.026
@@ -5451,7 +5451,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.019
@@ -5487,7 +5487,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 1.75
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.17
     khi_huyet: 0.059
@@ -5523,7 +5523,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     vu_khi_uy:
@@ -5559,7 +5559,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 920
@@ -5601,7 +5601,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.026
@@ -5638,7 +5638,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 980
@@ -5679,7 +5679,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.064
@@ -5719,7 +5719,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 950
@@ -5761,7 +5761,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.027
@@ -5794,7 +5794,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -5825,7 +5825,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.021
@@ -5861,7 +5861,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.06
@@ -5895,7 +5895,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -5929,7 +5929,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 900
@@ -5961,7 +5961,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.06
@@ -5995,7 +5995,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.059
@@ -6028,7 +6028,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1020
@@ -6061,7 +6061,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 1000
@@ -6094,7 +6094,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1110
@@ -6132,7 +6132,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.021
@@ -6163,7 +6163,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.059
@@ -6195,7 +6195,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.023
@@ -6230,7 +6230,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.062
@@ -6265,7 +6265,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.019
@@ -6298,7 +6298,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
   gia: 1070
@@ -6332,7 +6332,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 1.75
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.17
     khi_huyet: 0.062
@@ -6367,7 +6367,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     ho_the: 0.019
@@ -6404,7 +6404,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.3
     vu_khi_uy:
@@ -6443,7 +6443,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -6475,7 +6475,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -6506,7 +6506,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.062
@@ -6543,7 +6543,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.021
@@ -6576,7 +6576,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.058
@@ -6615,7 +6615,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 1090
@@ -6651,7 +6651,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.02
@@ -6685,7 +6685,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.062
@@ -6720,7 +6720,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.021
@@ -6759,7 +6759,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 930
@@ -6796,7 +6796,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     vu_khi_uy:
@@ -6838,7 +6838,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.02
@@ -6874,7 +6874,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1040
@@ -6915,7 +6915,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.062
@@ -6951,7 +6951,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.021
@@ -6988,7 +6988,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.021
@@ -7030,7 +7030,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.019
@@ -7064,7 +7064,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.06
@@ -7110,7 +7110,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.023
@@ -7144,7 +7144,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 960
@@ -7190,7 +7190,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1030
@@ -7227,7 +7227,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.065
@@ -7270,7 +7270,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 910
@@ -7307,7 +7307,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.022
@@ -7346,7 +7346,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.059
@@ -7384,7 +7384,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     chi_so:
@@ -7416,7 +7416,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 1100
@@ -7450,7 +7450,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 970
@@ -7485,7 +7485,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.064
@@ -7522,7 +7522,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.021
@@ -7555,7 +7555,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 1040
@@ -7596,7 +7596,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 1100
@@ -7630,7 +7630,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 1110
@@ -7671,7 +7671,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 1100
@@ -7714,7 +7714,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
     ho_the: 0.02
@@ -7750,7 +7750,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1090
@@ -7786,7 +7786,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
   gia: 1080
@@ -7823,7 +7823,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.021
@@ -7862,7 +7862,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.064
@@ -7904,7 +7904,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.022
@@ -7945,7 +7945,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.058
@@ -7980,7 +7980,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -8015,7 +8015,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 900
@@ -8049,7 +8049,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     vu_khi_uy:
@@ -8081,7 +8081,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.06
@@ -8116,7 +8116,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.02
@@ -8153,7 +8153,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -8191,7 +8191,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.062
@@ -8229,7 +8229,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.019
@@ -8270,7 +8270,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.058
@@ -8306,7 +8306,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 920
@@ -8342,7 +8342,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -8376,7 +8376,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1060
@@ -8411,7 +8411,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -8447,7 +8447,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     an_tuc: 0.09
@@ -8482,7 +8482,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.058
@@ -8515,7 +8515,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -8552,7 +8552,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
   gia: 1080
@@ -8586,7 +8586,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.34
     ho_the: 0.021
@@ -8626,7 +8626,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 970
@@ -8660,7 +8660,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.061
@@ -8693,7 +8693,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.062
@@ -8736,7 +8736,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 3
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.32
   gia: 920
@@ -8771,7 +8771,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     khi_huyet: 0.059
@@ -8805,7 +8805,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 2
+  linh_luc: 0.68
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -8838,7 +8838,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
   gia: 2760
@@ -8877,7 +8877,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 3.19
+  linh_luc: 1
   bi_dong:
     toc_do: 0.08
     chi_so:
@@ -8919,7 +8919,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.029
@@ -8956,7 +8956,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 3.19
+  linh_luc: 1
   bi_dong:
     toc_do: 0.08
     chi_so:
@@ -8993,7 +8993,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.54
   gia: 2310
@@ -9039,7 +9039,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 2.55
+  linh_luc: 1
   bi_dong:
     toc_do: 0.2
     chi_so:
@@ -9074,7 +9074,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.44
     vu_khi_uy:
@@ -9112,7 +9112,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.44
     ho_the: 0.022
@@ -9151,7 +9151,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 2.55
+  linh_luc: 1
   bi_dong:
     toc_do: 0.2
     khi_huyet: 0.077
@@ -9191,7 +9191,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.54
   gia: 2470
@@ -9240,7 +9240,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.54
     ho_the: 0.021
@@ -9282,7 +9282,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 3.19
+  linh_luc: 1
   bi_dong:
     toc_do: 0.08
     chi_so:
@@ -9330,7 +9330,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.022
@@ -9367,7 +9367,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.026
@@ -9410,7 +9410,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.032
@@ -9453,7 +9453,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.021
@@ -9494,7 +9494,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.44
   gia: 2650
@@ -9532,7 +9532,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 2.55
+  linh_luc: 1
   bi_dong:
     toc_do: 0.2
     khi_huyet: 0.08
@@ -9574,7 +9574,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.44
     vu_khi_uy:
@@ -9611,7 +9611,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.025
@@ -9651,7 +9651,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.027
@@ -9687,7 +9687,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.075
@@ -9730,7 +9730,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.08
@@ -9774,7 +9774,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
   gia: 2280
@@ -9813,7 +9813,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.073
@@ -9854,7 +9854,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.02
@@ -9891,7 +9891,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2680
@@ -9924,7 +9924,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2640
@@ -9957,7 +9957,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.032
@@ -9992,7 +9992,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.075
@@ -10029,7 +10029,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.034
@@ -10071,7 +10071,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     chi_so:
@@ -10102,7 +10102,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
   gia: 2650
@@ -10135,7 +10135,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.023
@@ -10173,7 +10173,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.029
@@ -10212,7 +10212,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2740
@@ -10253,7 +10253,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.072
@@ -10296,7 +10296,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
   gia: 2460
@@ -10335,7 +10335,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.033
@@ -10368,7 +10368,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
   gia: 2330
@@ -10407,7 +10407,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2550
@@ -10445,7 +10445,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.021
@@ -10489,7 +10489,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.44
     ho_the: 0.034
@@ -10524,7 +10524,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.032
@@ -10560,7 +10560,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.074
@@ -10597,7 +10597,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.021
@@ -10636,7 +10636,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.074
@@ -10678,7 +10678,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     vu_khi_uy:
@@ -10712,7 +10712,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.023
@@ -10762,7 +10762,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.03
@@ -10796,7 +10796,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2360
@@ -10839,7 +10839,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.078
@@ -10876,7 +10876,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     vu_khi_uy:
@@ -10913,7 +10913,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2760
@@ -10956,7 +10956,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2380
@@ -10995,7 +10995,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.077
@@ -11036,7 +11036,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
   gia: 2620
@@ -11078,7 +11078,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
   gia: 2400
@@ -11117,7 +11117,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.079
@@ -11160,7 +11160,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.08
@@ -11205,7 +11205,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.02
@@ -11247,7 +11247,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.08
@@ -11296,7 +11296,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.022
@@ -11345,7 +11345,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.078
@@ -11384,7 +11384,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.032
@@ -11426,7 +11426,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.031
@@ -11464,7 +11464,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.076
@@ -11500,7 +11500,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.021
@@ -11543,7 +11543,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2660
@@ -11583,7 +11583,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.076
@@ -11623,7 +11623,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.074
@@ -11660,7 +11660,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
   gia: 2270
@@ -11697,7 +11697,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.025
@@ -11733,7 +11733,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.024
@@ -11768,7 +11768,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2780
@@ -11808,7 +11808,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2750
@@ -11854,7 +11854,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2280
@@ -11900,7 +11900,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     chi_so:
@@ -11940,7 +11940,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     vu_khi_uy:
@@ -11979,7 +11979,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.074
@@ -12023,7 +12023,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     ho_the: 0.02
@@ -12062,7 +12062,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.073
@@ -12107,7 +12107,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.5
     chi_so:
@@ -12143,7 +12143,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2760
@@ -12177,7 +12177,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.076
@@ -12225,7 +12225,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
   gia: 2780
@@ -12265,7 +12265,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.034
@@ -12302,7 +12302,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.074
@@ -12339,7 +12339,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     vu_khi_uy:
@@ -12376,7 +12376,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 3
+  linh_luc: 1
   bi_dong:
     toc_do: 0.22
     khi_huyet: 0.078
@@ -12422,7 +12422,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 4.0
+  linh_luc: 1
   bi_dong:
     toc_do: 0.46
     ho_the: 0.021
@@ -12460,7 +12460,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
   gia: 6150
@@ -12500,7 +12500,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4.39
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.12
     chi_so:
@@ -12537,7 +12537,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.74
     ho_the: 0.029
@@ -12575,7 +12575,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4.39
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.12
     chi_so:
@@ -12612,7 +12612,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.027
@@ -12645,7 +12645,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4.39
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.12
     chi_so:
@@ -12686,7 +12686,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.6
     ho_the: 0.042
@@ -12720,7 +12720,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
   gia: 5550
@@ -12760,7 +12760,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
     khi_huyet: 0.105
@@ -12796,7 +12796,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 4.39
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.12
     chi_so:
@@ -12830,7 +12830,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 6150
@@ -12863,7 +12863,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
   gia: 6410
@@ -12898,7 +12898,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.74
     ho_the: 0.029
@@ -12936,7 +12936,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.6
   gia: 6610
@@ -12978,7 +12978,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 6590
@@ -13012,7 +13012,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 5670
@@ -13047,7 +13047,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.102
@@ -13083,7 +13083,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.106
@@ -13125,7 +13125,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
     khi_huyet: 0.101
@@ -13170,7 +13170,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.6
   gia: 6180
@@ -13213,7 +13213,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
     khi_huyet: 0.1
@@ -13249,7 +13249,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.097
@@ -13292,7 +13292,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.098
@@ -13335,7 +13335,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.044
@@ -13381,7 +13381,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 6610
@@ -13422,7 +13422,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.106
@@ -13465,7 +13465,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.035
@@ -13500,7 +13500,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.105
@@ -13539,7 +13539,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.027
@@ -13581,7 +13581,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.041
@@ -13623,7 +13623,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 5420
@@ -13665,7 +13665,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     an_tuc: 0.14
@@ -13699,7 +13699,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.103
@@ -13740,7 +13740,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.031
@@ -13779,7 +13779,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     phap_luc: 0.14
@@ -13811,7 +13811,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.099
@@ -13850,7 +13850,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.098
@@ -13895,7 +13895,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.03
@@ -13933,7 +13933,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.029
@@ -13970,7 +13970,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.097
@@ -14009,7 +14009,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.102
@@ -14052,7 +14052,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.1
@@ -14087,7 +14087,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
   gia: 5920
@@ -14132,7 +14132,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.103
@@ -14170,7 +14170,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
   gia: 6590
@@ -14208,7 +14208,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.216
     khi_huyet: 0.107
@@ -14243,7 +14243,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.6
     ho_the: 0.029
@@ -14290,7 +14290,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.108
@@ -14328,7 +14328,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     vu_khi_uy:
@@ -14368,7 +14368,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.107
@@ -14414,7 +14414,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.03
@@ -14447,7 +14447,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.102
@@ -14482,7 +14482,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.101
@@ -14521,7 +14521,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.099
@@ -14560,7 +14560,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 5640
@@ -14601,7 +14601,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 6320
@@ -14644,7 +14644,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 6160
@@ -14685,7 +14685,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.039
@@ -14726,7 +14726,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 5590
@@ -14766,7 +14766,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.042
@@ -14802,7 +14802,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.1
@@ -14846,7 +14846,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.104
@@ -14891,7 +14891,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 5740
@@ -14926,7 +14926,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.033
@@ -14966,7 +14966,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 6010
@@ -15011,7 +15011,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
   gia: 6690
@@ -15049,7 +15049,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.105
@@ -15090,7 +15090,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.039
@@ -15136,7 +15136,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.105
@@ -15172,7 +15172,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.107
@@ -15216,7 +15216,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.039
@@ -15255,7 +15255,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.106
@@ -15299,7 +15299,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.028
@@ -15346,7 +15346,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 5830
@@ -15382,7 +15382,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     chi_so:
@@ -15425,7 +15425,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.107
@@ -15465,7 +15465,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.096
@@ -15500,7 +15500,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 6070
@@ -15534,7 +15534,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.032
@@ -15581,7 +15581,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.04
@@ -15615,7 +15615,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 5930
@@ -15650,7 +15650,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
   gia: 6020
@@ -15691,7 +15691,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.107
@@ -15734,7 +15734,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.032
@@ -15770,7 +15770,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.101
@@ -15807,7 +15807,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
   gia: 5920
@@ -15848,7 +15848,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.096
@@ -15894,7 +15894,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.043
@@ -15934,7 +15934,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.69
     ho_the: 0.039
@@ -15974,7 +15974,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
   gia: 6120
@@ -16011,7 +16011,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     phap_luc: 0.14
@@ -16042,7 +16042,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.03
@@ -16083,7 +16083,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.104
@@ -16130,7 +16130,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 5.5
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.64
     ho_the: 0.031
@@ -16183,7 +16183,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 4
+  linh_luc: 1.37
   bi_dong:
     toc_do: 0.32
     khi_huyet: 0.105
@@ -16215,7 +16215,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 5.98
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -16257,7 +16257,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.034
@@ -16296,7 +16296,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 5.98
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -16332,7 +16332,7 @@
   - XX
   tag:
   - ho_than
-  linh_luc: 5.98
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -16365,7 +16365,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
   gia: 12760
@@ -16402,7 +16402,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 5.25
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.301
     chi_so:
@@ -16437,7 +16437,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
   gia: 12720
@@ -16475,7 +16475,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
   gia: 13170
@@ -16519,7 +16519,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 5.25
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.301
     khi_huyet: 0.215
@@ -16558,7 +16558,7 @@
   - XX.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.03
   gia: 12920
@@ -16592,7 +16592,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
   gia: 12460
@@ -16635,7 +16635,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 5.98
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.16
     chi_so:
@@ -16667,7 +16667,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.036
@@ -16706,7 +16706,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.048
@@ -16746,7 +16746,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
   gia: 12610
@@ -16786,7 +16786,7 @@
   - XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.035
@@ -16831,7 +16831,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
     ho_the: 0.032
@@ -16869,7 +16869,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
     an_tuc: 0.17
@@ -16905,7 +16905,7 @@
   - X
   tag:
   - ho_than
-  linh_luc: 5.25
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.301
     khi_huyet: 0.192
@@ -16940,7 +16940,7 @@
   - X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
     ho_the: 0.047
@@ -16987,7 +16987,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.048
@@ -17028,7 +17028,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.036
@@ -17068,7 +17068,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.214
@@ -17110,7 +17110,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.201
@@ -17149,7 +17149,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.033
@@ -17196,7 +17196,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.202
@@ -17238,7 +17238,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.037
@@ -17284,7 +17284,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 11930
@@ -17321,7 +17321,7 @@
   - XXXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.197
@@ -17362,7 +17362,7 @@
   - XXXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.033
@@ -17407,7 +17407,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.196
@@ -17447,7 +17447,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.037
@@ -17481,7 +17481,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.2
@@ -17520,7 +17520,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.036
@@ -17550,7 +17550,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.037
@@ -17588,7 +17588,7 @@
   - XXXXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
   gia: 12240
@@ -17624,7 +17624,7 @@
   - XXXXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.2
@@ -17676,7 +17676,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 12010
@@ -17714,7 +17714,7 @@
   - .XX.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
   gia: 13230
@@ -17752,7 +17752,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
   gia: 12740
@@ -17790,7 +17790,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.035
@@ -17831,7 +17831,7 @@
   - ..X
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 12040
@@ -17870,7 +17870,7 @@
   - ..X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.032
@@ -17921,7 +17921,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
   gia: 12060
@@ -17959,7 +17959,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.81
   gia: 13050
@@ -17997,7 +17997,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 5.25
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.301
     khi_huyet: 0.212
@@ -18035,7 +18035,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
     ho_the: 0.037
@@ -18070,7 +18070,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     phap_luc: 0.17
@@ -18105,7 +18105,7 @@
   - .XX.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
     ho_the: 0.035
@@ -18149,7 +18149,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     phap_luc: 0.17
@@ -18182,7 +18182,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
   gia: 12100
@@ -18220,7 +18220,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.034
@@ -18255,7 +18255,7 @@
   - X...
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.041
@@ -18291,7 +18291,7 @@
   - X...
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.214
@@ -18332,7 +18332,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     chi_so:
@@ -18370,7 +18370,7 @@
   - X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.034
@@ -18406,7 +18406,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.2
@@ -18443,7 +18443,7 @@
   - X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.205
@@ -18484,7 +18484,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 12240
@@ -18527,7 +18527,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
   gia: 14280
@@ -18567,7 +18567,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.038
@@ -18607,7 +18607,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 12380
@@ -18649,7 +18649,7 @@
   - .X
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.215
@@ -18685,7 +18685,7 @@
   - .X
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.045
@@ -18722,7 +18722,7 @@
   - .XX.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.211
@@ -18759,7 +18759,7 @@
   - .XX.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
     ho_the: 0.033
@@ -18801,7 +18801,7 @@
   - XX.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.209
@@ -18833,7 +18833,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
     ho_the: 0.035
@@ -18875,7 +18875,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
     ho_the: 0.046
@@ -18921,7 +18921,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.192
@@ -18959,7 +18959,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 1.02
     ho_the: 0.035
@@ -18998,7 +18998,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.192
@@ -19042,7 +19042,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.21
@@ -19082,7 +19082,7 @@
   - .X.
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 14500
@@ -19120,7 +19120,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
   gia: 13850
@@ -19159,7 +19159,7 @@
   - .X.
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.039
@@ -19194,7 +19194,7 @@
   - XXX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     ho_the: 0.035
@@ -19231,7 +19231,7 @@
   - XXX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 14320
@@ -19271,7 +19271,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.213
@@ -19307,7 +19307,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.215
@@ -19347,7 +19347,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     vu_khi_uy:
@@ -19389,7 +19389,7 @@
   - X..
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
   gia: 14220
@@ -19429,7 +19429,7 @@
   - X..
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 13630
@@ -19471,7 +19471,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     vu_khi_uy:
@@ -19507,7 +19507,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 14380
@@ -19552,7 +19552,7 @@
   - .X..
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.94
     chi_so:
@@ -19588,7 +19588,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.213
@@ -19630,7 +19630,7 @@
   - .X..
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 13010
@@ -19665,7 +19665,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.203
@@ -19713,7 +19713,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
   gia: 12620
@@ -19752,7 +19752,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
   gia: 13640
@@ -19786,7 +19786,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     ho_the: 0.036
@@ -19833,7 +19833,7 @@
   - .XX
   tag:
   - ho_than
-  linh_luc: 5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.51
     khi_huyet: 0.191
@@ -19867,7 +19867,7 @@
   - .XX
   tag:
   - kiem
-  linh_luc: 7.5
+  linh_luc: 1.87
   bi_dong:
     toc_do: 0.87
     chi_so:

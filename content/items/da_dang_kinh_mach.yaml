@@ -65,8 +65,8 @@
   bi_dong:
     toc_do: 0.19
     chi_so:
-      can_cot: 2
-    ho_the: 0.013
+      can_cot: 1
+    ho_the: 0.009
   gia: 270
   mo_ta: Khẩu quyết luyện thi của đạo sĩ ẩn danh, mượn âm khí đất ẩm để nuôi dưỡng xác đồng. [Vật phẩm Mod Nam Việt]
   net:
@@ -119,9 +119,9 @@
   bi_dong:
     toc_do: 0.3
     chi_so:
-      ngo_tinh: 3
+      ngo_tinh: 2
     vu_khi_uy:
-      kiem: 0.08
+      kiem: 0.049
   gia: 772
   mo_ta: Một điểm chu sa cô đọng thần ý, giúp phù tu nối liền khoảng trống trong kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_dd_cp_co_doc_tam_kinh
@@ -280,9 +280,9 @@
   bi_dong:
     toc_do: 0.48
     chi_so:
-      ngo_tinh: 3
-    dot_pha: 0.02
-    khang_tam_ma: 0.09
+      ngo_tinh: 2
+    dot_pha: 0.014
+    khang_tam_ma: 0.066
   gia: 2560
   mo_ta: Lấy phù văn làm mắt trận, dẫn sấm sét giáng xuống theo thế bát quái. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_dd_cp_hu_nhi_ha_thuy_long_kinh
@@ -715,10 +715,10 @@
   bi_dong:
     toc_do: 1.68
     chi_so:
-      dao_tam: 6
-      ngo_tinh: 4
-    khi_huyet: 0.158
-    khang_tam_ma: 0.18
+      dao_tam: 5
+      ngo_tinh: 3
+    khi_huyet: 0.128
+    khang_tam_ma: 0.146
   gia: 80000
   mo_ta: Kinh văn bậc Hợp Thể ngộ từ biển sâu Trường Sa, linh lực như đại dương vô tận. [Vật phẩm Mod Nam Việt]
   net:
@@ -1572,9 +1572,9 @@
   tag:
   - the
   bi_dong:
-    ho_the: 0.04
+    ho_the: 0.035
     chi_so:
-      can_cot: 5
+      can_cot: 4
       dao_tam: 3
   gia: 772
   mo_ta: Tấm gương đồng khắc mai rùa thần, đeo trước ngực giúp ngăn cản kiếm khí xuyên tim. [Vật phẩm Mod Nam Việt]
@@ -1591,11 +1591,11 @@
   tag:
   - dan
   bi_dong:
-    dot_pha: 0.032
+    dot_pha: 0.03
     chi_so:
-      ngo_tinh: 10
+      ngo_tinh: 9
     vu_khi_uy:
-      kiem: 0.1
+      kiem: 0.093
   gia: 2560
   mo_ta: Tiểu đỉnh đồng khảm trầm hương Khánh Hòa, giữ hỏa hầu ổn định và tăng linh lực. [Vật phẩm Mod Nam Việt]
   net:
@@ -2072,10 +2072,10 @@
   tag:
   - dan
   bi_dong:
-    khi_huyet: 0.304
+    khi_huyet: 0.287
     chi_so:
-      ngo_tinh: 37
-    dot_pha: 0.11
+      ngo_tinh: 35
+    dot_pha: 0.104
   gia: 143000
   mo_ta: Hồ lô ngọc bích một ô, chứa tinh hoa vạn thảo phương Nam giúp đan dược phát huy tối đa. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_dd_pk_dao_hoang_sa_thuy_long_thuong
@@ -3095,7 +3095,7 @@
   - pha_binh_canh:
       canh_gioi: 8
       phan: 0.25
-  - heal_breakthrough_scar: 10
+  - heal_breakthrough_scar: 8
   - stat:
       tam_ma: -25
   mo_ta: Đóa sen tuyết nở trên đỉnh Fansipan dưới ánh trăng rằm, dùng trực tiếp giúp hỗ trợ phá bình cảnh Đại Thừa, chữa lành sẹo đột phá và trấn áp tâm ma. [Vật phẩm Mod Nam Việt]

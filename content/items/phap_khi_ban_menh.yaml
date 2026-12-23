@@ -10,9 +10,9 @@
   gia: 95
   linh_luc: 0.71
   bi_dong:
-    khi_huyet: 0.032
+    khi_huyet: 0.025
     chi_so:
-      ngo_tinh: 1
+      ngo_tinh: 0
   mo_ta: Tiểu đỉnh đồng cổ khắc văn chim Lạc thời Hồng Bàng, tụ thổ khí trầm ổn hộ thân, thích hợp làm gốc bản mệnh cho tu sĩ mới bước vào đạo đồ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_bm_thanh_long_truc_kiem
   ten: Thanh Long Trúc Kiếm
@@ -273,8 +273,8 @@
   gia: 3600
   linh_luc: 2.6
   bi_dong:
-    khi_huyet: 0.079
-    khang_tam_ma: 0.04
+    khi_huyet: 0.068
+    khang_tam_ma: 0.034
     chi_so:
       than_thuc: 2
   mo_ta: Minh châu ngưng tụ tinh hoa chín nhánh sông rồng phương Nam, đeo bên mình khiến khí huyết sung mãn, thần thức thanh minh như nước hồ thu. [Vật phẩm Mod Nam Việt]
@@ -405,7 +405,7 @@
   gia: 260
   linh_luc: 1.22
   bi_dong:
-    ho_the: 0.024
+    ho_the: 0.018
     chi_so:
       can_cot: 1
     phap_luc: 0.07
@@ -549,8 +549,8 @@
   gia: 72000
   linh_luc: 6.4
   bi_dong:
-    ho_the: 0.124
-    khi_huyet: 0.236
+    ho_the: 0.096
+    khi_huyet: 0.183
     chi_so:
       can_cot: 2
       dao_tam: 2
@@ -769,11 +769,11 @@
   gia: 80000
   linh_luc: 9.8
   bi_dong:
-    ho_the: 0.158
-    khi_huyet: 0.278
+    ho_the: 0.091
+    khi_huyet: 0.161
     chi_so:
-      can_cot: 4
-      khi_van: 4
+      can_cot: 2
+      khi_van: 2
   mo_ta: Phôi bảo vật Đạo phẩm kết tinh từ huyền hoàng thổ khí, chuyên dùng làm lương thực thôn phệ để xung kích các văn nội tại cao tầng như Lạc Hồng và Linh Sơn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_bm_phoi_hong_mong_dao_thai
   ten: Hồng Mông Đạo Thai Phôi

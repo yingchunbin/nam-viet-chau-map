@@ -90,12 +90,12 @@
   linh_luc: 5.61
   bi_dong:
     toc_do: 0.69
-    khi_huyet: 0.086
+    khi_huyet: 0.031
     chi_so:
-      ngo_tinh: 2
-      dao_tam: 4
-      can_cot: 5
-    khang_tam_ma: 0.12
+      ngo_tinh: 1
+      dao_tam: 1
+      can_cot: 2
+    khang_tam_ma: 0.044
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bích Diệp Tụ Linh Kinh, dây leo linh mộc ẩn hiện theo từng nhịp thở liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2a_04
   ten: Cửu Dương Đan Lô
@@ -242,11 +242,11 @@
   linh_luc: 7.65
   bi_dong:
     toc_do: 0.94
-    khi_huyet: 0.097
+    khi_huyet: 0.06
     chi_so:
-      ngo_tinh: 3
-      dao_tam: 5
-      can_cot: 6
+      ngo_tinh: 2
+      dao_tam: 3
+      can_cot: 4
   mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Huyền Mộc Dưỡng Đan Quyết, mộc khí thuần hậu nuôi dưỡng căn cơ bền vững liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -421,12 +421,12 @@
   gia: 23400
   linh_luc: 5
   bi_dong:
-    toc_do: 0.24
+    toc_do: 0.14
     chi_so:
       can_cot: 1
-      khi_van: 6
+      khi_van: 4
     vu_khi_uy:
-      kiem: 0.15
+      kiem: 0.088
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ tia hỏa tinh lấp lánh ẩn chứa sức thiêu đốt kinh người cùng sự tinh diệu của Phần Thiên Bát Quái Đan Đỉnh mà cảnh giới cảm ngộ thiên địa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2a_14
   ten: Hư Không Tụ Đan Pháp
@@ -964,11 +964,11 @@
   linh_luc: 22.44
   bi_dong:
     toc_do: 2.75
-    khi_huyet: 0.203
+    khi_huyet: 0.192
     chi_so:
       ngo_tinh: 8
       dao_tam: 8
-      than_thuc: 10
+      than_thuc: 9
     phap_luc: 0.24
   mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Tiên Thiên Thanh Mộc Đan Kinh, mộc khí thuần hậu nuôi dưỡng căn cơ bền vững liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
@@ -1231,13 +1231,13 @@
   linh_luc: 22.44
   bi_dong:
     toc_do: 3.02
-    khi_huyet: 0.233
+    khi_huyet: 0.143
     chi_so:
-      ngo_tinh: 11
-      dao_tam: 12
-      than_thuc: 10
+      ngo_tinh: 7
+      dao_tam: 7
+      than_thuc: 6
     vu_khi_uy:
-      kiem: 0.22
+      kiem: 0.135
   mo_ta: Từng đường nét trên Thái Cổ Dược Thần Tâm Pháp đều phảng phất mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1479,12 +1479,12 @@
   linh_luc: 7.65
   bi_dong:
     toc_do: 1.03
-    khi_huyet: 0.097
+    khi_huyet: 0.051
     chi_so:
-      ngo_tinh: 3
-      than_thuc: 4
-      khi_van: 6
-    dot_pha: 0.08
+      ngo_tinh: 2
+      than_thuc: 2
+      khi_van: 3
+    dot_pha: 0.042
   mo_ta: Từng đường nét trên Bích Lân Độc Vương Kinh đều phảng phất hương dược thảo ngàn năm thoang thoảng dịu nhẹ, từng giọt độc tố đều đủ sức ăn mòn hộ thể chân khí. Đối với cảnh giới cảm ngộ thiên địa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2a_47
   ten: Vạn Cổ Độc Tôn Bảo Bình
@@ -1522,11 +1522,11 @@
   gia: 484000
   linh_luc: 14
   bi_dong:
-    toc_do: 1.01
+    toc_do: 0.712
     chi_so:
-      can_cot: 6
-      khi_van: 6
-    ho_the: 0.18
+      can_cot: 4
+      khi_van: 4
+    ho_the: 0.127
   mo_ta: Tương truyền pháp khí này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Thái Cổ Vạn Độc Nguyên Châu, luồng ma khí cuộn trào khiến lòng người bất an liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit

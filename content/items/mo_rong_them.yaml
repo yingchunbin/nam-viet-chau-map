@@ -23,7 +23,7 @@
   khuon: enemy.nam_viet_voi_chin_nga_tay_nguyen
   tag:
   - ngu_linh
-  gia: 15000
+  gia: 10000
   mo_ta: Bọc đá trắng nặng tựa cối xay, bên trong vang tiếng bước chân rung chuyển đại ngàn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_mr_trung_bach_ma_chin_mao
   ten: Trứng Bạch Mã Chín Hồng Mao
@@ -387,7 +387,7 @@
   - XX
   tag:
   - thi
-  linh_luc: 2.81
+  linh_luc: 0.68
   chieu:
     ten: Thi Độc Trảo
     dang: cong
@@ -460,7 +460,7 @@
   - XX.
   tag:
   - quy
-  linh_luc: 3.95
+  linh_luc: 1
   chieu:
     ten: Bách Quỷ Dạ Hành
     dang: cong
@@ -545,7 +545,7 @@
   - X.
   tag:
   - ma
-  linh_luc: 5.52
+  linh_luc: 1.37
   chieu:
     ten: Huyết Diễm Phệ Tâm
     dang: cong
@@ -619,7 +619,7 @@
   - .X
   tag:
   - phat
-  linh_luc: 7.53
+  linh_luc: 1.87
   chieu:
     ten: Phật Quang Phổ Chiếu
     dang: hoi_phuc
@@ -688,7 +688,7 @@
   - XX
   tag:
   - hop_hoan
-  linh_luc: 2.81
+  linh_luc: 0.68
   chieu:
     ten: Hoa Ảnh Nhiếp Hồn
     dang: khong_che
@@ -716,7 +716,7 @@
   - .A
   tag:
   - hop_hoan
-  linh_luc: 4.91
+  linh_luc: 1.87
   chieu:
     ten: Tình Ti Triền Miền
     dang: hoi_phuc
@@ -835,7 +835,7 @@
   tag:
   - phong
   - kiem
-  linh_luc: 5.54
+  linh_luc: 1.37
   chieu:
     ten: Phong Quyển Tàn Vân
     dang: cong

@@ -15,7 +15,7 @@
   - AB.
   - ABA
   - .BA
-  gia: 35000
+  gia: 30000
   chieu:
     ten: Ngọc Lũ Thần Âm
     dang: cong
@@ -63,7 +63,7 @@
   - AA
   - .B
   - .B
-  gia: 38000
+  gia: 30000
   chieu:
     ten: Thuận Thiên Trảm Long
     dang: cong
@@ -101,7 +101,7 @@
   - .A
   - AB
   - B.
-  gia: 32000
+  gia: 30000
   linh_luc: 1.96
   bi_dong:
     khi_huyet: 0.059
@@ -128,7 +128,7 @@
   - XXX
   - .X.
   - XXX
-  gia: 38000
+  gia: 30000
   linh_luc: 2.81
   bi_dong:
     toc_do: 0.69
@@ -158,7 +158,7 @@
   goi_y: Ngọn chân hỏa bất diệt cháy từ lòng đất núi lửa đáy Nam Hải.
   he:
   - hoa
-  gia: 42000
+  gia: 30000
   mo_ta: Dị hỏa nghịch thiên sinh ra từ mạch dung nham đáy Nam Hải, ngọn lửa xanh
     tím không tắt qua vạn cổ, có thể dùng để luyện đan, rèn khí và thiêu đốt vạn vật.
     [Vật phẩm Mod Nam Việt]
@@ -193,7 +193,7 @@
   he:
   - moc
   - tho
-  gia: 32000
+  gia: 30000
   dung:
   - tu_vi: 3
   - heal: 3
@@ -263,12 +263,12 @@
   gia: 70000
   linh_luc: 6.3
   bi_dong:
-    ho_the: 0.134
-    khi_huyet: 0.233
+    ho_the: 0.05
+    khi_huyet: 0.088
     chi_so:
-      can_cot: 2
-      dao_tam: 2
-      ngo_tinh: 8
+      can_cot: 1
+      dao_tam: 1
+      ngo_tinh: 3
   mo_ta: Bảo kính tạc từ tinh thạch ngũ nhạc Linh Sơn, mặt gương phản chiếu sơn hà
     xã tắc giúp ngưng tụ thổ kim linh khí hộ thân và củng cố căn cơ Luyện Hư. [Vật
     phẩm Mod Nam Việt]
@@ -368,12 +368,12 @@
   gia: 82500
   linh_luc: 9.8
   bi_dong:
-    ho_the: 0.156
-    khi_huyet: 0.279
-    khang_tam_ma: 0.04
+    ho_the: 0.095
+    khi_huyet: 0.171
+    khang_tam_ma: 0.024
     chi_so:
-      dao_tam: 2
-      than_thuc: 2
+      dao_tam: 1
+      than_thuc: 1
   mo_ta: Bảo châu ngưng tụ từ hải triều và hàn phong nơi quần đảo Hoàng Sa, trấn định
     thần hồn tu sĩ Hợp Thể, đẩy lùi tâm ma và gia trì hộ thể bất phá. [Vật phẩm Mod
     Nam Việt]
@@ -419,12 +419,12 @@
   gia: 404000
   linh_luc: 15.4
   bi_dong:
-    ho_the: 0.188
-    khi_huyet: 0.337
-    dot_pha: 0.06
+    ho_the: 0.138
+    khi_huyet: 0.247
+    dot_pha: 0.044
     chi_so:
-      dao_tam: 4
-      can_cot: 4
+      dao_tam: 3
+      can_cot: 3
   mo_ta: Thượng Tiên thần đỉnh khắc Thái Ất cổ văn của tộc Lạc Việt, tự sinh đạo vận
     tuần hoàn, che chở tu sĩ Đại Thừa trước thiên kiếp hủy diệt. [Vật phẩm Mod Nam
     Việt]

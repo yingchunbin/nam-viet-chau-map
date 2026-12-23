@@ -346,9 +346,9 @@
   bi_dong:
     toc_do: 0.74
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 3
-    dot_pha: 0.07
+      dao_tam: 3
+      ngo_tinh: 2
+    dot_pha: 0.057
   gia: 7000
   mo_ta: Tâm pháp bậc Nguyên Anh, dung nạp linh khí thiên địa vào hư không đan điền. [Vật phẩm Mod Nam Việt]
   net:
@@ -371,10 +371,10 @@
   bi_dong:
     toc_do: 0.74
     chi_so:
-      can_cot: 4
-      than_phap: 3
+      can_cot: 3
+      than_phap: 2
     vu_khi_uy:
-      kiem: 0.12
+      kiem: 0.076
   gia: 7200
   mo_ta: Công pháp vô sắc không câu nệ thuộc tính, gia tăng linh áp toàn thân. [Vật phẩm Mod Nam Việt]
   net:
@@ -398,9 +398,9 @@
   bi_dong:
     toc_do: 0.74
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 4
-    ho_the: 0.1
+      dao_tam: 2
+      ngo_tinh: 2
+    ho_the: 0.047
   gia: 7450
   mo_ta: Tổng cương tu luyện của cổ tu sĩ Nam Việt, giúp linh lực chuyển hóa nhuần nhuyễn. [Vật phẩm Mod Nam Việt]
   net:
@@ -657,9 +657,9 @@
   bi_dong:
     toc_do: 0.69
     chi_so:
-      ngo_tinh: 4
-      dao_tam: 2
-      than_phap: 5
+      ngo_tinh: 3
+      dao_tam: 1
+      than_phap: 4
   gia: 6950
   mo_ta: Đan thư ghi chép chín bước chiết xuất tinh hoa linh thảo thượng phẩm. [Vật phẩm Mod Nam Việt]
   net:

@@ -12,8 +12,8 @@
   - chien_truong
   linh_luc: 2.19
   bi_dong:
-    toc_do: 0.03
-    ho_the: 0.039
+    toc_do: 0.021
+    ho_the: 0.028
   gia: 1000
   mo_ta: Thanh kiếm thép rèn từ mảnh cọc Bạch Đằng, mũi kiếm sắc lạnh khí sông. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
   net:
@@ -198,8 +198,8 @@
     chi_so:
       than_phap: 1
       can_cot: 1
-    khi_huyet: 0.078
-    ho_the: 0.055
+    khi_huyet: 0.044
+    ho_the: 0.031
     phap_luc: 0.12
   gia: 3390
   mo_ta: Tấm thuẫn đồng cổ khắc hoa văn sóng lớn, chuyên chặn hải thú xung kích. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
@@ -325,8 +325,8 @@
   linh_luc: 4
   bi_dong:
     chi_so:
-      dao_tam: 7
-    toc_do: 0.36
+      dao_tam: 3
+    toc_do: 0.174
   canh_gioi: 4
   gia: 6700
   net:
@@ -351,10 +351,10 @@
   linh_luc: 4
   bi_dong:
     chi_so:
-      than_phap: 2
-      than_thuc: 2
-    khi_huyet: 0.099
-    ho_the: 0.079
+      than_phap: 1
+      than_thuc: 1
+    khi_huyet: 0.047
+    ho_the: 0.037
     phap_luc: 0.14
   gia: 8110
   mo_ta: Chiến giáp khảm mai rùa cổ Nam Hải, phòng ngự kiên cố trước quần chiến. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
@@ -478,10 +478,10 @@
   linh_luc: 5
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 2
-    khi_huyet: 0.208
-    ho_the: 0.122
+      dao_tam: 1
+      than_thuc: 1
+    khi_huyet: 0.098
+    ho_the: 0.057
   gia: 24060
   mo_ta: Bảo kiếm chém giao trên sóng dữ, tỏa kiếm khí lạnh thấu xương. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
   net:

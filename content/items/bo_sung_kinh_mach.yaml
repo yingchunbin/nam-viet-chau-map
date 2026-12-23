@@ -1092,11 +1092,11 @@
   linh_luc: 9.0
   bi_dong:
     toc_do: 1.08
-    ho_the: 0.048
+    ho_the: 0.035
     chi_so:
-      than_phap: 4
-      than_thuc: 2
-      dao_tam: 8
+      than_phap: 3
+      than_thuc: 1
+      dao_tam: 6
   gia: 53000
   mo_ta: Một điểm kiếm tâm ẩn trong hư không, tuy chiếm đúng một ô nhưng gia tốc kiếm ý cực kỳ sắc bén. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_thang_long_tu_kiem
@@ -1498,11 +1498,11 @@
   linh_luc: 14.0
   bi_dong:
     toc_do: 1.68
-    ho_the: 0.062
+    ho_the: 0.053
     chi_so:
-      than_thuc: 6
-      dao_tam: 4
-      khi_van: 9
+      than_thuc: 5
+      dao_tam: 3
+      khi_van: 8
   gia: 80000
   mo_ta: Tâm quyết tinh luyện một ô giúp linh thức hòa hợp hoàn mỹ với linh thú bản mệnh. [Vật phẩm Mod Nam Việt]
   net:

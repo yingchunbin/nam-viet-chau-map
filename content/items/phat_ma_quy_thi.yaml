@@ -775,9 +775,9 @@
   bi_dong:
     toc_do: 0.2
     chi_so:
-      can_cot: 2
-      dao_tam: 2
-    ho_the: 0.05
+      can_cot: 0
+      dao_tam: 0
+    ho_the: 0.012
   gia: 250
   mo_ta: Công pháp cổ quái từ Cương Thi Cổ Mộ, dùng âm khí đất sâu rèn xương cốt cứng như đồng đen, tuy người hơi cứng đơ nhưng chịu đòn cực lì. [Vật phẩm Mod Nam Việt]
   net:

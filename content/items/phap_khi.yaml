@@ -477,7 +477,7 @@
       turns: 2
       ratio: 0.14
       chance: 0.6
-  linh_luc: 1.74
+  linh_luc: 0.68
   bi_dong:
     chi_so:
       ngo_tinh: 2
@@ -589,7 +589,7 @@
       turns: 2
       ratio: 0.14
       chance: 0.6
-  linh_luc: 1.25
+  linh_luc: 0.43
   bi_dong:
     ho_the: 0.022
     dot_pha: 0.03

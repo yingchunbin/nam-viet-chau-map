@@ -55,14 +55,14 @@
   - kiem
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.176
     chi_so:
-      than_phap: 0.091
+      than_phap: 0.03
     khi_huyet: -0.017
-    ho_the: 0.114
+    ho_the: 0.04
     vu_khi_uy:
-      kiem: 0.15
-    an_tuc: 0.17
+      kiem: 0.052
+    an_tuc: 0
   net:
   - 'on': battleStart
     do: shield
@@ -316,11 +316,11 @@
   - the
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.226
     chi_so:
-      can_cot: 0.091
+      can_cot: 0.04
     khi_huyet: -0.017
-    ho_the: 0.122
+    ho_the: 0.055
     phap_luc: 0.17
   net:
   - 'on': battleStart
@@ -532,12 +532,12 @@
   - phat
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.182
     chi_so:
-      dao_tam: 0.091
-      ngo_tinh: 6
+      dao_tam: 0.03
+      ngo_tinh: 2
     khi_huyet: -0.017
-    ho_the: 0.12
+    ho_the: 0.043
   net:
   - 'on': battleStart
     do: shield
@@ -762,12 +762,12 @@
   - am
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.175
     chi_so:
-      than_thuc: 0.091
+      than_thuc: 0.03
     khi_huyet: -0.017
-    ho_the: 0.121
-    khang_tam_ma: 0.14
+    ho_the: 0.042
+    khang_tam_ma: 0.049
   net:
   - 'on': battleStart
     do: shield
@@ -988,11 +988,11 @@
   - nho
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.229
     chi_so:
-      ngo_tinh: 0.091
+      ngo_tinh: 0.04
     khi_huyet: -0.017
-    ho_the: 0.119
+    ho_the: 0.054
   net:
   - 'on': battleStart
     do: shield
@@ -1234,12 +1234,12 @@
   - am_sat
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.189
     chi_so:
-      than_phap: 0.091
-      ngo_tinh: 6
+      than_phap: 0.03
+      ngo_tinh: 2
     khi_huyet: -0.017
-    ho_the: 0.109
+    ho_the: 0.041
   net:
   - 'on': battleStart
     do: shield
@@ -1461,11 +1461,11 @@
   - hoa_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.241
     chi_so:
-      than_thuc: 0.091
+      than_thuc: 0.04
     khi_huyet: -0.017
-    ho_the: 0.107
+    ho_the: 0.051
     phap_luc: 0.17
   net:
   - 'on': battleStart
@@ -1690,11 +1690,11 @@
   - loi_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.231
     chi_so:
-      than_phap: 0.091
+      than_phap: 0.04
     khi_huyet: -0.017
-    ho_the: 0.117
+    ho_the: 0.054
   net:
   - 'on': battleStart
     do: shield
@@ -1904,12 +1904,12 @@
   - bang_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.181
     chi_so:
-      dao_tam: 0.091
-      ngo_tinh: 6
+      dao_tam: 0.03
+      ngo_tinh: 2
     khi_huyet: -0.015
-    ho_the: 0.12
+    ho_the: 0.043
   net:
   - 'on': battleStart
     do: shield
@@ -2130,12 +2130,12 @@
   - kim_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.181
     chi_so:
-      can_cot: 0.091
-      than_thuc: 6
+      can_cot: 0.03
+      than_thuc: 2
     khi_huyet: -0.017
-    ho_the: 0.121
+    ho_the: 0.043
   net:
   - 'on': battleStart
     do: shield
@@ -2361,12 +2361,12 @@
   - moc_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.231
     chi_so:
-      can_cot: 0.091
+      can_cot: 0.04
     khi_huyet: -0.017
-    ho_the: 0.116
-    an_tuc: 0.17
+    ho_the: 0.053
+    an_tuc: 0
   net:
   - 'on': battleStart
     do: shield
@@ -2572,12 +2572,12 @@
   - tho_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.201
     chi_so:
-      can_cot: 0.091
+      can_cot: 0.04
     khi_huyet: -0.017
-    ho_the: 0.112
-    dot_pha: 0.08
+    ho_the: 0.045
+    dot_pha: 0.032
   net:
   - 'on': battleStart
     do: shield
@@ -2786,11 +2786,11 @@
   - phong_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.237
     chi_so:
-      than_phap: 0.091
+      than_phap: 0.04
     khi_huyet: -0.017
-    ho_the: 0.111
+    ho_the: 0.052
   net:
   - 'on': battleStart
     do: shield
@@ -3030,12 +3030,12 @@
   - am_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.187
     chi_so:
-      than_thuc: 0.091
-      ngo_tinh: 6
+      than_thuc: 0.03
+      ngo_tinh: 2
     khi_huyet: -0.017
-    ho_the: 0.111
+    ho_the: 0.041
   net:
   - 'on': battleStart
     do: shield
@@ -3257,11 +3257,11 @@
   - dan_dao
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.24
     chi_so:
-      ngo_tinh: 0.091
+      ngo_tinh: 0.04
     khi_huyet: -0.017
-    ho_the: 0.108
+    ho_the: 0.051
     phap_luc: 0.17
   net:
   - 'on': battleStart
@@ -3480,11 +3480,11 @@
   - khi
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.23
     chi_so:
-      can_cot: 0.091
+      can_cot: 0.04
     khi_huyet: -0.017
-    ho_the: 0.118
+    ho_the: 0.054
   net:
   - 'on': battleStart
     do: shield
@@ -3707,11 +3707,11 @@
   - phu
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.224
     chi_so:
-      than_thuc: 0.091
+      than_thuc: 0.04
     khi_huyet: -0.017
-    ho_the: 0.124
+    ho_the: 0.055
   net:
   - 'on': battleStart
     do: shield
@@ -3933,12 +3933,12 @@
   - tran_phap
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.204
     chi_so:
-      ngo_tinh: 0.091
+      ngo_tinh: 0.04
     khi_huyet: -0.017
-    ho_the: 0.107
-    dot_pha: 0.08
+    ho_the: 0.043
+    dot_pha: 0.032
   net:
   - 'on': battleStart
     do: shield
@@ -4179,13 +4179,13 @@
   - ngu_linh
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.181
     chi_so:
-      khi_van: 0.091
+      khi_van: 0.03
     khi_huyet: -0.017
-    ho_the: 0.106
+    ho_the: 0.038
     vu_khi_uy:
-      kiem: 0.15
+      kiem: 0.054
   net:
   - 'on': battleStart
     do: shield
@@ -4434,13 +4434,13 @@
   - ngu_linh
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.172
     chi_so:
-      ngo_tinh: 0.091
+      ngo_tinh: 0.03
     khi_huyet: -0.017
-    ho_the: 0.122
+    ho_the: 0.042
     vu_khi_uy:
-      kiem: 0.15
+      kiem: 0.051
   net:
   - 'on': battleStart
     do: shield
@@ -4689,11 +4689,11 @@
   - ma
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.225
     chi_so:
-      than_thuc: 0.091
+      than_thuc: 0.04
     khi_huyet: -0.017
-    ho_the: 0.123
+    ho_the: 0.055
   net:
   - 'on': battleStart
     do: shield
@@ -4937,12 +4937,12 @@
   - ngu_linh
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.18
     chi_so:
-      can_cot: 0.091
-      dao_tam: 6
+      can_cot: 0.03
+      dao_tam: 2
     khi_huyet: -0.015
-    ho_the: 0.122
+    ho_the: 0.043
   net:
   - 'on': battleStart
     do: shield
@@ -5210,12 +5210,12 @@
   - ngu_linh
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.18
     chi_so:
-      than_thuc: 0.091
-      dao_tam: 6
+      than_thuc: 0.03
+      dao_tam: 2
     khi_huyet: -0.017
-    ho_the: 0.123
+    ho_the: 0.044
   net:
   - 'on': battleStart
     do: shield
@@ -5463,12 +5463,12 @@
   - doc
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.18
     chi_so:
-      ngo_tinh: 0.091
-      dao_tam: 6
+      ngo_tinh: 0.03
+      dao_tam: 2
     khi_huyet: -0.015
-    ho_the: 0.122
+    ho_the: 0.043
   net:
   - 'on': battleStart
     do: shield
@@ -5692,13 +5692,13 @@
   - hop_hoan
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.18
     chi_so:
-      than_phap: 0.091
+      than_phap: 0.03
     khi_huyet: -0.017
-    ho_the: 0.108
+    ho_the: 0.038
     vu_khi_uy:
-      kiem: 0.15
+      kiem: 0.054
   net:
   - 'on': battleStart
     do: shield
@@ -5913,13 +5913,13 @@
   - ma
   linh_luc: 5.51
   bi_dong:
-    toc_do: 0.5
+    toc_do: 0.176
     chi_so:
-      can_cot: 0.091
+      can_cot: 0.03
     khi_huyet: -0.017
-    ho_the: 0.115
+    ho_the: 0.04
     vu_khi_uy:
-      kiem: 0.15
+      kiem: 0.052
   net:
   - 'on': battleStart
     do: shield

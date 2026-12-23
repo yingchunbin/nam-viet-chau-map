@@ -165,12 +165,12 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.046
+    khi_huyet: 0.073
+    ho_the: 0.028
     chi_so:
-      can_cot: 1.56
-      khi_van: 2.34
-      than_thuc: 8
+      can_cot: 0.98
+      khi_van: 1.47
+      than_thuc: 5
 - id: item.nam_viet_hk_cp_the_cg7_a
   ten: Hợp Thể Bất Diệt Kim Thân
   loai: cong_phap
@@ -245,11 +245,11 @@
   linh_luc: 7.88
   bi_dong:
     toc_do: 0.81
-    khi_huyet: 0.106
-    ho_the: 0.04
+    khi_huyet: 0.098
+    ho_the: 0.037
     chi_so:
-      dao_tam: 1.614
-      can_cot: 1.614
+      dao_tam: 1.51
+      can_cot: 1.51
   net:
   - 'on': hit
     do: heal
@@ -273,12 +273,12 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.047
+    khi_huyet: 0.073
+    ho_the: 0.029
     chi_so:
-      dao_tam: 1.56
-      can_cot: 2.34
-      ngo_tinh: 8
+      dao_tam: 0.98
+      can_cot: 1.46
+      ngo_tinh: 5
 - id: item.nam_viet_hk_cp_phat_cg7_a
   ten: Hợp Thể Đại Nhật Như Lai Kinh
   loai: cong_phap
@@ -502,11 +502,11 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.05
+    khi_huyet: 0.111
+    ho_the: 0.047
     chi_so:
-      ngo_tinh: 1.56
-      dao_tam: 2.34
+      ngo_tinh: 1.48
+      dao_tam: 2.23
   net:
   - 'on': hit
     do: extend
@@ -1166,12 +1166,12 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.05
+    khi_huyet: 0.083
+    ho_the: 0.035
     chi_so:
-      can_cot: 1.56
-      dao_tam: 2.34
-    dot_pha: 0.1
+      can_cot: 1.11
+      dao_tam: 1.66
+    dot_pha: 0.071
 - id: item.nam_viet_hk_cp_moc_phap_cg7_a
   ten: Hợp Thể Vạn Mộc Sinh Sinh Điển
   loai: cong_phap
@@ -1215,12 +1215,12 @@
   linh_luc: 23.1
   bi_dong:
     toc_do: 2.96
-    khi_huyet: 0.269
-    ho_the: 0.095
+    khi_huyet: 0.207
+    ho_the: 0.073
     chi_so:
-      can_cot: 5.72
-      dao_tam: 5.72
-    khang_tam_ma: 0.2
+      can_cot: 4.42
+      dao_tam: 4.42
+    khang_tam_ma: 0.154
   net:
   - 'on': hit
     do: heal
@@ -1242,13 +1242,13 @@
   linh_luc: 7.88
   bi_dong:
     toc_do: 0.81
-    khi_huyet: 0.108
-    ho_the: 0.038
+    khi_huyet: 0.056
+    ho_the: 0.019
     chi_so:
-      can_cot: 1.614
-      dao_tam: 1.614
-      khi_van: 6
-    dot_pha: 0.08
+      can_cot: 0.84
+      dao_tam: 0.84
+      khi_van: 3
+    dot_pha: 0.041
 - id: item.nam_viet_hk_cp_tho_phap_cg6_a
   ten: Luyện Hư Sơn Hà Địa Kinh
   loai: cong_phap
@@ -1265,11 +1265,11 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.051
+    khi_huyet: 0.11
+    ho_the: 0.048
     chi_so:
-      can_cot: 1.56
-      dao_tam: 2.34
+      can_cot: 1.47
+      dao_tam: 2.21
     phap_luc: 0.19
 - id: item.nam_viet_hk_cp_tho_phap_cg7_a
   ten: Hợp Thể Cửu Đỉnh Bất Động Công
@@ -1612,11 +1612,11 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.051
+    khi_huyet: 0.11
+    ho_the: 0.048
     chi_so:
-      ngo_tinh: 1.56
-      dao_tam: 2.34
+      ngo_tinh: 1.47
+      dao_tam: 2.21
   net:
   - 'on': cast
     do: nextUy
@@ -1638,12 +1638,12 @@
   linh_luc: 14.7
   bi_dong:
     toc_do: 1.88
-    khi_huyet: 0.178
-    ho_the: 0.067
+    khi_huyet: 0.126
+    ho_the: 0.047
     chi_so:
-      ngo_tinh: 2.674
-      dao_tam: 3.566
-      khi_van: 9
+      ngo_tinh: 1.89
+      dao_tam: 2.53
+      khi_van: 6
   net:
   - 'on': cast
     do: nextUy
@@ -1665,12 +1665,12 @@
   linh_luc: 23.1
   bi_dong:
     toc_do: 2.96
-    khi_huyet: 0.267
-    ho_the: 0.095
+    khi_huyet: 0.227
+    ho_the: 0.08
     chi_so:
-      ngo_tinh: 5.72
-      dao_tam: 5.72
-    dot_pha: 0.12
+      ngo_tinh: 4.87
+      dao_tam: 4.87
+    dot_pha: 0.102
 - id: item.nam_viet_hk_cp_khi_cg5_a
   ten: Đông Sơn Luyện Bảo Quyết
   loai: cong_phap
@@ -1689,12 +1689,12 @@
   linh_luc: 7.88
   bi_dong:
     toc_do: 0.81
-    khi_huyet: 0.096
-    ho_the: 0.033
+    khi_huyet: 0.061
+    ho_the: 0.021
     chi_so:
-      can_cot: 1.614
-      ngo_tinh: 1.614
-    khang_tam_ma: 0.14
+      can_cot: 1.03
+      ngo_tinh: 1.03
+    khang_tam_ma: 0.089
   net:
   - 'on': cast
     do: nextUy
@@ -1929,11 +1929,11 @@
   linh_luc: 7.88
   bi_dong:
     toc_do: 0.81
-    khi_huyet: 0.106
-    ho_the: 0.04
+    khi_huyet: 0.098
+    ho_the: 0.037
     chi_so:
-      ngo_tinh: 1.614
-      than_thuc: 1.614
+      ngo_tinh: 1.51
+      than_thuc: 1.51
 - id: item.nam_viet_hk_cp_tran_cg6_a
   ten: Luyện Hư Cửu Cung Trận Kinh
   loai: cong_phap
@@ -1951,11 +1951,11 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.051
+    khi_huyet: 0.11
+    ho_the: 0.048
     chi_so:
-      ngo_tinh: 1.56
-      than_thuc: 2.34
+      ngo_tinh: 1.47
+      than_thuc: 2.21
   net:
   - 'on': shieldBroken
     do: effect
@@ -2059,11 +2059,11 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.05
+    khi_huyet: 0.111
+    ho_the: 0.047
     chi_so:
-      khi_van: 1.56
-      than_thuc: 2.34
+      khi_van: 1.48
+      than_thuc: 2.23
   net:
   - 'on': struck
     do: effect
@@ -2172,11 +2172,11 @@
   linh_luc: 9.45
   bi_dong:
     toc_do: 1.21
-    khi_huyet: 0.117
-    ho_the: 0.049
+    khi_huyet: 0.112
+    ho_the: 0.046
     chi_so:
-      ngo_tinh: 1.56
-      can_cot: 2.34
+      ngo_tinh: 1.5
+      can_cot: 2.24
   net:
   - 'on': breakShield
     do: nextUy
@@ -2198,12 +2198,12 @@
   linh_luc: 14.7
   bi_dong:
     toc_do: 1.88
-    khi_huyet: 0.178
-    ho_the: 0.067
+    khi_huyet: 0.126
+    ho_the: 0.047
     chi_so:
-      ngo_tinh: 2.674
-      can_cot: 3.566
-      than_thuc: 9
+      ngo_tinh: 1.89
+      can_cot: 2.53
+      than_thuc: 6
     phap_luc: 0.21
 - id: item.nam_viet_hk_cp_khoi_loi_cg8_a
   ten: Đại Thừa Thái Cổ Chiến Ngẫu Kinh

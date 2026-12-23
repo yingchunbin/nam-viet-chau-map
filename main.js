@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.23', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.24', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.23';
+    const ver = nvDiagState.version || '1.7.24';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.24',
+      date: '2026-12-24',
+      open: true,
+      items: [
+        'Sửa nốt 2 mục bị loại khi nạp: điều chỉnh cảnh giới chữa sẹo đột phá của Thiên Liên Hoàng Liên Sơn về Đại Thừa và cập nhật dòng trùng của Thiên Hỏa Kim Tằm Mẫu sang Kim Trùng.',
+        'Cân chỉnh chỉ số bị động của 463 tâm pháp và bảo vật, linh lực của 533 công pháp đấu pháp và pháp khí có chiêu, tốc độ tu luyện của 9 món và khung giá của 15 vật phẩm về đúng chuẩn từng phẩm cấp.'
+      ]
+    },
+    {
       version: 'v1.7.23',
       date: '',
-      open: true,
+      open: false,
       items: [
         'Cân chỉnh phí linh lực của 1.038 chiêu thức (Luyện Hư – Đại Thừa) khớp bậc linh lực chuẩn cảnh giới cao.',
         'Điều chỉnh công dụng Kỳ Nam Thủy Ngọc và Ngưng Đạo Bảo Đan sang tăng tu vi trực tiếp cho Hợp Thể kỳ.',
@@ -880,7 +889,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.23');
+      const MOD_VERSION = String(mod?.version || '1.7.24');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
