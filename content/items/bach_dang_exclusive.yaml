@@ -637,7 +637,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 54
     bonusIf:
       when: *id002
       add: 0.22
@@ -857,7 +857,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 30
+    phi: 89
     bonusIf:
       when: *id002
       add: 0.22
@@ -993,7 +993,7 @@
   gia: 455000
   chieu:
     ten: Chí Hồi Nguyên Quyết
-    phi: 28
+    phi: 139
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -1033,7 +1033,7 @@
   gia: 506000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 30
+    phi: 150
     hoi: 1
     uy: 1.11
     dang: hoi_phuc

@@ -221,7 +221,7 @@
     ten: Liên Châu Thần Tiễn
     dang: cong
     uy: 0.61
-    phi: 27
+    phi: 47
     hoi: 1
     scope: spread
     effects:
@@ -324,7 +324,7 @@
     ten: Thiên Vương Phá Trận Kiếm
     dang: cong
     uy: 0.78
-    phi: 27
+    phi: 81
     hoi: 1
     scope: single
     effects:
@@ -450,7 +450,7 @@
     ten: Cửu Long Trảm Thiên Đạo
     dang: cong
     uy: 0.54
-    phi: 28
+    phi: 138
     hoi: 2
     scope: all
     effects:

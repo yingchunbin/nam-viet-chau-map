@@ -517,7 +517,7 @@
     ten: Lôi Đình Trảm Tà
     dang: cong
     uy: 0.84
-    phi: 28
+    phi: 49
     hoi: 1
     scope: single
     effects:
@@ -575,7 +575,7 @@
     ten: Ngũ Nhạc Trấn Càn Khôn
     dang: thu
     uy: 1.04
-    phi: 28
+    phi: 83
     hoi: 3
     shieldTurns: 2
     effects:
@@ -625,7 +625,7 @@
     ten: Hải Ngục Đoạt Hồn Quang
     dang: khong_che
     uy: 0.86
-    phi: 28
+    phi: 83
     hoi: 2
     scope: single
     controlChance: 0.8
@@ -674,7 +674,7 @@
     ten: Cửu Châu Khai Thiên Kiếm
     dang: cong
     uy: 0.56
-    phi: 36
+    phi: 180
     hoi: 2
     scope: all
     effects:
@@ -738,7 +738,7 @@
     ten: Tán Lôi Xung Mạch
     dang: cong
     uy: 0.425
-    phi: 27
+    phi: 47
     hoi: 1
     scope: spread
     effects:
@@ -795,7 +795,7 @@
     ten: Đạo Thai Trảm Linh
     dang: cong
     uy: 0.628
-    phi: 28
+    phi: 123
     hoi: 2
     scope: single
     effects:

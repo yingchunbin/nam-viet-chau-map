@@ -425,7 +425,7 @@
     dang: thu
     hoi: 3
     uy: 1.0
-    phi: 27
+    phi: 47
     scope: self
     effects:
     - kind: endure
@@ -511,7 +511,7 @@
     dang: khong_che
     hoi: 3
     uy: 0.93
-    phi: 27
+    phi: 80
     effects:
     - kind: decay
       turns: 2
@@ -588,7 +588,7 @@
     dang: cong
     hoi: 2
     uy: 0.477
-    phi: 24
+    phi: 122
     scope: all
     effects:
     - kind: sunder
@@ -659,7 +659,7 @@
     dang: cong
     hoi: 2
     uy: 0.67
-    phi: 27
+    phi: 47
     scope: spread
     effects:
     - kind: sunder
@@ -758,7 +758,7 @@
     dang: cong
     hoi: 2
     uy: 0.9
-    phi: 27
+    phi: 47
     effects:
     - kind: decay
       turns: 2
@@ -797,7 +797,7 @@
     dang: khong_che
     hoi: 3
     uy: 0.91
-    phi: 27
+    phi: 80
     effects:
     - kind: chill
       turns: 2
@@ -878,7 +878,7 @@
     dang: cong
     hoi: 3
     uy: 0.78
-    phi: 27
+    phi: 136
     effects:
     - kind: sunder
       turns: 2

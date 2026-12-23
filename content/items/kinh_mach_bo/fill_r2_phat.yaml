@@ -629,7 +629,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.78
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetRace:
@@ -689,7 +689,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.61
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetRace:
@@ -748,7 +748,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 54
   bi_dong:
     toc_do: 1.76
     chi_so:
@@ -799,7 +799,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.8
-    phi: 31
+    phi: 54
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -851,7 +851,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.63
-    phi: 31
+    phi: 54
   bi_dong:
     toc_do: 2.02
     chi_so:
@@ -906,7 +906,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 54
   bi_dong:
     toc_do: 2.02
     chi_so:
@@ -966,7 +966,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.78
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetRace:
@@ -1028,7 +1028,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.61
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetDebuffs: 2
@@ -1094,7 +1094,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 92
     bonusIf:
       when:
         targetDebuffs: 2
@@ -1148,7 +1148,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.8
-    phi: 31
+    phi: 91
   bi_dong:
     toc_do: 2.74
     chi_so:
@@ -1204,7 +1204,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.63
-    phi: 31
+    phi: 92
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1264,7 +1264,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 92
   bi_dong:
     toc_do: 3.14
     chi_so:
@@ -1322,7 +1322,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.8
-    phi: 31
+    phi: 91
   bi_dong:
     toc_do: 3.14
     chi_so:
@@ -1374,7 +1374,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.61
-    phi: 30
+    phi: 150
   bi_dong:
     toc_do: 3.63
     chi_so:
@@ -1430,7 +1430,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.11
-    phi: 30
+    phi: 150
   bi_dong:
     toc_do: 3.63
     chi_so:
@@ -1490,7 +1490,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.8
-    phi: 31
+    phi: 154
     bonusIf:
       when:
         targetStatus: bleed
@@ -1558,7 +1558,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.63
-    phi: 31
+    phi: 155
   bi_dong:
     toc_do: 4.23
     chi_so:
@@ -1619,7 +1619,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 155
     bonusIf:
       when:
         targetRace:
@@ -1692,7 +1692,7 @@
     controlChance: 0.78
     controlTurns: 1
     uy: 0.8
-    phi: 31
+    phi: 154
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1750,7 +1750,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.63
-    phi: 31
+    phi: 155
   bi_dong:
     toc_do: 4.84
     chi_so:
@@ -1806,7 +1806,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 155
   bi_dong:
     toc_do: 4.84
     chi_so:

@@ -77,7 +77,7 @@
   - kiem
   chieu:
     ten: Liên Châu Vạn Tiễn
-    phi: 27
+    phi: 79
     hoi: 1
     uy: 0.59
     dang: cong
@@ -189,7 +189,7 @@
   - the
   chieu:
     ten: Thiết Mã Xung Phong
-    phi: 27
+    phi: 134
     hoi: 3
     uy: 0.98
     dang: cong
@@ -301,7 +301,7 @@
   - loi_phap
   chieu:
     ten: Nam Hải Phần Lôi
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.55
     dang: cong
@@ -421,7 +421,7 @@
   - ngu_linh
   chieu:
     ten: Thiên Xà Phệ Đạo
-    phi: 27
+    phi: 136
     hoi: 1
     uy: 0.34
     dang: cong
@@ -535,7 +535,7 @@
   - bang_phap
   chieu:
     ten: Hải Long Trấn Ba
-    phi: 28
+    phi: 49
     hoi: 3
     uy: 1.04
     dang: thu
@@ -658,7 +658,7 @@
   - tran
   chieu:
     ten: Đỉnh Trấn Càn Khôn
-    phi: 28
+    phi: 82
     hoi: 3
     uy: 1.02
     dang: hoi_phuc

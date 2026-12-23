@@ -4608,7 +4608,7 @@
       dao_tam: 4
   chieu:
     ten: Văn Ngôn Cấm Tà
-    phi: 30
+    phi: 51
     hoi: 2
     uy: 0.92
     dang: cong
@@ -4637,7 +4637,7 @@
   gia: 145000
   chieu:
     ten: Thất Trảm Chính Luật
-    phi: 26
+    phi: 77
     hoi: 2
     uy: 0.85
     dang: cong
@@ -4671,7 +4671,7 @@
       dao_tam: 8
   chieu:
     ten: Thiên Hạ Vi Công
-    phi: 31
+    phi: 155
     hoi: 3
     uy: 1.15
     dang: thu
@@ -4730,7 +4730,7 @@
   gia: 160000
   chieu:
     ten: Huyết Bộc Trảm
-    phi: 27
+    phi: 80
     hoi: 2
     uy: 0.85
     dang: cong

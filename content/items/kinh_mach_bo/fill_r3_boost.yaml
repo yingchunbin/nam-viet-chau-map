@@ -671,7 +671,7 @@
     dang: cong
     scope: single
     uy: 0.782
-    phi: 28
+    phi: 49
     effects:
     - kind: cleanse
       turns: 2
@@ -699,7 +699,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 51500
   net:
@@ -749,7 +749,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetStatus: poison
@@ -775,7 +775,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 52
     bonusIf:
       when: &id003
         targetStatus: chill
@@ -831,7 +831,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetRace:
@@ -862,7 +862,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 82
     bonusIf:
       when:
         targetStatus: poison
@@ -926,7 +926,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
   canh_gioi: 7
   gia: 137000
   net:
@@ -958,7 +958,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
     bonusIf:
       when:
         targetStatus: poison
@@ -1433,7 +1433,7 @@
     dang: cong
     scope: single
     uy: 0.742
-    phi: 28
+    phi: 139
     bonusIf:
       when: *id002
       add: 0.26
@@ -1463,7 +1463,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 150
   canh_gioi: 8
   gia: 492000
   bi_dong:
@@ -1510,7 +1510,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
   canh_gioi: 8
   gia: 380000
   bi_dong:
@@ -1533,7 +1533,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
     bonusIf:
       when: *id002
       add: 0.26
@@ -1587,7 +1587,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
   canh_gioi: 8
   gia: 417000
   bi_dong:
@@ -1616,7 +1616,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 417000
   net:
@@ -1671,7 +1671,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 455000
   bi_dong:
@@ -1700,7 +1700,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
   canh_gioi: 8
   gia: 455000
   bi_dong: {}
@@ -1749,7 +1749,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 150
     bonusIf:
       when: *id002
       add: 0.26
@@ -1779,7 +1779,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 150
     bonusIf:
       when:
         targetRace:
@@ -1834,7 +1834,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         targetStatus: poison
@@ -1867,7 +1867,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
     bonusIf:
       when: *id002
       add: 0.26
@@ -1920,7 +1920,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetRace:
@@ -1955,7 +1955,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 417000
   bi_dong:
@@ -2011,7 +2011,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetRace:
@@ -2044,7 +2044,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2095,7 +2095,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 46500
   bi_dong: {}
@@ -2121,7 +2121,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
     effects:
     - kind: mark
       turns: 2
@@ -2176,7 +2176,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 51500
   net:
@@ -2209,7 +2209,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 48
   canh_gioi: 6
   gia: 57000
   bi_dong: {}
@@ -2262,7 +2262,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 57000
   bi_dong: {}
@@ -2316,7 +2316,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
   canh_gioi: 7
   gia: 137000
   bi_dong:
@@ -2344,7 +2344,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
   canh_gioi: 7
   gia: 137000
   bi_dong: {}
@@ -2395,7 +2395,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2428,7 +2428,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
     bonusIf:
       when: *id002
       add: 0.26
@@ -2486,7 +2486,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
     bonusIf:
       when: *id002
       add: 0.26
@@ -2517,7 +2517,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 82
   canh_gioi: 7
   gia: 163000
   bi_dong: {}
@@ -2566,7 +2566,7 @@
     dang: cong
     scope: single
     uy: 1.03
-    phi: 31
+    phi: 92
     bonusIf:
       when: &id004
         targetShield: true
@@ -2598,7 +2598,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 82
   canh_gioi: 7
   gia: 163000
   bi_dong:
@@ -2661,7 +2661,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
   canh_gioi: 8
   gia: 380000
   net:
@@ -2687,7 +2687,7 @@
     dang: thu
     scope: self
     uy: 1.15
-    phi: 31
+    phi: 155
     bonusIf:
       when:
         targetRace:
@@ -2744,7 +2744,7 @@
     dang: cong
     scope: single
     uy: 0.594
-    phi: 28
+    phi: 138
     bonusIf:
       when:
         targetEvil: true
@@ -2780,7 +2780,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 417000
   bi_dong:
@@ -2832,7 +2832,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
   canh_gioi: 8
   gia: 417000
   net:
@@ -2864,7 +2864,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
     bonusIf:
       when: *id002
       add: 0.26
@@ -2915,7 +2915,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         targetEvil: true
@@ -2948,7 +2948,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
     bonusIf:
       when:
         targetEvil: true
@@ -3004,7 +3004,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetEvil: true
@@ -3600,7 +3600,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         selfShield: true
@@ -3634,7 +3634,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 46500
   bi_dong: {}
@@ -3684,7 +3684,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 46500
   net:
@@ -3712,7 +3712,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         selfShield: true
@@ -3773,7 +3773,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 51500
   net:
@@ -3807,7 +3807,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 48
   canh_gioi: 6
   gia: 57000
   net:
@@ -3863,7 +3863,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         selfShield: true
@@ -3897,7 +3897,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 48
     bonusIf:
       when: *id003
       add: 0.26
@@ -3976,7 +3976,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetDebuffs: 2
@@ -4006,7 +4006,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
     bonusIf:
       when: *id003
       add: 0.26
@@ -4060,7 +4060,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
     bonusIf:
       when:
         targetRace:
@@ -4098,7 +4098,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 89
   canh_gioi: 7
   gia: 176000
   net:
@@ -4159,7 +4159,7 @@
     dang: cong
     scope: single
     uy: 0.744
-    phi: 28
+    phi: 82
     bonusIf:
       when: *id003
       add: 0.26
@@ -4189,7 +4189,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 82
     bonusIf:
       when: *id003
       add: 0.26
@@ -4242,7 +4242,7 @@
     dang: cong
     scope: single
     uy: 0.77
-    phi: 28
+    phi: 84
     effects:
     - kind: chill
       turns: 3
@@ -4269,7 +4269,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 82
     bonusIf:
       when:
         selfShield: true
@@ -4324,7 +4324,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 455000
   bi_dong:
@@ -4349,7 +4349,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 380000
   bi_dong:
@@ -4405,7 +4405,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when: *id003
       add: 0.26
@@ -4434,7 +4434,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 150
     bonusIf:
       when: *id003
       add: 0.26
@@ -4488,7 +4488,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetStatus: sunder
@@ -4519,7 +4519,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
     bonusIf:
       when: *id003
       add: 0.26
@@ -4571,7 +4571,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         selfShield: true
@@ -4632,7 +4632,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 51500
   bi_dong:
@@ -4667,7 +4667,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 52
   canh_gioi: 6
   gia: 62000
   bi_dong:
@@ -4714,7 +4714,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
     bonusIf:
       when: *id004
       add: 0.26
@@ -4743,7 +4743,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
   canh_gioi: 6
   gia: 46500
   bi_dong:
@@ -4797,7 +4797,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         selfShield: true
@@ -4857,7 +4857,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 83
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -4884,7 +4884,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 89
     effects:
     - kind: sunder
       turns: 3
@@ -4934,7 +4934,7 @@
     dang: cong
     scope: single
     uy: 0.727
-    phi: 27
+    phi: 80
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -4964,7 +4964,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
   canh_gioi: 7
   gia: 137000
   bi_dong:
@@ -5014,7 +5014,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
   canh_gioi: 7
   gia: 150000
   net:
@@ -5074,7 +5074,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         targetDebuffs: 2
@@ -5104,7 +5104,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
   canh_gioi: 8
   gia: 417000
   net:
@@ -5157,7 +5157,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetHpBelow: 0.5
@@ -5191,7 +5191,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -5252,7 +5252,7 @@
     dang: cong
     scope: single
     uy: 0.749
-    phi: 28
+    phi: 142
     bonusIf:
       when:
         selfShield: true
@@ -5313,7 +5313,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 49
     bonusIf:
       when: *id003
       add: 0.26
@@ -5342,7 +5342,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetHpBelow: 0.4
@@ -5398,7 +5398,7 @@
     dang: cong
     scope: single
     uy: 0.77
-    phi: 28
+    phi: 49
     effects:
     - kind: chill
       turns: 3
@@ -5429,7 +5429,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetDebuffs: 2
@@ -5483,7 +5483,7 @@
     dang: cong
     scope: single
     uy: 0.748
-    phi: 27
+    phi: 47
     bonusIf:
       when:
         selfShield: true
@@ -5544,7 +5544,7 @@
     dang: cong
     scope: single
     uy: 0.746
-    phi: 28
+    phi: 82
     bonusIf:
       when: *id003
       add: 0.26
@@ -5575,7 +5575,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 89
     bonusIf:
       when: *id003
       add: 0.26
@@ -5631,7 +5631,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
     bonusIf:
       when:
         targetRace:
@@ -5661,7 +5661,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
     bonusIf:
       when:
         targetStatus: chill
@@ -5753,7 +5753,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetRace:
@@ -5785,7 +5785,7 @@
     dang: thu
     scope: self
     uy: 1.15
-    phi: 31
+    phi: 155
     bonusIf:
       when: *id002
       add: 0.26
@@ -5843,7 +5843,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when: *id002
       add: 0.26
@@ -5876,7 +5876,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         targetStatus: chill
@@ -5966,7 +5966,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetRace:
@@ -5999,7 +5999,7 @@
     dang: thu
     scope: self
     uy: 1.15
-    phi: 31
+    phi: 54
     bonusIf:
       when: *id003
       add: 0.26
@@ -6055,7 +6055,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetStatus: chill
@@ -6094,7 +6094,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetRace:
@@ -6162,7 +6162,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         selfShield: true
@@ -6217,7 +6217,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 83
     bonusIf:
       when: *id003
       add: 0.26
@@ -6253,7 +6253,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetStatus: chill
@@ -6309,7 +6309,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
   canh_gioi: 7
   gia: 137000
   net:
@@ -6339,7 +6339,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -6403,7 +6403,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
   canh_gioi: 7
   gia: 150000
   net:
@@ -6458,7 +6458,7 @@
     dang: cong
     scope: single
     uy: 0.742
-    phi: 28
+    phi: 139
     effects:
     - kind: shieldBreak
       ratio: 0.44
@@ -6492,7 +6492,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 150
   canh_gioi: 8
   gia: 492000
   net:
@@ -6547,7 +6547,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetRace:
@@ -6589,7 +6589,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
     bonusIf:
       when:
         targetHpBelow: 0.4
@@ -6649,7 +6649,7 @@
     dang: cong
     scope: single
     uy: 0.737
-    phi: 28
+    phi: 139
     bonusIf:
       when: *id003
       add: 0.26
@@ -7429,7 +7429,7 @@
     dang: cong
     scope: single
     uy: 1.03
-    phi: 31
+    phi: 54
     bonusIf:
       when:
         targetStatus: bleed
@@ -7459,7 +7459,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetRace:
@@ -7514,7 +7514,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetDebuffs: 2
@@ -7546,7 +7546,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetRace:
@@ -7604,7 +7604,7 @@
     dang: cong
     scope: single
     uy: 0.768
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetRace:
@@ -7668,7 +7668,7 @@
     dang: cong
     scope: single
     uy: 1.03
-    phi: 31
+    phi: 92
     bonusIf:
       when: *id003
       add: 0.26
@@ -7698,7 +7698,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetStatus: bleed
@@ -7760,7 +7760,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 84
     bonusIf:
       when:
         targetDebuffs: 2
@@ -7788,7 +7788,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 89
   canh_gioi: 7
   gia: 176000
   net:
@@ -7851,7 +7851,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 89
   canh_gioi: 7
   gia: 176000
   net:
@@ -7880,7 +7880,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 82
   canh_gioi: 7
   gia: 163000
   net:
@@ -7941,7 +7941,7 @@
     dang: cong
     scope: single
     uy: 1.03
-    phi: 31
+    phi: 155
   canh_gioi: 8
   gia: 529000
   bi_dong:
@@ -7973,7 +7973,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
   canh_gioi: 8
   gia: 455000
   net:
@@ -8027,7 +8027,7 @@
     dang: cong
     scope: single
     uy: 0.94
-    phi: 28
+    phi: 141
     bonusIf:
       when:
         targetDebuffs: 2
@@ -8061,7 +8061,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 140
     bonusIf:
       when: *id003
       add: 0.26
@@ -8119,7 +8119,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 150
     bonusIf:
       when:
         targetDebuffs: 2
@@ -8152,7 +8152,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 139
     bonusIf:
       when:
         targetDebuffs: 2
@@ -8217,7 +8217,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 52
     bonusIf:
       when:
         targetDebuffs: 2
@@ -8255,7 +8255,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 30
+    phi: 52
     effects:
     - kind: cleanse
       turns: 2
@@ -8539,7 +8539,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         targetStatus: chill
@@ -8576,7 +8576,7 @@
     dang: thu
     scope: self
     uy: 1.15
-    phi: 31
+    phi: 54
     bonusIf:
       when:
         targetRace:
@@ -9189,7 +9189,7 @@
     dang: cong
     scope: single
     uy: 0.93
-    phi: 28
+    phi: 49
     bonusIf:
       when:
         selfShield: true
@@ -9224,7 +9224,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 28
+    phi: 48
     bonusIf:
       when:
         selfShield: true
@@ -9286,7 +9286,7 @@
     dang: cong
     scope: single
     uy: 1.03
-    phi: 31
+    phi: 54
   canh_gioi: 6
   gia: 67000
   bi_dong:
@@ -9336,7 +9336,7 @@
     dang: cong
     scope: single
     uy: 0.756
-    phi: 28
+    phi: 83
     bonusIf:
       when:
         targetStatus: bleed
@@ -9367,7 +9367,7 @@
     dang: thu
     scope: self
     uy: 1.04
-    phi: 28
+    phi: 83
   canh_gioi: 7
   gia: 137000
   net:
@@ -9426,7 +9426,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 89
   canh_gioi: 7
   gia: 176000
   net:
@@ -9532,7 +9532,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 52
   canh_gioi: 6
   gia: 62000
   bi_dong:
@@ -9561,7 +9561,7 @@
     dang: cong
     scope: single
     uy: 1.0
-    phi: 30
+    phi: 52
   canh_gioi: 6
   gia: 62000
   bi_dong: {}

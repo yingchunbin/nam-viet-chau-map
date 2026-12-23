@@ -24,7 +24,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.84
-    phi: 31
+    phi: 54
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -60,7 +60,7 @@
       turns: 1
       chance: 0.75
     uy: 0.57
-    phi: 28
+    phi: 49
   bi_dong:
     chi_so:
       can_cot: 2
@@ -142,7 +142,7 @@
     controlTurns: 1
     controlChance: 0.78
     uy: 0.96
-    phi: 28
+    phi: 48
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -180,7 +180,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 1.15
-    phi: 31
+    phi: 54
   bi_dong:
     chi_so:
       can_cot: 6
@@ -259,7 +259,7 @@
       chance: 0.78
       ratio: 0.22
     uy: 0.75
-    phi: 28
+    phi: 83
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -297,7 +297,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.96
-    phi: 28
+    phi: 83
   bi_dong:
     chi_so:
       than_phap: 3
@@ -392,7 +392,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 31
+    phi: 91
   bi_dong:
     chi_so:
       than_phap: 10
@@ -425,7 +425,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 1.11
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetRace:
@@ -464,7 +464,7 @@
       chance: 0.85
       ratio: 0.45
     uy: 0.72
-    phi: 29
+    phi: 87
   bi_dong:
     chi_so:
       dao_tam: 13
@@ -550,7 +550,7 @@
       chance: 0.8
       ratio: 0.25
     uy: 0.75
-    phi: 28
+    phi: 141
   bi_dong:
     chi_so:
       than_phap: 5
@@ -581,7 +581,7 @@
       chance: 0.85
       ratio: 0.3
     uy: 1.04
-    phi: 28
+    phi: 140
   bi_dong:
     chi_so:
       can_cot: 3
@@ -669,7 +669,7 @@
       chance: 0.8
       ratio: 0.28
     uy: 0.45
-    phi: 28
+    phi: 141
   bi_dong:
     chi_so:
       than_phap: 9
@@ -700,7 +700,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 1.28
-    phi: 30
+    phi: 149
   bi_dong:
     chi_so:
       can_cot: 12
@@ -741,7 +741,7 @@
       count: 2
       chance: 0.85
     uy: 1.15
-    phi: 31
+    phi: 155
   bi_dong:
     chi_so:
       dao_tam: 15
@@ -821,7 +821,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 0.6
-    phi: 30
+    phi: 152
   bi_dong:
     chi_so:
       dao_tam: 24
@@ -855,7 +855,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.78
-    phi: 28
+    phi: 49
   bi_dong:
     chi_so:
       than_phap: 5
@@ -886,7 +886,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.04
-    phi: 28
+    phi: 49
   bi_dong:
     chi_so:
       than_phap: 2
@@ -960,7 +960,7 @@
     controlTurns: 1
     controlChance: 0.78
     uy: 1.07
-    phi: 31
+    phi: 54
   bi_dong:
     chi_so:
       than_phap: 7
@@ -995,7 +995,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.15
-    phi: 31
+    phi: 54
   bi_dong:
     chi_so:
       can_cot: 5
@@ -1082,7 +1082,7 @@
       chance: 0.78
       ratio: 0.14
     uy: 0.8
-    phi: 30
+    phi: 88
   bi_dong:
     chi_so:
       than_phap: 9
@@ -1118,7 +1118,7 @@
       chance: 0.75
       ratio: 0.15
     uy: 0.58
-    phi: 28
+    phi: 83
   bi_dong:
     chi_so:
       than_phap: 4
@@ -1196,7 +1196,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.03
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1233,7 +1233,7 @@
       chance: 0.85
       ratio: 0.4
     uy: 1.0
-    phi: 27
+    phi: 80
   bi_dong:
     chi_so:
       than_phap: 9
@@ -1263,7 +1263,7 @@
       turns: 1
       chance: 0.8
     uy: 0.49
-    phi: 31
+    phi: 91
   bi_dong:
     chi_so:
       than_phap: 14
@@ -1337,7 +1337,7 @@
       chance: 0.8
       ratio: 0.3
     uy: 0.74
-    phi: 28
+    phi: 139
   bi_dong:
     chi_so:
       than_phap: 10
@@ -1373,7 +1373,7 @@
       chance: 0.85
       ratio: 0.28
     uy: 1.04
-    phi: 28
+    phi: 140
   bi_dong:
     chi_so:
       than_phap: 5
@@ -1446,7 +1446,7 @@
       chance: 0.8
       ratio: 0.15
     uy: 0.48
-    phi: 30
+    phi: 150
   bi_dong:
     chi_so:
       than_phap: 12
@@ -1482,7 +1482,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 1.32
-    phi: 31
+    phi: 154
   bi_dong:
     chi_so:
       than_phap: 18
@@ -1526,7 +1526,7 @@
       chance: 0.85
       ratio: 0.32
     uy: 1.15
-    phi: 31
+    phi: 155
     bonusIf:
       when:
         targetStatus: mark

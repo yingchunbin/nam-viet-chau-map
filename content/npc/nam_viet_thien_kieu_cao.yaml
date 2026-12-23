@@ -33,7 +33,7 @@
   tam_tinh:
     trong_nghia: 5
     trong_loi: 2
-  kieu: the
+  kieu: the_tu
   dich: enemy.nam_viet_hk_the_cg6
   que_id: dd.thang_long
   tinh: Nữ tu xuất thân thư hương đất Thăng Long, lấy văn tâm nuôi dưỡng thân thể kiên cố, khí độ điềm đạm mà vững chãi.
@@ -113,7 +113,7 @@
   pham_chat: thien_tai
   tam_tinh:
     trong_nghia: 7
-  kieu: the
+  kieu: the_tu
   dich: enemy.nam_viet_hk_the_cg8
   que_id: dd.thang_long
   tinh: Nữ cường giả mang khí độ cổ xưa của dòng dõi Lạc Hồng, thân thể bất hoại giữa lôi kiếp, ánh mắt hiền hòa mà uy nghiêm.

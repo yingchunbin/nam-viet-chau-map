@@ -331,7 +331,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 1.0
-    phi: 31
+    phi: 53
   bi_dong:
     toc_do: 0.65
     ho_the: 0.122
@@ -367,7 +367,7 @@
     he: thuy
     scope: all
     uy: 0.85
-    phi: 31
+    phi: 91
   bi_dong:
     toc_do: 0.95
     khi_huyet: 0.297
@@ -404,7 +404,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 1.05
-    phi: 29
+    phi: 144
   bi_dong:
     toc_do: 1.45
     khi_huyet: 0.34

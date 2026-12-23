@@ -113,7 +113,7 @@
   dia_hinh: [rung_ram, yeu_vuc]
   chieu: [chieu.thanh_loan_hoi_xuan, chieu.huyen_quy_tran_hai, chieu.thao_thiet_thon_phe]
   dac_tinh: [hut_huyet, giap_da]
-  than_phap: 25
+  than_phap: 22
   ho_the: 0.18
   ngu_linh:
     loai: [trung]

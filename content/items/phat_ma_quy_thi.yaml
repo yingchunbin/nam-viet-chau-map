@@ -78,7 +78,7 @@
   - phat
   chieu:
     ten: Bát Nhã Phần Tà Quang
-    phi: 27
+    phi: 135
     hoi: 1
     uy: 0.34
     dang: cong
@@ -169,7 +169,7 @@
   - phat
   chieu:
     ten: Hồng Chung Hộ Pháp
-    phi: 28
+    phi: 49
     hoi: 3
     uy: 1.04
     dang: thu
@@ -214,7 +214,7 @@
   - phat
   chieu:
     ten: Liên Hoa Độ Thế
-    phi: 28
+    phi: 83
     hoi: 3
     uy: 1.04
     dang: hoi_phuc
@@ -350,7 +350,7 @@
   - ma
   chieu:
     ten: Huyết Hải Phần Thiên
-    phi: 27
+    phi: 137
     hoi: 1
     uy: 0.27
     dang: cong
@@ -434,7 +434,7 @@
   - ma
   chieu:
     ten: Tu La Vạn Huyết Trận
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.44
     dang: cong
@@ -482,7 +482,7 @@
   - ma
   chieu:
     ten: Luyện Cốt Dung Hồn
-    phi: 27
+    phi: 79
     hoi: 1
     uy: 0.51
     dang: cong
@@ -572,7 +572,7 @@
   - quy
   chieu:
     ten: Vạn Quỷ Dạ Hành
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.5
     dang: cong
@@ -611,7 +611,7 @@
   - quy
   chieu:
     ten: Sinh Tử Nhất Bút Câu
-    phi: 27
+    phi: 136
     hoi: 1
     uy: 0.38
     dang: cong
@@ -730,7 +730,7 @@
   - quy
   chieu:
     ten: Câu Hồn Sổ Bộ
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.48
     dang: cong
@@ -841,7 +841,7 @@
   - thi
   chieu:
     ten: Kim Giáp Cương Thi Thể
-    phi: 28
+    phi: 84
     hoi: 3
     uy: 1.05
     dang: thu
@@ -919,7 +919,7 @@
   - thi
   chieu:
     ten: Hoàng Phù Định Thân
-    phi: 27
+    phi: 47
     hoi: 2
     uy: 1.06
     dang: khong_che
@@ -964,7 +964,7 @@
   - thi
   chieu:
     ten: Ngọc Thi Bất Diệt
-    phi: 30
+    phi: 149
     hoi: 3
     uy: 1.1
     dang: thu
@@ -1056,7 +1056,7 @@
   - hop_hoan
   chieu:
     ten: Cửu Vĩ Đoạt Nguyên
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.65
     dang: cong
@@ -1093,7 +1093,7 @@
   - hop_hoan
   chieu:
     ten: Nhất Mộng Khuynh Thành
-    phi: 27
+    phi: 136
     hoi: 2
     uy: 0.42
     dang: cong
@@ -1206,7 +1206,7 @@
   - hop_hoan
   chieu:
     ten: Linh Lung Triền Miên
-    phi: 27
+    phi: 80
     hoi: 2
     uy: 0.78
     dang: khong_che
@@ -1323,7 +1323,7 @@
   - doc
   chieu:
     ten: Độc Long Bạo Phát
-    phi: 27
+    phi: 81
     hoi: 1
     uy: 0.56
     dang: cong
@@ -1405,7 +1405,7 @@
   - doc
   chieu:
     ten: Bách Độc Bạo Khí
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.43
     dang: cong
@@ -1461,7 +1461,7 @@
   - doc
   chieu:
     ten: Cổ Vương Phệ Thiên
-    phi: 27
+    phi: 134
     hoi: 1
     uy: 0.32
     dang: cong

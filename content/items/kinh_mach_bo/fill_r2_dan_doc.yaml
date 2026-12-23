@@ -486,7 +486,7 @@
       ratio: 0.15
       chance: 0.72
     uy: 0.558
-    phi: 28
+    phi: 48
     bonusIf:
       when: *id004
       add: 0.26
@@ -526,7 +526,7 @@
       chance: 0.85
       ratio: 0.24
     uy: 1.15
-    phi: 31
+    phi: 54
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -555,7 +555,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.794
-    phi: 28
+    phi: 44
     effects:
     - kind: charge
       turns: 2
@@ -591,7 +591,7 @@
       chance: 0.85
       ratio: 0.26
     uy: 1.15
-    phi: 31
+    phi: 54
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -624,7 +624,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.63
-    phi: 31
+    phi: 54
     bonusIf:
       when: *id004
       add: 0.26
@@ -742,7 +742,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 0.72
-    phi: 30
+    phi: 89
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -777,7 +777,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 1.11
-    phi: 30
+    phi: 89
   bi_dong:
     chi_so:
       ngo_tinh: 8
@@ -806,7 +806,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.06
-    phi: 31
+    phi: 92
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -842,7 +842,7 @@
       chance: 0.85
       ratio: 0.28
     uy: 1.15
-    phi: 31
+    phi: 92
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -879,7 +879,7 @@
       chance: 0.75
       ratio: 0.2
     uy: 0.49
-    phi: 31
+    phi: 92
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -999,7 +999,7 @@
       chance: 0.85
       ratio: 0.26
     uy: 0.71
-    phi: 30
+    phi: 149
   bi_dong:
     chi_so:
       ngo_tinh: 11
@@ -1036,7 +1036,7 @@
       chance: 0.85
       ratio: 0.28
     uy: 1.15
-    phi: 31
+    phi: 155
     bonusIf:
       when:
         targetDebuffs: 2
@@ -1077,7 +1077,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.06
-    phi: 31
+    phi: 155
   bi_dong:
     chi_so:
       ngo_tinh: 13
@@ -1114,7 +1114,7 @@
       chance: 0.85
       ratio: 0.3
     uy: 1.15
-    phi: 31
+    phi: 155
   bi_dong:
     chi_so:
       ngo_tinh: 13
@@ -1154,7 +1154,7 @@
       chance: 0.82
       ratio: 0.4
     uy: 0.385
-    phi: 28
+    phi: 122
   bi_dong:
     chi_so:
       ngo_tinh: 15
@@ -1555,7 +1555,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 0.4
-    phi: 28
+    phi: 139
   bi_dong:
     chi_so:
       ngo_tinh: 5

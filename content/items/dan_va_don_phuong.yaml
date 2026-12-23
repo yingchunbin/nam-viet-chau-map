@@ -224,9 +224,7 @@
   - stat:
       can_cot: 10
       dao_tam: 8
-  - duong_pham:
-      canh_gioi: 7
-      nam: 5
+  - tu_vi: 3000
   tran:
     khi_huyet: 0.35
   gia: 109378

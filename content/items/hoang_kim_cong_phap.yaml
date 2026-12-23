@@ -66,7 +66,7 @@
     scope: spread
     effects: *id002
     uy: 0.572
-    phi: 27
+    phi: 47
   bi_dong: {}
 - id: item.nam_viet_hk_cp_kiem_cg7_a
   ten: Hợp Thể Vô Cực Kiếm Điển
@@ -90,7 +90,7 @@
     scope: spread
     effects: *id002
     uy: 0.578
-    phi: 28
+    phi: 82
   bi_dong:
     vu_khi_uy:
       kiem: 0.2
@@ -116,7 +116,7 @@
     scope: spread
     effects: *id002
     uy: 0.584
-    phi: 28
+    phi: 139
   net:
   - 'on': hit
     own: true
@@ -400,7 +400,7 @@
     scope: all
     effects: *id010
     uy: 0.456
-    phi: 27
+    phi: 47
     bonusIf:
       when: &id024
         targetStatus: chill
@@ -432,7 +432,7 @@
     scope: all
     effects: *id010
     uy: 0.461
-    phi: 28
+    phi: 82
   net:
   - 'on': hit
     own: true
@@ -459,7 +459,7 @@
     scope: all
     effects: *id010
     uy: 0.465
-    phi: 28
+    phi: 139
 - id: item.nam_viet_hk_cp_nho_cg5_a
   ten: Chính Khí Hóa Thần Thư
   loai: cong_phap
@@ -627,7 +627,7 @@
     scope: single
     effects: *id017
     uy: 0.728
-    phi: 27
+    phi: 47
   net:
   - 'on': hit
     own: true
@@ -654,7 +654,7 @@
     scope: single
     effects: *id017
     uy: 0.728
-    phi: 27
+    phi: 80
   net:
   - 'on': struck
     do: effect
@@ -683,7 +683,7 @@
     scope: single
     effects: *id017
     uy: 0.728
-    phi: 27
+    phi: 135
 - id: item.nam_viet_hk_cp_hoa_phap_cg5_a
   ten: Chu Tước Luyện Hỏa Quyết
   loai: cong_phap
@@ -741,7 +741,7 @@
     scope: all
     effects: *id019
     uy: 0.604
-    phi: 30
+    phi: 53
     bonusIf:
       when:
         targetShield: true
@@ -767,7 +767,7 @@
     scope: all
     effects: *id019
     uy: 0.604
-    phi: 30
+    phi: 90
   bi_dong:
     phap_luc: 0.21
 - id: item.nam_viet_hk_cp_hoa_phap_cg8_a
@@ -790,7 +790,7 @@
     scope: all
     effects: *id019
     uy: 0.604
-    phi: 30
+    phi: 151
     bonusIf:
       when:
         targetDebuffs: 2
@@ -851,7 +851,7 @@
     scope: all
     effects: *id021
     uy: 0.495
-    phi: 28
+    phi: 49
   bi_dong:
     phap_luc: 0.19
     chi_so:
@@ -876,7 +876,7 @@
     scope: all
     effects: *id021
     uy: 0.471
-    phi: 27
+    phi: 80
   net:
   - 'on': cast
     own: true
@@ -903,7 +903,7 @@
     scope: all
     effects: *id021
     uy: 0.476
-    phi: 27
+    phi: 136
   bi_dong: {}
 - id: item.nam_viet_hk_cp_bang_phap_cg5_a
   ten: Hàn Ngọc Ngưng Băng Quyết
@@ -963,7 +963,7 @@
     scope: spread
     effects: *id023
     uy: 0.501
-    phi: 28
+    phi: 48
   net:
   - 'on': hit
     own: true
@@ -989,7 +989,7 @@
     scope: spread
     effects: *id023
     uy: 0.505
-    phi: 28
+    phi: 83
     bonusIf:
       when: *id024
       add: 0.26
@@ -1014,7 +1014,7 @@
     scope: spread
     effects: *id023
     uy: 0.51
-    phi: 28
+    phi: 142
   bi_dong:
     an_tuc: 0.24
 - id: item.nam_viet_hk_cp_kim_phap_cg5_a
@@ -1072,7 +1072,7 @@
     scope: single
     effects: *id026
     uy: 0.726
-    phi: 27
+    phi: 47
   bi_dong: {}
 - id: item.nam_viet_hk_cp_kim_phap_cg7_a
   ten: Hợp Thể Bạch Hổ Phá Quân Điển
@@ -1094,7 +1094,7 @@
     scope: single
     effects: *id026
     uy: 0.734
-    phi: 28
+    phi: 82
   bi_dong: {}
   net:
   - 'on': consume
@@ -1120,7 +1120,7 @@
     scope: single
     effects: *id026
     uy: 0.741
-    phi: 28
+    phi: 139
     bonusIf:
       when:
         targetRace:
@@ -1376,7 +1376,7 @@
     scope: spread
     effects: *id031
     uy: 0.661
-    phi: 27
+    phi: 47
   net:
   - 'on': hit
     own: true
@@ -1409,7 +1409,7 @@
     scope: spread
     effects: *id031
     uy: 0.661
-    phi: 27
+    phi: 80
   bi_dong: {}
   net:
   - 'on': controlled
@@ -1437,7 +1437,7 @@
     scope: spread
     effects: *id031
     uy: 0.661
-    phi: 27
+    phi: 135
   net:
   - 'on': hit
     own: true
@@ -1501,7 +1501,7 @@
     controlTurns: 1
     effects: *id033
     uy: 0.957
-    phi: 30
+    phi: 53
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1532,7 +1532,7 @@
     controlTurns: 1
     effects: *id033
     uy: 0.957
-    phi: 30
+    phi: 90
     bonusIf:
       when:
         targetRace:
@@ -1561,7 +1561,7 @@
     controlTurns: 1
     effects: *id033
     uy: 0.957
-    phi: 30
+    phi: 151
   bi_dong: {}
   net:
   - 'on': kill
@@ -1838,7 +1838,7 @@
     controlTurns: 1
     effects: *id037
     uy: 0.72
-    phi: 28
+    phi: 49
   bi_dong:
     chi_so:
       than_phap: 8
@@ -1863,7 +1863,7 @@
     controlTurns: 1
     effects: *id037
     uy: 0.686
-    phi: 27
+    phi: 80
   net:
   - 'on': struck
     do: effect
@@ -1894,7 +1894,7 @@
     controlTurns: 1
     effects: *id037
     uy: 0.693
-    phi: 27
+    phi: 136
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2302,7 +2302,7 @@
     ma_hoa: true
     effects: *id043
     uy: 0.497
-    phi: 24
+    phi: 42
     bonusIf:
       when:
         targetStatus: decay
@@ -2333,7 +2333,7 @@
     ma_hoa: true
     effects: *id043
     uy: 0.497
-    phi: 24
+    phi: 72
   bi_dong: {}
   net:
   - 'on': kill
@@ -2360,7 +2360,7 @@
     ma_hoa: true
     effects: *id043
     uy: 0.497
-    phi: 24
+    phi: 121
   net:
   - 'on': hit
     own: true
@@ -2539,7 +2539,7 @@
     ma_hoa: true
     effects: *id046
     uy: 0.409
-    phi: 24
+    phi: 42
     bonusIf:
       when:
         targetRace:
@@ -2580,7 +2580,7 @@
     ma_hoa: true
     effects: *id046
     uy: 0.409
-    phi: 24
+    phi: 72
   bi_dong:
     khi_huyet: 0.31
 - id: item.nam_viet_hk_cp_quy_cg8_a
@@ -2605,7 +2605,7 @@
     ma_hoa: true
     effects: *id046
     uy: 0.409
-    phi: 24
+    phi: 121
   bi_dong: {}
   net:
   - 'on': heal
@@ -2671,7 +2671,7 @@
     ma_hoa: true
     effects: *id048
     uy: 0.629
-    phi: 24
+    phi: 42
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2697,7 +2697,7 @@
     ma_hoa: true
     effects: *id048
     uy: 0.629
-    phi: 24
+    phi: 72
   bi_dong: {}
   net:
   - 'on': cast
@@ -2724,7 +2724,7 @@
     ma_hoa: true
     effects: *id048
     uy: 0.629
-    phi: 24
+    phi: 121
     bonusIf:
       when: *id029
       add: 0.26
@@ -2891,7 +2891,7 @@
     - *id051
     - *id052
     uy: 0.493
-    phi: 24
+    phi: 42
   bi_dong:
     chi_so:
       khi_van: 8
@@ -2919,7 +2919,7 @@
     - *id051
     - *id052
     uy: 0.493
-    phi: 24
+    phi: 72
   bi_dong: {}
 - id: item.nam_viet_hk_cp_ma_huyet_cg8_a
   ten: Đại Thừa Thái Cổ Tu La Kinh
@@ -2945,7 +2945,7 @@
     - *id051
     - *id052
     uy: 0.493
-    phi: 24
+    phi: 122
   bi_dong: {}
   net:
   - 'on': cast

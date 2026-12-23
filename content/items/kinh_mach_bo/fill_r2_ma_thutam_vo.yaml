@@ -58,7 +58,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.84
-    phi: 31
+    phi: 92
     bonusIf:
       when:
         targetRace:
@@ -127,7 +127,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.11
-    phi: 30
+    phi: 89
   bi_dong:
     toc_do: 2.35
     chi_so:
@@ -194,7 +194,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.76
-    phi: 28
+    phi: 140
   bi_dong:
     toc_do: 1.62
     chi_so:
@@ -272,7 +272,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.04
-    phi: 28
+    phi: 140
   bi_dong:
     toc_do: 2.16
     chi_so:
@@ -317,7 +317,7 @@
       mark: am_an
       ratio: 0.2
     uy: 0.622
-    phi: 28
+    phi: 49
     bonusIf:
       when: &id009
         targetHpBelow: 0.6
@@ -362,7 +362,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.74
-    phi: 28
+    phi: 49
   bi_dong:
     ho_the: 0.126
     chi_so:
@@ -467,7 +467,7 @@
       chance: 0.7
       ratio: 0.2
     uy: 0.63
-    phi: 24
+    phi: 42
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -505,7 +505,7 @@
     scope: single
     devour: true
     uy: 0.74
-    phi: 28
+    phi: 48
   bi_dong:
     ho_the: 0.13
     chi_so:
@@ -586,7 +586,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.5
-    phi: 31
+    phi: 54
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -667,7 +667,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.77
-    phi: 30
+    phi: 89
   bi_dong:
     toc_do: 2.35
     chi_so:
@@ -703,7 +703,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.72
-    phi: 28
+    phi: 83
   bi_dong:
     ho_the: 0.148
     chi_so:
@@ -795,7 +795,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.64
-    phi: 24
+    phi: 72
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -835,7 +835,7 @@
     scope: single
     devour: true
     uy: 0.74
-    phi: 28
+    phi: 82
   bi_dong:
     ho_the: 0.144
     chi_so:
@@ -901,7 +901,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 31
+    phi: 91
     bonusIf:
       when:
         targetStatus: decay
@@ -1010,7 +1010,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.75
-    phi: 28
+    phi: 138
     bonusIf:
       when:
         targetRace:
@@ -1049,7 +1049,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.72
-    phi: 28
+    phi: 140
   bi_dong:
     ho_the: 0.188
     chi_so:
@@ -1143,7 +1143,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.61
-    phi: 24
+    phi: 122
   bi_dong:
     toc_do: 2.16
     chi_so:
@@ -1182,7 +1182,7 @@
     scope: single
     devour: true
     uy: 0.74
-    phi: 28
+    phi: 139
   bi_dong:
     ho_the: 0.187
     chi_so:
@@ -1250,7 +1250,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 31
+    phi: 154
   bi_dong:
     ho_the: 0.194
     chi_so:
@@ -1453,7 +1453,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.04
-    phi: 28
+    phi: 49
   bi_dong:
     ho_the: 0.123
     chi_so:
@@ -1495,7 +1495,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 28
+    phi: 49
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -1598,7 +1598,7 @@
       ratio: 0.23
       chance: 0.71
     uy: 0.364
-    phi: 27
+    phi: 47
   bi_dong:
     ho_the: 0.132
     chi_so:
@@ -1663,7 +1663,7 @@
       turns: 3
       chance: 0.72
     uy: 1.15
-    phi: 31
+    phi: 54
     bonusIf:
       when:
         targetRace:
@@ -1737,7 +1737,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.72
-    phi: 28
+    phi: 83
   bi_dong:
     ho_the: 0.145
     chi_so:
@@ -1785,7 +1785,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.11
-    phi: 30
+    phi: 89
   bi_dong:
     toc_do: 2.35
     chi_so:
@@ -1880,7 +1880,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.03
-    phi: 28
+    phi: 82
     bonusIf:
       when:
         targetRace:
@@ -1959,7 +1959,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 31
+    phi: 91
     bonusIf:
       when: *id009
       add: 0.26
@@ -2077,7 +2077,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.72
-    phi: 28
+    phi: 140
   bi_dong:
     ho_the: 0.182
     chi_so:
@@ -2113,7 +2113,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.11
-    phi: 30
+    phi: 150
   bi_dong:
     toc_do: 3.63
     chi_so:
@@ -2220,7 +2220,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.03
-    phi: 28
+    phi: 139
     bonusIf:
       when:
         targetStatus: mark
@@ -2294,7 +2294,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 31
+    phi: 154
     bonusIf:
       when:
         targetStatus: sunder

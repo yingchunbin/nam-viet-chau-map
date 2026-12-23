@@ -911,7 +911,7 @@
   - the
   chieu:
     ten: Vô Cực Kim Thân
-    phi: 27
+    phi: 47
     hoi: 3
     uy: 1.0
     dang: thu
@@ -948,7 +948,7 @@
   - loi
   chieu:
     ten: Xích Lôi Phần Không
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.73
     dang: cong
@@ -994,7 +994,7 @@
   - bang
   chieu:
     ten: Băng Hải Đóng Kết
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.75
     dang: khong_che
@@ -1042,7 +1042,7 @@
   - phu
   chieu:
     ten: Linh Văn Tụ Khí
-    phi: 27
+    phi: 47
     hoi: 3
     uy: 1.0
     dang: hoi_phuc
@@ -1114,7 +1114,7 @@
   - kiem
   chieu:
     ten: Tử Long Xuyên Vân
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.8
     dang: cong
@@ -1151,7 +1151,7 @@
   - the
   chieu:
     ten: Quy Giáp Phản Chiếu
-    phi: 28
+    phi: 49
     hoi: 3
     uy: 1.04
     dang: thu
@@ -1194,7 +1194,7 @@
   - quy
   chieu:
     ten: Sơn Thần Triệu Linh
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.64
     dang: cong
@@ -1249,7 +1249,7 @@
   - quy
   chieu:
     ten: Huyết Độc Thực Hồn
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.6
     dang: cong
@@ -1287,7 +1287,7 @@
   - phu
   chieu:
     ten: Bát Quái Phá Giới
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.73
     dang: khong_che
@@ -1332,7 +1332,7 @@
   - kiem
   chieu:
     ten: Quy Nhất Kiếm Đạo
-    phi: 28
+    phi: 74
     hoi: 2
     uy: 0.668
     dang: cong
@@ -1375,7 +1375,7 @@
   - loi
   chieu:
     ten: Dương Lôi Diệt Thế
-    phi: 27
+    phi: 80
     hoi: 2
     uy: 0.78
     dang: cong
@@ -1413,7 +1413,7 @@
   - ngu_linh
   chieu:
     ten: Bách Quỷ Độc Vực
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.56
     dang: cong
@@ -1456,7 +1456,7 @@
   - bang
   chieu:
     ten: Hàn Hà Phong Ấn
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.59
     dang: khong_che
@@ -1524,7 +1524,7 @@
   - the
   chieu:
     ten: Thiết Bổng Hoành Tảo
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.8
     dang: cong
@@ -1567,7 +1567,7 @@
   - loi
   chieu:
     ten: Xích Châu Phần Lôi
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.8
     dang: cong
@@ -1614,7 +1614,7 @@
   - bang
   chieu:
     ten: Băng Chỉ Ngưng Khí
-    phi: 27
+    phi: 80
     hoi: 2
     uy: 0.85
     dang: khong_che
@@ -1658,7 +1658,7 @@
   - quy
   chieu:
     ten: Vạn Thú Phệ Linh
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.65
     dang: cong
@@ -1708,7 +1708,7 @@
   - tran
   chieu:
     ten: Thái Ất Hồi Xuân Phù
-    phi: 28
+    phi: 83
     hoi: 3
     uy: 1.04
     dang: hoi_phuc
@@ -1756,7 +1756,7 @@
   - kiem
   chieu:
     ten: Thiên Hà Lạc Kiếm
-    phi: 27
+    phi: 135
     hoi: 1
     uy: 0.79
     dang: cong
@@ -1795,7 +1795,7 @@
   - the
   chieu:
     ten: Bất Diệt Tiên Khu
-    phi: 28
+    phi: 140
     hoi: 3
     uy: 1.04
     dang: thu
@@ -1835,7 +1835,7 @@
   - ngu_linh
   chieu:
     ten: Vạn Linh Độc Sát
-    phi: 27
+    phi: 136
     hoi: 1
     uy: 0.54
     dang: cong
@@ -1877,7 +1877,7 @@
   - phu
   chieu:
     ten: Cửu Chuyển Hồi Thiên
-    phi: 27
+    phi: 135
     hoi: 1
     uy: 1.0
     dang: hoi_phuc
@@ -1952,7 +1952,7 @@
   - kiem
   chieu:
     ten: Tiên Quang Trảm Ảnh
-    phi: 27
+    phi: 134
     hoi: 1
     uy: 0.76
     dang: cong
@@ -1986,7 +1986,7 @@
   - loi
   chieu:
     ten: Tháp Trấn Lôi Hỏa
-    phi: 27
+    phi: 135
     hoi: 1
     uy: 0.41
     dang: cong
@@ -2031,7 +2031,7 @@
   - bang
   chieu:
     ten: Băng Long Trấn Hải
-    phi: 27
+    phi: 134
     hoi: 1
     uy: 0.58
     dang: khong_che
@@ -2078,7 +2078,7 @@
   - ngu_linh
   chieu:
     ten: Thần Thú Giáng Thế
-    phi: 27
+    phi: 135
     hoi: 1
     uy: 0.6
     dang: cong
@@ -2130,7 +2130,7 @@
   - phu
   chieu:
     ten: Hồng Lạc Hộ Tâm
-    phi: 29
+    phi: 143
     hoi: 2
     uy: 1.06
     dang: hoi_phuc

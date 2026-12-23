@@ -76,7 +76,7 @@
   - am
   chieu:
     ten: Vĩnh Dạ Thôn Linh
-    phi: 27
+    phi: 134
     hoi: 1
     uy: 0.3
     dang: cong
@@ -143,7 +143,7 @@
   - am
   chieu:
     ten: Ám Sát Chi Ảnh
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.67
     dang: cong
@@ -179,7 +179,7 @@
   - am
   chieu:
     ten: Hắc Nguyệt Trảm Hồn
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.65
     dang: cong
@@ -281,7 +281,7 @@
   - bang_phap
   chieu:
     ten: Huyền Băng Tỏa Thiên
-    phi: 27
+    phi: 80
     hoi: 2
     uy: 0.61
     dang: khong_che
@@ -382,7 +382,7 @@
   - bang_phap
   chieu:
     ten: Băng Kính Hộ Thiên
-    phi: 30
+    phi: 149
     hoi: 3
     uy: 1.1
     dang: thu
@@ -495,7 +495,7 @@
   - phong_phap
   chieu:
     ten: Ngự Phong Phá Hư Không
-    phi: 27
+    phi: 134
     hoi: 2
     uy: 0.42
     dang: cong
@@ -617,7 +617,7 @@
   - phong_phap
   chieu:
     ten: Phong Dực Xung Tiêu
-    phi: 27
+    phi: 47
     hoi: 2
     uy: 0.72
     dang: cong
@@ -726,7 +726,7 @@
   - moc_phap
   chieu:
     ten: Sinh Sinh Bất Tức
-    phi: 27
+    phi: 80
     hoi: 2
     uy: 1.0
     dang: hoi_phuc
@@ -839,7 +839,7 @@
   - moc_phap
   chieu:
     ten: Thần Mộc Giáng Lâm
-    phi: 27
+    phi: 136
     hoi: 1
     uy: 0.38
     dang: cong
@@ -919,7 +919,7 @@
   - kim_phap
   chieu:
     ten: Thiên Kim Đoạn Nhạc
-    phi: 27
+    phi: 47
     hoi: 1
     uy: 0.63
     dang: cong
@@ -958,7 +958,7 @@
   - kim_phap
   chieu:
     ten: Canh Kim Diệt Tuyệt Trận
-    phi: 27
+    phi: 134
     hoi: 1
     uy: 0.33
     dang: cong
@@ -1068,7 +1068,7 @@
   - kiem
   chieu:
     ten: Vạn Nhận Lôi Quang
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.47
     dang: cong
@@ -1177,7 +1177,7 @@
   - tho_phap
   chieu:
     ten: Sơn Hà Trấn Áp
-    phi: 27
+    phi: 80
     hoi: 1
     uy: 0.38
     dang: cong
@@ -1254,7 +1254,7 @@
   - tho_phap
   chieu:
     ten: Địa Mẫu Hộ Thành
-    phi: 27
+    phi: 47
     hoi: 3
     uy: 1.0
     dang: thu
@@ -1302,7 +1302,7 @@
   - tran
   chieu:
     ten: Đại Địa Bất Động Trận
-    phi: 27
+    phi: 135
     hoi: 3
     uy: 1.0
     dang: thu

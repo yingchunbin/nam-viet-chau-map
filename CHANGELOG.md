@@ -1,3 +1,10 @@
+## v1.7.23 (2026-12-24)
+
+- Cân chỉnh lại phí linh lực của 1.038 chiêu thức trên 27 tệp công pháp, pháp khí và mảnh kinh mạch (từ Luyện Hư tới Đại Thừa) cho khớp đúng bậc linh lực chuẩn của cảnh giới cao.
+- Điều chỉnh công dụng của Kỳ Nam Thủy Ngọc và Ngưng Đạo Bảo Đan sang tăng tu vi trực tiếp cho Hợp Thể kỳ, thay vì ôn dưỡng phẩm cấp không hỗ trợ ở cảnh giới này.
+- Sửa thuộc tính đặc trưng thủ lĩnh của Nam Hải Long Thần Vương và cân lại thân pháp của Thái Cổ Bích Ngọc Cổ Hoàng.
+- Sửa phân loại thể tu cho hai vị thiên kiêu Hoàng Tuyết Mai và Nguyễn Khánh Linh.
+
 ## v1.7.22 (2026-12-23)
 
 - Sửa 120 lỗi vượt trần hồi chiêu ở cảnh giới thấp (Luyện Khí, Trúc Cơ) trong bộ mảnh kinh mạch bổ sung, đồng thời cân chỉnh lại uy lực và phí linh lực đúng chuẩn.

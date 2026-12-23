@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.22', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.23', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.22';
+    const ver = nvDiagState.version || '1.7.23';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.22',
+      version: 'v1.7.23',
       date: '',
       open: true,
+      items: [
+        'Cân chỉnh phí linh lực của 1.038 chiêu thức (Luyện Hư – Đại Thừa) khớp bậc linh lực chuẩn cảnh giới cao.',
+        'Điều chỉnh công dụng Kỳ Nam Thủy Ngọc và Ngưng Đạo Bảo Đan sang tăng tu vi trực tiếp cho Hợp Thể kỳ.',
+        'Sửa thuộc tính thủ lĩnh của Nam Hải Long Thần Vương, cân lại thân pháp Thái Cổ Bích Ngọc Cổ Hoàng và phân loại thể tu cho hai vị thiên kiêu.'
+      ]
+    },
+    {
+      version: 'v1.7.22',
+      date: '',
+      open: false,
       items: [
         'Sửa nốt 14 dòng nội tại kích hoạt khi dùng phù lục để tương thích hoàn toàn với bản cập nhật mới nhất của trò chơi.',
       ],
@@ -870,7 +880,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.22');
+      const MOD_VERSION = String(mod?.version || '1.7.23');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;

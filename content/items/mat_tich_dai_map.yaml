@@ -134,7 +134,7 @@
       ratio: 0.15
       chance: 0.8
     uy: 0.71
-    phi: 29
+    phi: 50
     bonusIf:
       when:
         targetDebuffs: 2
@@ -200,7 +200,7 @@
       ratio: 0.22
       chance: 0.8
     uy: 0.99
-    phi: 28
+    phi: 49
   bi_dong:
     toc_do: 1.08
     ho_the: 0.053
@@ -257,7 +257,7 @@
       ratio: 0.15
       chance: 0.8
     uy: 0.96
-    phi: 28
+    phi: 84
   bi_dong:
     toc_do: 1.68
     ho_the: 0.08
@@ -314,7 +314,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 0.62
-    phi: 28
+    phi: 142
   bi_dong:
     toc_do: 2.64
     ho_the: 0.09
