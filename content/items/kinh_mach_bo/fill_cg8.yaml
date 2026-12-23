@@ -1864,10 +1864,10 @@
   bi_dong:
     chi_so:
       than_thuc: 6
-      tam_ma: 3
       khi_van: 10
     toc_do: 1.62
     khi_huyet: 0.35
+    khang_tam_ma: 0.06
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, U Minh Huyền Ám Quyết còn gợi lên luồng ma khí cuộn trào khiến lòng người bất an khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Huyền Ám Thực Hồn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_49
   ten: Vĩnh Dạ Thôn Phệ Kinh
@@ -1904,8 +1904,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     toc_do: 2.86
+    khang_tam_ma: 0.12
   mo_ta: Vĩnh Dạ Thôn Phệ Kinh là quyển chân kinh dành cho đỉnh phong Đại Thừa, mang theo bóng tối thâm trầm nuốt chửng mọi thanh âm, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Vận chuyển chiêu thức Vĩnh Dạ Mê Tung, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2110,8 +2110,8 @@
   bi_dong:
     chi_so:
       than_thuc: 12
-      tam_ma: 9
     toc_do: 3.63
+    khang_tam_ma: 0.15
   mo_ta: Ẩn chứa làn thanh khí thảo mộc dịu mát như sương mai, khẩu quyết tu luyện Vạn Cổ Độc Tông Quyết từng giọt độc tố đều đủ sức ăn mòn hộ thể chân khí, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Độc Chướng Thấm Tủy, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_55
   ten: Huyết Sát Thiên Cổ Chú
@@ -2143,9 +2143,9 @@
   bi_dong:
     chi_so:
       than_thuc: 11
-      tam_ma: 5
       khi_van: 10
     toc_do: 2.86
+    khang_tam_ma: 0.1
   mo_ta: Vận chuyển chiêu thức Thiên Cổ Phệ Hồn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ làn hắc khí u minh lạnh lẽo từ Cửu U tràn về cùng sự tinh diệu của Huyết Sát Thiên Cổ Chú mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_56
   ten: U Minh Độc Long Kinh
@@ -2178,8 +2178,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     toc_do: 2.86
+    khang_tam_ma: 0.12
   mo_ta: Ẩn chứa sát khí huyết sắc đậm đặc như đêm không trăng, quyển chân kinh U Minh Độc Long Kinh luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Độc Long Phún Vụ, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -2260,9 +2260,9 @@
       ratio: 0.14
   bi_dong:
     chi_so:
-      tam_ma: 13
       than_thuc: 11
     toc_do: 4.23
+    khang_tam_ma: 0.15
   mo_ta: Từng đường nét trên Thiên Ma Đoạt Phách Quyết đều phảng phất bóng tối thâm trầm nuốt chửng mọi thanh âm, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_59
   ten: Huyết Hải Tu La Chú
@@ -2294,9 +2294,9 @@
       ratio: 0.14
   bi_dong:
     chi_so:
-      tam_ma: 13
       than_phap: 11
     toc_do: 4.23
+    khang_tam_ma: 0.15
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Huyết Hải Tu La Chú, tro tàn và tàn lửa bay múa theo từng chiêu thức liền bừng phát dữ dội. Vận chuyển chiêu thức Tu La Huyết Trảm, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2333,10 +2333,10 @@
       ratio: 0.24
   bi_dong:
     chi_so:
-      tam_ma: 14
       than_thuc: 10
       dao_tam: 10
     toc_do: 4.23
+    khang_tam_ma: 0.15
   mo_ta: Từng đường nét trên Cửu U Ma Thần Kinh đều phảng phất làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_61
   ten: Vạn Ma Triều Bái Đạo Đồ
@@ -2374,9 +2374,9 @@
       add: 0.35
   bi_dong:
     chi_so:
-      tam_ma: 5
       than_phap: 4
     toc_do: 1.62
+    khang_tam_ma: 0.1
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Vạn Ma Triều Bái Đạo Đồ, tiếng oán hồn thì thầm trong màn sương xám xịt liền bừng phát dữ dội. Vận chuyển chiêu thức Vạn Ma Phệ Thiên, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_62
   ten: Vạn Thú Quy Tâm Quyết

@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.13-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.16-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -80,10 +80,10 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 - **Mục Dã Lão Nhân (Thiên Cơ Lệnh)**: 207 nhiệm vụ (91 thu thập đặc sản, 48 cung ứng đan phù, 48 săn yêu, 10 dò la bí cảnh/địa danh, 5 mật thư đường biển, 5 hộ tống); 12 mốc thưởng chuỗi lớn + 2 mốc chu kỳ tăng dần theo cảnh giới; cửa hàng Đổi bảo vật (7 món); nhấn trực tiếp vào thanh tiến độ trên bản đồ để mở xem hướng dẫn ngay.
 - **Cửu Trùng Huyền Tháp**: 3 bậc (Hạ – Trung – Thượng) cùng chế độ vượt tháp vô tận, 7 hệ hộ tháp, dùng Phá Ải Lệnh (thua hoàn trả 1 lệnh), tích Tinh Thạch đổi 15 bảo vật quý ngay trong giao diện tháp.
 - **Sơn Hà Tàng Bảo Đồ**: 4 mảnh ghép chính + 3 mảnh vùng, 7 bản đồ chia 3 bậc, 90 điểm đào kho báu và 2 loại hạp bảo vật.
-- **Boss Hoàng Kim & Giang hồ**: 104 Boss Hoàng Kim, 264 kẻ địch riêng, 81 NPC, 607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ) và 113 chuỗi nhiệm vụ.
+- **Boss Hoàng Kim & Giang hồ**: 104 Boss Hoàng Kim, 278 kẻ địch riêng, 104 NPC, 607 sự kiện/kỳ ngộ (274 sự kiện, 333 kỳ ngộ) và 113 chuỗi nhiệm vụ.
 
 ### Kho tàng vật phẩm, tu luyện & mỹ thuật
-- **4.113 vật phẩm mới do mod thêm**: 1.844 công pháp, 1.632 pháp khí, 101 đan phương, 80 đan dược, 42 linh dược, 65 phù lục, 62 đặc sản vùng miền, 60 nguyên liệu, 39 yêu tài, 36 trận bàn, 30 trứng thú / ngự linh, 25 trận văn, 16 phương tiện di chuyển, cùng nhiều lệnh bài, dị hỏa, đồ trữ vật và dụng cụ.
+- **4.285 vật phẩm mới do mod thêm**: 1.851 công pháp, 1.646 pháp khí, 101 đan phương, 94 đan dược, 42 linh dược, 72 phù lục, 62 đặc sản vùng miền, 67 nguyên liệu, 39 yêu tài, 36 trận bàn, 30 trứng thú / ngự linh, 25 trận văn, 16 phương tiện di chuyển, 15 dị hỏa, 6 linh kiện khôi lỗi bậc cao, cùng nhiều lệnh bài, đồ trữ vật và dụng cụ.
 - **117 bộ kinh mạch**, **70 chiêu thức mới**, **18 công thức lĩnh ngộ Mật Tịch**, **12 công thức phù/trận**, **89 đạo pháp & đan phương mở rộng**.
 - **847 hình minh họa vật phẩm**, **1.485 hình *Pháp khí* riêng biệt** (từ `v1.7.5`, tối ưu gọn nhẹ & chỉ nạp khi cần hiển thị), **6 ấn ký** và chân dung NPC vẽ riêng.
 
@@ -104,7 +104,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - Nhiều sự kiện thế giới và lễ hội đặc trưng từng vùng (như *Đêm Dài*, *Đăng hội Lưu Liên*, *Hội Rước Thần*, *Triều Khư*) tạo điểm nhấn khám phá liên tục suốt nhiều kiếp tu luyện.
 
 ### 3. Boss Hoàng Kim & Săn bảo vật
-- Khắp 5 vùng đất và hải vực xuất hiện **104 Boss Hoàng Kim** cùng **264 kẻ địch riêng**.
+- Khắp 5 vùng đất và hải vực xuất hiện **104 Boss Hoàng Kim** cùng **278 kẻ địch riêng**.
 - Trước khi khiêu chiến Boss, hãy xem kỹ cảnh giới khu vực và chuẩn bị sẵn *pháp khí, đan dược hồi phục, phù lục* cùng *công pháp/kinh mạch* phù hợp.
 - Hạ gục Boss và quái tinh anh đem lại nguyên liệu hiếm, yêu tài, bí tịch, đan phương và bảo vật giá trị cao để luyện chế hoặc nâng sức mạnh nhân vật.
 
@@ -152,7 +152,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.12`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.16`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -174,6 +174,10 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.10`** | Đồng bộ thẻ xem vật phẩm trên ***Kinh mạch*** khi ***Xem thông tin*** đạo hữu (đủ mô tả, bố cục, *Hoạt động / Thông*, *Hệ số*, *Tác dụng*, *Phí · hồi*, *Hiệu ứng*, *Hợp màu ô / Huyệt / Sinh khắc / Kinh lộ* và định dạng phần trăm chuẩn); đổi nhãn mục *Mod đang dùng* sang **`Chưa cập nhật bản mới`**. |
 | **`v1.7.11`** | Ra mắt **Thủ Pháp Kết Ấn** (**45 thủ ấn cổ thư mực tàu**, *Ghi nhớ → Ẩn đi → Chọn lại*, nới lỏng phạt 3 bậc đầu, **3 lần nhắc nhở** rời màn hình) cho mọi bậc *Dưỡng giai / Thăng phẩm*; sửa lỗi kẹt thăng phẩm ***Bản mệnh pháp bảo*** ở *Hóa Thần / Luyện Hư*; khóa nút *Huyết luyện* khi chạm trần tâm huyết; đồng bộ thẻ *Thân* trên điện thoại; chuẩn hóa nhãn *Thần / Hư / Đạo / Thượng Tiên phẩm* & phí *linh thạch*; đồng bộ mô tả *"văn cấp bảy"*. |
 | **`v1.7.12`** | Vượt qua ***Thủ Pháp Kết Ấn*** là thăng phẩm thành công chắc chắn; sửa lỗi phát dư phụ phẩm bậc *Đạo / Thượng Tiên phẩm*; hiển thị đúng lời nhắc khi đạt đỉnh *Đạo Thành*; sửa chính tả tên văn ***"Đông Sơn"***; dọn sạch khóa tế luyện đã hết hạn; ghi nhớ tùy chọn bật/tắt âm thanh kết ấn. |
+| **`v1.7.13`** | Sửa tên & nơi rơi *Hư Không Linh Châu*; siết luật bày bán ở tiệm thường; nối đủ nguồn rơi cho nguyên liệu, đan dược, 30 trứng linh thú và 52 dụng cụ bậc cao; đồng bộ đường đột phá phụ cho cả 3 cảnh giới *Luyện Hư, Hợp Thể, Đại Thừa*. |
+| **`v1.7.14`** | Chặn trứng thú & vật phẩm bậc cao tại đơn đặt hàng tiệm thường; bổ sung nơi tìm 14 nguyên liệu *Hợp Thể – Đại Thừa*; chỉnh phẩm cấp 6 dị bảo *Trúc Cơ*; bảo vệ người chơi cận thọ khi *Kết Ấn* thất bại. |
+| **`v1.7.15`** | Giảm giật lag bản đồ di động; nâng cấp chỉ số & bản sắc theo 8 lối tu cho toàn bộ công pháp, pháp khí; cân bằng 15 dị hỏa; tự nới trần chiến đấu & thực thể phụ trợ ở *Luyện Hư – Đại Thừa*; thêm 6 thiên kiêu, 5 linh trùng, 3 khôi lỗi & 6 linh kiện khôi lỗi bậc cao. |
+| **`v1.7.16`** | Thống nhất tính kinh nghiệm & trần tư chất linh thú ở cảnh giới cao; đảm bảo tự áp dụng lại ngưỡng chỉ số bậc cao khi tải lần đầu; giải phóng gọn dữ liệu địa hình khi đóng bản đồ; chuẩn hóa tên thuần Việt cho 5 thế lực lớn; chỉnh giá & gắn đủ nguồn rơi cho trọn bộ 6 linh kiện khôi lỗi bậc cao; đồng bộ tài liệu & nhật ký trong bảng *Nam Việt*. |
 
 ---
 
@@ -198,7 +202,6 @@ nam-viet-chau-map/
 ├── CHANGELOG.md                # Nhật ký thay đổi theo chuẩn Keep a Changelog
 ├── CONTRIBUTING.md             # Hướng dẫn đóng góp & mở rộng nội dung
 ├── RELEASE_GUIDE.md            # Cheat-sheet quy trình phát hành 3 bước
-├── LICENSE                     # Bản quyền cộng đồng
 ├── .gitignore
 └── .gitattributes
 ```
@@ -223,4 +226,4 @@ Mọi sự ủng hộ đều hoàn toàn **tự nguyện**. Nếu bạn yêu th�
 
 - **Tác giả:** Nam Việt Modding
 - **Mã mod:** `nam_viet`
-- **Bản quyền:** Xem chi tiết tại [LICENSE](LICENSE).
+- **Bản quyền:** Phát hành phi thương mại cho cộng đồng người chơi **Nam Việt Tu Tiên**.

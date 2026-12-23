@@ -76,7 +76,7 @@
   - am
   chieu:
     ten: Vĩnh Dạ Thôn Linh
-    phi: 134
+    phi: 27
     hoi: 1
     uy: 0.3
     dang: cong
@@ -115,7 +115,7 @@
     ten: Vô Ảnh Độc Châm
     phi: 5
     hoi: 0
-    uy: 0.91
+    uy: 0.769
     dang: cong
     effects:
     - kind: bleed
@@ -143,7 +143,7 @@
   - am
   chieu:
     ten: Ám Sát Chi Ảnh
-    phi: 47
+    phi: 27
     hoi: 1
     uy: 0.67
     dang: cong
@@ -179,7 +179,7 @@
   - am
   chieu:
     ten: Hắc Nguyệt Trảm Hồn
-    phi: 80
+    phi: 27
     hoi: 1
     uy: 0.65
     dang: cong
@@ -281,7 +281,7 @@
   - bang_phap
   chieu:
     ten: Huyền Băng Tỏa Thiên
-    phi: 80
+    phi: 27
     hoi: 2
     uy: 0.61
     dang: khong_che
@@ -317,7 +317,7 @@
     ten: Băng Tiễn Xuyên Giáp
     phi: 5
     hoi: 0
-    uy: 0.86
+    uy: 0.753
     dang: cong
     effects:
     - kind: chill
@@ -347,7 +347,7 @@
     ten: Hàn Phong Quyển Tuyết
     phi: 16
     hoi: 1
-    uy: 0.81
+    uy: 0.507
     dang: cong
     scope: spread
     effects:
@@ -382,7 +382,7 @@
   - bang_phap
   chieu:
     ten: Băng Kính Hộ Thiên
-    phi: 149
+    phi: 30
     hoi: 3
     uy: 1.1
     dang: thu
@@ -459,7 +459,7 @@
     ten: Cuồng Phong Cửu Chuyển
     phi: 27
     hoi: 2
-    uy: 0.76
+    uy: 0.555
     dang: cong
     scope: spread
     effects:
@@ -493,7 +493,7 @@
   - phong_phap
   chieu:
     ten: Ngự Phong Phá Hư Không
-    phi: 134
+    phi: 27
     hoi: 2
     uy: 0.42
     dang: cong
@@ -570,7 +570,7 @@
     ten: Tật Phong Liên Hoàn
     phi: 16
     hoi: 2
-    uy: 0.85
+    uy: 0.745
     dang: cong
     effects:
     - kind: steal
@@ -612,7 +612,7 @@
   - phong_phap
   chieu:
     ten: Phong Dực Xung Tiêu
-    phi: 47
+    phi: 27
     hoi: 2
     uy: 0.72
     dang: cong
@@ -685,7 +685,7 @@
     ten: Cổ Đằng Triền Thân
     phi: 9
     hoi: 1
-    uy: 0.91
+    uy: 0.675
     dang: cong
     effects:
     - kind: poison
@@ -720,7 +720,7 @@
   - moc_phap
   chieu:
     ten: Sinh Sinh Bất Tức
-    phi: 80
+    phi: 27
     hoi: 2
     uy: 1.0
     dang: hoi_phuc
@@ -765,7 +765,7 @@
     ten: Thanh Đằng Kích
     phi: 5
     hoi: 0
-    uy: 0.96
+    uy: 0.765
     dang: cong
     effects:
     - kind: sunder
@@ -833,7 +833,7 @@
   - moc_phap
   chieu:
     ten: Thần Mộc Giáng Lâm
-    phi: 136
+    phi: 27
     hoi: 1
     uy: 0.38
     dang: cong
@@ -913,7 +913,7 @@
   - kim_phap
   chieu:
     ten: Thiên Kim Đoạn Nhạc
-    phi: 47
+    phi: 27
     hoi: 1
     uy: 0.63
     dang: cong
@@ -952,7 +952,7 @@
   - kim_phap
   chieu:
     ten: Canh Kim Diệt Tuyệt Trận
-    phi: 134
+    phi: 27
     hoi: 1
     uy: 0.33
     dang: cong
@@ -1028,7 +1028,7 @@
     ten: Phá Giáp Trọng Kích
     phi: 16
     hoi: 1
-    uy: 0.84
+    uy: 0.665
     dang: cong
     effects:
     - kind: shieldBreak
@@ -1062,7 +1062,7 @@
   - kiem
   chieu:
     ten: Vạn Nhận Lôi Quang
-    phi: 80
+    phi: 27
     hoi: 1
     uy: 0.47
     dang: cong
@@ -1172,7 +1172,7 @@
   - tho_phap
   chieu:
     ten: Sơn Hà Trấn Áp
-    phi: 80
+    phi: 27
     hoi: 1
     uy: 0.38
     dang: cong
@@ -1249,7 +1249,7 @@
   - tho_phap
   chieu:
     ten: Địa Mẫu Hộ Thành
-    phi: 47
+    phi: 27
     hoi: 3
     uy: 1.0
     dang: thu
@@ -1297,7 +1297,7 @@
   - tran
   chieu:
     ten: Đại Địa Bất Động Trận
-    phi: 135
+    phi: 27
     hoi: 3
     uy: 1.0
     dang: thu

@@ -162,7 +162,7 @@
       turns: 2
       ratio: 0.2
       chance: 0.7
-    uy: 0.89
+    uy: 0.676
     phi: 9
     bonusIf:
       when: &id001
@@ -905,8 +905,8 @@
     khi_huyet: 0.16
     chi_so:
       than_thuc: 7
-      tam_ma: 4
       dao_tam: 9
+    khang_tam_ma: 0.08
   mo_ta: Đạo điển quân cơ Hợp Thể, lấy ý niệm điều phối sát khí như muôn binh. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
   net:
   - 'on': eyeStruck

@@ -1,5 +1,5 @@
 - id: lore.nam_viet_the_luc_dai_viet_ho_quoc_minh
-  ten: Đại Việt Hộ Quốc Minh (大越護國盟)
+  ten: Đại Việt Hộ Quốc Minh
   lop: chinh_thong
   nhom: the_luc_nam_viet
   quoc_gia: dai_viet
@@ -10,7 +10,7 @@
     Bảo vật trấn phái: Lạc Hồng Hộ Quốc Lệnh, Bạch Đằng Thủy Trận Bàn. Đồng minh với Hồng Lĩnh Tiên Tông; đối địch Huyết Sát Bắc Cương.
 
 - id: lore.nam_viet_the_luc_hong_linh_kiem_cac
-  ten: Hồng Lĩnh Kiếm Các (鴻嶺劍閣)
+  ten: Hồng Lĩnh Kiếm Các
   lop: chinh_thong
   nhom: the_luc_nam_viet
   quoc_gia: hoan_thuan
@@ -21,7 +21,7 @@
     Bảo vật trấn phái: Bạch Hạc Thanh Sương Kiếm, Hồng Lĩnh Vân Kiếm Quyết. Đồng minh với Thăng Long Thanh Các; đối địch Huyết Vũ Ma Cốc.
 
 - id: lore.nam_viet_the_luc_tay_nguyen_vu_co_bo
-  ten: Tây Nguyên Vu Cổ Bộ (西原巫蠱部)
+  ten: Tây Nguyên Vu Cổ Bộ
   lop: chinh_thong
   nhom: the_luc_nam_viet
   quoc_gia: tay_nguyen
@@ -32,7 +32,7 @@
     Bảo vật trấn phái: Ngũ Cổ Giải Chướng Hoàn, Cổ Đỉnh Đại Ngàn. Giao hảo với U Minh Độc Tông.
 
 - id: lore.nam_viet_the_luc_cuu_long_tieu_cuc
-  ten: Cửu Long Tiêu Cục (九龍鏢局)
+  ten: Cửu Long Tiêu Cục
   lop: chinh_thong
   nhom: the_luc_nam_viet
   quoc_gia: gia_dinh
@@ -43,7 +43,7 @@
     Bảo vật trấn phái: Cửu Long Tiêu Kỳ, Thần Hành Độ Thủy Phù. Giao hảo với Hoài Phố Lôi Môn.
 
 - id: lore.nam_viet_the_luc_huyet_sat_ma_tong
-  ten: Huyết Sát Ma Tông (血煞魔宗)
+  ten: Huyết Sát Ma Tông
   lop: chinh_thong
   nhom: the_luc_nam_viet
   quoc_gia: hoan_thuan

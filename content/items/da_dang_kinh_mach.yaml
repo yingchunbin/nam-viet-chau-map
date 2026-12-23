@@ -154,7 +154,7 @@
       ratio: 0.25
       chance: 0.8
       markName: Cổ Độc Ấn
-    uy: 0.9
+    uy: 0.643
     phi: 9
   bi_dong:
     toc_do: 0.4
@@ -185,7 +185,7 @@
       turns: 2
       ratio: 0.22
       chance: 0.7
-    uy: 0.88
+    uy: 0.693
     phi: 9
   bi_dong:
     toc_do: 0.4
@@ -214,7 +214,7 @@
     - mark: kiem_y_an
       ratio: 0.3
       markName: Kiếm Ý Ấn
-    uy: 0.87
+    uy: 0.74
     phi: 5
     effects:
     - kind: mark
@@ -308,7 +308,7 @@
       ratio: 0.14
       chance: 0.75
     uy: 0.7
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -362,8 +362,8 @@
     - kind: haste
       turns: 2
       chance: 0.73
-    uy: 0.83
-    phi: 48
+    uy: 0.664
+    phi: 27
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -420,7 +420,7 @@
       ratio: 0.3
       chance: 0.85
     uy: 1.02
-    phi: 48
+    phi: 28
     bonusIf:
       when:
         targetStatus: chill
@@ -536,7 +536,7 @@
       ratio: 0.25
       chance: 0.85
     uy: 1.02
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -575,7 +575,7 @@
       ratio: 0.14
       chance: 0.7
     uy: 1.04
-    phi: 48
+    phi: 27
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -608,7 +608,7 @@
       ratio: 0.16
       chance: 0.75
     uy: 0.61
-    phi: 48
+    phi: 27
     bonusIf:
       when:
         targetRace:
@@ -651,7 +651,7 @@
       ratio: 0.15
       chance: 0.75
     uy: 0.56
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -686,7 +686,7 @@
       turns: 2
       chance: 0.85
     uy: 0.66
-    phi: 81
+    phi: 27
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -771,7 +771,7 @@
       count: 2
       chance: 0.85
     uy: 1.02
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetStatus: mark
@@ -821,7 +821,7 @@
       ratio: 0.16
       chance: 0.75
     uy: 0.69
-    phi: 82
+    phi: 28
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -860,7 +860,7 @@
       ratio: 0.35
       chance: 0.85
     uy: 1.02
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetStatus: chill
@@ -939,7 +939,7 @@
       chance: 0.8
       markName: Sơn Hỏa Ấn
     uy: 0.66
-    phi: 82
+    phi: 28
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -976,7 +976,7 @@
       count: 1
       chance: 0.85
     uy: 0.48
-    phi: 81
+    phi: 27
     bonusIf:
       when:
         targetRace:
@@ -1020,7 +1020,7 @@
       ratio: 0.15
       chance: 0.8
     uy: 0.55
-    phi: 114
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -1062,7 +1062,7 @@
       chance: 0.85
       markName: Lôi Kiếp Ấn
     uy: 0.76
-    phi: 113
+    phi: 27
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1100,7 +1100,7 @@
       count: 2
       chance: 0.85
     uy: 1.02
-    phi: 113
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -1139,7 +1139,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 0.93
-    phi: 114
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -1171,7 +1171,7 @@
       ratio: 0.35
       chance: 0.85
     uy: 1.02
-    phi: 113
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -1281,7 +1281,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 0.54
-    phi: 113
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1325,7 +1325,7 @@
       - poison
       chance: 0.8
     uy: 0.47
-    phi: 114
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -1365,7 +1365,7 @@
       ratio: 0.28
       chance: 0.8
     uy: 0.93
-    phi: 113
+    phi: 27
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -1516,7 +1516,7 @@
       turns: 3
       ratio: 0.16
       chance: 0.75
-    uy: 0.85
+    uy: 0.664
     phi: 9
   bi_dong:
     toc_do: 0.028
@@ -1662,7 +1662,7 @@
       ratio: 0.14
       chance: 0.75
     uy: 0.7
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -1716,7 +1716,7 @@
       ratio: 0.14
       chance: 0.75
     uy: 0.56
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -1754,7 +1754,7 @@
       chance: 0.8
       markName: Lôi Kiếp Ấn
     uy: 0.82
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -1784,7 +1784,7 @@
       turns: 2
       chance: 0.85
     uy: 0.89
-    phi: 48
+    phi: 27
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -1836,7 +1836,7 @@
       count: 1
       chance: 0.85
     uy: 1.02
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -1906,7 +1906,7 @@
       ratio: 0.35
       chance: 0.8
     uy: 0.82
-    phi: 48
+    phi: 28
     bonusIf:
       when: *id001
       add: 0.28
@@ -1954,7 +1954,7 @@
       ratio: 0.24
       chance: 0.7
     uy: 0.69
-    phi: 48
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -1997,7 +1997,7 @@
       ratio: 0.15
       chance: 0.7
     uy: 0.77
-    phi: 48
+    phi: 28
   bi_dong:
     toc_do: 0.9
     chi_so:
@@ -2038,7 +2038,7 @@
       ratio: 0.35
       chance: 0.85
     uy: 1.02
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -2099,7 +2099,7 @@
       ratio: 0.4
       chance: 0.8
     uy: 0.82
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2143,7 +2143,7 @@
       count: 2
       chance: 0.85
     uy: 1.02
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2177,7 +2177,7 @@
       ratio: 0.18
       chance: 0.8
     uy: 0.49
-    phi: 81
+    phi: 27
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -2218,7 +2218,7 @@
       ratio: 0.14
       chance: 0.8
     uy: 0.85
-    phi: 81
+    phi: 27
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -2311,7 +2311,7 @@
       ratio: 0.25
       chance: 0.85
     uy: 1.02
-    phi: 82
+    phi: 28
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -2357,7 +2357,7 @@
       ratio: 0.25
       chance: 0.75
     uy: 0.97
-    phi: 82
+    phi: 28
   bi_dong:
     toc_do: 1.4
     chi_so:
@@ -2400,7 +2400,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 0.71
-    phi: 138
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -2486,7 +2486,7 @@
       ratio: 0.2
       chance: 0.85
     uy: 0.7
-    phi: 138
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -2553,7 +2553,7 @@
       turns: 2
       chance: 0.85
     uy: 0.52
-    phi: 137
+    phi: 27
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -2595,7 +2595,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 0.76
-    phi: 137
+    phi: 27
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2656,7 +2656,7 @@
       ratio: 0.4
       markName: Kiếm Ý Ấn
     uy: 0.87
-    phi: 138
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -2696,7 +2696,7 @@
       count: 2
       chance: 0.85
     uy: 1.02
-    phi: 138
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:
@@ -2749,7 +2749,7 @@
       ratio: 0.15
       chance: 0.8
     uy: 0.39
-    phi: 139
+    phi: 28
   bi_dong:
     toc_do: 2.2
     chi_so:

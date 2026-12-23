@@ -125,7 +125,7 @@
   chieu:
     ten: Lôi Cổ Chấn Thiên
     dang: cong
-    uy: 0.85
+    uy: 0.643
     phi: 5
     hoi: 1
     scope: spread
@@ -217,7 +217,7 @@
   chieu:
     ten: Linh Quy Định Hải
     dang: khong_che
-    uy: 1.1
+    uy: 0.919
     phi: 9
     hoi: 2
     scope: single
@@ -247,7 +247,7 @@
   chieu:
     ten: Phong Lôi Quyển Địa
     dang: cong
-    uy: 0.86
+    uy: 0.574
     phi: 9
     hoi: 2
     scope: all
@@ -296,7 +296,7 @@
   chieu:
     ten: Phượng Minh Bách Thảo
     dang: cong
-    uy: 0.87
+    uy: 0.569
     phi: 16
     hoi: 2
     scope: all
@@ -425,7 +425,7 @@
   chieu:
     ten: Hàn Triều Tán Băng
     dang: cong
-    uy: 0.86
+    uy: 0.637
     phi: 5
     hoi: 1
     scope: spread
@@ -462,7 +462,7 @@
   chieu:
     ten: Huyết Kiếm Phá Không
     dang: cong
-    uy: 0.85
+    uy: 0.721
     phi: 5
     hoi: 1
     scope: single
@@ -517,7 +517,7 @@
     ten: Lôi Đình Trảm Tà
     dang: cong
     uy: 0.84
-    phi: 49
+    phi: 28
     hoi: 1
     scope: single
     effects:
@@ -574,7 +574,7 @@
     ten: Ngũ Nhạc Trấn Càn Khôn
     dang: thu
     uy: 1.04
-    phi: 83
+    phi: 28
     hoi: 3
     shieldTurns: 2
     effects:
@@ -623,7 +623,7 @@
     ten: Hải Ngục Đoạt Hồn Quang
     dang: khong_che
     uy: 0.86
-    phi: 83
+    phi: 28
     hoi: 2
     scope: single
     controlChance: 0.8
@@ -672,7 +672,7 @@
     ten: Cửu Châu Khai Thiên Kiếm
     dang: cong
     uy: 0.56
-    phi: 143
+    phi: 36
     hoi: 2
     scope: all
     effects:
@@ -734,8 +734,8 @@
   chieu:
     ten: Tán Lôi Xung Mạch
     dang: cong
-    uy: 0.62
-    phi: 48
+    uy: 0.425
+    phi: 27
     hoi: 1
     scope: spread
     effects:
@@ -791,8 +791,8 @@
   chieu:
     ten: Đạo Thai Trảm Linh
     dang: cong
-    uy: 0.78
-    phi: 136
+    uy: 0.628
+    phi: 28
     hoi: 1
     scope: single
     effects:

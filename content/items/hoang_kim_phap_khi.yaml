@@ -26,7 +26,7 @@
     - kind: haste
       turns: 2
       chance: 0.81
-    uy: 0.88
+    uy: 0.626
     phi: 30
     bonusIf:
       when: &id034
@@ -290,7 +290,7 @@
       turns: 3
       ratio: 0.26
       chance: 0.81
-    uy: 0.91
+    uy: 0.661
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -741,7 +741,7 @@
       turns: 3
       ratio: 0.22
       chance: 0.82
-    uy: 0.943
+    uy: 0.669
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -964,7 +964,7 @@
       turns: 3
       ratio: 0.21
       chance: 0.66
-    uy: 0.882
+    uy: 0.671
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -1207,7 +1207,7 @@
       turns: 3
       ratio: 0.26
       chance: 0.77
-    uy: 0.821
+    uy: 0.616
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -1446,7 +1446,7 @@
       turns: 3
       ratio: 0.2
       chance: 0.8
-    uy: 0.75
+    uy: 0.522
     phi: 30
     bonusIf:
       when: &id062
@@ -1681,7 +1681,7 @@
     - kind: charge
       turns: 2
       chance: 0.7
-    uy: 0.683
+    uy: 0.513
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -2115,7 +2115,7 @@
       turns: 3
       ratio: 0.26
       chance: 0.78
-    uy: 0.896
+    uy: 0.515
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -3706,7 +3706,7 @@
       turns: 2
       ratio: 0.18
       chance: 0.75
-    uy: 0.82
+    uy: 0.614
     phi: 30
     bonusIf:
       when:
@@ -4441,7 +4441,7 @@
     - kind: shieldBreak
       ratio: 0.44
       chance: 0.81
-    uy: 0.91
+    uy: 0.661
     phi: 30
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -5230,7 +5230,7 @@
     - kind: steal
       turns: 2
       chance: 0.69
-    uy: 0.757
+    uy: 0.627
     phi: 24
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -5495,7 +5495,7 @@
       turns: 3
       ratio: 0.22
       chance: 0.8
-    uy: 0.84
+    uy: 0.456
     phi: 24
     bonusIf:
       when:
@@ -5727,7 +5727,7 @@
       turns: 3
       ratio: 0.24
       chance: 0.75
-    uy: 0.734
+    uy: 0.597
     phi: 24
     bonusIf:
       when:
@@ -5952,7 +5952,7 @@
       turns: 3
       ratio: 0.22
       chance: 0.8
-    uy: 0.8
+    uy: 0.608
     phi: 24
     bonusIf:
       when:

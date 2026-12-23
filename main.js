@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.9', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.16', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.9';
+    const ver = nvDiagState.version || '1.7.16';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -425,6 +425,54 @@
   // --- Wave 74: Tab thông tin "Nam Việt" trong panel Nhân Giới (Lớp | Địa điểm | Chỉ hướng | Nam Việt) ---
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
+    {
+      version: 'v1.7.16',
+      date: '',
+      open: true,
+      items: [
+        'Thống nhất cơ chế tính kinh nghiệm linh thú ở ba cảnh giới cao và giữ trần tư chất linh thú theo đúng mức cao nhất của trò chơi.',
+        'Đảm bảo ngưỡng chỉ số bậc cao luôn được áp dụng lại an toàn nếu lần tải đầu chưa sẵn sàng, đồng thời giải phóng dữ liệu địa hình gọn gàng khi đóng bản đồ.',
+        'Chuẩn hóa tên năm thế lực lớn về thuần Việt, điều chỉnh giá và bổ sung nơi rơi cho trọn bộ linh kiện khôi lỗi bậc cao.',
+      ],
+      guide: 'Khi đạt từ Luyện Hư trở lên, các ngưỡng chỉ số và linh kiện khôi lỗi bậc cao sẽ tự đồng bộ theo đúng cảnh giới hiện tại.',
+    },
+    {
+      version: 'v1.7.15',
+      date: '',
+      open: false,
+      items: [
+        'Giảm giật lag bản đồ trên điện thoại: vẽ tĩnh vầng linh khí thủ lĩnh thế giới, ẩn chi tiết địa hình ngoài khung nhìn và chống rò rỉ khi mở lại bản đồ.',
+        'Nâng cấp chỉ số và bản sắc riêng theo tám lối tu cho toàn bộ công pháp, pháp khí; cân bằng lại mười lăm dị hỏa và tự nới trần chiến đấu ở ba cảnh giới cao.',
+        'Bổ sung sáu thiên kiêu, năm linh trùng, ba khôi lỗi và sáu linh kiện khôi lỗi cho chặng Luyện Hư, Hợp Thể, Đại Thừa.',
+      ],
+    },
+    {
+      version: 'v1.7.14',
+      date: '',
+      open: false,
+      items: [
+        'Giữ kín trứng linh thú và vật phẩm bậc cao khỏi danh sách đặt hàng ở tiệm thường.',
+        'Bổ sung nơi tìm đủ mười bốn nguyên liệu Hợp Thể – Đại Thừa, chỉnh phẩm cấp sáu dị bảo Trúc Cơ và bảo vệ người chơi cận thọ khi Kết Ấn thất bại.',
+      ],
+    },
+    {
+      version: 'v1.7.13',
+      date: '',
+      open: false,
+      items: [
+        'Sửa tên và nơi rơi Hư Không Linh Châu, nối đủ nguồn rơi cho nguyên liệu, đan dược, trứng linh thú và dụng cụ bậc cao.',
+        'Đồng bộ đường đột phá phụ cho cả ba cảnh giới Luyện Hư, Hợp Thể và Đại Thừa.',
+      ],
+    },
+    {
+      version: 'v1.7.12',
+      date: '',
+      open: false,
+      items: [
+        'Vượt qua Thủ Pháp Kết Ấn là thăng phẩm thành công chắc chắn; sửa lỗi phát dư phụ phẩm ở bậc Đạo và Thượng Tiên phẩm.',
+        'Hiển thị đúng lời nhắc khi đạt đỉnh Đạo Thành và ghi nhớ tùy chọn bật/tắt âm thanh kết ấn.',
+      ],
+    },
     {
       version: 'v1.7.11',
       date: '',
@@ -793,7 +841,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.9');
+      const MOD_VERSION = String(mod?.version || '1.7.16');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -22903,6 +22951,7 @@ const patchLegacyCountryRefs = (mod) => {
               cancelAnimationFrame(rafId);
               rafId = null;
             }
+            if (Array.isArray(reliefEntries)) reliefEntries.length = 0;
             try { unsubCam?.(); } catch {}
           };
         },
@@ -22957,13 +23006,6 @@ const patchLegacyCountryRefs = (mod) => {
         }
       })();
 
-      try {
-        mod.patch('core/balance/familiar', 'familiarStageExp', (orig) => (realm) => {
-          const r = Math.floor(realm ?? 0);
-          if (r <= 5) return orig(r);
-          return Math.round(orig(5) * Math.pow(2.5, r - 5));
-        });
-      } catch {}
     }
 
 
@@ -24213,8 +24255,8 @@ const patchLegacyCountryRefs = (mod) => {
       if (!Number.isFinite(n) || n <= 5) return orig(cg);
       const tier = Math.min(8, Math.floor(n));
       const base5 = Number(orig(5));
-      const mult = Number.isFinite(base5) && base5 > 0 ? base5 / 4000 : 0.3;
-      const target = NV_STAGE_EXP_OA[tier] * mult;
+      if (!Number.isFinite(base5) || base5 <= 0) return orig(cg);
+      const target = NV_STAGE_EXP_OA[tier] * (base5 / 4000);
       return Number.isFinite(target) && target > 0 ? target : orig(cg);
     });
 
@@ -24224,7 +24266,7 @@ const patchLegacyCountryRefs = (mod) => {
       const n = Number(cg);
       if (!Number.isFinite(n) || n <= 5) return raw;
       const val = Number(raw);
-      return Number.isFinite(val) ? Math.min(5, Math.max(5, val)) : 5;
+      return Number.isFinite(val) ? Math.max(5, val) : 5;
     });
 
     const NV_BASE_REALM_CAPS = Object.freeze({
@@ -24347,9 +24389,10 @@ const patchLegacyCountryRefs = (mod) => {
       const n = Number(cg);
       const tier = Number.isFinite(n) && n >= 6 ? Math.min(8, Math.floor(n)) : 0;
       if (tier === lastCapTier) return false;
-      lastCapTier = tier;
       const target = tier >= 6 ? NV_REALM_CAP_TIERS[tier] : NV_BASE_REALM_CAPS;
-      return nvApplyBalanceSafe({ ...target });
+      const ok = nvApplyBalanceSafe({ ...target });
+      if (ok) lastCapTier = tier;
+      return ok;
     };
     try {
       syncRealmCaps(safeState(tt)?.run?.nhanVat?.canhGioi ?? 0);

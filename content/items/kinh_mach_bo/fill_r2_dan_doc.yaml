@@ -63,7 +63,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.62
-    uy: 0.85
+    uy: 0.603
     phi: 9
   bi_dong:
     chi_so:
@@ -215,7 +215,7 @@
       turns: 2
       chance: 0.75
       ratio: 0.2
-    uy: 0.72
+    uy: 0.548
     phi: 18
   bi_dong:
     chi_so:
@@ -486,8 +486,8 @@
       turns: 3
       ratio: 0.19
       chance: 0.72
-    uy: 0.76
-    phi: 54
+    uy: 0.558
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.26
@@ -527,7 +527,7 @@
       chance: 0.85
       ratio: 0.24
     uy: 1.15
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -555,8 +555,8 @@
     scope: single
     controlTurns: 1
     controlChance: 0.8
-    uy: 1.06
-    phi: 54
+    uy: 0.794
+    phi: 28
     effects:
     - kind: charge
       turns: 2
@@ -591,7 +591,7 @@
       chance: 0.85
       ratio: 0.26
     uy: 1.15
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -624,7 +624,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.63
-    phi: 54
+    phi: 31
     bonusIf:
       when: *id004
       add: 0.26
@@ -745,7 +745,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 0.72
-    phi: 89
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -780,7 +780,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 1.11
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       ngo_tinh: 8
@@ -809,7 +809,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.06
-    phi: 92
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -845,7 +845,7 @@
       chance: 0.85
       ratio: 0.28
     uy: 1.15
-    phi: 92
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -882,7 +882,7 @@
       chance: 0.75
       ratio: 0.2
     uy: 0.49
-    phi: 92
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -1007,7 +1007,7 @@
       chance: 0.85
       ratio: 0.26
     uy: 0.71
-    phi: 149
+    phi: 30
   bi_dong:
     chi_so:
       ngo_tinh: 11
@@ -1044,7 +1044,7 @@
       chance: 0.85
       ratio: 0.28
     uy: 1.15
-    phi: 128
+    phi: 31
     bonusIf:
       when:
         targetDebuffs: 2
@@ -1084,7 +1084,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.06
-    phi: 155
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 13
@@ -1121,7 +1121,7 @@
       chance: 0.85
       ratio: 0.3
     uy: 1.15
-    phi: 128
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 13
@@ -1159,8 +1159,8 @@
     - kind: charge
       turns: 2
       chance: 0.82
-    uy: 0.49
-    phi: 126
+    uy: 0.357
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 15
@@ -1310,7 +1310,7 @@
       chance: 0.66
     controlTurns: 1
     controlChance: 0.7
-    uy: 0.82
+    uy: 0.617
     phi: 17
   bi_dong:
     chi_so:
@@ -1429,7 +1429,7 @@
       turns: 2
       chance: 0.75
       ratio: 0.2
-    uy: 0.82
+    uy: 0.536
     phi: 30
     bonusIf:
       when:
@@ -1564,7 +1564,7 @@
       chance: 0.85
       ratio: 0.25
     uy: 0.4
-    phi: 114
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 5

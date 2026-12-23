@@ -75,7 +75,7 @@
   - kiem
   chieu:
     ten: Liên Châu Vạn Tiễn
-    phi: 79
+    phi: 27
     hoi: 1
     uy: 0.59
     dang: cong
@@ -184,7 +184,7 @@
   - the
   chieu:
     ten: Thiết Mã Xung Phong
-    phi: 134
+    phi: 27
     hoi: 3
     uy: 0.98
     dang: cong
@@ -230,7 +230,7 @@
     ten: Cuồng Phong Tán Hỏa
     phi: 2
     hoi: 0
-    uy: 0.71
+    uy: 0.585
     dang: cong
     scope: spread
     effects:
@@ -261,7 +261,7 @@
     ten: Lôi Cổ Chấn Thiên
     phi: 9
     hoi: 1
-    uy: 0.91
+    uy: 0.508
     dang: cong
     scope: all
     effects:
@@ -293,7 +293,7 @@
   - loi_phap
   chieu:
     ten: Nam Hải Phần Lôi
-    phi: 47
+    phi: 27
     hoi: 1
     uy: 0.55
     dang: cong
@@ -371,7 +371,7 @@
     ten: Ngũ Hổ Phệ Hồn
     phi: 9
     hoi: 1
-    uy: 0.83
+    uy: 0.683
     dang: cong
     effects:
     - kind: bleed
@@ -409,7 +409,7 @@
   - ngu_linh
   chieu:
     ten: Thiên Xà Phệ Đạo
-    phi: 136
+    phi: 27
     hoi: 1
     uy: 0.34
     dang: cong
@@ -456,7 +456,7 @@
     ten: Nhị Hà Hồng Thủy
     phi: 5
     hoi: 0
-    uy: 0.95
+    uy: 0.574
     dang: cong
     scope: spread
     effects:
@@ -520,7 +520,7 @@
   - bang_phap
   chieu:
     ten: Hải Long Trấn Ba
-    phi: 46
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -608,7 +608,7 @@
     ten: Bát Quái Tỏa Linh Trận
     phi: 16
     hoi: 1
-    uy: 0.78
+    uy: 0.592
     dang: khong_che
     scope: all
     controlChance: 0.28
@@ -641,7 +641,7 @@
   - tran
   chieu:
     ten: Đỉnh Trấn Càn Khôn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.02
     dang: hoi_phuc

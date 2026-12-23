@@ -296,8 +296,8 @@
   bi_dong:
     toc_do: 1.76
     chi_so:
-      tam_ma: 7
       than_thuc: 4
+    khang_tam_ma: 0.14
   mo_ta: Từng đường nét trên Cửu U Huyết Ảnh Quyết đều phảng phất âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -334,8 +334,8 @@
   bi_dong:
     ho_the: 0.126
     chi_so:
-      tam_ma: 3
       than_thuc: 1
+    khang_tam_ma: 0.06
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Quỷ Khốc Hồn Phiên, âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh liền bừng phát dữ dội. Mỗi khi tung ra Quỷ Khốc Đoạt Hồn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -368,8 +368,8 @@
     toc_do: 1.22
     khi_huyet: 0.132
     chi_so:
-      tam_ma: 5
       than_thuc: 4
+    khang_tam_ma: 0.1
   mo_ta: Không chỉ lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, Tu La Huyết Hải Đồ còn gợi lên bóng tối thâm trầm nuốt chửng mọi thanh âm khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -395,9 +395,9 @@
   bi_dong:
     ho_the: 0.124
     chi_so:
-      tam_ma: 3
       can_cot: 2
     phap_luc: 0.19
+    khang_tam_ma: 0.06
   mo_ta: Từng đường nét trên U Minh Cốt Trượng đều phảng phất hàn ý quỷ dị bám chặt lấy thần thức kẻ địch, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Đối với cảnh giới phá vỡ hư không, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_13
   ten: Thiên Ma Nhiếp Tâm Kinh
@@ -431,8 +431,8 @@
   bi_dong:
     toc_do: 0.9
     chi_so:
-      tam_ma: 3
       than_thuc: 2
+    khang_tam_ma: 0.06
   mo_ta: Không chỉ lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, Thiên Ma Nhiếp Tâm Kinh còn gợi lên bóng tối thâm trầm nuốt chửng mọi thanh âm khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Nhiếp Tâm Ma Chú, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, xé toạc phòng tuyến khiến đối phương tổn thương huyết mạch nặng nề. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -466,8 +466,8 @@
   bi_dong:
     ho_the: 0.13
     chi_so:
-      tam_ma: 5
       than_thuc: 2
+    khang_tam_ma: 0.1
   mo_ta: Không chỉ mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, Bạch Cốt Huyết Đỉnh còn gợi lên hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Huyết Đỉnh Phệ Nguyên, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -502,8 +502,8 @@
     toc_do: 1.24
     khi_huyet: 0.128
     chi_so:
-      tam_ma: 4
       than_thuc: 3
+    khang_tam_ma: 0.08
   mo_ta: Từng đường nét trên Huyết Ma Nghiệp Hỏa Tàng đều phảng phất bóng tối thâm trầm nuốt chửng mọi thanh âm hòa quyện cùng ánh lửa chu tước đỏ rực nhuộm thắm cả góc trời, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -546,8 +546,8 @@
   bi_dong:
     ho_the: 0.127
     chi_so:
-      tam_ma: 11
       than_thuc: 4
+    khang_tam_ma: 0.15
   mo_ta: Ẩn chứa âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, chiếc bảo đỉnh Vạn Quỷ Phệ Hồn Cổ Đỉnh mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Vận chuyển chiêu thức Vạn Quỷ Triều Bái, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -572,8 +572,8 @@
     toc_do: 1.24
     khi_huyet: 0.123
     chi_so:
-      tam_ma: 4
       than_thuc: 3
+    khang_tam_ma: 0.08
   mo_ta: Từng đường nét trên Cửu Thiên Ma Tôn Bí Lục đều phảng phất sát khí huyết sắc đậm đặc như đêm không trăng, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với tu sĩ Hồn Thai kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -617,8 +617,8 @@
   bi_dong:
     toc_do: 2.35
     chi_so:
-      tam_ma: 9
       than_thuc: 5
+    khang_tam_ma: 0.15
   mo_ta: Từng đường nét trên Huyết Sát Đoạt Phách Chú đều phảng phất sát khí huyết sắc đậm đặc như đêm không trăng, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -650,8 +650,8 @@
   bi_dong:
     ho_the: 0.148
     chi_so:
-      tam_ma: 4
       than_thuc: 2
+    khang_tam_ma: 0.08
   mo_ta: Ẩn chứa bóng tối thâm trầm nuốt chửng mọi thanh âm, mặt cổ kính U Minh Quỷ Hồn Kính lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Mỗi khi tung ra Quỷ Hồn Nhiếp Ảnh, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -678,8 +678,8 @@
     toc_do: 1.62
     khi_huyet: 0.154
     chi_so:
-      tam_ma: 7
       than_thuc: 4
+    khang_tam_ma: 0.14
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường cùng sự tinh diệu của Cửu U Ma Nguyên Tâm Kinh mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_21
   ten: Tu La Huyết Sát Phiên
@@ -700,9 +700,9 @@
   bi_dong:
     ho_the: 0.143
     chi_so:
-      tam_ma: 9
       can_cot: 5
       than_thuc: 9
+    khang_tam_ma: 0.15
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ làn hắc khí u minh lạnh lẽo từ Cửu U tràn về cùng sự tinh diệu của Tu La Huyết Sát Phiên mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_22
   ten: Ma Tôn Diệt Đạo Pháp
@@ -737,8 +737,8 @@
   bi_dong:
     toc_do: 1.4
     chi_so:
-      tam_ma: 5
       than_thuc: 3
+    khang_tam_ma: 0.1
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Ma Tôn Diệt Đạo Pháp, hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường liền bừng phát dữ dội. Vận chuyển chiêu thức Diệt Đạo Huyết Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -769,9 +769,9 @@
   bi_dong:
     ho_the: 0.144
     chi_so:
-      tam_ma: 7
       than_thuc: 4
       khi_van: 9
+    khang_tam_ma: 0.14
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, Vạn Cốt Ma Vương Ấn còn gợi lên âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Vạn Cốt Trấn Áp, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_24
   ten: Nghiệp Hỏa U Minh Bảo Điển
@@ -792,10 +792,10 @@
     toc_do: 1.92
     khi_huyet: 0.14
     chi_so:
-      tam_ma: 8
       than_thuc: 6
       ngo_tinh: 9
     an_tuc: 0.21
+    khang_tam_ma: 0.15
   mo_ta: Ẩn chứa tiếng oán hồn thì thầm trong màn sương xám xịt hòa quyện cùng hơi nóng hầm hập như lò luyện đan thượng cổ, bí pháp Nghiệp Hỏa U Minh Bảo Điển mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_25
   ten: Thiên Ma Cửu U Cổ Chung
@@ -832,8 +832,8 @@
   bi_dong:
     ho_the: 0.156
     chi_so:
-      tam_ma: 12
       than_thuc: 6
+    khang_tam_ma: 0.15
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Thiên Ma Cửu U Cổ Chung, âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh liền bừng phát dữ dội. Vận chuyển chiêu thức Cửu U Ma Âm, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -858,9 +858,9 @@
     toc_do: 1.92
     khi_huyet: 0.14
     chi_so:
-      tam_ma: 8
       than_thuc: 6
     ho_the: 0.16
+    khang_tam_ma: 0.15
   mo_ta: Ẩn chứa bóng tối thâm trầm nuốt chửng mọi thanh âm, cuốn ngọc quyển Huyết Hải Vô Biên Bí Quyển mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -890,8 +890,8 @@
   bi_dong:
     ho_the: 0.153
     chi_so:
-      tam_ma: 12
       can_cot: 8
+    khang_tam_ma: 0.15
   mo_ta: Từng đường nét trên Diêm La Phệ Thần Chiến Kích đều phảng phất luồng ma khí cuộn trào khiến lòng người bất an, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -937,8 +937,8 @@
   bi_dong:
     toc_do: 2.86
     chi_so:
-      tam_ma: 11
       than_thuc: 5
+    khang_tam_ma: 0.15
   mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Thiên Ma Phệ Linh Quyết, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Vận chuyển chiêu thức Phệ Linh Ma Ấn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_29
   ten: Cửu U Quỷ Vương Phiên
@@ -965,8 +965,8 @@
   bi_dong:
     ho_the: 0.188
     chi_so:
-      tam_ma: 6
       than_thuc: 3
+    khang_tam_ma: 0.12
   mo_ta: Cửu U Quỷ Vương Phiên là món pháp khí dành cho cảnh giới tiệm cận chân tiên, mang theo bóng tối thâm trầm nuốt chửng mọi thanh âm, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Mỗi khi tung ra Quỷ Vương Chiêu Hồn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -992,9 +992,9 @@
     toc_do: 2.55
     khi_huyet: 0.186
     chi_so:
-      tam_ma: 11
       than_thuc: 8
       dao_tam: 10
+    khang_tam_ma: 0.15
   mo_ta: Không chỉ mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, Huyết Ma Chân Nguyên Kinh còn gợi lên sát khí huyết sắc đậm đặc như đêm không trăng khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': kill
@@ -1017,9 +1017,9 @@
   bi_dong:
     ho_the: 0.182
     chi_so:
-      tam_ma: 7
       can_cot: 5
     an_tuc: 0.24
+    khang_tam_ma: 0.14
   mo_ta: U Minh Bạch Cốt Luân là chiếc pháp luân dành cho tu sĩ Phá Hư kỳ, mang theo hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_32
   ten: Vạn Kiếp Ma Tôn Chú
@@ -1050,8 +1050,8 @@
   bi_dong:
     toc_do: 2.16
     chi_so:
-      tam_ma: 8
       than_thuc: 4
+    khang_tam_ma: 0.15
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Vạn Kiếp Ma Tôn Chú, tiếng oán hồn thì thầm trong màn sương xám xịt liền bừng phát dữ dội. Vận chuyển chiêu thức Vạn Kiếp Huyết Sát, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, xé toạc phòng tuyến khiến đối phương tổn thương huyết mạch nặng nề. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -1085,8 +1085,8 @@
   bi_dong:
     ho_the: 0.187
     chi_so:
-      tam_ma: 11
       than_thuc: 5
+    khang_tam_ma: 0.15
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Tu La Diệt Thế Ma Đỉnh, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Vận chuyển chiêu thức Diệt Thế Phệ Hồn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -1115,9 +1115,9 @@
     toc_do: 3.02
     khi_huyet: 0.199
     chi_so:
-      tam_ma: 14
       than_thuc: 9
       ngo_tinh: 10
+    khang_tam_ma: 0.15
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, Hồng Liên U Minh Ma Tàng còn gợi lên hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường hòa quyện cùng nhiệt lượng cuồng bạo làm không khí xung quanh vặn vẹo khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_35
   ten: Thái Cổ Ma Hoàng Bảo Tháp
@@ -1147,8 +1147,8 @@
   bi_dong:
     ho_the: 0.194
     chi_so:
-      tam_ma: 16
       than_thuc: 7
+    khang_tam_ma: 0.15
   mo_ta: Vận chuyển chiêu thức Ma Hoàng Trấn Thế, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ bóng tối thâm trầm nuốt chửng mọi thanh âm cùng sự tinh diệu của Thái Cổ Ma Hoàng Bảo Tháp mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2b_36
   ten: Hỗn Độn Thiên Ma Tiên Điển
@@ -1168,8 +1168,8 @@
     toc_do: 3.02
     khi_huyet: 0.201
     chi_so:
-      tam_ma: 14
       than_thuc: 9
+    khang_tam_ma: 0.15
   mo_ta: Hỗn Độn Thiên Ma Tiên Điển là bí pháp dành cho tu sĩ Phá Hư kỳ, mang theo tiếng oán hồn thì thầm trong màn sương xám xịt, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -1264,7 +1264,7 @@
       turns: 2
       chance: 0.75
       ratio: 0.2
-    uy: 0.73
+    uy: 0.541
     phi: 28
   bi_dong:
     toc_do: 0.82

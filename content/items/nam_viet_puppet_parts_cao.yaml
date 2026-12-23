@@ -7,7 +7,7 @@
   pham_cap: 10
   canh_gioi: 6
   he: [kim]
-  gia: 22000
+  gia: 26000
   part:
     slot: head
     line: ho_quai.dong_khoi
@@ -41,7 +41,7 @@
   pham_cap: 11
   canh_gioi: 7
   he: [kim, thuy]
-  gia: 68000
+  gia: 82000
   part:
     slot: arm
     line: ho_quai.co_chien_khoi
@@ -59,7 +59,7 @@
   pham_cap: 11
   canh_gioi: 7
   he: [tho, thuy]
-  gia: 72000
+  gia: 88000
   part:
     slot: body
     line: ho_quai.co_chien_khoi
@@ -76,7 +76,7 @@
   pham_cap: 12
   canh_gioi: 8
   he: [kim, loi]
-  gia: 190000
+  gia: 225000
   part:
     slot: head
     line: ho_quai.thien_co_khoi

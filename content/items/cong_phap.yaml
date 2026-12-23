@@ -14,7 +14,7 @@
     ten: Trúc Ảnh Liên Kiếm
     phi: 5
     hoi: 0
-    uy: 0.9
+    uy: 0.764
     dang: cong
     effects:
     - kind: bleed
@@ -83,7 +83,7 @@
   - kiem
   chieu:
     ten: Hoàn Kiếm Trảm Thiên
-    phi: 47
+    phi: 27
     hoi: 1
     uy: 0.81
     dang: cong
@@ -186,7 +186,7 @@
   - the
   chieu:
     ten: Phù Đổng Phá Trận
-    phi: 80
+    phi: 27
     hoi: 1
     uy: 0.81
     dang: cong
@@ -279,7 +279,7 @@
   - loi_phap
   chieu:
     ten: Liệt Dương Phần Thiên Kiếp
-    phi: 136
+    phi: 27
     hoi: 1
     uy: 0.42
     dang: cong
@@ -322,7 +322,7 @@
     ten: Lam Sơn Độc Vụ
     phi: 5
     hoi: 0
-    uy: 0.84
+    uy: 0.524
     dang: cong
     scope: spread
     effects:
@@ -357,7 +357,7 @@
     ten: Tản Viên Vạn Thú Triều
     phi: 27
     hoi: 1
-    uy: 0.74
+    uy: 0.648
     dang: cong
     scope: spread
     effects:
@@ -392,7 +392,7 @@
   - ngu_linh
   chieu:
     ten: Vạn Cổ Phệ Linh
-    phi: 47
+    phi: 27
     hoi: 1
     uy: 0.49
     dang: cong
@@ -505,7 +505,7 @@
   - bang_phap
   chieu:
     ten: Thương Hải Băng Liên
-    phi: 135
+    phi: 27
     hoi: 1
     uy: 0.39
     dang: cong
@@ -613,7 +613,7 @@
   - dan
   chieu:
     ten: Càn Khôn Linh Trận
-    phi: 80
+    phi: 27
     hoi: 1
     uy: 0.49
     dang: cong

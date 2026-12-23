@@ -941,8 +941,8 @@
   bi_dong:
     chi_so:
       than_thuc: 8
-      tam_ma: 3
     toc_do: 1.76
+    khang_tam_ma: 0.06
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Âm Ty Trấn Phách Đồ, âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh liền bừng phát dữ dội. Vận chuyển chiêu thức Huyền Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -987,8 +987,8 @@
   bi_dong:
     chi_so:
       than_thuc: 5
-      tam_ma: 2
     ho_the: 0.126
+    khang_tam_ma: 0.04
   mo_ta: Vô Thanh Ẩn Thân Kính là mặt cổ kính dành cho bậc Luyện Hư, mang theo làn hắc khí u minh lạnh lẽo từ Cửu U tràn về hòa quyện cùng hậu thổ dày đặc trấn áp mọi dao động xung quanh, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Mỗi khi tung ra Huyền Trấn Hồn Ấn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
@@ -1482,8 +1482,8 @@
   bi_dong:
     chi_so:
       than_thuc: 5
-      tam_ma: 2
     toc_do: 1.19
+    khang_tam_ma: 0.04
   mo_ta: Ẩn chứa sát khí huyết sắc đậm đặc như đêm không trăng, đoạn mật chú Tàng Ảnh Đoạt Phách Chú mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với bậc Luyện Hư. Vận chuyển chiêu thức Linh Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1523,8 +1523,8 @@
   bi_dong:
     chi_so:
       than_thuc: 5
-      tam_ma: 2
     ho_the: 0.124
+    khang_tam_ma: 0.04
   mo_ta: Từng đường nét trên Ẩn Ảnh Vạn Độc Kính đều phảng phất hàn ý quỷ dị bám chặt lấy thần thức kẻ địch hòa quyện cùng sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Đối với tu sĩ Hồn Thai kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_cuu_u_van_doc_p3
   ten: Bách Thảo Thanh Tâm Chú
@@ -1575,9 +1575,9 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 1
     ho_the: 0.128
     khi_huyet: 0.236
+    khang_tam_ma: 0.02
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Minh Tuyền Mặc Ảnh Bội, bóng tối thâm trầm nuốt chửng mọi thanh âm liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
   net:
@@ -3791,8 +3791,8 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 1
     ho_the: 0.132
+    khang_tam_ma: 0.02
   mo_ta: Tịch Diệt Linh là món pháp khí dành cho tu sĩ Hồn Thai kỳ, mang theo hàn ý quỷ dị bám chặt lấy thần thức kẻ địch, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Vận chuyển chiêu thức Tịch Diệt Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_moc_thuy_hoa_1x3_92
   ten: Ngọc Trúc Tụ Thủy Thư
@@ -3887,8 +3887,8 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 1
     toc_do: 0.68
+    khang_tam_ma: 0.02
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Tịch Diệt Huyễn Hóa Pháp, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Khi thi triển Huyền Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -4004,8 +4004,8 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 1
     ho_the: 0.119
+    khang_tam_ma: 0.02
   mo_ta: Dạ Hành Tàng Hình Linh là món pháp khí dành cho bậc Luyện Hư, mang theo làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Lúc kích phát Thái Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_kim_moc_hoa_l_3_98
   ten: Kim Cương Vạn Thọ Đạo Pháp
@@ -4103,8 +4103,8 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 1
     toc_do: 0.68
+    khang_tam_ma: 0.02
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, U Ảnh Trấn Phách Pháp còn gợi lên làn hắc khí u minh lạnh lẽo từ Cửu U tràn về khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Hư Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_kim_hoa_loi_2x2_101
   ten: Thái Bạch Luyện Hồn Luân
@@ -4517,8 +4517,8 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 1
     toc_do: 0.9
+    khang_tam_ma: 0.02
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Thâm Uyên Tịch Diệt Pháp, hàn ý quỷ dị bám chặt lấy thần thức kẻ địch liền bừng phát dữ dội. Vận chuyển chiêu thức Hư Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': kill
@@ -4879,8 +4879,8 @@
   bi_dong:
     chi_so:
       than_thuc: 8
-      tam_ma: 3
     ho_the: 0.125
+    khang_tam_ma: 0.06
   mo_ta: Từng đường nét trên Tịch Diệt Phệ Nguyệt Cầm đều phảng phất sát khí huyết sắc đậm đặc như đêm không trăng, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -5005,8 +5005,8 @@
   bi_dong:
     chi_so:
       than_thuc: 5
-      tam_ma: 2
     toc_do: 1.19
+    khang_tam_ma: 0.04
   mo_ta: Lúc kích phát Thái Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên lan rộng che chở cho toàn thể đồng môn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ hàn ý quỷ dị bám chặt lấy thần thức kẻ địch cùng sự tinh diệu của Dạ Hành Quỷ Mị Lục mà bậc Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -5247,8 +5247,8 @@
   bi_dong:
     chi_so:
       than_thuc: 5
-      tam_ma: 2
     toc_do: 1.19
+    khang_tam_ma: 0.04
   mo_ta: Mỗi khi tung ra Linh Trấn Hồn Ấn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ sát khí huyết sắc đậm đặc như đêm không trăng cùng sự tinh diệu của Hổ Phách Đoạn Hồn Lục mà bậc Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -5892,7 +5892,7 @@
     khi_huyet: 0.12
     chi_so:
       than_thuc: 6
-      tam_ma: 3
+    khang_tam_ma: 0.06
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hàn ý quỷ dị bám chặt lấy thần thức kẻ địch hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước cùng sự tinh diệu của Quỷ Ảnh Long Lân Chú mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -6171,9 +6171,9 @@
   bi_dong:
     chi_so:
       than_thuc: 2
-      tam_ma: 1
     ho_the: 0.127
     khi_huyet: 0.233
+    khang_tam_ma: 0.02
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Lạc Hồn Chuông, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -6488,8 +6488,8 @@
     khi_huyet: 0.134
     chi_so:
       than_thuc: 6
-      tam_ma: 3
     ho_the: 0.14
+    khang_tam_ma: 0.06
   mo_ta: Từng đường nét trên Hoàng Tuyền Ba Phệ Nguyệt Ngâm đều phảng phất hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với cảnh giới phá vỡ hư không, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -7621,8 +7621,8 @@
   bi_dong:
     chi_so:
       than_thuc: 11
-      tam_ma: 5
     toc_do: 2.74
+    khang_tam_ma: 0.1
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Huyết Nguyệt Huyễn Hóa Ẩn Pháp, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Vận chuyển chiêu thức Hỗn Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -7662,9 +7662,9 @@
   bi_dong:
     chi_so:
       than_thuc: 7
-      tam_ma: 4
     ho_the: 0.157
     khi_huyet: 0.31
+    khang_tam_ma: 0.08
   mo_ta: Mỗi khi tung ra Hỗn Trấn Hồn Ấn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ bóng tối thâm trầm nuốt chửng mọi thanh âm hòa quyện cùng vẻ uy nghiêm bất động của bàn thạch vạn năm cùng sự tinh diệu của Cửu U Dạ Hành Trâm mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
@@ -8146,8 +8146,8 @@
   bi_dong:
     chi_so:
       than_thuc: 7
-      tam_ma: 4
     toc_do: 1.85
+    khang_tam_ma: 0.08
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Dạ Hành Khóa Hồn Ẩn Pháp, âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh liền bừng phát dữ dội. Vận chuyển chiêu thức Quy Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -8180,8 +8180,8 @@
   bi_dong:
     chi_so:
       than_thuc: 11
-      tam_ma: 5
     ho_the: 0.161
+    khang_tam_ma: 0.1
   mo_ta: Không chỉ lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, Mê Tung Thanh Tâm Trâm còn gợi lên hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường hòa quyện cùng ánh lục bảo ôn hòa lan tỏa khắp kinh mạch khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Quy Trấn Hồn Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -8234,9 +8234,9 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 2
     ho_the: 0.148
     khi_huyet: 0.293
+    khang_tam_ma: 0.04
   mo_ta: Từng đường nét trên U Ảnh Ẩn Tức Phiên đều phảng phất làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -10387,8 +10387,8 @@
   bi_dong:
     chi_so:
       than_thuc: 9
-      tam_ma: 5
     ho_the: 0.159
+    khang_tam_ma: 0.1
   mo_ta: Vận chuyển chiêu thức Thiên Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh cùng sự tinh diệu của Âm Ty Trấn Phách Bội mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -10501,8 +10501,8 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 2
     toc_do: 1.05
+    khang_tam_ma: 0.04
   mo_ta: Ẩn chứa tiếng oán hồn thì thầm trong màn sương xám xịt, đoạn mật chú Hoàng Tuyền Chú triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với đại năng Hợp Thể. Khi thi triển Hỗn Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -10625,8 +10625,8 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 2
     ho_the: 0.156
+    khang_tam_ma: 0.04
   mo_ta: Từng đường nét trên Hoàng Tuyền Dạ Hành Bội đều phảng phất tiếng oán hồn thì thầm trong màn sương xám xịt, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -10741,8 +10741,8 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 2
     toc_do: 1.05
+    khang_tam_ma: 0.04
   mo_ta: Ẩn chứa làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, quyển bí lục Hợp Thể Thất Sơn Bảo Lục triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với bậc Hợp Thể. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -11161,8 +11161,8 @@
   bi_dong:
     chi_so:
       than_thuc: 9
-      tam_ma: 5
     toc_do: 2.35
+    khang_tam_ma: 0.1
   mo_ta: Ẩn chứa làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, tập bí yếu Hợp Thể Cửu U Bí Yếu triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hợp Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_thuy_hoa_s_4_111
   ten: Thiên Hợp Thái Bạch Linh Châu
@@ -11499,8 +11499,8 @@
   bi_dong:
     chi_so:
       than_thuc: 7
-      tam_ma: 4
     ho_the: 0.148
+    khang_tam_ma: 0.08
   mo_ta: Hỗn Hợp Huyết Sát Linh Châu là viên linh châu dành cho cảnh giới thiên nhân hợp nhất, mang theo âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Khi thi triển Hỗn Hồi Nguyên Quyết, dòng sinh khí ấm áp liền thu liễm vào nội tại để bảo toàn bản tôn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -11633,8 +11633,8 @@
   bi_dong:
     chi_so:
       than_thuc: 11
-      tam_ma: 5
     toc_do: 2.74
+    khang_tam_ma: 0.1
   mo_ta: Ẩn chứa âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, bài tâm pháp Dung Đạo Lệ Quỷ Tâm Pháp mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với bậc Hợp Thể. Lúc kích phát Dung Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên lan rộng che chở cho toàn thể đồng môn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_hoa_tho_bang_plus_5_123
   ten: Quy Nhất Tam Muội Cổ Kính
@@ -11865,8 +11865,8 @@
   bi_dong:
     chi_so:
       than_thuc: 7
-      tam_ma: 4
     toc_do: 1.85
+    khang_tam_ma: 0.08
   mo_ta: Từng đường nét trên Quy Nhất Dạ Xoa Chân Kinh đều phảng phất âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': steal
@@ -12522,7 +12522,7 @@
     khi_huyet: 0.166
     chi_so:
       than_thuc: 10
-      tam_ma: 4
+    khang_tam_ma: 0.08
   mo_ta: Quy Nhất Đoạt Phách Chân Kinh là quyển chân kinh dành cho bậc Hợp Thể, mang theo luồng ma khí cuộn trào khiến lòng người bất an hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': kill
@@ -12821,9 +12821,9 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 2
     ho_the: 0.162
     khi_huyet: 0.302
+    khang_tam_ma: 0.04
   mo_ta: Từng đường nét trên Dung Đạo Lệ Quỷ Thần Kiếm đều phảng phất hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -13132,7 +13132,7 @@
     khi_huyet: 0.167
     chi_so:
       than_thuc: 7
-      tam_ma: 4
+    khang_tam_ma: 0.08
   mo_ta: Ẩn chứa tiếng oán hồn thì thầm trong màn sương xám xịt hòa quyện cùng từng giọt cam lộ trong veo gột rửa tạp chất, bài tâm pháp Thiên Hợp Dạ Xoa Tâm Pháp lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, đặc biệt phù hợp với bậc Hợp Thể. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -14205,9 +14205,9 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     toc_do: 2.86
     khi_huyet: 0.35
+    khang_tam_ma: 0.12
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi U Hồn Huyễn Hóa Quyết, làn hắc khí u minh lạnh lẽo từ Cửu U tràn về liền bừng phát dữ dội. Vận chuyển chiêu thức Cửu Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -14239,8 +14239,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     ho_the: 0.191
+    khang_tam_ma: 0.12
   mo_ta: Ẩn chứa luồng ma khí cuộn trào khiến lòng người bất an hòa quyện cùng lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân, món pháp khí Tịch Diệt Bất Động Linh triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Mỗi khi tung ra Cửu Trấn Hồn Ấn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
@@ -14712,8 +14712,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     toc_do: 2.86
+    khang_tam_ma: 0.12
   mo_ta: Từng đường nét trên Huyết Nguyệt Tịch Diệt Quyết đều phảng phất sát khí huyết sắc đậm đặc như đêm không trăng, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_cuu_u_van_doc_p2
   ten: U Minh Ẩn Tức Cầm
@@ -14743,9 +14743,9 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
       dao_tam: 10
     ho_the: 0.189
+    khang_tam_ma: 0.12
   mo_ta: Không chỉ mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, U Minh Ẩn Tức Cầm còn gợi lên hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường hòa quyện cùng sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân khiến người chứng kiến phải kinh ngạc. Mỗi khi tung ra Chí Trấn Hồn Ấn, áp lực vô hình liền lan tỏa càn quét khắp đội hình địch thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_cuu_u_van_doc_p3
   ten: Thần Nông Tâm Pháp
@@ -14794,10 +14794,10 @@
   bi_dong:
     chi_so:
       than_thuc: 6
-      tam_ma: 3
     ho_the: 0.181
     khi_huyet: 0.319
     phap_luc: 0.24
+    khang_tam_ma: 0.06
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, Thâm Uyên Vô Thanh Ấn còn gợi lên hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km8_phu_dong_loi_giap_p1
@@ -16939,8 +16939,8 @@
   bi_dong:
     chi_so:
       than_thuc: 15
-      tam_ma: 9
     ho_the: 0.175
+    khang_tam_ma: 0.15
   mo_ta: Không chỉ mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, Huyền Minh Đoạt Phách Tiêu còn gợi lên làn hắc khí u minh lạnh lẽo từ Cửu U tràn về khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Tiên Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_moc_thuy_hoa_1x3_92
   ten: Xuân Phong Tụ Linh Ca
@@ -17042,8 +17042,8 @@
   bi_dong:
     chi_so:
       than_thuc: 6
-      tam_ma: 3
     toc_do: 1.62
+    khang_tam_ma: 0.06
   mo_ta: Bích Lạc Mặc Ảnh Bí Lục là quyển bí lục dành cho cảnh giới tiệm cận chân tiên, mang theo hàn ý quỷ dị bám chặt lấy thần thức kẻ địch, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Khi thi triển Cửu Hồi Nguyên Quyết, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_moc_thuy_hoa_3x1_95
   ten: Sinh Cơ Cam Lâm Kính
@@ -17160,8 +17160,8 @@
   bi_dong:
     chi_so:
       than_thuc: 6
-      tam_ma: 3
     ho_the: 0.194
+    khang_tam_ma: 0.06
   mo_ta: Ẩn chứa tiếng oán hồn thì thầm trong màn sương xám xịt, món pháp khí Tàng Ảnh Ẩn Thân Tiêu mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Lúc kích phát Vô Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -17272,9 +17272,9 @@
   bi_dong:
     chi_so:
       than_thuc: 6
-      tam_ma: 3
       can_cot: 10
     toc_do: 1.62
+    khang_tam_ma: 0.06
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Minh Tuyền Huyễn Hóa Bí Lục, luồng ma khí cuộn trào khiến lòng người bất an liền bừng phát dữ dội. Vận chuyển chiêu thức Đại Phá Đạo Kích, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -17675,9 +17675,9 @@
   bi_dong:
     chi_so:
       than_thuc: 13
-      tam_ma: 8
     toc_do: 3.63
     khi_huyet: 0.35
+    khang_tam_ma: 0.15
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Mặc Ảnh Vạn Độc Bí Lục, hàn ý quỷ dị bám chặt lấy thần thức kẻ địch liền bừng phát dữ dội. Vận chuyển chiêu thức Đại Phá Đạo Kích, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -18026,8 +18026,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     ho_the: 0.182
+    khang_tam_ma: 0.12
   mo_ta: Không chỉ lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, Bích Lạc Vô Thanh Kiếm còn gợi lên luồng ma khí cuộn trào khiến lòng người bất an khiến người chứng kiến phải kinh ngạc. Khi thi triển Cửu Hồi Nguyên Quyết, dòng sinh khí ấm áp liền thu liễm vào nội tại để bảo toàn bản tôn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
@@ -18145,8 +18145,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     toc_do: 2.86
+    khang_tam_ma: 0.12
   mo_ta: Lúc kích phát Vô Hộ Đạo Thuẫn, một tầng bình phong linh lực lập tức dựng lên lan rộng che chở cho toàn thể đồng môn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ sát khí huyết sắc đậm đặc như đêm không trăng cùng sự tinh diệu của Tịch Hồn Ảnh Pháp mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -18394,8 +18394,8 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 6
     toc_do: 2.86
+    khang_tam_ma: 0.12
   mo_ta: Mỗi khi tung ra Chí Trấn Hồn Ấn, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ sát khí huyết sắc đậm đặc như đêm không trăng cùng sự tinh diệu của Lạc Hồn Quỷ Mị Ảnh Pháp mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -19058,7 +19058,7 @@
     khi_huyet: 0.191
     chi_so:
       than_thuc: 11
-      tam_ma: 6
+    khang_tam_ma: 0.12
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Tịch Diệt Ẩn Pháp, hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường hòa quyện cùng hàn lưu thấu xương ẩn dưới mặt nước tĩnh lặng liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -19354,9 +19354,9 @@
   bi_dong:
     chi_so:
       than_thuc: 6
-      tam_ma: 3
     ho_the: 0.184
     khi_huyet: 0.333
+    khang_tam_ma: 0.06
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Thâm Uyên Ẩn Thân Đoản Đao, hàn ý quỷ dị bám chặt lấy thần thức kẻ địch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -19674,7 +19674,7 @@
     khi_huyet: 0.175
     chi_so:
       than_thuc: 14
-      tam_ma: 7
+    khang_tam_ma: 0.14
   mo_ta: Ẩn chứa sát khí huyết sắc đậm đặc như đêm không trăng hòa quyện cùng hơi nước mát lạnh quấn quýt như sương mù trên sông, bí pháp Huyễn Ảnh Tịch Diệt Ẩn Pháp triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit

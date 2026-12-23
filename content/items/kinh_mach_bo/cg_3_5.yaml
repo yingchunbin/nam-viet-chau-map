@@ -12,7 +12,7 @@
   - kiem
   chieu:
     ten: Canh Kim Kiếm Quang
-    phi: 8
+    phi: 10
     hoi: 0
     uy: 0.84
     dang: cong
@@ -87,7 +87,7 @@
     ten: Bạch Kim Phá Giáp
     phi: 9
     hoi: 1
-    uy: 0.87
+    uy: 0.746
     dang: khong_che
     scope: spread
     controlChance: 0.7
@@ -190,7 +190,7 @@
     ten: Bách Thảo Vạn Mộc
     phi: 10
     hoi: 0
-    uy: 1.0
+    uy: 0.808
     dang: cong
     scope: single
     effects:
@@ -355,7 +355,7 @@
   - phap
   chieu:
     ten: Linh Tuyền Thiên Hà
-    phi: 8
+    phi: 10
     hoi: 0
     uy: 0.84
     dang: cong
@@ -596,7 +596,7 @@
     ten: Hỏa Vân Dương Quang
     phi: 9
     hoi: 0
-    uy: 0.82
+    uy: 0.567
     dang: cong
     scope: all
   bi_dong:
@@ -625,7 +625,7 @@
     ten: Liệt Diễm Quyết Sát
     phi: 9
     hoi: 0
-    uy: 0.85
+    uy: 0.72
     dang: cong
     scope: single
     effects:
@@ -750,7 +750,7 @@
     ten: Thái Sơn Áp Đỉnh
     phi: 9
     hoi: 0
-    uy: 0.93
+    uy: 0.47
     dang: cong
     scope: all
     effects:
@@ -861,7 +861,7 @@
     ten: Tử Điện Lôi Quang
     phi: 8
     hoi: 0
-    uy: 0.89
+    uy: 0.75
     dang: cong
     scope: single
     effects:
@@ -1251,7 +1251,7 @@
     ten: Tiêu Dao Ngự Phong
     phi: 9
     hoi: 0
-    uy: 0.83
+    uy: 0.379
     dang: cong
     scope: all
     effects:
@@ -1444,7 +1444,7 @@
     ten: Vô Cực Hư Không
     phi: 9
     hoi: 0
-    uy: 0.93
+    uy: 0.545
     dang: cong
     scope: all
   bi_dong:
@@ -1565,7 +1565,7 @@
     ten: Hư Không Phá Vọng
     phi: 9
     hoi: 0
-    uy: 0.84
+    uy: 0.475
     dang: cong
     scope: all
     effects:
@@ -2045,7 +2045,7 @@
     ten: Trường Xuân Linh Đằng
     phi: 8
     hoi: 0
-    uy: 0.81
+    uy: 0.682
     dang: cong
     scope: spread
   bi_dong:
@@ -2168,7 +2168,7 @@
     ten: Thái Bạch Lôi Kim
     phi: 10
     hoi: 1
-    uy: 1.08
+    uy: 0.868
     dang: khong_che
     scope: single
     controlChance: 0.7
@@ -3201,7 +3201,7 @@
     ten: Hàn Ngọc Tuyết Lạc
     phi: 9
     hoi: 0
-    uy: 0.93
+    uy: 0.773
     dang: cong
     scope: single
     bonusIf:
@@ -3454,7 +3454,7 @@
     ten: Xích Kim Lôi Kim
     phi: 9
     hoi: 1
-    uy: 0.92
+    uy: 0.635
     dang: khong_che
     scope: spread
     controlChance: 0.7
@@ -3872,7 +3872,7 @@
     ten: Đan Hà Xích Viêm
     phi: 9
     hoi: 0
-    uy: 0.92
+    uy: 0.562
     dang: cong
     scope: spread
     effects:
@@ -3992,7 +3992,7 @@
     ten: Ngũ Lôi Chấn Nhạc
     phi: 8
     hoi: 0
-    uy: 0.9
+    uy: 0.689
     dang: cong
     scope: spread
   bi_dong:
@@ -4193,7 +4193,7 @@
     ten: Mặc Uyên Quyết Sát
     phi: 9
     hoi: 0
-    uy: 0.89
+    uy: 0.678
     dang: cong
     scope: single
     effects:
@@ -4348,7 +4348,7 @@
     ten: Huyền Thiết Kim Quang
     phi: 8
     hoi: 0
-    uy: 0.87
+    uy: 0.749
     dang: cong
     scope: single
     effects:
@@ -4417,7 +4417,7 @@
     ten: Cổ Thụ Sinh Cơ
     phi: 8
     hoi: 1
-    uy: 0.85
+    uy: 0.753
     dang: khong_che
     scope: spread
     controlChance: 0.7
@@ -4460,7 +4460,7 @@
     ten: Bách Hoa Quyết Sát
     phi: 9
     hoi: 0
-    uy: 0.84
+    uy: 0.691
     dang: cong
     scope: single
     effects:
@@ -4674,7 +4674,7 @@
     ten: Xích Viêm Quyết Sát
     phi: 9
     hoi: 0
-    uy: 0.81
+    uy: 0.702
     dang: cong
     scope: spread
     bonusIf:
@@ -4839,7 +4839,7 @@
     ten: Kim Cương Thiên Cương
     phi: 9
     hoi: 0
-    uy: 0.91
+    uy: 0.556
     dang: cong
     scope: all
   bi_dong:
@@ -4933,7 +4933,7 @@
     ten: Cổ Thụ Linh Đằng
     phi: 9
     hoi: 1
-    uy: 0.85
+    uy: 0.731
     dang: khong_che
     scope: spread
     controlChance: 0.7
@@ -5148,7 +5148,7 @@
     ten: Thanh Mộc Quyết Sát
     phi: 9
     hoi: 0
-    uy: 0.91
+    uy: 0.754
     dang: cong
     scope: single
     effects:
@@ -5380,7 +5380,7 @@
     ten: Nhu Thủy Quyết Sát
     phi: 9
     hoi: 0
-    uy: 0.89
+    uy: 0.675
     dang: cong
     scope: spread
     bonusIf:
@@ -5580,7 +5580,7 @@
     ten: Bách Thảo Vạn Mộc
     phi: 17
     hoi: 0
-    uy: 0.93
+    uy: 0.758
     dang: cong
     scope: single
     effects:
@@ -5681,7 +5681,7 @@
     ten: Linh Đằng Thanh Mộc
     phi: 17
     hoi: 1
-    uy: 0.98
+    uy: 0.824
     dang: khong_che
     scope: single
     controlChance: 0.75
@@ -5988,7 +5988,7 @@
     ten: Hỏa Vân Dương Quang
     phi: 17
     hoi: 0
-    uy: 0.72
+    uy: 0.54
     dang: cong
     scope: all
   bi_dong:
@@ -6146,7 +6146,7 @@
     ten: Thái Sơn Áp Đỉnh
     phi: 17
     hoi: 0
-    uy: 0.75
+    uy: 0.36
     dang: cong
     scope: all
     effects:
@@ -6658,7 +6658,7 @@
     ten: Tiêu Dao Ngự Phong
     phi: 17
     hoi: 0
-    uy: 0.7
+    uy: 0.454
     dang: cong
     scope: all
     effects:
@@ -6843,7 +6843,7 @@
     ten: Vô Cực Hư Không
     phi: 18
     hoi: 0
-    uy: 0.77
+    uy: 0.551
     dang: cong
     scope: all
     bonusIf:
@@ -6976,7 +6976,7 @@
     ten: Hư Không Phá Vọng
     phi: 17
     hoi: 0
-    uy: 0.71
+    uy: 0.452
     dang: cong
     scope: all
     effects:
@@ -7455,7 +7455,7 @@
   - phap
   chieu:
     ten: Trường Xuân Linh Đằng
-    phi: 14
+    phi: 18
     hoi: 0
     uy: 0.76
     dang: cong
@@ -8727,7 +8727,7 @@
     ten: Linh Tuyền Hải Triều
     phi: 17
     hoi: 1
-    uy: 0.98
+    uy: 0.83
     dang: khong_che
     scope: single
     controlChance: 0.75
@@ -9346,7 +9346,7 @@
     ten: Đan Hà Xích Viêm
     phi: 15
     hoi: 0
-    uy: 0.8
+    uy: 0.567
     dang: cong
     scope: spread
     effects:
@@ -9478,7 +9478,7 @@
   - phap
   chieu:
     ten: Ngũ Lôi Chấn Nhạc
-    phi: 14
+    phi: 18
     hoi: 0
     uy: 0.77
     dang: cong
@@ -9670,7 +9670,7 @@
     ten: Mặc Uyên Quyết Sát
     phi: 14
     hoi: 0
-    uy: 0.9
+    uy: 0.684
     dang: cong
     scope: single
     effects:
@@ -9927,7 +9927,7 @@
     ten: Bách Hoa Quyết Sát
     phi: 15
     hoi: 0
-    uy: 0.86
+    uy: 0.697
     dang: cong
     scope: single
     effects:
@@ -10145,7 +10145,7 @@
     ten: Xích Viêm Quyết Sát
     phi: 15
     hoi: 0
-    uy: 0.84
+    uy: 0.709
     dang: cong
     scope: spread
   bi_dong:
@@ -10311,7 +10311,7 @@
     ten: Kim Cương Thiên Cương
     phi: 17
     hoi: 0
-    uy: 0.73
+    uy: 0.473
     dang: cong
     scope: all
     effects:
@@ -10413,7 +10413,7 @@
     ten: Cổ Thụ Linh Đằng
     phi: 16
     hoi: 1
-    uy: 0.84
+    uy: 0.72
     dang: khong_che
     scope: spread
     controlChance: 0.75
@@ -10835,7 +10835,7 @@
     ten: Nhu Thủy Quyết Sát
     phi: 17
     hoi: 0
-    uy: 0.83
+    uy: 0.568
     dang: cong
     scope: spread
     bonusIf:
@@ -11447,7 +11447,7 @@
     ten: Hỏa Vân Dương Quang
     phi: 28
     hoi: 0
-    uy: 0.68
+    uy: 0.545
     dang: cong
     scope: all
   bi_dong:
@@ -11613,7 +11613,7 @@
     ten: Thái Sơn Áp Đỉnh
     phi: 28
     hoi: 0
-    uy: 0.72
+    uy: 0.452
     dang: cong
     scope: all
     effects:
@@ -11877,7 +11877,7 @@
     ten: Sương Tuyết Băng Phong
     phi: 31
     hoi: 0
-    uy: 1.03
+    uy: 0.764
     dang: cong
     scope: single
     effects:
@@ -12107,7 +12107,7 @@
     ten: Tiêu Dao Ngự Phong
     phi: 28
     hoi: 0
-    uy: 0.68
+    uy: 0.459
     dang: cong
     scope: all
     effects:
@@ -12301,7 +12301,7 @@
     ten: Vô Cực Hư Không
     phi: 31
     hoi: 0
-    uy: 0.74
+    uy: 0.556
     dang: cong
     scope: all
   bi_dong:
@@ -12427,7 +12427,7 @@
     ten: Hư Không Phá Vọng
     phi: 28
     hoi: 0
-    uy: 0.72
+    uy: 0.457
     dang: cong
     scope: all
     effects:
@@ -12902,7 +12902,7 @@
   - phap
   chieu:
     ten: Trường Xuân Linh Đằng
-    phi: 24
+    phi: 31
     hoi: 0
     uy: 0.77
     dang: cong
@@ -13682,7 +13682,7 @@
     ten: Huyền Thiết Kim Quang
     phi: 26
     hoi: 1
-    uy: 0.89
+    uy: 0.786
     dang: khong_che
     scope: single
     controlChance: 0.8
@@ -14755,7 +14755,7 @@
     ten: Đan Hà Xích Viêm
     phi: 24
     hoi: 0
-    uy: 0.74
+    uy: 0.54
     dang: cong
     scope: spread
     effects:
@@ -14889,7 +14889,7 @@
     ten: Ngũ Lôi Chấn Nhạc
     phi: 31
     hoi: 0
-    uy: 0.77
+    uy: 0.586
     dang: cong
     scope: spread
     effects:
@@ -15078,7 +15078,7 @@
     ten: Mặc Uyên Quyết Sát
     phi: 24
     hoi: 0
-    uy: 0.76
+    uy: 0.572
     dang: cong
     scope: single
     effects:
@@ -15360,7 +15360,7 @@
     ten: Bách Hoa Quyết Sát
     phi: 26
     hoi: 0
-    uy: 0.82
+    uy: 0.664
     dang: cong
     scope: single
     effects:
@@ -15757,7 +15757,7 @@
     ten: Kim Cương Thiên Cương
     phi: 28
     hoi: 0
-    uy: 0.68
+    uy: 0.567
     dang: cong
     scope: all
   bi_dong:

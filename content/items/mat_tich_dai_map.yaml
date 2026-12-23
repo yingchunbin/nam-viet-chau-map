@@ -27,7 +27,7 @@
       turns: 2
       ratio: 0.16
       chance: 0.58
-    uy: 0.96
+    uy: 0.779
     phi: 9
   bi_dong:
     toc_do: 0.48

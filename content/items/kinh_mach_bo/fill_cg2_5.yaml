@@ -433,7 +433,7 @@
     ten: Thanh Đằng Triền Thân
     phi: 18
     hoi: 1
-    uy: 1.05
+    uy: 0.827
     dang: khong_che
     scope: single
     controlChance: 0.75
@@ -739,7 +739,7 @@
     ten: Đan Diễm Bạo Kích
     phi: 18
     hoi: 0
-    uy: 1.0
+    uy: 0.768
     dang: cong
     scope: single
     effects:
@@ -1322,7 +1322,7 @@
     ten: Như Lai Thần Chưởng
     phi: 28
     hoi: 0
-    uy: 0.93
+    uy: 0.774
     dang: cong
     scope: single
     effects:

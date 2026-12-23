@@ -10,7 +10,6 @@
   goi_y: Ngủ yên trong lòng đất cổ, vang vọng tiếng trống đồng thời Hùng Vương.
   he:
   - kim
-  - loi
   - tho
   hinh:
   - AB.
@@ -20,8 +19,8 @@
   chieu:
     ten: Ngọc Lũ Thần Âm
     dang: cong
-    uy: 0.92
-    phi: 7
+    uy: 0.529
+    phi: 5
     hoi: 2
     scope: all
     effects:
@@ -67,7 +66,7 @@
   chieu:
     ten: Thuận Thiên Trảm Long
     dang: cong
-    uy: 1.05
+    uy: 0.754
     phi: 6
     hoi: 1
     scope: single
@@ -100,7 +99,7 @@
   - AB
   - B.
   gia: 32000
-  linh_luc: 4.2
+  linh_luc: 1.96
   bi_dong:
     khi_huyet: 0.059
     ho_the: 0.04
@@ -125,7 +124,7 @@
   - .X.
   - XXX
   gia: 38000
-  linh_luc: 5.5
+  linh_luc: 2.81
   bi_dong:
     toc_do: 0.69
     khi_huyet: 0.046
@@ -214,7 +213,7 @@
     ten: Liên Châu Thần Tiễn
     dang: cong
     uy: 0.61
-    phi: 47
+    phi: 27
     hoi: 1
     scope: spread
     effects:
@@ -312,7 +311,7 @@
     ten: Thiên Vương Phá Trận Kiếm
     dang: cong
     uy: 0.78
-    phi: 81
+    phi: 27
     hoi: 1
     scope: single
     effects:
@@ -429,7 +428,7 @@
     ten: Cửu Long Trảm Thiên Đạo
     dang: cong
     uy: 0.54
-    phi: 138
+    phi: 28
     hoi: 2
     scope: all
     effects:

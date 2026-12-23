@@ -1164,8 +1164,8 @@
   bi_dong:
     chi_so:
       than_thuc: 8
-      tam_ma: 3
     toc_do: 1.76
+    khang_tam_ma: 0.06
   mo_ta: Vận chuyển chiêu thức Quỷ Ảnh Thực Tâm Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ bóng tối thâm trầm nuốt chửng mọi thanh âm cùng sự tinh diệu của U Minh Quỷ Ảnh Quyết mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1212,8 +1212,8 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 1
     toc_do: 0.68
+    khang_tam_ma: 0.02
   mo_ta: Mỗi khi tung ra Vô Thanh Hấp Hồn Chú, áp lực vô hình liền nhắm thẳng vào yếu huyệt của một mục tiêu. Chính nhờ âm phong rợn gáy thổi tắt mọi ánh sáng xung quanh cùng sự tinh diệu của Thâm Uyên Vô Thanh Lục mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f2_34
   ten: Nam Việt Thanh Sương Kiếm Quyết
@@ -1516,10 +1516,10 @@
       ratio: 0.2
   bi_dong:
     chi_so:
-      tam_ma: 5
       than_thuc: 2
     toc_do: 1.19
     khi_huyet: 0.27
+    khang_tam_ma: 0.1
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Huyết Sát Phệ Hồn Ma Quyết, luồng ma khí cuộn trào khiến lòng người bất an liền bừng phát dữ dội. Vận chuyển chiêu thức Phệ Hồn Ma Trảo Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -1562,9 +1562,9 @@
       add: 0.3
   bi_dong:
     chi_so:
-      tam_ma: 3
       than_phap: 1
     toc_do: 0.68
+    khang_tam_ma: 0.06
   mo_ta: Ẩn chứa sát khí huyết sắc đậm đặc như đêm không trăng, bí pháp Tu La Diệt Thế Ma Điển lấy sát khí và huyết hải làm nguồn sức mạnh vô tận, đặc biệt phù hợp với bậc Luyện Hư. Vận chuyển chiêu thức Tu La Huyết Hải Cuồng Đào, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f2_44
   ten: Bách Thú Ngự Linh Quyết
@@ -1674,8 +1674,8 @@
   bi_dong:
     chi_so:
       than_thuc: 4
-      tam_ma: 1
     toc_do: 0.9
+    khang_tam_ma: 0.02
   mo_ta: Ẩn chứa ánh lục bảo ôn hòa lan tỏa khắp kinh mạch, đoạn mật chú Ngũ Độc Thực Cốt Chú từng giọt độc tố đều đủ sức ăn mòn hộ thể chân khí, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Vận chuyển chiêu thức Thực Cốt Độc Vụ Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f2_47
   ten: Bạch Hổ Độc Chương Đại Pháp

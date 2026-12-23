@@ -408,7 +408,7 @@
   bi_dong:
     chi_so:
       can_cot: 2
-      tam_ma: 1
+    khang_tam_ma: 0.02
   gia: 1100
   mo_ta: Tà công luyện thi cổ truyền vùng rừng thiêng, dùng thi khí ăn mòn kinh mạch địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_mr_thi_thiet_giap_quan
@@ -430,7 +430,7 @@
     dang: thu
     hoi: 3
     uy: 1.0
-    phi: 47
+    phi: 27
     scope: self
     effects:
     - kind: endure
@@ -440,7 +440,7 @@
   bi_dong:
     chi_so:
       can_cot: 8
-      tam_ma: 4
+    khang_tam_ma: 0.08
   gia: 47500
   mo_ta: Quan tài sắt cổ yểm bùa trấn thi, vừa làm giáp hộ thể vừa tích tụ âm khí. [Vật phẩm Mod Nam Việt]
   net:
@@ -489,7 +489,7 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-      tam_ma: 3
+    khang_tam_ma: 0.06
   gia: 3600
   mo_ta: Công pháp gọi bách quỷ trong sương đêm, làm suy kiệt linh lực quần địch. [Vật phẩm Mod Nam Việt]
   net:
@@ -516,7 +516,7 @@
     dang: khong_che
     hoi: 3
     uy: 0.93
-    phi: 80
+    phi: 27
     effects:
     - kind: decay
       turns: 2
@@ -555,7 +555,7 @@
     ten: Huyết Diễm Phệ Tâm
     dang: cong
     hoi: 1
-    uy: 0.7
+    uy: 0.613
     phi: 14
     effects:
     - kind: burn
@@ -567,7 +567,7 @@
   bi_dong:
     chi_so:
       can_cot: 5
-      tam_ma: 4
+    khang_tam_ma: 0.08
   gia: 9800
   mo_ta: Ma công lấy huyết khí làm mồi lửa, càng đánh lâu sát ý càng cuồng bạo. [Vật phẩm Mod Nam Việt]
   net:
@@ -594,7 +594,7 @@
     dang: cong
     hoi: 2
     uy: 0.477
-    phi: 122
+    phi: 24
     scope: all
     effects:
     - kind: sunder
@@ -605,7 +605,7 @@
   bi_dong:
     chi_so:
       than_thuc: 10
-      tam_ma: 8
+    khang_tam_ma: 0.15
   gia: 291000
   mo_ta: Tiên phẩm ma cầm chín dây, gảy một khúc khiến vạn tu sĩ tâm ma bùng phát. [Vật phẩm Mod Nam Việt]
   net:
@@ -665,7 +665,7 @@
     dang: cong
     hoi: 2
     uy: 0.67
-    phi: 47
+    phi: 27
     scope: spread
     effects:
     - kind: sunder
@@ -763,7 +763,7 @@
     dang: cong
     hoi: 2
     uy: 0.9
-    phi: 47
+    phi: 27
     effects:
     - kind: decay
       turns: 2
@@ -802,7 +802,7 @@
     dang: khong_che
     hoi: 3
     uy: 0.91
-    phi: 80
+    phi: 27
     effects:
     - kind: chill
       turns: 2
@@ -845,7 +845,7 @@
     ten: Phong Quyển Tàn Vân
     dang: cong
     hoi: 1
-    uy: 0.75
+    uy: 0.67
     phi: 16
     scope: spread
     effects:
@@ -883,7 +883,7 @@
     dang: cong
     hoi: 3
     uy: 0.78
-    phi: 136
+    phi: 27
     effects:
     - kind: sunder
       turns: 2

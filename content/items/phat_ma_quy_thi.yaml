@@ -311,7 +311,7 @@
     ten: Thiên Ma Phệ Huyết
     phi: 27
     hoi: 1
-    uy: 0.73
+    uy: 0.528
     dang: cong
     devour: true
     effects:
@@ -390,7 +390,7 @@
     ten: Khát Huyết Ma Trảm
     phi: 9
     hoi: 1
-    uy: 0.88
+    uy: 0.651
     dang: cong
     effects:
     - kind: bleed
@@ -530,7 +530,7 @@
     ten: Âm Ty Điểm Danh
     phi: 5
     hoi: 0
-    uy: 0.84
+    uy: 0.603
     dang: cong
     effects:
     - kind: mark
@@ -883,7 +883,7 @@
     ten: Trấn Mộ Huyền Ấn
     phi: 9
     hoi: 1
-    uy: 0.83
+    uy: 0.729
     dang: cong
     effects:
     - kind: sunder
@@ -1164,7 +1164,7 @@
     ten: Bạch Ngọc Phá Tâm
     phi: 16
     hoi: 1
-    uy: 0.85
+    uy: 0.697
     dang: cong
     effects:
     - kind: sunder
@@ -1284,7 +1284,7 @@
     ten: Vạn Trùng Thực Cốt
     phi: 9
     hoi: 1
-    uy: 0.92
+    uy: 0.47
     dang: cong
     scope: spread
     effects:
@@ -1362,7 +1362,7 @@
     ten: Thất Bộ Đoạt Mệnh Châm
     phi: 27
     hoi: 1
-    uy: 0.76
+    uy: 0.604
     dang: cong
     effects:
     - kind: poison

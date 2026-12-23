@@ -172,7 +172,7 @@
       turns: 2
       ratio: 0.22
       chance: 0.75
-    uy: 0.76
+    uy: 0.577
     phi: 29
   bi_dong:
     toc_do: 0.9
@@ -317,7 +317,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.8
-    uy: 0.78
+    uy: 0.538
     phi: 17
   bi_dong:
     toc_do: 0.66
@@ -467,7 +467,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.93
+    uy: 0.564
     phi: 9
   bi_dong:
     toc_do: 0.48
@@ -620,7 +620,7 @@
       turns: 2
       ratio: 0.14
       chance: 0.75
-    uy: 0.9
+    uy: 0.683
     phi: 17
   bi_dong:
     ho_the: 0.077
@@ -698,7 +698,7 @@
       turns: 2
       ratio: 0.2
       chance: 0.7
-    uy: 0.88
+    uy: 0.683
     phi: 9
     bonusIf:
       when:
@@ -850,7 +850,7 @@
     he: thuy
     scope: all
     effects: *id004
-    uy: 0.81
+    uy: 0.538
     phi: 9
   bi_dong:
     ho_the: 0.056
@@ -989,7 +989,7 @@
     he: kim
     scope: all
     effects: *id005
-    uy: 0.84
+    uy: 0.587
     phi: 5
   bi_dong:
     ho_the: 0.039

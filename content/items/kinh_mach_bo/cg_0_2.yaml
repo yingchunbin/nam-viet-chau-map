@@ -4144,7 +4144,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.76
+    uy: 0.572
     phi: 2
   bi_dong:
     toc_do: 0.15
@@ -4416,7 +4416,7 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.79
+    uy: 0.612
     phi: 2
     effects:
     - kind: mark
@@ -4634,7 +4634,7 @@
     dang: cong
     hoi: 0
     scope: single
-    uy: 0.93
+    uy: 0.776
     phi: 2
     effects:
     - kind: steal
@@ -5085,7 +5085,7 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.79
+    uy: 0.702
     phi: 2
     bonusIf:
       when: *id003
@@ -5511,7 +5511,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.82
+    uy: 0.572
     phi: 2
   bi_dong:
     chi_so:
@@ -5871,7 +5871,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.77
+    uy: 0.572
     phi: 2
   bi_dong:
     chi_so:
@@ -6858,7 +6858,7 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.85
+    uy: 0.702
     phi: 2
   bi_dong:
     toc_do: 0.15
@@ -7211,7 +7211,7 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.7
+    uy: 0.611
     phi: 2
     effects:
     - kind: empower
@@ -7306,7 +7306,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.79
+    uy: 0.572
     phi: 2
   bi_dong:
     chi_so:
@@ -7369,7 +7369,7 @@
     - kind: charge
       turns: 2
       chance: 0.55
-    uy: 0.87
+    uy: 0.671
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -7931,7 +7931,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.88
+    uy: 0.595
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -7967,7 +7967,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.9
+    uy: 0.742
     phi: 5
   bi_dong:
     chi_so:
@@ -8209,7 +8209,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.88
+    uy: 0.568
     phi: 5
   bi_dong:
     chi_so:
@@ -8398,7 +8398,7 @@
     - kind: steal
       turns: 2
       chance: 0.57
-    uy: 0.83
+    uy: 0.667
     phi: 5
     bonusIf:
       when: *id001
@@ -8432,7 +8432,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.94
+    uy: 0.772
     phi: 5
   bi_dong:
     chi_so:
@@ -8547,7 +8547,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.95
+    uy: 0.568
     phi: 5
     bonusIf:
       when:
@@ -8744,8 +8744,8 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.89
-    phi: 4
+    uy: 0.778
+    phi: 5
     bonusIf:
       when:
         targetRace:
@@ -8871,7 +8871,7 @@
       turns: 2
       ratio: 0.13
       chance: 0.58
-    uy: 0.91
+    uy: 0.705
     phi: 5
     bonusIf:
       when: *id001
@@ -8902,8 +8902,8 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.9
-    phi: 4
+    uy: 0.568
+    phi: 5
     bonusIf:
       when:
         targetDebuffs: 1
@@ -9097,7 +9097,7 @@
       ratio: 0.15
       chance: 0.7
     uy: 0.87
-    phi: 4
+    phi: 6
   bi_dong:
     chi_so:
       than_phap: 4
@@ -9243,7 +9243,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.82
+    uy: 0.568
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -9323,7 +9323,7 @@
     - kind: empower
       turns: 2
       chance: 0.53
-    uy: 0.84
+    uy: 0.516
     phi: 5
   bi_dong:
     chi_so:
@@ -9461,7 +9461,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.91
+    uy: 0.772
     phi: 5
     bonusIf:
       when: *id003
@@ -9667,7 +9667,7 @@
       turns: 2
       ratio: 0.17
       chance: 0.54
-    uy: 0.93
+    uy: 0.515
     phi: 5
   bi_dong:
     chi_so:
@@ -9906,7 +9906,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.93
+    uy: 0.763
     phi: 5
   bi_dong:
     chi_so:
@@ -10266,7 +10266,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.93
+    uy: 0.763
     phi: 5
   bi_dong:
     chi_so:
@@ -10519,7 +10519,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.91
+    uy: 0.778
     phi: 5
     bonusIf:
       when: *id002
@@ -10683,7 +10683,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.86
+    uy: 0.568
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -10887,7 +10887,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.92
+    uy: 0.778
     phi: 5
   bi_dong:
     chi_so:
@@ -11033,7 +11033,7 @@
       turns: 2
       ratio: 0.25
       chance: 0.7
-    uy: 0.92
+    uy: 0.568
     phi: 5
   bi_dong:
     toc_do: 0.31
@@ -11128,8 +11128,8 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.96
-    phi: 4
+    uy: 0.595
+    phi: 5
     bonusIf:
       when: *id003
       add: 0.28

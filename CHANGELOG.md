@@ -9,6 +9,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.16]
+
+### Sửa lỗi & Đồng bộ
+- **Thống nhất tính kinh nghiệm và trần tư chất linh thú ở cảnh giới cao**: bỏ bản vá cũ trùng lặp khi tính kinh nghiệm linh thú bậc *Luyện Hư – Đại Thừa* (tránh lệch số và tự quay về mức an toàn nếu dữ liệu gốc không hợp lệ); giữ nguyên trần tư chất nếu bản gốc nâng cao hơn mốc hiện hành.
+- **Đảm bảo tự áp dụng lại ngưỡng chỉ số bậc cao**: chỉ ghi nhận đã đồng bộ khi áp dụng thành công, tránh bị kẹt ở mức cũ nếu lần vào đầu chưa sẵn sàng; giải phóng gọn dữ liệu địa hình khi đóng bản đồ.
+- **Chuẩn hóa thế lực & hoàn thiện nguồn rơi linh kiện khôi lỗi bậc cao**: giữ tên thuần Việt cho cả 5 thế lực lớn (*Đại Việt Hộ Quốc Minh*, *Hồng Lĩnh Kiếm Các*, *Tây Nguyên Vu Cổ Bộ*, *Cửu Long Tiêu Cục*, *Huyết Sát Ma Tông*); nâng giá linh kiện khôi lỗi đúng sàn cảnh giới và gắn đủ nguồn rơi cho cả 3 linh kiện còn thiếu từ các khôi lỗi *Đông Sơn*, *Bạch Đằng* và *Thăng Long*.
+- **Đồng bộ tài liệu & nhật ký trong bản đồ**: cập nhật phiên bản hiển thị dự phòng, số liệu thống kê, lịch sử `v1.7.13 – v1.7.16` và nhật ký xem nhanh trong bảng *Nam Việt*.
+- **Khắc phục triệt để tình trạng bỏ sót vật phẩm, sự kiện và chuỗi nhiệm vụ khi tải bản đồ**: cân chỉnh lại uy lực và tiêu hao của toàn bộ công pháp, pháp khí có hiệu ứng kèm theo (gồm cả chiêu tà đạo) về đúng khung chuẩn; chuyển chỉ số *tâm ma* bị động trên `109` vật phẩm sang *kháng tâm ma*; điều chỉnh *Trống Đồng Ngọc Lũ Cổ Bảo* về song hệ (*Kim – Thổ*) đúng bậc phẩm cấp, giữ trọn vẹn mọi hiệu ứng đa dạng, kỳ ngộ và phần thưởng.
+
 ## [1.7.15]
 
 ### Cải thiện hiệu năng & Cân bằng

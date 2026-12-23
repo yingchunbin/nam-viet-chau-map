@@ -2070,8 +2070,8 @@
   bi_dong:
     chi_so:
       than_thuc: 9
-      tam_ma: 5
     toc_do: 2.35
+    khang_tam_ma: 0.1
   mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi U Minh Thực Hồn Chú, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Vận chuyển chiêu thức Thực Hồn Ám Ảnh Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2107,10 +2107,10 @@
   bi_dong:
     chi_so:
       than_thuc: 7
-      tam_ma: 4
     toc_do: 1.52
     khi_huyet: 0.153
     dot_pha: 0.11
+    khang_tam_ma: 0.08
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ hàn ý quỷ dị bám chặt lấy thần thức kẻ địch cùng sự tinh diệu của Hắc Ám Vô Gián Lục mà cảnh giới thiên nhân hợp nhất có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield

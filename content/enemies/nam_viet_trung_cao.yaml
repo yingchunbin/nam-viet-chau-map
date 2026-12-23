@@ -152,6 +152,9 @@
     - add_item: item.nam_viet_pp_dong_son_thu_cg6
       if:
         ngau_nhien: 0.16
+    - add_item: item.nam_viet_pp_dong_son_than_cg6
+      if:
+        ngau_nhien: 0.14
 
 - id: enemy.nam_viet_khoi_loi_co_chien_cg7
   ten: Bạch Đằng Cổ Chiến Khôi
@@ -178,6 +181,9 @@
     - add_item: item.nam_viet_pp_bach_dang_ty_cg7
       if:
         ngau_nhien: 0.14
+    - add_item: item.nam_viet_pp_bach_dang_than_cg7
+      if:
+        ngau_nhien: 0.12
 
 - id: enemy.nam_viet_khoi_loi_thien_co_cg8
   ten: Thăng Long Thiên Cơ Khôi
@@ -204,3 +210,6 @@
     - add_item: item.nam_viet_pp_thien_co_than_cg8
       if:
         ngau_nhien: 0.12
+    - add_item: item.nam_viet_pp_thien_co_thu_cg8
+      if:
+        ngau_nhien: 0.10
