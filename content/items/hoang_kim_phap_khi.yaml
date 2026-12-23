@@ -4780,8 +4780,6 @@
       ngo_tinh: 9
   net:
   - 'on': talisman
-    dang:
-    - cong
     do: effect
     effect:
       kind: burn

@@ -13940,8 +13940,6 @@
       chance: 0.72
   net:
   - 'on': talisman
-    dang:
-    - cong
     do: effect
     effect:
       kind: burn

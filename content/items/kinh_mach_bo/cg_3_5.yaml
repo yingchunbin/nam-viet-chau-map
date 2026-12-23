@@ -631,7 +631,7 @@
       kinds:
       - burn
     bonusIf:
-      when: &id005
+      when: &id004
         targetShield: true
       add: 0.26
   bi_dong:
@@ -935,10 +935,8 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tử tiêu thần lôi chớp giật, khiến kình địch chao đảo trước uy thế Kết Đan. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: &id003
-    - cong
     do: effect
-    effect: &id004
+    effect: &id003
       kind: burn
       turns: 2
       ratio: 0.18
@@ -2714,7 +2712,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: &id007
+    effect: &id006
       kind: burn
       turns: 2
       ratio: 0.2
@@ -3974,9 +3972,8 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, lò luyện linh dẫn dắt luồng điện mang sức hủy diệt kinh người cuộn chảy khắp kinh mạch, tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: *id003
     do: effect
-    effect: *id004
+    effect: *id003
 - id: item.nam_viet_km3_dn_bang_1x1_0
   ten: Hàn Mai Thái Âm Điển
   icon: nam_viet_km_3_dn_bang_1x1_0.webp
@@ -4963,7 +4960,7 @@
     dang: cong
     scope: single
     bonusIf:
-      when: *id005
+      when: *id004
       add: 0.26
   bi_dong:
     chi_so:
@@ -6283,7 +6280,7 @@
     controlChance: 0.75
     controlTurns: 1
     bonusIf:
-      when: *id005
+      when: *id004
       add: 0.26
   bi_dong:
     chi_so:
@@ -6295,9 +6292,8 @@
   mo_ta: Truyền thừa pháp môn bậc Nguyên Anh lưu lại dấu ấn đèo Hải Vân sấm động, mỗi khi thi triển đều kéo theo tử tiêu thần lôi chớp giật vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: *id003
     do: effect
-    effect: *id004
+    effect: *id003
 - id: item.nam_viet_km4_loi_tieu_p4
   ten: Ngũ Lôi Chấn Đạo Chùy
   icon: nam_viet_km_4_loi_tieu_p4.webp
@@ -6388,7 +6384,7 @@
     dang: cong
     scope: single
     bonusIf:
-      when: &id006
+      when: &id005
         targetHpBelow: 0.6
       add: 0.26
   bi_dong:
@@ -7448,9 +7444,8 @@
   mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành món pháp khí, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể tỏa ra sức sống mãnh liệt giữa chốn tử địa lúc lâm nguy. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: *id003
     do: effect
-    effect: *id004
+    effect: *id003
 - id: item.nam_viet_km4_tam_tai_bo_p3
   ten: Anh Hư Tam Nguyên Mộc Linh Kinh
   icon: nam_viet_km_4_tam_tai_bo_p3.webp
@@ -7781,7 +7776,7 @@
     dang: cong
     scope: single
     bonusIf:
-      when: *id006
+      when: *id005
       add: 0.26
   bi_dong:
     chi_so:
@@ -10345,7 +10340,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: *id007
+    effect: *id006
 - id: item.nam_viet_km4_tam_kim_tho_hoa_0
   ten: Thần Phong Kiếm Điển
   icon: nam_viet_km_4_tam_kim_tho_hoa_0.webp
@@ -11297,7 +11292,7 @@
     controlChance: 0.8
     controlTurns: 1
     bonusIf:
-      when: *id005
+      when: *id004
       add: 0.26
   bi_dong:
     chi_so:
@@ -11667,9 +11662,8 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi mây đen Thần Tiêu, giúp người tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước phá vỡ huyễn cảnh và trấn nhiếp tà ma. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: *id003
     do: effect
-    effect: *id004
+    effect: *id003
 - id: item.nam_viet_km5_loi_tieu_p3
   ten: Tử Điện Chấn Hồn Chân Kinh
   icon: nam_viet_km_5_loi_tieu_p3.webp
@@ -12849,7 +12843,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: *id007
+    effect: *id006
 - id: item.nam_viet_km5_tam_tai_bo_p3
   ten: Bồ Đề Trường Sinh Dược Điển
   icon: nam_viet_km_5_tam_tai_bo_p3.webp
@@ -12991,7 +12985,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: *id007
+    effect: *id006
 - id: item.nam_viet_km5_mau_1x2_cp
   ten: Bách Thảo Ngọc Tủy Chân Kinh
   icon: nam_viet_km_5_mau_1x2_cp.webp
@@ -14622,9 +14616,8 @@
     do: nextUy
     ratio: 0.13
   - 'on': talisman
-    dang: *id003
     do: effect
-    effect: *id004
+    effect: *id003
 - id: item.nam_viet_km5_dn_hoa_1x3_1
   ten: Lưu Hỏa Xích Quang Luyện Pháp
   icon: nam_viet_km_5_dn_hoa_1x3_1.webp

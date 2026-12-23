@@ -1221,7 +1221,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id040
+  he: &id039
   - hoa
   - moc
   hinh:
@@ -1270,7 +1270,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id041
+  he: &id040
   - moc
   hinh: *id001
   tag:
@@ -1293,7 +1293,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id042
+  he: &id041
   - hoa
   hinh:
   - XXX
@@ -1322,7 +1322,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id044
+  he: &id043
   - thuy
   hinh: &id014
   - XXXXX
@@ -1359,7 +1359,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id045
+  he: &id044
   - thuy
   - phong
   hinh:
@@ -1400,7 +1400,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id046
+  he: &id045
   - phong
   hinh:
   - XXXX
@@ -1425,9 +1425,9 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id047
+  he: &id046
   - thuy
-  hinh: &id048
+  hinh: &id047
   - X
   - X
   tag:
@@ -1450,7 +1450,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id049
+  he: &id048
   - am
   hinh: &id012
   - XX
@@ -1490,7 +1490,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id050
+  he: &id049
   - am
   - moc
   hinh:
@@ -1526,7 +1526,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id051
+  he: &id050
   - moc
   hinh:
   - XXXX
@@ -1555,7 +1555,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id052
+  he: &id051
   - am
   hinh:
   - XXXX
@@ -1583,7 +1583,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id053
+  he: &id052
   - kim
   - loi
   hinh:
@@ -1636,7 +1636,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id054
+  he: &id053
   - kim
   - tho
   hinh:
@@ -1686,7 +1686,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id055
+  he: &id054
   - loi
   - tho
   hinh:
@@ -1721,7 +1721,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id056
+  he: &id055
   - kim
   hinh: *id003
   tag:
@@ -1751,7 +1751,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id057
+  he: &id056
   - kim
   - moc
   - thuy
@@ -1794,7 +1794,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id058
+  he: &id057
   - hoa
   - tho
   hinh:
@@ -1844,7 +1844,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id059
+  he: &id058
   - kim
   - hoa
   hinh:
@@ -1877,7 +1877,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id060
+  he: &id059
   - moc
   - thuy
   hinh:
@@ -1902,7 +1902,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id061
+  he: &id060
   - tho
   hinh:
   - .X.
@@ -1933,7 +1933,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id062
+  he: &id061
   - loi
   - phong
   hinh:
@@ -1967,7 +1967,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id063
+  he: &id062
   - bang
   - am
   hinh:
@@ -2013,7 +2013,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id064
+  he: &id063
   - loi
   - bang
   hinh:
@@ -2041,7 +2041,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id065
+  he: &id064
   - phong
   - am
   hinh:
@@ -2071,7 +2071,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id066
+  he: &id065
   - loi
   hinh: *id005
   tag:
@@ -2096,7 +2096,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id067
+  he: &id066
   - vo_sac
   hinh: *id006
   tag:
@@ -2140,7 +2140,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id068
+  he: &id067
   - vo_sac
   hinh: *id007
   tag:
@@ -2178,7 +2178,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id069
+  he: &id068
   - vo_sac
   hinh: *id008
   tag:
@@ -2201,7 +2201,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id070
+  he: &id069
   - vo_sac
   hinh:
   - XXX
@@ -2229,7 +2229,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id072
+  he: &id071
   - vo_sac
   hinh:
   - XXX
@@ -2266,7 +2266,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id073
+  he: &id072
   - kim
   - bang
   hinh:
@@ -2313,7 +2313,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id074
+  he: &id073
   - kim
   - phong
   hinh:
@@ -2353,7 +2353,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id075
+  he: &id074
   - bang
   - phong
   hinh:
@@ -2380,7 +2380,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id076
+  he: &id075
   - kim
   hinh: *id009
   tag:
@@ -2405,7 +2405,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id077
+  he: &id076
   - phong
   hinh:
   - XXXX
@@ -2434,7 +2434,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id078
+  he: &id077
   - tho
   - hoa
   hinh:
@@ -2472,7 +2472,7 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id079
+  he: &id078
   - tho
   - thuy
   hinh:
@@ -2523,7 +2523,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id080
+  he: &id079
   - hoa
   - thuy
   hinh:
@@ -2552,9 +2552,9 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id081
+  he: &id080
   - tho
-  hinh: &id071
+  hinh: &id070
   - XXXX
   tag:
   - the
@@ -2576,7 +2576,7 @@
   loai: cong_phap
   pham_cap: hu_pham
   canh_gioi: 6
-  he: &id082
+  he: &id081
   - thuy
   hinh:
   - XXXX
@@ -3052,7 +3052,7 @@
   canh_gioi: 6
   he:
   - vo_sac
-  hinh: &id087
+  hinh: &id086
   - XXX
   - X..
   - X..
@@ -3120,7 +3120,7 @@
   canh_gioi: 6
   he:
   - vo_sac
-  hinh: &id088
+  hinh: &id087
   - XXX
   - .X.
   - .X.
@@ -3191,7 +3191,7 @@
   canh_gioi: 6
   he:
   - vo_sac
-  hinh: &id085
+  hinh: &id084
   - .XX
   - XX.
   - .X.
@@ -3217,7 +3217,7 @@
   canh_gioi: 6
   he:
   - vo_sac
-  hinh: &id086
+  hinh: &id085
   - XXXX
   - .X..
   tag:
@@ -3571,10 +3571,8 @@
     do: shield
     ratio: 0.17
   - 'on': talisman
-    dang: &id038
-    - cong
     do: effect
-    effect: &id039
+    effect: &id038
       kind: burn
       turns: 2
       ratio: 0.18
@@ -5019,7 +5017,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: &id043
+    effect: &id042
       kind: burn
       turns: 2
       ratio: 0.2
@@ -7843,15 +7841,14 @@
     ratio: 0.15
     max: 3
   - 'on': talisman
-    dang: *id038
     do: effect
-    effect: *id039
+    effect: *id038
 - id: item.nam_viet_km7_chu_tuoc_dan_hoa_p2
   ten: Liệt Hỏa Trường Sinh Tháp
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id040
+  he: *id039
   hinh:
   - ABA
   - .B.
@@ -7898,7 +7895,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id041
+  he: *id040
   hinh: *id001
   tag:
   - y_dao
@@ -7926,7 +7923,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id042
+  he: *id041
   hinh:
   - .XX
   - XX.
@@ -7950,13 +7947,13 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: *id043
+    effect: *id042
 - id: item.nam_viet_km7_bach_long_hai_trieu_p1
   ten: Tứ Hải Lục
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id044
+  he: *id043
   hinh:
   - XXX
   - X.X
@@ -7993,7 +7990,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id045
+  he: *id044
   hinh:
   - ABAB
   - A...
@@ -8026,8 +8023,8 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id046
-  hinh: &id083
+  he: *id045
+  hinh: &id082
   - XXX
   - ..X
   tag:
@@ -8051,8 +8048,8 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id047
-  hinh: *id048
+  he: *id046
+  hinh: *id047
   tag:
   - thuy_phap
   - y_dao
@@ -8073,7 +8070,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id049
+  he: *id048
   hinh: *id012
   tag:
   - am_phap
@@ -8112,7 +8109,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id050
+  he: *id049
   hinh:
   - ABA
   - B.A
@@ -8147,8 +8144,8 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id051
-  hinh: &id084
+  he: *id050
+  hinh: &id083
   - .XX
   - XX.
   tag:
@@ -8174,7 +8171,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id052
+  he: *id051
   hinh:
   - XXX
   - ..X
@@ -8201,7 +8198,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id053
+  he: *id052
   hinh:
   - ABAB
   - A...
@@ -8245,7 +8242,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id054
+  he: *id053
   hinh:
   - ABA
   - B..
@@ -8293,7 +8290,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id055
+  he: *id054
   hinh:
   - ABA
   - .B.
@@ -8322,7 +8319,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id056
+  he: *id055
   hinh: *id003
   tag:
   - kiem
@@ -8356,7 +8353,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id057
+  he: *id056
   hinh:
   - .A.
   - BCA
@@ -8397,7 +8394,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id058
+  he: *id057
   hinh:
   - A.B
   - ABA
@@ -8444,7 +8441,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id059
+  he: *id058
   hinh:
   - ABA
   - B..
@@ -8468,7 +8465,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id060
+  he: *id059
   hinh:
   - ABA
   - ..B
@@ -8492,7 +8489,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id061
+  he: *id060
   hinh:
   - X
   - X
@@ -8517,7 +8514,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id062
+  he: *id061
   hinh:
   - ABABA
   tag:
@@ -8552,7 +8549,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id063
+  he: *id062
   hinh:
   - ABA
   - .B.
@@ -8597,7 +8594,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id064
+  he: *id063
   hinh:
   - AB.
   - .AB
@@ -8622,7 +8619,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id065
+  he: *id064
   hinh:
   - .AB
   - AB.
@@ -8648,7 +8645,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id066
+  he: *id065
   hinh: *id005
   tag:
   - loi_phap
@@ -8674,7 +8671,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id067
+  he: *id066
   hinh: *id006
   tag:
   - vo_sac
@@ -8709,7 +8706,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id068
+  he: *id067
   hinh: *id007
   tag:
   - vo_sac
@@ -8750,7 +8747,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id069
+  he: *id068
   hinh: *id008
   tag:
   - vo_sac
@@ -8775,8 +8772,8 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id070
-  hinh: *id071
+  he: *id069
+  hinh: *id070
   tag:
   - vo_sac
   - dao_phap
@@ -8800,7 +8797,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id072
+  he: *id071
   hinh:
   - XX..
   - .XX.
@@ -8826,7 +8823,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id073
+  he: *id072
   hinh:
   - ABAB
   - .A..
@@ -8867,7 +8864,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id074
+  he: *id073
   hinh:
   - ABA
   - B.A
@@ -8914,7 +8911,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id075
+  he: *id074
   hinh:
   - ABAB
   - A...
@@ -8948,7 +8945,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id076
+  he: *id075
   hinh: *id009
   tag:
   - kiem
@@ -8973,7 +8970,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id077
+  he: *id076
   hinh:
   - X.X
   - X.X
@@ -9002,7 +8999,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id078
+  he: *id077
   hinh:
   - ABA
   - B..
@@ -9043,7 +9040,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id079
+  he: *id078
   hinh:
   - AB
   - AB
@@ -9092,7 +9089,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id080
+  he: *id079
   hinh:
   - ABAB
   - .AB.
@@ -9120,7 +9117,7 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id081
+  he: *id080
   hinh:
   - XXX
   - XXX
@@ -9154,7 +9151,7 @@
   loai: cong_phap
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id082
+  he: *id081
   hinh:
   - XXX
   - .X.
@@ -9397,7 +9394,7 @@
   canh_gioi: 7
   he:
   - vo_sac
-  hinh: *id083
+  hinh: *id082
   tag:
   - vo_sac
   - dao_phap
@@ -9466,7 +9463,7 @@
   canh_gioi: 7
   he:
   - vo_sac
-  hinh: *id084
+  hinh: *id083
   tag:
   - vo_sac
   - dao_phap
@@ -9746,7 +9743,7 @@
   canh_gioi: 7
   he:
   - vo_sac
-  hinh: *id085
+  hinh: *id084
   tag:
   - vo_sac
   - dao_phap
@@ -9774,7 +9771,7 @@
   canh_gioi: 7
   he:
   - vo_sac
-  hinh: *id086
+  hinh: *id085
   tag:
   - vo_sac
   - dao_phap
@@ -10806,9 +10803,8 @@
       turns: 1
       chance: 0.7
   - 'on': talisman
-    dang: *id038
     do: effect
-    effect: *id039
+    effect: *id038
 - id: item.nam_viet_km7_loi_bang_am_i_4_104
   ten: Hỗn Hợp Cửu Tiêu Chân Kinh
   loai: cong_phap
@@ -11358,7 +11354,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: *id043
+    effect: *id042
 - id: item.nam_viet_km7_tho_loi_bang_q_5_118
   ten: Quy Nhất Hậu Thổ Bí Yếu
   loai: cong_phap
@@ -13992,7 +13988,7 @@
   pham_cap: tien_pham
   canh_gioi: 8
   he: *id027
-  hinh: *id084
+  hinh: *id083
   tag:
   - bang_phap
   - kiem
@@ -14094,7 +14090,7 @@
   pham_cap: tien_pham
   canh_gioi: 8
   he: *id030
-  hinh: *id085
+  hinh: *id084
   tag:
   - am_phap
   - quy
@@ -14373,7 +14369,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id040
+  he: *id039
   hinh:
   - ABA
   - .B.
@@ -14418,7 +14414,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id041
+  he: *id040
   hinh:
   - XXXX
   - .XX.
@@ -14445,8 +14441,8 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id042
-  hinh: &id089
+  he: *id041
+  hinh: &id088
   - XX
   tag:
   - hoa_phap
@@ -14474,7 +14470,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id044
+  he: *id043
   hinh: *id014
   tag:
   - thuy_phap
@@ -14509,7 +14505,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id045
+  he: *id044
   hinh:
   - ABAB
   - A...
@@ -14546,8 +14542,8 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id046
-  hinh: *id083
+  he: *id045
+  hinh: *id082
   tag:
   - phong_phap
   - kiem
@@ -14572,7 +14568,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id047
+  he: *id046
   hinh:
   - XXX
   - XXX
@@ -14598,7 +14594,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id049
+  he: *id048
   hinh: *id012
   tag:
   - am_phap
@@ -14629,7 +14625,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id050
+  he: *id049
   hinh:
   - .AB
   - AB.
@@ -14661,7 +14657,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id051
+  he: *id050
   hinh:
   - XXX
   - XXX
@@ -14689,7 +14685,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id052
+  he: *id051
   hinh:
   - XX
   - .X
@@ -14713,7 +14709,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id053
+  he: *id052
   hinh:
   - ABAB
   - A...
@@ -14754,7 +14750,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id054
+  he: *id053
   hinh:
   - ABA
   - B..
@@ -14804,7 +14800,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id055
+  he: *id054
   hinh:
   - ABA
   - .B.
@@ -14831,7 +14827,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id056
+  he: *id055
   hinh: *id003
   tag:
   - kiem
@@ -14856,7 +14852,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id057
+  he: *id056
   hinh:
   - ABC
   - A.B
@@ -14894,7 +14890,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id058
+  he: *id057
   hinh:
   - A.B
   - ABA
@@ -14944,7 +14940,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id059
+  he: *id058
   hinh:
   - ABA
   - B..
@@ -14973,7 +14969,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id060
+  he: *id059
   hinh:
   - ABAB
   - .AB.
@@ -15006,7 +15002,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id061
+  he: *id060
   hinh:
   - .X.
   - XXX
@@ -15035,7 +15031,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id062
+  he: *id061
   hinh:
   - ABABA
   tag:
@@ -15070,7 +15066,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id063
+  he: *id062
   hinh:
   - ABA
   - .B.
@@ -15118,7 +15114,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id064
+  he: *id063
   hinh:
   - AB.
   - .AB
@@ -15151,7 +15147,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id065
+  he: *id064
   hinh:
   - ABA
   - BAB
@@ -15178,7 +15174,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id066
+  he: *id065
   hinh: *id005
   tag:
   - loi_phap
@@ -15206,7 +15202,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id067
+  he: *id066
   hinh: *id006
   tag:
   - vo_sac
@@ -15241,7 +15237,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id068
+  he: *id067
   hinh: *id007
   tag:
   - vo_sac
@@ -15274,7 +15270,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id069
+  he: *id068
   hinh:
   - XXXX
   - .XX.
@@ -15299,7 +15295,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id070
+  he: *id069
   hinh:
   - XXX
   - XXX
@@ -15324,7 +15320,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id072
+  he: *id071
   hinh:
   - XXX
   - XXX
@@ -15352,7 +15348,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id073
+  he: *id072
   hinh:
   - ABA
   - B.A
@@ -15398,7 +15394,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id074
+  he: *id073
   hinh:
   - AB
   - AB
@@ -15438,7 +15434,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id075
+  he: *id074
   hinh:
   - ABAB
   - A...
@@ -15464,7 +15460,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id076
+  he: *id075
   hinh: *id009
   tag:
   - kiem
@@ -15488,7 +15484,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id077
+  he: *id076
   hinh:
   - .XX
   - XX.
@@ -15514,7 +15510,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id078
+  he: *id077
   hinh:
   - ABA
   - B.A
@@ -15570,7 +15566,7 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id079
+  he: *id078
   hinh:
   - AB
   - AB
@@ -15619,7 +15615,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id080
+  he: *id079
   hinh:
   - ABA
   - .B.
@@ -15643,8 +15639,8 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id081
-  hinh: *id071
+  he: *id080
+  hinh: *id070
   tag:
   - the
   - tran_phap
@@ -15668,7 +15664,7 @@
   loai: cong_phap
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id082
+  he: *id081
   hinh:
   - XXX
   - .X.
@@ -15912,7 +15908,7 @@
   canh_gioi: 8
   he:
   - vo_sac
-  hinh: *id083
+  hinh: *id082
   tag:
   - vo_sac
   - dao_phap
@@ -15977,7 +15973,7 @@
   canh_gioi: 8
   he:
   - vo_sac
-  hinh: *id084
+  hinh: *id083
   tag:
   - vo_sac
   - dao_phap
@@ -16120,7 +16116,7 @@
   canh_gioi: 8
   he:
   - vo_sac
-  hinh: *id087
+  hinh: *id086
   tag:
   - vo_sac
   - dao_phap
@@ -16178,7 +16174,7 @@
   canh_gioi: 8
   he:
   - vo_sac
-  hinh: *id088
+  hinh: *id087
   tag:
   - vo_sac
   - dao_phap
@@ -16254,7 +16250,7 @@
   canh_gioi: 8
   he:
   - vo_sac
-  hinh: *id085
+  hinh: *id084
   tag:
   - vo_sac
   - dao_phap
@@ -16277,7 +16273,7 @@
   canh_gioi: 8
   he:
   - vo_sac
-  hinh: *id086
+  hinh: *id085
   tag:
   - vo_sac
   - dao_phap
@@ -16766,7 +16762,7 @@
   - 'on': talismanMark
     do: effect
     to: otherFoe
-    effect: *id043
+    effect: *id042
 - id: item.nam_viet_km8_bang_phong_2x1_90
   ten: Ngọc Tuyết Lục
   loai: cong_phap
@@ -18545,7 +18541,7 @@
   canh_gioi: 8
   he:
   - phong
-  hinh: *id085
+  hinh: *id084
   tag:
   - phong_phap
   - kiem
@@ -18692,7 +18688,7 @@
   canh_gioi: 8
   he:
   - moc
-  hinh: *id089
+  hinh: *id088
   tag:
   - y_dao
   - doc
@@ -19087,7 +19083,7 @@
   canh_gioi: 8
   he:
   - tho
-  hinh: *id089
+  hinh: *id088
   tag:
   - the
   - tran_phap
@@ -19500,7 +19496,7 @@
   canh_gioi: 8
   he:
   - phong
-  hinh: *id089
+  hinh: *id088
   tag:
   - phong_phap
   - kiem

@@ -9,6 +9,11 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.19]
+
+### Sửa lỗi
+- **Hoàn thiện `14` dòng nội tại kích hoạt khi dùng phù lục**: gỡ điều kiện lọc dạng chiêu thừa trên `14` công pháp, pháp khí và dị bảo (*Hoàng Kim*, *Nam Hải Chân Hỏa* và các mảnh *kinh mạch*) để tương thích trọn vẹn khi tải bản đồ trên bản mới nhất.
+
 ## [1.7.18]
 
 ### Sửa lỗi

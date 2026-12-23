@@ -104,7 +104,7 @@
   canh_gioi: 4
   he:
   - hoa
-  hinh: &id010
+  hinh: &id009
   - XX
   - X.
   tag:
@@ -139,7 +139,7 @@
   canh_gioi: 4
   he:
   - moc
-  hinh: &id009
+  hinh: &id008
   - XXX
   - .X.
   tag:
@@ -886,10 +886,8 @@
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Viêm Hoàng Đan Đạo Chân Giải, hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân liền bừng phát dữ dội. Vận chuyển chiêu thức Viêm Hoàng Phần Thiên, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: &id007
-    - cong
     do: effect
-    effect: &id008
+    effect: &id007
       kind: burn
       turns: 2
       ratio: 0.18
@@ -945,9 +943,8 @@
   mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Chí Dương Đan Tâm Đại Pháp, ngọn địa hỏa rực cháy bừng bừng không tắt liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': talisman
-    dang: *id007
     do: effect
-    effect: *id008
+    effect: *id007
 - id: item.nam_viet_km_r2a_30
   ten: Tiên Thiên Thanh Mộc Đan Kinh
   loai: cong_phap
@@ -1249,7 +1246,7 @@
   canh_gioi: 4
   he:
   - am
-  hinh: *id009
+  hinh: *id008
   tag:
   - doc
   - km_cg4
@@ -1535,7 +1532,7 @@
   canh_gioi: 8
   he:
   - moc
-  hinh: *id010
+  hinh: *id009
   tag:
   - doc
   - km_cg8
