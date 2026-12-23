@@ -15,7 +15,8 @@
     toc_do: 0.03
     ho_the: 0.039
   gia: 1000
-  mo_ta: Thanh kiếm thép rèn từ mảnh cọc Bạch Đằng, mũi kiếm sắc lạnh khí sông. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Thanh kiếm thép rèn từ mảnh cọc Bạch Đằng, mũi kiếm sắc lạnh khí sông. [Độc
+    quyền Chiến Trường Bạch Đằng · Trúc Cơ]
   net:
   - 'on': cast
     do: nextUy
@@ -40,7 +41,8 @@
   bi_dong:
     toc_do: 0.16
   gia: 1000
-  mo_ta: Hộ tâm phiến của Thủy Doanh Đại Việt, khắc thủy văn chắn sát chiêu. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Hộ tâm phiến của Thủy Doanh Đại Việt, khắc thủy văn chắn sát chiêu. [Độc
+    quyền Chiến Trường Bạch Đằng · Trúc Cơ]
   net:
   - 'on': hit
     do: heal
@@ -67,7 +69,8 @@
   bi_dong:
     toc_do: 0.34
   gia: 1000
-  mo_ta: Khẩu quyết thủy chiến sơ truyền, dẫn hơi sông tụ thành kiếm khí. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Khẩu quyết thủy chiến sơ truyền, dẫn hơi sông tụ thành kiếm khí. [Độc quyền
+    Chiến Trường Bạch Đằng · Trúc Cơ]
   net:
   - 'on': edictBroken
     do: spirit
@@ -85,7 +88,8 @@
       nam: 0.4
       he_so: 1.35
   gia: 850
-  mo_ta: Đan dược cấp phát tại Quân Nhu Doanh, giúp phục hồi chân nguyên nhanh chóng. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Đan dược cấp phát tại Quân Nhu Doanh, giúp phục hồi chân nguyên nhanh chóng.
+    [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -104,7 +108,8 @@
       nam: 3
   gia: 880
   icon: nv_icon_018.webp
-  mo_ta: Viên đan đỏ sẫm giữ vững tâm mạch giữa làn mưa tên tên lửa. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Viên đan đỏ sẫm giữ vững tâm mạch giữa làn mưa tên tên lửa. [Độc quyền Chiến
+    Trường Bạch Đằng · Trúc Cơ]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -119,7 +124,8 @@
   - do_duong: 3
   gia: 540
   icon: nv_icon_057.webp
-  mo_ta: Phù lục khắc ấn thủy quân, bung màn nước chống đỡ một đòn hiểm. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Phù lục khắc ấn thủy quân, bung màn nước chống đỡ một đòn hiểm. [Độc quyền
+    Chiến Trường Bạch Đằng · Trúc Cơ]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -132,7 +138,8 @@
   - chi_khai_bao
   - chien_truong
   gia: 352
-  mo_ta: Lõi gỗ lim ngâm nước mặn trăm năm dưới bãi cọc, rắn như huyền thiết. [Độc quyền Chiến Trường Bạch Đằng · Trúc Cơ]
+  mo_ta: Lõi gỗ lim ngâm nước mặn trăm năm dưới bãi cọc, rắn như huyền thiết. [Độc
+    quyền Chiến Trường Bạch Đằng · Trúc Cơ]
 - id: item.nam_viet_bt_ket_dan_pha_hai_dao
   ten: Phá Hải Chiến Đao
   loai: phap_khi
@@ -172,7 +179,8 @@
       can_cot: 2
       than_phap: 1
   gia: 2600
-  mo_ta: Đại đao thủy chiến rèn nơi cửa biển, mỗi đường vung dấy lên sóng bạc. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Đại đao thủy chiến rèn nơi cửa biển, mỗi đường vung dấy lên sóng bạc. [Độc
+    quyền Chiến Trường Bạch Đằng · Kết Đan]
   vu_khi: dao
   net:
   - 'on': detonate
@@ -202,7 +210,8 @@
     ho_the: 0.055
     phap_luc: 0.12
   gia: 3390
-  mo_ta: Tấm thuẫn đồng cổ khắc hoa văn sóng lớn, chuyên chặn hải thú xung kích. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Tấm thuẫn đồng cổ khắc hoa văn sóng lớn, chuyên chặn hải thú xung kích. [Độc
+    quyền Chiến Trường Bạch Đằng · Kết Đan]
   linh_luc: 2.55
   net:
   - 'on': edictBroken
@@ -242,7 +251,8 @@
       can_cot: 3
     khi_huyet: 0.061
   gia: 2560
-  mo_ta: Bí lục hành binh trên sông nước, tăng mạnh sát lực liên kích. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Bí lục hành binh trên sông nước, tăng mạnh sát lực liên kích. [Độc quyền
+    Chiến Trường Bạch Đằng · Kết Đan]
   net:
   - 'on': hit
     own: true
@@ -261,7 +271,8 @@
       ngo_tinh: 4
       dao_tam: 5
   gia: 2400
-  mo_ta: Linh đan trợ chiến Kết Đan kỳ, bùng cháy khí huyết áp chế hàn khí biển. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Linh đan trợ chiến Kết Đan kỳ, bùng cháy khí huyết áp chế hàn khí biển. [Độc
+    quyền Chiến Trường Bạch Đằng · Kết Đan]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -279,7 +290,8 @@
       ngo_tinh: 3
   gia: 2800
   icon: nv_icon_026.webp
-  mo_ta: Đan dược dưỡng thần giữa chiến trường, ổn định thần thức trước sát khí. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Đan dược dưỡng thần giữa chiến trường, ổn định thần thức trước sát khí. [Độc
+    quyền Chiến Trường Bạch Đằng · Kết Đan]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -295,7 +307,8 @@
     khong_che: 1
   gia: 1900
   icon: nv_icon_065.webp
-  mo_ta: Lá bùa vẽ hình thủy long đạp sóng, giảm chấn động từ địch thủ. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Lá bùa vẽ hình thủy long đạp sóng, giảm chấn động từ địch thủ. [Độc quyền
+    Chiến Trường Bạch Đằng · Kết Đan]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -308,7 +321,8 @@
   - chi_khai_bao
   - chien_truong
   gia: 1240
-  mo_ta: Vảy giao long kết tinh từ đáy vịnh Nam Hải, quý giá để luyện giáp. [Độc quyền Chiến Trường Bạch Đằng · Kết Đan]
+  mo_ta: Vảy giao long kết tinh từ đáy vịnh Nam Hải, quý giá để luyện giáp. [Độc quyền
+    Chiến Trường Bạch Đằng · Kết Đan]
 - id: item.nam_viet_bt_nguyen_anh_dinh_hai_thuong
   ten: Định Hải Ngân Thương
   loai: phap_khi
@@ -321,7 +335,8 @@
   tag:
   - chi_khai_bao
   - chien_truong
-  mo_ta: Trường thương bạc của Đô Đốc Đại Việt, đâm ra xuyên thủng hộ thuẫn. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Trường thương bạc của Đô Đốc Đại Việt, đâm ra xuyên thủng hộ thuẫn. [Độc
+    quyền Chiến Trường Bạch Đằng · Nguyên Anh]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -357,7 +372,8 @@
     ho_the: 0.079
     phap_luc: 0.14
   gia: 8110
-  mo_ta: Chiến giáp khảm mai rùa cổ Nam Hải, phòng ngự kiên cố trước quần chiến. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Chiến giáp khảm mai rùa cổ Nam Hải, phòng ngự kiên cố trước quần chiến. [Độc
+    quyền Chiến Trường Bạch Đằng · Nguyên Anh]
   net:
   - 'on': allyStruck
     do: shield
@@ -394,7 +410,8 @@
       than_phap: 4
     an_tuc: 0.3
   gia: 7150
-  mo_ta: Công pháp nội doanh Nguyên Anh, hội tụ sát ý thành long hình hộ thân. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Công pháp nội doanh Nguyên Anh, hội tụ sát ý thành long hình hộ thân. [Độc
+    quyền Chiến Trường Bạch Đằng · Nguyên Anh]
   net:
   - 'on': breakShield
     do: nextUy
@@ -412,7 +429,8 @@
       than_thuc: 6
       dao_tam: 4
   gia: 6800
-  mo_ta: Linh đan bậc Nguyên Anh, tăng cường thể phách trong cuộc chiến dài hơi. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Linh đan bậc Nguyên Anh, tăng cường thể phách trong cuộc chiến dài hơi. [Độc
+    quyền Chiến Trường Bạch Đằng · Nguyên Anh]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -432,7 +450,8 @@
       nam: 1.0
       he_so: 1.5
   gia: 7500
-  mo_ta: Đan dược thanh tâm hiếm có, giữ nguyên anh vững chắc trước ma âm. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Đan dược thanh tâm hiếm có, giữ nguyên anh vững chắc trước ma âm. [Độc quyền
+    Chiến Trường Bạch Đằng · Nguyên Anh]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -448,7 +467,8 @@
     thuan: 0.35
   gia: 4200
   icon: nv_icon_067.webp
-  mo_ta: Đạo phù phong ấn mặt nước, hạn chế thân pháp kẻ địch. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Đạo phù phong ấn mặt nước, hạn chế thân pháp kẻ địch. [Độc quyền Chiến Trường
+    Bạch Đằng · Nguyên Anh]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -461,7 +481,8 @@
   - chi_khai_bao
   - chien_truong
   gia: 3000
-  mo_ta: Phôi sắt trầm đáy sông Bạch Đằng, nền tảng đúc quân ấn bản mệnh. [Độc quyền Chiến Trường Bạch Đằng · Nguyên Anh]
+  mo_ta: Phôi sắt trầm đáy sông Bạch Đằng, nền tảng đúc quân ấn bản mệnh. [Độc quyền
+    Chiến Trường Bạch Đằng · Nguyên Anh]
 - id: item.nam_viet_bt_hoa_than_nhu_hai_kiem
   ten: Nộ Hải Trảm Long Kiếm
   loai: phap_khi
@@ -483,7 +504,8 @@
     khi_huyet: 0.208
     ho_the: 0.122
   gia: 24060
-  mo_ta: Bảo kiếm chém giao trên sóng dữ, tỏa kiếm khí lạnh thấu xương. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Bảo kiếm chém giao trên sóng dữ, tỏa kiếm khí lạnh thấu xương. [Độc quyền
+    Chiến Trường Bạch Đằng · Hóa Thần]
   net:
   - 'on': markTriggered
     do: spirit
@@ -520,7 +542,8 @@
         ownFormation: sat
       add: 0.22
   gia: 27000
-  mo_ta: Tiểu chung đồng cổ ngân vang khắp thủy doanh, hóa giải kình lực mạnh. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Tiểu chung đồng cổ ngân vang khắp thủy doanh, hóa giải kình lực mạnh. [Độc
+    quyền Chiến Trường Bạch Đằng · Hóa Thần]
   bi_dong:
     chi_so:
       than_thuc: 6
@@ -544,7 +567,8 @@
       khi_van: 2
     khi_huyet: 0.1
   gia: 21420
-  mo_ta: Tâm pháp Hóa Thần rút từ đại trận Bạch Đằng, công thủ chuyển hóa linh hoạt. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Tâm pháp Hóa Thần rút từ đại trận Bạch Đằng, công thủ chuyển hóa linh hoạt.
+    [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
   net:
   - 'on': cast
     do: nextUy
@@ -564,7 +588,8 @@
     ti_le: 0.18
     tam_ma: 5
   gia: 30000
-  mo_ta: Đan dược trân phẩm Quân Nhu, bồi bổ nguyên thần sau đại chiến. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Đan dược trân phẩm Quân Nhu, bồi bổ nguyên thần sau đại chiến. [Độc quyền
+    Chiến Trường Bạch Đằng · Hóa Thần]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -576,7 +601,8 @@
   he:
   - phong
   gia: 30000
-  mo_ta: Linh đan hóa giải nội thương thủy lôi, phục hồi nhanh chân nguyên. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Linh đan hóa giải nội thương thủy lôi, phục hồi nhanh chân nguyên. [Độc quyền
+    Chiến Trường Bạch Đằng · Hóa Thần]
   dot_pha:
     canh_gioi: 6
     ti_le: 0.22
@@ -597,7 +623,8 @@
       uy: 1.0
       dang: khong_che
   gia: 20000
-  mo_ta: Phù lục mượn thiên lôi giáng xuống mặt biển, uy lực kinh người. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Phù lục mượn thiên lôi giáng xuống mặt biển, uy lực kinh người. [Độc quyền
+    Chiến Trường Bạch Đằng · Hóa Thần]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -610,7 +637,8 @@
   - chi_khai_bao
   - chien_truong
   gia: 11000
-  mo_ta: Tinh hồn ngưng tụ của giao vương chiến trường, vật liệu luyện binh tối thượng. [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
+  mo_ta: Tinh hồn ngưng tụ của giao vương chiến trường, vật liệu luyện binh tối thượng.
+    [Độc quyền Chiến Trường Bạch Đằng · Hóa Thần]
 - id: item.nam_viet_bt_luyen_hu_tran_bac_kich
   ten: Trấn Bắc Đô Đốc Kích
   loai: phap_khi
@@ -646,7 +674,8 @@
       can_cot: 5
       than_phap: 4
     khi_huyet: 0.233
-  mo_ta: Phương thiên kích của thống lĩnh thủy quân Luyện Hư, thế đánh áp đảo vạn quân. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Phương thiên kích của thống lĩnh thủy quân Luyện Hư, thế đánh áp đảo vạn
+    quân. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
   net:
   - 'on': hit
     own: true
@@ -658,6 +687,7 @@
       turns: 2
       ratio: 0.21
       chance: 0.63
+      mark: phong_an
 - id: item.nam_viet_bt_luyen_hu_hai_nhan_kinh
   ten: Hải Nhãn Chiếu Hồn Kính
   loai: phap_khi
@@ -680,7 +710,8 @@
     chi_so:
       dao_tam: 4
       can_cot: 4
-  mo_ta: Bảo kính soi thấu hư ảnh trên biển, phản chấn đòn tấn công tinh thần. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Bảo kính soi thấu hư ảnh trên biển, phản chấn đòn tấn công tinh thần. [Độc
+    quyền Chiến Trường Bạch Đằng · Luyện Hư]
   net:
   - 'on': hit
     do: shield
@@ -709,7 +740,8 @@
       than_phap: 2
     toc_do: 1.24
     khi_huyet: 0.122
-  mo_ta: Bí điển chiến trận Luyện Hư, rèn luyện sát ý bất khuất qua trăm trận. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Bí điển chiến trận Luyện Hư, rèn luyện sát ý bất khuất qua trăm trận. [Độc
+    quyền Chiến Trường Bạch Đằng · Luyện Hư]
   net:
   - 'on': hit
     when:
@@ -718,7 +750,7 @@
     effect:
       kind: chill
       turns: 2
-      ratio: 0.21
+      ratio: 0.15
       chance: 0.68
   - 'on': kill
     do: moveMark
@@ -731,7 +763,8 @@
   he:
   - hoa
   gia: 60000
-  mo_ta: Thánh đan độc bản Quân Nhu Doanh, giúp Luyện Hư tu sĩ đột phá bình cảnh. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Thánh đan độc bản Quân Nhu Doanh, giúp Luyện Hư tu sĩ đột phá bình cảnh.
+    [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
   dung:
   - heal: 4
   tran:
@@ -749,7 +782,8 @@
   - kim
   - tho
   gia: 63000
-  mo_ta: Đan dược tinh luyện từ linh tủy chín biển, đại bổ nguyên thần. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Đan dược tinh luyện từ linh tủy chín biển, đại bổ nguyên thần. [Độc quyền
+    Chiến Trường Bạch Đằng · Luyện Hư]
   dung:
   - stat:
       can_cot: 7
@@ -779,7 +813,8 @@
         ratio: 0.25
         chance: 1.0
   gia: 56500
-  mo_ta: Phù lục thượng phẩm do Quốc Sư ban thưởng, hộ trì thần hồn lúc hiểm nguy. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Phù lục thượng phẩm do Quốc Sư ban thưởng, hộ trì thần hồn lúc hiểm nguy.
+    [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -797,7 +832,8 @@
   - chi_khai_bao
   - chien_truong
   gia: 54000
-  mo_ta: Đá thiên cương ngâm đáy Nam Hải ngàn năm, chỉ xuất hiện sau đại chiến. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
+  mo_ta: Đá thiên cương ngâm đáy Nam Hải ngàn năm, chỉ xuất hiện sau đại chiến. [Độc
+    quyền Chiến Trường Bạch Đằng · Luyện Hư]
 - id: item.nam_viet_bt_hop_the_kinh_long_kiem
   ten: Kình Long Đoạn Hải Kiếm
   loai: phap_khi
@@ -821,7 +857,8 @@
     ho_the: 0.16
     khi_huyet: 0.301
     an_tuc: 0.21
-  mo_ta: Thần kiếm Hợp Thể từng chém đứt sóng thần, uy chấn cả hai bờ Đại Việt – Nam Hải. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Thần kiếm Hợp Thể từng chém đứt sóng thần, uy chấn cả hai bờ Đại Việt – Nam
+    Hải. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
   linh_luc: 11
   net:
   - 'on': eyeStruck
@@ -864,7 +901,8 @@
       dao_tam: 9
       than_thuc: 5
     ho_the: 0.151
-  mo_ta: Bảo ấn hợp kim đồng thiêng và hải ngọc, mang khí vận hộ quốc. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Bảo ấn hợp kim đồng thiêng và hải ngọc, mang khí vận hộ quốc. [Độc quyền
+    Chiến Trường Bạch Đằng · Hợp Thể]
   net:
   - 'on': hit
     own: true
@@ -899,7 +937,8 @@
       than_thuc: 7
       dao_tam: 9
     khang_tam_ma: 0.08
-  mo_ta: Đạo điển quân cơ Hợp Thể, lấy ý niệm điều phối sát khí như muôn binh. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Đạo điển quân cơ Hợp Thể, lấy ý niệm điều phối sát khí như muôn binh. [Độc
+    quyền Chiến Trường Bạch Đằng · Hợp Thể]
   net:
   - 'on': eyeStruck
     do: damage
@@ -915,7 +954,8 @@
   - thuy
   - am
   gia: 80000
-  mo_ta: Đan dược cấp Hợp Thể luyện từ tinh hoa chiến trường cổ. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Đan dược cấp Hợp Thể luyện từ tinh hoa chiến trường cổ. [Độc quyền Chiến
+    Trường Bạch Đằng · Hợp Thể]
   dung:
   - stat:
       khi_van: 12
@@ -931,7 +971,8 @@
   - tho
   - moc
   gia: 85000
-  mo_ta: Linh đan cực hiếm giữ vững đạo tâm trước thiên kiếp. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Linh đan cực hiếm giữ vững đạo tâm trước thiên kiếp. [Độc quyền Chiến Trường
+    Bạch Đằng · Hợp Thể]
   dung:
   - tho_nguyen: 550
   - stat:
@@ -956,7 +997,8 @@
       controlTurns: 2
       controlChance: 0.85
   gia: 80000
-  mo_ta: Đạo phù cao giai khóa chặt linh lực xung quanh người dùng. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Đạo phù cao giai khóa chặt linh lực xung quanh người dùng. [Độc quyền Chiến
+    Trường Bạch Đằng · Hợp Thể]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -973,7 +1015,8 @@
   - chi_khai_bao
   - chien_truong
   gia: 80000
-  mo_ta: Tinh tủy rồng biển thượng cổ, vật báu duy nhất đổi bằng Chiến Công. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
+  mo_ta: Tinh tủy rồng biển thượng cổ, vật báu duy nhất đổi bằng Chiến Công. [Độc
+    quyền Chiến Trường Bạch Đằng · Hợp Thể]
 - id: item.nam_viet_bt_dai_thua_bach_dang_kiem
   ten: Bạch Đằng Chiến Thần Kiếm
   loai: phap_khi
@@ -1012,7 +1055,8 @@
     ho_the: 0.184
     vu_khi_uy:
       kiem: 0.22
-  mo_ta: Tuyệt thế thần binh chỉ dành cho Chiến Thần Bạch Đằng, một kiếm xé đôi trời biển. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Tuyệt thế thần binh chỉ dành cho Chiến Thần Bạch Đằng, một kiếm xé đôi trời
+    biển. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
 - id: item.nam_viet_bt_dai_thua_trung_hung_an
   ten: Trùng Hưng Trấn Thế Ấn
   loai: phap_khi
@@ -1048,7 +1092,8 @@
       can_cot: 13
       dao_tam: 8
     ho_the: 0.185
-  mo_ta: Chí bảo trấn quốc khắc dấu chiến công bất hủ qua muôn đời. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Chí bảo trấn quốc khắc dấu chiến công bất hủ qua muôn đời. [Độc quyền Chiến
+    Trường Bạch Đằng · Đại Thừa]
   vu_khi: dao
   net:
   - 'on': turnStart
@@ -1083,7 +1128,8 @@
     chi_so:
       can_cot: 8
       dao_tam: 8
-  mo_ta: Tiên phẩm công pháp kết tinh từ tinh hoa võ lâm và đạo gia Nam Việt. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Tiên phẩm công pháp kết tinh từ tinh hoa võ lâm và đạo gia Nam Việt. [Độc
+    quyền Chiến Trường Bạch Đằng · Đại Thừa]
   net:
   - 'on': kill
     do: moveMark
@@ -1097,7 +1143,8 @@
   - kim
   - loi
   gia: 379000
-  mo_ta: Tiên đan độc bản Quân Nhu Doanh, trợ lực Đại Thừa chạm ngưỡng phi thăng. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Tiên đan độc bản Quân Nhu Doanh, trợ lực Đại Thừa chạm ngưỡng phi thăng.
+    [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
   tran:
     bao_phat: 0.8
     khi_huyet: 0.6
@@ -1117,7 +1164,8 @@
   he:
   - tho
   gia: 396000
-  mo_ta: Linh đan gột rửa mọi tâm ma sát nghiệp tích tụ trên chiến trường. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Linh đan gột rửa mọi tâm ma sát nghiệp tích tụ trên chiến trường. [Độc quyền
+    Chiến Trường Bạch Đằng · Đại Thừa]
   dung:
   - stat:
       khi_van: 18
@@ -1146,7 +1194,8 @@
         kinds:
         - burn
   gia: 387000
-  mo_ta: Tiên phù độc tôn khắc ấn Chiến Thần, bùng nổ hộ thể khi sinh tử cận kề. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Tiên phù độc tôn khắc ấn Chiến Thần, bùng nổ hộ thể khi sinh tử cận kề. [Độc
+    quyền Chiến Trường Bạch Đằng · Đại Thừa]
   tag:
   - chi_khai_bao
   - chien_truong
@@ -1164,4 +1213,5 @@
   - chi_khai_bao
   - chien_truong
   gia: 421000
-  mo_ta: Tinh hạch chiến hồn kết tụ từ trống đồng cổ đại, chìa khóa đúc chí bảo. [Độc quyền Chiến Trường Bạch Đằng · Đại Thừa]
+  mo_ta: Tinh hạch chiến hồn kết tụ từ trống đồng cổ đại, chìa khóa đúc chí bảo. [Độc
+    quyền Chiến Trường Bạch Đằng · Đại Thừa]

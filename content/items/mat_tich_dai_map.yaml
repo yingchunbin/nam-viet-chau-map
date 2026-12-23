@@ -37,7 +37,8 @@
       can_cot: 2
       dao_tam: 1
   gia: 2750
-  mo_ta: Mật tịch cổ truyền nơi cố đô Hoa Lư, lấy thế rồng cuộn đá núi làm gốc, quyền kình nặng tựa Thái Sơn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mật tịch cổ truyền nơi cố đô Hoa Lư, lấy thế rồng cuộn đá núi làm gốc, quyền
+    kình nặng tựa Thái Sơn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_dm_tq_hoa_lu_long_quyen
   ten: 'Tàn Quyển: Hoa Lư Long Quyền Phổ'
   loai: nguyen_lieu
@@ -47,7 +48,10 @@
   - mat_tich
   - tan_quyen
   gia: 1100
-  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Hoa Lư Long Quyền Phổ, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Hoa Lư Long Quyền Phổ, rơi từ các
+    cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1
+    Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_dm_mt_u_minh_doc_kinh
   ten: U Minh Độc Chướng Kinh
   loai: cong_phap
@@ -88,7 +92,8 @@
       than_phap: 3
       than_thuc: 1
   gia: 6900
-  mo_ta: Tâm pháp cổ sư vùng Rừng Sác U Minh, luyện hóa chướng khí đầm lầy thành ám khí vô ảnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tâm pháp cổ sư vùng Rừng Sác U Minh, luyện hóa chướng khí đầm lầy thành ám
+    khí vô ảnh. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
 - id: item.nam_viet_dm_tq_u_minh_doc_kinh
   ten: 'Tàn Quyển: U Minh Độc Chướng Kinh'
@@ -99,7 +104,10 @@
   - mat_tich
   - tan_quyen
   gia: 3000
-  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của U Minh Độc Chướng Kinh, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của U Minh Độc Chướng Kinh, rơi từ
+    các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng
+    1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_dm_mt_lang_biang_tuyet_kiem
   ten: Lang Biang Tuyết Lĩnh Kiếm Quyết
   loai: cong_phap
@@ -139,7 +147,8 @@
       than_phap: 5
       than_thuc: 3
   gia: 64000
-  mo_ta: Kiếm quyết lưu truyền trên đỉnh Lang Biang tuyết phủ, kiếm khí lạnh buốt cuốn theo gió đại ngàn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Kiếm quyết lưu truyền trên đỉnh Lang Biang tuyết phủ, kiếm khí lạnh buốt
+    cuốn theo gió đại ngàn. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': hit
@@ -150,7 +159,7 @@
     effect:
       kind: chill
       turns: 2
-      ratio: 0.21
+      ratio: 0.15
       chance: 0.64
 - id: item.nam_viet_dm_tq_lang_biang_tuyet_kiem
   ten: 'Tàn Quyển: Lang Biang Tuyết Lĩnh Kiếm Quyết'
@@ -161,7 +170,10 @@
   - mat_tich
   - tan_quyen
   gia: 25600
-  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Lang Biang Tuyết Lĩnh Kiếm Quyết, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Lang Biang Tuyết Lĩnh Kiếm Quyết,
+    rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển
+    cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_dm_mt_truong_son_loi_dao
   ten: Trường Sơn Lôi Đình Đao Lục
   loai: cong_phap
@@ -197,7 +209,8 @@
       can_cot: 5
       than_phap: 2
   gia: 66000
-  mo_ta: Đao lục mô phỏng tiếng sấm dãy Trường Sơn mùa giông bão, một đao chém xuống lôi hỏa bùng nổ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đao lục mô phỏng tiếng sấm dãy Trường Sơn mùa giông bão, một đao chém xuống
+    lôi hỏa bùng nổ. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   net:
   - 'on': hit
@@ -213,7 +226,10 @@
   - mat_tich
   - tan_quyen
   gia: 26400
-  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Trường Sơn Lôi Đình Đao Lục, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Trường Sơn Lôi Đình Đao Lục, rơi
+    từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển
+    cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_dm_mt_hoang_sa_thach_tran
   ten: Hoàng Sa Thạch Sàng Trận Đồ
   loai: cong_phap
@@ -251,7 +267,8 @@
       than_thuc: 5
       dao_tam: 9
   gia: 160000
-  mo_ta: Trận đồ thượng cổ ghi chép thế đá ngầm Vạn Lý Thạch Sàng ngoài Hoàng Sa, bố trận vây khốn cường địch giữa biển khơi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Trận đồ thượng cổ ghi chép thế đá ngầm Vạn Lý Thạch Sàng ngoài Hoàng Sa,
+    bố trận vây khốn cường địch giữa biển khơi. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -267,7 +284,10 @@
   - mat_tich
   - tan_quyen
   gia: 80000
-  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Hoàng Sa Thạch Sàng Trận Đồ, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Hoàng Sa Thạch Sàng Trận Đồ, rơi
+    từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển
+    cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_dm_mt_thien_co_van_tuong
   ten: Thiên Cơ Vạn Tượng Chân Kinh
   loai: cong_phap
@@ -303,7 +323,8 @@
       ngo_tinh: 10
       dao_tam: 8
   gia: 440000
-  mo_ta: Chân kinh tối cao của Thiên Cơ Các, dung hợp tinh hoa sơn hà Nam Việt, một chiêu phát ra vạn tượng quy phục. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chân kinh tối cao của Thiên Cơ Các, dung hợp tinh hoa sơn hà Nam Việt, một
+    chiêu phát ra vạn tượng quy phục. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_dm_tq_thien_co_van_tuong
   ten: 'Tàn Quyển: Thiên Cơ Vạn Tượng Chân Kinh'
@@ -314,4 +335,7 @@
   - mat_tich
   - tan_quyen
   gia: 220000
-  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Thiên Cơ Vạn Tượng Chân Kinh, rơi từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mảnh tàn quyển ghi chép phần tinh yếu của Thiên Cơ Vạn Tượng Chân Kinh, rơi
+    từ các cấm địa cổ xưa và nhiệm vụ Thiên Cơ Lệnh bậc cao. Hợp nhất 1 Tàn Quyển
+    cùng 1 Ngộ Đạo Thanh Tâm Trà để lĩnh ngộ thành mật tịch hoàn chỉnh. [Vật phẩm
+    Mod Nam Việt]

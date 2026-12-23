@@ -16,7 +16,7 @@
   chieu:
     ten: Kinh Hồng Phá Không
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: single
     effects: &id002
     - kind: bleed
@@ -26,15 +26,18 @@
     - kind: haste
       turns: 2
       chance: 0.81
+      ratio: 0.2
     uy: 0.626
-    phi: 30
+    phi: 24
     bonusIf:
       when: &id034
         targetStatus: bleed
         minStacks: 2
       add: 0.28
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Kiếm Đạo, rèn từ tinh thiết cổ
+    sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   bi_dong: {}
 - id: item.nam_viet_hk_pk_kiem_cg5_b
@@ -68,7 +71,9 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Kiếm Đạo, rèn từ tinh
+    thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ
+    chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_kiem_cg6_a
   ten: Thái Bạch Kinh Hồng Kiếm
   loai: phap_khi
@@ -85,17 +90,19 @@
   chieu:
     ten: Kinh Hồng Phá Không
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: single
     effects: *id002
-    uy: 0.614
+    uy: 0.631
     phi: 26
     bonusIf:
       when:
         targetHpBelow: 0.45
       add: 0.35
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kiếm Đạo, rèn từ tinh thiết cổ
+    sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': cast
@@ -135,7 +142,9 @@
     do: cooldown
     n: 1
   gia: 88000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Kiếm Đạo, rèn từ tinh
+    thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ
+    chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_kiem_cg7_a
   ten: Cửu Tiêu Trảm Vân Kiếm
   loai: phap_khi
@@ -152,13 +161,15 @@
   chieu:
     ten: Kinh Hồng Phá Không
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: single
     effects: *id002
     uy: 0.626
     phi: 27
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kiếm Đạo, rèn từ tinh thiết cổ
+    sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': hit
@@ -199,7 +210,9 @@
     to: self
     ratio: 0.16
   gia: 245000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Kiếm Đạo, rèn từ tinh thiết
+    cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ chủ từ
+    đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_kiem_cg8_a
   ten: Thái Cổ Tru Tiên Kiếm
   loai: phap_khi
@@ -217,13 +230,15 @@
   chieu:
     ten: Kinh Hồng Phá Không
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: single
     effects: *id002
     uy: 0.639
     phi: 28
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kiếm Đạo, rèn từ tinh thiết cổ
+    sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': struck
@@ -261,7 +276,9 @@
     to: self
     ratio: 0.18
   gia: 680000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Kiếm Đạo, rèn từ tinh
+    thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Tỏa linh quang hộ
+    chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_the_cg5_a
   ten: Thiết Hoàng Phá Nhạc Chùy
   loai: phap_khi
@@ -287,12 +304,13 @@
       chance: 0.75
     - kind: slow
       turns: 3
-      ratio: 0.26
       chance: 0.81
     uy: 0.661
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thể Tu, nặng tựa núi Trường Sơn,
+    chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
   bi_dong: {}
   net:
@@ -328,7 +346,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Thể Tu, nặng tựa núi Trường
+    Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_the_cg6_a
   ten: Thái Sơn Trấn Địa Phủ
   loai: phap_khi
@@ -349,7 +370,9 @@
     uy: 0.687
     phi: 29
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thể Tu, nặng tựa núi Trường Sơn,
+    chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
   net:
   - 'on': breakShield
@@ -382,7 +405,10 @@
     to: self
     ratio: 0.13999999999999999
   gia: 88000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thể Tu, nặng tựa núi Trường
+    Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_the_cg7_a
   ten: Hỗn Nguyên Bàn Cổ Kích
   loai: phap_khi
@@ -403,7 +429,9 @@
     uy: 0.7
     phi: 29
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thể Tu, nặng tựa núi Trường Sơn,
+    chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
   bi_dong: {}
   net:
@@ -437,7 +465,10 @@
     to: self
     ratio: 0.16
   gia: 245000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thể Tu, nặng tựa núi Trường
+    Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_the_cg8_a
   ten: Bất Hoại Kim Cương Trụ
   loai: phap_khi
@@ -458,7 +489,9 @@
     uy: 0.629
     phi: 26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thể Tu, nặng tựa núi Trường Sơn,
+    chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
   bi_dong: {}
 - id: item.nam_viet_hk_pk_the_cg8_b
@@ -490,7 +523,10 @@
     do: heal
     ratio: 0.06
   gia: 680000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thể Tu, nặng tựa núi Trường
+    Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_phat_cg5_a
   ten: Đông Đỉnh Bát Nhã Chung
   loai: phap_khi
@@ -516,7 +552,9 @@
     uy: 0.914
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phật Môn, thấm đẫm phật lực thanh
+    tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phat_cg5_b
   ten: Liên Hoa Tịnh Tâm Đài
   loai: phap_khi
@@ -547,7 +585,10 @@
     do: spirit
     ratio: 0.05
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Phật Môn, thấm đẫm phật
+    lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phat_cg6_a
   ten: Kim Cương Hàng Ma Xử
   loai: phap_khi
@@ -569,7 +610,9 @@
     uy: 0.914
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật lực thanh
+    tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
     do: nextUy
@@ -601,7 +644,10 @@
     to: self
     ratio: 0.13999999999999999
   gia: 88000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật
+    lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phat_cg7_a
   ten: Phật Hoàng Xá Lợi Bảo Tháp
   loai: phap_khi
@@ -623,7 +669,9 @@
     uy: 0.914
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phật Môn, thấm đẫm phật lực thanh
+    tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -656,7 +704,10 @@
     to: self
     ratio: 0.16
   gia: 245000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Phật Môn, thấm đẫm phật
+    lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phat_cg8_a
   ten: Như Lai Đại Nhật Luân
   loai: phap_khi
@@ -682,7 +733,9 @@
         targetDebuffs: 2
       add: 0.38
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phật Môn, thấm đẫm phật lực thanh
+    tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phat_cg8_b
   ten: Phật Quang Phổ Chiếu Kính
   loai: phap_khi
@@ -710,7 +763,10 @@
     to: self
     ratio: 0.18
   gia: 680000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Phật Môn, thấm đẫm phật
+    lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_cg5_a
   ten: Vô Thanh Lạc Nhạn Tiêu
   loai: phap_khi
@@ -736,12 +792,14 @@
       chance: 0.75
     - kind: sunder
       turns: 3
-      ratio: 0.22
+      ratio: 0.15
       chance: 0.82
     uy: 0.669
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Âm Luật, lấy thanh âm làm đao
+    kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -774,7 +832,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Âm Luật, lấy thanh âm
+    làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải
+    đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_cg6_a
   ten: Thiên Lại Đoạn Hồn Cầm
   loai: phap_khi
@@ -801,7 +862,9 @@
         minStacks: 2
       add: 0.26
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Âm Luật, lấy thanh âm làm đao
+    kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_am_cg6_b
   ten: Huyền Âm Hộ Thần Hoàn
@@ -829,7 +892,10 @@
     to: self
     ratio: 0.13999999999999999
   gia: 88000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Âm Luật, lấy thanh âm
+    làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải
+    đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_cg7_a
   ten: Cửu Tiêu Phượng Hoàng Sáo
   loai: phap_khi
@@ -855,7 +921,9 @@
         targetHpBelow: 0.45
       add: 0.34
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Âm Luật, lấy thanh âm làm đao
+    kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_cg7_b
   ten: Tử Trúc Minh Nguyệt Địch
   loai: phap_khi
@@ -881,7 +949,10 @@
     to: self
     ratio: 0.16
   gia: 245000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Âm Luật, lấy thanh âm làm
+    đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối
+    thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_cg8_a
   ten: Thái Cổ Nhiếp Tâm Cổ
   loai: phap_khi
@@ -907,7 +978,9 @@
         targetHpBelow: 0.6
       add: 0.26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Âm Luật, lấy thanh âm làm đao
+    kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_am_cg8_b
   ten: Vạn Âm Quy Nhất Bảo Kính
@@ -935,7 +1008,10 @@
     to: self
     ratio: 0.18
   gia: 680000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Âm Luật, lấy thanh âm
+    làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải
+    đối thủ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg5_a
   ten: Văn Miếu Chính Khí Bút
   loai: phap_khi
@@ -964,7 +1040,9 @@
     uy: 0.671
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Nho Đạo, ngưng tụ hạo nhiên chính
+    khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -1004,7 +1082,10 @@
     max: 4
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Nho Đạo, ngưng tụ hạo
+    nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_nho_cg6_a
   ten: Xuân Thu Phán Quan Thư
   loai: phap_khi
@@ -1025,7 +1106,9 @@
     uy: 0.684
     phi: 28
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Nho Đạo, ngưng tụ hạo nhiên chính
+    khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg6_b
   ten: Tứ Thư Hộ Tâm Ngọc Giản
   loai: phap_khi
@@ -1053,7 +1136,10 @@
     to: self
     ratio: 0.13999999999999999
   gia: 88000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Nho Đạo, ngưng tụ hạo
+    nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_nho_cg7_a
   ten: Hạo Nhiên Thiên Địa Ấn
   loai: phap_khi
@@ -1077,7 +1163,9 @@
       when: *id024
       add: 0.26
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Nho Đạo, ngưng tụ hạo nhiên chính
+    khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -1119,7 +1207,9 @@
       ratio: 0.12
       chance: 0.65
   gia: 245000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Nho Đạo, ngưng tụ hạo nhiên
+    chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg8_a
   ten: Thái Sơ Thánh Hiền Quyển
   loai: phap_khi
@@ -1144,7 +1234,9 @@
         targetStatus: sunder
       add: 0.4
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Nho Đạo, ngưng tụ hạo nhiên chính
+    khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg8_b
   ten: Hạo Nhiên Bất Khuất Kính
   loai: phap_khi
@@ -1174,7 +1266,10 @@
     do: spirit
     ratio: 0.05
   gia: 680000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Nho Đạo, ngưng tụ hạo
+    nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_am_sat_cg5_a
   ten: U Ảnh Truy Hồn Liêm
   loai: phap_khi
@@ -1205,7 +1300,9 @@
     uy: 0.616
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ám Sát, rèn trong bóng tối không
+    thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy
+    mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
   net:
   - 'on': cast
@@ -1246,7 +1343,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ám Sát, rèn trong bóng
+    tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh
+    trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_sat_cg6_a
   ten: Vô Hình Tuyệt Ảnh Châm
   loai: phap_khi
@@ -1267,7 +1367,9 @@
     uy: 0.586
     phi: 27
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Sát, rèn trong bóng tối không
+    thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy
+    mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
   net:
   - 'on': struck
@@ -1307,7 +1409,10 @@
     max: 4
     ratio: 0.12
   gia: 83600
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ám Sát, rèn trong bóng
+    tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh
+    trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_sat_cg7_a
   ten: Dạ Hành Phá Hồn Chủy
   loai: phap_khi
@@ -1328,7 +1433,9 @@
     uy: 0.598
     phi: 27
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Sát, rèn trong bóng tối không
+    thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy
+    mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
   net:
   - 'on': hit
@@ -1360,7 +1467,10 @@
     do: bloodDrain
     ratio: 0.15
   gia: 232750
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ám Sát, rèn trong bóng
+    tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh
+    trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_sat_cg8_a
   ten: Thái Cổ Thích Khách Nhận
   loai: phap_khi
@@ -1385,7 +1495,9 @@
         targetHpBelow: 0.45
       add: 0.36
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Sát, rèn trong bóng tối không
+    thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy
+    mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
 - id: item.nam_viet_hk_pk_am_sat_cg8_b
   ten: Hư Không Ẩn Thân Kính
@@ -1414,7 +1526,10 @@
     do: spirit
     ratio: 0.05
   gia: 646000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ám Sát, rèn trong bóng
+    tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh
+    trong nháy mắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hoa_phap_cg5_a
   ten: Xích Diễm Phần Thiên Thương
   loai: phap_khi
@@ -1444,7 +1559,9 @@
         targetShield: true
       add: 0.26
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Hỏa Pháp, hấp thu tinh hoa địa
+    hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_hoa_phap_cg5_b
   ten: Hỏa Châu Hộ Tâm Hoàn
@@ -1473,7 +1590,9 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Hỏa Pháp, hấp thu tinh
+    hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hoa_phap_cg6_a
   ten: Chu Tước Nam Minh Phiến
   loai: phap_khi
@@ -1494,7 +1613,9 @@
     uy: 0.585
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hỏa Pháp, hấp thu tinh hoa địa
+    hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
   net:
   - 'on': hit
@@ -1526,8 +1647,11 @@
       kind: empower
       turns: 3
       chance: 0.55
+      ratio: 0.2
   gia: 83600
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Hỏa Pháp, hấp thu tinh
+    hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hoa_phap_cg7_a
   ten: Thái Dương Chân Hỏa Đỉnh
   loai: phap_khi
@@ -1548,7 +1672,9 @@
     uy: 0.585
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hỏa Pháp, hấp thu tinh hoa địa
+    hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -1588,7 +1714,9 @@
     do: shield
     ratio: 0.15
   gia: 232750
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Hỏa Pháp, hấp thu tinh
+    hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hoa_phap_cg8_a
   ten: Phượng Hoàng Niết Bàn Luân
   loai: phap_khi
@@ -1609,7 +1737,9 @@
     uy: 0.585
     phi: 30
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh hoa địa
+    hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -1642,7 +1772,9 @@
     do: shield
     ratio: 0.16
   gia: 646000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh
+    hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_loi_phap_cg5_a
   ten: Cửu Tiêu Thần Lôi Cổ
   loai: phap_khi
@@ -1658,7 +1790,7 @@
   chieu:
     ten: Cửu Tiêu Lạc Lôi
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: spread
     effects: &id032
     - kind: sunder
@@ -1668,10 +1800,13 @@
     - kind: charge
       turns: 2
       chance: 0.7
+      ratio: 0.4
     uy: 0.513
-    phi: 30
+    phi: 25
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Lôi Pháp, chứa đựng uy năng thiên
+    kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_loi_phap_cg5_b
   ten: Lôi Linh Hộ Thể Châu
@@ -1702,7 +1837,10 @@
     do: nextUy
     ratio: 0.2
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Lôi Pháp, chứa đựng uy
+    năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
 - id: item.nam_viet_hk_pk_loi_phap_cg6_a
   ten: Thiên Kiếp Tử Điện Chùy
   loai: phap_khi
@@ -1717,7 +1855,7 @@
   chieu:
     ten: Cửu Tiêu Lạc Lôi
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: spread
     effects: *id032
     uy: 0.513
@@ -1727,7 +1865,9 @@
         targetStatus: shieldBreak
       add: 0.33
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Lôi Pháp, chứa đựng uy năng thiên
+    kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_loi_phap_cg6_b
   ten: Tử Điện Tị Kiếp Bội
   loai: phap_khi
@@ -1755,7 +1895,10 @@
       turns: 2
       chance: 0.6
   gia: 85800
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Lôi Pháp, chứa đựng uy
+    năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
 - id: item.nam_viet_hk_pk_loi_phap_cg7_a
   ten: Phá Ác Ngũ Lôi Ấn
   loai: phap_khi
@@ -1770,13 +1913,15 @@
   chieu:
     ten: Cửu Tiêu Lạc Lôi
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: spread
     effects: *id032
     uy: 0.523
     phi: 28
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Lôi Pháp, chứa đựng uy năng thiên
+    kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     phap_luc: 0.21
 - id: item.nam_viet_hk_pk_loi_phap_cg7_b
@@ -1806,7 +1951,10 @@
     do: nextUy
     ratio: 0.2
   gia: 238880
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Lôi Pháp, chứa đựng uy
+    năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
 - id: item.nam_viet_hk_pk_loi_phap_cg8_a
   ten: Thái Cổ Hỗn Độn Lôi Tháp
   loai: phap_khi
@@ -1821,13 +1969,15 @@
   chieu:
     ten: Cửu Tiêu Lạc Lôi
     dang: cong
-    hoi: 1
+    hoi: 2
     scope: spread
     effects: *id032
     uy: 0.533
     phi: 29
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Lôi Pháp, chứa đựng uy năng thiên
+    kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     chi_so:
       khi_van: 10
@@ -1855,7 +2005,10 @@
     do: shield
     ratio: 0.17
   gia: 663000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Lôi Pháp, chứa đựng uy
+    năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
 - id: item.nam_viet_hk_pk_bang_phap_cg5_a
   ten: Huyền Minh Hàn Ngọc Kiếm
   loai: phap_khi
@@ -1885,7 +2038,9 @@
       when: *id034
       add: 0.28
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Băng Pháp, tôi luyện từ hàn băng
+    vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_bang_phap_cg5_b
   ten: Băng Tâm Hộ Thần Châu
@@ -1914,7 +2069,10 @@
     to: self
     ratio: 0.12
   gia: 28020
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Băng Pháp, tôi luyện từ
+    hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_bang_phap_cg6_a
   ten: Tuyết Sơn Băng Phách Phiến
   loai: phap_khi
@@ -1936,7 +2094,9 @@
     uy: 0.928
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Băng Pháp, tôi luyện từ hàn băng
+    vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
   net:
   - 'on': consume
@@ -1967,7 +2127,10 @@
     to: self
     ratio: 0.13999999999999999
   gia: 83600
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Băng Pháp, tôi luyện từ
+    hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_bang_phap_cg7_a
   ten: Cửu U Tuyệt Hàn Trượng
   loai: phap_khi
@@ -1989,7 +2152,9 @@
     uy: 0.928
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Băng Pháp, tôi luyện từ hàn băng
+    vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -2019,7 +2184,10 @@
     to: self
     ratio: 0.16
   gia: 232750
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Băng Pháp, tôi luyện từ
+    hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_bang_phap_cg8_a
   ten: Thái Cổ Băng Phong Luân
   loai: phap_khi
@@ -2044,7 +2212,9 @@
       when: *id038
       add: 0.26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Băng Pháp, tôi luyện từ hàn băng
+    vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_bang_phap_cg8_b
   ten: Vạn Niên Tuyết Phách Kính
@@ -2072,7 +2242,10 @@
     to: self
     ratio: 0.18
   gia: 646000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Băng Pháp, tôi luyện từ
+    hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_kim_phap_cg5_a
   ten: Canh Kim Phá Giáp Kích
   loai: phap_khi
@@ -2102,7 +2275,9 @@
     uy: 0.515
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Kim Pháp, ngưng tụ canh kim chi
+    khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': cast
@@ -2140,7 +2315,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Kim Pháp, ngưng tụ canh
+    kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_kim_phap_cg6_a
   ten: Thái Bạch Bạch Hổ Đao
   loai: phap_khi
@@ -2161,7 +2339,9 @@
     uy: 0.541
     phi: 28
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kim Pháp, ngưng tụ canh kim chi
+    khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': struck
@@ -2199,7 +2379,10 @@
     do: shield
     ratio: 0.14
   gia: 83600
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Kim Pháp, ngưng tụ canh
+    kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_kim_phap_cg7_a
   ten: Thiên Kim Vạn Nhận Luân
   loai: phap_khi
@@ -2220,7 +2403,9 @@
     uy: 0.551
     phi: 29
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kim Pháp, ngưng tụ canh kim chi
+    khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   bi_dong:
     chi_so:
@@ -2249,7 +2434,10 @@
     do: shield
     ratio: 0.15
   gia: 232750
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Kim Pháp, ngưng tụ canh
+    kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_kim_phap_cg8_a
   ten: Thái Cổ Kim Qua Thiết Mã
   loai: phap_khi
@@ -2274,7 +2462,9 @@
         targetStatus: bleed
       add: 0.37
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kim Pháp, ngưng tụ canh kim chi
+    khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss
+    Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   bi_dong: {}
 - id: item.nam_viet_hk_pk_kim_phap_cg8_b
@@ -2306,7 +2496,10 @@
     turns: 1
     chance: 0.45
   gia: 646000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Kim Pháp, ngưng tụ canh
+    kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Tỏa linh
+    quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam
+    Việt]
 - id: item.nam_viet_hk_pk_moc_phap_cg5_a
   ten: Trường Sơn Linh Mộc Trượng
   loai: phap_khi
@@ -2336,7 +2529,9 @@
     uy: 1.12
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Mộc Pháp, mang theo sinh cơ dạt
+    dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương
+    thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
   net:
   - 'on': hit
@@ -2371,7 +2566,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Mộc Pháp, mang theo sinh
+    cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục
+    thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_moc_phap_cg6_a
   ten: Thanh Đế Vạn Đằng Tiên
   loai: phap_khi
@@ -2392,7 +2590,9 @@
     uy: 1.12
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Mộc Pháp, mang theo sinh cơ dạt
+    dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương
+    thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     phap_luc: 0.19
 - id: item.nam_viet_hk_pk_moc_phap_cg6_b
@@ -2419,7 +2619,10 @@
     do: heal
     ratio: 0.15
   gia: 85800
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Mộc Pháp, mang theo sinh
+    cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục
+    thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_moc_phap_cg7_a
   ten: Cổ Thụ Triền Nhiễu Ấn
   loai: phap_khi
@@ -2444,7 +2647,9 @@
         targetHpBelow: 0.45
       add: 0.37
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Mộc Pháp, mang theo sinh cơ dạt
+    dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương
+    thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_moc_phap_cg7_b
   ten: Lục Trúc Dưỡng Nguyên Châu
   loai: phap_khi
@@ -2469,7 +2674,10 @@
     do: spirit
     ratio: 0.16
   gia: 238880
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Mộc Pháp, mang theo sinh
+    cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục
+    thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_moc_phap_cg8_a
   ten: Thái Cổ Thần Mộc Đỉnh
   loai: phap_khi
@@ -2493,7 +2701,9 @@
       when: *id038
       add: 0.26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Mộc Pháp, mang theo sinh cơ dạt
+    dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương
+    thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     toc_do: 0.65
 - id: item.nam_viet_hk_pk_moc_phap_cg8_b
@@ -2521,7 +2731,10 @@
     do: shield
     ratio: 0.17
   gia: 663000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Mộc Pháp, mang theo sinh
+    cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục
+    thương thế. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tho_phap_cg5_a
   ten: Hậu Thổ Trấn Nhạc Ấn
   loai: phap_khi
@@ -2547,10 +2760,13 @@
     - kind: shieldBreak
       ratio: 0.35
       chance: 0.68
+      turns: 2
     uy: 1.12
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thổ Pháp, trầm ổn hậu trọng như
+    đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_tho_phap_cg5_b
   ten: Sơn Nhạc Bất Động Thạch
@@ -2579,7 +2795,9 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Thổ Pháp, trầm ổn hậu
+    trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ
+    chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tho_phap_cg6_a
   ten: Cửu Đỉnh Sơn Hà Bi
   loai: phap_khi
@@ -2607,7 +2825,9 @@
         - thi
       add: 0.3
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thổ Pháp, trầm ổn hậu trọng như
+    đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tho_phap_cg6_b
   ten: Hoàng Thổ Tải Vật Bội
   loai: phap_khi
@@ -2633,7 +2853,9 @@
     do: shield
     ratio: 0.16
   gia: 88030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thổ Pháp, trầm ổn hậu
+    trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ
+    chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tho_phap_cg7_a
   ten: Địa Mạch Hoàng Thổ Đỉnh
   loai: phap_khi
@@ -2654,7 +2876,9 @@
     uy: 1.12
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng như
+    đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
     do: nextUy
@@ -2685,7 +2909,9 @@
     do: shield
     ratio: 0.17
   gia: 245030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng
+    như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ chủ
+    từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tho_phap_cg8_a
   ten: Thái Cổ Côn Lôn Tháp
   loai: phap_khi
@@ -2706,7 +2932,9 @@
     uy: 1.12
     phi: 30
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thổ Pháp, trầm ổn hậu trọng như
+    đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     khi_huyet: 0.35
 - id: item.nam_viet_hk_pk_tho_phap_cg8_b
@@ -2735,7 +2963,9 @@
     do: shield
     ratio: 0.18
   gia: 680030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thổ Pháp, trầm ổn hậu
+    trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Tỏa linh quang hộ
+    chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phong_phap_cg5_a
   ten: Bạch Điểu Cuồng Phong Phiến
   loai: phap_khi
@@ -2757,6 +2987,7 @@
     - kind: haste
       turns: 1
       chance: 0.85
+      ratio: 0.2
     uy: 0.988
     phi: 30
     bonusIf:
@@ -2764,7 +2995,9 @@
         targetStatus: mark
       add: 0.34
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phong Pháp, linh động biến ảo
+    như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm
+    bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phong_phap_cg5_b
   ten: Truy Phong Vô Ảnh Ngoa
   loai: phap_khi
@@ -2794,7 +3027,10 @@
     do: heal
     ratio: 0.04
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Phong Pháp, linh động
+    biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng
+    nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phong_phap_cg6_a
   ten: Cửu Phương Toái Không Luân
   loai: phap_khi
@@ -2815,7 +3051,9 @@
     uy: 0.988
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phong Pháp, linh động biến ảo
+    như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm
+    bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -2852,13 +3090,16 @@
     do: effect
     effect:
       kind: afterimage
-      turns: 3
+      turns: 1
       chance: 0.65
   - 'on': consume
     do: heal
     ratio: 0.04
   gia: 88030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Phong Pháp, linh động
+    biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng
+    nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phong_phap_cg7_a
   ten: Hải Vân Tật Phong Nhận
   loai: phap_khi
@@ -2879,7 +3120,9 @@
     uy: 0.988
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phong Pháp, linh động biến ảo
+    như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm
+    bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -2891,6 +3134,7 @@
       turns: 2
       ratio: 0.22
       chance: 0.62
+      mark: phong_an
 - id: item.nam_viet_hk_pk_phong_phap_cg7_b
   ten: Kinh Hồng Tật Tốc Hoàn
   loai: phap_khi
@@ -2916,10 +3160,13 @@
     do: effect
     effect:
       kind: afterimage
-      turns: 3
+      turns: 1
       chance: 0.65
   gia: 245030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Phong Pháp, linh động biến
+    ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm
+    bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phong_phap_cg8_a
   ten: Thái Cổ Thiên Phong Đỉnh
   loai: phap_khi
@@ -2943,7 +3190,9 @@
       when: *id038
       add: 0.26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phong Pháp, linh động biến ảo
+    như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm
+    bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -2976,7 +3225,10 @@
     do: shield
     ratio: 0.18
   gia: 680030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Phong Pháp, linh động
+    biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng
+    nắm bắt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_phap_cg5_a
   ten: Thâm Uyên Thực Hồn Châu
   loai: phap_khi
@@ -3002,7 +3254,9 @@
     uy: 0.91
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ám Pháp, tụ hợp âm khí thâm uyên,
+    ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
   net:
   - 'on': turnStart
@@ -3035,7 +3289,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ám Pháp, tụ hợp âm khí
+    thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc
+    quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_phap_cg6_a
   ten: U Minh Hắc Ám Kính
   loai: phap_khi
@@ -3063,7 +3320,9 @@
         - thi
       add: 0.36
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Pháp, tụ hợp âm khí thâm uyên,
+    ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_phap_cg6_b
   ten: U Minh Hộ Hồn Bội
   loai: phap_khi
@@ -3089,7 +3348,10 @@
     do: bloodDrain
     ratio: 0.15
   gia: 85800
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ám Pháp, tụ hợp âm khí
+    thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc
+    quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_phap_cg7_a
   ten: Vĩnh Dạ Thôn Phệ Ấn
   loai: phap_khi
@@ -3110,7 +3372,9 @@
     uy: 0.91
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Pháp, tụ hợp âm khí thâm uyên,
+    ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     phap_luc: 0.21
 - id: item.nam_viet_hk_pk_am_phap_cg7_b
@@ -3139,7 +3403,10 @@
     do: spirit
     ratio: 0.16
   gia: 238880
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ám Pháp, tụ hợp âm khí
+    thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc
+    quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_phap_cg8_a
   ten: Thái Cổ Hắc Ám Ma Tháp
   loai: phap_khi
@@ -3160,7 +3427,9 @@
     uy: 0.91
     phi: 30
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Pháp, tụ hợp âm khí thâm uyên,
+    ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -3194,7 +3463,10 @@
     do: heal
     ratio: 0.04
   gia: 663000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ám Pháp, tụ hợp âm khí
+    thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc
+    quánh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt.
+    [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg5_a
   ten: Chu Tước Thần Nông Đỉnh
   loai: phap_khi
@@ -3232,7 +3504,9 @@
         - thi
       add: 0.33
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Đan Đạo, kết tinh tinh hoa đan
+    đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg5_b
   ten: Bách Thảo Dược Vương Hồ
   loai: phap_khi
@@ -3261,7 +3535,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Đan Đạo, kết tinh tinh
+    hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực
+    mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg6_a
   ten: Cửu Chuyển Tiên Đan Lô
   loai: phap_khi
@@ -3287,7 +3564,9 @@
         targetHpBelow: 0.45
       add: 0.31
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Đan Đạo, kết tinh tinh hoa đan
+    đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -3322,8 +3601,12 @@
       kind: empower
       turns: 3
       chance: 0.55
+      ratio: 0.2
   gia: 83600
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Đan Đạo, kết tinh tinh
+    hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực
+    mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg7_a
   ten: Hỗn Nguyên Dược Vương Đỉnh
   loai: phap_khi
@@ -3345,7 +3628,9 @@
     uy: 1.12
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh hoa đan
+    đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
     do: nextUy
@@ -3375,7 +3660,10 @@
     do: spirit
     ratio: 0.15
   gia: 232750
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh
+    hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực
+    mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg8_a
   ten: Thái Cổ Khai Thiên Đan Lô
   loai: phap_khi
@@ -3397,7 +3685,9 @@
     uy: 1.12
     phi: 30
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Đan Đạo, kết tinh tinh hoa đan
+    đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg8_b
   ten: Thần Nông Hộ Tâm Kính
   loai: phap_khi
@@ -3424,7 +3714,10 @@
     do: shield
     ratio: 0.16
   gia: 646000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Đan Đạo, kết tinh tinh
+    hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực
+    mạnh. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg5_a
   ten: Thiên Công Luyện Bảo Chùy
   loai: phap_khi
@@ -3451,7 +3744,9 @@
     uy: 0.896
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Khí Đạo, tác phẩm đỉnh cao của
+    các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     chi_so:
       ngo_tinh: 6
@@ -3481,7 +3776,10 @@
     to: self
     ratio: 0.12
   gia: 28020
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Khí Đạo, tác phẩm đỉnh
+    cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp
+    nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg6_a
   ten: Đông Sơn Cổ Đồng Đỉnh
   loai: phap_khi
@@ -3502,7 +3800,9 @@
     uy: 0.896
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của
+    các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -3535,7 +3835,10 @@
     do: shield
     ratio: 0.17
   gia: 90200
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh
+    cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp
+    nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg7_a
   ten: Thái Sơ Huyền Thiết Lô
   loai: phap_khi
@@ -3556,7 +3859,9 @@
     uy: 0.896
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh cao của
+    các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
   net:
   - 'on': detonate
@@ -3589,7 +3894,10 @@
     do: nextUy
     ratio: 0.18
   gia: 251120
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh
+    cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp
+    nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg8_a
   ten: Thái Cổ Chú Kiếm Tháp
   loai: phap_khi
@@ -3614,7 +3922,9 @@
         targetDebuffs: 2
       add: 0.38
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Khí Đạo, tác phẩm đỉnh cao của
+    các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg8_b
   ten: Vạn Khí Triều Tông Kính
   loai: phap_khi
@@ -3640,7 +3950,10 @@
     do: shield
     ratio: 0.19
   gia: 697000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Khí Đạo, tác phẩm đỉnh
+    cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp
+    nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phu_cg5_a
   ten: Chu Sa Thiên Sư Bút
   loai: phap_khi
@@ -3674,7 +3987,9 @@
         - thi
       add: 0.31
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phù Đạo, mỗi nét bút chu sa đều
+    dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -3711,7 +4026,10 @@
     do: spirit
     ratio: 0.05
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Phù Đạo, mỗi nét bút chu
+    sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phu_cg6_a
   ten: Long Tu Ngũ Lôi Bút
   loai: phap_khi
@@ -3735,7 +4053,9 @@
       when: *id062
       add: 0.26
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phù Đạo, mỗi nét bút chu sa đều
+    dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -3774,8 +4094,12 @@
       kind: sunder
       turns: 3
       chance: 0.65
+      ratio: 0.05
   gia: 88030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Phù Đạo, mỗi nét bút chu
+    sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phu_cg7_a
   ten: Phượng Vũ Tiên Phù Bút
   loai: phap_khi
@@ -3800,7 +4124,9 @@
         targetStatus: shieldBreak
       add: 0.38
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phù Đạo, mỗi nét bút chu sa đều
+    dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phu_cg7_b
   ten: Ngũ Lôi Trấn Tà Ngọc Giản
   loai: phap_khi
@@ -3826,7 +4152,10 @@
     do: shield
     ratio: 0.17
   gia: 245030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Phù Đạo, mỗi nét bút chu
+    sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phu_cg8_a
   ten: Thái Cổ Định Càn Khôn Bút
   loai: phap_khi
@@ -3847,7 +4176,9 @@
     uy: 0.674
     phi: 30
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phù Đạo, mỗi nét bút chu sa đều
+    dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     chi_so:
       khi_van: 10
@@ -3877,7 +4208,10 @@
     do: shield
     ratio: 0.18
   gia: 680030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Phù Đạo, mỗi nét bút chu
+    sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg5_a
   ten: Cổ Loa Bát Quái Bàn
   loai: phap_khi
@@ -3905,7 +4239,9 @@
     uy: 1.12
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Trận Đạo, ẩn chứa huyền cơ bát
+    quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg5_b
   ten: Bát Quái Hộ Trận Kỳ
   loai: phap_khi
@@ -3934,7 +4270,9 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Trận Đạo, ẩn chứa huyền
+    cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg6_a
   ten: Cửu Cung Tam Tài Trận Bàn
   loai: phap_khi
@@ -3960,7 +4298,9 @@
         targetHpBelow: 0.45
       add: 0.34
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Trận Đạo, ẩn chứa huyền cơ bát
+    quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg6_b
   ten: Tứ Tượng Trấn Vực Ấn
   loai: phap_khi
@@ -3990,7 +4330,9 @@
     to: foes
     effect: *id067
   gia: 85800
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Trận Đạo, ẩn chứa huyền
+    cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg7_a
   ten: Thái Cực Tứ Linh La Bàn
   loai: phap_khi
@@ -4016,7 +4358,9 @@
         targetHpBelow: 0.45
       add: 0.4
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Trận Đạo, ẩn chứa huyền cơ bát
+    quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -4049,7 +4393,9 @@
     do: shield
     ratio: 0.16
   gia: 238880
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Trận Đạo, ẩn chứa huyền
+    cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg8_a
   ten: Thái Cổ Hỗn Nguyên Trận Đồ
   loai: phap_khi
@@ -4075,7 +4421,9 @@
         targetStatus: sunder
       add: 0.36
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Trận Đạo, ẩn chứa huyền cơ bát
+    quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -4114,7 +4462,9 @@
     turns: 1
     chance: 0.5
   gia: 663000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Trận Đạo, ẩn chứa huyền
+    cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ngu_thu_cg5_a
   ten: Tản Viên Bách Thú Linh
   loai: phap_khi
@@ -4142,7 +4492,9 @@
     uy: 0.882
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ngự Thú, dùng để thông linh và
+    cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
   net:
@@ -4181,7 +4533,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ngự Thú, dùng để thông
+    linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
     duong_thuong: 0.2
@@ -4206,7 +4561,9 @@
     uy: 0.882
     phi: 30
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ngự Thú, dùng để thông linh và
+    cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
   net:
@@ -4241,7 +4598,10 @@
     to: self
     ratio: 0.13999999999999999
   gia: 88000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ngự Thú, dùng để thông
+    linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
     duong_thuong: 0.25
@@ -4266,7 +4626,9 @@
     uy: 0.882
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ngự Thú, dùng để thông linh và
+    cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
   bi_dong:
@@ -4300,7 +4662,10 @@
     to: self
     ratio: 0.16
   gia: 245000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ngự Thú, dùng để thông
+    linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
     duong_thuong: 0.3
@@ -4325,7 +4690,9 @@
     uy: 0.882
     phi: 30
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ngự Thú, dùng để thông linh và
+    cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
   bi_dong:
@@ -4359,7 +4726,10 @@
     to: self
     ratio: 0.18
   gia: 680000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ngự Thú, dùng để thông
+    linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
   ngu_linh:
     loai: linh_thu
     duong_thuong: 0.35
@@ -4390,10 +4760,13 @@
     - kind: shieldBreak
       ratio: 0.44
       chance: 0.81
+      turns: 2
     uy: 0.661
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Khôi Lỗi, kết hợp tinh xảo giữa
+    cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay
+    nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
   net:
@@ -4435,7 +4808,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Khôi Lỗi, kết hợp tinh
+    xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như
+    cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
     hoi_con: 0.2
@@ -4460,7 +4836,9 @@
     uy: 0.693
     phi: 29
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khôi Lỗi, kết hợp tinh xảo giữa
+    cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay
+    nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
   net:
@@ -4497,7 +4875,10 @@
     do: nextUy
     ratio: 0.16
   gia: 88030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Khôi Lỗi, kết hợp tinh
+    xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như
+    cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
     hoi_con: 0.25
@@ -4526,7 +4907,9 @@
         targetDebuffs: 2
       add: 0.31
   gia: 204250
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khôi Lỗi, kết hợp tinh xảo giữa
+    cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay
+    nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
   bi_dong:
@@ -4561,7 +4944,10 @@
     do: shield
     ratio: 0.17
   gia: 245030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Khôi Lỗi, kết hợp tinh
+    xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như
+    cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
     hoi_con: 0.3
@@ -4590,7 +4976,9 @@
         targetDebuffs: 2
       add: 0.33
   gia: 551000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Khôi Lỗi, kết hợp tinh xảo giữa
+    cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay
+    nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
   bi_dong: {}
@@ -4626,7 +5014,10 @@
     do: shield
     ratio: 0.18
   gia: 680030
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Khôi Lỗi, kết hợp tinh
+    xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như
+    cánh tay nối dài. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim
+    Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: khoi_loi
     hoi_con: 0.35
@@ -4657,7 +5048,9 @@
     uy: 0.692
     phi: 24
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ma Đạo, mang theo ma khí cuồng
+    bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   bi_dong:
     chi_so:
@@ -4693,7 +5086,10 @@
     turns: 1
     to: foes
   gia: 28020
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ma Đạo, mang theo ma khí
+    cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản
+    phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_cg6_a
   ten: Thiên Ma Diệt Thế Nhận
   loai: phap_khi
@@ -4715,7 +5111,9 @@
     uy: 0.692
     phi: 24
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí cuồng
+    bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   net:
   - 'on': cast
@@ -4751,7 +5149,10 @@
     do: shield
     ratio: 0.17
   gia: 90200
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí
+    cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản
+    phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_cg7_a
   ten: Hỗn Độn Ma Tôn Kích
   loai: phap_khi
@@ -4773,7 +5174,9 @@
     uy: 0.692
     phi: 24
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí cuồng
+    bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   bi_dong:
     chi_so:
@@ -4811,7 +5214,10 @@
     do: spirit
     ratio: 0.18
   gia: 251120
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí
+    cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản
+    phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_cg8_a
   ten: Thái Cổ Cửu U Ma Phủ
   loai: phap_khi
@@ -4836,7 +5242,9 @@
       when: *id062
       add: 0.26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Đạo, mang theo ma khí cuồng
+    bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ
+    rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   net:
   - 'on': hit
@@ -4871,7 +5279,10 @@
     do: bloodDrain
     ratio: 0.12
   gia: 697000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ma Đạo, mang theo ma khí
+    cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản
+    phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_thi_cg5_a
   ten: Cửu U Luyện Thi Quan
   loai: phap_khi
@@ -4899,7 +5310,9 @@
     uy: 1.12
     phi: 30
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Thi Đạo, chế tác từ âm trầm thổ
+    và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
   net:
@@ -4937,7 +5350,10 @@
     to: self
     ratio: 0.12
   gia: 28020
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Thi Đạo, chế tác từ âm
+    trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
   ngu_linh:
     loai: thi
     duong_thi: true
@@ -4965,7 +5381,9 @@
       when: *id038
       add: 0.26
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thi Đạo, chế tác từ âm trầm thổ
+    và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
   bi_dong: {}
@@ -4997,7 +5415,10 @@
     do: essence
     ratio: 0.05
   gia: 92400
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thi Đạo, chế tác từ âm
+    trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
   ngu_linh:
     loai: thi
     duong_thi: true
@@ -5022,7 +5443,9 @@
     uy: 1.12
     phi: 30
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm trầm thổ
+    và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
   net:
@@ -5034,7 +5457,7 @@
     effect:
       kind: sunder
       turns: 2
-      ratio: 0.22
+      ratio: 0.15
       chance: 0.66
 - id: item.nam_viet_hk_pk_thi_cg7_b
   ten: Cổ Mộ Trấn Hồn Bài
@@ -5066,7 +5489,10 @@
     turns: 1
     to: foes
   gia: 257250
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm
+    trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
   ngu_linh:
     loai: thi
     duong_thi: true
@@ -5098,7 +5524,9 @@
         - thi
       add: 0.37
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thi Đạo, chế tác từ âm trầm thổ
+    và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ
+    Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
   net:
@@ -5133,7 +5561,10 @@
     do: shield
     ratio: 0.15
   gia: 714000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thi Đạo, chế tác từ âm
+    trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa
+    linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod
+    Nam Việt]
   ngu_linh:
     loai: thi
     duong_thi: true
@@ -5168,7 +5599,9 @@
     uy: 0.627
     phi: 24
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Quỷ Đạo, tụ âm hồn oán khí nơi
+    U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
   net:
@@ -5215,7 +5648,9 @@
     turns: 1
     to: foes
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Quỷ Đạo, tụ âm hồn oán
+    khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
     chua_hon: 2
@@ -5242,7 +5677,9 @@
     uy: 0.627
     phi: 24
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán khí nơi
+    U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
   bi_dong: {}
@@ -5274,7 +5711,9 @@
     do: bloodDrain
     ratio: 0.12
   gia: 92400
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán
+    khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
     chua_hon: 3
@@ -5301,7 +5740,9 @@
     uy: 0.627
     phi: 24
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán khí nơi
+    U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
   net:
@@ -5335,7 +5776,9 @@
     do: shield
     ratio: 0.14
   gia: 257250
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán
+    khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
     chua_hon: 4
@@ -5365,7 +5808,9 @@
       when: *id038
       add: 0.26
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Quỷ Đạo, tụ âm hồn oán khí nơi
+    U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng
+    Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
   bi_dong: {}
@@ -5399,7 +5844,9 @@
     turns: 1
     chance: 0.5
   gia: 714000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Quỷ Đạo, tụ âm hồn oán
+    khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang
+    hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
     chua_hon: 5
@@ -5434,7 +5881,9 @@
         targetHpBelow: 0.45
       add: 0.32
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Độc Đạo, luyện từ trăm thứ độc
+    trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
 - id: item.nam_viet_hk_pk_doc_cg5_b
   ten: Cổ Vương Giải Độc Châu
@@ -5466,7 +5915,10 @@
     do: essence
     ratio: 0.05
   gia: 28020
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Độc Đạo, luyện từ trăm
+    thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể
+    chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_doc_cg6_a
   ten: Cổ Trùng Vạn Độc Đỉnh
   loai: phap_khi
@@ -5488,7 +5940,9 @@
     uy: 0.455
     phi: 24
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm thứ độc
+    trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
   net:
   - 'on': hit
@@ -5519,7 +5973,10 @@
     do: heal
     ratio: 0.17
   gia: 90200
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm
+    thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể
+    chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_doc_cg7_a
   ten: U Minh Khổng Tước Châm
   loai: phap_khi
@@ -5545,7 +6002,9 @@
         targetDebuffs: 2
       add: 0.38
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Độc Đạo, luyện từ trăm thứ độc
+    trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
 - id: item.nam_viet_hk_pk_doc_cg7_b
   ten: Thiên Trùng Hộ Tâm Ấn
@@ -5572,7 +6031,10 @@
     do: shield
     ratio: 0.18
   gia: 251120
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Độc Đạo, luyện từ trăm
+    thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể
+    chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_doc_cg8_a
   ten: Thái Cổ Thiên Độc Vương Bình
   loai: phap_khi
@@ -5594,7 +6056,9 @@
     uy: 0.455
     phi: 24
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Độc Đạo, luyện từ trăm thứ độc
+    trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
   net:
   - 'on': breakShield
@@ -5625,7 +6089,10 @@
     do: shield
     ratio: 0.19
   gia: 697000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Độc Đạo, luyện từ trăm
+    thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể
+    chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam
+    Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg5_a
   ten: Hồng Nhan Nhiếp Hồn Linh
   loai: phap_khi
@@ -5653,7 +6120,6 @@
       chance: 0.85
     - kind: slow
       turns: 3
-      ratio: 0.24
       chance: 0.75
     uy: 0.597
     phi: 24
@@ -5665,7 +6131,9 @@
         - thi
       add: 0.34
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Hợp Hoan, vẻ ngoài diễm lệ như
+    hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg5_b
   ten: Song Tình Giao Bội Ngọc
   loai: phap_khi
@@ -5694,7 +6162,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Hợp Hoan, vẻ ngoài diễm
+    lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg6_a
   ten: Đào Hoa Cẩm Tú Đái
   loai: phap_khi
@@ -5721,7 +6192,9 @@
         targetStatus: poison
       add: 0.33
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hợp Hoan, vẻ ngoài diễm lệ như
+    hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg6_b
   ten: Phù Dung Hộ Tâm Châu
   loai: phap_khi
@@ -5746,7 +6219,10 @@
     do: spirit
     ratio: 0.17
   gia: 90200
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Hợp Hoan, vẻ ngoài diễm
+    lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg7_a
   ten: Xuân Phong Mê Tâm Phiên
   loai: phap_khi
@@ -5769,7 +6245,9 @@
     uy: 0.597
     phi: 24
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như
+    hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
 - id: item.nam_viet_hk_pk_hop_hoan_cg7_b
   ten: Hồng Trần Như Mộng Ấn
@@ -5799,7 +6277,10 @@
     to: foes
     effect: *id067
   gia: 251120
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm
+    lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg8_a
   ten: Thái Cổ Mộng Hoa Cầm
   loai: phap_khi
@@ -5822,7 +6303,9 @@
     uy: 0.597
     phi: 24
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hợp Hoan, vẻ ngoài diễm lệ như
+    hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi
+    từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -5851,7 +6334,10 @@
     do: shield
     ratio: 0.19
   gia: 697000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Hợp Hoan, vẻ ngoài diễm
+    lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường.
+    Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm
+    Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_huyet_cg5_a
   ten: Tu La Xích Huyết Phiên
   loai: phap_khi
@@ -5884,7 +6370,9 @@
         targetStatus: burn
       add: 0.34
   gia: 27000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Ma Huyết, được tôi luyện trong
+    huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
 - id: item.nam_viet_hk_pk_ma_huyet_cg5_b
   ten: Âm Cốt Lệ Huyết Trâm
@@ -5915,7 +6403,10 @@
     to: self
     ratio: 0.12
   gia: 29500
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hóa Thần thuộc Ma Huyết, được tôi luyện
+    trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng
+    bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_huyet_cg6_a
   ten: Huyết Sát Đoạn Hồn Đao
   loai: phap_khi
@@ -5941,7 +6432,9 @@
       when: *id062
       add: 0.26
   gia: 78000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Huyết, được tôi luyện trong
+    huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   bi_dong: {}
 - id: item.nam_viet_hk_pk_ma_huyet_cg6_b
@@ -5970,7 +6463,10 @@
     do: spirit
     ratio: 0.14
   gia: 94600
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ma Huyết, được tôi luyện
+    trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng
+    bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_huyet_cg7_a
   ten: Huyết Hải Cuồng Long Kích
   loai: phap_khi
@@ -6000,7 +6496,9 @@
         - thi
       add: 0.34
   gia: 215000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Huyết, được tôi luyện trong
+    huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   net:
   - 'on': hit
@@ -6037,7 +6535,10 @@
     ratio: 0.22
     to: target
   gia: 263380
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ma Huyết, được tôi luyện
+    trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng
+    bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_huyet_cg8_a
   ten: Thái Cổ Tu La Huyết Đỉnh
   loai: phap_khi
@@ -6060,7 +6561,9 @@
     uy: 0.607
     phi: 24
   gia: 580000
-  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện trong
+    huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo.
+    Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   net:
   - 'on': hit
@@ -6093,4 +6596,7 @@
     do: shield
     ratio: 0.16
   gia: 731000
-  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện
+    trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng
+    bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật
+    phẩm Mod Nam Việt]

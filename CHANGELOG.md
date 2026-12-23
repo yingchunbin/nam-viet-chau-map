@@ -9,6 +9,12 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.20]
+- Rà soát toàn diện quy tắc hiệu ứng chiêu thức, nội tại và phẩm cấp theo mã nguồn trò chơi mới nhất để xử lý tận gốc lỗi loại bỏ dây chuyền hàng loạt vật phẩm, bộ kinh mạch và đồ phổ bản mệnh.
+- Bổ sung mã ấn và tỷ lệ còn thiếu cho các hiệu ứng ấn ký; bổ sung số lượt cho hiệu ứng phá khiên và giới hạn số lượt tàn ảnh, số hiệu ứng tối đa mỗi chiêu theo đúng quy chuẩn.
+- Điều chỉnh tỷ lệ hiệu ứng hàn khí, phá giáp, suy giảm, hồi phục, tụ thế, trì hoãn và thời gian hồi chiêu tương ứng; cân bằng lại uy lực và tiêu hao linh lực cho những chiêu thức thay đổi.
+- Chỉnh đúng phẩm cấp Nghịch Thiên cho `6` dị bảo khai bảo Nam Việt và khớp lại hình dáng mảnh kinh mạch Trống Đồng Ngọc Lũ.
+
 ## [1.7.19]
 
 ### Sửa lỗi

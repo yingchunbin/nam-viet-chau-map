@@ -20,7 +20,8 @@
     chi_so:
       than_phap: 1
   gia: 18
-  mo_ta: Thanh kiếm đẽo từ trúc ngà già trên đỉnh núi, nhẹ tay linh hoạt, hợp cho kẻ mới bước vào kiếm đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thanh kiếm đẽo từ trúc ngà già trên đỉnh núi, nhẹ tay linh hoạt, hợp cho
+    kẻ mới bước vào kiếm đạo. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
   net:
   - 'on': detonate
@@ -56,7 +57,8 @@
       than_phap: 4
       dao_tam: 3
   gia: 28500
-  mo_ta: Bảo kiếm tương truyền từng chìm dưới đáy hồ Lục Thủy, thân kiếm khắc hai chữ Thuận Thiên, chém xuống mang theo chính khí sơn hà. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bảo kiếm tương truyền từng chìm dưới đáy hồ Lục Thủy, thân kiếm khắc hai
+    chữ Thuận Thiên, chém xuống mang theo chính khí sơn hà. [Vật phẩm Mod Nam Việt]
   thuoc: dd.thang_long_thanh_phai
   vu_khi: kiem
 - id: item.nam_viet_no_than_lien_chau
@@ -95,7 +97,8 @@
       than_phap: 5
       than_thuc: 3
   gia: 85500
-  mo_ta: Thần nỏ chế tác theo bí pháp lẫy móng rùa Cổ Loa, một lần giương dây phóng ra hàng trăm mũi tên linh khí xuyên giáp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thần nỏ chế tác theo bí pháp lẫy móng rùa Cổ Loa, một lần giương dây phóng
+    ra hàng trăm mũi tên linh khí xuyên giáp. [Vật phẩm Mod Nam Việt]
   thuoc: dd.co_loa_nhat_cac
   vu_khi: am_khi
 - id: item.nam_viet_chay_gia_gao_kim_cuong
@@ -131,7 +134,8 @@
     chi_so:
       can_cot: 2
   gia: 1050
-  mo_ta: Chiếc chày gỗ thiết đinh nặng ngàn cân của lực sĩ miền sơn cước, luyện thành pháp khí đập xuống đất đá vỡ vụn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chiếc chày gỗ thiết đinh nặng ngàn cân của lực sĩ miền sơn cước, luyện thành
+    pháp khí đập xuống đất đá vỡ vụn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_than_kim_quy_giap
   ten: Thần Kim Quy Giáp
   loai: phap_khi
@@ -167,7 +171,8 @@
     chi_so:
       can_cot: 3
   gia: 9500
-  mo_ta: Chiến giáp đúc từ linh văn mai rùa vàng thần thoại, mặc lên thân thì vạn pháp khó xâm. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chiến giáp đúc từ linh văn mai rùa vàng thần thoại, mặc lên thân thì vạn
+    pháp khó xâm. [Vật phẩm Mod Nam Việt]
   thuoc: dd.co_loa_bach_tien_phu
 - id: item.nam_viet_phu_dong_thiet_ma_giap
   ten: Phù Đổng Thiết Mã Giáp
@@ -200,7 +205,8 @@
       can_cot: 5
       than_phap: 3
   gia: 414000
-  mo_ta: Tiên giáp rèn từ huyền thiết núi Sóc, mỗi bước xung phong kéo theo khí thế thiết mã phun lửa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên giáp rèn từ huyền thiết núi Sóc, mỗi bước xung phong kéo theo khí thế
+    thiết mã phun lửa. [Vật phẩm Mod Nam Việt]
   thuoc: dd.phu_dong_thiet_than_mon
   net:
   - 'on': turnStart
@@ -243,7 +249,8 @@
       than_phap: 2
       ngo_tinh: 1
   gia: 220
-  mo_ta: Chiếc quạt mo cau tưởng chừng mộc mạc của thôn dã, nhưng được khắc phù văn gió lửa, phẩy nhẹ là cuồng phong nổi dậy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chiếc quạt mo cau tưởng chừng mộc mạc của thôn dã, nhưng được khắc phù văn
+    gió lửa, phẩy nhẹ là cuồng phong nổi dậy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_trong_dong_loi_co
   ten: Trống Đồng Lôi Cổ
   loai: phap_khi
@@ -275,7 +282,8 @@
       than_thuc: 2
       dao_tam: 1
   gia: 3900
-  mo_ta: Mặt trống đồng khắc hình chim Lạc và mặt trời mười hai tia, mỗi hồi trống gióng lên sấm sét ầm vang chấn động thần hồn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mặt trống đồng khắc hình chim Lạc và mặt trời mười hai tia, mỗi hồi trống
+    gióng lên sấm sét ầm vang chấn động thần hồn. [Vật phẩm Mod Nam Việt]
   thuoc: dd.trang_an_loi_tong
 - id: item.nam_viet_chu_tuoc_nam_hai_dinh
   ten: Chu Tước Nam Hải Đỉnh
@@ -313,7 +321,8 @@
       ngo_tinh: 4
       than_thuc: 3
   gia: 73000
-  mo_ta: Đỉnh đồng ba chân hấp thu địa hỏa và thiên lôi ngoài khơi Nam Hải, mở nắp là lửa thiêng kèm sét đánh tuôn trào. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đỉnh đồng ba chân hấp thu địa hỏa và thiên lôi ngoài khơi Nam Hải, mở nắp
+    là lửa thiêng kèm sét đánh tuôn trào. [Vật phẩm Mod Nam Việt]
   thuoc: dd.truong_sa_ba_binh
   net:
   - 'on': cast
@@ -325,6 +334,7 @@
       kind: haste
       turns: 1
       chance: 0.7
+      ratio: 0.2
 - id: item.nam_viet_ong_tre_doc_tram
   ten: Ống Tre Độc Trâm
   loai: phap_khi
@@ -352,7 +362,8 @@
       can_cot: 1
       than_phap: 1
   gia: 45
-  mo_ta: Ống tre trúc ngâm trong nước độc rừng rậm, thổi nhẹ một hơi phóng ra hàng loạt kim gai tẩm nhựa độc. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ống tre trúc ngâm trong nước độc rừng rậm, thổi nhẹ một hơi phóng ra hàng
+    loạt kim gai tẩm nhựa độc. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_ngu_ho_thu_hoan
   ten: Ngũ Hổ Thú Hoàn
   loai: phap_khi
@@ -389,7 +400,8 @@
     chi_so:
       than_thuc: 3
   gia: 3500
-  mo_ta: Chiếc vòng đồng khắc năm con hổ Ngũ Phương, tế ra liền hóa thành năm đạo hổ ảnh gầm thét xé nát linh lực địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chiếc vòng đồng khắc năm con hổ Ngũ Phương, tế ra liền hóa thành năm đạo
+    hổ ảnh gầm thét xé nát linh lực địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_u_minh_thien_xa_truong
   ten: U Minh Thiên Xà Trượng
   loai: phap_khi
@@ -438,7 +450,8 @@
       than_thuc: 6
       dao_tam: 3
   gia: 419000
-  mo_ta: Tiên trượng tạc từ xương mãng xà ngàn năm ở đầm lầy U Minh, đầu trượng ngậm viên độc châu nuốt chửng sinh cơ kẻ địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên trượng tạc từ xương mãng xà ngàn năm ở đầm lầy U Minh, đầu trượng ngậm
+    viên độc châu nuốt chửng sinh cơ kẻ địch. [Vật phẩm Mod Nam Việt]
   thuoc: dd.u_minh_doc_cac
   vu_khi: trong_binh
 - id: item.nam_viet_nhi_ha_long_chau
@@ -470,7 +483,8 @@
       ngo_tinh: 2
       can_cot: 2
   gia: 1200
-  mo_ta: Viên minh châu kết tụ linh khí sông Nhị Hà, ánh sáng xanh thẳm, điều khiển sóng nước dâng trào cuốn trôi vạn vật. [Vật phẩm Mod Nam Việt]
+  mo_ta: Viên minh châu kết tụ linh khí sông Nhị Hà, ánh sáng xanh thẳm, điều khiển
+    sóng nước dâng trào cuốn trôi vạn vật. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hong_ha_han_ngoc_kien
   ten: Hồng Hà Hàn Ngọc Kiến
   loai: phap_khi
@@ -503,7 +517,8 @@
       ngo_tinh: 4
     khi_huyet: 0.205
   gia: 27000
-  mo_ta: Miếng ngọc hàn băng vớt từ đáy sâu thượng nguồn sông Hồng, phát ra sương lạnh đóng băng cả linh lực đang vận chuyển. [Vật phẩm Mod Nam Việt]
+  mo_ta: Miếng ngọc hàn băng vớt từ đáy sâu thượng nguồn sông Hồng, phát ra sương
+    lạnh đóng băng cả linh lực đang vận chuyển. [Vật phẩm Mod Nam Việt]
   thuoc: dd.hong_ha_ngoc_dien
 - id: item.nam_viet_truong_sa_hai_long_an
   ten: Trường Sa Hải Long Ấn
@@ -537,7 +552,8 @@
       dao_tam: 4
       ngo_tinh: 3
   gia: 76500
-  mo_ta: Bảo ấn trấn giữ hải vực Trường Sa, chạm khắc rồng biển cuộn sóng, tế lên tạo thành thủy mạc hộ thể kiên cố. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bảo ấn trấn giữ hải vực Trường Sa, chạm khắc rồng biển cuộn sóng, tế lên
+    tạo thành thủy mạc hộ thể kiên cố. [Vật phẩm Mod Nam Việt]
   thuoc: dd.truong_sa_ba_binh
   net:
   - 'on': hit
@@ -582,7 +598,8 @@
       ngo_tinh: 2
     khi_huyet: 0.043
   gia: 280
-  mo_ta: Lò gốm tráng men ngọc nung bằng lửa linh mộc, giữ nhiệt cực ổn định khi luyện đan và điều hòa linh lực trong đan điền. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lò gốm tráng men ngọc nung bằng lửa linh mộc, giữ nhiệt cực ổn định khi luyện
+    đan và điều hòa linh lực trong đan điền. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -624,7 +641,8 @@
       ngo_tinh: 3
       than_thuc: 2
   gia: 9000
-  mo_ta: La bàn trận pháp khắc tám quẻ Cổ Loa và chín cung Lạc Thư, tung ra liền khóa chặt phương vị của kẻ địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: La bàn trận pháp khắc tám quẻ Cổ Loa và chín cung Lạc Thư, tung ra liền khóa
+    chặt phương vị của kẻ địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_van_linh_ho_thien_dinh
   ten: Vạn Linh Hộ Thiên Đỉnh
   loai: phap_khi
@@ -662,7 +680,8 @@
       ngo_tinh: 4
     khi_huyet: 0.295
   gia: 89000
-  mo_ta: Đạo đỉnh khắc họa trăm linh thú Nam Việt, vừa luyện hóa linh khí hồi sinh thương thế vừa bày trận hộ trì đồng môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đạo đỉnh khắc họa trăm linh thú Nam Việt, vừa luyện hóa linh khí hồi sinh
+    thương thế vừa bày trận hộ trì đồng môn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
     when:
