@@ -11724,14 +11724,12 @@
       };
     });
 
-    safePatch('core/character/natal', 'ascendBlock', () => (ch) => {
+    safePatch('core/character/natal', 'ascendBlock', (orig) => (ch) => {
       const n = ch?.natal;
-      if (!n) return 'Chưa có bản mệnh pháp bảo.';
+      if (!n) return orig(ch);
       const statsSrc = getSrc('core/character/natalStats');
       const natalSrc = getSrc('core/character/natal');
       const bal = tt.core?.['balance/natal'] ?? {};
-      const placeErr = typeof natalSrc?.natalPlaceError === 'function' ? natalSrc.natalPlaceError(ch) : null;
-      if (placeErr) return placeErr;
       const runObjAb = safeState(tt)?.run;
       const lockRemainAb = getKetAnLockRemaining(runObjAb, ch, 'ban_menh');
       if (lockRemainAb > 0) return formatKetAnLockReason(lockRemainAb);
@@ -11746,12 +11744,7 @@
         : (cg >= 8 ? 12 : cg >= 7 ? 11 : cg >= 6 ? 10 : cg >= 5 ? 7 : 6);
       if (gRank(nextG) > gRank(maxForRealm)) return 'Cảnh giới chưa đủ cho phẩm kế tiếp.';
       const exp = n.exp ?? 0;
-      const tier = typeof statsSrc?.natalTier === 'function'
-        ? statsSrc.natalTier(exp)
-        : (exp >= 580 ? 5 : exp >= 360 ? 4 : exp >= 200 ? 3 : exp >= 90 ? 2 : exp >= 30 ? 1 : 0);
-      if (gRank(nextG) <= gRank(7)) {
-        if (tier < 3) return 'Cần tầng Viên mãn.';
-      } else if (nextG === 10) {
+      if (nextG === 10) {
         if (cg < 6) return 'Cần cảnh giới Luyện Hư để lên Hư phẩm.';
         if (exp < 360) return 'Cần tầng Thông Linh (360 tâm huyết) để lên Hư phẩm.';
       } else if (nextG === 11) {
@@ -11760,14 +11753,18 @@
       } else if (nextG === 12) {
         if (cg < 8) return 'Cần cảnh giới Đại Thừa để lên Thượng Tiên phẩm.';
         if (exp < 580) return 'Cần tầng Đạo Thành (580 tâm huyết) để lên Thượng Tiên phẩm.';
+      } else {
+        return orig(ch);
       }
+      const placeErr = typeof natalSrc?.natalPlaceError === 'function' ? natalSrc.natalPlaceError(ch) : null;
+      if (placeErr) return placeErr;
       const quote = natalSrc?.ascendQuote?.(ch, n);
-      if (!quote) return null;
+      if (!quote) return orig(ch);
       if ((ch.linhThach ?? 0) < quote.stone) return 'Thiếu linh thạch.';
       if (typeof natalSrc?.burnable === 'function' && !natalSrc.burnable(ch, quote.essence)) {
         return 'Thọ nguyên còn quá ít để đốt tinh huyết.';
       }
-      return null;
+      return orig(ch);
     });
 
     safePatch('core/character/natal', 'applyAscend', (orig) => (ch, ok) => {
@@ -16931,7 +16928,7 @@ const createTrackCSystems = (tt) => {
       }
     }
     const isShopStockLoai = loai === 'dan_duoc' || loai === 'hoi_phuc' || loai === 'dot_pha' || loai === 'linh_duoc' || loai === 'nguyen_lieu';
-    if (isShopStockLoai && itemGrade < 7 && itemCg < 7 && world?.slots) {
+    if (isShopStockLoai && itemGrade <= 5 && itemCg < 6 && world?.slots) {
       const minShopCap = Math.max(
         itemCg >= 2 ? Math.max(1, itemCg - 1) : 0,
         itemGrade >= 4 ? Math.max(1, itemGrade - 1) : 0,
@@ -20870,29 +20867,33 @@ const patchLegacyCountryRefs = (mod) => {
       if (value) return value;
       if (npc || realmFrom < 5) return value;
 
-      const nv = safeState(tt)?.run?.nhanVat;
+      const nvRun = safeState(tt)?.run;
+      const nv = nvRun?.nhanVat;
       if (!nv) return value;
 
       const intent = tt.core['progress/intent']?.activeIntent?.(nv);
       const intentFull = Boolean(intent && intent.tier >= 4);
+      const runFlags = nvRun?.flags ?? {};
 
       if (realmFrom === 5) {
         const hasPearl = (nv.tuiDo?.['item.nam_viet_hu_khong_linh_chau'] ?? 0) > 0;
         return intentFull || hasPearl
           ? value
-          : 'Cần Ý cảnh viên mãn hoặc Hư Không Linh Châu (tìm tại Phiên chợ Hoàng Sa, Nam Hải Long Cung hoặc Vấn Đạo Tam Kiếp) để bước vào Luyện Hư';
+          : 'Cần Ý cảnh viên mãn hoặc Hư Không Linh Châu (Nam Hải Long Cung, boss Hư Không Tâm Ma, Phiên chợ Hoàng Sa, Đại hội đấu giá lớn) để bước vào Luyện Hư';
       }
 
       if (realmFrom === 6) {
-        return intentFull
+        const passedHopThe = Boolean(runFlags.nv_da_qua_kiep_hop_the);
+        return intentFull || passedHopThe
           ? value
-          : 'Cần Ý cảnh viên mãn để dung hợp thiên địa vào Hợp Thể';
+          : 'Cần Ý cảnh viên mãn hoặc vượt qua Kiếp Thứ Hai: Ngũ Hành Quy Nguyên (Vấn Đạo Tam Kiếp) để bước vào Hợp Thể';
       }
 
       if (realmFrom === 7) {
-        return intentFull
+        const passedDaiThua = Boolean(runFlags.nv_da_qua_kiep_dai_thua);
+        return intentFull || passedDaiThua
           ? value
-          : 'Cần Ý cảnh viên mãn để cảm ngộ Đại Đạo bước vào Đại Thừa';
+          : 'Cần Ý cảnh viên mãn hoặc vượt qua Kiếp Thứ Ba: Cửu Tiêu Lôi Đình (Vấn Đạo Tam Kiếp) để bước vào Đại Thừa';
       }
 
       return value;
@@ -23113,23 +23114,150 @@ const patchLegacyCountryRefs = (mod) => {
       }
     });
 
-    // --- Shop / Auction Exclusion: item.nam_viet_hk_* không bao giờ xuất hiện để bán ---
+    // --- Shop / Auction Exclusion & Tiên phẩm+ distribution (v1.7.13) ---
+    // Luật game gốc: shop thường / đặt hàng chỉ bán <= pham_cap 5 & cg < 6;
+    // pham_cap >= 6 / cg >= 6 dành cho Đại hội đấu giá, bí cảnh, boss, chuỗi sự kiện hoặc Cửu Trùng Huyền Tháp.
     const isHkItemId = (id) => typeof id === 'string' && id.startsWith('item.nam_viet_hk_');
+    const NV_TOP_AUCTION_IDS = [
+      'item.nam_viet_hoa_hu_dan',
+      'item.nam_viet_hop_dao_linh_dan',
+      'item.nam_viet_cuu_chuyen_tien_dan',
+      'item.nam_viet_hop_the_pha_gioi_than_dan',
+      'item.nam_viet_thien_kiep_thanh_tien_dan',
+      'item.nam_viet_hai_long_tai_sinh_dan',
+      'item.nam_viet_hoan_hon_phuc_mach_dan',
+      'item.nam_viet_tinh_tam_tru_ma_dao_dan',
+      'item.nam_viet_hop_the_an_than_hoan',
+      'item.nam_viet_dp_dai_thua_tien_dan',
+      'item.nam_viet_dai_thua_van_co_dan',
+      'item.nam_viet_luyen_hu_pha_gioi_dan',
+    ];
+    const NV_TOP_AUCTION_RARE_ID = 'item.nam_viet_hu_khong_linh_chau';
+    const NV_GRADE_NAME_MAP = {
+      phan_pham: 1,
+      pham_pham: 1,
+      hoang_pham: 2,
+      huyen_pham: 3,
+      dia_pham: 4,
+      thien_pham: 5,
+      hu_pham: 10,
+      dao_pham: 11,
+      tien_pham: 12,
+    };
+    const nvPhamCapNum = (val) => {
+      if (typeof val === 'number') return Number.isFinite(val) ? val : 0;
+      if (typeof val === 'string') {
+        const key = val.trim().toLowerCase();
+        if (key in NV_GRADE_NAME_MAP) return NV_GRADE_NAME_MAP[key];
+        const parsed = Number(key);
+        return Number.isFinite(parsed) ? parsed : 0;
+      }
+      return 0;
+    };
+    const isBlockedFromRegularShop = (it, itemId) => {
+      const id = itemId ?? it?.id;
+      if (isHkItemId(id)) return true;
+      if (id === 'item.nam_viet_luyen_hu_pha_gioi_dan' || id === NV_TOP_AUCTION_RARE_ID) return true;
+      if (!it || typeof it !== 'object') return false;
+      const pc = nvPhamCapNum(it.pham_cap);
+      const cg = Number(it.canh_gioi ?? 0);
+      if (Number.isFinite(pc) && pc >= 6) return true;
+      if (Number.isFinite(cg) && cg >= 6) return true;
+      const tags = Array.isArray(it.tag) ? it.tag : [];
+      if (tags.some((t) => t === 'hu_pham' || t === 'dao_pham' || t === 'tien_pham' || t === 'dot_pha' || t === 'pha_binh_canh')) return true;
+      return false;
+    };
+    const nvSeedHash = (str) => {
+      let h = 2166136261 >>> 0;
+      const s = String(str ?? '');
+      for (let i = 0; i < s.length; i += 1) {
+        h ^= s.charCodeAt(i);
+        h = Math.imul(h, 16777619) >>> 0;
+      }
+      return (h >>> 0) / 4294967296;
+    };
+    const hasExtendedAuctionTag = (it) => {
+      if (!it || typeof it !== 'object') return false;
+      if (it.loai === 'cong_phap' || it.loai === 'phap_khi' || it.loai === 'hoi_phuc' || it.loai === 'dot_pha') return true;
+      if (it.dot_pha) return true;
+      const dung = Array.isArray(it.dung) ? it.dung : [];
+      return dung.some((d) => d && typeof d === 'object' && ('pha_binh_canh' in d || 'heal' in d || 'heal_breakthrough_scar' in d || 'heal_cell' in d));
+    };
     patchCore('core/encounter/shop/market', 'shelfPool', (orig) => (...args) => {
       const res = orig(...args);
-      return Array.isArray(res) ? res.filter((it) => !isHkItemId(it?.id)) : res;
+      return Array.isArray(res) ? res.filter((it) => it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, it?.id)) : res;
     });
     patchCore('core/encounter/shop/market', 'shelfCandidates', (orig) => (...args) => {
       const res = orig(...args);
-      return Array.isArray(res) ? res.filter((it) => !isHkItemId(it?.id)) : res;
+      return Array.isArray(res) ? res.filter((it) => it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, it?.id)) : res;
     });
     patchCore('core/encounter/shop/market', 'drawShelves', (orig) => (...args) => {
       const res = orig(...args);
-      return Array.isArray(res) ? res.filter((x) => !isHkItemId(x?.itemId)) : res;
+      const itemsMap = args[0]?.content?.items;
+      return Array.isArray(res)
+        ? res.filter((x) => {
+            const it = itemsMap?.get?.(x?.itemId);
+            return it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, x?.itemId);
+          })
+        : res;
     });
-    patchCore('core/encounter/auction', 'topGradeLot', (orig) => (...args) => {
-      const res = orig(...args);
-      return isHkItemId(res) ? undefined : res;
+    patchCore('core/encounter/auction', 'topGradeLot', (orig) => (env, seed, usedSet, ...rest) => {
+      const origRes = orig(env, seed, usedSet, ...rest);
+      const cleanOrig = isHkItemId(origRes) ? undefined : origRes;
+      const itemsMap = env?.content?.items;
+      if (!itemsMap || typeof itemsMap.values !== 'function') return cleanOrig;
+      const used = usedSet instanceof Set ? usedSet : new Set();
+      let pearlId = null;
+      const eggPool = [];
+      const recipePool = [];
+      const extPool = [];
+      for (const it of itemsMap.values()) {
+        if (!it || !it.id || used.has(it.id) || isHkItemId(it.id)) continue;
+        const tags = Array.isArray(it.tag) ? it.tag : [];
+        if (tags.includes('bat_diet')) continue;
+        const pc = nvPhamCapNum(it.pham_cap);
+        const cg = Number(it.canh_gioi ?? 0);
+        const isNamed = NV_TOP_AUCTION_IDS.includes(it.id);
+        if (it.id === NV_TOP_AUCTION_RARE_ID) {
+          pearlId = it.id;
+          continue;
+        }
+        if (it.loai === 'trung_thu' && pc >= 10 && cg >= 6) {
+          eggPool.push(it.id);
+          continue;
+        }
+        if (it.loai === 'don_phuong' && cg >= 6 && pc >= 10) {
+          recipePool.push(it.id);
+          continue;
+        }
+        if (isNamed || (pc >= 7 && cg >= 6 && hasExtendedAuctionTag(it))) {
+          extPool.push(it.id);
+        }
+      }
+      if (!pearlId && !eggPool.length && !recipePool.length && !extPool.length) return cleanOrig;
+      eggPool.sort((a, b) => a.localeCompare(b));
+      recipePool.sort((a, b) => a.localeCompare(b));
+      extPool.sort((a, b) => a.localeCompare(b));
+      const chanceMod = getCoreModule('core/balance/economy');
+      const topChance = Number(chanceMod?.AUCTION_TOP_GRADE_CHANCE ?? 0.35);
+      if (cleanOrig && nvSeedHash(`${seed}|nv_top_swap`) >= 0.5) return cleanOrig;
+      if (!cleanOrig && nvSeedHash(`${seed}|nv_top_gate`) >= Math.max(0.25, topChance)) return cleanOrig;
+      const bucket = nvSeedHash(`${seed}|nv_top_bucket`);
+      const pickRoll = nvSeedHash(`${seed}|nv_top_pick`);
+      const pickFrom = (arr) => arr[Math.floor(pickRoll * arr.length) % arr.length];
+      if (bucket < 0.10) {
+        if (pearlId) return pearlId;
+        return extPool.length ? pickFrom(extPool) : cleanOrig;
+      }
+      if (bucket < 0.28) {
+        if (eggPool.length) return pickFrom(eggPool);
+        return extPool.length ? pickFrom(extPool) : cleanOrig;
+      }
+      if (bucket < 0.50) {
+        if (recipePool.length) return pickFrom(recipePool);
+        return extPool.length ? pickFrom(extPool) : cleanOrig;
+      }
+      return extPool.length ? pickFrom(extPool) : cleanOrig;
     });
     patchCore('core/encounter/auction', 'buildAuction', (orig) => (...args) => {
       const res = orig(...args);

@@ -9,6 +9,23 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.13]
+
+### Sửa lỗi
+- **Sửa tên & nguồn rơi của *Hư Không Linh Châu***: đổi đúng tên hiển thị (trước bị ghi nhầm *Thái Sơ Linh Châu*), ghi rõ công dụng dùng thay *Ý cảnh viên mãn* khi đột phá *Hóa Thần → Luyện Hư* và nơi tìm; bổ sung phần thưởng còn thiếu khi hạ *Giao Long Đại Tướng* (*Nam Hải Long Cung*) và *Hư Không Tâm Ma*; sửa sự kiện *Hư Không Linh Châu Lộ Diện* trao đúng bảo châu kèm điều kiện cảnh giới phù hợp.
+- **Siết chặt luật bày bán ở cửa hàng thường**: ngăn vật phẩm phẩm cấp cao (*Tiên phẩm+* / từ *Luyện Hư* trở lên) lọt vào phường thị và đơn đặt hàng thường, giữ đúng vị thế hiếm có của bảo vật bậc cao.
+- **Nối đủ nguồn rơi cho toàn bộ nguyên liệu & đan dược bậc cao (*Luyện Hư / Hợp Thể / Đại Thừa*)**: bổ sung toàn bộ nguyên liệu trước đây chưa có nguồn rơi cùng các đan dược cốt lõi vào phần thưởng của yêu thú, thủ lĩnh cấp cao và **Đại hội đấu giá lớn**.
+- **Bổ sung công dụng dùng trực tiếp cho 3 linh dược bậc cao** (*Kỳ Nam Thủy Ngọc*, *Huyết Linh Chi Trường Sơn*, *Thiên Liên Hoàng Liên Sơn*): ôn dưỡng đạo cơ, chữa sẹo đột phá, trị thương/hồi kinh mạch, tăng tu vi cân bằng, hỗ trợ phá bình cảnh và trừ tâm ma.
+- **Cân bằng lượng tu vi nhận được** của 4 bảo vật bậc cao (*Thiên Cơ Bí Hạp*, *Long Châu Bạch Long Vĩ*, *Hồng Hoang Tiên Tủy Nam Hải*, *Đại Thừa Vạn Cổ Đan*) về mức hợp lý.
+- **Gắn nguồn rơi hiếm cho toàn bộ 30 trứng linh thú**: 24 trứng trước đây chưa có nguồn kiếm nay rơi hiếm từ đúng loài yêu thú/thủ lĩnh tương ứng (và các trứng bậc cao có cơ hội xuất hiện hiếm ở **Đại hội đấu giá lớn**).
+- **Đồng bộ cảnh giới, phẩm cấp & giá trị cho 14 trứng linh thú** khớp đúng cảnh giới loài gốc mà không làm xáo trộn cân bằng bản đồ.
+- **Khép kín hoàn toàn nguồn nguyên liệu & đơn phương bậc cao**: bổ sung 9 nguyên liệu luyện đan/luyện khí cuối cùng còn thiếu và đưa các tờ phương bậc cao (*Luyện Hư / Hợp Thể / Đại Thừa*) vào phần rơi hiếm thủ lĩnh và **Đại hội đấu giá lớn**.
+- **Sửa hiệu ứng ẩn của 18 bảo đồ & lệnh bài Thiên Cơ**: khắc phục lỗi khiến lời dẫn và phần tăng *khí vận / đạo tâm* không kích hoạt khi sử dụng; đồng thời cân bằng lại lượng tu vi, hồi thương và thọ nguyên của 5 đan dược vượt chuẩn.
+- **Bổ sung nguồn rơi hiếm cho dụng cụ, đơn phương phù trận, túi trữ vật & tọa kỵ bậc cao**: toàn bộ 52 vật phẩm hữu ích trước đây chưa có nguồn kiếm nay rơi hiếm từ yêu thú và thủ lĩnh cùng cảnh giới (không đưa vào phường thị thường).
+
+### Cải tiến
+- **Đồng bộ đường đột phá phụ cho cả 3 cảnh giới mới**: *Luyện Hư* (có *Hư Không Linh Châu*), *Hợp Thể* (vượt qua *Kiếp Thứ Hai: Ngũ Hành Quy Nguyên*), và *Đại Thừa* (vượt qua *Kiếp Thứ Ba: Cửu Tiêu Lôi Đình*) — bên cạnh cách đạt *Ý cảnh viên mãn*; lời nhắc chặn đột phá ngắn gọn, rõ ràng hơn.
+
 ## [1.7.12]
 
 ### Sửa lỗi

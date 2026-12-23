@@ -718,19 +718,19 @@
     cảnh tượng "Hư Không Linh Châu Lộ Diện" đầy huyền cơ, linh khí xung quanh khẽ
     rung động như đang chờ đợi một quyết định từ người hữu duyên.
   choices:
-  - text: Bỏ ra 60 linh thạch thu mua cơ duyên này
+  - text: Bỏ ra 25.000 linh thạch thu mua Hư Không Linh Châu
     requires:
-      linh_thach: 60
+      canh_gioi: '>= 5'
+      linh_thach: 25000
       not_flag: nv_co_tich_hu_khong_linh_chau_hien_done
     effects:
     - linh_thach:
-        so: -60
-    - add_item: item.nam_viet_tp_tran_ngu_hanh_son
+        so: -25000
+    - add_item: item.nam_viet_hu_khong_linh_chau
     - stat:
         dao_tam: 1
     - flag: nv_co_tich_hu_khong_linh_chau_hien_done
-    - log: Ngươi cất kỹ bảo vật vào túi trữ vật, cảm thấy cơ duyên chuyến này thật
-        không tệ.
+    - log: Ngươi cất kỹ Hư Không Linh Châu vào túi trữ vật, cảm thấy cơ duyên chuyến này thật không tệ.
   - text: Quan sát kỹ lưỡng, ngẫm nghĩ đạo lý ẩn chứa bên trong
     check:
       chi_so: than_phap

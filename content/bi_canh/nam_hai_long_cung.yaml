@@ -270,6 +270,8 @@
       if: won
     - add_item: item.nam_viet_pha_khong_dot_pha_dan
       if: won
+    - add_item: item.nam_viet_hu_khong_linh_chau
+      if: won
     - linh_thach:
         bac: 5
       if: won

@@ -36,11 +36,18 @@
   than_phap: 14
   dia_hinh:
   - ho_nuoc
-  mo_ta: Cáo chín đuôi ẩn mình dưới hang sâu đáy Hồ Tây, giọng cười trong vắt nhưng ánh mắt khiến tu sĩ Luyện Khí mê mẩn mất hồn.
+  mo_ta: Cáo chín đuôi ẩn mình dưới hang sâu đáy Hồ Tây, giọng cười trong vắt nhưng ánh mắt khiến tu sĩ Luyện Khí mê mẩn mất
+    hồn.
   roi:
   - linh_thach: 22
   - tu_vi: 0.8
   - roi_quy: item.nam_viet_quat_mo_cuong_phong
+  - add_item: item.nam_viet_tp_trung_ho_ly_ho_tay
+    if:
+      ngau_nhien: 0.15
+  - add_item: item.nam_viet_dp_phu_am_binh_truyen_lenh
+    if:
+      ngau_nhien: 0.15
   ngu_linh:
     loai:
     - thu
@@ -72,6 +79,9 @@
   roi:
   - linh_thach: 60
   - tu_vi: 1.6
+  - add_item: item.nam_viet_dp_phu_ngu_loi_dinh_lang
+    if:
+      ngau_nhien: 0.15
   ngu_linh:
     loai:
     - thu
@@ -104,6 +114,15 @@
   - linh_thach: 290
   - tu_vi: 3.0
   - roi_quy: item.nam_viet_ngu_ho_thu_hoan
+  - add_item: item.nam_viet_mr_trung_mang_xa_u_minh
+    if:
+      ngau_nhien: 0.15
+  - add_item: item.nam_viet_tt_trung_mang_xa_u_minh
+    if:
+      ngau_nhien: 0.1
+  - add_item: item.nam_viet_dp_phu_tang_hinh_ho_tay
+    if:
+      ngau_nhien: 0.15
   ngu_linh:
     loai:
     - thu
@@ -134,6 +153,15 @@
   - linh_thach: 1450
   - tu_vi: 7.8
   - roi_quy: item.nam_viet_than_kim_quy_giap
+  - add_item: item.nam_viet_tp_trung_giao_long_ha_long
+    if:
+      ngau_nhien: 0.15
+  - add_item: item.nam_viet_tt_trung_giao_long_ha_long
+    if:
+      ngau_nhien: 0.1
+  - add_item: item.nam_viet_dp_phu_ho_than_den_hung
+    if:
+      ngau_nhien: 0.13
   ngu_linh:
     loai:
     - thu
@@ -166,6 +194,15 @@
   - linh_thach: 1900
   - tu_vi: 6.5
   - roi_quy: item.nam_viet_thuan_thien_kiem
+  - add_item: item.nam_viet_tt_trung_voi_chin_nga
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_yt_voi_chin_nga_bach_ngoc
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_dp_phu_do_duong_nam_quan
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - thu
@@ -194,6 +231,15 @@
   - linh_thach: 1500
   - tu_vi: 5.5
   - roi_quy: item.nam_viet_hong_ha_han_ngoc_kien
+  - add_item: item.nam_viet_tp_trung_ga_chin_cua
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_tt_trung_ga_chin_cua
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_dp_phu_tran_ma_van_kiep
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - thu
@@ -227,6 +273,9 @@
       ngau_nhien: 0.45
   - linh_thach: 2200
   - tu_vi: 18
+  - add_item: item.nam_viet_dc_bat_quai_tran_ky_6
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - thu
@@ -264,6 +313,21 @@
   - linh_thach: 2700
   - tu_vi: 22
   - roi_quy: item.nam_viet_truong_sa_hai_long_an
+  - add_item: item.nam_viet_luyen_hu_pha_gioi_dan
+    if:
+      ngau_nhien: 0.25
+  - add_item: item.nam_viet_tp_trung_thuong_luong_song_hong
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_yt_thuong_luong_thuy_giac
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_bm_hoa_lu_chinh_khi_kiem_phuong
+    if:
+      ngau_nhien: 0.15
+  - add_item: item.nam_viet_dc_hu_khong_dan_lo
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - thu
@@ -302,6 +366,30 @@
   - add_item: item.nam_viet_ld_dao_nguyen_phan_dao
     if:
       ngau_nhien: 0.4
+  - add_item: item.hau_tho_than_coc
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.cuu_thien_bat_tu_thao
+    if:
+      ngau_nhien: 0.25
+  - add_item: item.nam_viet_yt_moc_tinh_chi_le
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_ba_vi_van_linh_chi
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_mr_trung_moc_tinh_truong_son
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_tt_trung_moc_tinh_thai_co
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_dp_cuu_tho_bat_lao_dan
+    if:
+      ngau_nhien: 0.15
+  - add_item: item.nam_viet_dc_cuu_cung_tran_ky_7
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - thu
@@ -339,6 +427,33 @@
   - linh_thach: 7400
   - tu_vi: 58
   - roi_quy: item.nam_viet_no_than_lien_chau
+  - add_item: item.nam_viet_hop_the_an_than_hoan
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_yt_hai_long_vuong_long_can
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_hong_ha_long_tu_thao
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.van_nien_ban_dao
+    if:
+      ngau_nhien: 0.25
+  - add_item: item.nam_viet_mr_trung_hai_long_vuong
+    if:
+      ngau_nhien: 0.1
+  - add_item: item.nam_viet_tt_trung_hai_long_vuong_tien
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_cuu_chuyen_tien_dan_phuong
+    if:
+      ngau_nhien: 0.15
+  - add_item: item.nam_viet_bm_thang_long_ngu_nhac_dinh_phuong
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_dc_long_tu_than_but
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - thu
@@ -383,6 +498,21 @@
   - linh_thach: 18800
   - tu_vi: 135
   - roi_quy: item.nam_viet_cuu_chuyen_tien_dan
+  - add_item: item.nam_viet_hoan_hon_phuc_mach_dan
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dai_thua_van_co_dan
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dp_dai_thua_tien_dan_phuong
+    if:
+      ngau_nhien: 0.14
+  - add_item: item.nam_viet_dp_cuu_chuyen_bat_tu_dan
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_dc_hon_nguyen_tien_dinh
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -415,6 +545,9 @@
   roi:
   - linh_thach: 55
   - tu_vi: 1.5
+  - add_item: item.nam_viet_dp_tran_tam_tai_dong_son
+    if:
+      ngau_nhien: 0.15
   kieu: the_tu
   phai: the
   he_so_suc:
@@ -440,6 +573,9 @@
   - linh_thach: 2000
   - tu_vi: 7.0
   - roi_quy: item.nam_viet_quat_mo_cuong_phong
+  - add_item: item.nam_viet_dp_tran_linh_nam_tu_linh
+    if:
+      ngau_nhien: 0.12
   toc: ho
   ho_quai: ho_quai.ho_chu_thu
   tag:
@@ -468,6 +604,9 @@
   - linh_thach: 520
   - tu_vi: 4.0
   - roi_quy: item.nam_viet_lenh_bai_nam_quan
+  - add_item: item.nam_viet_dp_tran_bach_dang_thuy
+    if:
+      ngau_nhien: 0.13
   kieu: kiem
   phai: kiem
   he_so_suc:
@@ -513,7 +652,8 @@
   dia_hinh:
   - nui_cao
   - rung_ram
-  mo_ta: Cự thú hộ sơn trấn giữ Tản Viên Linh Động từ thuở hồng hoang, da dày như đá núi, tiếng gầm rung chuyển cả dãy Ba Vì.
+  mo_ta: Cự thú hộ sơn trấn giữ Tản Viên Linh Động từ thuở hồng hoang, da dày như đá núi, tiếng gầm rung chuyển cả dãy Ba
+    Vì.
   roi:
   - linh_thach: 1400
   - tu_vi: 7.5
@@ -545,6 +685,9 @@
   - linh_thach: 7600
   - tu_vi: 58
   - roi_quy: item.nam_viet_yeu_dan_7
+  - add_item: item.nam_viet_dc_thai_cuc_dan_dinh
+    if:
+      ngau_nhien: 0.1
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -575,11 +718,15 @@
   than_phap: 14
   dia_hinh:
   - nui_cao
-  mo_ta: Tâm ma sinh ra từ khe nứt hư không khi tu sĩ xung kích Luyện Hư, hóa thành chấp niệm sâu thẳm nhất để khảo nghiệm đạo tâm.
+  mo_ta: Tâm ma sinh ra từ khe nứt hư không khi tu sĩ xung kích Luyện Hư, hóa thành chấp niệm sâu thẳm nhất để khảo nghiệm
+    đạo tâm.
   roi:
   - linh_thach: 1900
   - tu_vi: 7
   - roi_quy: item.nam_viet_hu_khong_linh_chau
+  - add_item: item.nam_viet_dp_tran_ngu_hanh_son
+    if:
+      ngau_nhien: 0.12
   chung: ma
   ho_quai: ho_quai.oan_linh
   he_so_suc:
@@ -601,11 +748,21 @@
   dia_hinh:
   - nui_cao
   - bien_lon
-  mo_ta: Lôi linh ngưng tụ từ Cửu Trùng Thiên Kiếp ở tầng mây Đại Thừa, toàn thân là tử tiêu thần lôi có thể hủy diệt vạn vật.
+  mo_ta: Lôi linh ngưng tụ từ Cửu Trùng Thiên Kiếp ở tầng mây Đại Thừa, toàn thân là tử tiêu thần lôi có thể hủy diệt vạn
+    vật.
   roi:
   - linh_thach: 19200
   - tu_vi: 135
   - roi_quy: item.nam_viet_yeu_dan_8
+  - add_item: item.nam_viet_ld_cuu_thien_loi_van_qua
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_nl_cuu_thien_huyen_loi_ngoc
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dc_khai_thien_than_lo
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -628,10 +785,32 @@
   than_phap: 16
   dia_hinh:
   - ho_nuoc
-  mo_ta: Thần quy mai ngọc lục bảo ẩn mình dưới đáy hồ thiêng Đại Việt, tương truyền từng giữ bảo kiếm hộ quốc, linh lực thâm hậu như biển cả.
+  mo_ta: Thần quy mai ngọc lục bảo ẩn mình dưới đáy hồ thiêng Đại Việt, tương truyền từng giữ bảo kiếm hộ quốc, linh lực thâm
+    hậu như biển cả.
   roi:
   - linh_thach: 19600
   - tu_vi: 135
+  - add_item: item.nam_viet_yt_than_quy_luc_thuy_giap
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_yt_than_quy_nguyen_linh_tinh
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_nam_viet_long_mach_sam
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dd_trung_than_quy_ho_guom
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_tt_trung_than_quy_luc_thuy
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_tt_trung_thanh_quy_ho_kiem
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_dc_phuong_vu_tien_but
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -667,13 +846,32 @@
   dia_hinh:
   - son_mach
   - nui_cao
-  mo_ta: Thần điểu Lạc Việt lông vũ chín sắc rực cháy linh hỏa, tiếng hót vang vọng tầng mây Đại Thừa, đủ sức thiêu rụi tà ma.
+  mo_ta: Thần điểu Lạc Việt lông vũ chín sắc rực cháy linh hỏa, tiếng hót vang vọng tầng mây Đại Thừa, đủ sức thiêu rụi tà
+    ma.
   roi:
   - linh_thach: 20000
   - tu_vi: 135
   - add_item: item.nam_viet_yt_phuong_hoang_niet_ban_huyet
     if:
       ngau_nhien: 0.45
+  - add_item: item.nam_viet_yt_phuong_hoang_lac_viet_chan_vu
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_thai_duong_kim_diem_thao
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_ld_bach_hoa_tien_lo
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dd_trung_phuong_hoang_lac_viet
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_tt_trung_phuong_hoang_lac_viet
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_dc_thai_co_tien_ky_8
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -995,6 +1193,9 @@
   roi:
   - linh_thach: 240
   - tu_vi: 2.6
+  - add_item: item.nam_viet_dp_tran_bat_quai_co_loa
+    if:
+      ngau_nhien: 0.15
   ngu_linh:
     loai:
     - thu
@@ -1051,6 +1252,9 @@
   roi:
   - linh_thach: 290
   - tu_vi: 3.0
+  - add_item: item.nam_viet_tt_trung_co_trung_vuong
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - trung
@@ -1102,6 +1306,9 @@
   roi:
   - linh_thach: 540
   - tu_vi: 4.2
+  - add_item: item.nam_viet_tt_trung_te_giac_mot_sung
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - thu
@@ -1130,6 +1337,9 @@
   - linh_thach: 1550
   - tu_vi: 8.2
   - roi_quy: item.nam_viet_km4_song_thuy_am_8
+  - add_item: item.nam_viet_tt_trung_bach_tuoc_hoang_sa
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - thu
@@ -1183,6 +1393,18 @@
   roi:
   - linh_thach: 1550
   - tu_vi: 6.0
+  - add_item: item.nam_viet_tt_trung_da_nhan_ngoc_linh
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_yt_ngoc_linh_da_nhan_cot
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_ngoc_linh_thien_sam
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dp_tran_van_kiep_sat
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - linh_thu
@@ -1215,6 +1437,12 @@
   roi:
   - linh_thach: 2800
   - tu_vi: 22
+  - add_item: item.nam_viet_tt_trung_cu_kinh_nam_hai
+    if:
+      ngau_nhien: 0.12
+  - add_item: item.nam_viet_dc_loi_truc_phu_but
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - linh_thu
@@ -1248,6 +1476,12 @@
   roi:
   - linh_thach: 2200
   - tu_vi: 18
+  - add_item: item.nam_viet_ld_huyen_linh_hoa_lien
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dc_ngoc_cuoc_linh_dien_6
+    if:
+      ngau_nhien: 0.12
   ngu_linh:
     loai:
     - linh_thu
@@ -1283,6 +1517,21 @@
   roi:
   - linh_thach: 7800
   - tu_vi: 58
+  - add_item: item.nam_viet_yt_chu_dang_ya_hoa_long_lan
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_yt_hoa_long_nham_tinh
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_chu_dang_ya_phuong_hoa
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_tt_trung_thien_hoa_long
+    if:
+      ngau_nhien: 0.08
+  - add_item: item.nam_viet_dc_than_moc_binh_tuoi_7
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - linh_thu
@@ -1321,6 +1570,12 @@
   - linh_thach: 2300
   - tu_vi: 18
   - roi_quy: item.nam_viet_nl_u_minh_huyen_am_thach
+  - add_item: item.nam_viet_ld_kim_tuyen_huyet_thao
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_mr_tru_vat_ho_lo_dong_son
+    if:
+      ngau_nhien: 0.1
   ai: tinh_toan
   ho_the: 0.04
   he_so_suc:
@@ -1352,6 +1607,9 @@
   - linh_thach: 2300
   - tu_vi: 18
   - roi_quy: item.nam_viet_ld_u_minh_huyet_tram
+  - add_item: item.nam_viet_pt_phong_loi_phi_kiem_6
+    if:
+      ngau_nhien: 0.1
   ai: tinh_toan
   ho_the: 0.04
   he_so_suc:
@@ -1376,11 +1634,18 @@
   dia_hinh:
   - bien_lon
   - nui_cao
-  mo_ta: Linh điểu sải cánh mười trượng ngự trên các rạn đá Hoàng Sa, một cái vỗ cánh tạo thành cuồng phong chém đứt chiến thuyền.
+  mo_ta: Linh điểu sải cánh mười trượng ngự trên các rạn đá Hoàng Sa, một cái vỗ cánh tạo thành cuồng phong chém đứt chiến
+    thuyền.
   roi:
   - linh_thach: 2400
   - tu_vi: 18
   - roi_quy: item.nam_viet_yt_hoang_sa_cu_tuoc_tuc
+  - add_item: item.nam_viet_ld_phu_quoc_ho_phach_qua
+    if:
+      ngau_nhien: 0.25
+  - add_item: item.nam_viet_tp_xe_canh_chim_lac
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - linh_thu
@@ -1416,6 +1681,9 @@
   - linh_thach: 1700
   - tu_vi: 15
   - roi_quy: item.nam_viet_yt_thiet_giap_te_giac_giac
+  - add_item: item.nam_viet_tv_hu_khong_tu_linh_dai
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - linh_thu
@@ -1449,6 +1717,12 @@
   - linh_thach: 2400
   - tu_vi: 18
   - roi_quy: item.nam_viet_nl_bien_dong_han_ngoc
+  - add_item: item.nam_viet_ld_hoang_lien_ngoc_chi
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_tv_lac_viet_tu_bao_nang
+    if:
+      ngau_nhien: 0.1
   ngu_linh:
     loai:
     - linh_thu
@@ -1487,6 +1761,9 @@
   - linh_thach: 2900
   - tu_vi: 22
   - roi_quy: item.nam_viet_ld_truong_sa_hai_lien
+  - add_item: item.nam_viet_tv_son_thuy_ngoc_gioi
+    if:
+      ngau_nhien: 0.1
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -1515,6 +1792,9 @@
   - linh_thach: 1800
   - tu_vi: 15
   - roi_quy: item.nam_viet_nl_hu_khong_huyen_thiet
+  - add_item: item.nam_viet_ld_loi_kich_tu_truc
+    if:
+      ngau_nhien: 0.3
   ai: tinh_toan
   ho_the: 0.0
   he_so_suc:
@@ -1580,6 +1860,9 @@
   - linh_thach: 8000
   - tu_vi: 58
   - roi_quy: item.nam_viet_tb_tuyet_sinh_huyet_sat_tran
+  - add_item: item.nam_viet_dc_van_linh_luyen_bao_lo
+    if:
+      ngau_nhien: 0.1
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -1611,6 +1894,9 @@
   - linh_thach: 6200
   - tu_vi: 48
   - roi_quy: item.nam_viet_tinh_tam_tru_ma_dao_dan
+  - add_item: item.nam_viet_dd_dung_cu_thien_cong_bao_chuy
+    if:
+      ngau_nhien: 0.1
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
@@ -1642,6 +1928,9 @@
   - linh_thach: 6300
   - tu_vi: 48
   - roi_quy: item.nam_viet_ld_that_son_u_lan
+  - add_item: item.nam_viet_mr_tru_vat_cuu_dinh_can_khon
+    if:
+      ngau_nhien: 0.09
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
@@ -1671,6 +1960,15 @@
   - linh_thach: 6500
   - tu_vi: 48
   - roi_quy: item.nam_viet_yt_liet_khong_ung_trao
+  - add_item: item.nam_viet_ld_thien_son_tuyet_ngoc_lien
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_nl_hoang_lien_tinh_ngoc
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_pt_cuu_cung_ban_dao_xa
+    if:
+      ngau_nhien: 0.09
   ngu_linh:
     loai:
     - linh_thu
@@ -1707,6 +2005,15 @@
   - linh_thach: 8200
   - tu_vi: 58
   - roi_quy: item.nam_viet_yt_phan_son_ho_vuong_cot
+  - add_item: item.nam_viet_ld_lac_viet_thai_tue
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_nl_tay_nguyen_xich_dong
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_pt_liet_khong_than_si
+    if:
+      ngau_nhien: 0.09
   ngu_linh:
     loai:
     - linh_thu
@@ -1743,6 +2050,9 @@
   - linh_thach: 6600
   - tu_vi: 48
   - roi_quy: item.nam_viet_yt_ngu_doc_co_vuong_chau
+  - add_item: item.nam_viet_tp_xe_kim_quy_linh_chu
+    if:
+      ngau_nhien: 0.09
   ngu_linh:
     loai:
     - linh_thu
@@ -1779,6 +2089,9 @@
   - linh_thach: 8400
   - tu_vi: 58
   - roi_quy: item.nam_viet_yt_kim_o_tan_vu
+  - add_item: item.nam_viet_tv_dong_hai_long_cung_thap
+    if:
+      ngau_nhien: 0.09
   ngu_linh:
     loai:
     - linh_thu
@@ -1821,6 +2134,9 @@
   - linh_thach: 6800
   - tu_vi: 48
   - roi_quy: item.nam_viet_pl_xe_rach_hu_khong_phu
+  - add_item: item.nam_viet_tv_van_thuong_kim_gioi
+    if:
+      ngau_nhien: 0.09
   ai: tinh_toan
   ho_the: 0.03
   he_so_suc:
@@ -1855,6 +2171,9 @@
   - linh_thach: 20400
   - tu_vi: 135
   - roi_quy: item.nam_viet_hon_don_ma_than_dan
+  - add_item: item.nam_viet_dc_tien_tuyen_ho_lo_8
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -1885,11 +2204,15 @@
   dia_hinh:
   - ho_nuoc
   - di_tich
-  mo_ta: Đại năng độ kiếp thất bại hóa thành Quỷ Tiên ẩn dưới lòng sông Bạch Đằng, oán khí ngưng tụ thành thủy trận nuốt chửng thuyền chiến.
+  mo_ta: Đại năng độ kiếp thất bại hóa thành Quỷ Tiên ẩn dưới lòng sông Bạch Đằng, oán khí ngưng tụ thành thủy trận nuốt chửng
+    thuyền chiến.
   roi:
   - linh_thach: 20800
   - tu_vi: 135
   - roi_quy: item.nam_viet_pl_cuu_u_hoang_tuyen_phu
+  - add_item: item.nam_viet_dd_dung_cu_chu_tuoc_dan_lo
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -1919,6 +2242,9 @@
   - linh_thach: 21200
   - tu_vi: 135
   - roi_quy: item.nam_viet_yt_hon_don_ma_nguu_giac
+  - add_item: item.nam_viet_dd_dung_cu_lac_thu_tran_ban_thuoc
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -1954,6 +2280,9 @@
   - linh_thach: 16000
   - tu_vi: 110
   - roi_quy: item.nam_viet_yt_cuu_vi_thien_ho_vinh_mao
+  - add_item: item.nam_viet_dd_dung_cu_ngoc_but_thien_su
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -1990,6 +2319,15 @@
   - linh_thach: 16800
   - tu_vi: 110
   - roi_quy: item.nam_viet_yt_thai_co_bang_tam_ti
+  - add_item: item.nam_viet_ld_huyen_bang_tien_tinh_thao
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_ld_cuu_chuyen_hoan_hon_lien
+    if:
+      ngau_nhien: 0.25
+  - add_item: item.nam_viet_dd_tru_vat_dong_thien_lac_viet
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -2022,6 +2360,9 @@
   - linh_thach: 21600
   - tu_vi: 135
   - roi_quy: item.nam_viet_yt_thien_bang_vuong_tuc
+  - add_item: item.nam_viet_dd_tru_vat_hong_hoang_bao_am
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -2052,11 +2393,21 @@
   dia_hinh:
   - di_tich
   - thanh_tri
-  mo_ta: Thần thú Bạch Trạch thông hiểu vạn pháp thiên địa canh giữ Đền Hùng Cổ Địa, dùng bát quái và thiên lôi khảo nghiệm kẻ hữu duyên.
+  mo_ta: Thần thú Bạch Trạch thông hiểu vạn pháp thiên địa canh giữ Đền Hùng Cổ Địa, dùng bát quái và thiên lôi khảo nghiệm
+    kẻ hữu duyên.
   roi:
   - linh_thach: 22000
   - tu_vi: 135
   - roi_quy: item.nam_viet_yt_bach_trach_linh_giac
+  - add_item: item.nam_viet_yt_ky_lan_thuy_ngoc_tinh
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_thien_co_ngoc_nhuy
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_dd_xe_chim_lac_thien_dieu
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -2094,6 +2445,9 @@
   - linh_thach: 22400
   - tu_vi: 135
   - roi_quy: item.nam_viet_pl_khai_thien_nhat_kich_phu
+  - add_item: item.nam_viet_dd_xe_cuu_long_tien_chu
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.1
   he_so_suc:
@@ -2126,7 +2480,7 @@
   - tu_vi: 5.0
   - add_item: item.nam_viet_dp_giai_doc_u_minh
     if:
-      ngau_nhien: 0.4
+      ngau_nhien: 0.18
   ai: tinh_toan
   ho_the: 0.04
   he_so_suc:
@@ -2430,6 +2784,12 @@
   - add_item: item.nam_viet_nl_truong_sa_ngoc_trai_co
     if:
       ngau_nhien: 0.45
+  - add_item: item.nam_viet_yt_cu_kinh_than_cot
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_ld_dong_nai_kim_tu_qua
+    if:
+      ngau_nhien: 0.3
   ngu_linh:
     loai:
     - thu
@@ -2602,6 +2962,9 @@
   - add_item: item.nam_viet_yeu_dan_8
     if:
       ngau_nhien: 0.65
+  - add_item: item.nam_viet_pt_khai_thien_na_di_chu
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -2641,6 +3004,9 @@
   - add_item: item.nam_viet_nl_cuu_u_tien_bang_tinh
     if:
       ngau_nhien: 0.45
+  - add_item: item.nam_viet_pt_phuong_hoang_tien_lien
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:
@@ -2673,6 +3039,9 @@
   - add_item: item.nam_viet_hon_don_ma_than_dan
     if:
       ngau_nhien: 0.35
+  - add_item: item.nam_viet_pt_than_quy_thuong_khung_xa
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - thu
@@ -2709,6 +3078,15 @@
   - add_item: item.nam_viet_nl_nam_hai_long_cung_tien_ngoc
     if:
       ngau_nhien: 0.45
+  - add_item: item.nam_viet_yt_thien_yeu_hoang_cot
+    if:
+      ngau_nhien: 0.35
+  - add_item: item.nam_viet_nl_hoang_sa_long_cot_thach
+    if:
+      ngau_nhien: 0.3
+  - add_item: item.nam_viet_tv_hon_nguyen_tien_gioi
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -2746,6 +3124,9 @@
   - add_item: item.nam_viet_nl_truong_sinh_tien_moc
     if:
       ngau_nhien: 0.45
+  - add_item: item.nam_viet_tv_tai_than_tien_dinh
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - linh_thu
@@ -2785,6 +3166,9 @@
   - add_item: item.nam_viet_u_minh_tien_de_than_dan
     if:
       ngau_nhien: 0.35
+  - add_item: item.nam_viet_tv_thai_co_son_ha_do
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.02
   he_so_suc:

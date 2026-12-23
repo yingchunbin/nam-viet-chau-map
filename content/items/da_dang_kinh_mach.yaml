@@ -2727,8 +2727,14 @@
   - moc
   - thuy
   gia: 80000
-  mo_ta: Khối kỳ nam kết tinh trong thân cây dó bầu ngàn tuổi vùng Khánh Hòa, hương thơm thanh tịnh nguyên thần. [Vật phẩm
-    Mod Nam Việt]
+  dung:
+  - duong_pham:
+      canh_gioi: 7
+      nam: 10
+  - heal_breakthrough_scar: 8
+  - stat:
+      tam_ma: -15
+  mo_ta: Khối kỳ nam kết tinh trong thân cây dó bầu ngàn tuổi vùng Khánh Hòa, dùng trực tiếp giúp ôn dưỡng đạo cơ Hợp Thể (10 năm), chữa lành sẹo đột phá và trừ tâm ma. [Vật phẩm Mod Nam Việt]
   icon: nam_viet_dd_duoc_tram_huong_thuy_ngoc.webp
 - id: item.nam_viet_dd_duoc_huyet_linh_chi_truong_son
   ten: Huyết Linh Chi Trường Sơn
@@ -2739,7 +2745,11 @@
   - hoa
   - moc
   gia: 80000
-  mo_ta: Nấm linh chi đỏ thẫm như máu rồng, mọc trên vách đá dựng đứng đại ngàn Trường Sơn. [Vật phẩm Mod Nam Việt]
+  dung:
+  - heal: 3
+  - heal_cell: 3
+  - tu_vi: 6
+  mo_ta: Nấm linh chi đỏ thẫm như máu rồng trên vách đá đại ngàn Trường Sơn, dùng trực tiếp giúp trị trọng thương, hồi phục ô kinh mạch tổn hại và tăng tu vi (6 năm). [Vật phẩm Mod Nam Việt]
   icon: nam_viet_dd_duoc_huyet_linh_chi_truong_son.webp
 - id: item.nam_viet_dd_duoc_thien_lien_hoang_lien
   ten: Thiên Liên Hoàng Liên Sơn
@@ -2750,5 +2760,12 @@
   - bang
   - thuy
   gia: 291000
-  mo_ta: Đóa sen tuyết nở trên đỉnh Fansipan dưới ánh trăng rằm, là tiên dược luyện đan Đại Thừa. [Vật phẩm Mod Nam Việt]
+  dung:
+  - pha_binh_canh:
+      canh_gioi: 8
+      phan: 0.25
+  - heal_breakthrough_scar: 10
+  - stat:
+      tam_ma: -25
+  mo_ta: Đóa sen tuyết nở trên đỉnh Fansipan dưới ánh trăng rằm, dùng trực tiếp giúp hỗ trợ phá bình cảnh Đại Thừa, chữa lành sẹo đột phá và trấn áp tâm ma. [Vật phẩm Mod Nam Việt]
   icon: nam_viet_dd_duoc_thien_lien_hoang_lien.webp

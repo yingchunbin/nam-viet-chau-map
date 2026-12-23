@@ -31,13 +31,12 @@
   mo_ta: Thẻ đồng cổ khắc chữ Nam Quan trấn thủ ải Bắc, người giữ lệnh qua lại cửa ải và thương hội biên thùy đều được nể
     trọng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hu_khong_linh_chau
-  ten: Thái Sơ Linh Châu
+  ten: Hư Không Linh Châu
   loai: khac
   pham_cap: 10
   canh_gioi: 6
   gia: 49500
-  mo_ta: Bảo châu trong suốt như không khí, bên trong thấp thoáng hư ảnh núi sông, là tín vật mở lối vào bí cảnh thượng cổ.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Bảo châu trong suốt như hư không, dùng thay Ý cảnh viên mãn khi đột phá Hóa Thần lên Luyện Hư. Có thể tìm tại Nam Hải Long Cung, chuỗi Long Vương Định Hải Châu, boss Hư Không Tâm Ma, Phiên chợ Hoàng Sa hoặc Đại hội đấu giá lớn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_banh_chung_ngu_hanh
   ten: Bánh Chưng Ngũ Hành
   loai: dan_duoc

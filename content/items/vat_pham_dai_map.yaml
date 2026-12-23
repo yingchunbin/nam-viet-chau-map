@@ -85,7 +85,7 @@
   - thuy
   - loi
   dung:
-  - tu_vi: 80
+  - tu_vi: 10
   - stat:
       ngo_tinh: 6
       linh_man: 5
@@ -119,7 +119,7 @@
   - thuy
   - hoa
   dung:
-  - tu_vi: 180
+  - tu_vi: 18
   - tho_nguyen: 120
   - stat:
       ngo_tinh: 8
@@ -152,7 +152,7 @@
   - phong
   - loi
   dung:
-  - tu_vi: 45
+  - tu_vi: 8
   - stat:
       dao_tam: 5
   gia: 48000
@@ -189,7 +189,7 @@
   - hoa
   - tho
   dung:
-  - tu_vi: 220
+  - tu_vi: 20
   - heal: 8
   - tho_nguyen: 150
   gia: 420000

@@ -16,39 +16,39 @@
   ten: Trứng Voi Chín Ngà Tây Nguyên (Linh Thú)
   loai: trung_thu
   pham_cap: 6
-  canh_gioi: 4
+  canh_gioi: 5
   he:
   - tho
   - kim
   khuon: enemy.nam_viet_voi_chin_nga_tay_nguyen
   tag:
   - ngu_linh
-  gia: 4800
+  gia: 15000
   mo_ta: Bọc đá trắng nặng tựa cối xay, bên trong vang tiếng bước chân rung chuyển đại ngàn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_mr_trung_bach_ma_chin_mao
   ten: Trứng Bạch Mã Chín Hồng Mao
   loai: trung_thu
-  pham_cap: 7
-  canh_gioi: 5
+  pham_cap: 10
+  canh_gioi: 6
   he:
   - phong
   - hoa
   khuon: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
   tag:
   - ngu_linh
-  gia: 14000
+  gia: 48000
   mo_ta: Kỳ trứng phát ánh hồng rực, chạm vào nghe tiếng gió rít như vó ngựa phi nước đại. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_mr_trung_moc_tinh_truong_son
   ten: Hạt Mộc Tinh Ngàn Năm
   loai: trung_thu
-  pham_cap: 10
-  canh_gioi: 6
+  pham_cap: 11
+  canh_gioi: 7
   he:
   - moc
   khuon: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
   tag:
   - ngu_linh
-  gia: 43000
+  gia: 140000
   mo_ta: Hạt giống cổ thụ ngàn năm Trường Sơn kết tinh linh khí, ươm trong linh thổ sẽ hóa thành Mộc Tinh hộ chủ. [Vật phẩm
     Mod Nam Việt]
 - id: item.nam_viet_mr_trung_hai_long_vuong
@@ -62,7 +62,7 @@
   khuon: enemy.nam_viet_hai_long_vuong_truong_sa
   tag:
   - ngu_linh
-  gia: 80000
+  gia: 140000
   mo_ta: Long noãn xanh thẫm ẩn chứa lôi đình biển sâu, chỉ có linh tuyền hải nhãn mới ấp nở được. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_mr_tran_ban_tam_tai_dong_son
   ten: Đông Sơn Tam Tài Trận Bàn
@@ -329,7 +329,7 @@
   gia: 3200
   mo_ta: Hộp gỗ sơn mài khảm trai khắc trận văn không gian, chứa được 45 ô vật phẩm. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_mr_tru_vat_ho_lo_dong_son
-  ten: Hồ Lô Đồng Sơn Càn Khôn
+  ten: Hồ Lô Đông Sơn Càn Khôn
   loai: tru_vat
   pham_cap: 10
   canh_gioi: 6

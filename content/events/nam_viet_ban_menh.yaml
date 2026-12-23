@@ -815,7 +815,7 @@
         giai sắp tới.
 - id: ev.nam_viet_bm_tien_pham_dai_thua_van
   kind: su_kien
-  ten: Tiên Khí Đạo Thành, Ngộ Văn Đồng Sơn - Thiên Long
+  ten: Tiên Khí Đạo Thành, Ngộ Văn Đông Sơn - Thiên Long
   tags:
     noi:
     - di_tich
@@ -832,11 +832,11 @@
     moi_run: 1
   weight: 2
   text: Đứng trên đỉnh núi mây mù vây phủ ở {dia_danh}, khí tức Đại Thừa dẫn động
-    dị tượng trên bầu trời. Hư ảnh hai đạo cổ văn chí cao là Đồng Sơn và Thiên Long
+    dị tượng trên bầu trời. Hư ảnh hai đạo cổ văn chí cao là Đông Sơn và Thiên Long
     hiện ra giữa tầng mây, cộng hưởng mãnh liệt với Bản mệnh pháp bảo đang hướng tới
     Tiên phẩm.
   choices:
-  - text: Vận dụng thần thức Đại Thừa khắc sâu đạo vận Đồng Sơn và Thiên Long vào
+  - text: Vận dụng thần thức Đại Thừa khắc sâu đạo vận Đông Sơn và Thiên Long vào
       thức hải
     check:
       chi_so: ngo_tinh
@@ -847,7 +847,7 @@
         ngo_tinh: 3
         than_thuc: 3
     - flag: nv_bm_tien_pham_dai_thua_van_done
-    - log: Hai đạo văn Đồng Sơn và Thiên Long hiện rõ từng đường nét trong thức hải,
+    - log: Hai đạo văn Đông Sơn và Thiên Long hiện rõ từng đường nét trong thức hải,
         uy năng Bản mệnh chạm ngưỡng Tiên phẩm vô song.
     failure:
     - time: 0.05

@@ -75,6 +75,8 @@
       if: won
     - add_item: item.nam_viet_hop_the_pha_gioi_than_dan
       if: won
+    - add_item: item.nam_viet_hu_khong_linh_chau
+      if: won
     - tu_vi: 120
       if: won
     - stat:
@@ -132,12 +134,14 @@
         dao_tam: 3
     - add_item: item.nam_viet_yt_ga_chin_cua_kim_cua
     - add_item: item.nam_viet_thien_kiep_thanh_tien_dan
+    - flag: nv_da_qua_kiep_hop_the
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
     - log: Tiếng sấm trong thức hải lắng xuống, ngũ hành quy vị thành một vòng luân hồi rực rỡ. Thân xác và nguyên thần dung
         hợp viên mãn, mở ra đại môn Hợp Thể!
     failure:
     - injury: 2
     - tu_vi: 40
+    - flag: nv_da_qua_kiep_hop_the
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
     - log: Ngũ hành tương khắc xé rách kinh mạch khiến máu tươi trào nơi khóe miệng, nhưng ngươi vẫn nghiến răng giữ chặt
         một tia chân linh bất diệt, miễn cưỡng định hình căn cơ Hợp Thể.
@@ -151,6 +155,7 @@
         can_cot: 4
         dao_tam: 4
     - add_item: item.nam_viet_yt_ga_chin_cua_kim_cua
+    - flag: nv_da_qua_kiep_hop_the
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
     - log: Lục Giai Yêu Đan vỡ tan giữa linh trận, hóa thành dòng tinh khí thuần hậu nhất nối liền cốt nhục và nguyên thần.
         Ngũ hành quy nguyên, khí thế Hợp Thể vút thẳng lên tận mây xanh!
@@ -192,6 +197,8 @@
     - y_canh:
         loai: vo_sac
         diem: 15
+      if: won
+    - flag: nv_da_qua_kiep_dai_thua
       if: won
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
       if: won

@@ -156,8 +156,8 @@
   - tho
   gia: 32000
   dung:
-  - tu_vi: 12
-  - heal: 8
+  - tu_vi: 3
+  - heal: 3
   - tho_nguyen: 60
   - stat:
       can_cot: 3

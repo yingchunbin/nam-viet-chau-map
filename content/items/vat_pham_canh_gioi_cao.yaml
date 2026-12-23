@@ -2421,9 +2421,9 @@
   - moc
   - tho
   gia: 425000
-  mo_ta: Tiên đan trường sinh thực thụ, một viên gia tăng gần hai nghìn năm thọ nguyên. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên đan trường sinh thực thụ, một viên gia tăng hơn ba trăm năm thọ nguyên. [Vật phẩm Mod Nam Việt]
   dung:
-  - tho_nguyen: 800
+  - tho_nguyen: 320
   - stat:
       can_cot: 12
 - id: item.nam_viet_dp_truong_sinh_van_co_dan
@@ -2649,7 +2649,7 @@
   mo_ta: Đỉnh cao đan đạo Nam Việt, hội tụ tinh hoa Long Mạch Sâm và Bất Tử Thảo, trợ lực phi thăng. [Vật phẩm Mod Nam Việt]
   dung:
   - tu_vi: 12
-  - tho_nguyen: 720
+  - tho_nguyen: 280
 - id: item.nam_viet_dp_dai_thua_vo_thuong_dan
   ten: Huyền Đạo Thanh Tịnh Đan phương
   loai: don_phuong
@@ -3689,8 +3689,8 @@
 - id: item.nam_viet_tt_trung_da_nhan_ngoc_linh
   ten: Trứng Linh Hầu Ngọc Linh
   loai: trung_thu
-  pham_cap: 10
-  canh_gioi: 6
+  pham_cap: 6
+  canh_gioi: 5
   khuon: enemy.nam_viet_da_nhan_ngoc_linh
   he:
   - tho
@@ -3698,13 +3698,13 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 55000
+  gia: 15000
   mo_ta: Quả trứng đá rêu phong bọc lớp lông vàng óng, ẩn chứa sinh cơ man hoang vùng Ngọc Linh. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_ga_chin_cua
   ten: Trứng Gà Chín Cựa Hùng Sơn (Cổ Linh)
   loai: trung_thu
-  pham_cap: 10
-  canh_gioi: 6
+  pham_cap: 6
+  canh_gioi: 5
   khuon: enemy.nam_viet_ga_chin_cua_hung_son
   he:
   - kim
@@ -3712,20 +3712,20 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 56500
+  gia: 15000
   mo_ta: Quả trứng vỏ vàng óng ánh kim loại, gõ nhẹ nghe tiếng vang như chuông đồng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_voi_chin_nga
   ten: Trứng Voi Chín Ngà Tây Nguyên (Cổ Linh)
   loai: trung_thu
-  pham_cap: 10
-  canh_gioi: 6
+  pham_cap: 6
+  canh_gioi: 5
   khuon: enemy.nam_viet_voi_chin_nga_tay_nguyen
   he:
   - tho
   tag:
   - ngu_linh
   - trung_quy
-  gia: 61000
+  gia: 15000
   mo_ta: Quả trứng đá nặng hàng trăm cân, đặt xuống đất khiến mặt đất xung quanh khẽ rung chuyển. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_hoa_long_chu_dang_ya
   ten: Trứng Hỏa Long Chư Đăng Ya
@@ -3739,26 +3739,26 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 80000
+  gia: 140000
   mo_ta: Trứng rồng lửa kết tinh từ dung nham núi lửa Chư Đăng Ya, tỏa nhiệt khí bức người. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_giao_long_ha_long
   ten: Trứng Giao Long Hạ Long (Cổ Linh)
   loai: trung_thu
-  pham_cap: 11
-  canh_gioi: 7
+  pham_cap: 5
+  canh_gioi: 4
   khuon: enemy.nam_viet_giao_long_ha_long
   he:
   - thuy
   tag:
   - ngu_linh
   - trung_quy
-  gia: 80000
+  gia: 5500
   mo_ta: Trứng Giao Long vỏ ngọc bích có vân rồng uốn lượn, hút sương mù vịnh Hạ Long mà lớn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_te_giac_mot_sung
   ten: Trứng Tê Giác Một Sừng
   loai: trung_thu
-  pham_cap: 11
-  canh_gioi: 7
+  pham_cap: 5
+  canh_gioi: 4
   khuon: enemy.nam_viet_te_giac_tay_nguyen
   he:
   - tho
@@ -3766,13 +3766,13 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 80000
+  gia: 5500
   mo_ta: Quả trứng vỏ dày như giáp sắt, trên đỉnh vỏ nhô lên một chiếc sừng nhỏ sắc nhọn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_bach_tuoc_hoang_sa
   ten: Trứng Hải Quái Hoàng Sa
   loai: trung_thu
-  pham_cap: 11
-  canh_gioi: 7
+  pham_cap: 5
+  canh_gioi: 4
   khuon: enemy.nam_viet_bach_tuoc_hoang_sa
   he:
   - thuy
@@ -3780,13 +3780,13 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 80000
+  gia: 5500
   mo_ta: Quả trứng trong suốt lơ lửng trong bình nước biển, thấy rõ tám xúc tu nhỏ bên trong. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_mang_xa_u_minh
   ten: Trứng Mãng Xà Vương U Minh
   loai: trung_thu
-  pham_cap: 11
-  canh_gioi: 7
+  pham_cap: 4
+  canh_gioi: 3
   khuon: enemy.nam_viet_mang_xa_u_minh
   he:
   - am
@@ -3794,20 +3794,20 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 80000
+  gia: 2400
   mo_ta: Trứng rắn khổng lồ màu lục sẫm, vỏ mềm nhưng dai bền vô cùng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_co_trung_vuong
   ten: Trứng Cổ Trùng Vương U Minh
   loai: trung_thu
-  pham_cap: 11
-  canh_gioi: 7
+  pham_cap: 4
+  canh_gioi: 3
   khuon: enemy.nam_viet_co_trung_u_minh
   he:
   - am
   tag:
   - ngu_linh
   - trung_quy
-  gia: 80000
+  gia: 2400
   mo_ta: Kén trứng đen bóng phát ra tiếng rít nhỏ, ấp nở ra Cổ Trùng vương cực kỳ hung hãn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_phuong_hoang_lac_viet
   ten: Trứng Phượng Hoàng Lạc Việt (Thánh Linh)
@@ -3840,8 +3840,8 @@
 - id: item.nam_viet_tt_trung_hai_long_vuong_tien
   ten: Trứng Hải Long Vương Trường Sa (Tiên Chủng)
   loai: trung_thu
-  pham_cap: 12
-  canh_gioi: 8
+  pham_cap: 11
+  canh_gioi: 7
   khuon: enemy.nam_viet_hai_long_vuong_truong_sa
   he:
   - thuy
@@ -3849,33 +3849,33 @@
   tag:
   - ngu_linh
   - trung_quy
-  gia: 416000
+  gia: 140000
   mo_ta: Long đản vương giả từ long mạch Trường Sa, bên trong vang vọng tiếng long ngâm sấm dậy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_moc_tinh_thai_co
   ten: Hạt Giống Mộc Tinh Thái Cổ
   loai: trung_thu
-  pham_cap: 12
-  canh_gioi: 8
+  pham_cap: 11
+  canh_gioi: 7
   khuon: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
   he:
   - moc
   tag:
   - ngu_linh
   - trung_quy
-  gia: 406000
+  gia: 140000
   mo_ta: Hạt giống linh thú Mộc Tinh hấp thụ tiên khí đại ngàn Trường Sơn suốt vạn năm. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_thien_hoa_long
   ten: Trứng Thiên Hỏa Long Đỉnh
   loai: trung_thu
-  pham_cap: 12
-  canh_gioi: 8
+  pham_cap: 11
+  canh_gioi: 7
   khuon: enemy.nam_viet_hoa_long_chu_dang_ya
   he:
   - hoa
   tag:
   - ngu_linh
   - trung_quy
-  gia: 412000
+  gia: 140000
   mo_ta: Long đản biến dị hấp thụ tinh hoa thái dương, nở ra Hỏa Long mang uy năng Đại Thừa. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tt_trung_thanh_quy_ho_kiem
   ten: Trứng Kim Quy Thần Thú
