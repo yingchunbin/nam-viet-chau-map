@@ -175,7 +175,6 @@
       chance: 0.71
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -635,7 +634,6 @@
       add: 0.28
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -711,7 +709,6 @@
       chance: 0.72
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km1_fill_2x1_vo_sac
@@ -856,7 +853,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1001,7 +997,6 @@
       add: 0.26
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km1_fill_3x1_phong
@@ -1463,7 +1458,6 @@
       add: 0.28
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1500,7 +1494,6 @@
       chance: 0.81
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km1_fill_i_5_tho
@@ -1534,7 +1527,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1699,7 +1691,6 @@
       chance: 0.75
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1746,7 +1737,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1852,7 +1842,6 @@
       chance: 0.54
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1894,7 +1883,6 @@
       chance: 0.53
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km1_fill_l_3_thuy
@@ -2095,6 +2083,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 1
 - id: item.nam_viet_km1_fill_l_4_am
   ten: Mặc Ảnh Dạ Hành Bội
   icon: nam_viet_km_1_fill_l_4_am.webp
@@ -2570,7 +2559,6 @@
       chance: 0.53
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km1_fill_plus_5_thuy
@@ -2818,7 +2806,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -3423,6 +3410,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.25
 - id: item.nam_viet_km1_fill_u_5_kim
   ten: Tây Phương Kiếm Khí Thức
   icon: nam_viet_km_1_fill_u_5_kim.webp
@@ -3680,7 +3668,6 @@
       add: 0.28
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km1_fill_v_5_loi
@@ -3825,6 +3812,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 1
 - id: item.nam_viet_km1_fill_v_5_vo_sac
   ten: Vô Cực Viên Dung Lô
   icon: nam_viet_km_1_fill_v_5_vo_sac.webp
@@ -3861,7 +3849,6 @@
       add: 0.26
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4292,7 +4279,6 @@
       add: 0.22
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km2_fill_1x1_hoa
@@ -4590,7 +4576,6 @@
       chance: 0.73
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4774,7 +4759,6 @@
       add: 0.27
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.19
 - id: item.nam_viet_km2_fill_1x3_hoa
@@ -4917,6 +4901,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 1
 - id: item.nam_viet_km2_fill_1x3_am
   ten: Huyền Minh Cầm
   icon: nam_viet_km_2_fill_1x3_am.webp
@@ -5107,7 +5092,6 @@
       chance: 0.71
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.19
 - id: item.nam_viet_km2_fill_2x1_loi
@@ -5296,7 +5280,6 @@
       chance: 0.55
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -5371,7 +5354,6 @@
       chance: 0.78
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -5556,7 +5538,6 @@
       chance: 0.55
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -5598,6 +5579,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.25
 - id: item.nam_viet_km2_fill_f_5_thuy
   ten: Bạch Thủy Lưu Vân Kiếm
   icon: nam_viet_km_2_fill_f_5_thuy.webp
@@ -5631,7 +5613,6 @@
       chance: 0.72
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -6673,7 +6654,6 @@
       chance: 0.71
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.19
 - id: item.nam_viet_km2_fill_l_5_hoa
@@ -6785,7 +6765,6 @@
       chance: 0.84
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -6825,7 +6804,6 @@
       chance: 0.79
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.19
 - id: item.nam_viet_km2_fill_p_5_loi
@@ -7057,7 +7035,6 @@
       add: 0.25
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -7437,6 +7414,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.25
 - id: item.nam_viet_km2_fill_s_4_phong
   ten: Kinh Hồng Tốc Hành Bội
   icon: nam_viet_km_2_fill_s_4_phong.webp
@@ -7542,7 +7520,6 @@
       add: 0.24
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -7964,7 +7941,6 @@
       chance: 0.76
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.19
 - id: item.nam_viet_km2_fill_u_5_moc
@@ -8139,6 +8115,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.25
 - id: item.nam_viet_km2_fill_v_5_tho
   ten: Thái Sơn Thạch Cốt Đỉnh
   icon: nam_viet_km_2_fill_v_5_tho.webp
@@ -9387,7 +9364,6 @@
       add: 0.28
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_2x2_vo_sac
@@ -9582,7 +9558,6 @@
       chance: 0.74
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_f_5_tho
@@ -9702,7 +9677,6 @@
       chance: 0.75
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -10007,7 +9981,6 @@
       add: 0.31
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_i_5_hoa
@@ -10419,7 +10392,6 @@
       chance: 0.62
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -10569,6 +10541,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 1
 - id: item.nam_viet_km3_fill_l_5_moc
   ten: Thảo Dược Sinh Tức Trượng
   icon: nam_viet_km_3_fill_l_5_moc.webp
@@ -10609,7 +10582,6 @@
       add: 0.26
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_l_5_thuy
@@ -10766,7 +10738,6 @@
       chance: 0.58
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -10883,7 +10854,6 @@
       chance: 0.65
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -10965,7 +10935,6 @@
       chance: 0.74
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_plus_5_am
@@ -11004,7 +10973,6 @@
       add: 0.28
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -11174,7 +11142,6 @@
       add: 0.28
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -11356,6 +11323,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 1
 - id: item.nam_viet_km3_fill_t_4_moc
   ten: Bồ Đề Mộc Linh Bí Lục
   icon: nam_viet_km_3_fill_t_4_moc.webp
@@ -11470,7 +11438,6 @@
       chance: 0.72
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
   - 'on': kill
@@ -11668,6 +11635,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.25
 - id: item.nam_viet_km3_fill_u_5_thuy
   ten: Bạch Long Chân Kinh
   icon: nam_viet_km_3_fill_u_5_thuy.webp
@@ -11786,7 +11754,6 @@
       add: 0.3
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -12117,7 +12084,6 @@
       chance: 0.84
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_y_5_vo_sac
@@ -12360,7 +12326,6 @@
       add: 0.25
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_fill_z_4_vo_sac
@@ -12914,7 +12879,6 @@
       chance: 0.64
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -13395,7 +13359,6 @@
       chance: 0.62
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -13512,7 +13475,6 @@
       chance: 0.56
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -13554,7 +13516,6 @@
       chance: 0.56
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -13670,7 +13631,6 @@
       chance: 0.6
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -14059,7 +14019,6 @@
       chance: 0.6
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -14141,7 +14100,6 @@
       chance: 0.58
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_l_3_bang
@@ -14295,7 +14253,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -14451,7 +14408,6 @@
       chance: 0.74
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_l_5_bang
@@ -14531,6 +14487,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.32
 - id: item.nam_viet_km4_fill_p_5_loi
   ten: Lôi Hỏa Chấn Thiên Chính Pháp
   icon: nam_viet_km_4_fill_p_5_loi.webp
@@ -14651,7 +14608,6 @@
       chance: 0.61
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_p_5_vo_sac
@@ -14975,7 +14931,6 @@
       chance: 0.61
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_s_4_loi
@@ -15140,7 +15095,6 @@
       chance: 0.68
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
   - 'on': quietTurn
@@ -15228,7 +15182,6 @@
       add: 0.28
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_t_4_am
@@ -15270,7 +15223,6 @@
       add: 0.28
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -15311,6 +15263,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.32
 - id: item.nam_viet_km4_fill_t_5_loi
   ten: Thần Điện Chính Pháp
   icon: nam_viet_km_4_fill_t_5_loi.webp
@@ -15391,7 +15344,6 @@
       chance: 0.62
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_t_5_am
@@ -15503,7 +15455,6 @@
       chance: 0.56
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -15817,7 +15768,6 @@
       add: 0.29
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -15899,7 +15849,6 @@
       chance: 0.6
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_fill_z_4_kim
@@ -16436,7 +16385,6 @@
       chance: 0.66
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -16623,7 +16571,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -16744,7 +16691,6 @@
       chance: 0.55
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -17195,7 +17141,6 @@
       add: 0.34
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -17433,7 +17378,6 @@
       chance: 0.76
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -17501,7 +17445,6 @@
       chance: 0.78
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -17704,7 +17647,6 @@
       chance: 0.61
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_j_4_loi
@@ -17834,7 +17776,6 @@
       add: 0.35
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -17875,7 +17816,6 @@
       chance: 0.67
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_l_3_bang
@@ -18063,7 +18003,6 @@
       chance: 0.66
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -18173,7 +18112,6 @@
       chance: 0.79
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_l_5_bang
@@ -18358,7 +18296,6 @@
       chance: 0.78
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_p_5_vo_sac
@@ -18482,6 +18419,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 2
 - id: item.nam_viet_km5_fill_q_5_kim
   ten: Cửu Kiếm Duệ Khí Chiến Quyết
   icon: nam_viet_km_5_fill_q_5_kim.webp
@@ -18598,7 +18536,6 @@
       chance: 0.76
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_q_5_am
@@ -18835,7 +18772,6 @@
       add: 0.31
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_t_4_tho
@@ -18909,7 +18845,6 @@
       chance: 0.75
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
   - 'on': hit
@@ -19031,7 +18966,6 @@
       chance: 0.85
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -19189,7 +19123,6 @@
       chance: 0.74
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_v_5_moc
@@ -19266,7 +19199,6 @@
       chance: 0.56
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_v_5_bang
@@ -19388,7 +19320,6 @@
       add: 0.33
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -19551,7 +19482,6 @@
       add: 0.33
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_y_5_vo_sac
@@ -19707,7 +19637,6 @@
       chance: 0.83
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_fill_z_4_loi

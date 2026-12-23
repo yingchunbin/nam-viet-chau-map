@@ -269,7 +269,6 @@
   kieu_di_hoa: burn
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: burn
@@ -321,10 +320,8 @@
   kieu_di_hoa: breach
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.14
-    max: 3
   bi_dong:
     an_tuc: 0.19
 - id: item.nam_viet_mr_di_hoa_lac_hong_tien_diem
@@ -342,10 +339,8 @@
   kieu_di_hoa: breach
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
   bi_dong:
     chi_so:
       khi_van: 9
@@ -572,7 +567,6 @@
   mo_ta: Ma công lấy huyết khí làm mồi lửa, càng đánh lâu sát ý càng cuồng bạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_mr_ma_thien_ma_cuu_khuc_cam

@@ -117,7 +117,6 @@
   mo_ta: Ẩn chứa uy áp thiên kiếp khiến vạn vật phải cúi đầu, chiếc bảo đỉnh Ngũ Lôi Phiên Thiên Ấn tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.12
 - id: item.nam_viet_km_r2c_05
@@ -364,7 +363,6 @@
   mo_ta: Từng đường nét trên Lôi Công Chấn Nhạc Chùy đều phảng phất tiếng nổ kinh thiên động địa của lôi đình vạn quân, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r2c_13
@@ -474,7 +472,6 @@
   mo_ta: Từng đường nét trên Hỗn Nguyên Thiên Lôi Trận Đồ đều phảng phất tia chớp xanh tím mang theo sức mạnh phá hủy, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r2c_16
@@ -614,7 +611,6 @@
   mo_ta: Ẩn chứa tiếng nổ kinh thiên động địa của lôi đình vạn quân, chiếc bảo đỉnh Hỗn Độn Thần Lôi Chân Kinh tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1095,6 +1091,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.4
 - id: item.nam_viet_km_r2c_37
   ten: Cửu Tiêu Phá Phong Đao
   loai: phap_khi
@@ -1456,7 +1453,6 @@
   mo_ta: Vô Thượng Cuồng Phong Kiếm Vực là bộ kiếm quyết dành cho tu sĩ Phá Hư kỳ, mang theo bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, chứa đựng kiếm ý sắc bén chém ngang trời đất. Vận chuyển chiêu thức Phong Vực Tề Trảm, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1539,7 +1535,6 @@
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Thiên Ngoại Phi Tiên Phong Đạo Đồ, cơn cuồng phong gào thét cuốn phăng mây mù liền bừng phát dữ dội. Lúc kích phát Phi Tiên Ngự Phong Thuẫn, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1592,7 +1587,6 @@
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Cửu Thiên Côn Bằng Dực mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect

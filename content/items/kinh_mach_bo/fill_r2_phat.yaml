@@ -219,7 +219,6 @@
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng cùng sự tinh diệu của Hoàng Kim Tích Trượng mà tu sĩ Trúc Đạo kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km_r2e_09
@@ -1128,7 +1127,6 @@
   mo_ta: Từng đường nét trên Đạo Tâm Kim Cang Đỉnh đều phảng phất sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, thấm đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.13
 - id: item.nam_viet_km_r2e_41
@@ -1159,7 +1157,6 @@
   mo_ta: Từng đường nét trên Bồ Đề Đạt Ma Tẩy Tủy Kinh đều phảng phất luồng kiếm khí canh kim rít lên xé gió, thấm đẫm thiền ý và phật quang từ bi. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r2e_42
@@ -1276,7 +1273,6 @@
   mo_ta: Từng đường nét trên Đại Bi Thập Chú Chân Ngôn đều phảng phất kim khí ngưng tụ thành mũi nhọn sắc bén vô song, thấm đẫm thiền ý và phật quang từ bi. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
   - 'on': consume
@@ -1538,10 +1534,8 @@
   mo_ta: Không chỉ thấm đẫm thiền ý và phật quang từ bi, Thập Nhị Nhân Duyên Kinh còn gợi lên đạo vận vô hình dung hợp vạn pháp quy về một mối khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_km_r2e_55
   ten: Bất Hoại Kim Thân Xá Lợi Tử
   loai: phap_khi
@@ -1600,10 +1594,8 @@
   mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Chuyển Luân Thánh Vương Kim Luân còn gợi lên nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_km_r2e_57
   ten: Bát Chánh Đạo Viên Dung Quyết
   loai: cong_phap
@@ -1674,10 +1666,8 @@
   mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Lục Độ Ba La Mật Kinh còn gợi lên linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
   - 'on': hit
     do: extend
     status: chill
@@ -1825,7 +1815,6 @@
   mo_ta: Không chỉ mang theo tiếng chuông chùa cổ thanh tịnh đạo tâm, Bạch Liên Tịnh Thế Đăng còn gợi lên luồng kiếm khí canh kim rít lên xé gió khiến người chứng kiến phải kinh ngạc. Lúc kích phát Phật Quang Hộ Thể Trận, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_r2e_64
@@ -1850,6 +1839,5 @@
   mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, mặt cổ kính Vô Cực Như Lai Bảo Kính thấm đẫm thiền ý và phật quang từ bi, đặc biệt phù hợp với đỉnh phong Đại Thừa. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.14

@@ -158,7 +158,6 @@
   mo_ta: Lúc kích phát Thanh Tịnh Hộ Thể, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy cùng sự tinh diệu của Vô Ngã Thanh Tịnh Quyết mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_05
@@ -274,7 +273,6 @@
   mo_ta: Hỗn Nguyên Vô Tướng Châu là viên linh châu dành cho tu sĩ Phá Hư kỳ, mang theo sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại. Lúc kích phát Hỗn Nguyên Hộ Chủ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -740,7 +738,6 @@
   vu_khi: kiem
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_20
@@ -970,7 +967,6 @@
   mo_ta: Từng đường nét trên Vạn Hoa Linh Độc Quyết đều phảng phất ánh lục bảo ôn hòa lan tỏa khắp kinh mạch, ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1137,7 +1133,6 @@
   mo_ta: Từng đường nét trên Đông Hải Thương Lang Kinh đều phảng phất hàn lưu thấu xương ẩn dưới mặt nước tĩnh lặng, bày binh bố trận ngay trong từng đường vận chuyển linh lực. Đối với tu sĩ Phá Hư kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_30
@@ -1453,7 +1448,6 @@
   mo_ta: Hậu Thổ Tải Vật Quyết là khẩu quyết tu luyện dành cho bậc Đại Thừa, mang theo vẻ uy nghiêm bất động của bàn thạch vạn năm, bày binh bố trận ngay trong từng đường vận chuyển linh lực. Lúc kích phát Hậu Thổ Trọng Áp, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_38
@@ -1991,7 +1985,6 @@
   mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Thần Nông Linh Thảo Chú còn gợi lên hương dược thảo ngàn năm thoang thoảng dịu nhẹ khiến người chứng kiến phải kinh ngạc. Khi thi triển Linh Thảo Hồi Xuân, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_52
@@ -2029,7 +2022,6 @@
   mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Thái Thượng Luyện Đan Kinh còn gợi lên hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Tam Muội Đan Diễm, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2183,7 +2175,6 @@
   mo_ta: Ẩn chứa sát khí huyết sắc đậm đặc như đêm không trăng, quyển chân kinh U Minh Độc Long Kinh luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Độc Long Phún Vụ, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2496,7 +2487,6 @@
   mo_ta: Vận chuyển chiêu thức Bách Thú Xung Phong, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ tiếng gió rít lạnh lẽo bên tai như lời cảnh báo cùng sự tinh diệu của Bách Thú Triều Hoàng Kinh mà tu sĩ Phá Hư kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_65
@@ -2692,7 +2682,6 @@
   mo_ta: Từng đường nét trên Bàn Cổ Chiến Thần Đồ đều phảng phất kim khí ngưng tụ thành mũi nhọn sắc bén vô song, lấy thân xác phàm trần đối đầu trực diện với thiên uy. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_f5_70

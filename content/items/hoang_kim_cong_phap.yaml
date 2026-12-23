@@ -32,7 +32,6 @@
     phi: 30
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -146,7 +145,6 @@
       khi_van: 1.614
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
 - id: item.nam_viet_hk_cp_the_cg6_a
@@ -195,7 +193,6 @@
     phap_luc: 0.21
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_hk_cp_the_cg8_a
@@ -221,7 +218,6 @@
       khi_van: 5.72
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -253,7 +249,6 @@
       can_cot: 1.614
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
 - id: item.nam_viet_hk_cp_phat_cg6_a
@@ -557,7 +552,6 @@
       dao_tam: 5.72
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -656,7 +650,6 @@
     phi: 28
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1219,7 +1212,6 @@
     khang_tam_ma: 0.2
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.16
 - id: item.nam_viet_hk_cp_tho_phap_cg5_a
@@ -1291,7 +1283,6 @@
       dao_tam: 3.566
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_hk_cp_tho_phap_cg8_a
@@ -1317,10 +1308,8 @@
       dao_tam: 5.72
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_hk_cp_phong_phap_cg5_a
   ten: Phiêu Diêu Ngự Phong Quyết
   loai: cong_phap
@@ -1477,7 +1466,6 @@
     phi: 30
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_hk_cp_am_phap_cg6_a
@@ -1619,10 +1607,8 @@
       dao_tam: 2.34
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.14
-    max: 3
 - id: item.nam_viet_hk_cp_dan_cg7_a
   ten: Hợp Thể Cửu Chuyển Tiên Đan Điển
   loai: cong_phap
@@ -1648,10 +1634,8 @@
       khi_van: 9
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_hk_cp_dan_cg8_a
   ten: Đại Thừa Thần Nông Dược Kinh
   loai: cong_phap
@@ -1701,10 +1685,8 @@
     khang_tam_ma: 0.14
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
 - id: item.nam_viet_hk_cp_khi_cg6_a
   ten: Luyện Hư Thiên Công Chú Kinh
   loai: cong_phap
@@ -1728,7 +1710,6 @@
       ngo_tinh: 2.34
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_hk_cp_khi_cg7_a
@@ -1754,10 +1735,8 @@
       ngo_tinh: 3.566
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
   - 'on': kill
     do: spirit
     ratio: 0.08
@@ -1784,7 +1763,6 @@
       ngo_tinh: 5.72
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1876,7 +1854,6 @@
     phi: 27
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2021,7 +1998,6 @@
       than_thuc: 5.72
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2
 - id: item.nam_viet_hk_cp_ngu_thu_cg5_a
@@ -2051,7 +2027,6 @@
     phap_luc: 0.17
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_hk_cp_ngu_thu_cg6_a
@@ -2078,7 +2053,6 @@
       than_thuc: 2.34
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2108,10 +2082,8 @@
       than_thuc: 3.566
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_hk_cp_ngu_thu_cg8_a
   ten: Đại Thừa Vạn Thú Triều Tông Kinh
   loai: cong_phap
@@ -2137,7 +2109,6 @@
     phap_luc: 0.24
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2
   - 'on': controlled
@@ -2194,7 +2165,6 @@
       can_cot: 2.34
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_hk_cp_khoi_loi_cg7_a
@@ -2245,7 +2215,6 @@
       can_cot: 5.72
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2415,7 +2384,6 @@
       khi_van: 1.614
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -2448,7 +2416,6 @@
       khi_van: 2.34
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_hk_cp_thi_cg7_a
@@ -2475,7 +2442,6 @@
       khi_van: 3.566
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
   - 'on': steal
@@ -2773,7 +2739,6 @@
       khi_van: 1.614
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_hk_cp_hop_hoan_cg6_a
@@ -2820,7 +2785,6 @@
       khi_van: 3.566
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste

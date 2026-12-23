@@ -227,7 +227,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -354,7 +353,6 @@
   vu_khi: trong_binh
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_hk_pk_the_cg6_b
@@ -574,7 +572,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_hk_pk_phat_cg6_b
@@ -970,7 +967,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1084,7 +1080,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1276,7 +1271,6 @@
   vu_khi: am_khi
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1305,7 +1299,6 @@
     ho_the: -0.007
   net:
   - 'on': hit
-    own: true
     do: bloodDrain
     ratio: 0.14
   - 'on': quietTurn
@@ -1364,7 +1357,6 @@
     ho_the: -0.012
   net:
   - 'on': hit
-    own: true
     do: bloodDrain
     ratio: 0.15
   gia: 232750
@@ -1416,7 +1408,6 @@
     ho_the: -0.022
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   - 'on': turnStart
@@ -1530,7 +1521,6 @@
     ho_the: -0.007
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: empower
@@ -1595,7 +1585,6 @@
     an_tuc: 0.21
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   gia: 232750
@@ -1623,7 +1612,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1651,7 +1639,6 @@
     dot_pha: 0.12
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   gia: 646000
@@ -1762,7 +1749,6 @@
     ho_the: -0.006
   net:
   - 'on': breakShield
-    own: true
     do: effect
     effect:
       kind: shieldBreak
@@ -1814,7 +1800,6 @@
     ho_the: -0.011
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   - 'on': cast
@@ -1867,7 +1852,6 @@
     ho_the: -0.02
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 663000
@@ -2181,7 +2165,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2213,7 +2196,6 @@
     phap_luc: 0.19
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   gia: 83600
@@ -2264,7 +2246,6 @@
     ho_the: -0.012
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   gia: 232750
@@ -2317,7 +2298,6 @@
     ho_the: -0.022
   net:
   - 'on': hit
-    own: true
     do: nextUy
     ratio: 0.16
   - 'on': hit
@@ -2436,7 +2416,6 @@
     ho_the: -0.009
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.15
   gia: 85800
@@ -2487,7 +2466,6 @@
     ho_the: -0.014
   net:
   - 'on': turnStart
-    own: true
     do: spirit
     ratio: 0.16
   gia: 238880
@@ -2540,7 +2518,6 @@
     an_tuc: 0.24
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 663000
@@ -2653,7 +2630,6 @@
     ho_the: -0.01
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   gia: 88030
@@ -2681,7 +2657,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_hk_pk_tho_phap_cg7_b
@@ -2707,7 +2682,6 @@
     phap_luc: 0.21
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 245030
@@ -2758,7 +2732,6 @@
     phap_luc: 0.24
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
   gia: 680030
@@ -2876,7 +2849,6 @@
     ho_the: -0.009
   net:
   - 'on': dodge
-    own: true
     do: effect
     effect:
       kind: afterimage
@@ -2941,7 +2913,6 @@
     phap_luc: 0.21
   net:
   - 'on': dodge
-    own: true
     do: effect
     effect:
       kind: afterimage
@@ -3002,7 +2973,6 @@
     phap_luc: 0.24
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
   gia: 680030
@@ -3116,7 +3086,6 @@
     dot_pha: 0.1
   net:
   - 'on': hit
-    own: true
     do: bloodDrain
     ratio: 0.15
   gia: 85800
@@ -3167,7 +3136,6 @@
       kiem: 0.2
   net:
   - 'on': turnStart
-    own: true
     do: spirit
     ratio: 0.16
   gia: 238880
@@ -3220,7 +3188,6 @@
     ho_the: -0.021
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   - 'on': consume
@@ -3323,7 +3290,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -3351,7 +3317,6 @@
     ho_the: -0.007
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: empower
@@ -3383,7 +3348,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_hk_pk_dan_cg7_b
@@ -3408,7 +3372,6 @@
     ho_the: -0.014
   net:
   - 'on': turnStart
-    own: true
     do: spirit
     ratio: 0.15
   gia: 232750
@@ -3458,7 +3421,6 @@
     ho_the: -0.022
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   gia: 646000
@@ -3543,7 +3505,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -3571,7 +3532,6 @@
     khang_tam_ma: 0.16
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 90200
@@ -3626,7 +3586,6 @@
     phap_luc: 0.21
   net:
   - 'on': hit
-    own: true
     do: nextUy
     ratio: 0.18
   gia: 251120
@@ -3678,7 +3637,6 @@
     phap_luc: 0.24
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.19
   gia: 697000
@@ -3719,7 +3677,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -3812,7 +3769,6 @@
     ho_the: -0.005
   net:
   - 'on': breakShield
-    own: true
     do: effect
     effect:
       kind: sunder
@@ -3867,7 +3823,6 @@
     ho_the: -0.01
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 245030
@@ -3919,7 +3874,6 @@
     dot_pha: 0.12
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
   gia: 680030
@@ -4029,7 +3983,6 @@
     ho_the: -0.006
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   - 'on': shieldBroken
@@ -4093,7 +4046,6 @@
     an_tuc: 0.21
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   gia: 238880
@@ -4126,7 +4078,6 @@
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4155,7 +4106,6 @@
     ho_the: -0.021
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   - 'on': hit
@@ -4197,7 +4147,6 @@
     loai: linh_thu
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4449,7 +4398,6 @@
     loai: khoi_loi
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4517,7 +4465,6 @@
     loai: khoi_loi
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4547,7 +4494,6 @@
     ho_the: -0.005
   net:
   - 'on': hit
-    own: true
     do: nextUy
     ratio: 0.16
   gia: 88030
@@ -4612,7 +4558,6 @@
     ho_the: -0.01
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 245030
@@ -4678,7 +4623,6 @@
     an_tuc: 0.24
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
   gia: 680030
@@ -4804,7 +4748,6 @@
     ho_the: -0.004
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   gia: 90200
@@ -4867,7 +4810,6 @@
     dot_pha: 0.11
   net:
   - 'on': turnStart
-    own: true
     do: spirit
     ratio: 0.18
   gia: 251120
@@ -4925,7 +4867,6 @@
     ho_the: -0.019
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.19
   - 'on': kill
@@ -4965,7 +4906,6 @@
     loai: thi
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -5053,7 +4993,6 @@
     ho_the: -0.003
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
   - 'on': cast
@@ -5121,7 +5060,6 @@
     ho_the: -0.008
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   - 'on': heal
@@ -5194,7 +5132,6 @@
     phap_luc: 0.24
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   gia: 714000
@@ -5333,7 +5270,6 @@
     ho_the: -0.008
   net:
   - 'on': hit
-    own: true
     do: bloodDrain
     ratio: 0.13
   - 'on': kill
@@ -5398,7 +5334,6 @@
     khang_tam_ma: 0.18
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   gia: 257250
@@ -5458,7 +5393,6 @@
     ho_the: -0.018
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   - 'on': hit
@@ -5584,7 +5518,6 @@
     ho_the: -0.009
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.17
   gia: 90200
@@ -5638,7 +5571,6 @@
     an_tuc: 0.21
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
   gia: 251120
@@ -5668,7 +5600,6 @@
   vu_khi: am_khi
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_hk_pk_doc_cg8_b
@@ -5693,7 +5624,6 @@
     dot_pha: 0.12
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.19
   gia: 697000
@@ -5815,7 +5745,6 @@
     ho_the: -0.009
   net:
   - 'on': turnStart
-    own: true
     do: spirit
     ratio: 0.17
   gia: 90200
@@ -5865,7 +5794,6 @@
     ho_the: -0.009
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
   - 'on': shieldBroken
@@ -5922,7 +5850,6 @@
     ho_the: -0.019
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.19
   gia: 697000
@@ -6042,7 +5969,6 @@
     khang_tam_ma: 0.16
   net:
   - 'on': turnStart
-    own: true
     do: spirit
     ratio: 0.14
   gia: 94600
@@ -6105,7 +6031,6 @@
     ho_the: -0.007
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   - 'on': detonate
@@ -6167,7 +6092,6 @@
     ho_the: -0.017
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   gia: 731000

@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.17', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.18', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.17';
+    const ver = nvDiagState.version || '1.7.18';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.17',
+      version: 'v1.7.18',
       date: '',
       open: true,
+      items: [
+        'Hoàn thiện các dòng nội tại kích hoạt trên công pháp và pháp khí (883 mục): bổ sung số lần cộng dồn cho chiêu giải phóng kiếm khí, tỉ lệ sát thương khi kích nổ ấn ký, dọn cờ không hợp lệ trên các món bị động và giữ nguyên mạch tăng uy cho 82 công pháp/pháp khí phòng thủ – hỗ trợ.',
+        'Khôi phục đầy đủ chuỗi thủ lĩnh Hoàng Kim, công thức luyện bản mệnh pháp bảo, NPC, trứng linh thú và bí cảnh từng bị loại dây chuyền khi tải.',
+      ],
+      guide: 'Cập nhật lên bản mới để trò chơi tự kiểm tra lại và mở đầy đủ toàn bộ vật phẩm, sự kiện và công thức bản mệnh.',
+    },
+    {
+      version: 'v1.7.17',
+      date: '',
+      open: false,
       items: [
         'Chuẩn hóa triệt để uy lực và mức tiêu hao cho toàn bộ công pháp, pháp khí bậc Luyện Hư, Hợp Thể và Đại Thừa (701 vật phẩm), khôi phục đầy đủ mọi bộ kinh mạch, bảo vật Hoàng Kim, bí cảnh, sự kiện và NPC từng bị bỏ qua khi tải.',
         'Giữ trọn vẹn toàn bộ hiệu ứng chiến đấu, nội tại và phần thưởng đã đa dạng hóa ở các bản trước.',
@@ -851,7 +861,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.17');
+      const MOD_VERSION = String(mod?.version || '1.7.18');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;

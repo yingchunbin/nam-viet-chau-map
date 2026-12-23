@@ -19,7 +19,6 @@
   mo_ta: Tâm pháp ẩn thân trong đêm tối, giúp bước chân nhẹ như mèo rừng, hơi thở lẫn vào bóng cây không để lại dấu vết. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1093,7 +1092,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect

@@ -61,7 +61,6 @@
   mo_ta: Cửu Chuyển Đan Hỏa Kinh là quyển chân kinh dành cho bậc Hợp Thể, mang theo ánh lửa chu tước đỏ rực nhuộm thắm cả góc trời, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -139,7 +138,6 @@
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bách Thảo Linh Dịch Đồ, làn thanh khí thảo mộc dịu mát như sương mai liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.18
   - 'on': turnStart
@@ -595,10 +593,8 @@
   mo_ta: Ẩn chứa hơi nóng hầm hập như lò luyện đan thượng cổ, quyển chân kinh Nghiệp Hỏa Phần Thiên Kinh mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ, đặc biệt phù hợp với đại năng Hợp Thể. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_km_f4_19
   ten: Tu La Huyết Diễm Bộ
   loai: cong_phap
@@ -799,7 +795,6 @@
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Thất Sát Ẩn Hình Chủy, đạo vận vô hình dung hợp vạn pháp quy về một mối liền bừng phát dữ dội. Vận chuyển chiêu thức Thất Sát Xuyên Giáp Thứ, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_f4_25
@@ -826,7 +821,6 @@
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Bách Quỷ Dạ Hành Lục, tiếng oán hồn thì thầm trong màn sương xám xịt liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.13
   - 'on': hit
@@ -930,7 +924,6 @@
   mo_ta: Không chỉ triệu hoán linh ảnh hộ chủ với uy thế kinh người, Vạn Thú Triều Tông Kinh còn gợi lên khí thế trầm hùng vững chãi như dãy Trường Sơn khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
   - 'on': controlled
@@ -1104,7 +1097,6 @@
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ khí thế trầm hùng vững chãi như dãy Trường Sơn cùng sự tinh diệu của Bát Nhã Tâm Tịnh Kinh mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1148,7 +1140,6 @@
   mo_ta: Ẩn chứa tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự, đoạn mật chú Đại Nhật Như Lai Chú hộ trì chánh niệm trước mọi tâm ma quấy nhiễu, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Vận chuyển chiêu thức Phật Quang Phá Tà Chưởng, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_f4_35
@@ -1344,13 +1335,12 @@
   mo_ta: Ẩn chứa thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, bộ kiếm quyết Lạc Hồng Phá Không Kiếm Phổ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.4
 - id: item.nam_viet_km_f4_41
   ten: Bát Quái Tỏa Linh Trận
   loai: cong_phap

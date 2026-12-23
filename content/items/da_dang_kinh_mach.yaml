@@ -19,7 +19,6 @@
   mo_ta: Tâm pháp một nét của tiểu tăng chùa Cổ Lễ, gom phật quang vào một huyệt để thông kinh mạch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.15
 - id: item.nam_viet_dd_cp_huyet_sat_doan_quyet
@@ -260,7 +259,6 @@
   mo_ta: Công pháp luyện thể của sơn dân đại ngàn, lấy đá núi làm gối để rèn gân cốt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_dd_cp_van_kiep_tran_phu_luc
@@ -391,7 +389,6 @@
   mo_ta: Tâm pháp mượn sinh khí rừng tràm U Minh nuôi dưỡng đan hỏa và hồi phục chân nguyên. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_dd_cp_hu_sapa_bang_tam_kinh
@@ -456,7 +453,6 @@
   mo_ta: Công pháp vô sắc không câu nệ ngũ hành, hòa nhập mọi loại linh khí trong kinh mạch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_dd_cp_hu_bach_viet_vo_anh_quyet
@@ -481,7 +477,6 @@
   mo_ta: Tâm pháp ẩn tàng tung tích bậc Luyện Hư, không mang thuộc tính nên cực khó bị truy vết. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_dd_cp_hu_hoa_diem_luyen_dan_quyet
@@ -723,10 +718,8 @@
   mo_ta: Kinh văn bậc Hợp Thể ngộ từ biển sâu Trường Sa, linh lực như đại dương vô tận. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_dd_cp_dao_vo_cuc_thai_hu_cong
   ten: Vô Cực Thái Hư Công
   loai: cong_phap
@@ -831,7 +824,6 @@
   mo_ta: Đạo kinh điều khiển trăm quỷ dạ hành, lấy âm khí làm mũi nhọn xuyên phá hộ thể. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -899,7 +891,6 @@
   - phi_phu
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1334,7 +1325,6 @@
   mo_ta: Tà kinh Đại Thừa luyện hóa thi độc thành tiên thể, vừa thủ vừa phát độc tan rã kẻ địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_dd_cp_tien_hop_hoan_tinh_hai_kinh
@@ -1689,7 +1679,6 @@
   mo_ta: Viên bảo châu kết tinh từ phù sa và linh tuyền đầu nguồn, một ô tinh gọn dưỡng mạch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.12
 - id: item.nam_viet_dd_pk_hu_nam_hai_loi_co
@@ -1875,7 +1864,6 @@
   - tran_luc
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1919,7 +1907,6 @@
   vu_khi: dao
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2113,7 +2100,6 @@
   vu_khi: trong_binh
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2122,6 +2108,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 3
 - id: item.nam_viet_dd_pk_dao_nam_hai_hai_quang_kinh
   ten: Nam Hải Hải Quang Kính
   loai: phap_khi
@@ -2282,7 +2269,6 @@
   - tran_luc
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.18
 - id: item.nam_viet_dd_pk_dao_cuu_u_thi_quan
@@ -2525,7 +2511,6 @@
   mo_ta: Đôi hài dệt từ tơ mây thượng cổ, bước một bước vượt ngàn dặm gió mây. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2562,7 +2547,6 @@
   mo_ta: Tiên phiến quạt ra cơn bão tố cấp Đại Thừa, thổi bay trận pháp và tăng tốc toàn đội. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2608,7 +2592,6 @@
   mo_ta: Tiên ấn khắc họa chín đạo thiên kiếp lôi văn, kích nổ ấn ký gây sát thương hủy diệt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect

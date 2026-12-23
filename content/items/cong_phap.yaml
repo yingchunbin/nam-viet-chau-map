@@ -440,7 +440,6 @@
   mo_ta: Tâm pháp mô phỏng chín nhánh sông lớn đổ ra biển, linh lực liên miên bất tuyệt, càng đánh lâu càng sung mãn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.07
 - id: item.nam_viet_bach_dang_han_giang_kinh
@@ -532,7 +531,6 @@
   vu_khi: trong_binh
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_co_loa_bat_quai_tran_quyet

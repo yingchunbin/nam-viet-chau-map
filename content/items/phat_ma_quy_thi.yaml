@@ -18,7 +18,6 @@
   mo_ta: Tâm pháp nhập môn của thiền viện Trúc Lâm Yên Tử, ngồi nghe tiếng chuông chùa giữa sương sớm mà lòng lặng như nước giếng cổ, tâm ma khó bề quấy nhiễu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -108,7 +107,6 @@
   mo_ta: Chân kinh tối thượng tương truyền do Phật Hoàng để lại trên đỉnh Ngọa Vân, một chữ buông ra là kim quang phổ chiếu, đốt rụi ma chướng khắp bát phương. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -411,7 +409,6 @@
   vu_khi: dao
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1260,7 +1257,6 @@
   mo_ta: Pháp quyết nuôi cổ trùng của sơn dân vùng Lam Sơn, dẫn độc khí rừng sâu vào kinh mạch, ra tay lặng lẽ nhưng chất độc ngấm rất dai. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste

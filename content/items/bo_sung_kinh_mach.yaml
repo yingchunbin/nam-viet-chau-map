@@ -20,7 +20,6 @@
   mo_ta: Tâm pháp thu gọn tinh hoa kiếm ý thành một điểm sáng nơi đan điền, chuyên dùng nối mạch kiếm khí còn khuyết. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -412,7 +411,6 @@
   vu_khi: am_khi
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km_co_loa_huyen_tran_ky
@@ -970,7 +968,6 @@
   mo_ta: Chân kinh dẫn thiên lôi kết hợp nam hỏa, uy thế giáng xuống như trời sập đất lở. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1132,7 +1129,6 @@
   vu_khi: kiem
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_kim_quy_ho_tam_kinh
@@ -1504,7 +1500,6 @@
   mo_ta: Tâm quyết tinh luyện một ô giúp linh thức hòa hợp hoàn mỹ với linh thú bản mệnh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.13
 - id: item.nam_viet_km_thanh_giong_thiet_bong
@@ -1855,7 +1850,6 @@
   mo_ta: Tiên kinh quỷ độc tối cao, triệu hồi vạn linh rừng thẳm cùng độc vụ thiên niên bao trùm chiến địa. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_cuu_chuyen_tien_dan_kinh

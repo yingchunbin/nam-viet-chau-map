@@ -30,7 +30,6 @@
   mo_ta: Khẩu quyết Phật môn Trúc Cơ ngưng tụ kim quang hộ tâm, phá tan tà chướng. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -189,7 +188,6 @@
   mo_ta: Tâm pháp vô thuộc tính, điều hòa ngũ hành tạp linh trong đan điền bậc Trúc Cơ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -267,7 +265,6 @@
   mo_ta: Bí quyết khống chế đan hỏa tinh vi, giúp dược lực ngưng kết thành đan tròn vẹn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km_f1_11
@@ -353,7 +350,6 @@
   mo_ta: Tâm pháp bậc Nguyên Anh, dung nạp linh khí thiên địa vào hư không đan điền. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
 - id: item.nam_viet_km_f1_14
@@ -380,10 +376,8 @@
   mo_ta: Công pháp vô sắc không câu nệ thuộc tính, gia tăng linh áp toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km_f1_15
   ten: Thái Cực Quy Nguyên Tổng Cương
   loai: cong_phap
@@ -408,7 +402,6 @@
   mo_ta: Tổng cương tu luyện của cổ tu sĩ Nam Việt, giúp linh lực chuyển hóa nhuần nhuyễn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -667,7 +660,6 @@
   mo_ta: Đan thư ghi chép chín bước chiết xuất tinh hoa linh thảo thượng phẩm. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
 - id: item.nam_viet_km_f1_24
@@ -779,7 +771,6 @@
   mo_ta: Bảo điển truyền thừa của Dược Vương cốc, tích hợp phương pháp cứu thương trong chiến đấu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1092,7 +1083,6 @@
   mo_ta: Dẫn thiên hỏa tinh tú vào đan đỉnh, nâng cao phẩm chất linh đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
 - id: item.nam_viet_km_f1_39
@@ -1646,7 +1636,6 @@
   mo_ta: Phóng xuất ma âm chấn nhiếp tâm trí, khiến tu sĩ chính đạo rơi vào ảo giác. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste

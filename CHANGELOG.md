@@ -9,6 +9,12 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.18]
+
+### Sửa lỗi
+- **Hoàn thiện triệt để `883` dòng nội tại kích hoạt trên công pháp và pháp khí**: bổ sung số lần cộng dồn cho `24` mục *giải phóng kiếm khí*, bổ sung tỉ lệ sát thương cho `23` mục *kích nổ ấn ký*, gỡ cờ kích hoạt thừa trên `754` mục không khớp điều kiện và chuyển đổi mượt `82` nội tại cộng dồn trên vật phẩm không có chiêu sang tăng uy chiêu kế để giữ đúng lối đánh.
+- **Khôi phục chuỗi nội dung liên đới khi tải bản đồ**: mở lại đầy đủ các thủ lĩnh *Hoàng Kim*, công thức luyện *bản mệnh pháp bảo*, *NPC*, *trứng linh thú* và *bí cảnh* trước đây bị loại theo dây chuyền từ các dòng nội tại lỗi.
+
 ## [1.7.17]
 
 ### Sửa lỗi

@@ -101,7 +101,6 @@
   thuoc: dd.tan_vien_son_phai
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -533,6 +532,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 2
 - id: item.nam_viet_bm_bach_ma_van_hai_chung
   ten: Bạch Mã Vân Hải Chung
   loai: phap_khi

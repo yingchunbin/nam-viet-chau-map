@@ -3937,7 +3937,6 @@
   ten_dung_hoa: Chư Đăng Phần Địa
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: burn
@@ -3988,7 +3987,6 @@
   ten_dung_hoa: U Minh Thực Hồn
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: burn
@@ -4014,10 +4012,8 @@
   ten_dung_hoa: Tử Lôi Phần Thiên
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
   - 'on': hit
     do: gatherBurn
     ratio: 0.8
@@ -4037,10 +4033,8 @@
   ten_dung_hoa: Hoàng Liên Luyện Kim
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
   bi_dong:
     phap_luc: 0.21
 - id: item.nam_viet_dh_huyen_bang_lanh_hoa
@@ -4110,10 +4104,8 @@
   kieu_di_hoa: exorcise
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
   bi_dong:
     phap_luc: 0.24
     chi_so:
@@ -4779,6 +4771,5 @@
   mo_ta: Thượng Tiên phẩm Huyết Ma tâm pháp, tụ huyết nguyên thành thần, bất tử bất diệt giữa biển máu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2

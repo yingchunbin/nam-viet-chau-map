@@ -369,7 +369,6 @@
   mo_ta: Từng đường nét trên Thái Ất Đan Hỏa Ấn đều phảng phất hơi nóng hầm hập như lò luyện đan thượng cổ, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với tu sĩ Kết Tinh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km_r2a_12
@@ -451,7 +450,6 @@
   mo_ta: Ẩn chứa dây leo linh mộc ẩn hiện theo từng nhịp thở, bí pháp Hư Không Tụ Đan Pháp kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
   - 'on': controlled
@@ -656,7 +654,6 @@
   mo_ta: Ẩn chứa hương dược thảo ngàn năm thoang thoảng dịu nhẹ, món pháp khí Ngọc Hư Luyện Đan Bảo Bình giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
   - 'on': hit
@@ -688,7 +685,6 @@
   mo_ta: Không chỉ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, Hỗn Độn Đan Đạo Tổng Cương còn gợi lên ngọn chân hỏa thuần thanh rèn giũa thần hồn khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -717,10 +713,8 @@
   mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Đạo Nguyên Tụ Dược Quyết còn gợi lên sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_km_r2a_23
   ten: Thái Thượng Bát Cảnh Đỉnh
   loai: phap_khi
@@ -922,7 +916,6 @@
   mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Cửu Diệp Kim Liên Dược Hồ còn gợi lên ánh lục bảo ôn hòa lan tỏa khắp kinh mạch khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -980,7 +973,6 @@
   mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Tiên Thiên Thanh Mộc Đan Kinh, mộc khí thuần hậu nuôi dưỡng căn cơ bền vững liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.14
 - id: item.nam_viet_km_r2a_31
@@ -1057,7 +1049,6 @@
   mo_ta: Ẩn chứa làn thanh khí thảo mộc dịu mát như sương mai, bí pháp Bất Tử Thần Thảo Bảo Điển giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Khi thi triển Bất Tử Tạo Hóa, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1189,7 +1180,6 @@
   mo_ta: Từng đường nét trên Vạn Thọ Tiên Dược Hồ Lô đều phảng phất dây leo linh mộc ẩn hiện theo từng nhịp thở, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1340,7 +1330,6 @@
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Hủ Cốt Âm Độc Tâm Pháp, bóng tối thâm trầm nuốt chửng mọi thanh âm liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1367,7 +1356,6 @@
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ làn thanh khí thảo mộc dịu mát như sương mai cùng sự tinh diệu của Thiên Tàm Độc Phiên mà cảnh giới Nguyên Anh xuất khiếu có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km_r2a_43
@@ -1538,7 +1526,6 @@
   mo_ta: Tương truyền pháp khí này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Thái Cổ Vạn Độc Nguyên Châu, luồng ma khí cuộn trào khiến lòng người bất an liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2
 - id: item.nam_viet_km_r2a_49

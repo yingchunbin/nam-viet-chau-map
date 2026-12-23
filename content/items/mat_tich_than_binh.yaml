@@ -279,7 +279,6 @@
   vu_khi: trong_binh
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_tq_doan_nhac_ban_long
@@ -670,7 +669,6 @@
   vu_khi: kiem
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_tb_xich_huyet_nghich_lan
@@ -1036,7 +1034,6 @@
   mo_ta: Ống sáo ngọc bích trong suốt, thổi lên âm thanh thanh thoát như gió biển thổi qua rừng trúc, xoa dịu tâm ma. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect

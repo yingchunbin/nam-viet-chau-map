@@ -22,7 +22,6 @@
   gia: 2500
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.09
 - id: item.nam_viet_km_r3_002
@@ -109,7 +108,6 @@
   gia: 2500
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
   - 'on': hit
@@ -221,10 +219,8 @@
   gia: 6150
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km_r3_009
   ten: Thái Cổ Linh Đỉnh
   loai: phap_khi
@@ -289,7 +285,6 @@
   gia: 6950
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
   - 'on': heal
@@ -319,7 +314,6 @@
   gia: 6200
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -652,7 +646,6 @@
   gia: 49000
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_km_r3_024
@@ -708,7 +701,6 @@
   gia: 51500
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
   - 'on': consume
@@ -903,7 +895,6 @@
   gia: 117000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -937,7 +928,6 @@
   gia: 137000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1072,7 +1062,6 @@
   gia: 6360
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km_r3_039
@@ -1150,7 +1139,6 @@
   gia: 5320
   net:
   - 'on': hit
-    own: true
     do: bloodDrain
     ratio: 0.12
 - id: item.nam_viet_km_r3_042
@@ -1290,7 +1278,6 @@
   gia: 12160
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_047
@@ -1418,7 +1405,6 @@
   gia: 435000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -1657,7 +1643,6 @@
   gia: 435000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -1886,7 +1871,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
 - id: item.nam_viet_km_r3_069
@@ -1995,7 +1979,6 @@
   gia: 44000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2413,7 +2396,6 @@
   gia: 137000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2641,7 +2623,6 @@
   gia: 509000
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -2674,7 +2655,6 @@
   gia: 380000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_r3_097
@@ -2733,7 +2713,6 @@
   gia: 324000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_r3_099
@@ -2822,10 +2801,8 @@
   gia: 472000
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_km_r3_102
   ten: Lam Kinh Hồn Ma
   loai: phap_khi
@@ -2996,7 +2973,6 @@
   gia: 413250
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
 - id: item.nam_viet_km_r3_108
@@ -3052,7 +3028,6 @@
   gia: 17800
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -3142,7 +3117,6 @@
   gia: 12480
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_113
@@ -3174,7 +3148,6 @@
     phap_luc: 0.17
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_114
@@ -3229,7 +3202,6 @@
   gia: 15390
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_116
@@ -3445,7 +3417,6 @@
       than_phap: 6
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_123
@@ -3481,7 +3452,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_124
@@ -3527,7 +3497,6 @@
   gia: 17000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -3571,7 +3540,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_127
@@ -3629,7 +3597,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   - 'on': controlled
@@ -3709,7 +3676,6 @@
   gia: 46500
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
   bi_dong:
@@ -3747,7 +3713,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_133
@@ -3771,7 +3736,6 @@
   gia: 46550
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.17
   - 'on': turnStart
@@ -3800,7 +3764,6 @@
   gia: 51500
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -3866,7 +3829,6 @@
   gia: 51300
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_137
@@ -3897,7 +3859,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   - 'on': shieldBroken
@@ -3981,7 +3942,6 @@
   gia: 148680
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km_r3_141
@@ -4040,7 +4000,6 @@
   gia: 150000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -4098,7 +4057,6 @@
   gia: 137000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -4162,7 +4120,6 @@
   gia: 135850
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
   - 'on': turnStart
@@ -4249,7 +4206,6 @@
   gia: 148680
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km_r3_150
@@ -4309,7 +4265,6 @@
       dao_tam: 9
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km_r3_152
@@ -4411,7 +4366,6 @@
   gia: 472000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4444,7 +4398,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_km_r3_157
@@ -4498,7 +4451,6 @@
   gia: 472000
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.14
 - id: item.nam_viet_km_r3_159
@@ -4528,7 +4480,6 @@
   gia: 417000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
   bi_dong:
@@ -4583,10 +4534,8 @@
   gia: 435000
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_km_r3_162
   ten: Lam Kinh Thú Hồn
   loai: cong_phap
@@ -4617,7 +4566,6 @@
       than_thuc: 10
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.18
 - id: item.nam_viet_km_r3_163
@@ -4643,7 +4591,6 @@
   gia: 60800
   net:
   - 'on': breakShield
-    own: true
     do: effect
     effect:
       kind: sunder
@@ -4729,7 +4676,6 @@
   gia: 39000
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.12
 - id: item.nam_viet_km_r3_167
@@ -4807,7 +4753,6 @@
   gia: 49000
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -4845,7 +4790,6 @@
     phap_luc: 0.19
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_171
@@ -4870,7 +4814,6 @@
   gia: 156500
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
   - 'on': detonate
@@ -4953,7 +4896,6 @@
   gia: 117000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r3_175
@@ -5031,7 +4973,6 @@
   gia: 139420
   net:
   - 'on': breakShield
-    own: true
     do: effect
     effect:
       kind: shieldBreak
@@ -5090,7 +5031,6 @@
   gia: 509000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -5241,7 +5181,6 @@
   gia: 380000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
   bi_dong:
@@ -5270,7 +5209,6 @@
   gia: 378100
   net:
   - 'on': breakShield
-    own: true
     do: effect
     effect:
       kind: sunder
@@ -5309,7 +5247,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_km_r3_187
@@ -5365,7 +5302,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km_r3_189
@@ -5422,7 +5358,6 @@
   gia: 39000
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.12
 - id: item.nam_viet_km_r3_191
@@ -5544,7 +5479,6 @@
     toc_do: 0.51
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km_r3_195
@@ -5569,7 +5503,6 @@
   gia: 143000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r3_196
@@ -5650,7 +5583,6 @@
   gia: 117000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -5749,10 +5681,8 @@
   gia: 143000
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
   - 'on': kill
     do: bloodDrain
     ratio: 0.12
@@ -5779,7 +5709,6 @@
   gia: 483550
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: slow
@@ -5871,7 +5800,6 @@
   gia: 307800
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: slow
@@ -5903,7 +5831,6 @@
   gia: 380000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
   - 'on': heal
@@ -5965,7 +5892,6 @@
   gia: 388050
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: chill
@@ -5994,7 +5920,6 @@
   gia: 54000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -6031,7 +5956,6 @@
   gia: 62000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r3_211
@@ -6188,7 +6112,6 @@
   gia: 49000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -6226,7 +6149,6 @@
     khi_huyet: 0.27
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
 - id: item.nam_viet_km_r3_217
@@ -6250,7 +6172,6 @@
   gia: 148680
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r3_218
@@ -6435,7 +6356,6 @@
   gia: 143030
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: slow
@@ -6493,10 +6413,8 @@
   gia: 509000
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_km_r3_226
   ten: Tản Viên Băng Ấn
   loai: phap_khi
@@ -6581,7 +6499,6 @@
   gia: 483550
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: slow
@@ -6684,7 +6601,6 @@
   gia: 398030
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: slow
@@ -6906,7 +6822,6 @@
   gia: 1850
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -7059,7 +6974,6 @@
   gia: 5050
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -7226,7 +7140,6 @@
       dao_tam: 5
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km_r3_250
@@ -7251,7 +7164,6 @@
   gia: 5460
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_251
@@ -7276,7 +7188,6 @@
   gia: 15800
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   - 'on': turnStart
@@ -7342,7 +7253,6 @@
   gia: 20400
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
   bi_dong: {}
@@ -7367,7 +7277,6 @@
   gia: 12800
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -7399,7 +7308,6 @@
   gia: 15400
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -7442,7 +7350,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_257
@@ -7469,7 +7376,6 @@
   gia: 41800
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_258
@@ -7646,7 +7552,6 @@
   gia: 49000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r3_264
@@ -7705,7 +7610,6 @@
   gia: 169500
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
   - 'on': hit
@@ -7804,10 +7708,8 @@
   gia: 117000
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_km_r3_269
   ten: Trường Sơn Nhã Kinh
   loai: cong_phap
@@ -7859,7 +7761,6 @@
   gia: 176000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -7892,7 +7793,6 @@
   gia: 169500
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -7988,7 +7888,6 @@
   gia: 448400
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
 - id: item.nam_viet_km_r3_275
@@ -8047,7 +7946,6 @@
   gia: 455000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -8076,7 +7974,6 @@
   gia: 315900
   net:
   - 'on': hit
-    own: true
     do: nextUy
     ratio: 0.17
 - id: item.nam_viet_km_r3_278
@@ -8145,7 +8042,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
 - id: item.nam_viet_km_r3_280
@@ -8170,7 +8066,6 @@
   gia: 460200
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
 - id: item.nam_viet_km_r3_281
@@ -8265,7 +8160,6 @@
   gia: 56050
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.14
 - id: item.nam_viet_km_r3_284
@@ -8335,7 +8229,6 @@
   gia: 62000
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -8365,7 +8258,6 @@
   gia: 6150
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
 - id: item.nam_viet_km_r3_287
@@ -8445,7 +8337,6 @@
   gia: 5890
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km_r3_290
@@ -8472,7 +8363,6 @@
   gia: 20140
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_291
@@ -8508,7 +8398,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km_r3_292
@@ -8560,7 +8449,6 @@
   gia: 12830
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km_r3_294
@@ -8586,7 +8474,6 @@
   gia: 51300
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: slow
@@ -8715,7 +8602,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.11
   - 'on': shieldBroken
@@ -8853,7 +8739,6 @@
   gia: 2280
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.11
   - 'on': consume
@@ -8917,7 +8802,6 @@
       than_thuc: 5
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km_r3_306
@@ -8969,7 +8853,6 @@
   gia: 5050
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km_r3_308
@@ -9051,7 +8934,6 @@
   gia: 4800
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.12
   - 'on': consume
@@ -9108,7 +8990,6 @@
   gia: 18620
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_313
@@ -9143,7 +9024,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_314
@@ -9193,7 +9073,6 @@
   gia: 13120
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
   - 'on': hit
@@ -9250,7 +9129,6 @@
   gia: 54000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r3_318
@@ -9284,7 +9162,6 @@
       than_thuc: 8
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.17
   - 'on': consume
@@ -9320,7 +9197,6 @@
       than_thuc: 8
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.14
   - 'on': hit
@@ -9350,7 +9226,6 @@
   gia: 44000
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r3_321
@@ -9402,7 +9277,6 @@
   gia: 182500
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.18
 - id: item.nam_viet_km_r3_323
@@ -9492,7 +9366,6 @@
   gia: 152590
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.16
 - id: item.nam_viet_km_r3_326
@@ -9565,7 +9438,6 @@
   bi_dong: {}
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_328
@@ -9599,7 +9471,6 @@
       can_cot: 5
   net:
   - 'on': struck
-    own: true
     do: shield
     ratio: 0.13
 - id: item.nam_viet_km_r3_329

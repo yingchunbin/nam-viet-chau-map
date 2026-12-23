@@ -141,7 +141,6 @@
   mo_ta: Từng đường nét trên Lưu Vân Long Uyên Đỉnh đều phảng phất làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -460,7 +459,6 @@
   mo_ta: Từng đường nét trên Vân Mộng Giao Long Đạo Điển đều phảng phất dòng nước ngầm thâm sâu lặng lẽ mà vô tận, điều hòa khí huyết, xua tan ám thương tích tụ lâu ngày. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -726,10 +724,8 @@
   mo_ta: Ẩn chứa hơi nước mát lạnh quấn quýt như sương mù trên sông, mặt cổ kính Nam Minh Thủy Kính Tâm Pháp bày binh bố trận ngay trong từng đường vận chuyển linh lực, đặc biệt phù hợp với đỉnh phong Đại Thừa. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.16
-    max: 3
 - id: item.nam_viet_km_r2d_23
   ten: Tĩnh Hải Cam Lộ Trản
   loai: phap_khi
@@ -754,7 +750,6 @@
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Tĩnh Hải Cam Lộ Trản còn gợi lên thế nước chảy xiết như thác đổ ngàn thước khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -795,7 +790,6 @@
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Huyền Thủy Triều Tịch Quyết, thủy khí nhu hòa uyển chuyển hóa giải mọi cương mãnh liền bừng phát dữ dội. Vận chuyển chiêu thức Huyền Thủy Hải Lãng Trùng Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.31
 - id: item.nam_viet_km_r2d_25
@@ -1051,7 +1045,6 @@
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Huyền Băng Hàn Sương Quyết, lớp huyền băng cứng rắn hơn cả tinh thiết liền bừng phát dữ dội. Vận chuyển chiêu thức Huyền Băng Trảm Giáp Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r2d_33
@@ -1140,7 +1133,6 @@
   mo_ta: Từng đường nét trên Băng Phách Sương Kiếm Hạp đều phảng phất từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với tu sĩ Hồn Thai kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1182,7 +1174,6 @@
   mo_ta: Vận chuyển chiêu thức Cửu U Cực Hàn Băng Bạo, thế công mãnh liệt bao trùm toàn bộ chiến trường không chừa lối thoát, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ tiếng băng nứt vang lên rợn người giữa không trung cùng sự tinh diệu của Cửu U Sương Phách Tâm Pháp mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r2d_37
@@ -1218,7 +1209,6 @@
   mo_ta: Từng đường nét trên Sương Hoa Ngọc Tuyết Bội đều phảng phất gió bấc thổi qua mang theo cái rét cắt da cắt thịt, dựng nên bức tường hộ thể vững vàng trước mọi sóng gió. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.27
 - id: item.nam_viet_km_r2d_38
@@ -1312,7 +1302,6 @@
   mo_ta: Băng Tâm Tuyết Vực Công là bí pháp dành cho cường giả Luyện Hư, mang theo từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -1610,7 +1599,6 @@
   mo_ta: Ẩn chứa hàn khí vạn năm đóng băng cả hơi thở, viên linh châu Hàn Mai Băng Phách Châu tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Vận chuyển chiêu thức Hàn Mai Huyền Băng Phá Giáp, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r2d_50
@@ -1646,6 +1634,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.4
 - id: item.nam_viet_km_r2d_51
   ten: Tuyết Vũ Tuyết Liên Kính
   loai: phap_khi
@@ -1676,7 +1665,6 @@
   mo_ta: Vận chuyển chiêu thức Tuyết Vũ Hàn Sương Phá, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. Chính nhờ hàn khí vạn năm đóng băng cả hơi thở cùng sự tinh diệu của Tuyết Vũ Tuyết Liên Kính mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2046,7 +2034,6 @@
   mo_ta: Ẩn chứa trận tuyết trắng xóa phủ kín một phương trời, bí pháp Hàn Long Tuyết Vực Công bày binh bố trận ngay trong từng đường vận chuyển linh lực, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Vận chuyển chiêu thức Hàn Long Tuyết Vũ Phong Sương, thế công mãnh liệt lan tỏa càn quét khắp đội hình địch thủ, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -2109,7 +2096,6 @@
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo cùng sự tinh diệu của Băng Kính Sương Phách Tâm Pháp mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2
 - id: item.nam_viet_km_r2d_66
@@ -2253,7 +2239,6 @@
   mo_ta: Lúc kích phát Băng Liên Băng Tinh Hộ Giáp, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ hào quang băng phách trong suốt tựa pha lê cùng sự tinh diệu của Băng Liên Sương Kiếm Hạp mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -2388,10 +2373,8 @@
   mo_ta: Linh Mộc Thanh Mộc Công là bí pháp dành cho tu sĩ Hồn Thai kỳ, mang theo dây leo linh mộc ẩn hiện theo từng nhịp thở, lấy thân xác phàm trần đối đầu trực diện với thiên uy. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.14
-    max: 3
   - 'on': shieldBroken
     do: effect
     to: foes
@@ -2640,10 +2623,8 @@
   mo_ta: Ẩn chứa dây leo linh mộc ẩn hiện theo từng nhịp thở, đoạn mật chú Hồi Xuân Bách Thảo Chú tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại, đặc biệt phù hợp với bậc Hợp Thể. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.15
-    max: 3
 - id: item.nam_viet_km_r2d_83
   ten: Cổ Mộc Hồi Xuân Bình
   loai: phap_khi
@@ -2667,7 +2648,6 @@
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Cổ Mộc Hồi Xuân Bình, mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.18
 - id: item.nam_viet_km_r2d_84
@@ -2795,7 +2775,6 @@
   mo_ta: Tùng Bách Thúy Trúc Trượng là cây thiền trượng dành cho đại năng Hợp Thể, mang theo làn thanh khí thảo mộc dịu mát như sương mai, mượn quy luật trận pháp để khống chế cục diện chiến trường. Lúc kích phát Tùng Bách Cổ Mộc Bất Động, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.29
 - id: item.nam_viet_km_r2d_88
@@ -2886,7 +2865,6 @@
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ ánh lục bảo ôn hòa lan tỏa khắp kinh mạch cùng sự tinh diệu của Trúc Hải Dưỡng Nguyên Tâm Pháp mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2
 - id: item.nam_viet_km_r2d_91

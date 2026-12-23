@@ -68,7 +68,6 @@
   mo_ta: Tương truyền xuất thế từ bãi cọc Bạch Đằng, bên trong ẩn chứa khí tức kim thạch vang vọng; người bước vào cảnh giới Kết Đan dùng để tôi luyện Kim Đan và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km3_kim_kiem_p3
@@ -230,7 +229,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh mộc linh khí dạt dào, đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_moc_linh_p3
@@ -397,7 +395,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hơi nước lạnh mát từ long uyên, giúp người tu hành vững bước Kết Đan và dễ dàng dẫn thủy triều dâng trào cuốn phăng đội hình địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -575,7 +572,6 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi hỏa mạch Tây Sơn, giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước nung chảy pháp khí đối phương thành tro tàn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km3_hoa_diem_p3
@@ -806,7 +802,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hơi thở núi non ngàn năm bất động, giúp người tu hành vững bước Kết Đan và dễ dàng dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: bo.nam_viet_km3_tho_nhac
@@ -984,7 +979,6 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi biển mây Fansipan, giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước đánh tan âm tà và làm tê liệt kinh mạch địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: bo.nam_viet_km3_loi_tieu
@@ -1231,7 +1225,6 @@
   mo_ta: Ống trúc sáo mang đậm khí tức Phong vùng cửa biển Thần Phù, mỗi khi thôi động liền tỏa ra hơi gió tự tại không vướng bụi trần, giúp tu sĩ Kết Đan nâng đỡ bước chân tu sĩ lướt đi trên ngọn cỏ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.09
 - id: item.nam_viet_km3_phong_van_p3
@@ -1333,7 +1326,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát ý lạnh lẽo ẩn sau bóng tối, khiến kình địch chao đảo trước uy thế Kết Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_am_uyen_p2
@@ -1360,10 +1352,8 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi vực thẳm Đá Đen, giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_am_uyen_p3
   ten: Âm Ty Ảnh Sát Pháp
   icon: nam_viet_km_3_am_uyen_p3.webp
@@ -1544,7 +1534,6 @@
   mo_ta: Truyền thừa pháp môn bậc Kết Đan lưu lại dấu ấn cổ tự Lam Kinh, mỗi khi thi triển đều kéo theo ánh sáng thuần túy chưa phân âm dương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.09
 - id: item.nam_viet_km3_vo_cuc_p5
@@ -1882,7 +1871,6 @@
   mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại vách đá Đồng Văn, khi vận hành tạo thành rèn giũa gân cốt, nhục thân cường hãn, trợ lực đắc lực trên con đường tôi luyện Kim Đan. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_thiet_hoang_bo_p3
@@ -1949,7 +1937,6 @@
   mo_ta: Truyền thừa thể tu bậc Kết Đan lưu lại dấu ấn Ngũ Hành Sơn, mỗi khi thi triển đều kéo theo hơi thở núi non ngàn năm bất động quyện cùng sát khí kim qua thiết mã vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km3_thiet_hoang_bo_p5
@@ -2085,7 +2072,6 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, lò luyện linh dẫn dắt tinh hoa cổ thụ ngàn năm quyện cùng làn sương lam dịu nhẹ mà thâm sâu cuộn chảy khắp kinh mạch, hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.09
 - id: item.nam_viet_km3_tam_tai_bo_p3
@@ -2462,7 +2448,6 @@
   mo_ta: Tương truyền xuất thế từ đất tổ Phong Châu, bên trong ẩn chứa hơi thở núi non ngàn năm bất động; người bước vào cảnh giới Kết Đan dùng để tôi luyện Kim Đan và trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_mau_3x1_pk
@@ -2849,7 +2834,6 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, lò luyện linh dẫn dắt hồ quang điện tím nhảy múa cuộn chảy khắp kinh mạch, tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_mau_s_4_cp
@@ -2878,7 +2862,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hương thảo mộc thanh khiết, khiến kình địch chao đảo trước uy thế Kết Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -2984,7 +2967,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang phong nhận sắc lẹm như dao cạo, đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -3139,10 +3121,8 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh chớp trắng lóa xé tan màn đêm, giúp người tu hành vững bước Kết Đan và dễ dàng nổ tung giữa không trung tạo nên chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_mau_u_5_pk
   ten: Phá Quân Duệ Khí Chùy
   icon: nam_viet_km_3_mau_u_5_pk.webp
@@ -3273,10 +3253,8 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hơi gió tự tại không vướng bụi trần, khiến kình địch chao đảo trước uy thế Kết Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_mau_v_5_pk
   ten: Huyền Thủy Hải Tiếu Kiếm
   icon: nam_viet_km_3_mau_v_5_pk.webp
@@ -3377,7 +3355,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang ngọn lửa Chu Tước rực rỡ, đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km3_mau_t_5_cp
@@ -3495,10 +3472,8 @@
   mo_ta: Truyền thừa pháp môn bậc Kết Đan lưu lại dấu ấn mây đen Thần Tiêu, mỗi khi thi triển đều kéo theo tử tiêu thần lôi chớp giật vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_mau_f_5_cp
   ten: Mộc Hoàng Hóa Sinh Ca
   icon: nam_viet_km_3_mau_f_5_cp.webp
@@ -3525,7 +3500,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thanh mộc linh khí dạt dào, giúp người tu hành vững bước Kết Đan và dễ dàng ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -3570,7 +3544,6 @@
   mo_ta: Món pháp khí mang đậm khí tức Băng vùng đỉnh Ô Quy Hồ, mỗi khi thôi động liền tỏa ra sương giá ngưng kết không tan, giúp tu sĩ Kết Đan phủ kín mặt đất bằng gai băng sắc nhọn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.21
 - id: item.nam_viet_km3_mau_y_5_cp
@@ -3638,10 +3611,8 @@
   mo_ta: Lấy tinh túy kiếm đạo làm cốt lõi, lá linh phiên dẫn dắt phong nhận sắc lẹm như dao cạo cuộn chảy khắp kinh mạch, chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_dn_kim_1x1_0
   ten: Tây Phương Luyện Thể Đồ
   icon: nam_viet_km_3_dn_kim_1x1_0.webp
@@ -3669,6 +3640,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 1
 - id: item.nam_viet_km3_dn_kim_1x3_1
   ten: Thiên Cương Tâm Ấn Chùy
   icon: nam_viet_km_3_dn_kim_1x3_1.webp
@@ -3698,7 +3670,6 @@
   vu_khi: trong_binh
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -3795,10 +3766,8 @@
   mo_ta: Ẩn sâu trong từng đường nét là bích thủy ba đào cuồn cuộn; một khi kích phát liền tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_dn_thuy_1x2_1
   ten: Bích Ba Tụ Thủy Linh
   icon: nam_viet_km_3_dn_thuy_1x2_1.webp
@@ -4033,10 +4002,8 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tinh thể băng ngọc trong suốt, khiến kình địch chao đảo trước uy thế Kết Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_dn_bang_3x1_1
   ten: Thanh Sương Linh
   icon: nam_viet_km_3_dn_bang_3x1_1.webp
@@ -4069,7 +4036,6 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi đỉnh Ô Quy Hồ, giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước tạo nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4098,10 +4064,8 @@
   mo_ta: Mỗi lần tế xuất, hơi gió tự tại không vướng bụi trần theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại đường kiếm sắc lạnh, kiếm khí tung hoành đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_dn_phong_1x2_1
   ten: Phi Vũ Truy Vân Bộ
   icon: nam_viet_km_3_dn_phong_1x2_1.webp
@@ -4172,7 +4136,6 @@
   mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền tung đòn ám sát bất ngờ từ góc chết sau lưng, biến chuyển thế cục chỉ trong chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.12
 - id: item.nam_viet_km3_dn_am_2x1_1
@@ -4436,7 +4399,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát dòng nhựa sống cuồn cuộn quyện cùng tia lửa vàng rực cháy giữa tầng không, khiến kình địch chao đảo trước uy thế Kết Đan. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -4579,7 +4541,6 @@
   vu_khi: trong_binh
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -4650,7 +4611,6 @@
   mo_ta: Khí vận Hỏa thuần khiết ngưng tụ thành bản tâm pháp, vừa giúp thúc đẩy đan hỏa bừng cháy, vừa có thể thiêu rụi mọi tạp niệm và chướng khí lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -4814,7 +4774,6 @@
   mo_ta: Lấy tinh túy kiếm đạo làm cốt lõi, thanh linh kiếm dẫn dắt kim mang chói lòa như sương thu quyện cùng luồng gió xoáy rít qua kẽ lá cuộn chảy khắp kinh mạch, tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -4855,6 +4814,7 @@
   - 'on': swordRelease
     do: triggerMark
     mark: kiem_manh
+    ratio: 0.25
 - id: item.nam_viet_km3_song_kim_loi_17
   ten: Phá Quân Liệt Không Trường Kiếm
   icon: nam_viet_km_3_song_kim_loi_17.webp
@@ -4948,7 +4908,6 @@
   vu_khi: trong_binh
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -5052,7 +5011,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -5083,10 +5041,8 @@
   mo_ta: Truyền thừa pháp môn bậc Kết Đan lưu lại dấu ấn sóng bạc Hồng Hà, mỗi khi thi triển đều kéo theo hơi nước lạnh mát từ long uyên quyện cùng tinh thể băng ngọc trong suốt vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.11
-    max: 3
 - id: item.nam_viet_km3_tam_hoa_loi_phong_4
   ten: Cửu Dương Minh Chiếu Tâm Pháp
   icon: nam_viet_km_3_tam_hoa_loi_phong_4.webp
@@ -5312,7 +5268,6 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi núi rừng Tây Nguyên, giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.09
 - id: item.nam_viet_km3_tam_kim_phong_loi_10
@@ -5620,7 +5575,6 @@
   mo_ta: Tương truyền xuất thế từ núi rừng Tây Nguyên, bên trong ẩn chứa vầng sáng ngọc lục bảo dịu mát; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_moc_linh_p3
@@ -5798,10 +5752,8 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang bích thủy ba đào cuồn cuộn, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km4_thuy_trieu_p3
   ten: Anh Hư Lưu Thủy Thương Hải Kinh
   icon: nam_viet_km_4_thuy_trieu_p3.webp
@@ -6306,10 +6258,8 @@
   mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành chiếc chiến chùy, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể đánh tan âm tà và làm tê liệt kinh mạch địch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km4_loi_tieu_p3
   ten: Xung Tiêu Lôi Kinh
   icon: nam_viet_km_4_loi_tieu_p3.webp
@@ -6473,7 +6423,6 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, thanh linh kiếm dẫn dắt huyền băng hàn khí thấu xương cuộn chảy khắp kinh mạch, phong ấn thương thế và ngăn chặn độc tố lan rộng. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
 - id: item.nam_viet_km4_bang_ngoc_p3
@@ -6887,7 +6836,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức hư vô khó nắm bắt, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -7291,7 +7239,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hơi thở núi non ngàn năm bất động quyện cùng khí tức kim thạch vang vọng, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km4_thiet_hoang_bo_p3
@@ -7353,7 +7300,6 @@
   mo_ta: Mỗi lần tế xuất, uy thế nặng tựa Thái Sơn quyện cùng tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại rèn giũa gân cốt, nhục thân cường hãn đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -7662,7 +7608,6 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, bản công pháp dẫn dắt hương thảo mộc thanh khiết cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -7778,7 +7723,6 @@
   mo_ta: Mỗi lần tế xuất, thanh phong nhẹ bẫng vô hình theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại đường kiếm sắc lạnh, kiếm khí tung hoành đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -7810,7 +7754,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang địa hỏa âm ỉ bùng phát dữ dội, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.14
   - 'on': detonate
@@ -7947,7 +7890,6 @@
   mo_ta: Truyền thừa pháp môn bậc Nguyên Anh lưu lại dấu ấn đèo Hải Vân sấm động, mỗi khi thi triển đều kéo theo tiếng sấm rền vang chấn động vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
   - 'on': kill
@@ -8142,7 +8084,6 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi rừng tràm U Minh Hạ, giúp người tu đạo phát huy uy năng rung chuyển sơn hà, từng bước ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_mau_l_4_pk
@@ -8193,10 +8134,8 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang luồng chân nguyên dung hòa vạn vật, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km4_mau_j_4_pk
   ten: Anh Hư Huyền Vũ Thổ Linh Thuẫn
   icon: nam_viet_km_4_mau_j_4_pk.webp
@@ -8263,7 +8202,6 @@
   mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại lò rèn cổ Cổ Loa, khi vận hành tạo thành đường kiếm sắc lạnh, kiếm khí tung hoành, trợ lực đắc lực trên con đường vận chuyển nguyên lực. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -8293,7 +8231,6 @@
   mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành ống ngọc tiêu, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể nổ tung giữa không trung tạo nên chấn động kinh hồn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -8404,7 +8341,6 @@
   vu_khi: trong_binh
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_mau_z_4_pk
@@ -8553,7 +8489,6 @@
   mo_ta: Mỗi lần tế xuất, hỗn độn nguyên khí thuần khiết theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại thần thông huyền diệu, biến hóa khôn lường đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.14
 - id: item.nam_viet_km4_mau_u_5_cp
@@ -8655,7 +8590,6 @@
   mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại đỉnh Tuyết Lĩnh, khi vận hành tạo thành thần thông huyền diệu, biến hóa khôn lường, trợ lực đắc lực trên con đường vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_mau_plus_5_pk
@@ -8683,7 +8617,6 @@
   mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể ôn dưỡng ngũ tạng và hàn gắn kinh mạch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
 - id: item.nam_viet_km4_mau_v_5_cp
@@ -8877,7 +8810,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bức tường đá cổ kính uy nghiêm, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_mau_i_5_cp
@@ -8944,7 +8876,6 @@
   mo_ta: Mỗi lần tế xuất, tiếng sấm rền vang chấn động theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại thần thông huyền diệu, biến hóa khôn lường đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -9059,7 +8990,6 @@
   mo_ta: Tinh hoa hệ Thủy kết tụ qua năm tháng tại cửu nhánh sông Cửu Long, khi vận hành tạo thành thần thông huyền diệu, biến hóa khôn lường, trợ lực đắc lực trên con đường vận chuyển nguyên lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -9112,7 +9042,6 @@
   mo_ta: Truyền thừa kiếm đạo bậc Nguyên Anh lưu lại dấu ấn bãi cọc Bạch Đằng, mỗi khi thi triển đều kéo theo khí tức kim thạch vang vọng vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -9176,7 +9105,6 @@
   linh_luc: 3.62
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -9252,7 +9180,6 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, bộ bảo điển dẫn dắt dòng chảy liên miên bất tận cuộn chảy khắp kinh mạch, cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -9296,7 +9223,6 @@
   vu_khi: trong_binh
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_dn_hoa_1x1_0
@@ -9325,10 +9251,8 @@
   mo_ta: Ghi chép lại bí thuật pháp môn thất truyền nơi miệng núi lửa Chư Đăng Ya, giúp người tu đạo phát huy uy năng rung chuyển sơn hà, từng bước nung chảy pháp khí đối phương thành tro tàn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km4_dn_hoa_l_3_1
   ten: Anh Hư Chu Tước Chân Hỏa Kinh
   icon: nam_viet_km_4_dn_hoa_l_3_1.webp
@@ -9388,10 +9312,8 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hoàng thổ chi khí trầm ngưng, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.12
-    max: 3
 - id: item.nam_viet_km4_dn_tho_1x3_1
   ten: Anh Hư Thái Sơn Hoàng Thạch Châu
   icon: nam_viet_km_4_dn_tho_1x3_1.webp
@@ -9459,7 +9381,6 @@
   mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại đỉnh Sóc Sơn, khi vận hành tạo thành thần thông huyền diệu, biến hóa khôn lường, trợ lực đắc lực trên con đường vận chuyển nguyên lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_dn_loi_3x1_1
@@ -9644,7 +9565,6 @@
   mo_ta: Lấy tinh túy pháp môn làm cốt lõi, vòng bảo hoàn dẫn dắt u minh quỷ khí âm trầm cuộn chảy khắp kinh mạch, hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 1
     do: effect
@@ -9951,7 +9871,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng dòng nhựa sống cuồn cuộn quyện cùng màn sương đen kịt nuốt chửng ánh sáng, giúp người tu hành vững bước Nguyên Anh và dễ dàng đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_song_thuy_bang_6
@@ -10019,7 +9938,6 @@
   mo_ta: Tương truyền xuất thế từ biển sâu Nam Hải, bên trong ẩn chứa dòng chảy liên miên bất tận quyện cùng khí tức phiêu diêu tựa cánh hạc; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_song_thuy_am_8
@@ -10289,7 +10207,6 @@
   mo_ta: Khí vận Kim thuần khiết ngưng tụ thành thanh linh kiếm, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể ngưng tụ kiếm ý sắc bén không gì cản nổi lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_song_kim_tho_16
@@ -10391,7 +10308,6 @@
   mo_ta: Cuốn bí lục mang đậm khí tức Mộc vùng đại ngàn Trường Sơn, mỗi khi thôi động liền tỏa ra dòng nhựa sống cuồn cuộn quyện cùng dòng chảy liên miên bất tận, giúp tu sĩ Nguyên Anh hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.1
 - id: item.nam_viet_km4_song_moc_hoa_19
@@ -10590,7 +10506,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hơi nóng cuồng bạo tựa dung nham quyện cùng lôi đình chính khí uy nghiêm, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_tam_moc_tho_thuy_5
@@ -10735,7 +10650,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -10768,7 +10682,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng vầng sáng ngọc lục bảo dịu mát quyện cùng làn sương lam dịu nhẹ mà thâm sâu, giúp người tu hành vững bước Nguyên Anh và dễ dàng đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.23
 - id: item.nam_viet_km4_tam_kim_phong_loi_10
@@ -10810,7 +10723,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -10987,6 +10899,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 2
 - id: bo.nam_viet_km5_kim_kiem
   ten: Lăng Tiêu Kiếm Đạo
   mon:
@@ -11077,7 +10990,6 @@
   mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại rừng lim Yên Tử, khi vận hành tạo thành thần thông huyền diệu, biến hóa khôn lường, trợ lực đắc lực trên con đường cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
   - 'on': quietTurn
@@ -11327,7 +11239,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát dòng chảy liên miên bất tận, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: bo.nam_viet_km5_thuy_trieu
@@ -11426,7 +11337,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang xích diễm hừng hực thiêu đốt, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_hoa_diem_p3
@@ -11589,7 +11499,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bức tường đá cổ kính uy nghiêm, giúp người tu hành vững bước Hóa Thần và dễ dàng dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -11732,7 +11641,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát lôi đình chính khí uy nghiêm, khiến kình địch chao đảo trước uy thế Hóa Thần. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_loi_tieu_p2
@@ -12214,7 +12122,6 @@
   linh_luc: 4.91
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_am_uyen_p3
@@ -12314,7 +12221,6 @@
   mo_ta: Khí vận Vô Sắc thuần khiết ngưng tụ thành sợi tàn hồn, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể điều hòa các luồng khí xung khắc trong cơ thể lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -12345,7 +12251,6 @@
   mo_ta: Truyền thừa pháp môn bậc Hóa Thần lưu lại dấu ấn đỉnh Bái Đính, mỗi khi thi triển đều kéo theo quang mang trong suốt không nhuốm sắc màu vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_vo_cuc_p3
@@ -12610,7 +12515,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh khí Canh Kim sắc bén quyện cùng hơi gió tự tại không vướng bụi trần, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -12775,7 +12679,6 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hơi thở núi non ngàn năm bất động quyện cùng tinh khí Canh Kim sắc bén, giúp người tu hành vững bước Hóa Thần và dễ dàng trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -13148,7 +13051,6 @@
   mo_ta: Truyền thừa pháp môn bậc Hóa Thần lưu lại dấu ấn đỉnh Ô Quy Hồ, mỗi khi thi triển đều kéo theo huyền băng hàn khí thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -13213,7 +13115,6 @@
   mo_ta: Ống ngọc tiêu mang đậm khí tức Phong vùng gió Lào Trường Sơn, mỗi khi thôi động liền tỏa ra khí tức phiêu diêu tựa cánh hạc, giúp tu sĩ Hóa Thần đẩy thân pháp lên tốc độ xuất quỷ nhập thần. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -13246,7 +13147,6 @@
   mo_ta: Tương truyền xuất thế từ miệng núi lửa Chư Đăng Ya, bên trong ẩn chứa hơi nóng cuồng bạo tựa dung nham; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và bùng nổ thành biển lửa nuốt chửng chiến trường. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km5_mau_1x3_pk
@@ -13471,7 +13371,6 @@
   mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại rừng lim Yên Tử, khi vận hành tạo thành thần thông huyền diệu, biến hóa khôn lường, trợ lực đắc lực trên con đường cảm ngộ tinh không. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
 - id: item.nam_viet_km5_mau_i_4_cp
@@ -13527,7 +13426,6 @@
   mo_ta: Truyền thừa pháp môn bậc Hóa Thần lưu lại dấu ấn biển sâu Nam Hải, mỗi khi thi triển đều kéo theo thủy khí trong vắt tựa ngọc lưu ly vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -13752,7 +13650,6 @@
   mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại thần thông huyền diệu, biến hóa khôn lường đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.15
   - 'on': quietTurn
@@ -13802,6 +13699,7 @@
   - 'on': breakShield
     do: releaseUy
     ratio: 0.28
+    max: 2
 - id: item.nam_viet_km5_mau_z_4_cp
   ten: Hồng Hà Vô Nhai Triều Pháp
   icon: nam_viet_km_5_mau_z_4_cp.webp
@@ -13997,10 +13895,8 @@
   mo_ta: Tấm bảo kính mang đậm khí tức Vô Sắc vùng cổ tự Lam Kinh, mỗi khi thôi động liền tỏa ra khí tức hư vô khó nắm bắt, giúp tu sĩ Hóa Thần hòa làm một với thiên địa khiến địch khó phòng bị. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
 - id: item.nam_viet_km5_mau_u_5_cp
   ten: Thần Tiêu Lôi Quang Đạo Pháp
   icon: nam_viet_km_5_mau_u_5_cp.webp
@@ -14025,10 +13921,8 @@
   mo_ta: Tương truyền xuất thế từ đỉnh Sóc Sơn, bên trong ẩn chứa tiếng sấm rền vang chấn động; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và đánh tan âm tà và làm tê liệt kinh mạch địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
 - id: item.nam_viet_km5_mau_u_5_pk
   ten: Ngân Hà Luyện Thể Chuông
   icon: nam_viet_km_5_mau_u_5_pk.webp
@@ -14099,7 +13993,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bông tuyết trắng xóa lạnh lẽo, khiến kình địch chao đảo trước uy thế Hóa Thần. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_mau_plus_5_pk
@@ -14151,7 +14044,6 @@
   mo_ta: Mỗi lần tế xuất, thanh phong nhẹ bẫng vô hình theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại đường kiếm sắc lạnh, kiếm khí tung hoành đầy uy lực. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -14280,7 +14172,6 @@
   mo_ta: Khí vận Vô Sắc thuần khiết ngưng tụ thành môn công pháp, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể mở ra khả năng biến hóa vô tận trong giao chiến lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -14320,7 +14211,6 @@
   vu_khi: trong_binh
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_mau_i_5_cp
@@ -14527,7 +14417,6 @@
   mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại đường kiếm sắc lạnh, kiếm khí tung hoành đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km5_dn_kim_1x2_1
@@ -14584,7 +14473,6 @@
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền đâm chồi nảy lộc, biến suy thành thịnh, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -14731,10 +14619,8 @@
   linh_luc: 4.92
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
   - 'on': talisman
     dang: *id003
     do: effect
@@ -14802,10 +14688,8 @@
   mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa địa mạch cuộn trào dưới lòng đất; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
 - id: item.nam_viet_km5_dn_tho_3x1_1
   ten: Hoàng Thổ Kiên Cố Tháp
   icon: nam_viet_km_5_dn_tho_3x1_1.webp
@@ -14865,7 +14749,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tiếng sấm rền vang chấn động, khiến kình địch chao đảo trước uy thế Hóa Thần. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -14929,7 +14812,6 @@
   mo_ta: Mỗi lần tế xuất, bông tuyết trắng xóa lạnh lẽo theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại thần thông huyền diệu, biến hóa khôn lường đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -14991,7 +14873,6 @@
   mo_ta: Ẩn sâu trong từng đường nét là thanh phong nhẹ bẫng vô hình; một khi kích phát liền cuốn tung bụi mù, làm rối loạn tầm nhìn đối phương, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.15
 - id: item.nam_viet_km5_dn_phong_l_3_1
@@ -15190,7 +15071,6 @@
   mo_ta: Tương truyền xuất thế từ lò rèn cổ Cổ Loa, bên trong ẩn chứa khí tức kim thạch vang vọng quyện cùng khí tức phiêu diêu tựa cánh hạc; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     when:
       targetDebuffs: 2
     do: effect
@@ -15273,7 +15153,6 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức kim thạch vang vọng quyện cùng lôi đình chính khí uy nghiêm, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_song_moc_thuy_3
@@ -15339,7 +15218,6 @@
   mo_ta: Mỗi lần tế xuất, thanh mộc linh khí dạt dào quyện cùng ngọn lửa Chu Tước rực rỡ theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại thần thông huyền diệu, biến hóa khôn lường đầy uy lực. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_song_moc_am_5
@@ -15377,7 +15255,6 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang vầng sáng ngọc lục bảo dịu mát quyện cùng huyết quang mờ ảo lúc ẩn lúc hiện, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -15483,7 +15360,6 @@
   mo_ta: Khí vận Thủy thuần khiết ngưng tụ thành đoạn khẩu quyết, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng lúc lâm nguy. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: haste
@@ -15517,10 +15393,8 @@
   mo_ta: Truyền thừa pháp môn bậc Hóa Thần lưu lại dấu ấn hỏa mạch Tây Sơn, mỗi khi thi triển đều kéo theo tia lửa vàng rực cháy giữa tầng không quyện cùng luồng điện mang sức hủy diệt kinh người vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
 - id: item.nam_viet_km5_song_hoa_tho_10
   ten: Nam Minh Nhạc Luyện Pháp
   icon: nam_viet_km_5_song_hoa_tho_10.webp
@@ -15623,7 +15497,6 @@
   mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa hoàng thổ chi khí trầm ngưng quyện cùng khí tức tịch diệt nơi cửu tuyền; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
 - id: item.nam_viet_km5_song_loi_phong_13
@@ -15735,7 +15608,6 @@
   mo_ta: Ghi chép lại bí thuật kiếm đạo thất truyền nơi đỉnh núi Kim Nhan, giúp người tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_song_kim_tho_16
@@ -15837,10 +15709,8 @@
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
-    own: true
-    do: stackUy
+    do: nextUy
     ratio: 0.13
-    max: 3
 - id: item.nam_viet_km5_song_moc_hoa_19
   ten: Cổ Thụ Liêu Nguyên Đỉnh
   icon: nam_viet_km_5_song_moc_hoa_19.webp
@@ -15907,7 +15777,6 @@
   mo_ta: Khí vận Kim thuần khiết ngưng tụ thành cuốn chân kinh, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể rít gió như ngàn mũi tên bạc lao tới lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: heal
     ratio: 0.11
 - id: item.nam_viet_km5_tam_moc_thuy_hoa_1
@@ -15942,7 +15811,6 @@
   mo_ta: Truyền thừa pháp môn bậc Hóa Thần lưu lại dấu ấn núi rừng Tây Nguyên, mỗi khi thi triển đều kéo theo sinh cơ xanh biếc tựa chồi non quyện cùng sóng ngầm cuộn xiết dưới đáy sâu vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_tam_kim_phong_loi_2
@@ -16010,7 +15878,6 @@
   mo_ta: Phương pháp ấn mang đậm khí tức Thủy vùng sóng bạc Hồng Hà, mỗi khi thôi động liền tỏa ra sóng ngầm cuộn xiết dưới đáy sâu quyện cùng vầng sáng lam nhạt tĩnh mịch, giúp tu sĩ Hóa Thần bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.25
 - id: item.nam_viet_km5_tam_hoa_loi_phong_4

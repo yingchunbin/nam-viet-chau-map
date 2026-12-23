@@ -40,7 +40,6 @@
   mo_ta: Mặt trống đồng cổ khắc họa chim Lạc và mặt trời mười sáu tia, mỗi hồi trống gõ xuống làm chấn động thần hồn quần địch và phá tan hộ thể. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
-    own: true
     do: nextUy
     ratio: 0.19
 - id: item.nam_viet_nt_thuan_thien_than_kiem
@@ -156,7 +155,6 @@
   kieu_di_hoa: soul
   net:
   - 'on': hit
-    own: true
     do: effect
     effect:
       kind: burn
@@ -262,7 +260,6 @@
   mo_ta: Bảo kính tạc từ tinh thạch ngũ nhạc Linh Sơn, mặt gương phản chiếu sơn hà xã tắc giúp ngưng tụ thổ kim linh khí hộ thân và củng cố căn cơ Luyện Hư. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -449,7 +446,6 @@
   vu_khi: kiem
   net:
   - 'on': struck
-    own: true
     do: effect
     effect:
       kind: reflect
@@ -480,6 +476,5 @@
   mo_ta: Vô thượng tâm pháp dung hợp đạo vận Hồng Mông và huyết mạch Âu Lạc, giúp tu sĩ Đại Thừa quy nguyên ngũ hành về vô sắc, vững bước vấn đỉnh thành tiên. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
-    own: true
     do: shield
     ratio: 0.2
