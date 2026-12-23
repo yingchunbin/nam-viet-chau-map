@@ -1,11 +1,12 @@
 - id: item.nam_viet_nt_trong_dong_ngoc_lu
   ten: Trống Đồng Ngọc Lũ Cổ Bảo
   loai: phap_khi
-  pham_cap: 8
+  pham_cap: 4
   canh_gioi: 2
   theo_kiep: true
   tag:
   - di_bao
+  - chi_khai_bao
   goi_y: Ngủ yên trong lòng đất cổ, vang vọng tiếng trống đồng thời Hùng Vương.
   he:
   - kim
@@ -38,11 +39,12 @@
 - id: item.nam_viet_nt_thuan_thien_than_kiem
   ten: Thuận Thiên Thần Kiếm
   loai: phap_khi
-  pham_cap: 8
+  pham_cap: 4
   canh_gioi: 2
   theo_kiep: true
   tag:
   - di_bao
+  - chi_khai_bao
   - kiem
   goi_y: Thần kiếm ứng mệnh thiên tử, chìm ẩn dưới đáy hồ Lục Thủy chờ ngày tái xuất.
   he:
@@ -76,11 +78,12 @@
 - id: item.nam_viet_nt_lac_long_linh_chau
   ten: Lạc Long Linh Châu
   loai: phap_khi
-  pham_cap: 8
+  pham_cap: 4
   canh_gioi: 2
   theo_kiep: true
   tag:
   - di_bao
+  - chi_khai_bao
   goi_y: Minh châu kết tinh từ long khí Lạc Long Quân nơi biển Đông ngàn trượng.
   he:
   - thuy
@@ -102,11 +105,12 @@
 - id: item.nam_viet_nt_hong_bang_thai_so_quyen
   ten: Hồng Bàng Thái Sơ Quyển
   loai: cong_phap
-  pham_cap: 8
+  pham_cap: 4
   canh_gioi: 2
   theo_kiep: true
   tag:
   - di_bao
+  - chi_khai_bao
   goi_y: Cổ quyển khắc văn tự Thái Sơ thời Hồng Bàng, ẩn tàng căn nguyên vạn pháp.
   he:
   - vo_sac
@@ -128,12 +132,13 @@
 - id: item.nam_viet_nt_nam_hai_chan_hoa
   ten: Nam Hải Chân Hỏa
   loai: di_hoa
-  pham_cap: 8
+  pham_cap: 4
   canh_gioi: 2
   di_hoa: 26
   theo_kiep: true
   tag:
   - di_bao
+  - chi_khai_bao
   goi_y: Ngọn chân hỏa bất diệt cháy từ lòng đất núi lửa đáy Nam Hải.
   he:
   - hoa
@@ -144,12 +149,13 @@
 - id: item.nam_viet_nt_bach_viet_can_khon_dan
   ten: Bách Việt Càn Khôn Đan
   loai: dan_duoc
-  pham_cap: 8
+  pham_cap: 4
   canh_gioi: 2
   bo_qua_duoc_khang: true
   theo_kiep: false
   tag:
   - di_bao
+  - chi_khai_bao
   goi_y: Thần đan luyện từ linh thảo Bách Việt cổ đại, nuốt vào rửa sạch căn cốt.
   he:
   - moc

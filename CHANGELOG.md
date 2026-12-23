@@ -9,6 +9,15 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.14]
+
+### Sửa lỗi & Cân bằng
+- **Giữ kín nguồn trứng thú & vật phẩm bậc cao tại tiệm đặt hàng**: chặn trứng linh thú, vật phẩm cảnh giới cao (*Luyện Hư* trở lên) và đan bảo quý khỏi danh sách đặt hàng ở tiệm thường, đồng bộ với sạp hàng chợ.
+- **Bổ sung nơi tìm đủ `14` nguyên liệu *Hợp Thể – Đại Thừa***: gắn tỉ lệ rơi hợp lý từ các yêu thú và thủ lĩnh cùng cảnh giới, gồm cả *Hỗn Độn Tinh Thạch* và *Khai Thiên Thần Thiết* phục vụ nhiệm vụ *Thiên Cơ Các*.
+- **Điều chỉnh phẩm cấp `6` dị bảo *Trúc Cơ***: đưa các món *Trống Đồng Ngọc Lũ Cổ Bảo*, *Thuận Thiên Thần Kiếm*, *Lạc Long Linh Châu*, *Hồng Bàng Thái Sơ Quyển*, *Nam Hải Chân Hỏa* và *Bách Việt Càn Khôn Đan* về đúng bậc phẩm cấp phù hợp với cảnh giới *Trúc Cơ*.
+- **Bảo vệ người chơi cận thọ khi *Kết Ấn* thất bại**: giới hạn mức hao tổn thọ nguyên tối đa không vượt quá nửa số năm còn lại, tránh ngã xuống đột ngột.
+- **Chỉnh mô tả *Trứng Thiên Hỏa Long Đỉnh***: sửa lời mô tả từ *Đại Thừa* về đúng bậc *Hợp Thể*.
+
 ## [1.7.13]
 
 ### Sửa lỗi

@@ -12174,7 +12174,8 @@
                       const pen = kaProf.penalty || {};
                       const scale = (meta?.isQuit ? KET_AN_QUIT_SCALE : 1) * (kaProf.penaltyScale ?? 1);
                       const stoneLoss = Math.max(0, Math.round((quoteSnap.stone || 0) * (pen.feeLossPct || 0) * scale));
-                      const lifeLoss = Math.max(0, Math.round((pen.lifePenalty || 0) * scale));
+                      const rawLifeLoss = Math.max(0, Math.round((pen.lifePenalty || 0) * scale));
+                      let lifeLoss = rawLifeLoss;
                       const applyInjury = !!pen.injury && !(meta?.isQuit && !['ban_menh_luyen_hu', 'ban_menh_hop_the', 'ban_menh_dai_thua'].includes(kaProf.id));
                       const lockYears = Math.max(1, Math.round((pen.cooldownYears || 1) * (meta?.isQuit ? 1 : 1)));
                       let expLoss = 0;
@@ -12182,7 +12183,14 @@
                         const ch = d?.run?.nhanVat;
                         if (!ch) return;
                         if (stoneLoss > 0) ch.linhThach = Math.max(0, (ch.linhThach ?? 0) - stoneLoss);
-                        if (lifeLoss > 0) ch.lifespanLost = (ch.lifespanLost ?? 0) + lifeLoss;
+                        if (rawLifeLoss > 0) {
+                          const maxLife = Number(ch.thoNguyen ?? ch.lifespan ?? 0);
+                          const curLost = Number(ch.lifespanLost ?? 0);
+                          const curAge = Number(ch.tuoi ?? 0);
+                          const remainingLife = maxLife > 0 ? Math.max(0, maxLife - curLost - curAge) : rawLifeLoss * 2;
+                          lifeLoss = Math.min(rawLifeLoss, Math.max(0, Math.floor(remainingLife * 0.5)));
+                          if (lifeLoss > 0) ch.lifespanLost = curLost + lifeLoss;
+                        }
                         if (ch.natal && (pen.expLossPct || 0) > 0) {
                           const curExp = Math.max(0, ch.natal.exp ?? 0);
                           const tierThresholds = (Array.isArray(TIER_EXP) && TIER_EXP.length > 0) ? TIER_EXP : [0, 30, 90, 200, 360, 580];
@@ -23164,7 +23172,7 @@ const patchLegacyCountryRefs = (mod) => {
       if (Number.isFinite(pc) && pc >= 6) return true;
       if (Number.isFinite(cg) && cg >= 6) return true;
       const tags = Array.isArray(it.tag) ? it.tag : [];
-      if (tags.some((t) => t === 'hu_pham' || t === 'dao_pham' || t === 'tien_pham' || t === 'dot_pha' || t === 'pha_binh_canh')) return true;
+      if (tags.some((t) => t === 'chi_khai_bao' || t === 'hu_pham' || t === 'dao_pham' || t === 'tien_pham' || t === 'dot_pha' || t === 'pha_binh_canh')) return true;
       return false;
     };
     const nvSeedHash = (str) => {
@@ -23200,6 +23208,10 @@ const patchLegacyCountryRefs = (mod) => {
             return it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, x?.itemId);
           })
         : res;
+    });
+    patchCore('core/encounter/shop/order', 'orderCandidates', (orig) => (...args) => {
+      const res = orig(...args);
+      return Array.isArray(res) ? res.filter((it) => it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, it?.id)) : res;
     });
     patchCore('core/encounter/auction', 'topGradeLot', (orig) => (env, seed, usedSet, ...rest) => {
       const origRes = orig(env, seed, usedSet, ...rest);

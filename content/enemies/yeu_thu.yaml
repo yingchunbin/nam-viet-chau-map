@@ -358,6 +358,9 @@
   - son_mach
   mo_ta: Cổ thụ thành tinh nơi rừng già Trường Sơn, rễ cây ăn sâu vạn trượng, sinh cơ bất diệt.
   roi:
+  - add_item: item.nam_viet_nl_thien_moc_than_tam
+    if:
+      ngau_nhien: 0.16
   - add_item: item.nam_viet_yeu_dan_7
     if:
       ngau_nhien: 0.5
@@ -421,6 +424,9 @@
   - bien_lon
   mo_ta: Chúa tể biển Đông vùng quần đảo Trường Sa, tay cầm long ấn điều khiển băng triều vạn dặm.
   roi:
+  - add_item: item.nam_viet_nl_thien_ha_ngan_ty
+    if:
+      ngau_nhien: 0.15
   - add_item: item.nam_viet_yeu_dan_7
     if:
       ngau_nhien: 0.75
@@ -682,6 +688,9 @@
   - bien_lon
   mo_ta: Thống lĩnh thủy quân Nam Hải Long Cung, vảy xanh ánh lôi điện, mỗi nhát kích khuấy đảo sóng thần nghìn trượng.
   roi:
+  - add_item: item.nam_viet_nl_hon_don_hu_khong_thach
+    if:
+      ngau_nhien: 0.18
   - linh_thach: 7600
   - tu_vi: 58
   - roi_quy: item.nam_viet_yeu_dan_7
@@ -751,6 +760,9 @@
   mo_ta: Lôi linh ngưng tụ từ Cửu Trùng Thiên Kiếp ở tầng mây Đại Thừa, toàn thân là tử tiêu thần lôi có thể hủy diệt vạn
     vật.
   roi:
+  - add_item: item.nam_viet_nl_thien_kiep_than_loi_thach
+    if:
+      ngau_nhien: 0.16
   - linh_thach: 19200
   - tu_vi: 135
   - roi_quy: item.nam_viet_yeu_dan_8
@@ -849,6 +861,9 @@
   mo_ta: Thần điểu Lạc Việt lông vũ chín sắc rực cháy linh hỏa, tiếng hót vang vọng tầng mây Đại Thừa, đủ sức thiêu rụi tà
     ma.
   roi:
+  - add_item: item.nam_viet_nl_phuong_hoang_kim_tinh_sa
+    if:
+      ngau_nhien: 0.16
   - linh_thach: 20000
   - tu_vi: 135
   - add_item: item.nam_viet_yt_phuong_hoang_niet_ban_huyet
@@ -1925,6 +1940,9 @@
   - di_tich
   mo_ta: Quỷ tu ẩn thân dưới cổ mộ Thất Sơn, kết hợp huyền băng và âm hồn trận pháp đóng băng nguyên thần đối thủ.
   roi:
+  - add_item: item.nam_viet_nl_tu_vi_tinh_huyen_ngoc
+    if:
+      ngau_nhien: 0.15
   - linh_thach: 6300
   - tu_vi: 48
   - roi_quy: item.nam_viet_ld_that_son_u_lan
@@ -2002,6 +2020,9 @@
   - son_mach
   mo_ta: Bạch hổ khổng lồ trấn giữ dãy Trường Sơn Bắc, mỗi tiếng gầm làm rung chuyển núi rừng và giáng xuống lôi đình.
   roi:
+  - add_item: item.nam_viet_nl_dong_son_than_dong
+    if:
+      ngau_nhien: 0.16
   - linh_thach: 8200
   - tu_vi: 58
   - roi_quy: item.nam_viet_yt_phan_son_ho_vuong_cot
@@ -2277,6 +2298,9 @@
   - di_tich
   mo_ta: Thiên hồ chín đuôi tu luyện ba ngàn năm tại cổ lâm Đại Ngàn, huyễn thuật và hồ hỏa đạt tới đỉnh phong Đại Thừa.
   roi:
+  - add_item: item.nam_viet_nl_thai_duong_tien_kim
+    if:
+      ngau_nhien: 0.14
   - linh_thach: 16000
   - tu_vi: 110
   - roi_quy: item.nam_viet_yt_cuu_vi_thien_ho_vinh_mao
@@ -2357,6 +2381,9 @@
   - bien_lon
   mo_ta: Côn Bằng hậu duệ tuần tra vùng biển sâu Vô Tận Hải Nhãn, vỗ cánh khuấy động sóng thần cao ngàn trượng.
   roi:
+  - add_item: item.nam_viet_nl_tinh_khong_van_van_sa
+    if:
+      ngau_nhien: 0.14
   - linh_thach: 21600
   - tu_vi: 135
   - roi_quy: item.nam_viet_yt_thien_bang_vuong_tuc
@@ -2396,6 +2423,9 @@
   mo_ta: Thần thú Bạch Trạch thông hiểu vạn pháp thiên địa canh giữ Đền Hùng Cổ Địa, dùng bát quái và thiên lôi khảo nghiệm
     kẻ hữu duyên.
   roi:
+  - add_item: item.nam_viet_nl_thien_dao_van_thach
+    if:
+      ngau_nhien: 0.15
   - linh_thach: 22000
   - tu_vi: 135
   - roi_quy: item.nam_viet_yt_bach_trach_linh_giac
@@ -2442,6 +2472,9 @@
   - thanh_tri
   mo_ta: Kiếm tôn tà đạo đạt cảnh giới Đại Thừa viên mãn, lấy chúng sinh làm đá mài kiếm, một kiếm chém rách hư không.
   roi:
+  - add_item: item.nam_viet_nl_khai_thien_than_thiet
+    if:
+      ngau_nhien: 0.14
   - linh_thach: 22400
   - tu_vi: 135
   - roi_quy: item.nam_viet_pl_khai_thien_nhat_kich_phu
@@ -2888,6 +2921,9 @@
   - nui_cao
   mo_ta: Tinh linh ngưng tụ từ dung nham cổ dưới miệng núi lửa Chư Đăng Ya, toàn thân rực cháy hỏa diễm Hợp Thể.
   roi:
+  - add_item: item.nam_viet_nl_hon_don_hu_khong_thach
+    if:
+      ngau_nhien: 0.15
   - linh_thach: 6600
   - tu_vi: 44
   - add_item: item.nam_viet_nl_dia_tam_duong_viem_tinh
@@ -2957,6 +2993,9 @@
   - bien_lon
   mo_ta: Thạch linh thái cổ ngưng tụ từ đá san hô vạn năm đáy Hoàng Sa, phòng ngự kiên cố như thành đồng.
   roi:
+  - add_item: item.nam_viet_nl_bat_quai_huyen_hoang_thach
+    if:
+      ngau_nhien: 0.14
   - linh_thach: 16500
   - tu_vi: 115
   - add_item: item.nam_viet_yeu_dan_8
@@ -3161,6 +3200,9 @@
   - di_tich
   mo_ta: Ma tướng cổ xưa bị chôn dưới tầng sâu nhất Thất Sơn Cổ Mộ, tỉnh giấc với sát ý Đại Thừa ngút trời.
   roi:
+  - add_item: item.nam_viet_nl_doan_thien_co_ngoc
+    if:
+      ngau_nhien: 0.14
   - linh_thach: 17600
   - tu_vi: 120
   - add_item: item.nam_viet_u_minh_tien_de_than_dan
@@ -3232,6 +3274,9 @@
   - rung_ram
   mo_ta: Mãnh hổ Đại Thừa trấn giữ đại ngàn Trường Sơn, tiếng gầm chấn động trăm dặm.
   roi:
+  - add_item: item.nam_viet_nl_khai_thien_than_thiet
+    if:
+      ngau_nhien: 0.12
   - linh_thach: 12500
   - tu_vi: 88
   - add_item: item.nam_viet_yeu_dan_8
@@ -3334,6 +3379,9 @@
   - bien_lon
   mo_ta: Linh quy cổ đại hấp thu địa mạch chín nhánh sông Cửu Long, mai đá cứng tựa tiên kim.
   roi:
+  - add_item: item.nam_viet_nl_hon_nguyen_tien_ngoc
+    if:
+      ngau_nhien: 0.14
   - linh_thach: 12400
   - tu_vi: 86
   - add_item: item.nam_viet_yeu_dan_8
