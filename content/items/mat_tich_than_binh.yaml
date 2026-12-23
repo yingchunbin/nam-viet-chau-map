@@ -79,8 +79,8 @@
     - kind: charge
       turns: 2
       chance: 0.7
-    uy: 1.03
-    phi: 49
+    uy: 0.796
+    phi: 26
   bi_dong:
     toc_do: 1.08
     ho_the: 0.056
@@ -370,7 +370,7 @@
       ratio: 0.25
       chance: 0.85
     uy: 1.05
-    phi: 84
+    phi: 28
     bonusIf:
       when:
         targetStatus: sunder
@@ -515,7 +515,7 @@
       ratio: 0.15
       chance: 0.75
     uy: 0.99
-    phi: 50
+    phi: 28
   bi_dong:
     toc_do: 1.08
     ho_the: 0.048
@@ -568,7 +568,7 @@
       ratio: 0.15
       chance: 0.85
     uy: 0.93
-    phi: 142
+    phi: 28
   bi_dong:
     toc_do: 2.64
     ho_the: 0.08
@@ -653,8 +653,8 @@
     he: kim
     scope: single
     effects: *id001
-    uy: 1.03
-    phi: 84
+    uy: 0.877
+    phi: 29
     bonusIf:
       when:
         targetDebuffs: 2
@@ -735,7 +735,7 @@
     scope: all
     effects: *id002
     uy: 0.61
-    phi: 50
+    phi: 29
     bonusIf:
       when:
         targetStatus: chill
@@ -820,7 +820,7 @@
     scope: spread
     effects: *id003
     uy: 0.79
-    phi: 84
+    phi: 28
   bi_dong:
     ho_the: 0.152
     khi_huyet: 0.293
@@ -888,7 +888,7 @@
       count: 1
       chance: 0.85
     uy: 1.05
-    phi: 49
+    phi: 28
   bi_dong:
     ho_the: 0.122
     khi_huyet: 0.241
@@ -1100,7 +1100,7 @@
     controlChance: 0.85
     effects: *id006
     uy: 0.93
-    phi: 142
+    phi: 28
   bi_dong:
     ho_the: 0.191
     khi_huyet: 0.32

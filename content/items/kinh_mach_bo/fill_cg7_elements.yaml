@@ -20,7 +20,7 @@
     dang: cong
     scope: single
     uy: 0.76
-    phi: 72
+    phi: 28
     effects:
     - kind: sunder
       turns: 2
@@ -102,7 +102,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -145,7 +145,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: endure
       turns: 2
@@ -185,7 +185,7 @@
     dang: khong_che
     scope: single
     uy: 0.78
-    phi: 77
+    phi: 28
     effects:
     - kind: shieldBreak
       turns: 2
@@ -249,7 +249,7 @@
     dang: cong
     scope: spread
     uy: 0.61
-    phi: 89
+    phi: 30
     effects:
     - kind: empower
       turns: 2
@@ -319,7 +319,7 @@
     dang: cong
     scope: spread
     uy: 0.63
-    phi: 92
+    phi: 31
     effects:
     - kind: sunder
       turns: 2
@@ -392,7 +392,7 @@
     dang: thu
     scope: allies
     uy: 1.15
-    phi: 92
+    phi: 31
     effects:
     - kind: endure
       turns: 2
@@ -427,7 +427,7 @@
     dang: khong_che
     scope: all
     uy: 0.52
-    phi: 91
+    phi: 31
     effects:
     - kind: decay
       turns: 2
@@ -465,7 +465,7 @@
     dang: cong
     scope: single
     uy: 0.75
-    phi: 72
+    phi: 28
     effects:
     - kind: empower
       turns: 2
@@ -533,7 +533,7 @@
     dang: cong
     scope: all
     uy: 0.46
-    phi: 73
+    phi: 28
     effects:
     - kind: sunder
       turns: 2
@@ -584,7 +584,7 @@
     dang: cong
     scope: single
     uy: 0.74
-    phi: 77
+    phi: 28
     effects:
     - kind: empower
       turns: 2
@@ -633,8 +633,8 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.74
-    phi: 82
+    uy: 0.574
+    phi: 27
     effects:
     - kind: sunder
       turns: 2
@@ -707,7 +707,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: endure
       turns: 2
@@ -745,8 +745,8 @@
     hoi: 0
     dang: cong
     scope: spread
-    uy: 0.61
-    phi: 89
+    uy: 0.457
+    phi: 28
     effects:
     - kind: shieldBreak
       turns: 2
@@ -822,7 +822,7 @@
     dang: cong
     scope: single
     uy: 0.74
-    phi: 72
+    phi: 28
     effects:
     - kind: sunder
       turns: 2
@@ -858,7 +858,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.04
-    phi: 73
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -896,7 +896,7 @@
     dang: cong
     scope: spread
     uy: 0.59
-    phi: 91
+    phi: 31
     effects:
     - kind: poison
       turns: 3
@@ -963,7 +963,7 @@
     dang: hoi_phuc
     scope: self
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: regen
       turns: 3
@@ -1015,7 +1015,7 @@
     dang: khong_che
     scope: all
     uy: 0.54
-    phi: 92
+    phi: 31
     effects:
     - kind: poison
       turns: 2
@@ -1087,7 +1087,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.04
-    phi: 73
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -1123,7 +1123,7 @@
     dang: khong_che
     scope: single
     uy: 0.76
-    phi: 82
+    phi: 28
     effects:
     - kind: chill
       turns: 2
@@ -1187,7 +1187,7 @@
     dang: cong
     scope: all
     uy: 0.49
-    phi: 88
+    phi: 30
     effects:
     - kind: chill
       turns: 2
@@ -1257,7 +1257,7 @@
     dang: cong
     scope: spread
     uy: 0.57
-    phi: 73
+    phi: 28
     effects:
     - kind: sunder
       turns: 2
@@ -1291,7 +1291,7 @@
     dang: cong
     scope: single
     uy: 0.76
-    phi: 82
+    phi: 28
     effects:
     - kind: burn
       turns: 2
@@ -1355,7 +1355,7 @@
     dang: hoi_phuc
     scope: self
     uy: 1.15
-    phi: 92
+    phi: 31
     effects:
     - kind: empower
       turns: 2
@@ -1394,7 +1394,7 @@
     dang: cong
     scope: spread
     uy: 0.58
-    phi: 83
+    phi: 28
     effects:
     - kind: burn
       turns: 2
@@ -1462,7 +1462,7 @@
     dang: cong
     scope: all
     uy: 0.42
-    phi: 72
+    phi: 28
     effects:
     - kind: burn
       turns: 3
@@ -1500,7 +1500,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: endure
       turns: 2
@@ -1545,7 +1545,7 @@
     dang: cong
     scope: single
     uy: 0.75
-    phi: 77
+    phi: 28
     effects:
     - kind: shieldBreak
       turns: 2
@@ -1618,7 +1618,7 @@
     dang: thu
     scope: allies
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: endure
       turns: 2
@@ -1691,7 +1691,7 @@
     dang: cong
     scope: all
     uy: 0.46
-    phi: 73
+    phi: 28
     effects:
     - kind: sunder
       turns: 2
@@ -1729,7 +1729,7 @@
     dang: cong
     scope: single
     uy: 0.74
-    phi: 82
+    phi: 28
     effects:
     - kind: chill
       turns: 2
@@ -1803,7 +1803,7 @@
     dang: khong_che
     scope: spread
     uy: 0.57
-    phi: 82
+    phi: 28
     effects:
     - kind: chill
       turns: 2
@@ -1843,7 +1843,7 @@
     dang: cong
     scope: single
     uy: 0.8
-    phi: 89
+    phi: 30
     effects:
     - kind: shieldBreak
       turns: 2
@@ -1916,7 +1916,7 @@
     dang: cong
     scope: all
     uy: 0.5
-    phi: 91
+    phi: 31
     effects:
     - kind: sunder
       turns: 2
@@ -1959,7 +1959,7 @@
     dang: cong
     scope: single
     uy: 0.82
-    phi: 91
+    phi: 31
     effects:
     - kind: empower
       turns: 2
@@ -2028,7 +2028,7 @@
     dang: cong
     scope: spread
     uy: 0.57
-    phi: 83
+    phi: 28
     effects:
     - kind: sunder
       turns: 2
@@ -2061,7 +2061,7 @@
     dang: cong
     scope: single
     uy: 0.8
-    phi: 89
+    phi: 30
     effects:
     - kind: decay
       turns: 2
@@ -2139,7 +2139,7 @@
     dang: khong_che
     scope: spread
     uy: 0.58
-    phi: 82
+    phi: 28
     effects:
     - kind: decay
       turns: 2

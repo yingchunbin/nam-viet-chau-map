@@ -26,8 +26,8 @@
     - kind: cleanse
       turns: 2
       chance: 0.76
-    uy: 0.76
-    phi: 45
+    uy: 0.569
+    phi: 26
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -67,8 +67,8 @@
     - kind: shieldBreak
       ratio: 0.44
       chance: 0.8
-    uy: 0.58
-    phi: 42
+    uy: 0.432
+    phi: 26
     bonusIf:
       when: &id001
         targetStatus: chill
@@ -169,8 +169,8 @@
     scope: single
     controlTurns: 1
     controlChance: 0.75
-    uy: 0.99
-    phi: 45
+    uy: 0.777
+    phi: 27
     bonusIf:
       when: *id001
       add: 0.26
@@ -210,7 +210,7 @@
       chance: 0.65
       ratio: 0.1
     uy: 0.47
-    phi: 49
+    phi: 28
     bonusIf:
       when: *id001
       add: 0.26
@@ -243,8 +243,8 @@
     dang: cong
     scope: single
     effects: *id002
-    uy: 0.84
-    phi: 54
+    uy: 0.604
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 16
@@ -274,8 +274,8 @@
     dang: cong
     scope: spread
     effects: *id003
-    uy: 0.64
-    phi: 54
+    uy: 0.459
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 14
@@ -337,8 +337,8 @@
     dang: cong
     scope: spread
     effects: *id003
-    uy: 0.58
-    phi: 76
+    uy: 0.468
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -375,7 +375,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.04
-    phi: 73
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 3
@@ -451,7 +451,7 @@
     scope: all
     effects: *id008
     uy: 0.47
-    phi: 76
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -493,8 +493,8 @@
     dang: cong
     scope: single
     effects: *id002
-    uy: 0.75
-    phi: 82
+    uy: 0.575
+    phi: 26
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -524,8 +524,8 @@
     dang: cong
     scope: spread
     effects: *id003
-    uy: 0.64
-    phi: 92
+    uy: 0.437
+    phi: 26
     bonusIf:
       when:
         targetStatus: chill
@@ -567,7 +567,7 @@
     scope: allies
     effects: *id010
     uy: 1.15
-    phi: 92
+    phi: 31
     bonusIf:
       when:
         targetStatus: chill
@@ -652,7 +652,7 @@
     scope: allies
     effects: *id010
     uy: 1.04
-    phi: 116
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -695,7 +695,7 @@
       ratio: 0.32
       chance: 0.82
     uy: 1.04
-    phi: 123
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -781,8 +781,8 @@
     dang: cong
     scope: single
     effects: *id002
-    uy: 0.81
-    phi: 123
+    uy: 0.628
+    phi: 29
     bonusIf:
       when:
         targetDebuffs: 2
@@ -819,8 +819,8 @@
     dang: cong
     scope: spread
     effects: *id003
-    uy: 0.57
-    phi: 138
+    uy: 0.477
+    phi: 29
   bi_dong:
     chi_so:
       dao_tam: 8
@@ -856,7 +856,7 @@
     scope: allies
     effects: *id010
     uy: 1.15
-    phi: 128
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 18
@@ -893,7 +893,7 @@
     shieldTurns: 2
     effects: *id014
     uy: 1.15
-    phi: 155
+    phi: 31
     bonusIf:
       when:
         targetStatus: bleed
@@ -975,8 +975,8 @@
     dang: cong
     scope: single
     effects: *id002
-    uy: 0.84
-    phi: 128
+    uy: 0.586
+    phi: 27
   bi_dong:
     chi_so:
       dao_tam: 26
@@ -1003,8 +1003,8 @@
     dang: cong
     scope: spread
     effects: *id003
-    uy: 0.64
-    phi: 155
+    uy: 0.446
+    phi: 27
     bonusIf:
       when:
         targetDebuffs: 2
@@ -1042,7 +1042,7 @@
       chance: 0.8
       ratio: 0.15
     uy: 0.75
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -1082,8 +1082,8 @@
     - kind: charge
       turns: 2
       chance: 0.74
-    uy: 0.8
-    phi: 43
+    uy: 0.642
+    phi: 28
     bonusIf:
       when:
         targetStatus: chill
@@ -1173,7 +1173,7 @@
       chance: 0.65
       ratio: 0.12
     uy: 0.47
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -1208,7 +1208,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.73
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -1241,7 +1241,7 @@
     scope: single
     effects: *id016
     uy: 0.82
-    phi: 54
+    phi: 31
     bonusIf:
       when:
         targetHpBelow: 0.6
@@ -1273,8 +1273,8 @@
     controlTurns: 1
     controlChance: 0.75
     effects: *id018
-    uy: 0.88
-    phi: 54
+    uy: 0.679
+    phi: 29
   bi_dong:
     chi_so:
       dao_tam: 8
@@ -1362,7 +1362,7 @@
     scope: all
     effects: *id020
     uy: 0.52
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 14
@@ -1392,7 +1392,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.82
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 12
@@ -1424,8 +1424,8 @@
     controlTurns: 1
     controlChance: 0.78
     effects: *id018
-    uy: 0.78
-    phi: 82
+    uy: 0.619
+    phi: 27
     bonusIf:
       when:
         targetRace:
@@ -1477,8 +1477,8 @@
       turns: 3
       ratio: 0.26
       chance: 0.81
-    uy: 0.58
-    phi: 72
+    uy: 0.357
+    phi: 27
   bi_dong:
     chi_so:
       dao_tam: 3
@@ -1568,7 +1568,7 @@
     controlTurns: 1
     controlChance: 0.78
     uy: 0.73
-    phi: 76
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1600,7 +1600,7 @@
     scope: single
     effects: *id016
     uy: 0.74
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -1634,8 +1634,8 @@
     controlTurns: 1
     controlChance: 0.78
     effects: *id018
-    uy: 0.87
-    phi: 92
+    uy: 0.656
+    phi: 29
   bi_dong:
     chi_so:
       dao_tam: 14
@@ -1665,8 +1665,8 @@
     dang: cong
     scope: spread
     effects: *id022
-    uy: 0.64
-    phi: 92
+    uy: 0.378
+    phi: 29
   bi_dong:
     chi_so:
       dao_tam: 14
@@ -1749,7 +1749,7 @@
     controlTurns: 1
     controlChance: 0.78
     uy: 0.8
-    phi: 91
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 19
@@ -1781,7 +1781,7 @@
     scope: single
     effects: *id016
     uy: 0.82
-    phi: 91
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 17
@@ -1810,8 +1810,8 @@
     controlTurns: 1
     controlChance: 0.78
     effects: *id018
-    uy: 0.87
-    phi: 92
+    uy: 0.613
+    phi: 27
   bi_dong:
     chi_so:
       dao_tam: 19
@@ -1840,8 +1840,8 @@
     dang: cong
     scope: spread
     effects: *id022
-    uy: 0.62
-    phi: 124
+    uy: 0.354
+    phi: 27
   bi_dong:
     chi_so:
       dao_tam: 13
@@ -1881,7 +1881,7 @@
       chance: 0.85
       ratio: 0.22
     uy: 1.04
-    phi: 123
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -1967,7 +1967,7 @@
     scope: single
     effects: *id016
     uy: 0.8
-    phi: 123
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 13
@@ -2001,8 +2001,8 @@
     controlTurns: 1
     controlChance: 0.8
     effects: *id018
-    uy: 0.78
-    phi: 140
+    uy: 0.643
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -2036,8 +2036,8 @@
     dang: cong
     scope: spread
     effects: *id022
-    uy: 0.64
-    phi: 128
+    uy: 0.375
+    phi: 29
   bi_dong:
     chi_so:
       dao_tam: 18
@@ -2073,7 +2073,7 @@
     shieldTurns: 2
     effects: *id024
     uy: 1.15
-    phi: 155
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 17
@@ -2157,7 +2157,7 @@
     scope: single
     effects: *id016
     uy: 0.82
-    phi: 127
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 22
@@ -2186,8 +2186,8 @@
     controlTurns: 1
     controlChance: 0.8
     effects: *id018
-    uy: 0.86
-    phi: 154
+    uy: 0.6
+    phi: 26
   bi_dong:
     chi_so:
       dao_tam: 20
@@ -2214,8 +2214,8 @@
     dang: cong
     scope: spread
     effects: *id022
-    uy: 0.64
-    phi: 128
+    uy: 0.35
+    phi: 27
   bi_dong:
     chi_so:
       dao_tam: 22
@@ -2243,7 +2243,7 @@
     shieldTurns: 2
     effects: *id024
     uy: 1.15
-    phi: 155
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 26
@@ -2312,7 +2312,7 @@
       chance: 0.85
       ratio: 0.24
     uy: 1.04
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 4
@@ -2348,7 +2348,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.8
-    phi: 43
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -2442,7 +2442,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.98
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 5
@@ -2477,7 +2477,7 @@
       count: 1
       chance: 0.85
     uy: 1.15
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 12
@@ -2505,7 +2505,7 @@
     scope: allies
     effects: *id026
     uy: 1.15
-    phi: 54
+    phi: 31
     bonusIf:
       when:
         targetRace:
@@ -2539,7 +2539,7 @@
     scope: single
     effects: *id028
     uy: 0.89
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 14
@@ -2569,7 +2569,7 @@
     scope: single
     effects: *id028
     uy: 0.86
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -2607,7 +2607,7 @@
       chance: 0.85
       ratio: 0.2
     uy: 1.04
-    phi: 73
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 3
@@ -2690,7 +2690,7 @@
     scope: self
     effects: *id030
     uy: 1.03
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetStatus: poison
@@ -2721,7 +2721,7 @@
     scope: allies
     effects: *id026
     uy: 1.15
-    phi: 92
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 17
@@ -2749,7 +2749,7 @@
     scope: single
     effects: *id028
     uy: 0.89
-    phi: 92
+    phi: 31
     bonusIf:
       when:
         targetDebuffs: 2
@@ -2781,7 +2781,7 @@
     shieldTurns: 2
     effects: *id031
     uy: 1.15
-    phi: 92
+    phi: 31
     bonusIf:
       when:
         targetStatus: poison
@@ -2822,7 +2822,7 @@
     shieldTurns: 2
     effects: *id031
     uy: 1.15
-    phi: 128
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 15
@@ -2854,7 +2854,7 @@
       chance: 0.75
       ratio: 0.2
     uy: 0.57
-    phi: 123
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 4
@@ -2931,7 +2931,7 @@
     scope: allies
     effects: *id026
     uy: 1.04
-    phi: 116
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 8
@@ -2958,7 +2958,7 @@
     scope: single
     effects: *id028
     uy: 0.8
-    phi: 140
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -2991,7 +2991,7 @@
     shieldTurns: 2
     effects: *id031
     uy: 1.15
-    phi: 128
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 22
@@ -3025,7 +3025,7 @@
     scope: spread
     effects: *id032
     uy: 0.63
-    phi: 155
+    phi: 31
     bonusIf:
       when:
         targetHpBelow: 0.45

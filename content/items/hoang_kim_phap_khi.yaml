@@ -88,8 +88,8 @@
     hoi: 1
     scope: single
     effects: *id002
-    uy: 0.88
-    phi: 53
+    uy: 0.614
+    phi: 26
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -155,8 +155,8 @@
     hoi: 1
     scope: single
     effects: *id002
-    uy: 0.88
-    phi: 90
+    uy: 0.626
+    phi: 27
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -220,8 +220,8 @@
     hoi: 1
     scope: single
     effects: *id002
-    uy: 0.88
-    phi: 151
+    uy: 0.639
+    phi: 28
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -347,8 +347,8 @@
     hoi: 1
     scope: single
     effects: *id008
-    uy: 0.91
-    phi: 53
+    uy: 0.687
+    phi: 29
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -402,8 +402,8 @@
     hoi: 1
     scope: single
     effects: *id008
-    uy: 0.91
-    phi: 90
+    uy: 0.7
+    phi: 29
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -457,8 +457,8 @@
     hoi: 1
     scope: single
     effects: *id008
-    uy: 0.91
-    phi: 151
+    uy: 0.629
+    phi: 26
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -569,7 +569,7 @@
     controlTurns: 1
     effects: *id016
     uy: 0.914
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -624,7 +624,7 @@
     controlTurns: 1
     effects: *id016
     uy: 0.914
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -679,7 +679,7 @@
     controlTurns: 1
     effects: *id016
     uy: 0.914
-    phi: 151
+    phi: 30
     bonusIf:
       when:
         targetDebuffs: 2
@@ -796,8 +796,8 @@
     controlChance: 0.8
     controlTurns: 1
     effects: *id019
-    uy: 0.943
-    phi: 53
+    uy: 0.642
+    phi: 26
     bonusIf:
       when: &id024
         targetStatus: chill
@@ -851,8 +851,8 @@
     controlChance: 0.8
     controlTurns: 1
     effects: *id019
-    uy: 0.943
-    phi: 90
+    uy: 0.656
+    phi: 26
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -903,8 +903,8 @@
     controlChance: 0.8
     controlTurns: 1
     effects: *id019
-    uy: 0.943
-    phi: 151
+    uy: 0.669
+    phi: 27
     bonusIf:
       when: &id038
         targetHpBelow: 0.6
@@ -1026,8 +1026,8 @@
     hoi: 1
     scope: single
     effects: *id022
-    uy: 0.882
-    phi: 53
+    uy: 0.684
+    phi: 28
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg6_b
@@ -1075,8 +1075,8 @@
     hoi: 1
     scope: single
     effects: *id022
-    uy: 0.882
-    phi: 90
+    uy: 0.697
+    phi: 29
     bonusIf:
       when: *id024
       add: 0.26
@@ -1142,8 +1142,8 @@
     hoi: 1
     scope: single
     effects: *id022
-    uy: 0.882
-    phi: 151
+    uy: 0.71
+    phi: 29
     bonusIf:
       when:
         targetStatus: sunder
@@ -1269,8 +1269,8 @@
     hoi: 1
     scope: single
     effects: *id026
-    uy: 0.821
-    phi: 53
+    uy: 0.586
+    phi: 27
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -1332,8 +1332,8 @@
     hoi: 1
     scope: single
     effects: *id026
-    uy: 0.821
-    phi: 90
+    uy: 0.598
+    phi: 27
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -1386,8 +1386,8 @@
     hoi: 1
     scope: single
     effects: *id026
-    uy: 0.821
-    phi: 151
+    uy: 0.61
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -1501,7 +1501,7 @@
     scope: spread
     effects: *id029
     uy: 0.585
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -1556,7 +1556,7 @@
     scope: spread
     effects: *id029
     uy: 0.585
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -1618,7 +1618,7 @@
     scope: spread
     effects: *id029
     uy: 0.585
-    phi: 151
+    phi: 30
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -1733,8 +1733,8 @@
     hoi: 1
     scope: spread
     effects: *id032
-    uy: 0.683
-    phi: 53
+    uy: 0.513
+    phi: 28
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -1787,8 +1787,8 @@
     hoi: 1
     scope: spread
     effects: *id032
-    uy: 0.683
-    phi: 90
+    uy: 0.523
+    phi: 28
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -1839,8 +1839,8 @@
     hoi: 1
     scope: spread
     effects: *id032
-    uy: 0.683
-    phi: 151
+    uy: 0.533
+    phi: 29
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -1950,7 +1950,7 @@
     controlTurns: 1
     effects: *id036
     uy: 0.928
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -2003,7 +2003,7 @@
     controlTurns: 1
     effects: *id036
     uy: 0.928
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -2055,7 +2055,7 @@
     controlTurns: 1
     effects: *id036
     uy: 0.928
-    phi: 151
+    phi: 30
     bonusIf:
       when: *id038
       add: 0.26
@@ -2174,8 +2174,8 @@
     hoi: 1
     scope: single
     effects: *id040
-    uy: 0.896
-    phi: 53
+    uy: 0.541
+    phi: 28
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -2235,8 +2235,8 @@
     hoi: 1
     scope: single
     effects: *id040
-    uy: 0.896
-    phi: 90
+    uy: 0.551
+    phi: 29
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -2286,8 +2286,8 @@
     hoi: 1
     scope: single
     effects: *id040
-    uy: 0.896
-    phi: 151
+    uy: 0.494
+    phi: 26
     bonusIf:
       when:
         targetStatus: bleed
@@ -2410,7 +2410,7 @@
     scope: self
     effects: *id043
     uy: 1.12
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -2459,7 +2459,7 @@
     scope: self
     effects: *id043
     uy: 1.12
-    phi: 90
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -2510,7 +2510,7 @@
     scope: self
     effects: *id043
     uy: 1.12
-    phi: 151
+    phi: 30
     bonusIf:
       when: *id038
       add: 0.26
@@ -2621,7 +2621,7 @@
     shieldTurns: 2
     effects: *id046
     uy: 1.12
-    phi: 53
+    phi: 30
     bonusIf:
       when:
         targetRace:
@@ -2676,7 +2676,7 @@
     shieldTurns: 2
     effects: *id046
     uy: 1.12
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2730,7 +2730,7 @@
     shieldTurns: 2
     effects: *id046
     uy: 1.12
-    phi: 151
+    phi: 30
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -2840,7 +2840,7 @@
     scope: single
     effects: *id049
     uy: 0.988
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2905,7 +2905,7 @@
     scope: single
     effects: *id049
     uy: 0.988
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2967,7 +2967,7 @@
     scope: single
     effects: *id049
     uy: 0.988
-    phi: 151
+    phi: 30
     bonusIf:
       when: *id038
       add: 0.26
@@ -3084,7 +3084,7 @@
     scope: single
     effects: *id052
     uy: 0.91
-    phi: 53
+    phi: 30
     bonusIf:
       when:
         targetRace:
@@ -3139,7 +3139,7 @@
     scope: single
     effects: *id052
     uy: 0.91
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -3190,7 +3190,7 @@
     scope: single
     effects: *id052
     uy: 0.91
-    phi: 151
+    phi: 30
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3314,7 +3314,7 @@
     scope: self
     effects: *id055
     uy: 1.12
-    phi: 53
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -3378,7 +3378,7 @@
     scope: self
     effects: *id055
     uy: 1.12
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3432,7 +3432,7 @@
     scope: self
     effects: *id055
     uy: 1.12
-    phi: 151
+    phi: 30
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg8_b
@@ -3538,7 +3538,7 @@
     scope: single
     effects: *id058
     uy: 0.896
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3594,7 +3594,7 @@
     scope: single
     effects: *id058
     uy: 0.896
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -3649,7 +3649,7 @@
     scope: single
     effects: *id058
     uy: 0.896
-    phi: 151
+    phi: 30
     bonusIf:
       when:
         targetDebuffs: 2
@@ -3773,7 +3773,7 @@
     scope: spread
     effects: *id061
     uy: 0.674
-    phi: 53
+    phi: 30
     bonusIf:
       when: *id062
       add: 0.26
@@ -3838,7 +3838,7 @@
     scope: spread
     effects: *id061
     uy: 0.674
-    phi: 90
+    phi: 30
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -3890,7 +3890,7 @@
     scope: spread
     effects: *id061
     uy: 0.674
-    phi: 151
+    phi: 30
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -4000,7 +4000,7 @@
     shieldTurns: 2
     effects: *id065
     uy: 1.12
-    phi: 53
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -4057,7 +4057,7 @@
     shieldTurns: 2
     effects: *id065
     uy: 1.12
-    phi: 90
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -4117,7 +4117,7 @@
     shieldTurns: 2
     effects: *id065
     uy: 1.12
-    phi: 151
+    phi: 30
     bonusIf:
       when:
         targetStatus: sunder
@@ -4255,7 +4255,7 @@
     scope: single
     effects: *id069
     uy: 0.882
-    phi: 53
+    phi: 30
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4315,7 +4315,7 @@
     scope: single
     effects: *id069
     uy: 0.882
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4374,7 +4374,7 @@
     scope: single
     effects: *id069
     uy: 0.882
-    phi: 151
+    phi: 30
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4509,8 +4509,8 @@
     hoi: 1
     scope: single
     effects: *id072
-    uy: 0.91
-    phi: 53
+    uy: 0.693
+    phi: 29
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4573,8 +4573,8 @@
     hoi: 1
     scope: single
     effects: *id072
-    uy: 0.91
-    phi: 90
+    uy: 0.622
+    phi: 26
     bonusIf:
       when:
         targetDebuffs: 2
@@ -4638,8 +4638,8 @@
     hoi: 1
     scope: single
     effects: *id072
-    uy: 0.91
-    phi: 151
+    uy: 0.635
+    phi: 26
     bonusIf:
       when:
         targetDebuffs: 2
@@ -4769,7 +4769,7 @@
     ma_hoa: true
     effects: *id075
     uy: 0.692
-    phi: 42
+    phi: 24
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -4828,7 +4828,7 @@
     ma_hoa: true
     effects: *id075
     uy: 0.692
-    phi: 72
+    phi: 24
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -4891,7 +4891,7 @@
     ma_hoa: true
     effects: *id075
     uy: 0.692
-    phi: 121
+    phi: 24
     bonusIf:
       when: *id062
       add: 0.26
@@ -5022,7 +5022,7 @@
     shieldTurns: 2
     effects: *id078
     uy: 1.12
-    phi: 53
+    phi: 30
     bonusIf:
       when: *id038
       add: 0.26
@@ -5083,7 +5083,7 @@
     shieldTurns: 2
     effects: *id078
     uy: 1.12
-    phi: 90
+    phi: 30
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5153,7 +5153,7 @@
     shieldTurns: 2
     effects: *id078
     uy: 1.12
-    phi: 151
+    phi: 30
     bonusIf:
       when:
         targetRace:
@@ -5304,8 +5304,8 @@
     controlTurns: 1
     ma_hoa: true
     effects: *id081
-    uy: 0.757
-    phi: 42
+    uy: 0.627
+    phi: 24
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5364,8 +5364,8 @@
     controlTurns: 1
     ma_hoa: true
     effects: *id081
-    uy: 0.757
-    phi: 72
+    uy: 0.627
+    phi: 24
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5426,8 +5426,8 @@
     controlTurns: 1
     ma_hoa: true
     effects: *id081
-    uy: 0.757
-    phi: 121
+    uy: 0.627
+    phi: 24
     bonusIf:
       when: *id038
       add: 0.26
@@ -5554,7 +5554,7 @@
     ma_hoa: true
     effects: *id084
     uy: 0.455
-    phi: 42
+    phi: 24
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -5608,7 +5608,7 @@
     ma_hoa: true
     effects: *id084
     uy: 0.455
-    phi: 72
+    phi: 24
     bonusIf:
       when:
         targetDebuffs: 2
@@ -5662,7 +5662,7 @@
     ma_hoa: true
     effects: *id084
     uy: 0.455
-    phi: 121
+    phi: 24
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -5786,8 +5786,8 @@
     controlTurns: 1
     ma_hoa: true
     effects: *id087
-    uy: 0.734
-    phi: 42
+    uy: 0.597
+    phi: 24
     bonusIf:
       when:
         targetStatus: poison
@@ -5839,8 +5839,8 @@
     controlTurns: 1
     ma_hoa: true
     effects: *id087
-    uy: 0.734
-    phi: 72
+    uy: 0.597
+    phi: 24
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -5893,8 +5893,8 @@
     controlTurns: 1
     ma_hoa: true
     effects: *id087
-    uy: 0.734
-    phi: 121
+    uy: 0.597
+    phi: 24
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -6011,7 +6011,7 @@
     ma_hoa: true
     effects: *id090
     uy: 0.607
-    phi: 42
+    phi: 24
     bonusIf:
       when: *id062
       add: 0.26
@@ -6067,7 +6067,7 @@
     ma_hoa: true
     effects: *id090
     uy: 0.607
-    phi: 72
+    phi: 24
     bonusIf:
       when:
         targetRace:
@@ -6135,7 +6135,7 @@
     ma_hoa: true
     effects: *id090
     uy: 0.607
-    phi: 121
+    phi: 24
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao

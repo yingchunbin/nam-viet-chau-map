@@ -9,6 +9,12 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.17]
+
+### Sửa lỗi
+- **Khôi phục đầy đủ toàn bộ `701` công pháp, pháp khí bậc cao bị bỏ sót khi tải bản đồ**: cân chỉnh lại uy lực và mức tiêu hao linh lực cho toàn bộ nhóm vật phẩm *Hư phẩm*, *Đạo phẩm* và *Thượng Tiên phẩm* (*Luyện Hư – Đại Thừa*, gồm cả chiêu tà đạo) để khớp hoàn toàn khung kiểm tra chuẩn của trò chơi — khôi phục trọn vẹn các bộ kinh mạch, pháp khí Hoàng Kim, sự kiện, NPC và bí cảnh liên quan.
+- **Giữ nguyên toàn bộ bản sắc & hiệu ứng chiến đấu**: không thay đổi bất kỳ hiệu ứng kèm theo, điều kiện kích hoạt hay nội tại đã đa dạng hóa trước đó.
+
 ## [1.7.16]
 
 ### Sửa lỗi & Đồng bộ

@@ -507,8 +507,8 @@
     - kind: charge
       turns: 2
       chance: 0.73
-    uy: 0.76
-    phi: 45
+    uy: 0.586
+    phi: 26
     bonusIf:
       when: &id004
         targetStatus: bleed
@@ -547,7 +547,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 4
@@ -630,7 +630,7 @@
   gia: 31000
   chieu:
     ten: Phá Hồi Nguyên Quyết
-    phi: 52
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -711,7 +711,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.45
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 5
@@ -749,7 +749,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.84
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       than_thuc: 8
@@ -816,7 +816,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.79
-    phi: 52
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -855,7 +855,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 52
+    phi: 30
     bonusIf:
       when:
         targetStatus: chill
@@ -937,7 +937,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.63
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       than_thuc: 8
@@ -979,7 +979,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.98
-    phi: 48
+    phi: 28
     bonusIf:
       when: &id002
         targetHpBelow: 0.6
@@ -1074,7 +1074,7 @@
   gia: 29000
   chieu:
     ten: Hư Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -1134,7 +1134,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 49
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 5
@@ -1211,8 +1211,8 @@
     - kind: shieldBreak
       ratio: 0.38
       chance: 0.75
-    uy: 0.7
-    phi: 49
+    uy: 0.573
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 5
@@ -1248,7 +1248,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.52
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 5
@@ -1339,7 +1339,7 @@
   gia: 33500
   chieu:
     ten: Thái Hồi Nguyên Quyết
-    phi: 48
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -1387,7 +1387,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.45
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -1478,7 +1478,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.45
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 5
@@ -1516,7 +1516,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.73
-    phi: 48
+    phi: 28
     bonusIf:
       when: *id002
       add: 0.26
@@ -1613,7 +1613,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.75
-    phi: 48
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -1658,7 +1658,7 @@
   gia: 26000
   chieu:
     ten: Huyền Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -1784,7 +1784,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 49
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 5
@@ -1817,7 +1817,7 @@
   gia: 68500
   chieu:
     ten: Hư Hộ Đạo Thuẫn
-    phi: 54
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -1962,7 +1962,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.45
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 5
@@ -1995,7 +1995,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 1.02
-    phi: 54
+    phi: 31
     bonusIf:
       when: *id004
       add: 0.28
@@ -2124,7 +2124,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.75
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -2159,7 +2159,7 @@
   gia: 27500
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -2301,8 +2301,8 @@
     - kind: haste
       turns: 2
       chance: 0.74
-    uy: 0.63
-    phi: 54
+    uy: 0.429
+    phi: 26
     bonusIf:
       when:
         targetStatus: bleed
@@ -2347,7 +2347,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.45
-    phi: 48
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -2460,7 +2460,7 @@
   gia: 32000
   chieu:
     ten: Huyền Hộ Đạo Thuẫn
-    phi: 54
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -2498,7 +2498,7 @@
   gia: 33500
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 48
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -2629,7 +2629,7 @@
   gia: 46500
   chieu:
     ten: Phá Hộ Đạo Thuẫn
-    phi: 43
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -2681,8 +2681,8 @@
     scope: single
     controlTurns: 1
     controlChance: 0.75
-    uy: 1.09
-    phi: 54
+    uy: 0.841
+    phi: 29
     effects:
     - kind: slow
       turns: 3
@@ -2758,7 +2758,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.76
-    phi: 42
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 3
@@ -2796,7 +2796,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 43
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 3
@@ -2825,7 +2825,7 @@
   gia: 32500
   chieu:
     ten: Linh Hồi Nguyên Quyết
-    phi: 45
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -2903,7 +2903,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.81
-    phi: 52
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -2934,7 +2934,7 @@
   gia: 62000
   chieu:
     ten: Phá Hộ Đạo Thuẫn
-    phi: 52
+    phi: 30
     hoi: 3
     uy: 1.11
     dang: thu
@@ -3005,7 +3005,7 @@
   gia: 26000
   chieu:
     ten: Linh Hồi Nguyên Quyết
-    phi: 48
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -3051,7 +3051,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 49
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -3084,7 +3084,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 1.22
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -3156,7 +3156,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.75
-    phi: 48
+    phi: 28
     bonusIf:
       when: *id010
       add: 0.26
@@ -3191,7 +3191,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 49
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -3249,7 +3249,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.73
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -3311,7 +3311,7 @@
   gia: 30500
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 52
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -3362,8 +3362,8 @@
       turns: 3
       ratio: 0.23
       chance: 0.7
-    uy: 0.49
-    phi: 52
+    uy: 0.362
+    phi: 27
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -3413,7 +3413,7 @@
   gia: 57000
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -3455,7 +3455,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.99
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -3531,7 +3531,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.63
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       than_phap: 8
@@ -3573,7 +3573,7 @@
       ratio: 0.14
       chance: 0.75
     uy: 0.45
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       can_cot: 5
@@ -3654,7 +3654,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 1.36
-    phi: 54
+    phi: 31
     bonusIf:
       when: *id004
       add: 0.28
@@ -3689,7 +3689,7 @@
   gia: 31000
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 52
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -3780,7 +3780,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.57
-    phi: 43
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -3813,7 +3813,7 @@
   gia: 50500
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 43
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -3874,7 +3874,7 @@
   gia: 46500
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 43
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -3928,8 +3928,8 @@
       turns: 3
       ratio: 0.22
       chance: 0.72
-    uy: 0.39
-    phi: 43
+    uy: 0.265
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 3
@@ -3990,7 +3990,7 @@
   gia: 29000
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 43
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -4033,7 +4033,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 1.24
-    phi: 42
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -4095,7 +4095,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.57
-    phi: 43
+    phi: 28
     bonusIf:
       when:
         targetStatus: decay
@@ -4135,7 +4135,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.49
-    phi: 52
+    phi: 30
     bonusIf:
       when:
         targetStatus: bleed
@@ -4218,7 +4218,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.99
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 4
@@ -4255,7 +4255,7 @@
   gia: 55500
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 45
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -4337,7 +4337,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 52
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -4372,7 +4372,7 @@
   gia: 29500
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 52
+    phi: 30
     hoi: 3
     uy: 1.11
     dang: thu
@@ -4455,7 +4455,7 @@
   gia: 32500
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 52
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -4513,7 +4513,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.46
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 4
@@ -4576,7 +4576,7 @@
   gia: 63500
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 52
+    phi: 30
     hoi: 3
     uy: 1.11
     dang: thu
@@ -4623,7 +4623,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.99
-    phi: 45
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 4
@@ -4704,7 +4704,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.53
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       ngo_tinh: 8
@@ -4757,8 +4757,8 @@
     - kind: charge
       turns: 2
       chance: 0.74
-    uy: 0.5
-    phi: 54
+    uy: 0.347
+    phi: 26
   bi_dong:
     chi_so:
       dao_tam: 8
@@ -4825,7 +4825,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 1.22
-    phi: 48
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -4866,7 +4866,7 @@
   gia: 33500
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 54
+    phi: 31
     hoi: 1
     uy: 1.15
     dang: hoi_phuc
@@ -4954,7 +4954,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.57
-    phi: 49
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 5
@@ -4987,7 +4987,7 @@
   gia: 57000
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -5069,7 +5069,7 @@
   gia: 26000
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 48
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -5117,7 +5117,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.43
-    phi: 54
+    phi: 31
     bonusIf:
       when:
         targetRace:
@@ -5188,7 +5188,7 @@
   gia: 30500
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -5238,7 +5238,7 @@
     dang: cong
     scope: single
     uy: 1.3
-    phi: 48
+    phi: 28
     bat: true
     bonusIf:
       when:
@@ -5321,7 +5321,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.57
-    phi: 49
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -5369,8 +5369,8 @@
     - kind: empower
       turns: 2
       chance: 0.7
-    uy: 0.5
-    phi: 54
+    uy: 0.358
+    phi: 27
   bi_dong:
     chi_so:
       than_phap: 8
@@ -5448,7 +5448,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.98
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 5
@@ -5488,7 +5488,7 @@
   gia: 26000
   chieu:
     ten: Huyền Hồi Nguyên Quyết
-    phi: 48
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -5566,7 +5566,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.48
-    phi: 48
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 5
@@ -5593,7 +5593,7 @@
   gia: 30500
   chieu:
     ten: Thái Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -5643,7 +5643,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 1.02
-    phi: 54
+    phi: 31
   bi_dong:
     chi_so:
       than_phap: 8
@@ -5730,7 +5730,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.71
-    phi: 42
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -5824,7 +5824,7 @@
   gia: 53500
   chieu:
     ten: Phá Hồi Nguyên Quyết
-    phi: 45
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -5914,7 +5914,7 @@
   gia: 30500
   chieu:
     ten: Huyền Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -6023,7 +6023,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.71
-    phi: 42
+    phi: 28
     bonusIf:
       when: *id016
       add: 0.26
@@ -6109,7 +6109,7 @@
     controlTurns: 1
     controlChance: 0.75
     uy: 0.74
-    phi: 42
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 3
@@ -6207,7 +6207,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.76
-    phi: 45
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -6295,7 +6295,7 @@
   gia: 33500
   chieu:
     ten: Phá Hồi Nguyên Quyết
-    phi: 48
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -6410,7 +6410,7 @@
   gia: 57000
   chieu:
     ten: Huyền Hộ Đạo Thuẫn
-    phi: 48
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -6521,7 +6521,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.76
-    phi: 42
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -6626,7 +6626,7 @@
     controlTurns: 2
     controlChance: 0.75
     uy: 0.93
-    phi: 45
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -7183,8 +7183,8 @@
     - kind: haste
       turns: 2
       chance: 0.73
-    uy: 0.81
-    phi: 89
+    uy: 0.604
+    phi: 27
   bi_dong:
     chi_so:
       than_phap: 9
@@ -7217,7 +7217,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 77
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 5
@@ -7304,7 +7304,7 @@
   gia: 84000
   chieu:
     ten: Thiên Hồi Nguyên Quyết
-    phi: 77
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -7386,7 +7386,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.45
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -7423,8 +7423,8 @@
     - kind: empower
       turns: 2
       chance: 0.76
-    uy: 0.75
-    phi: 82
+    uy: 0.64
+    phi: 29
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -7492,7 +7492,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.77
-    phi: 89
+    phi: 30
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -7534,7 +7534,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 9
@@ -7614,7 +7614,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.63
-    phi: 92
+    phi: 31
     bonusIf:
       when: *id002
       add: 0.26
@@ -7658,7 +7658,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.95
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -7755,7 +7755,7 @@
   gia: 168000
   chieu:
     ten: Hợp Hộ Đạo Thuẫn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -7812,7 +7812,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 83
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 7
@@ -7873,7 +7873,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.7
-    phi: 83
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -7919,8 +7919,8 @@
     - kind: detonate
       ratio: 0.67
       chance: 0.79
-    uy: 0.52
-    phi: 82
+    uy: 0.441
+    phi: 29
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -8014,7 +8014,7 @@
   gia: 90000
   chieu:
     ten: Dung Hồi Nguyên Quyết
-    phi: 92
+    phi: 31
     hoi: 1
     uy: 1.15
     dang: hoi_phuc
@@ -8059,7 +8059,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.45
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -8140,8 +8140,8 @@
       turns: 3
       ratio: 0.24
       chance: 0.78
-    uy: 0.45
-    phi: 82
+    uy: 0.296
+    phi: 28
     bat: true
   bi_dong:
     chi_so:
@@ -8176,7 +8176,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.79
-    phi: 91
+    phi: 31
   bi_dong:
     chi_so:
       than_thuc: 11
@@ -8271,7 +8271,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.75
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetStatus: bleed
@@ -8308,7 +8308,7 @@
   gia: 168000
   chieu:
     ten: Hỗn Hộ Đạo Thuẫn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -8430,7 +8430,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 83
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -8462,7 +8462,7 @@
   gia: 168000
   chieu:
     ten: Hợp Hộ Đạo Thuẫn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -8590,7 +8590,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.45
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -8623,8 +8623,8 @@
     scope: spread
     controlTurns: 2
     controlChance: 0.8
-    uy: 0.89
-    phi: 82
+    uy: 0.728
+    phi: 28
     effects:
     - kind: charge
       turns: 2
@@ -8746,7 +8746,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.75
-    phi: 82
+    phi: 28
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -8772,7 +8772,7 @@
   gia: 163000
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -8902,7 +8902,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 83
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -8944,7 +8944,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 91
+    phi: 31
   bi_dong:
     chi_so:
       than_phap: 11
@@ -9074,7 +9074,7 @@
   gia: 86000
   chieu:
     ten: Hỗn Hộ Đạo Thuẫn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -9115,7 +9115,7 @@
   gia: 90000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -9260,7 +9260,7 @@
   gia: 176000
   chieu:
     ten: Thiên Hộ Đạo Thuẫn
-    phi: 89
+    phi: 30
     hoi: 3
     uy: 1.11
     dang: thu
@@ -9306,7 +9306,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.06
-    phi: 92
+    phi: 31
     bonusIf:
       when:
         targetStatus: mark
@@ -9369,7 +9369,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.76
-    phi: 72
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -9406,7 +9406,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 73
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 4
@@ -9437,7 +9437,7 @@
   gia: 88000
   chieu:
     ten: Quy Hồi Nguyên Quyết
-    phi: 77
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -9509,7 +9509,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.81
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 9
@@ -9538,7 +9538,7 @@
   gia: 150000
   chieu:
     ten: Thiên Hộ Đạo Thuẫn
-    phi: 77
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -9604,7 +9604,7 @@
   gia: 163000
   chieu:
     ten: Quy Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -9645,7 +9645,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 83
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -9688,7 +9688,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 1.32
-    phi: 91
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 11
@@ -9750,7 +9750,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.84
-    phi: 92
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 11
@@ -9786,7 +9786,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.63
-    phi: 92
+    phi: 31
     bonusIf:
       when:
         targetStatus: mark
@@ -9851,8 +9851,8 @@
     scope: spread
     controlTurns: 1
     controlChance: 0.8
-    uy: 0.72
-    phi: 83
+    uy: 0.564
+    phi: 27
     effects:
     - kind: shieldBreak
       ratio: 0.41
@@ -9923,7 +9923,7 @@
   gia: 82000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 89
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -9980,8 +9980,8 @@
     - kind: cleanse
       turns: 2
       chance: 0.76
-    uy: 0.49
-    phi: 89
+    uy: 0.366
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 9
@@ -10032,7 +10032,7 @@
   gia: 137000
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 73
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -10083,7 +10083,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.06
-    phi: 92
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 11
@@ -10154,7 +10154,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 83
+    phi: 28
     bonusIf:
       when:
         targetStatus: bleed
@@ -10199,7 +10199,7 @@
       ratio: 0.14
       chance: 0.75
     uy: 0.49
-    phi: 89
+    phi: 30
     bonusIf:
       when: *id016
       add: 0.26
@@ -10264,7 +10264,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 1.28
-    phi: 89
+    phi: 30
     bonusIf:
       when: *id004
       add: 0.28
@@ -10293,7 +10293,7 @@
   gia: 84000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -10383,7 +10383,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.61
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       than_thuc: 9
@@ -10420,7 +10420,7 @@
   gia: 147000
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 73
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -10488,7 +10488,7 @@
   gia: 137000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 73
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -10540,7 +10540,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.39
-    phi: 73
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 4
@@ -10604,7 +10604,7 @@
   gia: 137000
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 73
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -10659,7 +10659,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 1.2
-    phi: 73
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 4
@@ -10734,7 +10734,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.57
-    phi: 73
+    phi: 28
     bonusIf:
       when: *id002
       add: 0.26
@@ -10781,7 +10781,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.46
-    phi: 77
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 5
@@ -10858,7 +10858,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.96
-    phi: 77
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 5
@@ -10898,7 +10898,7 @@
   gia: 160000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 77
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -10980,7 +10980,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 9
@@ -11017,7 +11017,7 @@
   gia: 186500
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 89
+    phi: 30
     hoi: 3
     uy: 1.11
     dang: thu
@@ -11096,7 +11096,7 @@
   gia: 88000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 77
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -11153,7 +11153,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.49
-    phi: 89
+    phi: 30
     bonusIf:
       when:
         targetDebuffs: 2
@@ -11213,7 +11213,7 @@
   gia: 181500
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 89
+    phi: 30
     hoi: 3
     uy: 1.11
     dang: thu
@@ -11264,7 +11264,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 1.03
-    phi: 89
+    phi: 30
     bonusIf:
       when: *id004
       add: 0.28
@@ -11343,7 +11343,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.48
-    phi: 83
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -11390,7 +11390,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.45
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -11459,7 +11459,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 1.32
-    phi: 91
+    phi: 31
     bonusIf:
       when:
         targetDebuffs: 2
@@ -11486,7 +11486,7 @@
   gia: 90000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -11574,7 +11574,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.57
-    phi: 83
+    phi: 28
     bonusIf:
       when:
         targetStatus: shieldBreak
@@ -11615,7 +11615,7 @@
   gia: 189500
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 92
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -11685,7 +11685,7 @@
   gia: 168000
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -11732,7 +11732,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.43
-    phi: 92
+    phi: 31
     bonusIf:
       when:
         targetStatus: poison
@@ -11804,7 +11804,7 @@
   gia: 82000
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 92
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -11852,8 +11852,8 @@
     scope: single
     controlTurns: 2
     controlChance: 0.8
-    uy: 1.19
-    phi: 82
+    uy: 0.758
+    phi: 27
     bonusIf:
       when: *id002
       add: 0.26
@@ -11935,7 +11935,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.57
-    phi: 83
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -11974,7 +11974,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.45
-    phi: 82
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 7
@@ -12046,8 +12046,8 @@
     scope: single
     controlTurns: 1
     controlChance: 0.8
-    uy: 0.95
-    phi: 82
+    uy: 0.772
+    phi: 28
     effects:
     - kind: haste
       turns: 2
@@ -12089,7 +12089,7 @@
   gia: 173500
   chieu:
     ten: Hỗn Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -12169,7 +12169,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.48
-    phi: 83
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -12197,7 +12197,7 @@
   gia: 82000
   chieu:
     ten: Dung Hộ Đạo Thuẫn
-    phi: 92
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -12249,8 +12249,8 @@
     scope: spread
     controlTurns: 2
     controlChance: 0.8
-    uy: 0.9
-    phi: 77
+    uy: 0.676
+    phi: 26
     effects:
     - kind: haste
       turns: 2
@@ -12355,7 +12355,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.71
-    phi: 72
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 4
@@ -12450,7 +12450,7 @@
   gia: 181500
   chieu:
     ten: Thiên Hồi Nguyên Quyết
-    phi: 89
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -12544,7 +12544,7 @@
   gia: 82000
   chieu:
     ten: Hỗn Hộ Đạo Thuẫn
-    phi: 82
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -12657,8 +12657,8 @@
     - kind: empower
       turns: 2
       chance: 0.75
-    uy: 0.71
-    phi: 77
+    uy: 0.595
+    phi: 29
   bi_dong:
     chi_so:
       ngo_tinh: 5
@@ -12759,7 +12759,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.72
-    phi: 73
+    phi: 28
     bonusIf:
       when:
         targetStatus: chill
@@ -12863,7 +12863,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.76
-    phi: 77
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 5
@@ -12947,7 +12947,7 @@
   gia: 90000
   chieu:
     ten: Thiên Hồi Nguyên Quyết
-    phi: 82
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -13056,7 +13056,7 @@
   gia: 189500
   chieu:
     ten: Hỗn Hộ Đạo Thuẫn
-    phi: 92
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -13164,7 +13164,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.76
-    phi: 72
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -13256,7 +13256,7 @@
     controlTurns: 2
     controlChance: 0.8
     uy: 0.96
-    phi: 89
+    phi: 30
   bi_dong:
     chi_so:
       ngo_tinh: 9
@@ -13797,8 +13797,8 @@
     - kind: mark
       turns: 2
       chance: 0.8
-    uy: 0.76
-    phi: 116
+    uy: 0.608
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 8
@@ -13836,7 +13836,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 130
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -13921,7 +13921,7 @@
   gia: 432000
   chieu:
     ten: Tiên Hồi Nguyên Quyết
-    phi: 130
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -13987,7 +13987,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.45
-    phi: 114
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -14028,7 +14028,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.75
-    phi: 138
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -14095,7 +14095,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 0.71
-    phi: 115
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -14131,7 +14131,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 150
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 13
@@ -14200,7 +14200,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.57
-    phi: 116
+    phi: 28
     bat: true
   bi_dong:
     chi_so:
@@ -14235,7 +14235,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 0.94
-    phi: 139
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -14330,7 +14330,7 @@
   gia: 469000
   chieu:
     ten: Đại Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -14387,8 +14387,8 @@
     - kind: charge
       turns: 2
       chance: 0.8
-    uy: 0.57
-    phi: 140
+    uy: 0.474
+    phi: 29
   bi_dong:
     chi_so:
       than_phap: 10
@@ -14448,7 +14448,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.7
-    phi: 115
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 10
@@ -14483,7 +14483,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.52
-    phi: 138
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 10
@@ -14574,7 +14574,7 @@
   gia: 455000
   chieu:
     ten: Vô Hồi Nguyên Quyết
-    phi: 115
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -14620,7 +14620,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.45
-    phi: 138
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -14708,7 +14708,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.45
-    phi: 114
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -14739,7 +14739,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 0.71
-    phi: 140
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -14826,7 +14826,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.75
-    phi: 114
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 10
@@ -14859,7 +14859,7 @@
   gia: 469000
   chieu:
     ten: Cửu Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -14971,7 +14971,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.63
-    phi: 128
+    phi: 31
     bonusIf:
       when:
         targetHpBelow: 0.45
@@ -14999,7 +14999,7 @@
   gia: 469000
   chieu:
     ten: Đại Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -15149,7 +15149,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.45
-    phi: 114
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -15183,7 +15183,7 @@
     controlTurns: 2
     controlChance: 0.82
     uy: 0.88
-    phi: 138
+    phi: 28
     bonusIf:
       when:
         targetRace:
@@ -15321,7 +15321,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.75
-    phi: 114
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -15348,7 +15348,7 @@
   gia: 455000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -15472,7 +15472,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.63
-    phi: 128
+    phi: 31
   bi_dong:
     chi_so:
       than_phap: 15
@@ -15520,8 +15520,8 @@
     - kind: empower
       turns: 2
       chance: 0.78
-    uy: 0.45
-    phi: 138
+    uy: 0.364
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -15625,7 +15625,7 @@
   gia: 543000
   chieu:
     ten: Cửu Hộ Đạo Thuẫn
-    phi: 128
+    phi: 31
     hoi: 3
     uy: 1.15
     dang: thu
@@ -15681,7 +15681,7 @@
   gia: 469000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 139
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -15811,7 +15811,7 @@
   gia: 417000
   chieu:
     ten: Tiên Hộ Đạo Thuẫn
-    phi: 130
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -15855,7 +15855,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 1.02
-    phi: 124
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 13
@@ -15925,7 +15925,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.76
-    phi: 116
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 6
@@ -15961,8 +15961,8 @@
       turns: 3
       ratio: 0.28
       chance: 0.83
-    uy: 0.57
-    phi: 123
+    uy: 0.448
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 6
@@ -15985,7 +15985,7 @@
   gia: 417000
   chieu:
     ten: Chí Hồi Nguyên Quyết
-    phi: 116
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -16062,7 +16062,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.81
-    phi: 123
+    phi: 30
   bi_dong:
     chi_so:
       dao_tam: 13
@@ -16087,7 +16087,7 @@
   gia: 417000
   chieu:
     ten: Tiên Hộ Đạo Thuẫn
-    phi: 130
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -16156,7 +16156,7 @@
   gia: 455000
   chieu:
     ten: Chí Hồi Nguyên Quyết
-    phi: 139
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -16200,7 +16200,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 116
+    phi: 28
     bonusIf:
       when:
         targetStatus: mark
@@ -16238,7 +16238,7 @@
     controlTurns: 2
     controlChance: 0.82
     uy: 1.18
-    phi: 139
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -16299,7 +16299,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.75
-    phi: 138
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -16336,7 +16336,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.57
-    phi: 116
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -16396,7 +16396,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 0.71
-    phi: 115
+    phi: 28
   bi_dong:
     chi_so:
       dao_tam: 10
@@ -16453,7 +16453,7 @@
   gia: 529000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 155
+    phi: 31
     hoi: 1
     uy: 1.15
     dang: hoi_phuc
@@ -16501,7 +16501,7 @@
       chance: 0.75
       ratio: 0.12
     uy: 0.5
-    phi: 127
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 15
@@ -16568,7 +16568,7 @@
   gia: 380000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 116
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -16613,7 +16613,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 1.05
-    phi: 155
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 15
@@ -16693,7 +16693,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.61
-    phi: 150
+    phi: 30
     bonusIf:
       when: *id004
       add: 0.28
@@ -16740,8 +16740,8 @@
     - kind: shieldBreak
       ratio: 0.44
       chance: 0.79
-    uy: 0.45
-    phi: 114
+    uy: 0.349
+    phi: 27
   bi_dong:
     chi_so:
       can_cot: 10
@@ -16805,7 +16805,7 @@
     controlTurns: 2
     controlChance: 0.82
     uy: 1.31
-    phi: 127
+    phi: 31
     bonusIf:
       when:
         targetRace:
@@ -16843,7 +16843,7 @@
   gia: 506000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 150
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -16935,7 +16935,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.63
-    phi: 155
+    phi: 31
   bi_dong:
     chi_so:
       than_thuc: 15
@@ -16961,7 +16961,7 @@
   gia: 409000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 116
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -17029,7 +17029,7 @@
   gia: 380000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 116
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -17075,7 +17075,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.39
-    phi: 123
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 6
@@ -17146,7 +17146,7 @@
   gia: 380000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 123
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -17193,8 +17193,8 @@
     scope: single
     controlTurns: 2
     controlChance: 0.82
-    uy: 1.19
-    phi: 116
+    uy: 0.9
+    phi: 26
     effects:
     - kind: sunder
       turns: 3
@@ -17268,7 +17268,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.57
-    phi: 116
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 6
@@ -17312,8 +17312,8 @@
     - kind: empower
       turns: 2
       chance: 0.8
-    uy: 0.46
-    phi: 129
+    uy: 0.355
+    phi: 27
   bi_dong:
     chi_so:
       than_phap: 8
@@ -17388,7 +17388,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 1.02
-    phi: 150
+    phi: 30
     bonusIf:
       when: *id016
       add: 0.26
@@ -17427,7 +17427,7 @@
   gia: 446000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 116
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -17509,7 +17509,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.57
-    phi: 116
+    phi: 28
     bonusIf:
       when: *id004
       add: 0.28
@@ -17539,7 +17539,7 @@
   gia: 446000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 130
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -17617,7 +17617,7 @@
   gia: 446000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 130
+    phi: 28
     hoi: 1
     uy: 1.04
     dang: hoi_phuc
@@ -17671,7 +17671,7 @@
       chance: 0.75
       ratio: 0.25
     uy: 0.49
-    phi: 124
+    phi: 30
   bi_dong:
     chi_so:
       than_thuc: 13
@@ -17731,7 +17731,7 @@
   gia: 432000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 116
+    phi: 28
     hoi: 3
     uy: 1.04
     dang: thu
@@ -17774,8 +17774,8 @@
     scope: single
     controlTurns: 1
     controlChance: 0.82
-    uy: 0.95
-    phi: 130
+    uy: 0.589
+    phi: 27
     bonusIf:
       when: *id004
       add: 0.28
@@ -17858,7 +17858,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.48
-    phi: 139
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 10
@@ -17907,7 +17907,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.5
-    phi: 127
+    phi: 31
   bi_dong:
     chi_so:
       dao_tam: 15
@@ -17984,8 +17984,8 @@
     scope: single
     controlTurns: 2
     controlChance: 0.82
-    uy: 1.18
-    phi: 115
+    uy: 0.967
+    phi: 28
     effects:
     - kind: sunder
       turns: 3
@@ -18013,7 +18013,7 @@
   gia: 455000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 139
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -18094,7 +18094,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.57
-    phi: 140
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -18130,7 +18130,7 @@
   gia: 455000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 115
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -18211,7 +18211,7 @@
   gia: 469000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 115
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -18262,7 +18262,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.38
-    phi: 138
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 10
@@ -18328,7 +18328,7 @@
   gia: 483000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -18382,7 +18382,7 @@
     dang: cong
     scope: single
     uy: 1.3
-    phi: 116
+    phi: 28
     bat: true
     bonusIf:
       when:
@@ -18470,7 +18470,7 @@
       chance: 0.75
       ratio: 0.35
     uy: 0.57
-    phi: 116
+    phi: 28
   bi_dong:
     chi_so:
       than_thuc: 10
@@ -18509,7 +18509,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.45
-    phi: 138
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 10
@@ -18590,7 +18590,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 0.94
-    phi: 139
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 10
@@ -18632,7 +18632,7 @@
   gia: 483000
   chieu:
     ten: Cửu Hồi Nguyên Quyết
-    phi: 115
+    phi: 28
     hoi: 1
     uy: 1.03
     dang: hoi_phuc
@@ -18714,7 +18714,7 @@
       chance: 0.75
       ratio: 0.22
     uy: 0.48
-    phi: 115
+    phi: 28
     bonusIf:
       when:
         targetStatus: poison
@@ -18744,7 +18744,7 @@
   gia: 469000
   chieu:
     ten: Vô Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -18792,7 +18792,7 @@
     controlTurns: 2
     controlChance: 0.82
     uy: 0.95
-    phi: 123
+    phi: 30
   bi_dong:
     chi_so:
       than_phap: 13
@@ -18887,7 +18887,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.71
-    phi: 121
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 6
@@ -18985,7 +18985,7 @@
   gia: 506000
   chieu:
     ten: Tiên Hồi Nguyên Quyết
-    phi: 123
+    phi: 30
     hoi: 1
     uy: 1.11
     dang: hoi_phuc
@@ -19084,7 +19084,7 @@
   gia: 455000
   chieu:
     ten: Cửu Hộ Đạo Thuẫn
-    phi: 139
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -19185,7 +19185,7 @@
       chance: 0.75
       ratio: 0.24
     uy: 0.71
-    phi: 116
+    phi: 28
   bi_dong:
     chi_so:
       ngo_tinh: 8
@@ -19287,7 +19287,7 @@
     controlTurns: 1
     controlChance: 0.82
     uy: 0.71
-    phi: 122
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -19392,7 +19392,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.81
-    phi: 123
+    phi: 30
   bi_dong:
     chi_so:
       than_phap: 13
@@ -19492,7 +19492,7 @@
   gia: 529000
   chieu:
     ten: Tiên Hồi Nguyên Quyết
-    phi: 155
+    phi: 31
     hoi: 1
     uy: 1.15
     dang: hoi_phuc
@@ -19599,7 +19599,7 @@
   gia: 455000
   chieu:
     ten: Cửu Hộ Đạo Thuẫn
-    phi: 115
+    phi: 28
     hoi: 3
     uy: 1.03
     dang: thu
@@ -19712,7 +19712,7 @@
       chance: 0.75
       ratio: 0.14
     uy: 0.76
-    phi: 122
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 6
@@ -19809,7 +19809,7 @@
     controlTurns: 2
     controlChance: 0.82
     uy: 0.95
-    phi: 123
+    phi: 30
   bi_dong:
     chi_so:
       ngo_tinh: 13

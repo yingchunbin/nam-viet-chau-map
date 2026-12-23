@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.16-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.17-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -152,7 +152,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.16`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.17`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -178,6 +178,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.14`** | Chặn trứng thú & vật phẩm bậc cao tại đơn đặt hàng tiệm thường; bổ sung nơi tìm 14 nguyên liệu *Hợp Thể – Đại Thừa*; chỉnh phẩm cấp 6 dị bảo *Trúc Cơ*; bảo vệ người chơi cận thọ khi *Kết Ấn* thất bại. |
 | **`v1.7.15`** | Giảm giật lag bản đồ di động; nâng cấp chỉ số & bản sắc theo 8 lối tu cho toàn bộ công pháp, pháp khí; cân bằng 15 dị hỏa; tự nới trần chiến đấu & thực thể phụ trợ ở *Luyện Hư – Đại Thừa*; thêm 6 thiên kiêu, 5 linh trùng, 3 khôi lỗi & 6 linh kiện khôi lỗi bậc cao. |
 | **`v1.7.16`** | Thống nhất tính kinh nghiệm & trần tư chất linh thú ở cảnh giới cao; đảm bảo tự áp dụng lại ngưỡng chỉ số bậc cao khi tải lần đầu; giải phóng gọn dữ liệu địa hình khi đóng bản đồ; chuẩn hóa tên thuần Việt cho 5 thế lực lớn; chỉnh giá & gắn đủ nguồn rơi cho trọn bộ 6 linh kiện khôi lỗi bậc cao; đồng bộ tài liệu & nhật ký trong bảng *Nam Việt*. |
+| **`v1.7.17`** | Chuẩn hóa triệt để uy lực và mức tiêu hao linh lực cho `701` công pháp, pháp khí bậc *Luyện Hư – Đại Thừa* (*Hư / Đạo / Thượng Tiên phẩm*), khôi phục đầy đủ toàn bộ bộ kinh mạch, bảo vật Hoàng Kim, bí cảnh, sự kiện và NPC bị bỏ qua khi tải. |
 
 ---
 

@@ -19,7 +19,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -87,8 +87,8 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.79
-    phi: 91
+    uy: 0.548
+    phi: 26
     effects:
     - kind: burn
       turns: 2
@@ -166,7 +166,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.04
-    phi: 73
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -202,7 +202,7 @@
     dang: thu
     scope: self
     uy: 1.11
-    phi: 89
+    phi: 30
     effects:
     - kind: endure
       turns: 2
@@ -258,7 +258,7 @@
     dang: cong
     scope: single
     uy: 0.81
-    phi: 89
+    phi: 30
     effects:
     - kind: sunder
       turns: 2
@@ -315,7 +315,7 @@
     dang: cong
     scope: single
     uy: 0.76
-    phi: 72
+    phi: 28
     effects:
     - kind: shieldBreak
       turns: 2
@@ -352,7 +352,7 @@
     dang: cong
     scope: single
     uy: 0.72
-    phi: 73
+    phi: 28
     effects:
     - kind: poison
       turns: 2
@@ -417,8 +417,8 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.84
-    phi: 92
+    uy: 0.523
+    phi: 29
     effects:
     - kind: decay
       turns: 2
@@ -480,7 +480,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.72
-    phi: 73
+    phi: 28
     bonusIf:
       when:
         targetDebuffs: 2
@@ -511,7 +511,7 @@
     dang: cong
     scope: single
     uy: 0.72
-    phi: 73
+    phi: 28
     effects:
     - kind: poison
       turns: 2
@@ -548,7 +548,7 @@
     dang: cong
     scope: single
     uy: 0.81
-    phi: 89
+    phi: 30
     effects:
     - kind: decay
       turns: 2
@@ -620,7 +620,7 @@
     dang: cong
     scope: single
     uy: 0.79
-    phi: 91
+    phi: 31
     effects:
     - kind: burn
       turns: 2
@@ -680,7 +680,7 @@
     dang: cong
     scope: single
     uy: 0.72
-    phi: 73
+    phi: 28
     effects:
     - kind: bleed
       turns: 2
@@ -719,7 +719,7 @@
     dang: cong
     scope: single
     uy: 0.72
-    phi: 76
+    phi: 28
     effects:
     - kind: bleed
       turns: 2
@@ -780,7 +780,7 @@
     dang: cong
     scope: single
     uy: 0.84
-    phi: 92
+    phi: 31
     effects:
     - kind: sunder
       turns: 2
@@ -857,7 +857,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.72
-    phi: 73
+    phi: 28
   bi_dong:
     chi_so:
       than_phap: 4
@@ -885,7 +885,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -957,7 +957,7 @@
     dang: cong
     scope: single
     uy: 0.72
-    phi: 73
+    phi: 28
     effects:
     - kind: bleed
       turns: 2
@@ -1018,7 +1018,7 @@
     dang: cong
     scope: single
     uy: 0.76
-    phi: 72
+    phi: 28
     effects:
     - kind: empower
       turns: 2
@@ -1062,7 +1062,7 @@
     dang: thu
     scope: self
     uy: 1.03
-    phi: 82
+    phi: 28
     effects:
     - kind: endure
       turns: 2
@@ -1130,7 +1130,7 @@
     dang: cong
     scope: single
     uy: 0.81
-    phi: 89
+    phi: 30
     effects:
     - kind: shieldBreak
       turns: 2
@@ -1200,7 +1200,7 @@
     dang: hoi_phuc
     scope: allies
     uy: 1.04
-    phi: 73
+    phi: 28
     effects:
     - kind: regen
       turns: 2
@@ -1239,8 +1239,8 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.84
-    phi: 92
+    uy: 0.622
+    phi: 29
     effects:
     - kind: sunder
       turns: 2
@@ -1308,7 +1308,7 @@
     dang: cong
     scope: single
     uy: 0.79
-    phi: 91
+    phi: 31
     effects:
     - kind: bleed
       turns: 2
@@ -1373,7 +1373,7 @@
     controlTurns: 1
     controlChance: 0.8
     uy: 0.72
-    phi: 83
+    phi: 28
     bonusIf:
       when: *id001
       add: 0.26
@@ -1430,7 +1430,7 @@
     dang: cong
     scope: single
     uy: 0.76
-    phi: 77
+    phi: 28
     effects:
     - kind: shieldBreak
       turns: 2
