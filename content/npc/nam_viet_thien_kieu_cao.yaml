@@ -1,0 +1,122 @@
+# Thiên kiêu cảnh giới cao (Luyện Hư / Hợp Thể / Đại Thừa) — Mod Nam Việt
+
+- id: npc.nam_viet_thien_kieu_yen_tu_kiem
+  ten: Trần Minh Huy
+  loai: thien_kieu
+  goi: Thiên Kiêu Yên Tử
+  gioi_tinh: nam
+  ngoi: chàng
+  canh_gioi: [6, 6]
+  tieu_canh_gioi: [1, 3]
+  tuoi: [180, 260]
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 6
+  kieu: kiem
+  dich: enemy.nam_viet_hk_kiem_cg6
+  que_id: dd.hai_duong
+  tinh: Đệ tử truyền thừa trên đỉnh Yên Tử, ngộ ra kiếm ý giữa biển mây Đông Bắc, mỗi đường kiếm tựa gió thông lay động non cao.
+  muon: Mài giũa kiếm tâm tại các di tích cổ để chạm ngưỡng Hợp Thể.
+  loi_gap: 'Dưới hiên chùa cổ phủ rêu, chàng trai áo chàm khẽ đặt chén trà nóng xuống bàn đá: "Đạo hữu cũng tìm đến đây giữa sương mù ư? Uống một ngụm cho ấm rồi ta luận thử vài chiêu."'
+  bi_mat: Trong thức hải chàng ẩn chứa một đạo kiếm ý cổ xưa lưu truyền từ thời nhà Trần.
+
+- id: npc.nam_viet_thien_kieu_van_mieu_van_ton
+  ten: Nguyễn Khánh Linh
+  loai: thien_kieu
+  goi: Thiên Kiêu Thăng Long
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi: [6, 6]
+  tieu_canh_gioi: [2, 3]
+  tuoi: [190, 280]
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 5
+    trong_loi: 2
+  kieu: the
+  dich: enemy.nam_viet_hk_the_cg6
+  que_id: dd.thang_long
+  tinh: Nữ tu xuất thân thư hương đất Thăng Long, lấy văn tâm nuôi dưỡng thân thể kiên cố, khí độ điềm đạm mà vững chãi.
+  muon: Dung hợp trận văn cổ vào nhục thân để đột phá Hợp Thể.
+  loi_gap: 'Giữa bóng cây đa ven hồ, nàng khép cuốn sách cũ lại rồi mỉm cười: "Khí tức đạo hữu rất vững. Nếu có nhã hứng, ta xin chỉ giáo vài hiệp."'
+  bi_mat: Nàng đang bí mật giải mã tấm bia cổ khắc đồ hình luyện thể.
+
+- id: npc.nam_viet_thien_kieu_tay_nguyen_thach_vuong
+  ten: Y Đăm Ksor
+  loai: thien_kieu
+  goi: Thiên Kiêu Đại Ngàn
+  gioi_tinh: nam
+  ngoi: chàng
+  canh_gioi: [7, 7]
+  tieu_canh_gioi: [1, 3]
+  tuoi: [420, 620]
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 7
+  kieu: kiem
+  dich: enemy.nam_viet_hk_kiem_cg7
+  que_id: dd.hang_krong_no
+  tinh: Dũng sĩ vùng núi lửa Tây Nguyên, tu luyện từ tiếng cồng chiêng và mạch đá bazan nghìn năm, kiếm thế trầm hùng như thác đổ.
+  muon: Chinh phục phong lôi vùng cực nam để bước lên cảnh giới Đại Thừa.
+  loi_gap: 'Bên ánh lửa bập bùng trước cửa hang đá, chàng vỗ nhẹ vào chuôi kiếm: "Người vượt qua đại ngàn tới đây không phải kẻ tầm thường. Đấu một trận cho thỏa chí nhé!"'
+  bi_mat: Huyết mạch chàng tương thông với linh mạch núi lửa cổ đại.
+
+- id: npc.nam_viet_thien_kieu_nam_hai_lien_tam
+  ten: Võ Thanh Nhàn
+  loai: thien_kieu
+  goi: Thiên Kiêu Nam Hải
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi: [7, 7]
+  tieu_canh_gioi: [2, 3]
+  tuoi: [450, 680]
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 6
+  kieu: phap
+  dich: enemy.nam_viet_hk_phat_cg7
+  que_id: dd.can_tho
+  tinh: Tu sĩ từ chín nhánh sông lớn bước ra biển Đông, tâm cảnh tĩnh lặng như mặt nước bình minh, am hiểu Phật pháp và hộ thân linh quang.
+  muon: Viên mãn đạo tâm để độ kiếp bước vào Đại Thừa.
+  loi_gap: 'Nàng đứng trên mũi thuyền gỗ giữa sóng nhẹ, chắp tay thi lễ: "Hữu duyên gặp gỡ giữa biển trời mênh mông, mời đạo hữu cùng đàm đạo một phen."'
+  bi_mat: Nàng từng được một vị cao tăng Nam Hải truyền lại hạt giống kim liên.
+
+- id: npc.nam_viet_thien_kieu_cuu_tieu_thanh_long
+  ten: Phạm Thế Vinh
+  loai: thien_kieu
+  goi: Thiên Kiêu Bạch Đằng
+  gioi_tinh: nam
+  ngoi: chàng
+  canh_gioi: [8, 8]
+  tieu_canh_gioi: [1, 3]
+  tuoi: [950, 1450]
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 8
+  kieu: kiem
+  dich: enemy.nam_viet_hk_kiem_cg8
+  que_id: dd.hai_duong
+  tinh: Kiếm tu đứng đầu thế hệ Đại Thừa đất Bắc, lĩnh ngộ khí phách sông Bạch Đằng, một kiếm chẻ đôi tầng mây trên biển Đông.
+  muon: Tìm đối thủ xứng tầm để hoàn thiện đạo kiếm tối hậu.
+  loi_gap: 'Sóng triều dâng cao quanh bãi cọc đá cổ, chàng quay lại ánh mắt sáng như điện: "Đạt tới cảnh giới này, thiên hạ hiếm người trò chuyện. Xin mời đạo hữu xuất kiếm."'
+  bi_mat: Chàng giữ nửa mảnh cổ kiếm tương truyền từng chìm dưới lòng sông Bạch Đằng.
+
+- id: npc.nam_viet_thien_kieu_hong_bang_thai_son
+  ten: Hoàng Tuyết Mai
+  loai: thien_kieu
+  goi: Thiên Kiêu Hồng Bàng
+  gioi_tinh: nu
+  ngoi: nàng
+  canh_gioi: [8, 8]
+  tieu_canh_gioi: [2, 3]
+  tuoi: [1050, 1600]
+  pham_chat: thien_tai
+  tam_tinh:
+    trong_nghia: 7
+  kieu: the
+  dich: enemy.nam_viet_hk_the_cg8
+  que_id: dd.thang_long
+  tinh: Nữ cường giả mang khí độ cổ xưa của dòng dõi Lạc Hồng, thân thể bất hoại giữa lôi kiếp, ánh mắt hiền hòa mà uy nghiêm.
+  muon: Hộ giữ linh mạch Nam Việt và tìm truyền nhân kế tục đạo thống.
+  loi_gap: 'Trên đỉnh núi mây phủ quanh năm, nàng khẽ vươn tay đón làn gió lạnh: "Con đường tu luyện càng lên cao càng cô độc. Đạo hữu dám cùng ta thử sức một phen không?"'
+  bi_mat: Trong đan điền nàng phong ấn một tia linh quang từ thời Hồng Bàng.

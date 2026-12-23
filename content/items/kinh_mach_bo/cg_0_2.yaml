@@ -18,6 +18,10 @@
     khang_tam_ma: 0.005
   gia: 84
   mo_ta: Thanh linh kiếm mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ nhập đạo ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    do: releaseUy
+    ratio: 0.28
 - id: item.nam_viet_km0_so_nhap_thanh_kiem_kim_kinh
   ten: Đoạn Nhạc Kiếm Kinh
   loai: cong_phap
@@ -41,6 +45,7 @@
     toc_do: 0.1
     chi_so:
       than_phap: 1
+      ngo_tinh: 1
   gia: 95
   mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa ánh bạc sắc lạnh thấu xương; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -66,6 +71,8 @@
   bi_dong:
     chi_so:
       than_phap: 5
+    vu_khi_uy:
+      kiem: 0.03
   gia: 107
   mo_ta: Lấy tinh túy kiếm đạo làm cốt lõi, thanh linh kiếm dẫn dắt bạch kim kiếm quang lạnh lẽo cuộn chảy khắp kinh mạch, xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -85,6 +92,9 @@
   bi_dong:
     chi_so:
       than_phap: 1
+    vu_khi_uy:
+      kiem: 0.03
+    an_tuc: 0.04
   gia: 118
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức kim thạch vang vọng, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_bach_thao_thao_kinh
@@ -101,9 +111,14 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    khi_huyet: 0.012
-  gia: 25
+    khi_huyet: 0.022
+  gia: 20
   mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi đại ngàn Trường Sơn, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.08
 - id: item.nam_viet_km0_so_nhap_truong_xuan_truong_sinh_quyet
   ten: Trường Xuân Thanh Tâm Kinh
   loai: cong_phap
@@ -126,7 +141,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 1
   bi_dong:
@@ -135,6 +150,14 @@
       ngo_tinh: 1
   gia: 84
   mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.46
 - id: item.nam_viet_km0_so_nhap_linh_dang_linh_ho_lo
   ten: Linh Chi Thanh Tâm Hồ Lô
   loai: phap_khi
@@ -156,7 +179,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 1
   bi_dong:
@@ -164,6 +187,11 @@
       ngo_tinh: 6
   gia: 95
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh mộc linh khí dạt dào, đặc biệt hữu dụng khi tu sĩ nhập đạo cần mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_so_nhap_thao_duoc_thanh_tieu
   ten: Thần Nông Hồ Lô
   loai: phap_khi
@@ -179,6 +207,8 @@
   linh_luc: 0.72
   bi_dong:
     khi_huyet: 0.029
+    chi_so:
+      dao_tam: 1
   gia: 107
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền đâm chồi nảy lộc, biến suy thành thịnh, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_hong_ha_thuy_kinh
@@ -198,9 +228,17 @@
     toc_do: 0.12
     chi_so:
       can_cot: 1
-    ho_the: 0.003
+    ho_the: 0.01
   gia: 118
   mo_ta: Tinh hoa hệ Thủy kết tụ qua năm tháng tại cửu nhánh sông Cửu Long, khi vận hành tạo thành phù văn trận đồ liên hoàn, khống chế cục diện, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.52
 - id: item.nam_viet_km0_so_nhap_cuu_long_trieu_tich_quyet
   ten: Bạch Thủy Hải Tâm Kinh
   loai: cong_phap
@@ -225,8 +263,14 @@
     toc_do: 0.07
     chi_so:
       dao_tam: 1
+      than_thuc: 1
   gia: 73
   mo_ta: Khí vận Thủy thuần khiết ngưng tụ thành cuốn chân kinh, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể lấy nhu thắng cương, hóa giải đòn đánh hiểm hóc lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.15
 - id: item.nam_viet_km0_so_nhap_bich_ba_bich_thuy_phien
   ten: Thủy Tinh Nhu Đạo Châu
   loai: phap_khi
@@ -248,6 +292,13 @@
     scope: self
     uy: 1.03
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.21
   bi_dong:
     chi_so:
       dao_tam: 8
@@ -267,7 +318,8 @@
   - tran
   linh_luc: 0.72
   bi_dong:
-    ho_the: 0.014
+    ho_the: 0.022
+    khang_tam_ma: 0.03
   gia: 95
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng dòng chảy liên miên bất tận, giúp người tu hành vững bước nhập đạo và dễ dàng dẫn thủy triều dâng trào cuốn phăng đội hình địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_hoa_lan_hoa_quyet
@@ -286,6 +338,8 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.012
+    chi_so:
+      khi_van: 1
   gia: 25
   mo_ta: Cuốn chân kinh mang đậm khí tức Hỏa vùng miệng núi lửa Chư Đăng Ya, mỗi khi thôi động liền tỏa ra xích diễm hừng hực thiêu đốt, giúp tu sĩ nhập đạo kích phát huyết khí sôi sục trong kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_chu_tuoc_viem_kinh
@@ -310,8 +364,15 @@
     toc_do: 0.07
     chi_so:
       can_cot: 1
+      dao_tam: 1
   gia: 118
   mo_ta: Tương truyền xuất thế từ hỏa mạch Tây Sơn, bên trong ẩn chứa hơi nóng cuồng bạo tựa dung nham; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và thiêu rụi mọi tạp niệm và chướng khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': detonate
+    do: damage
+    base: taken
+    ratio: 0.22
+    to: target
 - id: item.nam_viet_km0_so_nhap_dia_hoa_chu_tuoc_linh
   ten: Đan Hỏa Niết Bàn Đỉnh
   loai: phap_khi
@@ -331,11 +392,24 @@
     scope: single
     uy: 0.86
     phi: 1
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.48
   bi_dong:
     chi_so:
       can_cot: 6
   gia: 73
   mo_ta: Lấy tinh túy hỏa pháp làm cốt lõi, chiếc bảo đỉnh dẫn dắt tia lửa vàng rực cháy giữa tầng không cuộn chảy khắp kinh mạch, tôi luyện chân nguyên thuần khiết qua lò lửa hồng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.56
 - id: item.nam_viet_km0_so_nhap_thai_duong_liet_hoa_phien
   ten: Tinh Hỏa Niết Bàn Đỉnh
   loai: phap_khi
@@ -352,6 +426,7 @@
   bi_dong:
     chi_so:
       can_cot: 1
+    dot_pha: 0.02
   gia: 84
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ngọn lửa Chu Tước rực rỡ, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_son_nhac_tho_kinh
@@ -371,7 +446,8 @@
     toc_do: 0.13
     chi_so:
       can_cot: 1
-    ho_the: 0.003
+    ho_the: 0.01
+    dot_pha: 0.02
   gia: 95
   mo_ta: Ghi chép lại bí thuật thể tu thất truyền nơi dãy Tản Viên hùng vĩ, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_hoang_tho_tran_nhac_quyet
@@ -398,6 +474,7 @@
     toc_do: 0.07
     chi_so:
       can_cot: 1
+    khi_huyet: 0.04
   gia: 107
   mo_ta: Mỗi lần tế xuất, địa mạch cuộn trào dưới lòng đất theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại rèn giũa gân cốt, nhục thân cường hãn đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_cuu_dinh_dia_hoang_dinh
@@ -420,6 +497,11 @@
     scope: self
     uy: 0.91
     phi: 1
+    effects:
+    - kind: slow
+      turns: 2
+      ratio: 0.1
+      chance: 0.45
   bi_dong:
     chi_so:
       can_cot: 5
@@ -439,7 +521,10 @@
   - the
   linh_luc: 0.72
   bi_dong:
-    ho_the: 0.014
+    ho_the: 0.021
+    phap_luc: 0.04
+    chi_so:
+      dao_tam: 1
   gia: 73
   mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích phát liền gọi dậy thạch trụ khổng lồ nghiền nát trận địa, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_loi_dinh_loi_quyet
@@ -457,8 +542,16 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.012
-  gia: 25
+  gia: 20
   mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại đỉnh Sóc Sơn, khi vận hành tạo thành sấm sét giáng trần, chính khí lẫm liệt, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: effect
+    effect:
+      kind: sunder
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km0_so_nhap_pha_ac_than_tieu_kinh
   ten: Xung Tiêu Thiên Uy Lôi Kinh
   loai: cong_phap
@@ -483,8 +576,15 @@
     toc_do: 0.07
     chi_so:
       than_thuc: 1
+      dao_tam: 1
   gia: 95
   mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành ống ngọc tiêu, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể nổ tung giữa không trung tạo nên chấn động kinh hồn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': detonate
+    do: damage
+    base: taken
+    ratio: 0.22
+    to: target
 - id: item.nam_viet_km0_so_nhap_loi_am_kinh_loi_co
   ten: Bôn Lôi Phá Tà Chùy
   loai: phap_khi
@@ -510,6 +610,10 @@
   gia: 107
   mo_ta: Truyền thừa lôi pháp bậc nhập đạo lưu lại dấu ấn đèo Hải Vân sấm động, mỗi khi thi triển đều kéo theo tiếng sấm rền vang chấn động vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
+  net:
+  - 'on': hit
+    do: gatherBurn
+    ratio: 0.8
 - id: item.nam_viet_km0_so_nhap_than_tieu_loi_am_an
   ten: Lôi Âm Khai Thiên Chùy
   loai: phap_khi
@@ -526,8 +630,15 @@
   bi_dong:
     chi_so:
       than_thuc: 1
+      dao_tam: 1
   gia: 118
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tiếng sấm rền vang chấn động, giúp người tu hành vững bước nhập đạo và dễ dàng phá vỡ huyễn cảnh và trấn nhiếp tà ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': detonate
+    do: damage
+    base: taken
+    ratio: 0.22
+    to: target
 - id: item.nam_viet_km0_so_nhap_han_nguc_bang_kinh
   ten: Huyền Băng Hàn Phong Kinh
   loai: cong_phap
@@ -548,6 +659,14 @@
     khang_tam_ma: 0.005
   gia: 73
   mo_ta: Cuốn chân kinh mang đậm khí tức Băng vùng đỉnh Tuyết Lĩnh, mỗi khi thôi động liền tỏa ra bông tuyết trắng xóa lạnh lẽo, giúp tu sĩ nhập đạo phong ấn thương thế và ngăn chặn độc tố lan rộng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.55
 - id: item.nam_viet_km0_so_nhap_suong_hoa_han_tam_quyet
   ten: Sương Nguyệt Kinh
   loai: cong_phap
@@ -574,10 +693,18 @@
       chance: 0.65
     uy: 0.78
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.21
   bi_dong:
     toc_do: 0.07
     chi_so:
       dao_tam: 1
+    phap_luc: 0.04
   gia: 84
   mo_ta: Tương truyền xuất thế từ đỉnh Ô Quy Hồ, bên trong ẩn chứa sương giá ngưng kết không tan; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và phủ kín mặt đất bằng gai băng sắc nhọn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_tuyet_linh_tuyet_hoa_phien
@@ -610,6 +737,7 @@
   bi_dong:
     chi_so:
       dao_tam: 8
+    phap_luc: 0.04
   gia: 95
   mo_ta: Lấy tinh túy băng pháp làm cốt lõi, chiếc linh phiến dẫn dắt huyền băng hàn khí thấu xương cuộn chảy khắp kinh mạch, giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_bang_tam_bang_tam_kinh
@@ -628,6 +756,8 @@
   bi_dong:
     chi_so:
       dao_tam: 1
+      can_cot: 1
+    khang_tam_ma: 0.03
   gia: 107
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sương giá ngưng kết không tan, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_bach_hac_phong_quyet
@@ -645,7 +775,7 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    an_tuc: 6
+    an_tuc: 0.3
   gia: 25
   mo_ta: Ghi chép lại bí thuật ám sát thất truyền nơi rặng Hồng Lĩnh, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước nâng đỡ bước chân tu sĩ lướt đi trên ngọn cỏ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_phieu_dieu_ngu_phong_kinh
@@ -672,6 +802,17 @@
       than_phap: 1
   gia: 73
   mo_ta: Mỗi lần tế xuất, thanh phong nhẹ bẫng vô hình theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ra tay như điện, ẩn tức đoạt mệnh đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.62
+  - 'on': cast
+    do: loseHp
+    ratio: 0.04
 - id: item.nam_viet_km0_so_nhap_lac_nhan_lac_nhan_tieu
   ten: Tiêu Dao Kinh Hồng Phiến
   loai: phap_khi
@@ -691,11 +832,21 @@
     scope: single
     uy: 0.86
     phi: 1
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.23
   bi_dong:
     chi_so:
       than_phap: 6
   gia: 84
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh phong nhẹ bẫng vô hình, đặc biệt hữu dụng khi tu sĩ nhập đạo cần mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: chill
+    turns: 1
+    chance: 0.45
 - id: item.nam_viet_km0_so_nhap_thien_phong_phong_linh_doi
   ten: Cửu Vạn Kinh Hồng Phiến
   loai: phap_khi
@@ -713,6 +864,11 @@
     toc_do: 0.06
   gia: 95
   mo_ta: Ẩn sâu trong từng đường nét là thanh phong nhẹ bẫng vô hình; một khi kích phát liền đẩy thân pháp lên tốc độ xuất quỷ nhập thần, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.08
 - id: item.nam_viet_km0_so_nhap_huyet_nguyet_u_minh_kinh
   ten: Vô Thanh Đoạt Phách Quyết
   loai: cong_phap
@@ -732,6 +888,8 @@
     chi_so:
       than_thuc: 1
     khang_tam_ma: 0.005
+    vu_khi_uy:
+      kiem: 0.03
   gia: 107
   mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại rừng tràm U Minh Hạ, khi vận hành tạo thành âm khí dày đặc, nhiếp hồn đoạt phách, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_tich_diet_an_tuc_quyet
@@ -767,6 +925,11 @@
       than_thuc: 1
   gia: 118
   mo_ta: Khí vận Ám thuần khiết ngưng tụ thành sợi tàn hồn, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể che giấu tung tích hoàn toàn khỏi thần thức dò xét lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.08
 - id: item.nam_viet_km0_so_nhap_an_anh_vo_thanh_tieu
   ten: Ngưng Phách Tịch Hồn Sa
   loai: phap_khi
@@ -791,6 +954,9 @@
       turns: 2
       ratio: 0.25
       chance: 0.65
+    - kind: mark
+      turns: 2
+      chance: 0.45
     uy: 0.78
     phi: 1
   bi_dong:
@@ -816,6 +982,10 @@
       than_thuc: 1
   gia: 84
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng ánh sáng, giúp người tu hành vững bước nhập đạo và dễ dàng ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    do: spirit
+    ratio: 0.05
 - id: item.nam_viet_km0_so_nhap_tich_tinh_vo_tuong_kinh
   ten: Vô Cực Chân Nguyên Quyết
   loai: cong_phap
@@ -831,8 +1001,15 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.012
-  gia: 25
+    chi_so:
+      khi_van: 1
+  gia: 20
   mo_ta: Đoạn khẩu quyết mang đậm khí tức Vô Sắc vùng đất tổ Văn Lang, mỗi khi thôi động liền tỏa ra hỗn độn nguyên khí thuần khiết, giúp tu sĩ nhập đạo điều hòa các luồng khí xung khắc trong cơ thể. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: nextUy
+    ratio: 0.09
 - id: item.nam_viet_km0_so_nhap_huyen_dieu_hon_nguyen_quyet
   ten: Thông Thiên Chân Nguyên Quyết
   loai: cong_phap
@@ -859,6 +1036,11 @@
       khi_van: 1
   gia: 107
   mo_ta: Tương truyền xuất thế từ đỉnh Bái Đính, bên trong ẩn chứa đạo vận thái sơ tĩnh lặng; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và lấp đầy khoảng trống tinh thần và củng cố căn cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_so_nhap_dai_dao_thai_cuc_ban
   ten: Nam Việt Đạo Tâm Bội
   loai: phap_khi
@@ -878,13 +1060,16 @@
     scope: single
     uy: 0.86
     phi: 1
+    effects:
+    - kind: slow
+      turns: 2
+      ratio: 0.1
+      chance: 0.48
   bi_dong:
     chi_so:
       khi_van: 6
   gia: 118
-  mo_ta: Lấy tinh túy đạo khí làm cốt lõi, miếng ngọc bội dẫn dắt đạo vận thái sơ tĩnh
-    lặng cuộn chảy khắp kinh mạch, điều hòa các luồng khí xung khắc trong cơ thể. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy đạo khí làm cốt lõi, miếng ngọc bội dẫn dắt đạo vận thái sơ tĩnh lặng cuộn chảy khắp kinh mạch, điều hòa các luồng khí xung khắc trong cơ thể. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_so_nhap_ban_nguyen_linh_quy_boi
   ten: Huyền Diệu Vô Cấu Bội
   loai: phap_khi
@@ -901,6 +1086,7 @@
   bi_dong:
     chi_so:
       khi_van: 1
+    toc_do: 0.08
   gia: 73
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hỗn độn nguyên khí thuần khiết, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_van_lang_cuu_le_tam_phap
@@ -922,6 +1108,8 @@
     chi_so:
       than_phap: 1
     khang_tam_ma: 0.005
+    khi_huyet: 0.04
+    an_tuc: 0.04
   gia: 84
   mo_ta: Ghi chép lại bí thuật kiếm đạo thất truyền nơi lò rèn cổ Cổ Loa, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_van_lang_cuu_le_dia_mach_dien
@@ -943,6 +1131,10 @@
     scope: single
     uy: 0.81
     phi: 1
+    effects:
+    - kind: mark
+      turns: 2
+      chance: 0.46
   bi_dong:
     toc_do: 0.07
     chi_so:
@@ -968,6 +1160,10 @@
     scope: single
     uy: 0.86
     phi: 1
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.19
   bi_dong:
     chi_so:
       can_cot: 6
@@ -992,6 +1188,10 @@
       ngo_tinh: 1
   gia: 118
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền triệu hồi dây leo linh mộc trói chặt đối thủ, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    do: spirit
+    ratio: 0.05
 - id: item.nam_viet_km0_bach_kim_don_huyet_kim_kinh
   ten: Sát Phạt Thiết Cốt Kiếm Quyết
   loai: cong_phap
@@ -1008,8 +1208,14 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.012
+    an_tuc: 0.04
   gia: 25
   mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại lò rèn cổ Cổ Loa, khi vận hành tạo thành đường kiếm sắc lạnh, kiếm khí tung hoành, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.15
 - id: item.nam_viet_km0_thanh_kiem_tam_tai_ngang_kim_tram
   ten: Thái Bạch Kiếm Tâm Chuông
   loai: phap_khi
@@ -1032,6 +1238,9 @@
   bi_dong:
     chi_so:
       than_phap: 5
+      than_thuc: 1
+    vu_khi_uy:
+      kiem: 0.03
   gia: 84
   mo_ta: Khí vận Kim thuần khiết ngưng tụ thành thanh linh kiếm, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể chém rách lớp phòng ngự mỏng manh lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -1055,6 +1264,13 @@
     scope: single
     uy: 0.81
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.2
   bi_dong:
     toc_do: 0.07
     chi_so:
@@ -1076,7 +1292,7 @@
   - kiem
   linh_luc: 0.8
   bi_dong:
-    khi_huyet: 0.023
+    khi_huyet: 0.032
   gia: 107
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bạch kim kiếm quang lạnh lẽo, giúp người tu hành vững bước nhập đạo và dễ dàng xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_thiet_huyet_linh_dinh_chan_quyet
@@ -1096,7 +1312,9 @@
     toc_do: 0.13
     chi_so:
       than_phap: 1
+      than_thuc: 1
     khang_tam_ma: 0.005
+    khi_huyet: 0.04
   gia: 118
   mo_ta: Thanh linh kiếm mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động liền tỏa ra bạch kim kiếm quang lạnh lẽo, giúp tu sĩ nhập đạo chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_kim_cuong_huyen_vu_giac_kim_chung
@@ -1119,6 +1337,11 @@
     scope: single
     uy: 0.93
     phi: 1
+    bonusIf:
+      when: &id003
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.28
   bi_dong:
     chi_so:
       than_phap: 8
@@ -1149,6 +1372,8 @@
     toc_do: 0.13
     chi_so:
       than_phap: 1
+    vu_khi_uy:
+      kiem: 0.03
   gia: 84
   mo_ta: Lấy tinh túy kiếm đạo làm cốt lõi, thanh linh kiếm dẫn dắt kim mang chói lòa như sương thu cuộn chảy khắp kinh mạch, xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -1184,9 +1409,17 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    khi_huyet: 0.015
+    khi_huyet: 0.021
   gia: 25
   mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi đại ngàn Trường Sơn, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước hóa giải độc chướng, hồi phục khí huyết không dứt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.57
 - id: item.nam_viet_km0_luc_truc_song_mach_ngang_thanh_tieu
   ten: Xuân Phong Thảo Mộc Thanh Tiêu
   loai: phap_khi
@@ -1217,6 +1450,7 @@
   bi_dong:
     chi_so:
       ngo_tinh: 8
+      dao_tam: 1
   gia: 118
   mo_ta: Mỗi lần tế xuất, vầng sáng ngọc lục bảo dịu mát theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_doc_dang_song_mach_doc_duong_sinh_phap
@@ -1238,6 +1472,13 @@
     scope: single
     uy: 0.93
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.24
   bi_dong:
     toc_do: 0.13
     chi_so:
@@ -1258,9 +1499,15 @@
   - dan
   linh_luc: 0.72
   bi_dong:
-    ho_the: 0.014
+    ho_the: 0.02
+    phap_luc: 0.04
   gia: 84
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền đâm chồi nảy lộc, biến suy thành thịnh, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_bich_diep_thanh_long_trao_tam_quyet
   ten: Trường Xuân Thanh Tâm Dược Điển
   loai: cong_phap
@@ -1278,9 +1525,15 @@
     toc_do: 0.12
     chi_so:
       than_phap: 1
-    an_tuc: 1.5
+    an_tuc: 0.3
   gia: 95
   mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.08
+    max: 3
 - id: item.nam_viet_km0_thanh_moc_huyen_vu_giac_moc_truong
   ten: Mộc Hoàng Xuân Ý Thanh Tiêu
   loai: phap_khi
@@ -1303,12 +1556,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 1
   bi_dong:
     chi_so:
       ngo_tinh: 8
+    phap_luc: 0.04
   gia: 107
   mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành ống ngọc tiêu, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể triệu hồi dây leo linh mộc trói chặt đối thủ lúc lâm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_bach_thao_song_mach_ngang_truong_sinh_quyet
@@ -1335,6 +1589,10 @@
       turns: 2
       ratio: 0.25
       chance: 0.65
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.51
     uy: 0.82
     phi: 1
   bi_dong:
@@ -1376,7 +1634,7 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    ho_the: 0.007
+    ho_the: 0.01
   gia: 25
   mo_ta: Đoạn khẩu quyết mang đậm khí tức Thủy vùng cửu nhánh sông Cửu Long, mỗi khi thôi động liền tỏa ra bích thủy ba đào cuồn cuộn, giúp tu sĩ nhập đạo cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_bich_ba_song_mach_doc_thuy_tinh_dang
@@ -1403,6 +1661,12 @@
       dao_tam: 6
   gia: 95
   mo_ta: Tương truyền xuất thế từ biển sâu Nam Hải, bên trong ẩn chứa bích thủy ba đào cuồn cuộn; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': heal
+    do: extend
+    status: poison
+    turns: 1
+    to: foes
 - id: item.nam_viet_km0_thuy_trieu_tam_tai_ngang_tam_phap
   ten: Cam Tuyền Thanh Ba Triều Pháp
   loai: cong_phap
@@ -1423,7 +1687,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 1
   bi_dong:
@@ -1432,6 +1696,11 @@
       dao_tam: 1
   gia: 107
   mo_ta: Lấy tinh túy trận pháp làm cốt lõi, bí pháp dẫn dắt sóng ngầm cuộn xiết dưới đáy sâu cuộn chảy khắp kinh mạch, bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_luu_thuy_tam_tai_doc_ngoc_doi
   ten: Thương Hải Kính
   loai: phap_khi
@@ -1449,6 +1718,8 @@
   bi_dong:
     chi_so:
       dao_tam: 1
+      than_thuc: 1
+    toc_do: 0.08
   gia: 118
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bích thủy ba đào cuồn cuộn, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_huyen_thuy_thanh_long_trao_thuy_kinh
@@ -1471,6 +1742,12 @@
     khang_tam_ma: 0.005
   gia: 73
   mo_ta: Ghi chép lại bí thuật trận pháp thất truyền nơi cửu nhánh sông Cửu Long, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.08
+    max: 3
 - id: item.nam_viet_km0_cam_lo_linh_dinh_ngoc_tinh_binh
   ten: Bạch Thủy Hải Tâm Kính
   loai: phap_khi
@@ -1496,6 +1773,12 @@
       dao_tam: 8
   gia: 84
   mo_ta: Mỗi lần tế xuất, làn sương lam dịu nhẹ mà thâm sâu theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại phù văn trận đồ liên hoàn, khống chế cục diện đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km0_dong_hai_song_mach_ngang_hai_dien
   ten: Nhược Thủy Du Long Quyết
   loai: cong_phap
@@ -1519,8 +1802,14 @@
     toc_do: 0.07
     chi_so:
       dao_tam: 1
+      than_thuc: 1
   gia: 95
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang bích thủy ba đào cuồn cuộn, đặc biệt hữu dụng khi tu sĩ nhập đạo cần mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_van_vu_khuc_xich_long_lan_thuan
   ten: Thủy Tinh Nhu Đạo Kính
   loai: phap_khi
@@ -1535,9 +1824,15 @@
   - tran
   linh_luc: 0.8
   bi_dong:
-    khi_huyet: 0.023
+    khi_huyet: 0.029
+    toc_do: 0.08
   gia: 107
   mo_ta: Ẩn sâu trong từng đường nét là bích thủy ba đào cuồn cuộn; một khi kích phát liền dẫn thủy triều dâng trào cuốn phăng đội hình địch, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_cuc_duong_don_huyet_duong_phap
   ten: Nam Minh Tinh Diễm Hỏa Quyết
   loai: cong_phap
@@ -1554,8 +1849,14 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.015
+    phap_luc: 0.04
   gia: 25
   mo_ta: Tinh hoa hệ Hỏa kết tụ qua năm tháng tại miệng núi lửa Chư Đăng Ya, khi vận hành tạo thành ngọn lửa cuồng bạo, thiêu đốt vạn vật, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.15
 - id: item.nam_viet_km0_quang_minh_song_mach_ngang_dan_lo
   ten: Lưu Hỏa Tinh Diễm Lô
   loai: phap_khi
@@ -1574,6 +1875,10 @@
     scope: single
     uy: 0.81
     phi: 1
+    bonusIf:
+      when: &id002
+        targetShield: true
+      add: 0.26
   bi_dong:
     chi_so:
       can_cot: 5
@@ -1604,6 +1909,7 @@
     toc_do: 0.07
     chi_so:
       can_cot: 1
+      dao_tam: 1
   gia: 84
   mo_ta: Truyền thừa hỏa pháp bậc nhập đạo lưu lại dấu ấn lò luyện đan Cổ Việt, mỗi khi thi triển đều kéo theo ánh dương chói lọi không thể nhìn thẳng vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_xich_viem_khuc_xich_hoa_ho_lo
@@ -1621,8 +1927,16 @@
   linh_luc: 0.72
   bi_dong:
     toc_do: 0.06
-  gia: 95
+  gia: 90
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tia lửa vàng rực cháy giữa tầng không, giúp người tu hành vững bước nhập đạo và dễ dàng nung chảy pháp khí đối phương thành tro tàn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: effect
+    effect:
+      kind: empower
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km0_nam_minh_bach_ho_trao_viem_kinh
   ten: Quang Minh Bất Diệt Đan Điển
   loai: cong_phap
@@ -1640,11 +1954,10 @@
     toc_do: 0.12
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.012
+    khi_huyet: 0.019
+    khang_tam_ma: 0.03
   gia: 107
-  mo_ta: Bản công pháp mang đậm khí tức Hỏa vùng miệng núi lửa Chư Đăng Ya, mỗi khi
-    thôi động liền tỏa ra ánh dương chói lọi không thể nhìn thẳng, giúp tu sĩ nhập đạo
-    kích phát huyết khí sôi sục trong kinh mạch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bản công pháp mang đậm khí tức Hỏa vùng miệng núi lửa Chư Đăng Ya, mỗi khi thôi động liền tỏa ra ánh dương chói lọi không thể nhìn thẳng, giúp tu sĩ nhập đạo kích phát huyết khí sôi sục trong kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_hoa_lan_huyen_vu_giac_chu_tuoc_linh
   ten: Đan Hỏa Niết Bàn Linh
   loai: phap_khi
@@ -1675,6 +1988,7 @@
   bi_dong:
     chi_so:
       can_cot: 8
+      dao_tam: 1
   gia: 118
   mo_ta: Tương truyền xuất thế từ hỏa mạch Tây Sơn, bên trong ẩn chứa xích diễm hừng hực thiêu đốt; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và kích phát huyết khí sôi sục trong kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_chu_tuoc_song_mach_ngang_luyen_hoa_luc
@@ -1702,6 +2016,11 @@
       can_cot: 1
   gia: 73
   mo_ta: Lấy tinh túy hỏa pháp làm cốt lõi, đoạn khẩu quyết dẫn dắt tia lửa vàng rực cháy giữa tầng không cuộn chảy khắp kinh mạch, bùng nổ thành biển lửa nuốt chửng chiến trường. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_dia_hoa_khuc_xich_hoa_ngoc_an
   ten: Xích Diễm Lô
   loai: phap_khi
@@ -1716,7 +2035,7 @@
   - hoa_phap
   linh_luc: 0.72
   bi_dong:
-    ho_the: 0.014
+    ho_the: 0.02
   gia: 84
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tia lửa vàng rực cháy giữa tầng không, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_cuu_dinh_don_huyet_cot_kinh
@@ -1733,9 +2052,14 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    an_tuc: 6
-  gia: 25
+    an_tuc: 0.3
+  gia: 20
   mo_ta: Ghi chép lại bí thuật thể tu thất truyền nơi dãy Tản Viên hùng vĩ, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: shield
+    ratio: 0.08
 - id: item.nam_viet_km0_thach_bich_tam_tai_ngang_thach_chuy
   ten: Địa Mạch Chùy
   loai: phap_khi
@@ -1756,12 +2080,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 1
   bi_dong:
     chi_so:
       can_cot: 5
+      dao_tam: 1
   gia: 107
   mo_ta: Mỗi lần tế xuất, hơi thở núi non ngàn năm bất động theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại rèn giũa gân cốt, nhục thân cường hãn đầy uy lực. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -1814,6 +2139,7 @@
   bi_dong:
     chi_so:
       can_cot: 1
+      than_phap: 1
   gia: 73
   mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích phát liền ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_kim_thach_linh_dinh_ban_thach_cong
@@ -1833,7 +2159,8 @@
     toc_do: 0.13
     chi_so:
       can_cot: 1
-    ho_the: 0.003
+      than_phap: 1
+    ho_the: 0.01
   gia: 84
   mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại dãy Tản Viên hùng vĩ, khi vận hành tạo thành rèn giũa gân cốt, nhục thân cường hãn, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_thai_son_huyen_vu_giac_ngoc_khue
@@ -1862,6 +2189,11 @@
   gia: 95
   mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc chiến chùy, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_bat_dong_song_mach_ngang_hau_tho_phap
   ten: Ngũ Nhạc Vững Bền Quyết
   loai: cong_phap
@@ -1883,7 +2215,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 1
   bi_dong:
@@ -1910,6 +2242,11 @@
       can_cot: 1
   gia: 118
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng uy thế nặng tựa Thái Sơn, giúp người tu hành vững bước nhập đạo và dễ dàng gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.08
 - id: item.nam_viet_km0_thien_loi_don_huyet_dao_phap
   ten: Tử Tiêu Chấn Thiên Tâm Pháp
   loai: cong_phap
@@ -1926,6 +2263,7 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.015
+    an_tuc: 0.04
   gia: 25
   mo_ta: Ống ngọc tiêu mang đậm khí tức Lôi vùng đỉnh Sóc Sơn, mỗi khi thôi động liền tỏa ra lôi đình chính khí uy nghiêm, giúp tu sĩ nhập đạo đánh tan âm tà và làm tê liệt kinh mạch địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_tu_dien_song_mach_ngang_loi_cong_chuy
@@ -1948,6 +2286,13 @@
     scope: self
     uy: 0.96
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.22
   bi_dong:
     chi_so:
       than_thuc: 6
@@ -1972,6 +2317,10 @@
     scope: single
     uy: 0.86
     phi: 1
+    effects:
+    - kind: shieldBreak
+      ratio: 0.2
+      chance: 0.48
   bi_dong:
     toc_do: 0.1
     chi_so:
@@ -1992,9 +2341,17 @@
   - loi_phap
   linh_luc: 0.8
   bi_dong:
-    khi_huyet: 0.023
-  gia: 107
+    khi_huyet: 0.031
+    vu_khi_uy:
+      kiem: 0.03
+  gia: 100
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hồ quang điện tím nhảy múa, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.07
+    max: 3
 - id: item.nam_viet_km0_loi_dinh_thanh_long_trao_kinh_loi_phap
   ten: Kinh Lôi Tâm Pháp
   loai: cong_phap
@@ -2015,6 +2372,10 @@
     khang_tam_ma: 0.005
   gia: 118
   mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi đỉnh Sóc Sơn, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước phá vỡ huyễn cảnh và trấn nhiếp tà ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: nextUy
+    ratio: 0.2
 - id: item.nam_viet_km0_pha_ac_huyen_vu_giac_thien_loi_phu
   ten: Bôn Lôi Phá Tà Kiếm
   loai: phap_khi
@@ -2038,6 +2399,7 @@
   bi_dong:
     chi_so:
       than_thuc: 8
+      dao_tam: 1
   gia: 73
   mo_ta: Mỗi lần tế xuất, ánh chớp trắng lóa xé tan màn đêm theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -2065,6 +2427,7 @@
     toc_do: 0.07
     chi_so:
       than_thuc: 1
+      dao_tam: 1
   gia: 84
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tử tiêu thần lôi chớp giật, đặc biệt hữu dụng khi tu sĩ nhập đạo cần mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_than_tieu_khuc_xich_chan_thien_kinh
@@ -2081,9 +2444,15 @@
   - loi_phap
   linh_luc: 0.72
   bi_dong:
-    toc_do: 0.06
-  gia: 95
+    toc_do: 0.09
+  gia: 90
   mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền nổ tung giữa không trung tạo nên chấn động kinh hồn, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.08
+    max: 2
 - id: item.nam_viet_km0_bang_tam_don_huyet_bang_kinh
   ten: Hàn Vũ Thanh Lãnh Tâm Pháp
   loai: cong_phap
@@ -2099,9 +2468,20 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    khi_huyet: 0.015
+    khi_huyet: 0.021
   gia: 25
   mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại đỉnh Tuyết Lĩnh, khi vận hành tạo thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.68
 - id: item.nam_viet_km0_lanh_nguyet_song_mach_doc_han_ngoc_luan
   ten: Lãnh Nguyệt Tuyết Vũ Châu
   loai: phap_khi
@@ -2134,6 +2514,12 @@
       dao_tam: 8
   gia: 118
   mo_ta: Khí vận Băng thuần khiết ngưng tụ thành viên linh châu, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể giữ cho thần thức luôn tỉnh táo như mặt hồ băng lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: decay
+    turns: 1
+    chance: 0.5
 - id: item.nam_viet_km0_ngung_suong_tam_tai_ngang_suong_tuyet_dien
   ten: Bắc Minh Hàn Pháp
   loai: cong_phap
@@ -2158,6 +2544,22 @@
       dao_tam: 1
   gia: 73
   mo_ta: Truyền thừa băng pháp bậc nhập đạo lưu lại dấu ấn hàn đàm Bắc Bộ, mỗi khi thi triển đều kéo theo tinh thể băng ngọc trong suốt vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.66
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km0_bang_ha_tam_tai_doc_bang_tam_kinh
   ten: Ngưng Sương Châu
   loai: phap_khi
@@ -2173,7 +2575,8 @@
   - bang_phap
   linh_luc: 0.72
   bi_dong:
-    ho_the: 0.014
+    ho_the: 0.02
+    phap_luc: 0.04
   gia: 84
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bông tuyết trắng xóa lạnh lẽo, giúp người tu hành vững bước nhập đạo và dễ dàng giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_huyen_bang_thanh_long_trao_ngung_bang_luc
@@ -2193,9 +2596,15 @@
     toc_do: 0.12
     chi_so:
       than_phap: 1
-    an_tuc: 1.5
+    an_tuc: 0.3
   gia: 95
   mo_ta: Bản tâm pháp mang đậm khí tức Băng vùng đỉnh Tuyết Lĩnh, mỗi khi thôi động liền tỏa ra bông tuyết trắng xóa lạnh lẽo, giúp tu sĩ nhập đạo phong ấn thương thế và ngăn chặn độc tố lan rộng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km0_cuu_am_linh_dinh_suong_tinh_chau
   ten: Sương Nguyệt Kiếm
   loai: phap_khi
@@ -2217,9 +2626,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 1
+    bonusIf:
+      when:
+        targetDebuffs: 1
+      add: 0.18
   bi_dong:
     chi_so:
       dao_tam: 8
@@ -2255,6 +2668,7 @@
     toc_do: 0.07
     chi_so:
       dao_tam: 1
+    phap_luc: 0.04
   gia: 118
   mo_ta: Lấy tinh túy băng pháp làm cốt lõi, khối cổ ngọc dẫn dắt bông tuyết trắng xóa lạnh lẽo cuộn chảy khắp kinh mạch, giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_thai_am_khuc_xich_bang_phach_tram
@@ -2275,6 +2689,10 @@
       dao_tam: 1
   gia: 73
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sương giá ngưng kết không tan, khiến kình địch chao đảo trước uy thế nhập đạo. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': kill
+    do: cooldown
+    n: 1
 - id: item.nam_viet_km0_cuong_phong_don_huyet_ngu_phong_kinh
   ten: Bạch Vũ Lạc Nhạn Tâm Pháp
   loai: cong_phap
@@ -2288,10 +2706,18 @@
   - am_sat
   linh_luc: 0.51
   bi_dong:
-    toc_do: 0.06
-    ho_the: 0.007
-  gia: 25
+    toc_do: 0.08
+    ho_the: 0.01
+  gia: 20
   mo_ta: Ghi chép lại bí thuật ám sát thất truyền nơi rặng Hồng Lĩnh, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước đẩy thân pháp lên tốc độ xuất quỷ nhập thần. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': dodge
+    own: true
+    do: effect
+    effect:
+      kind: afterimage
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km0_vo_anh_song_mach_ngang_lac_nhan_tieu
   ten: Tùng Phong Tiêu
   loai: phap_khi
@@ -2314,6 +2740,7 @@
   bi_dong:
     chi_so:
       than_phap: 5
+    phap_luc: 0.04
   gia: 95
   mo_ta: Mỗi lần tế xuất, thanh phong nhẹ bẫng vô hình theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ra tay như điện, ẩn tức đoạt mệnh đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_tat_phong_tam_tai_doc_kinh_hong_dien
@@ -2338,7 +2765,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 1
   bi_dong:
@@ -2363,8 +2790,16 @@
   bi_dong:
     chi_so:
       than_phap: 1
-  gia: 118
+  gia: 110
   mo_ta: Ẩn sâu trong từng đường nét là thanh phong nhẹ bẫng vô hình; một khi kích phát liền nâng đỡ bước chân tu sĩ lướt đi trên ngọn cỏ, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': dodge
+    own: true
+    do: effect
+    effect:
+      kind: afterimage
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km0_phieu_dieu_bach_ho_trao_phong_hanh_luc
   ten: Hồi Phong Đạo Quyết
   loai: cong_phap
@@ -2383,6 +2818,7 @@
     chi_so:
       than_phap: 1
     khang_tam_ma: 0.005
+    khi_huyet: 0.04
   gia: 73
   mo_ta: Tinh hoa hệ Phong kết tụ qua năm tháng tại rặng Hồng Lĩnh, khi vận hành tạo thành ra tay như điện, ẩn tức đoạt mệnh, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_lac_nhan_huyen_vu_giac_vo_anh_cham
@@ -2411,6 +2847,12 @@
       than_phap: 8
   gia: 84
   mo_ta: Khí vận Phong thuần khiết ngưng tụ thành ống ngọc tiêu, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể nâng đỡ bước chân tu sĩ lướt đi trên ngọn cỏ lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': controlled
+    do: shield
+    ratio: 0.06
+    base: maxHp
+    to: self
 - id: item.nam_viet_km0_thien_phong_song_mach_ngang_phong_quyet
   ten: Thiên Phong Truy Vân Tâm Pháp
   loai: cong_phap
@@ -2430,12 +2872,24 @@
     scope: single
     uy: 0.86
     phi: 1
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.17
   bi_dong:
-    toc_do: 0.1
+    toc_do: 0.12
     chi_so:
       than_phap: 1
-  gia: 95
+  gia: 90
   mo_ta: Truyền thừa ám sát bậc nhập đạo lưu lại dấu ấn đỉnh Bạch Mã, mỗi khi thi triển đều kéo theo khí tức phiêu diêu tựa cánh hạc vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': dodge
+    own: true
+    do: effect
+    effect:
+      kind: afterimage
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km0_tieu_dao_khuc_xich_phi_hoang_luan
   ten: Cửu Vạn Kinh Hồng Châu
   loai: phap_khi
@@ -2450,9 +2904,14 @@
   - am_sat
   linh_luc: 0.8
   bi_dong:
-    khi_huyet: 0.023
-  gia: 107
+    khi_huyet: 0.034
+  gia: 100
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng luồng gió xoáy rít qua kẽ lá, giúp người tu hành vững bước nhập đạo và dễ dàng chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.08
 - id: item.nam_viet_km0_tham_uyen_don_huyet_am_anh_dien
   ten: Mê Tung Huyễn Hóa Tâm Pháp
   loai: cong_phap
@@ -2469,8 +2928,13 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.015
-  gia: 25
+  gia: 20
   mo_ta: Bản tâm pháp mang đậm khí tức Ám vùng rừng tràm U Minh Hạ, mỗi khi thôi động liền tỏa ra sát ý lạnh lẽo ẩn sau bóng tối, giúp tu sĩ nhập đạo tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: bloodDrain
+    ratio: 0.08
 - id: item.nam_viet_km0_u_minh_tam_tai_ngang_am_anh_sa
   ten: Vô Thanh Đoạt Phách Đoản Đao
   loai: phap_khi
@@ -2492,6 +2956,7 @@
   bi_dong:
     chi_so:
       than_thuc: 5
+    phap_luc: 0.04
   gia: 73
   mo_ta: Tương truyền xuất thế từ vực thẳm Đá Đen, bên trong ẩn chứa màn sương đen kịt nuốt chửng ánh sáng; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -2516,12 +2981,21 @@
     scope: self
     uy: 0.91
     phi: 1
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.17
   bi_dong:
     toc_do: 0.07
     chi_so:
       than_thuc: 1
-  gia: 84
+  gia: 80
   mo_ta: Lấy tinh túy âm hồn làm cốt lõi, sợi tàn hồn dẫn dắt huyết quang mờ ảo lúc ẩn lúc hiện cuộn chảy khắp kinh mạch, tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: bloodDrain
+    ratio: 0.08
 - id: item.nam_viet_km0_huyen_am_bach_ho_trao_quy_dien_giap
   ten: Ngưng Phách Tịch Hồn Đoản Đao
   loai: phap_khi
@@ -2536,9 +3010,14 @@
   - am
   linh_luc: 0.72
   bi_dong:
-    toc_do: 0.06
-  gia: 95
+    toc_do: 0.1
+  gia: 100
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát ý lạnh lẽo ẩn sau bóng tối, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: nextUy
+    ratio: 0.1
 - id: item.nam_viet_km0_mac_uyen_linh_dinh_mat_dien
   ten: Âm Ty Mặc Ảnh Đạo Điển
   loai: cong_phap
@@ -2556,7 +3035,9 @@
     toc_do: 0.13
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.012
+    khi_huyet: 0.019
+    vu_khi_uy:
+      kiem: 0.03
   gia: 107
   mo_ta: Ghi chép lại bí thuật âm hồn thất truyền nơi rừng tràm U Minh Hạ, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_am_anh_huyen_vu_giac_hac_ngoc_boi
@@ -2586,6 +3067,13 @@
       chance: 0.65
     uy: 0.89
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.2
   bi_dong:
     chi_so:
       than_thuc: 8
@@ -2612,12 +3100,24 @@
     scope: single
     uy: 0.93
     phi: 1
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.19
   bi_dong:
     toc_do: 0.13
     chi_so:
       than_thuc: 1
   gia: 73
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang màn sương đen kịt nuốt chửng ánh sáng, đặc biệt hữu dụng khi tu sĩ nhập đạo cần mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km0_vong_xuyen_khuc_xich_vo_thanh_tieu
   ten: Huyễn Ảnh Phệ Nguyệt Đoản Đao
   loai: phap_khi
@@ -2632,9 +3132,17 @@
   - am
   linh_luc: 0.72
   bi_dong:
-    ho_the: 0.014
+    ho_the: 0.021
+    chi_so:
+      than_phap: 1
   gia: 84
   mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền hấp thu âm khí để nuôi dưỡng sát chiêu độc môn, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.08
+    max: 3
 - id: item.nam_viet_km0_nguyen_khi_don_huyet_chan_nguyen_phap
   ten: Ngọc Thanh Thông Thiên Tâm Pháp
   loai: cong_phap
@@ -2650,9 +3158,14 @@
   linh_luc: 0.51
   bi_dong:
     toc_do: 0.06
-    an_tuc: 6
-  gia: 25
+    an_tuc: 0.3
+  gia: 20
   mo_ta: Tinh hoa hệ Vô Sắc kết tụ qua năm tháng tại đất tổ Văn Lang, khi vận hành tạo thành nét vẽ chu sa dẫn động thiên địa linh khí, trợ lực đắc lực trên con đường mở mang khí hải sơ khai. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.09
 - id: item.nam_viet_km0_quy_nhat_song_mach_ngang_chan_nguyen_dinh
   ten: Văn Lang Càn Khôn Đỉnh
   loai: phap_khi
@@ -2674,7 +3187,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 1
   bi_dong:
@@ -2714,9 +3227,7 @@
     chi_so:
       khi_van: 1
   gia: 118
-  mo_ta: Truyền thừa tâm pháp bậc nhập đạo lưu lại dấu ấn thánh địa Lạc Việt, mỗi khi
-    thi triển đều kéo theo luồng chân nguyên dung hòa vạn vật vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa tâm pháp bậc nhập đạo lưu lại dấu ấn thánh địa Lạc Việt, mỗi khi thi triển đều kéo theo luồng chân nguyên dung hòa vạn vật vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_huyen_dieu_khuc_xich_dao_phu
   ten: Nam Việt Đạo Tâm Hồ Lô
   loai: phap_khi
@@ -2733,8 +3244,13 @@
   bi_dong:
     chi_so:
       khi_van: 1
-  gia: 73
+  gia: 70
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng quang mang trong suốt không nhuốm sắc màu, giúp người tu hành vững bước nhập đạo và dễ dàng chuyển hóa linh hoạt theo từng loại linh căn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.08
 - id: item.nam_viet_km0_dai_dao_thanh_long_trao_vo_tuong_kinh
   ten: Huyền Diệu Vô Cấu Thư
   loai: cong_phap
@@ -2752,9 +3268,20 @@
     toc_do: 0.12
     chi_so:
       can_cot: 1
-    ho_the: 0.003
+    ho_the: 0.01
   gia: 84
   mo_ta: Môn công pháp mang đậm khí tức Vô Sắc vùng đất tổ Văn Lang, mỗi khi thôi động liền tỏa ra luồng chân nguyên dung hòa vạn vật, giúp tu sĩ nhập đạo điều hòa các luồng khí xung khắc trong cơ thể. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.12
+      chance: 0.59
 - id: item.nam_viet_km0_ban_nguyen_huyen_vu_giac_vo_tuong_boi
   ten: Càn Khôn Vô Cấu Hồ Lô
   loai: phap_khi
@@ -2775,11 +3302,24 @@
     scope: single
     uy: 0.93
     phi: 1
+    bonusIf:
+      when: &id004
+        targetStatus: chill
+        minStacks: 2
+      add: 0.26
   bi_dong:
     chi_so:
       khi_van: 8
   gia: 95
   mo_ta: Tương truyền xuất thế từ đỉnh Bái Đính, bên trong ẩn chứa hỗn độn nguyên khí thuần khiết; người bước vào cảnh giới nhập đạo dùng để mở mang khí hải sơ khai và lấp đầy khoảng trống tinh thần và củng cố căn cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.58
 - id: item.nam_viet_km0_vo_cuc_song_mach_ngang_quy_nhat_dien
   ten: Hỗn Độn Tâm Pháp
   loai: cong_phap
@@ -2802,17 +3342,19 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 1
+    bonusIf:
+      when: &id001
+        targetHpBelow: 0.6
+      add: 0.26
   bi_dong:
     toc_do: 0.13
     chi_so:
       khi_van: 1
   gia: 107
-  mo_ta: Lấy tinh túy công pháp làm cốt lõi, bản tâm pháp dẫn dắt khí tức hư vô khó
-    nắm bắt cuộn chảy khắp kinh mạch, chuyển hóa linh hoạt theo từng loại linh căn.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy công pháp làm cốt lõi, bản tâm pháp dẫn dắt khí tức hư vô khó nắm bắt cuộn chảy khắp kinh mạch, chuyển hóa linh hoạt theo từng loại linh căn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_hon_nguyen_khuc_xich_linh_quy_boi
   ten: Thái Ất Tự Tại Hồ Lô
   loai: phap_khi
@@ -2829,6 +3371,8 @@
   bi_dong:
     chi_so:
       khi_van: 1
+      dao_tam: 1
+    khi_huyet: 0.04
   gia: 118
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ánh sáng thuần túy chưa phân âm dương, khiến kình địch chao đảo trước uy thế nhập đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km0_thai_so_don_huyet_dao_tam_luc
@@ -2847,10 +3391,14 @@
   bi_dong:
     toc_do: 0.06
     khang_tam_ma: 0.012
-  gia: 25
-  mo_ta: Ghi chép lại bí pháp tâm ấn thất truyền nơi đất tổ Văn Lang, giúp người tu
-    đạo bước đầu cảm ứng linh khí trời đất, từng bước chuyển hóa linh hoạt theo từng
-    loại linh căn. [Vật phẩm Mod Nam Việt]
+    ho_the: 0.03
+  gia: 20
+  mo_ta: Ghi chép lại bí pháp tâm ấn thất truyền nơi đất tổ Văn Lang, giúp người tu đạo bước đầu cảm ứng linh khí trời đất, từng bước chuyển hóa linh hoạt theo từng loại linh căn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: nextUy
+    ratio: 0.1
 - id: item.nam_viet_km0_hu_khong_song_mach_ngang_hu_khong_kinh
   ten: Vô Cấu Trường Tồn Đỉnh
   loai: phap_khi
@@ -2876,6 +3424,12 @@
       khi_van: 5
   gia: 84
   mo_ta: Mỗi lần tế xuất, quang mang trong suốt không nhuốm sắc màu theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại nét vẽ chu sa dẫn động thiên địa linh khí đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': controlled
+    do: shield
+    ratio: 0.06
+    base: maxHp
+    to: self
 - id: item.nam_viet_km0_thien_dia_song_mach_doc_tam_kinh
   ten: Hỗn Độn Thanh Tịnh Tâm Pháp
   loai: cong_phap
@@ -2914,11 +3468,17 @@
   - kiem
   linh_luc: 0.8
   bi_dong:
-    khi_huyet: 0.004
+    khi_huyet: 0.03
     toc_do: 0.013
-    ho_the: 0.007
+    ho_the: 0.02
   gia: 107
   mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền tôi luyện kinh mạch rắn rỏi tựa thần thiết, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.08
+    max: 3
 - id: item.nam_viet_km0_u_minh_thao_song_mach_doc_truong_sinh_quyet
   ten: Linh Chi Hóa Sinh Tâm Pháp
   loai: cong_phap
@@ -2963,6 +3523,19 @@
       can_cot: 6
   gia: 73
   mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành món pháp khí, vừa giúp bước đầu cảm ứng linh khí trời đất, vừa có thể tích tụ hậu thổ chi lực bảo vệ toàn thân lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.47
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km1_luyen_khi_bach_kim_kiem_quyet
   ten: Thanh Sương Hàn Mang Kiếm Pháp
   loai: cong_phap
@@ -2980,8 +3553,10 @@
     toc_do: 0.2
     chi_so:
       than_phap: 1
+      than_thuc: 2
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.042
+    an_tuc: 0.07
   gia: 262
   mo_ta: Truyền thừa kiếm đạo bậc Luyện Khí lưu lại dấu ấn mỏ tinh thiết Hoàng Liên, mỗi khi thi triển đều kéo theo bạch kim kiếm quang lạnh lẽo vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_thanh_kiem_kim_kinh
@@ -3011,6 +3586,8 @@
     toc_do: 0.15
     chi_so:
       than_phap: 1
+    vu_khi_uy:
+      kiem: 0.05
   gia: 294
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tinh khí Canh Kim sắc bén, giúp người tu hành vững bước Luyện Khí và dễ dàng chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -3034,12 +3611,19 @@
     scope: single
     uy: 0.93
     phi: 2
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.23
   bi_dong:
     chi_so:
       than_phap: 7
   gia: 326
   mo_ta: Thanh linh kiếm mang đậm khí tức Kim vùng đỉnh núi Kim Nhan, mỗi khi thôi động liền tỏa ra bạch kim kiếm quang lạnh lẽo, giúp tu sĩ Luyện Khí ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': controlled
+    do: keepSword
 - id: item.nam_viet_km1_luyen_khi_thai_bach_chien_qua
   ten: Tử Kim Tâm Ấn Trường Kiếm
   loai: phap_khi
@@ -3052,12 +3636,17 @@
   - X.
   tag:
   - kiem
-  linh_luc: 1.11
+  linh_luc: 1.21
   bi_dong:
     chi_so:
       than_phap: 3
   gia: 358
   mo_ta: Tương truyền xuất thế từ lò rèn cổ Cổ Loa, bên trong ẩn chứa ánh bạc sắc lạnh thấu xương; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_luyen_khi_bach_thao_thao_kinh
   ten: Bồ Đề Ngọc Tủy Tâm Pháp
   loai: cong_phap
@@ -3075,9 +3664,15 @@
     toc_do: 0.2
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.028
+    khi_huyet: 0.04
   gia: 230
   mo_ta: Lấy tinh túy đan đạo làm cốt lõi, khối cổ ngọc dẫn dắt dòng nhựa sống cuồn cuộn cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: chill
+    turns: 1
+    chance: 0.45
 - id: item.nam_viet_km1_luyen_khi_truong_xuan_truong_sinh_quyet
   ten: Bích Ngọc Trường Sinh Bí Lục
   loai: cong_phap
@@ -3099,9 +3694,12 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     toc_do: 0.15
     chi_so:
@@ -3130,7 +3728,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -3138,6 +3736,11 @@
       ngo_tinh: 7
   gia: 294
   mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi rừng lim Yên Tử, giúp người tu đạo tích tụ linh khí thành dòng, từng bước ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_luyen_khi_thao_duoc_thanh_tieu
   ten: Thanh Loan Dưỡng Sinh Ngọc Bội
   loai: phap_khi
@@ -3154,6 +3757,12 @@
     khi_huyet: 0.05
   gia: 326
   mo_ta: Mỗi lần tế xuất, vầng sáng ngọc lục bảo dịu mát theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: chill
+    turns: 1
+    chance: 0.45
 - id: item.nam_viet_km1_luyen_khi_hong_ha_thuy_kinh
   ten: Long Uyên Tụ Thủy Chân Kinh
   loai: cong_phap
@@ -3172,6 +3781,7 @@
     chi_so:
       can_cot: 1
     ho_the: 0.013
+    phap_luc: 0.07
   gia: 358
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang dòng chảy liên miên bất tận, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_cuu_long_trieu_tich_quyet
@@ -3196,9 +3806,16 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.25
   bi_dong:
     toc_do: 0.15
     chi_so:
@@ -3227,7 +3844,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -3235,6 +3852,11 @@
       dao_tam: 7
   gia: 262
   mo_ta: Tinh hoa hệ Thủy kết tụ qua năm tháng tại sóng bạc Hồng Hà, khi vận hành tạo thành phù văn trận đồ liên hoàn, khống chế cục diện, trợ lực đắc lực trên con đường khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_luyen_khi_thuy_trieu_long_lan_thuan
   ten: Tứ Hải Long Lân Đèn
   loai: phap_khi
@@ -3251,6 +3873,8 @@
   linh_luc: 1.26
   bi_dong:
     ho_the: 0.025
+    chi_so:
+      dao_tam: 2
   gia: 294
   mo_ta: Khí vận Thủy thuần khiết ngưng tụ thành món pháp khí, vừa giúp tích tụ linh khí thành dòng, vừa có thể dẫn thủy triều dâng trào cuốn phăng đội hình địch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_hoa_lan_hoa_quyet
@@ -3271,8 +3895,10 @@
     toc_do: 0.22
     chi_so:
       can_cot: 1
+      ngo_tinh: 2
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.04
+    phap_luc: 0.07
   gia: 326
   mo_ta: Truyền thừa hỏa pháp bậc Luyện Khí lưu lại dấu ấn hỏa mạch Tây Sơn, mỗi khi thi triển đều kéo theo ngọn lửa Chu Tước rực rỡ vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_chu_tuoc_viem_kinh
@@ -3303,6 +3929,7 @@
     toc_do: 0.2
     chi_so:
       can_cot: 1
+    phap_luc: 0.07
   gia: 358
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tia lửa vàng rực cháy giữa tầng không, giúp người tu hành vững bước Luyện Khí và dễ dàng nung chảy pháp khí đối phương thành tro tàn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_dia_hoa_chu_tuoc_linh
@@ -3327,6 +3954,7 @@
   bi_dong:
     chi_so:
       can_cot: 6
+      ngo_tinh: 2
   gia: 230
   mo_ta: Ống ngọc tiêu mang đậm khí tức Hỏa vùng đỉnh Nam Minh, mỗi khi thôi động liền tỏa ra địa hỏa âm ỉ bùng phát dữ dội, giúp tu sĩ Luyện Khí nung chảy pháp khí đối phương thành tro tàn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_thai_duong_liet_hoa_phien
@@ -3343,9 +3971,20 @@
   linh_luc: 1.4
   bi_dong:
     toc_do: 0.04
-    ho_the: 0.004
+    ho_the: 0.024
   gia: 262
   mo_ta: Tương truyền xuất thế từ miệng núi lửa Chư Đăng Ya, bên trong ẩn chứa ánh dương chói lọi không thể nhìn thẳng; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và thiêu rụi mọi tạp niệm và chướng khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: burn
+      turns: 2
+      ratio: 0.14
+      chance: 0.72
 - id: item.nam_viet_km1_luyen_khi_son_nhac_tho_kinh
   ten: Tản Viên Hoàng Chung Chân Kinh
   loai: cong_phap
@@ -3363,7 +4002,9 @@
     toc_do: 0.2
     chi_so:
       can_cot: 1
+      than_phap: 2
     ho_the: 0.013
+    phap_luc: 0.07
   gia: 294
   mo_ta: Lấy tinh túy thể tu làm cốt lõi, quả cổ chung dẫn dắt hoàng thổ chi khí trầm ngưng cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_hoang_tho_tran_nhac_quyet
@@ -3387,7 +4028,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
   bi_dong:
@@ -3396,6 +4037,12 @@
       can_cot: 1
   gia: 326
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hơi thở núi non ngàn năm bất động, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_luyen_khi_cuu_dinh_dia_hoang_dinh
   ten: Địa Hoàng Thạch Cốt Thuẫn
   loai: phap_khi
@@ -3419,7 +4066,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -3427,6 +4074,11 @@
       can_cot: 7
   gia: 358
   mo_ta: Ghi chép lại bí thuật thể tu thất truyền nơi Ngũ Hành Sơn, giúp người tu đạo tích tụ linh khí thành dòng, từng bước trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_luyen_khi_thach_bich_ngoc_khue
   ten: Hậu Thổ Sơn Hà Thuẫn
   loai: phap_khi
@@ -3442,6 +4094,9 @@
   linh_luc: 1.26
   bi_dong:
     ho_the: 0.025
+    phap_luc: 0.07
+    chi_so:
+      ngo_tinh: 2
   gia: 230
   mo_ta: Mỗi lần tế xuất, bức tường đá cổ kính uy nghiêm theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại rèn giũa gân cốt, nhục thân cường hãn đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_loi_dinh_loi_quyet
@@ -3462,7 +4117,9 @@
     chi_so:
       than_thuc: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.042
+    vu_khi_uy:
+      kiem: 0.05
   gia: 262
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang luồng điện mang sức hủy diệt kinh người, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_pha_ac_than_tieu_kinh
@@ -3487,7 +4144,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.54
+    uy: 0.76
     phi: 2
   bi_dong:
     toc_do: 0.15
@@ -3520,6 +4177,17 @@
       than_thuc: 7
   gia: 326
   mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại mây đen Thần Tiêu, khi vận hành tạo thành sấm sét giáng trần, chính khí lẫm liệt, trợ lực đắc lực trên con đường khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: shieldBreak
+      turns: 2
+      ratio: 0.14
+      chance: 0.74
 - id: item.nam_viet_km1_luyen_khi_than_tieu_loi_am_an
   ten: Thiên Phạt Tụ Điện Phù
   loai: phap_khi
@@ -3531,12 +4199,17 @@
   - XXX
   tag:
   - loi_phap
-  linh_luc: 1.11
+  linh_luc: 1.22
   bi_dong:
     chi_so:
       than_thuc: 3
   gia: 358
   mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành đạo linh phù, vừa giúp tích tụ linh khí thành dòng, vừa có thể phá vỡ huyễn cảnh và trấn nhiếp tà ma lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_luyen_khi_han_nguc_bang_kinh
   ten: Ngọc Tuyết Đóng Băng Chân Kinh
   loai: cong_phap
@@ -3555,9 +4228,15 @@
     chi_so:
       dao_tam: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.039
   gia: 230
   mo_ta: Truyền thừa băng pháp bậc Luyện Khí lưu lại dấu ấn đỉnh Ô Quy Hồ, mỗi khi thi triển đều kéo theo huyền băng hàn khí thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: chill
+    turns: 1
+    chance: 0.45
 - id: item.nam_viet_km1_luyen_khi_suong_hoa_han_tam_quyet
   ten: Tuyết Lĩnh Chân Kinh
   loai: cong_phap
@@ -3584,10 +4263,18 @@
       chance: 0.65
     uy: 0.8
     phi: 2
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.25
   bi_dong:
     toc_do: 0.15
     chi_so:
       dao_tam: 1
+      khi_van: 2
   gia: 262
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tinh thể băng ngọc trong suốt, giúp người tu hành vững bước Luyện Khí và dễ dàng đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_tuyet_linh_tuyet_hoa_phien
@@ -3616,6 +4303,9 @@
       chance: 0.65
     uy: 0.86
     phi: 2
+    bonusIf:
+      when: *id002
+      add: 0.26
   bi_dong:
     chi_so:
       dao_tam: 7
@@ -3634,12 +4324,19 @@
   - X
   tag:
   - bang_phap
-  linh_luc: 1.11
+  linh_luc: 1.26
   bi_dong:
     chi_so:
       dao_tam: 3
+      than_thuc: 2
   gia: 326
   mo_ta: Tương truyền xuất thế từ đỉnh Tuyết Lĩnh, bên trong ẩn chứa sương giá ngưng kết không tan; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: chill
+    turns: 1
+    chance: 0.45
 - id: item.nam_viet_km1_luyen_khi_bach_hac_phong_quyet
   ten: Phiêu Diêu Tốc Hành Chân Kinh
   loai: cong_phap
@@ -3658,8 +4355,9 @@
     toc_do: 0.22
     chi_so:
       than_phap: 1
-    an_tuc: 6.4
-    khi_huyet: 0.006
+      dao_tam: 2
+    an_tuc: 0.3
+    khi_huyet: 0.041
   gia: 358
   mo_ta: Lấy tinh túy ám sát làm cốt lõi, cuốn chân kinh dẫn dắt khí tức phiêu diêu tựa cánh hạc cuộn chảy khắp kinh mạch, đẩy thân pháp lên tốc độ xuất quỷ nhập thần. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_phieu_dieu_ngu_phong_kinh
@@ -3686,12 +4384,21 @@
       chance: 0.7
     uy: 0.78
     phi: 2
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.21
   bi_dong:
     toc_do: 0.2
     chi_so:
       than_phap: 1
   gia: 230
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát luồng gió xoáy rít qua kẽ lá, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_luyen_khi_lac_nhan_lac_nhan_tieu
   ten: Ngự Phong Phiêu Miểu Linh
   loai: phap_khi
@@ -3709,8 +4416,12 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.65
+    uy: 0.79
     phi: 2
+    effects:
+    - kind: mark
+      turns: 2
+      chance: 0.51
   bi_dong:
     chi_so:
       than_phap: 6
@@ -3730,7 +4441,8 @@
   linh_luc: 1.4
   bi_dong:
     toc_do: 0.04
-    ho_the: 0.004
+    ho_the: 0.024
+    khi_huyet: 0.08
   gia: 294
   mo_ta: Mỗi lần tế xuất, luồng gió xoáy rít qua kẽ lá theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ra tay như điện, ẩn tức đoạt mệnh đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_huyet_nguyet_u_minh_kinh
@@ -3751,7 +4463,7 @@
     chi_so:
       than_thuc: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.042
   gia: 326
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tiếng gió rít như oan hồn thì thầm, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_tich_diet_an_tuc_quyet
@@ -3777,6 +4489,10 @@
       turns: 2
       ratio: 0.25
       chance: 0.65
+    - kind: bleed
+      turns: 2
+      ratio: 0.12
+      chance: 0.55
     uy: 0.8
     phi: 2
   bi_dong:
@@ -3817,6 +4533,12 @@
       than_thuc: 7
   gia: 230
   mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại hang sâu Cửu U, khi vận hành tạo thành âm khí dày đặc, nhiếp hồn đoạt phách, trợ lực đắc lực trên con đường khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km1_luyen_khi_am_ty_am_anh_sa
   ten: Mê Tung Tiêu
   loai: phap_khi
@@ -3829,12 +4551,17 @@
   - X.
   tag:
   - am
-  linh_luc: 1.11
+  linh_luc: 1.24
   bi_dong:
     chi_so:
       than_thuc: 3
   gia: 262
   mo_ta: Khí vận Ám thuần khiết ngưng tụ thành ống ngọc tiêu, vừa giúp tích tụ linh khí thành dòng, vừa có thể tung đòn ám sát bất ngờ từ góc chết sau lưng lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.17
 - id: item.nam_viet_km1_luyen_khi_tich_tinh_vo_tuong_kinh
   ten: Đạo Tâm Bí Lục
   loai: cong_phap
@@ -3853,11 +4580,9 @@
     chi_so:
       khi_van: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.041
   gia: 294
-  mo_ta: Truyền thừa công pháp bậc Luyện Khí lưu lại dấu ấn đỉnh Bái Đính, mỗi khi thi
-    triển đều kéo theo đạo vận thái sơ tĩnh lặng vang vọng đất trời. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Truyền thừa công pháp bậc Luyện Khí lưu lại dấu ấn đỉnh Bái Đính, mỗi khi thi triển đều kéo theo đạo vận thái sơ tĩnh lặng vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_luyen_khi_huyen_dieu_hon_nguyen_quyet
   ten: Thái Thanh Quy Tâm Bí Lục
   loai: cong_phap
@@ -3882,6 +4607,9 @@
       chance: 0.7
     uy: 0.73
     phi: 2
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     toc_do: 0.15
     chi_so:
@@ -3908,6 +4636,10 @@
     scope: single
     uy: 0.93
     phi: 2
+    effects:
+    - kind: steal
+      turns: 2
+      chance: 0.55
   bi_dong:
     chi_so:
       khi_van: 7
@@ -3924,12 +4656,17 @@
   - XXX
   tag:
   - phu
-  linh_luc: 1.11
+  linh_luc: 1.25
   bi_dong:
     chi_so:
       khi_van: 3
   gia: 230
   mo_ta: Tương truyền xuất thế từ đất tổ Văn Lang, bên trong ẩn chứa khí tức hư vô khó nắm bắt; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và hòa làm một với thiên địa khiến địch khó phòng bị. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_tan_vien_son_than_ban_thach_cong
   ten: Tản Viên Sơn Thần Bàn Thạch Công
   loai: cong_phap
@@ -3948,10 +4685,21 @@
     toc_do: 0.22
     chi_so:
       can_cot: 1
+      ngo_tinh: 2
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.042
+    phap_luc: 0.07
   gia: 262
   mo_ta: Lấy tinh túy thể tu làm cốt lõi, môn công pháp dẫn dắt ánh vàng đất ấm áp mà kiên cố cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': shieldBroken
+    do: effect
+    to: foes
+    effect: &id005
+      kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.65
 - id: item.nam_viet_km1_tan_vien_son_than_linh_quyen
   ten: Tản Viên Sơn Thần Linh Quyển
   loai: cong_phap
@@ -3983,6 +4731,11 @@
       ngo_tinh: 1
   gia: 294
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sinh cơ xanh biếc tựa chồi non, khiến kình địch chao đảo trước uy thế Luyện Khí. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_tan_vien_son_than_thuy_tinh_dang
   ten: Tản Viên Sơn Thần Thủy Tinh Đăng
   loai: phap_khi
@@ -4006,6 +4759,12 @@
       dao_tam: 7
   gia: 326
   mo_ta: Ghi chép lại bí thuật trận pháp thất truyền nơi sóng bạc Hồng Hà, giúp người tu đạo tích tụ linh khí thành dòng, từng bước dẫn thủy triều dâng trào cuốn phăng đội hình địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': controlled
+    do: shield
+    ratio: 0.06
+    base: maxHp
+    to: self
 - id: item.nam_viet_km1_tan_vien_son_than_loi_linh_chau
   ten: Tản Viên Sơn Thần Lôi Linh Châu
   loai: phap_khi
@@ -4018,12 +4777,16 @@
   - XX
   tag:
   - loi_phap
-  linh_luc: 1.11
+  linh_luc: 1.25
   bi_dong:
     chi_so:
       than_thuc: 2
   gia: 358
   mo_ta: Mỗi lần tế xuất, ánh chớp trắng lóa xé tan màn đêm theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: nextUy
+    ratio: 0.2
 - id: item.nam_viet_km1_thanh_kiem_don_huyet_kim_kinh
   ten: Lăng Tiêu Phá Giáp Kiếm Lục
   loai: cong_phap
@@ -4041,7 +4804,8 @@
     chi_so:
       than_phap: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.043
+    dot_pha: 0.03
   gia: 230
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang khí tức kim thạch vang vọng, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_truong_xuan_don_huyet_linh_ho_lo
@@ -4066,7 +4830,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 2
   bi_dong:
@@ -4074,6 +4838,10 @@
       ngo_tinh: 4
   gia: 262
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền hóa giải độc chướng, hồi phục khí huyết không dứt, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: loseHp
+    ratio: 0.04
 - id: item.nam_viet_km1_cuu_long_don_huyet_luu_van_phap
   ten: Mặc Hải Thanh Ba Bí Lục
   loai: cong_phap
@@ -4112,10 +4880,16 @@
   - hoa_phap
   linh_luc: 1.4
   bi_dong:
-    khi_huyet: 0.013
+    khi_huyet: 0.041
     toc_do: 0.04
   gia: 326
   mo_ta: Khí vận Hỏa thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp tích tụ linh khí thành dòng, vừa có thể nung chảy pháp khí đối phương thành tro tàn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_hoang_tho_song_mach_ngang_cot_kinh
   ten: Hậu Thổ Cố Thủ Bí Lục
   loai: cong_phap
@@ -4134,9 +4908,15 @@
     chi_so:
       can_cot: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.041
   gia: 358
   mo_ta: Truyền thừa thể tu bậc Luyện Khí lưu lại dấu ấn vách đá Đồng Văn, mỗi khi thi triển đều kéo theo địa mạch cuộn trào dưới lòng đất vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_pha_ac_song_mach_ngang_chan_thien_kinh
   ten: Huyền Lôi Cảnh Tỉnh Giáp
   loai: phap_khi
@@ -4165,6 +4945,8 @@
   bi_dong:
     chi_so:
       than_thuc: 4
+      dao_tam: 2
+    phap_luc: 0.07
   gia: 230
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng lôi đình chính khí uy nghiêm, giúp người tu hành vững bước Luyện Khí và dễ dàng tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_suong_hoa_song_mach_doc_bang_kinh
@@ -4189,7 +4971,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 2
   bi_dong:
@@ -4198,6 +4980,12 @@
       dao_tam: 1
   gia: 262
   mo_ta: Khối cổ ngọc mang đậm khí tức Băng vùng suối băng Mẫu Sơn, mỗi khi thôi động liền tỏa ra bông tuyết trắng xóa lạnh lẽo, giúp tu sĩ Luyện Khí đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': detonate
+    do: damage
+    base: taken
+    ratio: 0.22
+    to: target
 - id: item.nam_viet_km1_phieu_dieu_song_mach_doc_phi_hoang_luan
   ten: Lạc Nhạn Tiêu
   loai: phap_khi
@@ -4214,10 +5002,18 @@
   - song_he
   linh_luc: 1.4
   bi_dong:
-    toc_do: 0.04
-    ho_the: 0.004
-  gia: 294
+    toc_do: 0.06
+    ho_the: 0.024
+  gia: 280
   mo_ta: Tương truyền xuất thế từ rặng Hồng Lĩnh, bên trong ẩn chứa cơn lốc trắng cuộn trào giữa tầng mây quyện cùng bức tường đá cổ kính uy nghiêm; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và đẩy thân pháp lên tốc độ xuất quỷ nhập thần. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': dodge
+    own: true
+    do: effect
+    effect:
+      kind: afterimage
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km1_tich_diet_song_mach_doc_am_anh_dien
   ten: Lạc Hồn U Tuyền Bí Lục
   loai: cong_phap
@@ -4236,7 +5032,8 @@
     toc_do: 0.19
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.021
+      than_thuc: 2
+    khi_huyet: 0.043
   gia: 326
   mo_ta: Lấy tinh túy âm hồn làm cốt lõi, sợi tàn hồn dẫn dắt tiếng gió rít như oan hồn thì thầm cuộn chảy khắp kinh mạch, ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_huyen_dieu_tam_tai_ngang_linh_quy_boi
@@ -4264,6 +5061,9 @@
       chance: 0.65
     uy: 0.76
     phi: 2
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     chi_so:
       khi_van: 4
@@ -4285,8 +5085,11 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.61
+    uy: 0.79
     phi: 2
+    bonusIf:
+      when: *id003
+      add: 0.28
   bi_dong:
     toc_do: 0.11
     chi_so:
@@ -4308,6 +5111,9 @@
   linh_luc: 1.26
   bi_dong:
     ho_the: 0.025
+    phap_luc: 0.07
+    chi_so:
+      than_phap: 2
   gia: 262
   mo_ta: Mỗi lần tế xuất, vầng sáng ngọc lục bảo dịu mát theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_thuong_hai_tam_tai_doc_thuy_dao
@@ -4328,8 +5134,10 @@
     toc_do: 0.19
     chi_so:
       than_phap: 1
-    an_tuc: 6.4
-    khi_huyet: 0.006
+      khi_van: 2
+    an_tuc: 0.3
+    khi_huyet: 0.038
+    phap_luc: 0.07
   gia: 294
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang làn sương lam dịu nhẹ mà thâm sâu, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_xich_viem_tam_tai_doc_hoa_ho_lo
@@ -4354,7 +5162,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 2
   bi_dong:
@@ -4362,6 +5170,11 @@
       can_cot: 4
   gia: 326
   mo_ta: Ẩn sâu trong từng đường nét là xích diễm hừng hực thiêu đốt; một khi kích phát liền tôi luyện chân nguyên thuần khiết qua lò lửa hồng, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_ban_thach_tam_tai_doc_tran_nhac_quyet
   ten: Hậu Thổ Vững Bền Đồ
   loai: cong_phap
@@ -4397,6 +5210,12 @@
       can_cot: 1
   gia: 358
   mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại Ngũ Hành Sơn, khi vận hành tạo thành rèn giũa gân cốt, nhục thân cường hãn, trợ lực đắc lực trên con đường khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: decay
+    turns: 1
+    chance: 0.5
 - id: item.nam_viet_km1_kinh_loi_khuc_xich_kinh_loi_co
   ten: Thái Ất Oanh Liệt Giáp
   loai: phap_khi
@@ -4409,12 +5228,17 @@
   - X.
   tag:
   - loi_phap
-  linh_luc: 1.11
+  linh_luc: 1.21
   bi_dong:
     chi_so:
       than_thuc: 3
   gia: 230
   mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành bộ chiến giáp, vừa giúp tích tụ linh khí thành dòng, vừa có thể đánh tan âm tà và làm tê liệt kinh mạch địch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_bang_phach_khuc_xich_thai_am_phap
   ten: Băng Tâm Đạo Điển
   loai: cong_phap
@@ -4433,6 +5257,7 @@
     chi_so:
       can_cot: 1
     ho_the: 0.013
+    an_tuc: 0.07
   gia: 262
   mo_ta: Truyền thừa băng pháp bậc Luyện Khí lưu lại dấu ấn đỉnh Ô Quy Hồ, mỗi khi thi triển đều kéo theo tinh thể băng ngọc trong suốt vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_vo_anh_khuc_xich_bach_hac_vu
@@ -4464,6 +5289,11 @@
       than_phap: 4
   gia: 294
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng khí tức phiêu diêu tựa cánh hạc, giúp người tu hành vững bước Luyện Khí và dễ dàng nâng đỡ bước chân tu sĩ lướt đi trên ngọn cỏ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_vong_xuyen_tu_tuong_phuong_am_hon_quyet
   ten: Vong Xuyên Tứ Tượng Phương Âm Hồn Quyết
   loai: cong_phap
@@ -4485,13 +5315,14 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
   bi_dong:
     toc_do: 0.15
     chi_so:
       than_thuc: 1
+    khi_huyet: 0.08
   gia: 326
   mo_ta: Sợi tàn hồn mang đậm khí tức Ám vùng hang sâu Cửu U, mỗi khi thôi động liền tỏa ra huyết quang mờ ảo lúc ẩn lúc hiện, giúp tu sĩ Luyện Khí triệu hồi bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_nguyen_khi_tu_tuong_phuong_dao_phu
@@ -4506,12 +5337,23 @@
   - XX
   tag:
   - phu
-  linh_luc: 1.11
+  linh_luc: 1.23
   bi_dong:
     chi_so:
       khi_van: 2
   gia: 358
   mo_ta: Tương truyền xuất thế từ đất tổ Văn Lang, bên trong ẩn chứa quang mang trong suốt không nhuốm sắc màu; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và chuyển hóa linh hoạt theo từng loại linh căn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.14
+      chance: 0.65
 - id: item.nam_viet_km1_co_kiem_tu_tuong_phuong_kiem_quyet
   ten: Cổ Kiếm Tứ Tượng Phương Kiếm Quyết
   loai: cong_phap
@@ -4530,9 +5372,13 @@
     chi_so:
       than_phap: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.043
   gia: 230
   mo_ta: Lấy tinh túy kiếm đạo làm cốt lõi, thanh linh kiếm dẫn dắt ánh bạc sắc lạnh thấu xương cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: momentum
+    momentum: kiem
 - id: item.nam_viet_km1_luc_truc_thong_thien_truc_duoc_dinh
   ten: Lục Trúc Thông Thiên Trực Dược Đỉnh
   loai: phap_khi
@@ -4556,7 +5402,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
   bi_dong:
@@ -4564,6 +5410,17 @@
       ngo_tinh: 6
   gia: 262
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hương thảo mộc thanh khiết quyện cùng dòng chảy liên miên bất tận, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: poison
+      turns: 2
+      ratio: 0.14
+      chance: 0.57
 - id: item.nam_viet_km1_van_vu_thong_thien_truc_hai_dien
   ten: Vân Vũ Thông Thiên Trực Hải Điển
   loai: cong_phap
@@ -4580,12 +5437,13 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.65
+    uy: 0.75
     phi: 2
   bi_dong:
     toc_do: 0.15
     chi_so:
       dao_tam: 1
+    phap_luc: 0.07
   gia: 294
   mo_ta: Ghi chép lại bí thuật trận pháp thất truyền nơi sóng bạc Hồng Hà, giúp người tu đạo tích tụ linh khí thành dòng, từng bước cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_cuc_duong_thong_thien_truc_liet_hoa_phien
@@ -4604,6 +5462,11 @@
     khi_huyet: 0.05
   gia: 326
   mo_ta: Mỗi lần tế xuất, hơi nóng cuồng bạo tựa dung nham theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ngọn lửa cuồng bạo, thiêu đốt vạn vật đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.17
 - id: item.nam_viet_km1_bat_dong_thanh_long_trao_hau_tho_phap
   ten: Trọng Sơn Tụ Khí Đạo Điển
   loai: cong_phap
@@ -4622,7 +5485,8 @@
     chi_so:
       can_cot: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.039
+    phap_luc: 0.07
   gia: 358
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang uy thế nặng tựa Thái Sơn, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_cuu_tieu_thanh_long_trao_loi_linh_chau
@@ -4647,11 +5511,12 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.54
+    uy: 0.82
     phi: 2
   bi_dong:
     chi_so:
       than_thuc: 6
+    phap_luc: 0.07
   gia: 230
   mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -4677,7 +5542,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
   bi_dong:
@@ -4698,13 +5563,23 @@
   - ..X
   tag:
   - am_sat
-  linh_luc: 1.11
+  linh_luc: 1.26
   bi_dong:
     toc_do: 0.08
     chi_so:
       than_phap: 1
+    vu_khi_uy:
+      kiem: 0.05
   gia: 294
   mo_ta: Khí vận Phong thuần khiết ngưng tụ thành viên linh châu, vừa giúp tích tụ linh khí thành dòng, vừa có thể đẩy thân pháp lên tốc độ xuất quỷ nhập thần lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.46
 - id: item.nam_viet_km1_mac_uyen_bach_ho_trao_an_tuc_quyet
   ten: Mặc Uyên Địa Mạch Đồ
   loai: cong_phap
@@ -4724,7 +5599,7 @@
     toc_do: 0.2
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.028
+    khi_huyet: 0.04
   gia: 326
   mo_ta: Truyền thừa âm hồn bậc Luyện Khí lưu lại dấu ấn vực thẳm Đá Đen, mỗi khi thi triển đều kéo theo sát ý lạnh lẽo ẩn sau bóng tối quyện cùng bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_thien_dia_bach_ho_trao_thai_cuc_ban
@@ -4753,6 +5628,13 @@
       chance: 0.65
     uy: 0.8
     phi: 2
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.21
   bi_dong:
     chi_so:
       khi_van: 6
@@ -4784,6 +5666,11 @@
   gia: 230
   mo_ta: Thanh linh kiếm mang đậm khí tức Kim vùng đỉnh núi Kim Nhan, mỗi khi thôi động liền tỏa ra sát khí kim qua thiết mã, giúp tu sĩ Luyện Khí rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_u_minh_thao_tam_hoa_tu_dinh_luc_ngoc_boi
   ten: Ngọc Trúc Xuân Ý Châu
   loai: phap_khi
@@ -4799,8 +5686,15 @@
   linh_luc: 1.26
   bi_dong:
     ho_the: 0.025
+    phap_luc: 0.07
   gia: 262
   mo_ta: Tương truyền xuất thế từ đại ngàn Trường Sơn, bên trong ẩn chứa thanh mộc linh khí dạt dào; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_huyen_thuy_tam_hoa_tu_dinh_tam_phap
   ten: Thanh Giang Bí Lục
   loai: cong_phap
@@ -4818,8 +5712,9 @@
     toc_do: 0.2
     chi_so:
       than_phap: 1
-    an_tuc: 6.4
-    khi_huyet: 0.006
+    an_tuc: 0.3
+    khi_huyet: 0.042
+    phap_luc: 0.07
   gia: 294
   mo_ta: Lấy tinh túy trận pháp làm cốt lõi, cuốn bí lục dẫn dắt bích thủy ba đào cuồn cuộn cuộn chảy khắp kinh mạch, lấy nhu thắng cương, hóa giải đòn đánh hiểm hóc. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_phan_thien_du_long_xich_tieu_kiem
@@ -4843,15 +5738,33 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.2
   bi_dong:
     chi_so:
       can_cot: 6
   gia: 326
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát xích diễm hừng hực thiêu đốt, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: burn
+      turns: 2
+      ratio: 0.14
+      chance: 0.66
 - id: item.nam_viet_km1_tran_nhac_du_long_tho_kinh
   ten: Trấn Nhạc Du Long Thổ Kinh
   loai: cong_phap
@@ -4882,6 +5795,7 @@
     toc_do: 0.15
     chi_so:
       can_cot: 1
+    phap_luc: 0.07
   gia: 358
   mo_ta: Ghi chép lại bí thuật thể tu thất truyền nơi Ngũ Hành Sơn, giúp người tu đạo tích tụ linh khí thành dòng, từng bước ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_huyen_loi_du_long_tu_dien_thoa
@@ -4898,12 +5812,18 @@
   tag:
   - loi_phap
   - song_he
-  linh_luc: 1.11
+  linh_luc: 1.25
   bi_dong:
     chi_so:
       than_thuc: 2
   gia: 230
   mo_ta: Mỗi lần tế xuất, lôi đình chính khí uy nghiêm quyện cùng uy thế nặng tựa Thái Sơn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_ngung_suong_ban_xa_suong_tuyet_dien
   ten: Ngưng Sương Bàn Xà Sương Tuyết Điển
   loai: cong_phap
@@ -4924,6 +5844,11 @@
     ho_the: 0.013
   gia: 262
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh thể băng ngọc trong suốt, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.17
 - id: item.nam_viet_km1_hoi_phong_ban_xa_phong_linh_doi
   ten: Phiêu Diêu Thanh Dật Đới
   loai: phap_khi
@@ -4946,13 +5871,24 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.54
+    uy: 0.77
     phi: 2
   bi_dong:
     chi_so:
       than_phap: 6
   gia: 294
   mo_ta: Ẩn sâu trong từng đường nét là thanh phong nhẹ bẫng vô hình; một khi kích phát liền chém ra vô số phong nhận vô thanh vô tức, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.14
+      chance: 0.67
 - id: item.nam_viet_km1_u_minh_ban_xa_da_hanh_luc
   ten: U Minh Bàn Xà Dạ Hành Lục
   loai: cong_phap
@@ -4974,15 +5910,24 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.19
   bi_dong:
     toc_do: 0.15
     chi_so:
       than_thuc: 1
-  gia: 326
+  gia: 310
   mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại hang sâu Cửu U, khi vận hành tạo thành âm khí dày đặc, nhiếp hồn đoạt phách, trợ lực đắc lực trên con đường khơi thông kinh mạch. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: bloodDrain
+    ratio: 0.09
 - id: item.nam_viet_km1_hon_nguyen_ngu_hanh_ky_hu_khong_kinh
   ten: Thông Thiên Trường Tồn Ấn
   loai: phap_khi
@@ -4996,10 +5941,11 @@
   - X.
   tag:
   - phu
-  linh_luc: 1.11
+  linh_luc: 1.24
   bi_dong:
     chi_so:
       khi_van: 2
+      than_phap: 2
   gia: 358
   mo_ta: Khí vận Vô Sắc thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp tích tụ linh khí thành dòng, vừa có thể điều hòa các luồng khí xung khắc trong cơ thể lúc lâm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_canh_kim_ngu_hanh_ky_bi_luc
@@ -5020,8 +5966,9 @@
     toc_do: 0.22
     chi_so:
       than_phap: 1
+      dao_tam: 2
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.043
   gia: 230
   mo_ta: Truyền thừa kiếm đạo bậc Luyện Khí lưu lại dấu ấn mỏ tinh thiết Hoàng Liên, mỗi khi thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_linh_dang_ngu_hanh_ky_moc_truong
@@ -5047,7 +5994,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -5055,6 +6002,12 @@
       ngo_tinh: 7
   gia: 262
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sinh cơ xanh biếc tựa chồi non, giúp người tu hành vững bước Luyện Khí và dễ dàng hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': controlled
+    do: shield
+    ratio: 0.06
+    base: maxHp
+    to: self
 - id: item.nam_viet_km1_bich_ba_ngu_hanh_nghich_ky_trieu_tich_quyet
   ten: Giao Long Thanh Ba Chân Kinh
   loai: cong_phap
@@ -5077,6 +6030,9 @@
     scope: single
     uy: 0.93
     phi: 2
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     toc_do: 0.2
     chi_so:
@@ -5101,6 +6057,11 @@
     khi_huyet: 0.05
   gia: 326
   mo_ta: Tương truyền xuất thế từ miệng núi lửa Chư Đăng Ya, bên trong ẩn chứa địa hỏa âm ỉ bùng phát dữ dội; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và tôi luyện chân nguyên thuần khiết qua lò lửa hồng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_cuu_dinh_ngu_hanh_nghich_ky_dia_mach_dien
   ten: Bàn Thạch Địa Nguyên Bí Lục
   loai: cong_phap
@@ -5120,7 +6081,7 @@
     chi_so:
       can_cot: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.04
   gia: 358
   mo_ta: Lấy tinh túy thể tu làm cốt lõi, cuốn bí lục dẫn dắt địa mạch cuộn trào dưới lòng đất cuộn chảy khắp kinh mạch, gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_loi_am_linh_dinh_thien_loi_phu
@@ -5152,6 +6113,11 @@
       than_thuc: 7
   gia: 230
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tử tiêu thần lôi chớp giật, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_tuyet_linh_linh_dinh_han_phach_quyet
   ten: Tịch Tuyết Thanh Hàn Đạo Điển
   loai: cong_phap
@@ -5174,7 +6140,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -5183,6 +6149,12 @@
       dao_tam: 1
   gia: 262
   mo_ta: Ghi chép lại bí thuật băng pháp thất truyền nơi suối băng Mẫu Sơn, giúp người tu đạo tích tụ linh khí thành dòng, từng bước tạo nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: decay
+    turns: 1
+    chance: 0.5
 - id: item.nam_viet_km1_lac_nhan_linh_dinh_vo_anh_cham
   ten: Kinh Hồng Châu
   loai: phap_khi
@@ -5195,11 +6167,12 @@
   - XXX
   tag:
   - am_sat
-  linh_luc: 1.11
+  linh_luc: 1.22
   bi_dong:
     toc_do: 0.08
     chi_so:
       than_phap: 1
+    an_tuc: 0.07
   gia: 294
   mo_ta: Mỗi lần tế xuất, khí tức phiêu diêu tựa cánh hạc theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ra tay như điện, ẩn tức đoạt mệnh đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_an_anh_ngu_phuong_trung_cung_u_minh_kinh
@@ -5220,7 +6193,8 @@
     toc_do: 0.22
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.035
+    khi_huyet: 0.042
+    phap_luc: 0.07
   gia: 326
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tiếng gió rít như oan hồn thì thầm, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_dai_dao_ngu_phuong_trung_cung_vo_tuong_boi
@@ -5253,6 +6227,7 @@
   bi_dong:
     chi_so:
       khi_van: 7
+      ngo_tinh: 2
   gia: 358
   mo_ta: Ẩn sâu trong từng đường nét là hỗn độn nguyên khí thuần khiết; một khi kích phát liền lấp đầy khoảng trống tinh thần và củng cố căn cơ, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_vo_khuyet_ngu_phuong_trung_cung_tam_phap
@@ -5281,6 +6256,17 @@
       than_phap: 1
   gia: 230
   mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại đỉnh núi Kim Nhan, khi vận hành tạo thành đường kiếm sắc lạnh, kiếm khí tung hoành, trợ lực đắc lực trên con đường khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: bleed
+      turns: 2
+      ratio: 0.14
+      chance: 0.63
 - id: item.nam_viet_km1_thanh_moc_huyen_vu_giac_thanh_tieu
   ten: Linh Đằng Trường Sinh Lư
   loai: phap_khi
@@ -5296,9 +6282,16 @@
   - dan
   linh_luc: 1.26
   bi_dong:
-    ho_the: 0.025
-  gia: 262
+    ho_the: 0.027
+    vu_khi_uy:
+      kiem: 0.05
+  gia: 250
   mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp tích tụ linh khí thành dòng, vừa có thể đâm chồi nảy lộc, biến suy thành thịnh lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.09
 - id: item.nam_viet_km1_linh_tuyen_huyen_vu_giac_thanh_tuyen_luc
   ten: Bạch Thủy Triều Tịch Thư
   loai: cong_phap
@@ -5317,8 +6310,9 @@
     toc_do: 0.22
     chi_so:
       than_phap: 1
-    an_tuc: 6.4
-    khi_huyet: 0.006
+      ngo_tinh: 2
+    an_tuc: 0.3
+    khi_huyet: 0.041
   gia: 294
   mo_ta: Truyền thừa trận pháp bậc Luyện Khí lưu lại dấu ấn biển sâu Nam Hải, mỗi khi thi triển đều kéo theo bích thủy ba đào cuồn cuộn vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_nam_minh_huyen_vu_giac_dan_lo
@@ -5343,9 +6337,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
+    bonusIf:
+      when:
+        targetStatus: burn
+      add: 0.24
   bi_dong:
     chi_so:
       can_cot: 7
@@ -5384,6 +6382,11 @@
       can_cot: 1
   gia: 358
   mo_ta: Môn công pháp mang đậm khí tức Thổ vùng Ngũ Hành Sơn, mỗi khi thôi động liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Luyện Khí gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_chan_thien_truong_long_loi_cong_chuy
   ten: Thần Điện Châu
   loai: phap_khi
@@ -5396,10 +6399,11 @@
   - X...
   tag:
   - loi_phap
-  linh_luc: 1.11
+  linh_luc: 1.24
   bi_dong:
     chi_so:
       than_thuc: 2
+    ho_the: 0.05
   gia: 230
   mo_ta: Tương truyền xuất thế từ đỉnh Sóc Sơn, bên trong ẩn chứa luồng điện mang sức hủy diệt kinh người; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_ngoc_tuyet_truong_long_han_tam_quyet
@@ -5421,7 +6425,7 @@
     toc_do: 0.22
     chi_so:
       can_cot: 1
-    ho_the: 0.013
+    ho_the: 0.01
   gia: 262
   mo_ta: Lấy tinh túy băng pháp làm cốt lõi, môn công pháp dẫn dắt làn hơi lạnh đóng băng cả không khí quyện cùng màn sương đen kịt nuốt chửng ánh sáng cuộn chảy khắp kinh mạch, phủ kín mặt đất bằng gai băng sắc nhọn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_tat_phong_thien_tru_lac_nhan_tieu
@@ -5455,6 +6459,11 @@
   gia: 294
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát thanh phong nhẹ bẫng vô hình, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.17
 - id: item.nam_viet_km1_quy_coc_thien_tru_cuu_u_phap
   ten: Quỷ Cốc Thiên Trụ Cửu U Pháp
   loai: cong_phap
@@ -5477,7 +6486,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -5486,6 +6495,12 @@
       than_thuc: 1
   gia: 326
   mo_ta: Ghi chép lại bí thuật âm hồn thất truyền nơi hang sâu Cửu U, giúp người tu đạo tích tụ linh khí thành dòng, từng bước tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_quy_nhat_thien_tru_chan_nguyen_dinh
   ten: Quy Nhất Thiên Trụ Chân Nguyên Đỉnh
   loai: phap_khi
@@ -5499,12 +6514,20 @@
   - .X.
   tag:
   - phu
-  linh_luc: 1.11
+  linh_luc: 1.24
   bi_dong:
     chi_so:
       khi_van: 2
-  gia: 358
+  gia: 340
   mo_ta: Mỗi lần tế xuất, đạo vận thái sơ tĩnh lặng theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại nét vẽ chu sa dẫn động thiên địa linh khí đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: shield
+    ratio: 0.09
+  - 'on': cast
+    do: loseHp
+    ratio: 0.04
 - id: item.nam_viet_km1_tich_lich_kim_ngu_mach_lien_chau_chan_quyet
   ten: Tích Lịch Kim Ngũ Mạch Liên Châu Chân Quyết
   loai: cong_phap
@@ -5522,7 +6545,9 @@
     chi_so:
       than_phap: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.042
+    vu_khi_uy:
+      kiem: 0.05
   gia: 230
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh khí Canh Kim sắc bén, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_doc_dang_ngu_mach_lien_chau_huong_lu
@@ -5546,14 +6571,28 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
+    bonusIf:
+      when:
+        selfHpBelow: 0.4
+      add: 0.19
   bi_dong:
     chi_so:
       ngo_tinh: 7
-  gia: 262
+  gia: 250
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền triệu hồi dây leo linh mộc trói chặt đối thủ, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.09
+  - 'on': heal
+    do: extend
+    status: poison
+    turns: 1
+    to: foes
 - id: item.nam_viet_km1_thanh_khe_ngu_mach_lien_chau_thuy_kinh
   ten: Thanh Khê Ngũ Mạch Liên Châu Thủy Kinh
   loai: cong_phap
@@ -5572,6 +6611,10 @@
     scope: single
     uy: 0.93
     phi: 2
+    bonusIf:
+      when:
+        targetStatus: chill
+      add: 0.24
   bi_dong:
     toc_do: 0.2
     chi_so:
@@ -5596,8 +6639,15 @@
   linh_luc: 1.26
   bi_dong:
     khi_huyet: 0.05
+    vu_khi_uy:
+      kiem: 0.05
   gia: 326
   mo_ta: Khí vận Hỏa thuần khiết ngưng tụ thành cây phương kích, vừa giúp tích tụ linh khí thành dòng, vừa có thể thiêu rụi mọi tạp niệm và chướng khí lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_hau_tho_phuong_duc_ban_thach_cong
   ten: Sơn Tinh Hậu Đức Thư
   loai: cong_phap
@@ -5617,7 +6667,8 @@
     chi_so:
       can_cot: 1
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.042
+    an_tuc: 0.07
   gia: 358
   mo_ta: Truyền thừa thể tu bậc Luyện Khí lưu lại dấu ấn vách đá Đồng Văn, mỗi khi thi triển đều kéo theo ánh vàng đất ấm áp mà kiên cố vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_thien_loi_phuong_duc_loi_am_an
@@ -5645,6 +6696,10 @@
       chance: 0.7
     uy: 0.78
     phi: 2
+    bonusIf:
+      when:
+        targetDebuffs: 1
+      add: 0.21
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -5672,15 +6727,27 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
+    bonusIf:
+      when:
+        targetStatus: chill
+      add: 0.19
   bi_dong:
     toc_do: 0.2
     chi_so:
       dao_tam: 1
-  gia: 262
+  gia: 250
   mo_ta: Môn công pháp mang đậm khí tức Băng vùng suối băng Mẫu Sơn, mỗi khi thôi động liền tỏa ra sương giá ngưng kết không tan, giúp tu sĩ Luyện Khí giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: effect
+    effect:
+      kind: slow
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km1_lang_phong_ky_lan_giac_tat_phong_ngoa
   ten: Tật Phong Đới
   loai: phap_khi
@@ -5693,13 +6760,27 @@
   - .X..
   tag:
   - am_sat
-  linh_luc: 1.11
+  linh_luc: 1.23
   bi_dong:
     toc_do: 0.08
     chi_so:
       than_phap: 1
   gia: 294
   mo_ta: Tương truyền xuất thế từ rặng Hồng Lĩnh, bên trong ẩn chứa cơn lốc trắng cuộn trào giữa tầng mây; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và đẩy thân pháp lên tốc độ xuất quỷ nhập thần. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.14
+      chance: 0.58
+  - 'on': consume
+    do: heal
+    ratio: 0.04
 - id: item.nam_viet_km1_am_anh_ky_lan_giac_mat_dien
   ten: Tịch Diệt Ẩn Thân Thư
   loai: cong_phap
@@ -5717,9 +6798,15 @@
     toc_do: 0.22
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.035
+    khi_huyet: 0.039
+    phap_luc: 0.07
   gia: 326
   mo_ta: Lấy tinh túy âm hồn làm cốt lõi, môn công pháp dẫn dắt huyết quang mờ ảo lúc ẩn lúc hiện cuộn chảy khắp kinh mạch, che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_tung_lam_don_huyet_moc_truong
   ten: Mộc Hoàng Ngọc Tủy Châu
   loai: phap_khi
@@ -5749,6 +6836,7 @@
   bi_dong:
     chi_so:
       ngo_tinh: 4
+      than_thuc: 2
   gia: 358
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hương thảo mộc thanh khiết, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_cuu_dinh_song_mach_ngang_tran_nhac_quyet
@@ -5770,12 +6858,13 @@
     dang: cong
     hoi: 0
     scope: spread
-    uy: 0.65
+    uy: 0.85
     phi: 2
   bi_dong:
     toc_do: 0.15
     chi_so:
       can_cot: 1
+      than_thuc: 2
   gia: 230
   mo_ta: Ghi chép lại bí thuật thể tu thất truyền nơi Ngũ Hành Sơn, giúp người tu đạo tích tụ linh khí thành dòng, từng bước trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_bach_hac_song_mach_doc_lac_nhan_tieu
@@ -5793,7 +6882,9 @@
   linh_luc: 1.4
   bi_dong:
     toc_do: 0.04
-    ho_the: 0.01
+    ho_the: 0.024
+    vu_khi_uy:
+      kiem: 0.05
   gia: 262
   mo_ta: Mỗi lần tế xuất, hơi gió tự tại không vướng bụi trần theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ra tay như điện, ẩn tức đoạt mệnh đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_co_kiem_tam_tai_ngang_kiem_dien
@@ -5812,8 +6903,9 @@
     toc_do: 0.19
     chi_so:
       than_phap: 1
-    an_tuc: 6.4
-    khi_huyet: 0.006
+    an_tuc: 0.3
+    khi_huyet: 0.039
+    dot_pha: 0.03
   gia: 294
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh khí Canh Kim sắc bén, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_dan_hoa_tam_tai_doc_hoa_ngoc_an
@@ -5838,7 +6930,11 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
+    - kind: burn
+      turns: 2
+      ratio: 0.12
+      chance: 0.55
     uy: 0.91
     phi: 2
   bi_dong:
@@ -5870,6 +6966,10 @@
       turns: 2
       ratio: 0.1
       chance: 0.65
+    - kind: decay
+      turns: 2
+      ratio: 0.12
+      chance: 0.5
     uy: 0.76
     phi: 2
   bi_dong:
@@ -5878,6 +6978,11 @@
       dao_tam: 1
   gia: 358
   mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại suối băng Mẫu Sơn, khi vận hành tạo thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường khơi thông kinh mạch. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km1_dai_dao_thanh_long_trao_dao_phu
   ten: Thái Thanh Tự Tại Tháp
   loai: phap_khi
@@ -5890,12 +6995,25 @@
   - X..
   tag:
   - phu
-  linh_luc: 1.11
+  linh_luc: 1.25
   bi_dong:
     chi_so:
       khi_van: 2
   gia: 230
   mo_ta: Khí vận Vô Sắc thuần khiết ngưng tụ thành tòa tiểu tháp, vừa giúp tích tụ linh khí thành dòng, vừa có thể chuyển hóa linh hoạt theo từng loại linh căn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.61
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km1_han_giang_bach_ho_trao_thuy_kinh
   ten: Thủy Nguyệt Tĩnh Tâm Thư
   loai: cong_phap
@@ -5913,7 +7031,9 @@
     toc_do: 0.2
     chi_so:
       can_cot: 1
+      khi_van: 2
     ho_the: 0.013
+    dot_pha: 0.03
   gia: 262
   mo_ta: Truyền thừa trận pháp bậc Luyện Khí lưu lại dấu ấn biển sâu Nam Hải, mỗi khi thi triển đều kéo theo bích thủy ba đào cuồn cuộn vang vọng đất trời. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_cuu_tieu_tu_tuong_phuong_tu_dien_thoa
@@ -5942,11 +7062,20 @@
       chance: 0.7
     uy: 0.73
     phi: 2
+    bonusIf:
+      when: *id004
+      add: 0.26
   bi_dong:
     chi_so:
       than_thuc: 6
   gia: 294
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh chớp trắng lóa xé tan màn đêm quyện cùng uy thế nặng tựa Thái Sơn, giúp người tu hành vững bước Luyện Khí và dễ dàng nổ tung giữa không trung tạo nên chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.09
+    max: 3
 - id: item.nam_viet_km1_cuu_u_tam_hoa_tu_dinh_am_anh_dien
   ten: Minh Tuyền Ảnh Pháp
   loai: cong_phap
@@ -5968,15 +7097,24 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 2
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.23
   bi_dong:
     toc_do: 0.15
     chi_so:
       than_thuc: 1
   gia: 326
   mo_ta: Bí pháp mang đậm khí tức Ám vùng hang sâu Cửu U, mỗi khi thôi động liền tỏa ra màn sương đen kịt nuốt chửng ánh sáng, giúp tu sĩ Luyện Khí triệu hồi bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.07
 - id: item.nam_viet_km1_truong_xuan_ngu_hanh_ky_thanh_tieu
   ten: Cam Lộ Hồi Xuân Bình
   loai: phap_khi
@@ -5990,12 +7128,18 @@
   - X.
   tag:
   - dan
-  linh_luc: 1.11
+  linh_luc: 1.26
   bi_dong:
     chi_so:
       ngo_tinh: 2
   gia: 358
   mo_ta: Tương truyền xuất thế từ đại ngàn Trường Sơn, bên trong ẩn chứa dòng nhựa sống cuồn cuộn; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: chill
+    turns: 1
+    chance: 0.45
 - id: item.nam_viet_km1_tan_vien_ngu_hanh_nghich_ky_hau_tho_phap
   ten: Hoàng Thổ Trấn Pháp
   loai: cong_phap
@@ -6014,8 +7158,9 @@
     toc_do: 0.22
     chi_so:
       can_cot: 1
+      than_thuc: 2
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.043
   gia: 230
   mo_ta: Lấy tinh túy thể tu làm cốt lõi, phương pháp ấn dẫn dắt uy thế nặng tựa Thái Sơn cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_cuong_phong_linh_dinh_tat_phong_ngoa
@@ -6040,7 +7185,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 2
   bi_dong:
@@ -6068,12 +7213,24 @@
     scope: spread
     uy: 0.7
     phi: 2
+    effects:
+    - kind: empower
+      turns: 2
+      chance: 0.52
   bi_dong:
     toc_do: 0.2
     chi_so:
       than_phap: 1
   gia: 294
   mo_ta: Ghi chép lại bí thuật kiếm đạo thất truyền nơi đỉnh núi Kim Nhan, giúp người tu đạo tích tụ linh khí thành dòng, từng bước rít gió như ngàn mũi tên bạc lao tới. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.48
 - id: item.nam_viet_km1_thai_duong_don_huyet_hoa_ho_lo
   ten: Hồng Liên Dương Minh Linh
   loai: phap_khi
@@ -6087,11 +7244,22 @@
   - hoa_phap
   linh_luc: 1.4
   bi_dong:
-    khi_huyet: 0.006
+    khi_huyet: 0.04
     toc_do: 0.02
-    ho_the: 0.006
+    ho_the: 0.023
   gia: 326
   mo_ta: Mỗi lần tế xuất, ánh dương chói lọi không thể nhìn thẳng theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ngọn lửa cuồng bạo, thiêu đốt vạn vật đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: burn
+      turns: 2
+      ratio: 0.14
+      chance: 0.65
 - id: item.nam_viet_km1_suong_hoa_song_mach_ngang_han_tam_quyet
   ten: Thái Âm Chân Kinh
   loai: cong_phap
@@ -6111,8 +7279,9 @@
     toc_do: 0.22
     chi_so:
       dao_tam: 1
+      ngo_tinh: 2
     khang_tam_ma: 0.013
-    khi_huyet: 0.006
+    khi_huyet: 0.038
   gia: 358
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh thể băng ngọc trong suốt quyện cùng huyết quang mờ ảo lúc ẩn lúc hiện, đặc biệt hữu dụng khi tu sĩ Luyện Khí cần khơi thông kinh mạch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km1_quy_nhat_khuc_xich_thai_cuc_ban
@@ -6137,13 +7306,21 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.51
+    uy: 0.79
     phi: 2
   bi_dong:
     chi_so:
       khi_van: 4
   gia: 230
   mo_ta: Ẩn sâu trong từng đường nét là hỗn độn nguyên khí thuần khiết; một khi kích phát liền chuyển hóa linh hoạt theo từng loại linh căn, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.48
 - id: item.nam_viet_km2_truc_co_bach_kim_kiem_quyet
   ten: Ngân Hà Cương Khí Tâm Pháp
   loai: cong_phap
@@ -6164,6 +7341,10 @@
     khang_tam_ma: 0.016
   gia: 754
   mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại bãi cọc Bạch Đằng, khi vận hành tạo thành đường kiếm sắc lạnh, kiếm khí tung hoành, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': detonate
+    do: momentum
+    momentum: kiem
 - id: item.nam_viet_km2_truc_co_thanh_kiem_kim_kinh
   ten: Trảm Nguyệt Thiết Cốt Tâm Pháp
   loai: cong_phap
@@ -6185,7 +7366,10 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.73
+    - kind: charge
+      turns: 2
+      chance: 0.55
+    uy: 0.87
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -6216,8 +7400,12 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.77
+    uy: 0.84
     phi: 5
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.25
   bi_dong:
     chi_so:
       than_phap: 7
@@ -6239,6 +7427,7 @@
   bi_dong:
     chi_so:
       than_phap: 3
+    ho_the: 0.07
   gia: 982
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng khí tức kim thạch vang vọng, giúp người tu hành vững bước Trúc Cơ và dễ dàng chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_bach_thao_thao_kinh
@@ -6261,6 +7450,10 @@
     khi_huyet: 0.056
   gia: 678
   mo_ta: Môn công pháp mang đậm khí tức Mộc vùng thung lũng Bách Thảo, mỗi khi thôi động liền tỏa ra vầng sáng ngọc lục bảo dịu mát, giúp tu sĩ Trúc Cơ ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: essence
+    ratio: 0.05
 - id: item.nam_viet_km2_truc_co_truong_xuan_truong_sinh_quyet
   ten: Cổ Thụ Thảo Mộc Dược Điển
   loai: cong_phap
@@ -6282,7 +7475,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
@@ -6291,6 +7484,10 @@
       ngo_tinh: 2
   gia: 754
   mo_ta: Tương truyền xuất thế từ rừng lim Yên Tử, bên trong ẩn chứa tinh hoa cổ thụ ngàn năm; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': steal
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km2_truc_co_linh_dang_linh_ho_lo
   ten: Bồ Đề Thảo Mộc Bình
   loai: phap_khi
@@ -6313,16 +7510,21 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.23
   bi_dong:
     chi_so:
       ngo_tinh: 7
   gia: 830
-  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, chiếc hồ lô dẫn dắt sinh cơ xanh biếc tựa
-    chồi non cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, chiếc hồ lô dẫn dắt sinh cơ xanh biếc tựa chồi non cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_thao_duoc_thanh_tieu
   ten: Bích Ngọc Xuân Ý Bình
   loai: phap_khi
@@ -6337,6 +7539,8 @@
   linh_luc: 2
   bi_dong:
     khi_huyet: 0.054
+    chi_so:
+      can_cot: 3
   gia: 906
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát thanh mộc linh khí dạt dào, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_hong_ha_thuy_kinh
@@ -6356,7 +7560,9 @@
     toc_do: 0.32
     chi_so:
       can_cot: 1
+      than_thuc: 3
     ho_the: 0.026
+    an_tuc: 0.09
   gia: 982
   mo_ta: Ghi chép lại bí thuật trận pháp thất truyền nơi động Phong Nha, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước lấy nhu thắng cương, hóa giải đòn đánh hiểm hóc. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_cuu_long_trieu_tich_quyet
@@ -6381,7 +7587,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
@@ -6390,6 +7596,11 @@
       dao_tam: 2
   gia: 678
   mo_ta: Mỗi lần tế xuất, dòng chảy liên miên bất tận theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại phù văn trận đồ liên hoàn, khống chế cục diện đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.19
 - id: item.nam_viet_km2_truc_co_bich_ba_bich_thuy_phien
   ten: Long Uyên Ngưng Ba Kính
   loai: phap_khi
@@ -6412,7 +7623,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
   bi_dong:
@@ -6436,6 +7647,7 @@
   linh_luc: 2
   bi_dong:
     ho_the: 0.039
+    dot_pha: 0.04
   gia: 830
   mo_ta: Ẩn sâu trong từng đường nét là bích thủy ba đào cuồn cuộn; một khi kích phát liền bao bọc thân thể bằng màn nước xoay tròn, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_hoa_lan_hoa_quyet
@@ -6457,6 +7669,8 @@
     chi_so:
       can_cot: 3
     khang_tam_ma: 0.016
+    vu_khi_uy:
+      kiem: 0.08
   gia: 906
   mo_ta: Tinh hoa hệ Hỏa kết tụ qua năm tháng tại lò luyện đan Cổ Việt, khi vận hành tạo thành ngọn lửa cuồng bạo, thiêu đốt vạn vật, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_chu_tuoc_viem_kinh
@@ -6488,9 +7702,7 @@
     chi_so:
       can_cot: 3
   gia: 982
-  mo_ta: Khí vận Hỏa thuần khiết ngưng tụ thành bản đan điển, vừa giúp ngưng tụ thần
-    thức sơ khai, vừa có thể nung chảy pháp khí đối phương thành tro tàn lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Hỏa thuần khiết ngưng tụ thành bản đan điển, vừa giúp ngưng tụ thần thức sơ khai, vừa có thể nung chảy pháp khí đối phương thành tro tàn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_dia_hoa_chu_tuoc_linh
   ten: Viêm Hoàng Tinh Diễm Linh
   loai: phap_khi
@@ -6513,8 +7725,11 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.71
+    uy: 0.84
     phi: 5
+    bonusIf:
+      when: *id002
+      add: 0.26
   bi_dong:
     chi_so:
       can_cot: 6
@@ -6534,9 +7749,18 @@
   linh_luc: 2.19
   bi_dong:
     toc_do: 0.06
-    ho_the: 0.007
+    ho_the: 0.04
   gia: 754
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tia lửa vàng rực cháy giữa tầng không, giúp người tu hành vững bước Trúc Cơ và dễ dàng tôi luyện chân nguyên thuần khiết qua lò lửa hồng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': talismanMark
+    do: effect
+    to: otherFoe
+    effect:
+      kind: burn
+      turns: 2
+      ratio: 0.2
+      chance: 0.65
 - id: item.nam_viet_km2_truc_co_son_nhac_tho_kinh
   ten: Đất Tổ Địa Nguyên Trấn Pháp
   loai: cong_phap
@@ -6554,9 +7778,16 @@
     toc_do: 0.32
     chi_so:
       can_cot: 1
+      dao_tam: 3
     ho_the: 0.026
   gia: 830
   mo_ta: Phương pháp ấn mang đậm khí tức Thổ vùng đất tổ Phong Châu, mỗi khi thôi động liền tỏa ra địa mạch cuộn trào dưới lòng đất, giúp tu sĩ Trúc Cơ tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    do: extend
+    status: decay
+    turns: 1
+    chance: 0.5
 - id: item.nam_viet_km2_truc_co_hoang_tho_tran_nhac_quyet
   ten: Địa Hoàng Trấn Pháp
   loai: cong_phap
@@ -6578,9 +7809,16 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.3
   bi_dong:
     toc_do: 0.23
     chi_so:
@@ -6610,15 +7848,24 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.26
   bi_dong:
     chi_so:
       can_cot: 7
   gia: 982
   mo_ta: Lấy tinh túy thể tu làm cốt lõi, chiếc chiến chùy dẫn dắt hơi thở núi non ngàn năm bất động cuộn chảy khắp kinh mạch, gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.08
 - id: item.nam_viet_km2_truc_co_thach_bich_ngoc_khue
   ten: Trọng Sơn Vững Bền Chùy
   loai: phap_khi
@@ -6634,6 +7881,8 @@
   linh_luc: 2
   bi_dong:
     ho_the: 0.039
+    chi_so:
+      khi_van: 3
   gia: 678
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ánh vàng đất ấm áp mà kiên cố, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_loi_dinh_loi_quyet
@@ -6656,6 +7905,10 @@
     khang_tam_ma: 0.016
   gia: 754
   mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi đèo Hải Vân sấm động, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước phá vỡ huyễn cảnh và trấn nhiếp tà ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': kill
+    do: spirit
+    ratio: 0.08
 - id: item.nam_viet_km2_truc_co_pha_ac_than_tieu_kinh
   ten: Cửu Tiêu Phá Ác Chính Pháp
   loai: cong_phap
@@ -6678,7 +7931,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.54
+    uy: 0.88
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -6686,6 +7939,11 @@
       than_thuc: 2
   gia: 830
   mo_ta: Mỗi lần tế xuất, luồng điện mang sức hủy diệt kinh người theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.11
 - id: item.nam_viet_km2_truc_co_loi_am_kinh_loi_co
   ten: Huyền Lôi Phá Ác Kích
   loai: phap_khi
@@ -6709,7 +7967,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.77
+    uy: 0.9
     phi: 5
   bi_dong:
     chi_so:
@@ -6734,6 +7992,10 @@
       than_thuc: 3
   gia: 982
   mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': kill
+    do: spirit
+    ratio: 0.08
 - id: item.nam_viet_km2_truc_co_han_nguc_bang_kinh
   ten: Quảng Hàn Thanh Lãnh Đạo Điển
   loai: cong_phap
@@ -6754,6 +8016,17 @@
     khang_tam_ma: 0.016
   gia: 678
   mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại hàn đàm Bắc Bộ, khi vận hành tạo thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.15
+      chance: 0.7
 - id: item.nam_viet_km2_truc_co_suong_hoa_han_tam_quyet
   ten: Tịch Tuyết Thanh Lãnh Đạo Điển
   loai: cong_phap
@@ -6786,6 +8059,10 @@
       dao_tam: 2
   gia: 754
   mo_ta: Khí vận Băng thuần khiết ngưng tụ thành môn công pháp, vừa giúp ngưng tụ thần thức sơ khai, vừa có thể đóng băng huyết mạch và làm chậm phản ứng đối thủ lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: nextUy
+    ratio: 0.2
 - id: item.nam_viet_km2_truc_co_tuyet_linh_tuyet_hoa_phien
   ten: Tuyết Vực Trâm
   loai: phap_khi
@@ -6817,6 +8094,11 @@
       dao_tam: 7
   gia: 830
   mo_ta: Truyền thừa băng pháp bậc Trúc Cơ lưu lại dấu ấn đỉnh Tuyết Lĩnh, mỗi khi thi triển đều kéo theo sương giá ngưng kết không tan vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.11
 - id: item.nam_viet_km2_truc_co_bang_tam_bang_tam_kinh
   ten: Sương Hoa Băng Phách Trâm
   loai: phap_khi
@@ -6834,6 +8116,7 @@
   bi_dong:
     chi_so:
       dao_tam: 3
+      khi_van: 3
   gia: 906
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng làn hơi lạnh đóng băng cả không khí, giúp người tu hành vững bước Trúc Cơ và dễ dàng tạo nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_bach_hac_phong_quyet
@@ -6854,9 +8137,20 @@
     toc_do: 0.34
     chi_so:
       than_phap: 3
-    an_tuc: 7.9
+    an_tuc: 0.3
   gia: 982
   mo_ta: Đoạn khẩu quyết mang đậm khí tức Phong vùng đỉnh Bạch Mã, mỗi khi thôi động liền tỏa ra luồng gió xoáy rít qua kẽ lá, giúp tu sĩ Trúc Cơ chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.15
+      chance: 0.68
 - id: item.nam_viet_km2_truc_co_phieu_dieu_ngu_phong_kinh
   ten: Kinh Hồng Lạc Nhạn Đạo Quyết
   loai: cong_phap
@@ -6887,6 +8181,12 @@
       than_phap: 3
   gia: 678
   mo_ta: Tương truyền xuất thế từ gió Lào Trường Sơn, bên trong ẩn chứa luồng gió xoáy rít qua kẽ lá; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_truc_co_lac_nhan_lac_nhan_tieu
   ten: Phiêu Diêu Tiêu Dao Châu
   loai: phap_khi
@@ -6909,7 +8209,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.53
+    uy: 0.88
     phi: 5
   bi_dong:
     chi_so:
@@ -6930,7 +8230,8 @@
   linh_luc: 2.19
   bi_dong:
     toc_do: 0.06
-    ho_the: 0.007
+    ho_the: 0.04
+    khang_tam_ma: 0.07
   gia: 830
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát phong nhận sắc lẹm như dao cạo, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_truc_co_huyet_nguyet_u_minh_kinh
@@ -6953,6 +8254,10 @@
     khang_tam_ma: 0.016
   gia: 906
   mo_ta: Ghi chép lại bí thuật âm hồn thất truyền nơi bãi tha ma cổ, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': kill
+    do: bloodDrain
+    ratio: 0.12
 - id: item.nam_viet_km2_truc_co_tich_diet_an_tuc_quyet
   ten: Ẩn Ảnh U Tuyền Đạo Điển
   loai: cong_phap
@@ -6978,6 +8283,9 @@
       chance: 0.65
     uy: 0.78
     phi: 5
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     toc_do: 0.23
     chi_so:
@@ -7011,6 +8319,9 @@
       chance: 0.65
     uy: 0.84
     phi: 5
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -7033,8 +8344,14 @@
   bi_dong:
     chi_so:
       than_thuc: 3
+      dao_tam: 3
+    toc_do: 0.22
   gia: 754
   mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền che giấu tung tích hoàn toàn khỏi thần thức dò xét, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': steal
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km2_truc_co_tich_tinh_vo_tuong_kinh
   ten: Bản Nguyên Càn Khôn Thư
   loai: cong_phap
@@ -7052,6 +8369,7 @@
     toc_do: 0.32
     chi_so:
       khi_van: 2
+      than_thuc: 3
     khang_tam_ma: 0.016
   gia: 830
   mo_ta: Tinh hoa hệ Vô Sắc kết tụ qua năm tháng tại thánh địa Lạc Việt, khi vận hành tạo thành nét vẽ chu sa dẫn động thiên địa linh khí, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
@@ -7077,8 +8395,14 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.73
+    - kind: steal
+      turns: 2
+      chance: 0.57
+    uy: 0.83
     phi: 5
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     toc_do: 0.23
     chi_so:
@@ -7108,15 +8432,18 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.77
+    uy: 0.94
     phi: 5
   bi_dong:
     chi_so:
       khi_van: 7
   gia: 982
-  mo_ta: Pháp khí truyền thừa bậc Trúc Cơ lưu lại dấu ấn đất tổ Văn Lang, mỗi khi thi
-    triển đều kéo theo đạo vận thái sơ tĩnh lặng vang vọng đất trời. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Pháp khí truyền thừa bậc Trúc Cơ lưu lại dấu ấn đất tổ Văn Lang, mỗi khi thi triển đều kéo theo đạo vận thái sơ tĩnh lặng vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.19
 - id: item.nam_viet_km2_truc_co_ban_nguyen_linh_quy_boi
   ten: Thái Thanh Trường Tồn Hồ Lô
   loai: phap_khi
@@ -7132,6 +8459,7 @@
   bi_dong:
     chi_so:
       khi_van: 3
+    dot_pha: 0.04
   gia: 678
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hỗn độn nguyên khí thuần khiết, giúp người tu hành vững bước Trúc Cơ và dễ dàng chuyển hóa linh hoạt theo từng loại linh căn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_lac_viet_long_quan_hai_dien
@@ -7152,6 +8480,7 @@
     toc_do: 0.34
     chi_so:
       dao_tam: 3
+      than_thuc: 3
     khang_tam_ma: 0.016
   gia: 754
   mo_ta: Môn công pháp mang đậm khí tức Thủy vùng động Phong Nha, mỗi khi thôi động liền tỏa ra dòng chảy liên miên bất tận, giúp tu sĩ Trúc Cơ tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng. [Vật phẩm Mod Nam Việt]
@@ -7180,6 +8509,10 @@
       chance: 0.7
     uy: 0.78
     phi: 5
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.28
   bi_dong:
     toc_do: 0.31
     chi_so:
@@ -7187,6 +8520,12 @@
   gia: 830
   mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa tinh khí Canh Kim sắc bén; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_lac_viet_long_quan_thien_loi_phu
   ten: Lạc Việt Long Quân Thiên Lôi Phù
   loai: phap_khi
@@ -7208,13 +8547,22 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.57
+    uy: 0.95
     phi: 5
+    bonusIf:
+      when:
+        targetStatus: shieldBreak
+      add: 0.24
   bi_dong:
     chi_so:
       than_thuc: 7
   gia: 906
   mo_ta: Lấy tinh túy lôi pháp làm cốt lõi, lò luyện linh dẫn dắt hồ quang điện tím nhảy múa cuộn chảy khắp kinh mạch, giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.19
 - id: item.nam_viet_km2_lac_viet_long_quan_tat_phong_ngoa
   ten: Lạc Việt Long Quân Tật Phong Ngoa
   loai: phap_khi
@@ -7233,6 +8581,12 @@
       than_phap: 3
   gia: 982
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát thanh phong nhẹ bẫng vô hình, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_canh_kim_don_huyet_kim_kinh
   ten: Thần Phong Kim Thân Chân Kinh
   loai: cong_phap
@@ -7250,8 +8604,20 @@
     chi_so:
       than_phap: 2
     khang_tam_ma: 0.016
+    ho_the: 0.07
   gia: 678
   mo_ta: Ghi chép lại bí thuật kiếm đạo thất truyền nơi bãi cọc Bạch Đằng, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: bleed
+      turns: 2
+      ratio: 0.15
+      chance: 0.63
 - id: item.nam_viet_km2_linh_dang_don_huyet_linh_ho_lo
   ten: Vạn Mộc Tẩy Tủy Đỉnh
   loai: phap_khi
@@ -7274,12 +8640,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 5
   bi_dong:
     chi_so:
       ngo_tinh: 4
+      can_cot: 3
   gia: 754
   mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_bich_ba_don_huyet_luu_van_phap
@@ -7303,14 +8670,20 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.67
+    uy: 0.82
     phi: 5
   bi_dong:
     toc_do: 0.17
     chi_so:
       dao_tam: 2
+    khi_huyet: 0.12
   gia: 830
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hơi nước lạnh mát từ long uyên, đặc biệt hữu dụng khi tu sĩ Trúc Cơ cần hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.11
 - id: item.nam_viet_km2_dia_hoa_song_mach_ngang_hoa_ngoc_an
   ten: Chu Tước Tinh Diễm Kính
   loai: phap_khi
@@ -7324,7 +8697,7 @@
   - hoa_phap
   linh_luc: 2.19
   bi_dong:
-    khi_huyet: 0.022
+    khi_huyet: 0.064
     toc_do: 0.06
   gia: 906
   mo_ta: Ẩn sâu trong từng đường nét là xích diễm hừng hực thiêu đốt; một khi kích phát liền kích phát huyết khí sôi sục trong kinh mạch, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
@@ -7346,6 +8719,7 @@
     chi_so:
       can_cot: 2
     khang_tam_ma: 0.016
+    phap_luc: 0.09
   gia: 982
   mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại đất tổ Phong Châu, khi vận hành tạo thành rèn giũa gân cốt, nhục thân cường hãn, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_loi_am_song_mach_ngang_chan_thien_kinh
@@ -7370,8 +8744,15 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.68
+    uy: 0.89
     phi: 4
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.25
   bi_dong:
     chi_so:
       than_thuc: 4
@@ -7399,13 +8780,14 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 5
   bi_dong:
     toc_do: 0.17
     chi_so:
       dao_tam: 2
+    khi_huyet: 0.12
   gia: 754
   mo_ta: Truyền thừa băng pháp bậc Trúc Cơ lưu lại dấu ấn đỉnh Tuyết Lĩnh, mỗi khi thi triển đều kéo theo vầng sáng lam nhạt tĩnh mịch vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_lac_nhan_song_mach_doc_phi_hoang_luan
@@ -7425,9 +8807,16 @@
   linh_luc: 2.19
   bi_dong:
     toc_do: 0.06
-    ho_the: 0.007
+    ho_the: 0.043
+    khi_huyet: 0.12
+    chi_so:
+      dao_tam: 3
   gia: 830
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hơi gió tự tại không vướng bụi trần quyện cùng uy thế nặng tựa Thái Sơn, giúp người tu hành vững bước Trúc Cơ và dễ dàng chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: loseHp
+    ratio: 0.04
 - id: item.nam_viet_km2_an_anh_song_mach_doc_am_anh_dien
   ten: Quỷ Ảnh Tịch Diệt Đạo Điển
   loai: cong_phap
@@ -7446,9 +8835,15 @@
     toc_do: 0.34
     chi_so:
       dao_tam: 1
+      can_cot: 3
     khi_huyet: 0.047
   gia: 906
   mo_ta: Môn công pháp mang đậm khí tức Ám vùng bãi tha ma cổ, mỗi khi thôi động liền tỏa ra sát ý lạnh lẽo ẩn sau bóng tối, giúp tu sĩ Trúc Cơ che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.08
 - id: item.nam_viet_km2_dai_dao_tam_tai_ngang_linh_quy_boi
   ten: Văn Lang Càn Khôn Tháp
   loai: phap_khi
@@ -7472,8 +8867,15 @@
       turns: 2
       ratio: 0.1
       chance: 0.65
-    uy: 0.74
+    - kind: sunder
+      turns: 2
+      ratio: 0.13
+      chance: 0.58
+    uy: 0.91
     phi: 5
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     chi_so:
       khi_van: 4
@@ -7500,8 +8902,12 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.5
+    uy: 0.9
     phi: 4
+    bonusIf:
+      when:
+        targetDebuffs: 1
+      add: 0.24
   bi_dong:
     toc_do: 0.17
     chi_so:
@@ -7524,6 +8930,11 @@
     ho_the: 0.039
   gia: 754
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát vầng sáng ngọc lục bảo dịu mát, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.11
 - id: item.nam_viet_km2_linh_tuyen_tam_tai_doc_thuy_dao
   ten: Cửu Long Ngưng Ba Thư
   loai: cong_phap
@@ -7542,7 +8953,8 @@
     toc_do: 0.3
     chi_so:
       than_phap: 2
-    an_tuc: 7.9
+    an_tuc: 0.3
+    khi_huyet: 0.12
   gia: 830
   mo_ta: Ghi chép lại bí thuật trận pháp thất truyền nơi động Phong Nha, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_nam_minh_tam_tai_doc_hoa_ho_lo
@@ -7567,7 +8979,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 5
   bi_dong:
@@ -7576,6 +8988,11 @@
   gia: 906
   mo_ta: Mỗi lần tế xuất, hơi nóng cuồng bạo tựa dung nham theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại ngọn lửa cuồng bạo, thiêu đốt vạn vật đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.19
 - id: item.nam_viet_km2_tan_vien_tam_tai_doc_tran_nhac_quyet
   ten: Địa Mạch Cố Thủ Chú
   loai: cong_phap
@@ -7603,12 +9020,13 @@
       turns: 2
       ratio: 0.1
       chance: 0.65
-    uy: 0.74
+    uy: 0.86
     phi: 5
   bi_dong:
     toc_do: 0.17
     chi_so:
       can_cot: 2
+    khi_huyet: 0.12
   gia: 982
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang uy thế nặng tựa Thái Sơn quyện cùng khí tức kim thạch vang vọng, đặc biệt hữu dụng khi tu sĩ Trúc Cơ cần hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_chan_thien_khuc_xich_kinh_loi_co
@@ -7629,6 +9047,12 @@
       than_thuc: 3
   gia: 678
   mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền nổ tung giữa không trung tạo nên chấn động kinh hồn, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': detonate
+    do: damage
+    base: taken
+    ratio: 0.22
+    to: target
 - id: item.nam_viet_km2_ngoc_tuyet_khuc_xich_thai_am_phap
   ten: Tịch Tuyết Băng Kính Thư
   loai: cong_phap
@@ -7646,6 +9070,7 @@
     toc_do: 0.3
     chi_so:
       can_cot: 1
+      dao_tam: 3
     ho_the: 0.026
   gia: 754
   mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại hàn đàm Bắc Bộ, khi vận hành tạo thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
@@ -7671,11 +9096,12 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.68
+    uy: 0.87
     phi: 4
   bi_dong:
     chi_so:
       than_phap: 4
+      dao_tam: 3
   gia: 830
   mo_ta: Khí vận Phong thuần khiết ngưng tụ thành khối cổ ngọc, vừa giúp ngưng tụ thần thức sơ khai, vừa có thể khiến chiêu thức trở nên biến ảo khôn lường lúc lâm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_quy_coc_tu_tuong_phuong_am_hon_quyet
@@ -7699,7 +9125,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
@@ -7708,6 +9134,11 @@
       than_thuc: 2
   gia: 906
   mo_ta: Truyền thừa âm hồn bậc Trúc Cơ lưu lại dấu ấn rừng tràm U Minh Hạ, mỗi khi thi triển đều kéo theo u minh quỷ khí âm trầm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.08
 - id: item.nam_viet_km2_quy_nhat_tu_tuong_phuong_dao_phu
   ten: Quy Nhất Tứ Tượng Phương Đạo Phù
   loai: phap_khi
@@ -7724,8 +9155,14 @@
   bi_dong:
     chi_so:
       khi_van: 3
+      dao_tam: 3
+    khi_huyet: 0.12
   gia: 982
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh sáng thuần túy chưa phân âm dương, giúp người tu hành vững bước Trúc Cơ và dễ dàng lấp đầy khoảng trống tinh thần và củng cố căn cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': kill
+    do: bloodDrain
+    ratio: 0.12
 - id: item.nam_viet_km2_tich_lich_kim_tu_tuong_phuong_kiem_quyet
   ten: Tích Lịch Kim Tứ Tượng Phương Kiếm Quyết
   loai: cong_phap
@@ -7744,6 +9181,8 @@
     chi_so:
       than_phap: 2
     khang_tam_ma: 0.016
+    vu_khi_uy:
+      kiem: 0.08
   gia: 678
   mo_ta: Thanh linh kiếm mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi động liền tỏa ra ánh bạc sắc lạnh thấu xương, giúp tu sĩ Trúc Cơ tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_doc_dang_thong_thien_truc_duoc_dinh
@@ -7769,7 +9208,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
@@ -7777,6 +9216,12 @@
       ngo_tinh: 6
   gia: 754
   mo_ta: Tương truyền xuất thế từ rừng lim Yên Tử, bên trong ẩn chứa hương thảo mộc thanh khiết quyện cùng sóng ngầm cuộn xiết dưới đáy sâu; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_thanh_khe_thong_thien_truc_hai_dien
   ten: Thanh Khê Thông Thiên Trực Hải Điển
   loai: cong_phap
@@ -7798,12 +9243,14 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.53
+    uy: 0.82
     phi: 5
   bi_dong:
     toc_do: 0.23
     chi_so:
       dao_tam: 2
+      ngo_tinh: 3
+    phap_luc: 0.09
   gia: 830
   mo_ta: Lấy tinh túy trận pháp làm cốt lõi, môn công pháp dẫn dắt sóng ngầm cuộn xiết dưới đáy sâu cuộn chảy khắp kinh mạch, tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_quang_minh_thong_thien_truc_liet_hoa_phien
@@ -7820,6 +9267,9 @@
   linh_luc: 2
   bi_dong:
     khi_huyet: 0.077
+    toc_do: 0.22
+    chi_so:
+      khi_van: 3
   gia: 906
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tia lửa vàng rực cháy giữa tầng không, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_hau_tho_thanh_long_trao_hau_tho_phap
@@ -7840,8 +9290,14 @@
     chi_so:
       can_cot: 2
     khang_tam_ma: 0.016
-  gia: 982
+    ho_the: 0.07
+  gia: 930
   mo_ta: Ghi chép lại bí thuật thể tu thất truyền nơi đất tổ Phong Châu, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km2_thien_loi_thanh_long_trao_loi_linh_chau
   ten: U Lôi Châu
   loai: phap_khi
@@ -7864,7 +9320,10 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.54
+    - kind: empower
+      turns: 2
+      chance: 0.53
+    uy: 0.84
     phi: 5
   bi_dong:
     chi_so:
@@ -7893,9 +9352,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.3
   bi_dong:
     toc_do: 0.23
     chi_so:
@@ -7940,7 +9403,9 @@
     toc_do: 0.32
     chi_so:
       dao_tam: 1
+      khi_van: 3
     khi_huyet: 0.056
+    khang_tam_ma: 0.07
   gia: 906
   mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại bãi tha ma cổ, khi vận hành tạo thành âm khí dày đặc, nhiếp hồn đoạt phách, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_chan_nguyen_bach_ho_trao_thai_cuc_ban
@@ -7967,7 +9432,7 @@
       turns: 2
       ratio: 0.1
       chance: 0.65
-    uy: 0.78
+    uy: 0.94
     phi: 5
   bi_dong:
     chi_so:
@@ -7996,8 +9461,11 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.71
+    uy: 0.91
     phi: 5
+    bonusIf:
+      when: *id003
+      add: 0.28
   bi_dong:
     toc_do: 0.23
     chi_so:
@@ -8005,6 +9473,10 @@
   gia: 678
   mo_ta: Truyền thừa kiếm đạo bậc Trúc Cơ lưu lại dấu ấn lò rèn cổ Cổ Loa, mỗi khi thi triển đều kéo theo tinh khí Canh Kim sắc bén vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': breakShield
+    do: releaseUy
+    ratio: 0.28
 - id: item.nam_viet_km2_sinh_co_tam_hoa_tu_dinh_luc_ngoc_boi
   ten: Ngọc Trúc Sinh Cơ Lư
   loai: phap_khi
@@ -8022,6 +9494,14 @@
     ho_the: 0.039
   gia: 754
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng dòng nhựa sống cuồn cuộn, giúp người tu hành vững bước Trúc Cơ và dễ dàng ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.6
 - id: item.nam_viet_km2_cam_lo_tam_hoa_tu_dinh_tam_phap
   ten: Thủy Tinh Bích Lân Thư
   loai: cong_phap
@@ -8039,7 +9519,9 @@
     toc_do: 0.32
     chi_so:
       than_phap: 2
-    an_tuc: 7.9
+    an_tuc: 0.3
+    vu_khi_uy:
+      kiem: 0.08
   gia: 830
   mo_ta: Môn công pháp mang đậm khí tức Thủy vùng động Phong Nha, mỗi khi thôi động liền tỏa ra thủy khí trong vắt tựa ngọc lưu ly, giúp tu sĩ Trúc Cơ cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_dan_hoa_du_long_xich_tieu_kiem
@@ -8063,12 +9545,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
     chi_so:
       can_cot: 6
+      than_thuc: 3
   gia: 906
   mo_ta: Tương truyền xuất thế từ đỉnh Nam Minh, bên trong ẩn chứa tia lửa vàng rực cháy giữa tầng không; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và tôi luyện chân nguyên thuần khiết qua lò lửa hồng. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -8104,6 +9587,10 @@
       can_cot: 2
   gia: 982
   mo_ta: Lấy tinh túy thể tu làm cốt lõi, cuốn chân kinh dẫn dắt ánh vàng đất ấm áp mà kiên cố cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    do: spirit
+    ratio: 0.05
 - id: item.nam_viet_km2_phu_dong_du_long_tu_dien_thoa
   ten: Phù Đổng Du Long Tử Điện Thoa
   loai: phap_khi
@@ -8122,8 +9609,16 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-  gia: 678
+  gia: 640
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hồ quang điện tím nhảy múa quyện cùng địa mạch cuộn trào dưới lòng đất, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: effect
+    effect:
+      kind: sunder
+      turns: 2
+      chance: 0.55
 - id: item.nam_viet_km2_bang_ha_ban_xa_suong_tuyet_dien
   ten: Băng Hà Bàn Xà Sương Tuyết Điển
   loai: cong_phap
@@ -8142,6 +9637,8 @@
     chi_so:
       can_cot: 1
     ho_the: 0.026
+    phap_luc: 0.09
+    an_tuc: 0.09
   gia: 754
   mo_ta: Ghi chép lại bí thuật băng pháp thất truyền nơi hàn đàm Bắc Bộ, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_thanh_phong_ban_xa_phong_linh_doi
@@ -8166,7 +9663,11 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.54
+    - kind: chill
+      turns: 2
+      ratio: 0.17
+      chance: 0.54
+    uy: 0.93
     phi: 5
   bi_dong:
     chi_so:
@@ -8194,7 +9695,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
@@ -8203,6 +9704,10 @@
       than_thuc: 2
   gia: 906
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang u minh quỷ khí âm trầm, đặc biệt hữu dụng khi tu sĩ Trúc Cơ cần hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': consume
+    do: heal
+    ratio: 0.04
 - id: item.nam_viet_km2_thai_so_ngu_hanh_ky_hu_khong_kinh
   ten: Thông Thiên Thái Cực Tháp
   loai: phap_khi
@@ -8222,6 +9727,11 @@
       khi_van: 3
   gia: 982
   mo_ta: Ẩn sâu trong từng đường nét là hỗn độn nguyên khí thuần khiết; một khi kích phát liền điều hòa các luồng khí xung khắc trong cơ thể, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.19
 - id: item.nam_viet_km2_thai_bach_ngu_hanh_ky_bi_luc
   ten: Thất Sát Trảm Phách Bí Lục
   loai: cong_phap
@@ -8240,6 +9750,7 @@
     toc_do: 0.34
     chi_so:
       than_phap: 3
+      ngo_tinh: 3
     khang_tam_ma: 0.016
   gia: 678
   mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại bãi cọc Bạch Đằng, khi vận hành tạo thành đường kiếm sắc lạnh, kiếm khí tung hoành, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
@@ -8266,9 +9777,12 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
+    bonusIf:
+      when: *id004
+      add: 0.26
   bi_dong:
     chi_so:
       ngo_tinh: 7
@@ -8307,6 +9821,17 @@
       dao_tam: 3
   gia: 830
   mo_ta: Truyền thừa trận pháp bậc Trúc Cơ lưu lại dấu ấn cửu nhánh sông Cửu Long, mỗi khi thi triển đều kéo theo hơi nước lạnh mát từ long uyên quyện cùng bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.15
+      chance: 0.63
 - id: item.nam_viet_km2_thai_duong_ngu_hanh_nghich_ky_chu_tuoc_linh
   ten: Hỏa Vân Quang Hoa Kiếm
   loai: phap_khi
@@ -8323,8 +9848,15 @@
   linh_luc: 2
   bi_dong:
     khi_huyet: 0.077
+    dot_pha: 0.04
   gia: 906
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ngọn lửa Chu Tước rực rỡ, giúp người tu hành vững bước Trúc Cơ và dễ dàng nung chảy pháp khí đối phương thành tro tàn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_thach_bich_ngu_hanh_nghich_ky_dia_mach_dien
   ten: Bàn Thạch Hoàng Chung Thư
   loai: cong_phap
@@ -8346,6 +9878,12 @@
     khang_tam_ma: 0.016
   gia: 982
   mo_ta: Quả cổ chung mang đậm khí tức Thổ vùng đất tổ Phong Châu, mỗi khi thôi động liền tỏa ra uy thế nặng tựa Thái Sơn, giúp tu sĩ Trúc Cơ trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': quietTurn
+    do: momentum
+    momentum: dia
+    max: 4
+    ratio: 0.12
 - id: item.nam_viet_km2_than_tieu_linh_dinh_thien_loi_phu
   ten: Thiên Lôi Chấn Đạo Châu
   loai: phap_khi
@@ -8368,13 +9906,19 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.78
+    uy: 0.93
     phi: 5
   bi_dong:
     chi_so:
       than_thuc: 7
   gia: 678
   mo_ta: Tương truyền xuất thế từ mây đen Thần Tiêu, bên trong ẩn chứa hồ quang điện tím nhảy múa; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_bang_tam_linh_dinh_han_phach_quyet
   ten: Hàn Mai Băng Hồn Thư
   loai: cong_phap
@@ -8397,7 +9941,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
   bi_dong:
@@ -8406,6 +9950,12 @@
       dao_tam: 3
   gia: 754
   mo_ta: Lấy tinh túy băng pháp làm cốt lõi, sợi tàn hồn dẫn dắt sương giá ngưng kết không tan cuộn chảy khắp kinh mạch, đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.1
+    max: 3
 - id: item.nam_viet_km2_thien_phong_linh_dinh_vo_anh_cham
   ten: Vô Ảnh Kiếm
   loai: phap_khi
@@ -8425,6 +9975,10 @@
       than_phap: 1
   gia: 830
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát phong nhận sắc lẹm như dao cạo, khiến kình địch chao đảo trước uy thế Trúc Cơ. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': swordRelease
+    do: triggerMark
+    mark: kiem_manh
 - id: item.nam_viet_km2_am_ty_ngu_phuong_trung_cung_u_minh_kinh
   ten: Âm Ty Ngũ Phương Trung Cung U Minh Kinh
   loai: cong_phap
@@ -8444,6 +9998,7 @@
     chi_so:
       dao_tam: 1
     khi_huyet: 0.047
+    an_tuc: 0.09
   gia: 906
   mo_ta: Ghi chép lại bí thuật âm hồn thất truyền nơi bãi tha ma cổ, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước triệu hồi bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_ban_nguyen_ngu_phuong_trung_cung_vo_tuong_boi
@@ -8476,6 +10031,7 @@
   bi_dong:
     chi_so:
       khi_van: 7
+    phap_luc: 0.09
   gia: 982
   mo_ta: Mỗi lần tế xuất, hỗn độn nguyên khí thuần khiết theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại nét vẽ chu sa dẫn động thiên địa linh khí đầy uy lực. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_bach_kim_ngu_phuong_trung_cung_tam_phap
@@ -8509,6 +10065,10 @@
       than_phap: 3
   gia: 678
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang khí tức kim thạch vang vọng, đặc biệt hữu dụng khi tu sĩ Trúc Cơ cần hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    do: releaseUy
+    ratio: 0.28
 - id: item.nam_viet_km2_bach_thao_huyen_vu_giac_thanh_tieu
   ten: Lục Trúc Dưỡng Sinh Ấn
   loai: phap_khi
@@ -8525,8 +10085,14 @@
   linh_luc: 2
   bi_dong:
     ho_the: 0.039
+    chi_so:
+      than_thuc: 3
   gia: 754
   mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền hóa giải độc chướng, hồi phục khí huyết không dứt, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    do: spirit
+    ratio: 0.05
 - id: item.nam_viet_km2_hong_ha_huyen_vu_giac_thanh_tuyen_luc
   ten: Giao Long Lưu Vân Điển
   loai: cong_phap
@@ -8545,7 +10111,10 @@
     toc_do: 0.34
     chi_so:
       than_phap: 3
-    an_tuc: 7.9
+      khi_van: 3
+    an_tuc: 0.3
+    vu_khi_uy:
+      kiem: 0.08
   gia: 830
   mo_ta: Tinh hoa hệ Thủy kết tụ qua năm tháng tại động Phong Nha, khi vận hành tạo thành phù văn trận đồ liên hoàn, khống chế cục diện, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_hoa_lan_huyen_vu_giac_dan_lo
@@ -8570,7 +10139,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
   bi_dong:
@@ -8579,6 +10148,10 @@
   gia: 906
   mo_ta: Khí vận Hỏa thuần khiết ngưng tụ thành cây phương kích, vừa giúp ngưng tụ thần thức sơ khai, vừa có thể tôi luyện chân nguyên thuần khiết qua lò lửa hồng lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
+  net:
+  - 'on': cast
+    do: nextUy
+    ratio: 0.2
 - id: item.nam_viet_km2_son_nhac_truong_long_tam_quyet
   ten: Bàn Thạch Địa Mạch Đồ
   loai: cong_phap
@@ -8605,6 +10178,13 @@
       chance: 0.65
     uy: 0.84
     phi: 5
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.29
   bi_dong:
     toc_do: 0.31
     chi_so:
@@ -8627,8 +10207,16 @@
   bi_dong:
     chi_so:
       than_thuc: 3
-  gia: 678
+  gia: 660
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng luồng điện mang sức hủy diệt kinh người, giúp người tu hành vững bước Trúc Cơ và dễ dàng phá vỡ huyễn cảnh và trấn nhiếp tà ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.11
+  - 'on': detonate
+    do: momentum
+    momentum: kiem
 - id: item.nam_viet_km2_han_nguc_truong_long_han_tam_quyet
   ten: Huyền Băng Lãnh Tuyết Chú
   loai: cong_phap
@@ -8651,6 +10239,10 @@
     ho_the: 0.026
   gia: 754
   mo_ta: Bài mật chú mang đậm khí tức Băng vùng hàn đàm Bắc Bộ, mỗi khi thôi động liền tỏa ra bông tuyết trắng xóa lạnh lẽo quyện cùng huyết quang mờ ảo lúc ẩn lúc hiện, giúp tu sĩ Trúc Cơ đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': steal
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km2_bach_hac_thien_tru_lac_nhan_tieu
   ten: Bạch Hạc Thiên Trụ Lạc Nhạn Tiêu
   loai: phap_khi
@@ -8674,7 +10266,7 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.78
+    uy: 0.93
     phi: 5
   bi_dong:
     chi_so:
@@ -8682,6 +10274,11 @@
   gia: 830
   mo_ta: Tương truyền xuất thế từ gió Lào Trường Sơn, bên trong ẩn chứa khí tức phiêu diêu tựa cánh hạc; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và khiến chiêu thức trở nên biến ảo khôn lường. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
+  net:
+  - 'on': shieldBroken
+    do: effect
+    to: foes
+    effect: *id005
 - id: item.nam_viet_km2_huyet_nguyet_thien_tru_cuu_u_phap
   ten: Huyết Nguyệt Thiên Trụ Cửu U Pháp
   loai: cong_phap
@@ -8704,7 +10301,7 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
   bi_dong:
@@ -8713,6 +10310,17 @@
       than_thuc: 3
   gia: 906
   mo_ta: Lấy tinh túy âm hồn làm cốt lõi, bí pháp dẫn dắt huyết quang mờ ảo lúc ẩn lúc hiện cuộn chảy khắp kinh mạch, tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: decay
+      turns: 2
+      ratio: 0.15
+      chance: 0.61
 - id: item.nam_viet_km2_tich_tinh_thien_tru_chan_nguyen_dinh
   ten: Tịch Tĩnh Thiên Trụ Chân Nguyên Đỉnh
   loai: phap_khi
@@ -8730,8 +10338,14 @@
   bi_dong:
     chi_so:
       khi_van: 3
-  gia: 982
+      than_phap: 3
+  gia: 930
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát luồng chân nguyên dung hòa vạn vật, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km2_sac_ben_ngu_mach_lien_chau_chan_quyet
   ten: Sắc Bén Ngũ Mạch Liên Châu Chân Quyết
   loai: cong_phap
@@ -8749,8 +10363,13 @@
     chi_so:
       than_phap: 3
     khang_tam_ma: 0.016
-  gia: 678
+  gia: 640
   mo_ta: Ghi chép lại bí thuật kiếm đạo thất truyền nơi bãi cọc Bạch Đằng, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.1
 - id: item.nam_viet_km2_duoc_vuong_ngu_mach_lien_chau_huong_lu
   ten: Dược Vương Ngũ Mạch Liên Châu Hương Lư
   loai: phap_khi
@@ -8772,14 +10391,24 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
+    bonusIf:
+      when:
+        selfHpBelow: 0.4
+      add: 0.21
   bi_dong:
     chi_so:
       ngo_tinh: 7
-  gia: 754
+      dao_tam: 3
+  gia: 720
   mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    own: true
+    do: spirit
+    ratio: 0.1
 - id: item.nam_viet_km2_han_giang_ngu_mach_lien_chau_thuy_kinh
   ten: Hàn Giang Ngũ Mạch Liên Châu Thủy Kinh
   loai: cong_phap
@@ -8803,6 +10432,9 @@
       chance: 0.7
     uy: 0.77
     phi: 5
+    bonusIf:
+      when: *id004
+      add: 0.26
   bi_dong:
     toc_do: 0.31
     chi_so:
@@ -8829,6 +10461,14 @@
     khi_huyet: 0.077
   gia: 906
   mo_ta: Ẩn sâu trong từng đường nét là xích diễm hừng hực thiêu đốt; một khi kích phát liền tôi luyện chân nguyên thuần khiết qua lò lửa hồng, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.58
 - id: item.nam_viet_km2_huyen_vu_phuong_duc_ban_thach_cong
   ten: Thạch Bích Kim Thân Đồ
   loai: cong_phap
@@ -8847,9 +10487,15 @@
     toc_do: 0.34
     chi_so:
       can_cot: 3
+      dao_tam: 3
     khang_tam_ma: 0.016
-  gia: 982
+  gia: 930
   mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại đất tổ Phong Châu, khi vận hành tạo thành rèn giũa gân cốt, nhục thân cường hãn, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: shield
+    ratio: 0.1
 - id: item.nam_viet_km2_tu_dien_phuong_duc_loi_am_an
   ten: Xung Tiêu Lôi Tâm Luân
   loai: phap_khi
@@ -8873,8 +10519,11 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.78
+    uy: 0.91
     phi: 5
+    bonusIf:
+      when: *id002
+      add: 0.26
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -8902,13 +10551,14 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
   bi_dong:
     toc_do: 0.31
     chi_so:
       dao_tam: 3
+    phap_luc: 0.09
   gia: 754
   mo_ta: Truyền thừa băng pháp bậc Trúc Cơ lưu lại dấu ấn đỉnh Tuyết Lĩnh, mỗi khi thi triển đều kéo theo vầng sáng lam nhạt tĩnh mịch vang vọng đất trời. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_cuong_phong_ky_lan_giac_tat_phong_ngoa
@@ -8928,8 +10578,20 @@
     toc_do: 0.1
     chi_so:
       than_phap: 1
+    dot_pha: 0.04
   gia: 830
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng cơn lốc trắng cuộn trào giữa tầng mây, giúp người tu hành vững bước Trúc Cơ và dễ dàng chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.15
+      chance: 0.7
 - id: item.nam_viet_km2_da_hanh_ky_lan_giac_mat_dien
   ten: U Ảnh Quỷ Mị Đồ
   loai: cong_phap
@@ -8947,9 +10609,14 @@
     toc_do: 0.34
     chi_so:
       dao_tam: 1
-    khi_huyet: 0.047
-  gia: 906
+    khi_huyet: 0.049
+  gia: 860
   mo_ta: Môn công pháp mang đậm khí tức Ám vùng bãi tha ma cổ, mỗi khi thôi động liền tỏa ra huyết quang mờ ảo lúc ẩn lúc hiện, giúp tu sĩ Trúc Cơ hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: bloodDrain
+    ratio: 0.1
 - id: item.nam_viet_km2_luu_thuy_don_huyet_ti_thuy_chau
   ten: Bắc Hải Triều Âm Đỉnh
   loai: phap_khi
@@ -8974,13 +10641,24 @@
       turns: 2
       ratio: 0.1
       chance: 0.65
-    uy: 0.78
+    uy: 0.91
     phi: 5
   bi_dong:
     chi_so:
       dao_tam: 6
   gia: 982
   mo_ta: Tương truyền xuất thế từ sóng bạc Hồng Hà, bên trong ẩn chứa bích thủy ba đào cuồn cuộn; người bước vào cảnh giới Trúc Cơ dùng để hóa lỏng chân nguyên và tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.15
+      chance: 0.59
 - id: item.nam_viet_km2_loi_am_song_mach_ngang_than_tieu_kinh
   ten: Phù Đổng Oanh Liệt Bí Lục
   loai: cong_phap
@@ -9005,7 +10683,7 @@
       turns: 2
       ratio: 0.12
       chance: 0.7
-    uy: 0.53
+    uy: 0.86
     phi: 5
   bi_dong:
     toc_do: 0.23
@@ -9028,7 +10706,10 @@
   linh_luc: 2.19
   bi_dong:
     toc_do: 0.06
-    ho_the: 0.01
+    ho_the: 0.042
+    khi_huyet: 0.12
+    chi_so:
+      dao_tam: 3
   gia: 754
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát màn sương đen kịt nuốt chửng ánh sáng, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_luc_truc_tam_tai_ngang_linh_quyen
@@ -9047,9 +10728,14 @@
     toc_do: 0.3
     chi_so:
       than_phap: 2
-    an_tuc: 7.9
+    an_tuc: 0.3
   gia: 830
   mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi thung lũng Bách Thảo, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.19
 - id: item.nam_viet_km2_kim_thach_tam_tai_doc_tho_linh_chau
   ten: Trọng Sơn Hoàng Chung Châu
   loai: phap_khi
@@ -9072,9 +10758,12 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.91
     phi: 5
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     chi_so:
       can_cot: 4
@@ -9104,7 +10793,7 @@
       turns: 2
       ratio: 0.1
       chance: 0.65
-    uy: 0.74
+    uy: 0.87
     phi: 5
   bi_dong:
     toc_do: 0.17
@@ -9112,6 +10801,17 @@
       than_phap: 2
   gia: 982
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang phong nhận sắc lẹm như dao cạo, đặc biệt hữu dụng khi tu sĩ Trúc Cơ cần hóa lỏng chân nguyên. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.15
+      chance: 0.68
 - id: item.nam_viet_km2_vo_khuyet_thanh_long_trao_kim_chung
   ten: Canh Kim Liệt Không Qua
   loai: phap_khi
@@ -9130,6 +10830,14 @@
       than_phap: 3
   gia: 678
   mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.48
 - id: item.nam_viet_km2_liet_duong_bach_ho_trao_hoa_quyet
   ten: Lưu Hỏa Niết Bàn Thư
   loai: cong_phap
@@ -9150,6 +10858,11 @@
     ho_the: 0.026
   gia: 754
   mo_ta: Tinh hoa hệ Hỏa kết tụ qua năm tháng tại lò luyện đan Cổ Việt, khi vận hành tạo thành ngọn lửa cuồng bạo, thiêu đốt vạn vật, trợ lực đắc lực trên con đường hóa lỏng chân nguyên. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.08
 - id: item.nam_viet_km2_cuu_am_tu_tuong_phuong_han_ngoc_luan
   ten: Cửu Âm Tứ Tượng Phương Hàn Ngọc Luân
   loai: phap_khi
@@ -9174,13 +10887,18 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.73
+    uy: 0.92
     phi: 5
   bi_dong:
     chi_so:
       dao_tam: 6
   gia: 830
   mo_ta: Khí vận Băng thuần khiết ngưng tụ thành khối cổ ngọc, vừa giúp ngưng tụ thần thức sơ khai, vừa có thể phong ấn thương thế và ngăn chặn độc tố lan rộng lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.11
 - id: item.nam_viet_km2_thai_so_tam_hoa_tu_dinh_quy_nhat_dien
   ten: Ngọc Thanh Vạn Pháp Đồ
   loai: cong_phap
@@ -9202,17 +10920,16 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 0.96
     phi: 5
   bi_dong:
     toc_do: 0.23
     chi_so:
       khi_van: 2
+    phap_luc: 0.09
   gia: 906
-  mo_ta: Truyền thừa công pháp bậc Trúc Cơ lưu lại dấu ấn đất tổ Văn Lang, mỗi khi thi
-    triển đều kéo theo khí tức hư vô khó nắm bắt vang vọng đất trời. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Truyền thừa công pháp bậc Trúc Cơ lưu lại dấu ấn đất tổ Văn Lang, mỗi khi thi triển đều kéo theo khí tức hư vô khó nắm bắt vang vọng đất trời. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_cuu_long_ngu_hanh_ky_long_lan_thuan
   ten: Hồng Hà Ngưng Ba Đỉnh
   loai: phap_khi
@@ -9230,6 +10947,7 @@
   bi_dong:
     chi_so:
       dao_tam: 3
+    phap_luc: 0.09
   gia: 982
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bích thủy ba đào cuồn cuộn, giúp người tu hành vững bước Trúc Cơ và dễ dàng tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km2_chan_thien_ngu_hanh_nghich_ky_chan_loi_luc
@@ -9251,8 +10969,13 @@
     chi_so:
       than_thuc: 3
     khang_tam_ma: 0.016
+    an_tuc: 0.09
   gia: 678
   mo_ta: Lò luyện linh mang đậm khí tức Lôi vùng đèo Hải Vân sấm động, mỗi khi thôi động liền tỏa ra tiếng sấm rền vang chấn động, giúp tu sĩ Trúc Cơ giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    do: nextUy
+    ratio: 0.2
 - id: item.nam_viet_km2_da_hanh_linh_dinh_quy_dien_giap
   ten: Quỷ Ảnh Đoạn Hồn Đỉnh
   loai: phap_khi
@@ -9275,9 +10998,13 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.03
     phi: 5
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.22
   bi_dong:
     chi_so:
       than_thuc: 7
@@ -9306,7 +11033,7 @@
       turns: 2
       ratio: 0.25
       chance: 0.7
-    uy: 0.57
+    uy: 0.92
     phi: 5
   bi_dong:
     toc_do: 0.31
@@ -9314,6 +11041,12 @@
       ngo_tinh: 3
   gia: 830
   mo_ta: Lấy tinh túy đan đạo làm cốt lõi, môn công pháp dẫn dắt thanh mộc linh khí dạt dào cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': heal
+    do: extend
+    status: poison
+    turns: 1
+    to: foes
 - id: item.nam_viet_km2_thach_bich_don_huyet_thach_an
   ten: Địa Hoàng Tụ Khí Bàn
   loai: phap_khi
@@ -9327,11 +11060,17 @@
   - the
   linh_luc: 2.19
   bi_dong:
-    khi_huyet: 0.011
+    khi_huyet: 0.061
     toc_do: 0.03
-    ho_the: 0.009
+    ho_the: 0.043
+    chi_so:
+      dao_tam: 3
   gia: 906
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bức tường đá cổ kính uy nghiêm, khiến kình địch chao đảo trước uy thế Trúc Cơ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': steal
+    do: heal
+    ratio: 0.06
 - id: item.nam_viet_km2_phieu_dieu_song_mach_ngang_ngu_phong_kinh
   ten: Bạch Hạc Phi Hoa Thân Pháp
   loai: cong_phap
@@ -9353,8 +11092,20 @@
     chi_so:
       than_phap: 3
     khang_tam_ma: 0.016
+    phap_luc: 0.09
   gia: 982
   mo_ta: Ghi chép lại bí thuật ám sát thất truyền nơi đỉnh Bạch Mã, giúp người tu đạo ngưng tụ thần thức sơ khai, từng bước cuốn tung bụi mù, làm rối loạn tầm nhìn đối phương. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.15
+      chance: 0.56
 - id: item.nam_viet_km2_tich_lich_kim_khuc_xich_kim_tram
   ten: Tẩy Kiếm Tinh Mang Giáp
   loai: phap_khi
@@ -9377,8 +11128,11 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.51
+    uy: 0.96
     phi: 4
+    bonusIf:
+      when: *id003
+      add: 0.28
   bi_dong:
     chi_so:
       than_phap: 4

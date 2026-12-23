@@ -1,0 +1,206 @@
+# Linh trùng cảnh giới 4–8 & Khôi lỗi cảnh giới 6–8 — Mod Nam Việt
+
+# === LINH TRÙNG (ngu_linh.loai: [trung], cg=4..8) ===
+- id: enemy.nam_viet_trung_doc_tuyet_son_cg4
+  ten: Huyết Điệp Trường Sơn
+  loai: yeu_thu
+  chung: ma
+  ho_quai: ho_quai.trung
+  dong: huyet_trung
+  canh_gioi: 4
+  tieu_canh_gioi: 1
+  he: [moc, hoa]
+  dia_hinh: [rung_ram, son_mach]
+  chieu: [chieu.co_doc_xam_mach, chieu.huyet_chu, chieu.tat_phuong_doc_tuc]
+  dac_tinh: [hut_huyet]
+  than_phap: 18
+  ho_the: 0.08
+  ngu_linh:
+    loai: [trung]
+    do_kho: 0.72
+  mo_ta: Loài bướm cánh đỏ sẫm ẩn sâu trong rừng già Trường Sơn, phấn cánh mang độc ăn mòn kinh mạch và hút sinh khí đối thủ.
+  roi:
+    - linh_thach: 520
+    - tu_vi: 4
+    - add_item: item.co_huyet_tinh
+      if:
+        ngau_nhien: 0.4
+
+- id: enemy.nam_viet_trung_kim_giap_cuu_long_cg5
+  ten: Kim Giáp Phệ Linh Cổ
+  loai: yeu_thu
+  chung: yeu
+  ho_quai: ho_quai.trung
+  dong: kim_trung
+  canh_gioi: 5
+  tieu_canh_gioi: 1
+  he: [kim, tho]
+  dia_hinh: [di_tich, son_mach]
+  chieu: [chieu.thao_thiet_hap_linh, chieu.dong_bi_ho_than, chieu.co_quan_lien_no]
+  dac_tinh: [giap_da]
+  than_phap: 16
+  ho_the: 0.16
+  ngu_linh:
+    loai: [trung]
+    do_kho: 0.78
+  mo_ta: Cánh cứng ánh vàng rực như đồng đúc, chuyên gặm nhấm linh lực hộ thể rồi phản chấn ngược lại kẻ đánh vào mai.
+  roi:
+    - linh_thach: 1100
+    - tu_vi: 9
+    - add_item: item.hat_doc_nang
+      if:
+        ngau_nhien: 0.45
+
+- id: enemy.nam_viet_trung_u_minh_hac_ngoc_cg6
+  ten: U Minh Hắc Ngọc Trùng
+  loai: yeu_thu
+  chung: ma
+  ho_quai: ho_quai.trung
+  dong: am_trung
+  canh_gioi: 6
+  tieu_canh_gioi: 1
+  he: [am, bang]
+  dia_hinh: [di_tich, yeu_vuc]
+  chieu: [chieu.u_minh_tran_hon, chieu.bang_phach_han_quang, chieu.van_co_phe_than]
+  dac_tinh: [phan_chan]
+  than_phap: 20
+  ho_the: 0.15
+  ngu_linh:
+    loai: [trung]
+    do_kho: 0.84
+  mo_ta: Linh trùng toàn thân đen bóng như ngọc huyền, di chuyển không tiếng động trong sương lạnh, mỗi đòn đều khiến thần hồn rung chuyển.
+  roi:
+    - linh_thach: 2400
+    - tu_vi: 19
+    - add_item: item.nam_viet_yeu_dan_6
+      if:
+        ngau_nhien: 0.45
+
+- id: enemy.nam_viet_trung_thien_hoa_tam_cg7
+  ten: Thiên Hỏa Kim Tằm Mẫu
+  loai: yeu_thu
+  chung: yeu
+  ho_quai: ho_quai.trung
+  dong: hoa_trung
+  canh_gioi: 7
+  tieu_canh_gioi: 1
+  he: [hoa, loi]
+  dia_hinh: [son_mach, yeu_vuc]
+  chieu: [chieu.thao_thiet_hoa_thuc, chieu.quy_nguu_loi_de, chieu.co_lan_ho_the]
+  dac_tinh: [cuong_bao]
+  than_phap: 22
+  ho_the: 0.14
+  ngu_linh:
+    loai: [trung]
+    do_kho: 0.88
+  mo_ta: Tằm chúa sinh trưởng gần mạch núi lửa cổ, nhả ra tơ lửa cuốn chặt cả đàn địch rồi dẫn lôi đình kích nổ.
+  roi:
+    - linh_thach: 6200
+    - tu_vi: 46
+    - add_item: item.nam_viet_yeu_dan_7
+      if:
+        ngau_nhien: 0.5
+
+- id: enemy.nam_viet_trung_thai_co_linh_ngoc_cg8
+  ten: Thái Cổ Bích Ngọc Cổ Hoàng
+  loai: yeu_thu
+  chung: yeu
+  ho_quai: ho_quai.trung
+  dong: ty_trung
+  canh_gioi: 8
+  tieu_canh_gioi: 2
+  he: [moc, thuy, kim]
+  dia_hinh: [rung_ram, yeu_vuc]
+  chieu: [chieu.thanh_loan_hoi_xuan, chieu.huyen_quy_tran_hai, chieu.thao_thiet_thon_phe]
+  dac_tinh: [hut_huyet, giap_da]
+  than_phap: 25
+  ho_the: 0.18
+  ngu_linh:
+    loai: [trung]
+    do_kho: 0.92
+  mo_ta: Cổ hoàng sống qua muôn kiếp trong rừng cổ thụ Nam Hải, vỏ ngọc bích tự tái sinh, có thể thôn phệ cả linh khí lẫn huyết khí xung quanh.
+  roi:
+    - linh_thach: 16500
+    - tu_vi: 120
+    - add_item: item.nam_viet_yeu_dan_8
+      if:
+        ngau_nhien: 0.65
+
+# === KHÔI LỖI (ngu_linh.loai: [khoi_loi], cg=6..8) ===
+- id: enemy.nam_viet_khoi_loi_dong_son_cg6
+  ten: Đông Sơn Thanh Đồng Khôi
+  loai: yeu_thu
+  chung: thi
+  ho_quai: ho_quai.dong_khoi
+  canh_gioi: 6
+  tieu_canh_gioi: 1
+  he: [kim, tho]
+  tag: [khoi_loi]
+  dia_hinh: [di_tich]
+  dac_tinh: [giap_da, phan_chan]
+  chieu: [chieu.dong_quyen_oanh, chieu.dong_bi_ho_than, chieu.khoi_ti_ho_chu]
+  than_phap: 15
+  ho_the: 0.18
+  ai: da_tinh
+  ngu_linh:
+    loai: [khoi_loi]
+  hach: item.dong_khoi_hach
+  mo_ta: Chiến khôi đúc từ thanh đồng khắc hoa văn trống cổ, thân hình đồ sộ đứng chắn trước chủ, chịu đòn càng nặng càng phản lực dữ dội.
+  roi:
+    - linh_thach: 2600
+    - tu_vi: 20
+    - add_item: item.nam_viet_pp_dong_son_thu_cg6
+      if:
+        ngau_nhien: 0.16
+
+- id: enemy.nam_viet_khoi_loi_co_chien_cg7
+  ten: Bạch Đằng Cổ Chiến Khôi
+  loai: yeu_thu
+  chung: thi
+  ho_quai: ho_quai.co_chien_khoi
+  canh_gioi: 7
+  tieu_canh_gioi: 1
+  he: [kim, thuy]
+  tag: [khoi_loi]
+  dia_hinh: [di_tich]
+  dac_tinh: [giap_da, cuong_bao]
+  chieu: [chieu.co_chien_tram, chieu.dong_tien_toa, chieu.tran_nhan_trung_khai]
+  than_phap: 18
+  ho_the: 0.20
+  ai: da_tinh
+  ngu_linh:
+    loai: [khoi_loi]
+  hach: item.co_khoi_hach
+  mo_ta: Cổ khôi chế tác từ gỗ lim ngâm nước mặn và sắt nguội đáy sông, vung chiến đao nặng nghìn cân, công thủ vẹn toàn.
+  roi:
+    - linh_thach: 6500
+    - tu_vi: 50
+    - add_item: item.nam_viet_pp_bach_dang_ty_cg7
+      if:
+        ngau_nhien: 0.14
+
+- id: enemy.nam_viet_khoi_loi_thien_co_cg8
+  ten: Thăng Long Thiên Cơ Khôi
+  loai: yeu_thu
+  chung: thi
+  ho_quai: ho_quai.thien_co_khoi
+  canh_gioi: 8
+  tieu_canh_gioi: 2
+  he: [kim, loi]
+  tag: [khoi_loi]
+  dia_hinh: [di_tich]
+  dac_tinh: [giap_da, ket_tran, phan_chan]
+  chieu: [chieu.ngu_loi, chieu.lien_quan_tran, chieu.khoi_ti_ho_chu]
+  than_phap: 22
+  ho_the: 0.22
+  ai: da_tinh
+  ngu_linh:
+    loai: [khoi_loi]
+  hach: item.co_khoi_hach
+  mo_ta: Kiệt tác cơ quan bậc tối thượng ghép từ huyền thiết và trận bàn cổ, có thể tự điều tiết linh lực hộ thân và phóng ra liên hoàn lôi trận.
+  roi:
+    - linh_thach: 17500
+    - tu_vi: 130
+    - add_item: item.nam_viet_pp_thien_co_than_cg8
+      if:
+        ngau_nhien: 0.12

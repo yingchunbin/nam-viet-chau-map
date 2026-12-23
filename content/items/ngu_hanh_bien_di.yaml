@@ -12,11 +12,19 @@
   linh_luc: 1.7
   bi_dong:
     toc_do: 0.19
-    an_tuc: 10
+    an_tuc: 0.3
     chi_so:
       than_phap: 1
   gia: 230
   mo_ta: Tâm pháp ẩn thân trong đêm tối, giúp bước chân nhẹ như mèo rừng, hơi thở lẫn vào bóng cây không để lại dấu vết. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.6
 - id: item.nam_viet_nh_u_minh_thuc_anh_kinh
   ten: U Minh Thực Ảnh Kinh
   loai: cong_phap
@@ -33,7 +41,7 @@
     ten: Thực Ảnh Xâm Tâm
     phi: 16
     hoi: 1
-    uy: 0.65
+    uy: 0.72
     dang: cong
     effects:
     - kind: decay
@@ -48,7 +56,7 @@
       mark: am_anh
   bi_dong:
     toc_do: 0.357
-    an_tuc: 15
+    an_tuc: 0.3
     chi_so:
       than_thuc: 3
       than_phap: 2
@@ -85,8 +93,8 @@
       chance: 0.8
   bi_dong:
     toc_do: 1.54
-    an_tuc: 25
-    ho_the: 0.06
+    an_tuc: 0.3
+    ho_the: 0.09
     chi_so:
       than_thuc: 6
       than_phap: 4
@@ -107,7 +115,7 @@
     ten: Vô Ảnh Độc Châm
     phi: 5
     hoi: 0
-    uy: 0.75
+    uy: 0.91
     dang: cong
     effects:
     - kind: bleed
@@ -115,7 +123,7 @@
       ratio: 0.15
       chance: 0.75
   bi_dong:
-    an_tuc: 12
+    an_tuc: 0.3
     chi_so:
       than_phap: 2
   gia: 1100
@@ -149,7 +157,7 @@
       ratio: 0.16
       chance: 0.75
   bi_dong:
-    an_tuc: 18
+    an_tuc: 0.3
     toc_do: 0.35
     chi_so:
       than_phap: 4
@@ -184,9 +192,13 @@
       turns: 2
       ratio: 0.15
       chance: 0.75
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.37
   bi_dong:
-    an_tuc: 20
-    ho_the: 0.04
+    an_tuc: 0.3
+    ho_the: 0.146
     chi_so:
       than_thuc: 5
       than_phap: 4
@@ -248,7 +260,7 @@
       chance: 0.8
   bi_dong:
     toc_do: 0.35
-    ho_the: 0.021
+    ho_the: 0.037
     chi_so:
       ngo_tinh: 4
       dao_tam: 2
@@ -305,7 +317,7 @@
     ten: Băng Tiễn Xuyên Giáp
     phi: 5
     hoi: 0
-    uy: 0.73
+    uy: 0.86
     dang: cong
     effects:
     - kind: chill
@@ -313,7 +325,7 @@
       ratio: 0.15
       chance: 0.75
   bi_dong:
-    ho_the: 0.02
+    ho_the: 0.04
     chi_so:
       ngo_tinh: 2
   gia: 1080
@@ -335,7 +347,7 @@
     ten: Hàn Phong Quyển Tuyết
     phi: 16
     hoi: 1
-    uy: 0.49
+    uy: 0.81
     dang: cong
     scope: spread
     effects:
@@ -350,7 +362,7 @@
       chance: 0.8
   bi_dong:
     toc_do: 0.101
-    ho_the: 0.014
+    ho_the: 0.08
     chi_so:
       ngo_tinh: 3
       than_phap: 2
@@ -385,7 +397,7 @@
       ratio: 0.15
       chance: 0.85
   bi_dong:
-    ho_the: 0.08
+    ho_the: 0.194
     khang_tam_ma: 0.1
     chi_so:
       ngo_tinh: 5
@@ -447,7 +459,7 @@
     ten: Cuồng Phong Cửu Chuyển
     phi: 27
     hoi: 2
-    uy: 0.55
+    uy: 0.76
     dang: cong
     scope: spread
     effects:
@@ -461,7 +473,7 @@
       chance: 0.7
   bi_dong:
     toc_do: 0.336
-    ho_the: 0.015
+    ho_the: 0.034
     chi_so:
       than_phap: 5
       than_thuc: 2
@@ -495,14 +507,24 @@
       turns: 2
       count: 1
       chance: 0.8
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.41
   bi_dong:
     toc_do: 1.62
-    ho_the: 0.06
+    ho_the: 0.089
     chi_so:
       than_phap: 7
       ngo_tinh: 3
   gia: 412000
   mo_ta: Tiên kinh ngự phong tối cao, một hơi thở cuốn sạch mây mù cửu thiên, thân pháp nhanh đến mức tàn ảnh còn chưa kịp tan. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.16
+    max: 3
 - id: item.nam_viet_nh_thanh_phong_truc_tieu
   ten: Thanh Phong Trúc Tiêu
   loai: phap_khi
@@ -548,7 +570,7 @@
     ten: Tật Phong Liên Hoàn
     phi: 16
     hoi: 2
-    uy: 0.72
+    uy: 0.85
     dang: cong
     effects:
     - kind: steal
@@ -565,6 +587,17 @@
       than_phap: 4
   gia: 8900
   mo_ta: Cặp luân gió xoay tít không ngớt, ném ra vẽ thành vòng cung lượn vòng đoạt lấy khí thế của đối thủ rồi bay về tay chủ. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.18
+      chance: 0.67
 - id: item.nam_viet_nh_thien_phong_truy_anh_giap
   ten: Thiên Phong Truy Ảnh Giáp
   loai: phap_khi
@@ -594,12 +627,18 @@
       chance: 0.75
   bi_dong:
     toc_do: 0.45
-    ho_the: 0.05
+    ho_the: 0.129
     chi_so:
       than_phap: 5
       can_cot: 2
   gia: 74500
   mo_ta: Khinh giáp dát lông hạc và phong văn cổ, nhẹ tựa lông hồng mà lướt đi nhanh hơn cả tiếng sấm. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.14
+    max: 3
 - id: item.nam_viet_nh_thanh_moc_hoi_xuan_quyet
   ten: Thanh Mộc Hồi Xuân Quyết
   loai: cong_phap
@@ -625,7 +664,7 @@
       chance: 0.85
   bi_dong:
     toc_do: 0.088
-    khi_huyet: 0.022
+    khi_huyet: 0.041
     chi_so:
       ngo_tinh: 2
   gia: 240
@@ -646,7 +685,7 @@
     ten: Cổ Đằng Triền Thân
     phi: 9
     hoi: 1
-    uy: 0.67
+    uy: 0.91
     dang: cong
     effects:
     - kind: poison
@@ -659,7 +698,7 @@
       chance: 0.85
   bi_dong:
     toc_do: 0.249
-    khi_huyet: 0.039
+    khi_huyet: 0.059
     ho_the: 0.022
     chi_so:
       can_cot: 2
@@ -698,13 +737,18 @@
       chance: 0.85
   bi_dong:
     toc_do: 1.2
-    khi_huyet: 0.1
+    khi_huyet: 0.152
     ho_the: 0.06
     chi_so:
       ngo_tinh: 5
       dao_tam: 4
   gia: 87500
   mo_ta: Đạo kinh đại thành của hệ Mộc, nước nuôi cây, cây giữ đất, sinh cơ luân chuyển vô tận khiến đồng môn khó lòng gục ngã. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.13
 - id: item.nam_viet_nh_tram_huong_moc_truong
   ten: Trầm Hương Mộc Trượng
   loai: phap_khi
@@ -721,7 +765,7 @@
     ten: Thanh Đằng Kích
     phi: 5
     hoi: 0
-    uy: 0.74
+    uy: 0.96
     dang: cong
     effects:
     - kind: sunder
@@ -729,7 +773,7 @@
       ratio: 0.15
       chance: 0.7
   bi_dong:
-    khi_huyet: 0.04
+    khi_huyet: 0.062
     chi_so:
       ngo_tinh: 2
   gia: 1050
@@ -766,7 +810,7 @@
       scope: allies
       chance: 0.85
   bi_dong:
-    khi_huyet: 0.168
+    khi_huyet: 0.216
     chi_so:
       ngo_tinh: 3
       dao_tam: 2
@@ -804,8 +848,8 @@
       ratio: 0.2
       chance: 0.85
   bi_dong:
-    khi_huyet: 0.1
-    ho_the: 0.06
+    khi_huyet: 0.339
+    ho_the: 0.177
     chi_so:
       can_cot: 5
       ngo_tinh: 5
@@ -840,7 +884,7 @@
     ten: Canh Kim Phá Giáp
     phi: 5
     hoi: 0
-    uy: 0.73
+    uy: 0.81
     dang: cong
     effects:
     - kind: sunder
@@ -882,6 +926,10 @@
       turns: 2
       ratio: 0.18
       chance: 0.75
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.31
   bi_dong:
     toc_do: 1.04
     ho_the: 0.05
@@ -918,9 +966,16 @@
       turns: 3
       ratio: 0.18
       chance: 0.85
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.42
   bi_dong:
     toc_do: 1.55
-    ho_the: 0.07
+    ho_the: 0.081
     chi_so:
       than_phap: 6
       can_cot: 4
@@ -945,6 +1000,11 @@
     dang: thu
     shieldTurns: 2
     effects: []
+    bonusIf:
+      when:
+        targetStatus: chill
+        minStacks: 2
+      add: 0.26
   bi_dong:
     ho_the: 0.04
     chi_so:
@@ -968,7 +1028,7 @@
     ten: Phá Giáp Trọng Kích
     phi: 16
     hoi: 1
-    uy: 0.64
+    uy: 0.84
     dang: cong
     effects:
     - kind: shieldBreak
@@ -980,8 +1040,8 @@
       ratio: 0.15
       chance: 0.75
   bi_dong:
-    ho_the: 0.04
-    khi_huyet: 0.04
+    ho_the: 0.077
+    khi_huyet: 0.103
     chi_so:
       can_cot: 4
   gia: 9200
@@ -1016,14 +1076,29 @@
       turns: 2
       ratio: 0.16
       chance: 0.85
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.34
   bi_dong:
-    ho_the: 0.05
+    ho_the: 0.154
     chi_so:
       than_phap: 5
       than_thuc: 3
   gia: 87500
   mo_ta: Bảo kiếm đúc từ tinh kim ngậm thiên lôi, vung lên phân tách thành vạn đạo kiếm ảnh vàng rực xé gió lao đi. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.45
 - id: item.nam_viet_nh_hau_tho_tai_vat_quyet
   ten: Hậu Thổ Tái Vật Quyết
   loai: cong_phap
@@ -1043,6 +1118,10 @@
       can_cot: 2
   gia: 260
   mo_ta: Công pháp nền tảng hệ Thổ, đứng vững như núi đá phương Nam, khí huyết dồi dào khó bị đánh bật. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': kill
+    do: bloodDrain
+    ratio: 0.12
 - id: item.nam_viet_nh_hoang_lien_tran_nhac_kinh
   ten: Hoàng Liên Trấn Nhạc Kinh
   loai: cong_phap
@@ -1072,7 +1151,7 @@
       chance: 0.85
   bi_dong:
     toc_do: 0.299
-    khi_huyet: 0.046
+    khi_huyet: 0.084
     ho_the: 0.031
     chi_so:
       can_cot: 4
@@ -1109,7 +1188,7 @@
       chance: 0.8
   bi_dong:
     toc_do: 1.2
-    khi_huyet: 0.1
+    khi_huyet: 0.159
     ho_the: 0.07
     chi_so:
       can_cot: 6
@@ -1140,12 +1219,23 @@
       ratio: 0.14
       chance: 0.85
   bi_dong:
-    ho_the: 0.014
-    khi_huyet: 0.014
+    ho_the: 0.04
+    khi_huyet: 0.061
     chi_so:
       can_cot: 1
   gia: 1050
   mo_ta: Viên đá núi mài tròn khắc phù văn hộ thân, tế lên liền dựng thành vách đá chắn trước mặt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.63
 - id: item.nam_viet_nh_dong_son_dia_mau_dinh
   ten: Đông Sơn Địa Mẫu Đỉnh
   loai: phap_khi
@@ -1174,8 +1264,8 @@
       ratio: 0.2
       chance: 0.85
   bi_dong:
-    ho_the: 0.06
-    khi_huyet: 0.07
+    ho_the: 0.128
+    khi_huyet: 0.238
     chi_so:
       can_cot: 4
       dao_tam: 3
@@ -1223,8 +1313,8 @@
       scope: self
       chance: 0.85
   bi_dong:
-    ho_the: 0.08
-    khi_huyet: 0.09
+    ho_the: 0.178
+    khi_huyet: 0.347
     chi_so:
       can_cot: 6
       dao_tam: 4

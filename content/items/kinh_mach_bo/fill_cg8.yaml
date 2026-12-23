@@ -32,6 +32,12 @@
       than_thuc: 6
     toc_do: 2.86
   mo_ta: Hỗn Độn Sơ Khai Quyết là khẩu quyết tu luyện dành cho đỉnh phong Đại Thừa, mang theo đạo vận vô hình dung hợp vạn pháp quy về một mối, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Vận chuyển chiêu thức Hỗn Độn Quy Nhất, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.16
+    max: 3
 - id: item.nam_viet_km_f5_02
   ten: Thái Hư Vô Tướng Kinh
   loai: cong_phap
@@ -94,12 +100,27 @@
       turns: 2
       chance: 0.85
       ratio: 0.2
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.35
   bi_dong:
     chi_so:
       can_cot: 6
       dao_tam: 3
     toc_do: 1.62
   mo_ta: Khi thi triển Quy Nguyên Dưỡng Thần, dòng sinh khí ấm áp liền thu liễm vào nội tại để bảo toàn bản tôn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. Chính nhờ linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy cùng sự tinh diệu của Quy Nguyên Tĩnh Tức Chú mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.24
+      chance: 0.59
 - id: item.nam_viet_km_f5_04
   ten: Vô Ngã Thanh Tịnh Quyết
   loai: cong_phap
@@ -135,6 +156,11 @@
       than_phap: 5
     toc_do: 2.86
   mo_ta: Lúc kích phát Thanh Tịnh Hộ Thể, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. Chính nhờ linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy cùng sự tinh diệu của Vô Ngã Thanh Tịnh Quyết mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_05
   ten: Lưu Ly Hư Không Pháp
   loai: cong_phap
@@ -168,6 +194,12 @@
       ngo_tinh: 4
     toc_do: 2.16
   mo_ta: Lưu Ly Hư Không Pháp là bí pháp dành cho cảnh giới tiệm cận chân tiên, mang theo sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, mượn quy luật trận pháp để khống chế cục diện chiến trường. Vận chuyển chiêu thức Hư Không Trấn Ấn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': controlled
+    do: shield
+    ratio: 0.06
+    base: maxHp
+    to: self
 - id: item.nam_viet_km_f5_06
   ten: Tiên Thiên Vô Cực Chú
   loai: cong_phap
@@ -201,6 +233,11 @@
       dao_tam: 7
     toc_do: 3.63
   mo_ta: Vận chuyển chiêu thức Vô Cực Trảm Đạo, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. Chính nhờ khí tức hỗn mang thuở trời đất mới sơ khai cùng sự tinh diệu của Tiên Thiên Vô Cực Chú mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_07
   ten: Hỗn Nguyên Vô Tướng Châu
   loai: phap_khi
@@ -233,8 +270,16 @@
     chi_so:
       can_cot: 6
       dao_tam: 5
-    ho_the: 0.045
+    ho_the: 0.188
   mo_ta: Hỗn Nguyên Vô Tướng Châu là viên linh châu dành cho tu sĩ Phá Hư kỳ, mang theo sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại. Lúc kích phát Hỗn Nguyên Hộ Chủ, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.65
 - id: item.nam_viet_km_f5_08
   ten: Thái Sơ Linh Hư Ấn
   loai: phap_khi
@@ -267,8 +312,13 @@
     chi_so:
       than_thuc: 12
       khi_van: 10
-    ho_the: 0.054
+    ho_the: 0.174
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Thái Sơ Linh Hư Ấn, ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch liền bừng phát dữ dội. Vận chuyển chiêu thức Thái Sơ Định Thần, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_09
   ten: Huyền Nguyên Song Mạch Quyết
   loai: cong_phap
@@ -331,12 +381,30 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.38
   bi_dong:
     chi_so:
       than_thuc: 14
       dao_tam: 7
     toc_do: 3.63
   mo_ta: Từng đường nét trên Vô Biên Đạo Tạng Kinh đều phảng phất linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.24
+      chance: 0.67
 - id: item.nam_viet_km_f5_11
   ten: Hư Vô Quy Chân Pháp
   loai: cong_phap
@@ -365,6 +433,10 @@
       turns: 2
       chance: 0.85
       ratio: 0.2
+    bonusIf:
+      when:
+        targetHpBelow: 0.6
+      add: 0.26
   bi_dong:
     chi_so:
       can_cot: 13
@@ -399,6 +471,10 @@
       turns: 2
       chance: 0.75
       ratio: 0.16
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.39
   bi_dong:
     chi_so:
       than_phap: 14
@@ -437,6 +513,17 @@
       dao_tam: 4
     toc_do: 1.62
   mo_ta: Ẩn chứa khí tức hỗn mang thuở trời đất mới sơ khai, quyển chân kinh Tam Tài Vô Tướng Chân Kinh mượn quy luật trận pháp để khống chế cục diện chiến trường, đặc biệt phù hợp với bậc Đại Thừa. Vận chuyển chiêu thức Tam Tài Quy Nguyên, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: mark
+      turns: 2
+      ratio: 0.24
+      chance: 0.71
 - id: item.nam_viet_km_f5_14
   ten: Thông Thiên Hư Không Đạo Quyết
   loai: cong_phap
@@ -503,6 +590,7 @@
       dao_tam: 5
       than_phap: 4
     toc_do: 1.62
+    phap_luc: 0.24
   mo_ta: Từng đường nét trên Chuyển Giác Hỗn Độn Kinh đều phảng phất đạo vận vô hình dung hợp vạn pháp quy về một mối, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với cảnh giới tiệm cận chân tiên, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_16
   ten: Tứ Tượng Quy Nhất Tiên Điển
@@ -569,7 +657,10 @@
     chi_so:
       than_phap: 15
       can_cot: 9
+      ngo_tinh: 10
     toc_do: 4.23
+    vu_khi_uy:
+      kiem: 0.22
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Thái Bạch Tinh Kim Quyết, luồng kiếm khí canh kim rít lên xé gió liền bừng phát dữ dội. Vận chuyển chiêu thức Tinh Kim Xuyên Giáp, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_km_f5_18
@@ -604,6 +695,8 @@
       than_phap: 14
       dao_tam: 7
     toc_do: 3.63
+    vu_khi_uy:
+      kiem: 0.22
   mo_ta: Vận chuyển chiêu thức Đoạn Ngọc Kiếm Khí, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ luồng kiếm khí canh kim rít lên xé gió cùng sự tinh diệu của Canh Kim Đoạn Ngọc Chú mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
 - id: item.nam_viet_km_f5_19
@@ -634,6 +727,10 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.41
   bi_dong:
     chi_so:
       than_phap: 14
@@ -641,6 +738,11 @@
     toc_do: 4.23
   mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần, quyển chân kinh Bạch Đế Kim Quang Kinh chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Bạch Đế Trảm Thiên, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_20
   ten: Lưu Kim Thiết Cốt Quyết
   loai: cong_phap
@@ -707,8 +809,14 @@
       than_phap: 5
       dao_tam: 4
     toc_do: 1.62
+    vu_khi_uy:
+      kiem: 0.22
   mo_ta: Không chỉ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, Cửu Thiên Kim Qua Đạo Điển còn gợi lên kim khí ngưng tụ thành mũi nhọn sắc bén vô song khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Kim Qua Thiết Mã, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': kill
+    do: cooldown
+    n: 1
 - id: item.nam_viet_km_f5_22
   ten: Thanh Đế Trường Xuân Quyết
   loai: cong_phap
@@ -737,6 +845,9 @@
       turns: 2
       chance: 0.85
       ratio: 0.2
+    - kind: mark
+      turns: 2
+      chance: 0.8
   bi_dong:
     chi_so:
       can_cot: 15
@@ -777,6 +888,12 @@
       than_thuc: 7
     toc_do: 2.86
   mo_ta: Không chỉ ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, Ất Mộc Sinh Cơ Chú còn gợi lên dây leo linh mộc ẩn hiện theo từng nhịp thở khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Ất Mộc Phược Hồn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': heal
+    do: extend
+    status: poison
+    turns: 1
+    to: foes
 - id: item.nam_viet_km_f5_24
   ten: Cổ Thụ Bàn Căn Kinh
   loai: cong_phap
@@ -808,6 +925,7 @@
     chi_so:
       can_cot: 13
       dao_tam: 8
+      than_thuc: 10
     toc_do: 3.63
   mo_ta: Từng đường nét trên Cổ Thụ Bàn Căn Kinh đều phảng phất sức sống thanh tịnh của cổ thụ trăm năm, lấy y đạo cứu nhân, ôn dưỡng kinh mạch và phục hồi thương thế. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_25
@@ -837,12 +955,27 @@
       turns: 2
       chance: 0.75
       ratio: 0.2
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.36
   bi_dong:
     chi_so:
       than_thuc: 13
       ngo_tinh: 8
     toc_do: 3.63
   mo_ta: Từng đường nét trên Vạn Hoa Linh Độc Quyết đều phảng phất ánh lục bảo ôn hòa lan tỏa khắp kinh mạch, ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.59
 - id: item.nam_viet_km_f5_26
   ten: Thái Cổ Thanh Mộc Tiên Điển
   loai: cong_phap
@@ -871,6 +1004,10 @@
       turns: 2
       chance: 0.85
       ratio: 0.2
+    - kind: poison
+      turns: 3
+      ratio: 0.26
+      chance: 0.82
   bi_dong:
     chi_so:
       dao_tam: 5
@@ -905,12 +1042,21 @@
       turns: 2
       chance: 0.85
       ratio: 0.2
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.41
   bi_dong:
     chi_so:
       dao_tam: 15
       than_thuc: 9
     toc_do: 4.23
   mo_ta: Từng đường nét trên Nhâm Thủy Lưu Vân Quyết đều phảng phất từng giọt cam lộ trong veo gột rửa tạp chất, điều hòa khí huyết, xua tan ám thương tích tụ lâu ngày. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_28
   ten: Huyền Hải Triều Tịch Chú
   loai: cong_phap
@@ -938,6 +1084,10 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    - kind: slow
+      turns: 3
+      ratio: 0.26
+      chance: 0.79
   bi_dong:
     chi_so:
       than_thuc: 5
@@ -972,12 +1122,24 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.4
   bi_dong:
     chi_so:
       dao_tam: 13
       than_phap: 8
     toc_do: 3.63
   mo_ta: Từng đường nét trên Đông Hải Thương Lang Kinh đều phảng phất hàn lưu thấu xương ẩn dưới mặt nước tĩnh lặng, bày binh bố trận ngay trong từng đường vận chuyển linh lực. Đối với tu sĩ Phá Hư kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_30
   ten: Bích Ba Thanh Thủy Pháp
   loai: cong_phap
@@ -1006,12 +1168,21 @@
       turns: 2
       chance: 0.85
       ratio: 0.16
+    - kind: mark
+      turns: 2
+      chance: 0.83
   bi_dong:
     chi_so:
       dao_tam: 10
       can_cot: 6
     toc_do: 2.86
   mo_ta: Không chỉ lấy y đạo cứu nhân, ôn dưỡng kinh mạch và phục hồi thương thế, Bích Ba Thanh Thủy Pháp còn gợi lên từng giọt cam lộ trong veo gột rửa tạp chất khiến người chứng kiến phải kinh ngạc. Lúc kích phát Bích Ba Tĩnh Tâm, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.16
+    max: 3
 - id: item.nam_viet_km_f5_31
   ten: Thiên Hà Quy Hải Đạo Điển
   loai: cong_phap
@@ -1043,6 +1214,7 @@
       dao_tam: 5
       than_thuc: 4
     toc_do: 1.62
+    khi_huyet: 0.35
   mo_ta: Ẩn chứa từng giọt cam lộ trong veo gột rửa tạp chất, bí pháp Thiên Hà Quy Hải Đạo Điển dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, đặc biệt phù hợp với đỉnh phong Đại Thừa. Vận chuyển chiêu thức Thiên Hà Đảo Quyển, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_32
   ten: Xích Đế Viêm Dương Quyết
@@ -1072,6 +1244,13 @@
       turns: 2
       chance: 0.75
       ratio: 0.22
+    - kind: charge
+      turns: 2
+      chance: 0.79
+    bonusIf:
+      when: &id001
+        targetShield: true
+      add: 0.26
   bi_dong:
     chi_so:
       ngo_tinh: 15
@@ -1106,6 +1285,13 @@
       turns: 2
       chance: 0.75
       ratio: 0.22
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.37
   bi_dong:
     chi_so:
       ngo_tinh: 16
@@ -1146,6 +1332,11 @@
       than_phap: 6
     toc_do: 2.86
   mo_ta: Vận chuyển chiêu thức Chu Tước Dực Viêm, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. Chính nhờ ngọn địa hỏa rực cháy bừng bừng không tắt cùng sự tinh diệu của Chu Tước Phần Thiên Kinh mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_35
   ten: Hồng Liên Nghiệp Hỏa Pháp
   loai: cong_phap
@@ -1173,6 +1364,13 @@
       turns: 2
       chance: 0.75
       ratio: 0.22
+    - kind: sunder
+      turns: 3
+      ratio: 0.22
+      chance: 0.82
+    bonusIf:
+      when: *id001
+      add: 0.26
   bi_dong:
     chi_so:
       than_thuc: 5
@@ -1212,6 +1410,7 @@
       ngo_tinh: 5
       dao_tam: 4
     toc_do: 1.62
+    phap_luc: 0.24
   mo_ta: Từng đường nét trên Thái Dương Chân Hỏa Tiên Điển đều phảng phất tia hỏa tinh lấp lánh ẩn chứa sức thiêu đốt kinh người, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Đối với cảnh giới tiệm cận chân tiên, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_37
   ten: Hậu Thổ Tải Vật Quyết
@@ -1242,12 +1441,21 @@
       turns: 2
       chance: 0.85
       ratio: 0.16
+    - kind: sunder
+      turns: 3
+      ratio: 0.22
+      chance: 0.81
   bi_dong:
     chi_so:
       can_cot: 13
       dao_tam: 8
     toc_do: 3.63
   mo_ta: Hậu Thổ Tải Vật Quyết là khẩu quyết tu luyện dành cho bậc Đại Thừa, mang theo vẻ uy nghiêm bất động của bàn thạch vạn năm, bày binh bố trận ngay trong từng đường vận chuyển linh lực. Lúc kích phát Hậu Thổ Trọng Áp, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_38
   ten: Thái Sơn Trấn Nhạc Chú
   loai: cong_phap
@@ -1282,6 +1490,11 @@
       than_thuc: 8
     toc_do: 4.23
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Thái Sơn Trấn Nhạc Chú, khí thế trầm hùng vững chãi như dãy Trường Sơn liền bừng phát dữ dội. Vận chuyển chiêu thức Thái Sơn Áp Đỉnh, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.14
 - id: item.nam_viet_km_f5_39
   ten: Hoàng Long Bàn Địa Kinh
   loai: cong_phap
@@ -1310,6 +1523,10 @@
       turns: 2
       chance: 0.85
       ratio: 0.16
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.39
   bi_dong:
     chi_so:
       can_cot: 10
@@ -1375,6 +1592,10 @@
       turns: 2
       chance: 0.75
       ratio: 0.16
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.41
   bi_dong:
     chi_so:
       can_cot: 5
@@ -1408,12 +1629,27 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.34
   bi_dong:
     chi_so:
       dao_tam: 5
       than_thuc: 4
     toc_do: 1.62
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Huyền Băng Tịch Diệt Quyết còn gợi lên trận tuyết trắng xóa phủ kín một phương trời khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Tịch Diệt Hàn Mang, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.24
+      chance: 0.57
 - id: item.nam_viet_km_f5_43
   ten: Cửu U Hàn Tuyền Kinh
   loai: cong_phap
@@ -1447,6 +1683,10 @@
       than_phap: 6
     toc_do: 2.86
   mo_ta: Từng đường nét trên Cửu U Hàn Tuyền Kinh đều phảng phất từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': consume
+    do: heal
+    ratio: 0.04
 - id: item.nam_viet_km_f5_44
   ten: Tử Tiêu Thần Lôi Quyết
   loai: cong_phap
@@ -1480,6 +1720,9 @@
       ngo_tinh: 7
     toc_do: 3.63
   mo_ta: Ẩn chứa hào quang thần lôi thanh tẩy mọi uế khí trần gian, chiếc bảo đỉnh Tử Tiêu Thần Lôi Quyết chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Tử Tiêu Lôi Kích, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': controlled
+    do: keepSword
 - id: item.nam_viet_km_f5_45
   ten: Cửu Thiên Lôi Đình Kinh
   loai: cong_phap
@@ -1512,6 +1755,7 @@
       than_phap: 13
       than_thuc: 8
     toc_do: 3.63
+    phap_luc: 0.24
   mo_ta: Cửu Thiên Lôi Đình Kinh là chiếc bảo đỉnh dành cho tu sĩ Phá Hư kỳ, mang theo từng tia tử điện ngoằn ngoèo xé rách tầng mây, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Vận chuyển chiêu thức Lôi Đình Vạn Quân, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_46
   ten: Thanh Phong Độ Ảnh Quyết
@@ -1541,6 +1785,10 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    - kind: sunder
+      turns: 3
+      ratio: 0.22
+      chance: 0.79
   bi_dong:
     chi_so:
       than_phap: 16
@@ -1575,6 +1823,10 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetStatus: mark
+      add: 0.37
   bi_dong:
     chi_so:
       than_phap: 14
@@ -1613,7 +1865,9 @@
     chi_so:
       than_thuc: 6
       tam_ma: 3
+      khi_van: 10
     toc_do: 1.62
+    khi_huyet: 0.35
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, U Minh Huyền Ám Quyết còn gợi lên luồng ma khí cuộn trào khiến lòng người bất an khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Huyền Ám Thực Hồn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_49
   ten: Vĩnh Dạ Thôn Phệ Kinh
@@ -1643,12 +1897,27 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.37
   bi_dong:
     chi_so:
       than_thuc: 10
       tam_ma: 6
     toc_do: 2.86
   mo_ta: Vĩnh Dạ Thôn Phệ Kinh là quyển chân kinh dành cho đỉnh phong Đại Thừa, mang theo bóng tối thâm trầm nuốt chửng mọi thanh âm, lấy sát khí và huyết hải làm nguồn sức mạnh vô tận. Vận chuyển chiêu thức Vĩnh Dạ Mê Tung, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: decay
+      turns: 2
+      ratio: 0.24
+      chance: 0.64
 - id: item.nam_viet_km_f5_50
   ten: Cửu Chuyển Đan Tâm Quyết
   loai: cong_phap
@@ -1677,6 +1946,9 @@
       turns: 2
       chance: 0.85
       ratio: 0.2
+    - kind: empower
+      turns: 2
+      chance: 0.82
   bi_dong:
     chi_so:
       ngo_tinh: 13
@@ -1717,6 +1989,11 @@
       can_cot: 8
     toc_do: 4.23
   mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Thần Nông Linh Thảo Chú còn gợi lên hương dược thảo ngàn năm thoang thoảng dịu nhẹ khiến người chứng kiến phải kinh ngạc. Khi thi triển Linh Thảo Hồi Xuân, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_52
   ten: Thái Thượng Luyện Đan Kinh
   loai: cong_phap
@@ -1750,6 +2027,14 @@
       dao_tam: 8
     toc_do: 3.63
   mo_ta: Không chỉ kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư, Thái Thượng Luyện Đan Kinh còn gợi lên hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân khiến người chứng kiến phải kinh ngạc. Vận chuyển chiêu thức Tam Muội Đan Diễm, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, thiêu đốt kinh mạch đối phương trong biển lửa âm ỉ không dứt. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.61
 - id: item.nam_viet_km_f5_53
   ten: Tiên Đỉnh Dưỡng Nguyên Đồ
   loai: cong_phap
@@ -1783,6 +2068,11 @@
       can_cot: 4
     toc_do: 1.62
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Tiên Đỉnh Dưỡng Nguyên Đồ, làn thanh khí thảo mộc dịu mát như sương mai liền bừng phát dữ dội. Khi thi triển Tiên Đỉnh Trường Sinh, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_54
   ten: Vạn Cổ Độc Tông Quyết
   loai: cong_phap
@@ -1810,6 +2100,13 @@
       turns: 2
       chance: 0.75
       ratio: 0.2
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.41
   bi_dong:
     chi_so:
       than_thuc: 12
@@ -1847,6 +2144,7 @@
     chi_so:
       than_thuc: 11
       tam_ma: 5
+      khi_van: 10
     toc_do: 2.86
   mo_ta: Vận chuyển chiêu thức Thiên Cổ Phệ Hồn, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ làn hắc khí u minh lạnh lẽo từ Cửu U tràn về cùng sự tinh diệu của Huyết Sát Thiên Cổ Chú mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_56
@@ -1883,6 +2181,14 @@
       tam_ma: 6
     toc_do: 2.86
   mo_ta: Ẩn chứa sát khí huyết sắc đậm đặc như đêm không trăng, quyển chân kinh U Minh Độc Long Kinh luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Vận chuyển chiêu thức Độc Long Phún Vụ, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: haste
+      turns: 1
+      chance: 0.6
 - id: item.nam_viet_km_f5_57
   ten: Thiên Chu Vạn Độc Đạo Đồ
   loai: cong_phap
@@ -1910,12 +2216,21 @@
       turns: 2
       chance: 0.75
       ratio: 0.2
+    bonusIf:
+      when:
+        targetStatus: poison
+      add: 0.42
   bi_dong:
     chi_so:
       than_thuc: 5
       ngo_tinh: 4
     toc_do: 1.62
   mo_ta: Vận chuyển chiêu thức Vạn Độc Quy Tông, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, khiến độc khí thấm sâu gặm nhấm sinh lực kẻ trúng chiêu. Chính nhờ sức sống thanh tịnh của cổ thụ trăm năm cùng sự tinh diệu của Thiên Chu Vạn Độc Đạo Đồ mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.14
 - id: item.nam_viet_km_f5_58
   ten: Thiên Ma Đoạt Phách Quyết
   loai: cong_phap
@@ -1983,6 +2298,11 @@
       than_phap: 11
     toc_do: 4.23
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Huyết Hải Tu La Chú, tro tàn và tàn lửa bay múa theo từng chiêu thức liền bừng phát dữ dội. Vận chuyển chiêu thức Tu La Huyết Trảm, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_60
   ten: Cửu U Ma Thần Kinh
   loai: cong_phap
@@ -2015,6 +2335,7 @@
     chi_so:
       tam_ma: 14
       than_thuc: 10
+      dao_tam: 10
     toc_do: 4.23
   mo_ta: Từng đường nét trên Cửu U Ma Thần Kinh đều phảng phất làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_61
@@ -2044,6 +2365,13 @@
       turns: 2
       chance: 0.75
       ratio: 0.16
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.35
   bi_dong:
     chi_so:
       tam_ma: 5
@@ -2113,6 +2441,10 @@
       turns: 2
       chance: 0.85
       ratio: 0.16
+    bonusIf:
+      when:
+        targetStatus: poison
+      add: 0.34
   bi_dong:
     chi_so:
       can_cot: 12
@@ -2147,12 +2479,26 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    - kind: slow
+      turns: 3
+      ratio: 0.26
+      chance: 0.78
+    bonusIf:
+      when: &id002
+        targetStatus: chill
+        minStacks: 2
+      add: 0.26
   bi_dong:
     chi_so:
       than_thuc: 14
       than_phap: 10
     toc_do: 4.23
   mo_ta: Vận chuyển chiêu thức Bách Thú Xung Phong, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ tiếng gió rít lạnh lẽo bên tai như lời cảnh báo cùng sự tinh diệu của Bách Thú Triều Hoàng Kinh mà tu sĩ Phá Hư kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_65
   ten: Tứ Linh Ngự Thú Tiên Đồ
   loai: cong_phap
@@ -2180,12 +2526,21 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.37
   bi_dong:
     chi_so:
       khi_van: 5
       can_cot: 4
     toc_do: 1.62
   mo_ta: Tứ Linh Ngự Thú Tiên Đồ là bức đạo đồ dành cho đỉnh phong Đại Thừa, mang theo địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, triệu hoán linh ảnh hộ chủ với uy thế kinh người. Vận chuyển chiêu thức Tứ Linh Trấn Trận, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_66
   ten: Bất Diệt Kim Cang Quyết
   loai: cong_phap
@@ -2219,6 +2574,11 @@
       dao_tam: 4
     toc_do: 2.16
   mo_ta: Ẩn chứa hậu thổ dày đặc trấn áp mọi dao động xung quanh, khẩu quyết tu luyện Bất Diệt Kim Cang Quyết lấy thân xác phàm trần đối đầu trực diện với thiên uy, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Lúc kích phát Kim Cang Bất Hoại, một tầng bình phong linh lực lập tức dựng lên thu liễm vào nội tại để bảo toàn bản tôn, hóa thành lá chắn kiên cố phản chấn mọi đòn công kích. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_67
   ten: Long Tượng Trấn Ngục Chú
   loai: cong_phap
@@ -2251,6 +2611,11 @@
       than_phap: 4
     toc_do: 2.16
   mo_ta: Vận chuyển chiêu thức Long Tượng Thần Lực, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ hào quang vàng rực tựa kim qua thiết mã cùng sự tinh diệu của Long Tượng Trấn Ngục Chú mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: shield
+    ratio: 0.2
 - id: item.nam_viet_km_f5_68
   ten: Cửu Chuyển Huyền Thể Kinh
   loai: cong_phap
@@ -2284,6 +2649,11 @@
       dao_tam: 8
     toc_do: 3.63
   mo_ta: Không chỉ tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại, Cửu Chuyển Huyền Thể Kinh còn gợi lên lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân khiến người chứng kiến phải kinh ngạc. Khi thi triển Huyền Thể Tái Tạo, dòng sinh khí ấm áp liền thu liễm vào nội tại để bảo toàn bản tôn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.14
 - id: item.nam_viet_km_f5_69
   ten: Bàn Cổ Chiến Thần Đồ
   loai: cong_phap
@@ -2310,12 +2680,21 @@
       turns: 2
       chance: 0.75
       ratio: 0.16
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.39
   bi_dong:
     chi_so:
       can_cot: 5
       than_phap: 4
     toc_do: 1.62
   mo_ta: Từng đường nét trên Bàn Cổ Chiến Thần Đồ đều phảng phất kim khí ngưng tụ thành mũi nhọn sắc bén vô song, lấy thân xác phàm trần đối đầu trực diện với thiên uy. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.31
 - id: item.nam_viet_km_f5_70
   ten: A Di Đà Tịnh Tâm Quyết
   loai: cong_phap
@@ -2346,6 +2725,7 @@
       dao_tam: 6
       can_cot: 3
     toc_do: 1.62
+    khi_huyet: 0.35
   mo_ta: A Di Đà Tịnh Tâm Quyết là khẩu quyết tu luyện dành cho bậc Đại Thừa, mang theo linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Khi thi triển Phật Quang Phổ Chiếu, dòng sinh khí ấm áp liền lan rộng che chở cho toàn thể đồng môn, tẩy sạch uế khí và khơi thông sinh cơ hồi phục thương thế. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_71
   ten: Kim Cương Hàng Ma Chú
@@ -2377,7 +2757,9 @@
     chi_so:
       dao_tam: 9
       than_thuc: 7
+      ngo_tinh: 10
     toc_do: 2.86
+    phap_luc: 0.24
   mo_ta: Vận chuyển chiêu thức Kim Cương Phục Ma, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đóng băng thân pháp khiến kẻ thù chậm chạp như lún sâu vào vũng lầy. Chính nhờ ánh kim quang sắc lạnh như sương thu cùng sự tinh diệu của Kim Cương Hàng Ma Chú mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f5_72
   ten: Đại Nhật Như Lai Kinh
@@ -2405,12 +2787,19 @@
       turns: 2
       chance: 0.75
       ratio: 0.16
+    bonusIf:
+      when: *id002
+      add: 0.26
   bi_dong:
     chi_so:
       dao_tam: 7
       can_cot: 5
     toc_do: 2.16
   mo_ta: Vận chuyển chiêu thức Như Lai Thần Chưởng, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, đánh nát hộ thể linh quang và làm suy yếu phòng ngự của địch. Chính nhờ hào quang vàng rực tựa kim qua thiết mã cùng sự tinh diệu của Đại Nhật Như Lai Kinh mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': turnStart
+    do: spirit
+    ratio: 0.05
 - id: item.nam_viet_km_f5_73
   ten: Liên Hoa Bảo Tạng Đồ
   loai: cong_phap
@@ -2470,6 +2859,13 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.4
   bi_dong:
     chi_so:
       than_phap: 8
@@ -2511,6 +2907,10 @@
     toc_do: 4.23
   mo_ta: Ẩn chứa tiếng gió rít lạnh lẽo bên tai như lời cảnh báo, đoạn mật chú Thiên Ngoại Phi Tiên Chú chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Vận chuyển chiêu thức Phi Tiên Đoạt Mệnh, thế công mãnh liệt nhắm thẳng vào yếu huyệt của một mục tiêu, kích phát tiềm năng khiến uy lực chiêu thức tăng vọt gấp bội. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': kill
+    do: cooldown
+    n: 1
 - id: item.nam_viet_km_f5_76
   ten: Vạn Kiếm Quy Tông Kinh
   loai: cong_phap
@@ -2537,6 +2937,9 @@
       turns: 2
       chance: 0.75
       ratio: 0.14
+    - kind: empower
+      turns: 2
+      chance: 0.82
   bi_dong:
     chi_so:
       than_phap: 13
@@ -2570,6 +2973,9 @@
       turns: 2
       chance: 0.75
       ratio: 0.16
+    - kind: haste
+      turns: 2
+      chance: 0.79
   bi_dong:
     chi_so:
       than_phap: 5

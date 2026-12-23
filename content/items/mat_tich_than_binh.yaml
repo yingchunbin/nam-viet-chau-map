@@ -28,13 +28,19 @@
   bi_dong:
     toc_do: 0.48
     ho_the: 0.027
-    khi_huyet: 0.033
+    khi_huyet: 0.063
     chi_so:
       than_phap: 2
       ngo_tinh: 1
   gia: 2800
   mo_ta: Mật tịch Kiếm Tông lấy thế sóng gợn không dấu vết trên mặt hồ Lục Thủy làm căn bản, kiếm ra như nước chảy mây trôi. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.11
+    max: 3
 - id: item.nam_viet_tq_luc_thuy_vo_ngan
   ten: 'Tàn Quyển: Lục Thủy Vô Ngân Kiếm Phổ'
   loai: nguyen_lieu
@@ -70,12 +76,15 @@
       turns: 2
       ratio: 0.15
       chance: 0.85
+    - kind: charge
+      turns: 2
+      chance: 0.7
     uy: 1.03
     phi: 49
   bi_dong:
     toc_do: 1.08
     ho_the: 0.056
-    khi_huyet: 0.056
+    khi_huyet: 0.12
     chi_so:
       than_phap: 5
       than_thuc: 3
@@ -120,8 +129,8 @@
     phi: 5
   bi_dong:
     toc_do: 0.33
-    ho_the: 0.015
-    khi_huyet: 0.025
+    ho_the: 0.02
+    khi_huyet: 0.046
     chi_so:
       can_cot: 1
       than_phap: 1
@@ -163,12 +172,12 @@
       turns: 2
       ratio: 0.22
       chance: 0.75
-    uy: 0.61
+    uy: 0.76
     phi: 29
   bi_dong:
     toc_do: 0.9
     ho_the: 0.039
-    khi_huyet: 0.062
+    khi_huyet: 0.103
     chi_so:
       can_cot: 4
       dao_tam: 2
@@ -208,13 +217,13 @@
     effects:
     - kind: haste
       turns: 1
-      chance: 0.9
+      chance: 0.85
     uy: 0.91
     phi: 5
   bi_dong:
     toc_do: 0.33
-    ho_the: 0.016
-    khi_huyet: 0.021
+    ho_the: 0.019
+    khi_huyet: 0.046
     chi_so:
       than_phap: 2
       khi_van: 1
@@ -261,13 +270,18 @@
   bi_dong:
     toc_do: 0.66
     ho_the: 0.033
-    khi_huyet: 0.047
+    khi_huyet: 0.082
     chi_so:
       can_cot: 3
       dao_tam: 1
   gia: 7200
   mo_ta: Côn kinh uy lực kinh người, mỗi đường côn vung lên nặng tựa núi đè, quét ngang thiên quân vạn mã. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.23
 - id: item.nam_viet_tq_doan_nhac_ban_long
   ten: 'Tàn Quyển: Đoạn Nhạc Bàn Long Côn Kinh'
   loai: nguyen_lieu
@@ -303,17 +317,22 @@
       turns: 2
       ratio: 0.15
       chance: 0.8
-    uy: 0.56
+    uy: 0.78
     phi: 17
   bi_dong:
     toc_do: 0.66
     ho_the: 0.034
-    khi_huyet: 0.041
+    khi_huyet: 0.086
     chi_so:
       can_cot: 3
       than_thuc: 1
   gia: 7600
   mo_ta: Chưởng phổ dung hợp kình lực sóng dữ Nam Hải và tiếng sấm đầu mùa, chưởng phong tung ra cuồn cuộn như rồng lượn. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.1
 - id: item.nam_viet_tq_hang_long_kinh_hai
   ten: 'Tàn Quyển: Hàng Long Kinh Hải Chưởng Phổ'
   loai: nguyen_lieu
@@ -349,13 +368,17 @@
     - kind: endure
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.05
     phi: 84
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.37
   bi_dong:
     toc_do: 1.68
     ho_the: 0.079
-    khi_huyet: 0.098
+    khi_huyet: 0.163
     chi_so:
       can_cot: 8
       dao_tam: 4
@@ -402,7 +425,7 @@
   bi_dong:
     toc_do: 0.48
     ho_the: 0.021
-    khi_huyet: 0.028
+    khi_huyet: 0.062
     chi_so:
       than_phap: 2
       than_thuc: 1
@@ -444,12 +467,12 @@
       turns: 2
       ratio: 0.15
       chance: 0.7
-    uy: 0.59
+    uy: 0.93
     phi: 9
   bi_dong:
     toc_do: 0.48
     ho_the: 0.026
-    khi_huyet: 0.026
+    khi_huyet: 0.06
     chi_so:
       than_thuc: 2
       ngo_tinh: 1
@@ -496,12 +519,18 @@
   bi_dong:
     toc_do: 1.08
     ho_the: 0.048
-    khi_huyet: 0.048
+    khi_huyet: 0.13
     chi_so:
       than_thuc: 6
       dao_tam: 3
   gia: 62000
   mo_ta: Tuyệt học âm luật dẫn động thủy triều tâm cảnh, một khúc cất lên có thể nhiếp phục thần hồn cường địch. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.14
+    max: 3
 - id: item.nam_viet_tq_trieu_tich_nhiep_hon
   ten: 'Tàn Quyển: Triều Tịch Nhiếp Hồn Âm'
   loai: nguyen_lieu
@@ -543,12 +572,19 @@
   bi_dong:
     toc_do: 2.64
     ho_the: 0.08
-    khi_huyet: 0.08
+    khi_huyet: 0.2
     chi_so:
       ngo_tinh: 10
       than_thuc: 8
+    phap_luc: 0.24
   gia: 420000
   mo_ta: Thượng cổ kỳ thư về trận pháp, chỉ cần một niệm bố trận có thể dẫn cửu thiên thần lôi vây khốn cả Tiên nhân. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.16
+    max: 3
 - id: item.nam_viet_tq_khon_tien_toa_than
   ten: 'Tàn Quyển: Khốn Tiên Tỏa Thần Trận Phổ'
   loai: nguyen_lieu
@@ -584,11 +620,11 @@
       turns: 2
       ratio: 0.14
       chance: 0.75
-    uy: 0.72
+    uy: 0.9
     phi: 17
   bi_dong:
-    ho_the: 0.031
-    khi_huyet: 0.039
+    ho_the: 0.077
+    khi_huyet: 0.099
     chi_so:
       than_phap: 3
       dao_tam: 2
@@ -619,15 +655,24 @@
     effects: *id001
     uy: 1.03
     phi: 84
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.39
   bi_dong:
-    ho_the: 0.04
-    khi_huyet: 0.05
+    ho_the: 0.15
+    khi_huyet: 0.305
     chi_so:
       than_phap: 7
       than_thuc: 4
   gia: 145000
   mo_ta: Bảo kiếm rèn từ hàn thiết đỉnh Mẫu Sơn, kiếm ảnh như tuyết bay chém đứt cả cuồng phong lẫn hư không. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': breakShield
+    own: true
+    do: nextUy
+    ratio: 0.29
 - id: item.nam_viet_tb_xich_huyet_nghich_lan
   ten: Xích Huyết Nghịch Lân Đao
   loai: phap_khi
@@ -653,11 +698,15 @@
       turns: 2
       ratio: 0.2
       chance: 0.7
-    uy: 0.7
+    uy: 0.88
     phi: 9
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.26
   bi_dong:
-    ho_the: 0.027
-    khi_huyet: 0.033
+    ho_the: 0.056
+    khi_huyet: 0.074
     chi_so:
       can_cot: 2
       than_phap: 1
@@ -687,9 +736,13 @@
     effects: *id002
     uy: 0.61
     phi: 50
+    bonusIf:
+      when:
+        targetStatus: chill
+      add: 0.33
   bi_dong:
-    ho_the: 0.04
-    khi_huyet: 0.05
+    ho_the: 0.125
+    khi_huyet: 0.249
     chi_so:
       can_cot: 5
       than_phap: 3
@@ -725,14 +778,25 @@
     uy: 0.92
     phi: 9
   bi_dong:
-    ho_the: 0.027
-    khi_huyet: 0.033
+    ho_the: 0.056
+    khi_huyet: 0.08
     chi_so:
       can_cot: 2
       dao_tam: 1
   gia: 2400
   mo_ta: Thanh bổng đúc bằng thiết trúc trăm năm ngâm nước biển, nặng trịch mà dẻo dai, chuyên phá trận thế thủy triều. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 1
+    do: effect
+    effect:
+      kind: sunder
+      turns: 2
+      ratio: 0.16
+      chance: 0.65
 - id: item.nam_viet_tb_kim_o_phuc_ma
   ten: Kim Ô Phục Ma Côn
   loai: phap_khi
@@ -758,8 +822,8 @@
     uy: 0.79
     phi: 84
   bi_dong:
-    ho_the: 0.04
-    khi_huyet: 0.05
+    ho_the: 0.152
+    khi_huyet: 0.293
     chi_so:
       can_cot: 7
       dao_tam: 4
@@ -786,11 +850,11 @@
     he: thuy
     scope: all
     effects: *id004
-    uy: 0.56
+    uy: 0.81
     phi: 9
   bi_dong:
-    ho_the: 0.024
-    khi_huyet: 0.031
+    ho_the: 0.056
+    khi_huyet: 0.08
     chi_so:
       can_cot: 2
       than_phap: 1
@@ -819,15 +883,15 @@
     - kind: regen
       turns: 2
       ratio: 0.28
-      chance: 1.0
+      chance: 0.85
     - kind: cleanse
       count: 1
-      chance: 1.0
+      chance: 0.85
     uy: 1.05
     phi: 49
   bi_dong:
-    ho_the: 0.04
-    khi_huyet: 0.05
+    ho_the: 0.122
+    khi_huyet: 0.241
     chi_so:
       dao_tam: 5
       can_cot: 3
@@ -861,8 +925,8 @@
     uy: 0.85
     phi: 5
   bi_dong:
-    ho_the: 0.012
-    khi_huyet: 0.014
+    ho_the: 0.039
+    khi_huyet: 0.062
     chi_so:
       than_phap: 3
   gia: 780
@@ -897,8 +961,8 @@
     uy: 0.69
     phi: 29
   bi_dong:
-    ho_the: 0.036
-    khi_huyet: 0.045
+    ho_the: 0.107
+    khi_huyet: 0.206
     chi_so:
       than_phap: 5
       than_thuc: 3
@@ -925,11 +989,11 @@
     he: kim
     scope: all
     effects: *id005
-    uy: 0.59
+    uy: 0.84
     phi: 5
   bi_dong:
-    ho_the: 0.02
-    khi_huyet: 0.025
+    ho_the: 0.039
+    khi_huyet: 0.059
     chi_so:
       than_thuc: 1
       ngo_tinh: 1
@@ -959,17 +1023,25 @@
     - kind: regen
       turns: 2
       ratio: 0.25
-      chance: 1.0
+      chance: 0.85
     uy: 1.05
     phi: 28
   bi_dong:
-    ho_the: 0.036
-    khi_huyet: 0.045
+    ho_the: 0.108
+    khi_huyet: 0.208
     chi_so:
       than_thuc: 5
       dao_tam: 3
   gia: 19500
   mo_ta: Ống sáo ngọc bích trong suốt, thổi lên âm thanh thanh thoát như gió biển thổi qua rừng trúc, xoa dịu tâm ma. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': struck
+    own: true
+    do: effect
+    effect:
+      kind: reflect
+      turns: 1
+      chance: 0.47
 - id: item.nam_viet_tb_cam_thach_ngu_nhac
   ten: Cẩm Thạch Ngũ Nhạc Trận Bàn
   loai: phap_khi
@@ -994,12 +1066,12 @@
     - kind: endure
       turns: 2
       ratio: 0.22
-      chance: 1.0
+      chance: 0.85
     uy: 1.05
     phi: 17
   bi_dong:
-    ho_the: 0.031
-    khi_huyet: 0.039
+    ho_the: 0.075
+    khi_huyet: 0.103
     chi_so:
       ngo_tinh: 3
       dao_tam: 2
@@ -1030,8 +1102,8 @@
     uy: 0.93
     phi: 142
   bi_dong:
-    ho_the: 0.04
-    khi_huyet: 0.05
+    ho_the: 0.191
+    khi_huyet: 0.32
     chi_so:
       ngo_tinh: 8
       than_thuc: 6

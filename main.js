@@ -18684,24 +18684,34 @@ const createTrackCSystems = (tt) => {
           if (!pixi?.Graphics) return;
           const g = new pixi.Graphics();
           layer.addChild(g);
+          let disposed = false;
           let lastDrawKey = '';
+          let lastNavCacheKey = '';
+          let cachedTcNav = null;
+          let cachedTbNav = null;
 
           const drawRoute = () => {
-            if (g.destroyed || layer.destroyed) return;
+            if (disposed || g.destroyed || layer.destroyed) return;
             const st = safeState(ttApi ?? tt);
             const run = st?.run;
             const tc = run?.modData?.nam_viet?.thienCoLenh;
             const tb = run?.modData?.nam_viet?.tangBaoDo;
-            const resolveActiveNav = (rawNav) => {
-              if (!run || !rawNav?.targetSlotId || run.viTri === rawNav.targetSlotId) return null;
-              let nav = rawNav;
-              if (nav.fromSlotId !== run.viTri) {
-                nav = computeSafeNavRoute(ttApi ?? tt, run, nav.targetSlotId, nav.targetPlaceName ?? '') || nav;
-              }
-              return Array.isArray(nav?.path) && nav.path.length >= 2 ? nav : null;
-            };
-            const tcNav = resolveActiveNav(tc?.navRoute);
-            const tbNav = resolveActiveNav(tb?.navRoute);
+            const navRawKey = `${run?.viTri ?? ''}|${tc?.navRoute?.fromSlotId ?? ''}:${tc?.navRoute?.targetSlotId ?? ''}:${tc?.navRoute?.path?.length ?? 0}|${tb?.navRoute?.fromSlotId ?? ''}:${tb?.navRoute?.targetSlotId ?? ''}:${tb?.navRoute?.path?.length ?? 0}`;
+            if (navRawKey !== lastNavCacheKey) {
+              lastNavCacheKey = navRawKey;
+              const resolveActiveNav = (rawNav) => {
+                if (!run || !rawNav?.targetSlotId || run.viTri === rawNav.targetSlotId) return null;
+                let nav = rawNav;
+                if (nav.fromSlotId !== run.viTri) {
+                  nav = computeSafeNavRoute(ttApi ?? tt, run, nav.targetSlotId, nav.targetPlaceName ?? '') || nav;
+                }
+                return Array.isArray(nav?.path) && nav.path.length >= 2 ? nav : null;
+              };
+              cachedTcNav = resolveActiveNav(tc?.navRoute);
+              cachedTbNav = resolveActiveNav(tb?.navRoute);
+            }
+            const tcNav = cachedTcNav;
+            const tbNav = cachedTbNav;
             if (!tcNav && !tbNav) {
               if (lastDrawKey !== 'empty') {
                 lastDrawKey = 'empty';
@@ -18764,10 +18774,22 @@ const createTrackCSystems = (tt) => {
           drawRoute();
           const unsub = (ttApi?.subscribe ?? tt.subscribe)?.(drawRoute);
           const camApi = (ttApi?.map ?? tt?.map)?.cam;
-          const unsubCam = typeof camApi?.subscribe === 'function'
-            ? camApi.subscribe(drawRoute)
-            : (typeof camApi?.onChange === 'function' ? camApi.onChange(drawRoute) : null);
+          let unsubCam = null;
+          if (typeof camApi?.subscribe === 'function') {
+            unsubCam = camApi.subscribe(drawRoute);
+          } else if (typeof camApi?.onChange === 'function') {
+            // Camera.onChange trả về undefined -> gắn callback qua slot để remount thay thế ref cũ
+            camApi.__nvNavRouteCb = drawRoute;
+            if (!camApi.__nvNavRouteBound) {
+              camApi.__nvNavRouteBound = true;
+              camApi.onChange(() => {
+                try { camApi.__nvNavRouteCb?.(); } catch {}
+              });
+            }
+          }
           return () => {
+            disposed = true;
+            if (camApi && camApi.__nvNavRouteCb === drawRoute) camApi.__nvNavRouteCb = null;
             try { unsub?.(); } catch {}
             try { unsubCam?.(); } catch {}
             try { g.destroy?.(); } catch {}
@@ -22078,13 +22100,13 @@ const patchLegacyCountryRefs = (mod) => {
             }
           }
           const region = getRegionName(cx, cy, cTho, cRegionKey);
+          const dockSecretState = el.__nvDockSecretState || (el.__nvDockSecretState = { slotsRef: null, slotsSize: -1, list: [], lastKey: '', lastResult: null });
 
           const cg = nv.canhGioi ?? 0;
           const realmLabel = getRealmName(tt, cg);
 
-          let nearestSecret = null;
-          if (typeof cx === 'number' && typeof cy === 'number' && slots) {
-            let bestDist = Infinity;
+          if (slots && (slots !== dockSecretState.slotsRef || (slots.size ?? slots.length ?? -1) !== dockSecretState.slotsSize)) {
+            const idx = [];
             for (const sl of iterMap(slots)) {
               const { dd } = getSlotAndPlace(world, undefined, sl?.diaDanh ?? sl?.dia_danh);
               const loai = dd?.loai ?? sl?.loai;
@@ -22092,15 +22114,32 @@ const patchLegacyCountryRefs = (mod) => {
               const sx = dd?.x ?? sl?.x;
               const sy = dd?.y ?? sl?.y;
               if (typeof sx !== 'number' || typeof sy !== 'number') continue;
-              const d = Math.hypot(sx - cx, sy - cy);
-              if (d < bestDist) {
-                bestDist = d;
-                nearestSecret = {
-                  ten: dd?.ten ?? sl?.ten ?? 'Bí cảnh',
-                  dist: Math.round(d),
-                  cap: dd?.cap_nen ?? sl?.cap_nen,
-                };
+              idx.push({ sx, sy, ten: dd?.ten ?? sl?.ten ?? 'Bí cảnh', cap: dd?.cap_nen ?? sl?.cap_nen });
+            }
+            dockSecretState.slotsRef = slots;
+            dockSecretState.slotsSize = slots.size ?? slots.length ?? idx.length;
+            dockSecretState.list = idx;
+            dockSecretState.lastKey = '';
+            dockSecretState.lastResult = null;
+          }
+
+          let nearestSecret = null;
+          if (typeof cx === 'number' && typeof cy === 'number' && dockSecretState.list.length) {
+            const curKey = `${curId ?? ''}|${Math.round(cx)}|${Math.round(cy)}`;
+            if (curKey === dockSecretState.lastKey) {
+              nearestSecret = dockSecretState.lastResult;
+            } else {
+              let bestDist = Infinity;
+              for (let i = 0; i < dockSecretState.list.length; i++) {
+                const s = dockSecretState.list[i];
+                const d = Math.hypot(s.sx - cx, s.sy - cy);
+                if (d < bestDist) {
+                  bestDist = d;
+                  nearestSecret = { ten: s.ten, dist: Math.round(d), cap: s.cap };
+                }
               }
+              dockSecretState.lastKey = curKey;
+              dockSecretState.lastResult = nearestSecret;
             }
           }
 
@@ -22117,7 +22156,8 @@ const patchLegacyCountryRefs = (mod) => {
             const capTxt = typeof nearestSecret.cap === 'number' ? ` · Cấp ${nearestSecret.cap.toFixed(1)}` : '';
             parts.push(`Bí cảnh gần nhất: ${nearestSecret.ten} (${nearestSecret.dist} lý${capTxt})`);
           }
-          el.textContent = parts.join(' · ');
+          const nextText = parts.join(' · ');
+          if (el.textContent !== nextText) el.textContent = nextText;
         };
         draw();
         return ttApi.subscribe(draw);
@@ -22552,29 +22592,45 @@ const patchLegacyCountryRefs = (mod) => {
             }
           };
 
-          let phase = 0;
+          let lastBossSig = '';
           const redraw = () => {
             if (layer.destroyed) return;
-            gfx.clear();
             const st = safeState(ttApi ?? tt);
             const bosses = getActiveBosses(st?.run?.modData?.nam_viet?.worldBoss);
-            if (!bosses.length) {
-              mapApi?.requestRender?.();
-              return;
-            }
-            const world = getWorld(ttApi ?? tt, st);
+            const world = bosses.length ? getWorld(ttApi ?? tt, st) : null;
             const playerRealm = st?.run?.nhanVat?.canhGioi ?? 0;
-            const pulse = 1 + 0.06 * Math.sin(phase);
 
+            const resolved = [];
             for (const boss of bosses) {
               const { sl, dd } = getSlotAndPlace(world, boss.slotId, boss.diaDanhId);
               const x = dd?.x ?? sl?.x;
               const y = dd?.y ?? sl?.y;
               if (typeof x !== 'number' || typeof y !== 'number') continue;
+              resolved.push({
+                id: boss.id ?? boss.slotId ?? boss.diaDanhId ?? '',
+                x,
+                y,
+                canhGioi: boss.canhGioi ?? 0,
+                isDanger: playerRealm <= (boss.canhGioi ?? 0) - 2,
+              });
+            }
 
-              const isDanger = playerRealm <= boss.canhGioi - 2;
+            const bossSig = resolved.length
+              ? `${playerRealm}|${resolved.map((b) => `${b.id}:${b.x}:${b.y}:${b.canhGioi}:${b.isDanger ? 1 : 0}`).join(',')}`
+              : 'empty';
+            if (bossSig === lastBossSig) return;
+            lastBossSig = bossSig;
 
-              // Vầng linh khí bên ngoài (mềm, không viền tròn cứng)
+            gfx.clear();
+            if (!resolved.length) {
+              mapApi?.requestRender?.();
+              return;
+            }
+
+            for (const boss of resolved) {
+              const { x, y, isDanger } = boss;
+
+              // Vầng linh khí bên ngoài (vẽ tĩnh 1 lần khi boss thay đổi)
               const outerColor = isDanger ? 0x9e2a2b : 0xd4a024;
               const outerSteps = [
                 [120, 0.014],
@@ -22584,7 +22640,7 @@ const patchLegacyCountryRefs = (mod) => {
                 [42, 0.050],
               ];
               for (const [r, a] of outerSteps) {
-                fillSoftCircle(x, y, r * pulse, outerColor, a);
+                fillSoftCircle(x, y, r, outerColor, a);
               }
 
               // Lõi linh khí Hoàng Kim hòa tan
@@ -22595,13 +22651,13 @@ const patchLegacyCountryRefs = (mod) => {
                 [6.5, 0xfff1b8, 0.34],
               ];
               for (const [r, c, a] of innerSteps) {
-                fillSoftCircle(x, y, r * (0.97 + 0.03 * Math.cos(phase)), c, a);
+                fillSoftCircle(x, y, r, c, a);
               }
 
-              // Các hạt linh khí lơ lửng quanh tâm
+              // Các hạt linh khí tĩnh quanh tâm
               for (let i = 0; i < 6; i++) {
-                const ang = phase * 0.45 + (i * Math.PI * 2) / 6;
-                const dist = (18 + (i % 3) * 11) * pulse;
+                const ang = (i * Math.PI * 2) / 6;
+                const dist = 18 + (i % 3) * 11;
                 const mx = x + Math.cos(ang) * dist;
                 const my = y + Math.sin(ang) * dist * 0.85;
                 const mr = i % 2 === 0 ? 2.8 : 1.9;
@@ -22612,26 +22668,11 @@ const patchLegacyCountryRefs = (mod) => {
             mapApi?.requestRender?.();
           };
 
-          const ticker = ttApi?.app?.ticker ?? mapApi?.app?.ticker ?? tt?.app?.ticker;
-          let lastTickMs = 0;
-          const onTick = () => {
-            if (layer.destroyed) return;
-            const nowMs = Date.now();
-            if (nowMs - lastTickMs < 80) return;
-            lastTickMs = nowMs;
-            phase += 0.08;
-            const st = safeState(ttApi ?? tt);
-            if (getActiveBosses(st?.run?.modData?.nam_viet?.worldBoss).length) {
-              redraw();
-            }
-          };
-          if (ticker?.add) ticker.add(onTick);
-
           redraw();
           const unsub = (ttApi?.subscribe ?? tt.subscribe)?.(redraw);
           return () => {
-            if (ticker?.remove) ticker.remove(onTick);
             if (typeof unsub === 'function') unsub();
+            try { gfx.destroy?.(); } catch {}
           };
         },
       });
@@ -22700,6 +22741,109 @@ const patchLegacyCountryRefs = (mod) => {
           if (!pixi?.Assets?.load || !pixi?.Sprite) return;
 
           let destroyed = false;
+          const reliefEntries = [];
+          let lastCamKey = '';
+          let lastCx = NaN;
+          let lastCy = NaN;
+          let lastScale = NaN;
+          let rafId = null;
+          let pendingForceCull = false;
+
+          const getCamBounds = () => {
+            const cam = mapApi?.cam;
+            if (!cam) return null;
+            const scale = Math.max(0.1, Number(cam.scale ?? cam.zoom ?? 1) || 1);
+            const pad = 80 / scale;
+            // Ưu tiên cam.viewBounds() gốc: [minX, minY, maxX, maxY]
+            if (typeof cam.viewBounds === 'function') {
+              const vb = cam.viewBounds();
+              if (Array.isArray(vb) && vb.length === 4 && vb.every((n) => Number.isFinite(Number(n)))) {
+                const minX = Number(vb[0]);
+                const minY = Number(vb[1]);
+                const maxX = Number(vb[2]);
+                const maxY = Number(vb[3]);
+                return {
+                  scale,
+                  hasBounds: true,
+                  cx: minX,
+                  cy: minY,
+                  minX: minX - pad,
+                  maxX: maxX + pad,
+                  minY: minY - pad,
+                  maxY: maxY + pad,
+                };
+              }
+            }
+            // Fallback theo đúng gốc tọa độ góc trên-trái của engine gốc
+            const screen = ttApi?.app?.screen ?? mapApi?.app?.screen ?? tt?.app?.screen;
+            const vw = Number(cam.width ?? cam.viewW ?? screen?.width ?? (typeof window !== 'undefined' ? window.innerWidth : 0)) || 0;
+            const vh = Number(cam.height ?? cam.viewH ?? screen?.height ?? (typeof window !== 'undefined' ? window.innerHeight : 0)) || 0;
+            const x0 = Number(cam.x);
+            const y0 = Number(cam.y);
+            if (!Number.isFinite(x0) || !Number.isFinite(y0) || vw <= 0 || vh <= 0) {
+              return { scale, hasBounds: false, minX: -Infinity, maxX: Infinity, minY: -Infinity, maxY: Infinity, cx: 0, cy: 0 };
+            }
+            return {
+              scale,
+              hasBounds: true,
+              cx: x0,
+              cy: y0,
+              minX: x0 - pad,
+              maxX: x0 + vw / scale + pad,
+              minY: y0 - pad,
+              maxY: y0 + vh / scale + pad,
+            };
+          };
+
+          const applyCulling = (force = false) => {
+            if (destroyed || layer.destroyed || !reliefEntries.length) return;
+            const b = getCamBounds();
+            if (!b) return;
+            if (!force && b.hasBounds && Number.isFinite(lastCx) &&
+                Math.abs(b.cx - lastCx) < 12 &&
+                Math.abs(b.cy - lastCy) < 12 &&
+                Math.abs(b.scale - lastScale) < 0.03) {
+              return;
+            }
+            const camKey = b.hasBounds ? `${Math.round(b.cx)}|${Math.round(b.cy)}|${b.scale.toFixed(2)}` : `nobounds|${b.scale.toFixed(2)}`;
+            if (!force && camKey === lastCamKey) return;
+            lastCamKey = camKey;
+            lastCx = b.cx;
+            lastCy = b.cy;
+            lastScale = b.scale;
+
+            const showSmall = b.scale >= 0.55;
+            let changed = false;
+            for (let i = 0; i < reliefEntries.length; i++) {
+              const e = reliefEntries[i];
+              const vis = (!e.isSmall || showSmall) &&
+                (!b.hasBounds || (e.x >= b.minX && e.x <= b.maxX && e.y >= b.minY && e.y <= b.maxY));
+              if (e.sp.visible !== vis) {
+                e.sp.visible = vis;
+                changed = true;
+              }
+            }
+            if (changed || force) mapApi?.requestRender?.();
+          };
+
+          const scheduleCull = (force = false) => {
+            if (destroyed || layer.destroyed) return;
+            if (force) pendingForceCull = true;
+            if (typeof requestAnimationFrame === 'function') {
+              if (rafId != null) return;
+              rafId = requestAnimationFrame(() => {
+                rafId = null;
+                const f = pendingForceCull;
+                pendingForceCull = false;
+                applyCulling(f);
+              });
+            } else {
+              const f = pendingForceCull;
+              pendingForceCull = false;
+              applyCulling(f);
+            }
+          };
+
           const byPath = new Map();
           for (const pt of RELIEF_POINTS) {
             let list = byPath.get(pt.p);
@@ -22729,16 +22873,37 @@ const patchLegacyCountryRefs = (mod) => {
                   const s = pt.w / baseW;
                   if (sp.scale?.set) sp.scale.set(s, s);
                   layer.addChild(sp);
+                  reliefEntries.push({ sp, x: pt.x, y: pt.y, isSmall: pt.w < 20 });
                 }
-                mapApi?.requestRender?.();
+                scheduleCull(true);
               } catch {
                 // Bỏ qua asset lỗi đơn lẻ để không ảnh hưởng các relief khác
               }
             })
           );
 
+          const camApi = mapApi?.cam;
+          let unsubCam = null;
+          if (typeof camApi?.subscribe === 'function') {
+            unsubCam = camApi.subscribe(scheduleCull);
+          } else if (typeof camApi?.onChange === 'function') {
+            camApi.__nvReliefCullCb = scheduleCull;
+            if (!camApi.__nvReliefCullBound) {
+              camApi.__nvReliefCullBound = true;
+              camApi.onChange(() => {
+                try { camApi.__nvReliefCullCb?.(); } catch {}
+              });
+            }
+          }
+
           return () => {
             destroyed = true;
+            if (camApi && camApi.__nvReliefCullCb === scheduleCull) camApi.__nvReliefCullCb = null;
+            if (rafId != null && typeof cancelAnimationFrame === 'function') {
+              cancelAnimationFrame(rafId);
+              rafId = null;
+            }
+            try { unsubCam?.(); } catch {}
           };
         },
       });
@@ -23991,6 +24156,205 @@ const patchLegacyCountryRefs = (mod) => {
       }
     } catch {}
 
+    // === STATIC REALM_MAX = 8, DYNAMIC syncRealmCaps(cg) & UPDATE-SAFE PATCHES ===
+    const nvApplyBalanceSafe = (patch) => {
+      if (typeof mod?.setBalance !== 'function') return false;
+      try {
+        mod.setBalance(patch);
+        return true;
+      } catch {
+        return false;
+      }
+    };
+    const nvReadBalanceNum = (ns, key, fallback) => {
+      try {
+        const v = tt.core?.[`balance/${ns}`]?.[key];
+        return typeof v === 'number' && Number.isFinite(v) ? v : fallback;
+      } catch {
+        return fallback;
+      }
+    };
+    const nvGetSrc = (modulePath) => {
+      try {
+        const s = tt.src;
+        if (!s) return null;
+        if (typeof s === 'function') return s(modulePath) ?? null;
+        return s[modulePath] ?? null;
+      } catch {
+        return null;
+      }
+    };
+    const nvSafePatch = (modulePath, fnName, wrapperFactory) => {
+      try {
+        if (typeof mod?.patch !== 'function') return false;
+        const modSrc = nvGetSrc(modulePath);
+        if (!modSrc || !(fnName in modSrc)) return false;
+        mod.patch(modulePath, fnName, (orig) => {
+          const wrapped = wrapperFactory(orig);
+          return function (...args) {
+            try {
+              return wrapped.apply(this, args);
+            } catch (err) {
+              console.warn(`[mod_nam_viet] Fallback ${modulePath}.${fnName}:`, err);
+              return orig.apply(this, args);
+            }
+          };
+        });
+        return true;
+      } catch {
+        return false;
+      }
+    };
+
+    // 1. SafePatch core/balance/familiar.familiarStageExp ($C): cg=0..5 giữ nguyên gốc, cg=6..8 ngoại suy mượt x2/bậc
+    const NV_STAGE_EXP_OA = Object.freeze({ 6: 8000, 7: 16000, 8: 32000 });
+    nvSafePatch('core/balance/familiar', 'familiarStageExp', (orig) => (cg) => {
+      const n = Number(cg);
+      if (!Number.isFinite(n) || n <= 5) return orig(cg);
+      const tier = Math.min(8, Math.floor(n));
+      const base5 = Number(orig(5));
+      const mult = Number.isFinite(base5) && base5 > 0 ? base5 / 4000 : 0.3;
+      const target = NV_STAGE_EXP_OA[tier] * mult;
+      return Number.isFinite(target) && target > 0 ? target : orig(cg);
+    });
+
+    // 2. SafePatch core/familiar/familiar.aptitudeCapForRealm (eS): giữ an toàn <= 5 (theo độ dài Y4=5)
+    nvSafePatch('core/familiar/familiar', 'aptitudeCapForRealm', (orig) => (cg) => {
+      const raw = orig(cg);
+      const n = Number(cg);
+      if (!Number.isFinite(n) || n <= 5) return raw;
+      const val = Number(raw);
+      return Number.isFinite(val) ? Math.min(5, Math.max(5, val)) : 5;
+    });
+
+    const NV_BASE_REALM_CAPS = Object.freeze({
+      'combat.HO_THE_MAX': nvReadBalanceNum('combat', 'HO_THE_MAX', 0.6),
+      'combat.SHIELD_CAP_RATIO': nvReadBalanceNum('combat', 'SHIELD_CAP_RATIO', 0.6),
+      'combat.GUARD_CAPACITY': nvReadBalanceNum('combat', 'GUARD_CAPACITY', 0.3),
+      'combat.GUARD_CAPACITY_BODY': nvReadBalanceNum('combat', 'GUARD_CAPACITY_BODY', 0.4),
+      'combat.HP_CAPACITY': nvReadBalanceNum('combat', 'HP_CAPACITY', 2),
+      'combat.HP_CAPACITY_BODY': nvReadBalanceNum('combat', 'HP_CAPACITY_BODY', 3),
+      'combat.PHAP_LUC_CAPACITY': nvReadBalanceNum('combat', 'PHAP_LUC_CAPACITY', 0.5),
+      'combat.CHILL_CAP': nvReadBalanceNum('combat', 'CHILL_CAP', 0.4),
+      'combat.EFFECT_CHANCE_MAX': nvReadBalanceNum('combat', 'EFFECT_CHANCE_MAX', 0.85),
+      'combat.DETONATE_RATIO': nvReadBalanceNum('combat', 'DETONATE_RATIO', 0.8),
+      'combat.ENDURE_HEAL_MAX': nvReadBalanceNum('combat', 'ENDURE_HEAL_MAX', 0.5),
+      'breakthrough.BACKLASH_CAP': nvReadBalanceNum('breakthrough', 'BACKLASH_CAP', 0.15),
+      'breakthrough.SO_DAN_TOI_DA': nvReadBalanceNum('breakthrough', 'SO_DAN_TOI_DA', 2),
+      'familiar.FAMILIAR_BAG_MAX': nvReadBalanceNum('familiar', 'FAMILIAR_BAG_MAX', 25),
+      'familiar.FAMILIAR_FIELD_MAX': nvReadBalanceNum('familiar', 'FAMILIAR_FIELD_MAX', 5),
+      'familiar.FAMILIAR_SKILL_MAX': nvReadBalanceNum('familiar', 'FAMILIAR_SKILL_MAX', 4),
+      'familiar.FAMILIAR_PASSIVE_MAX': nvReadBalanceNum('familiar', 'FAMILIAR_PASSIVE_MAX', 4),
+      'familiar.FAMILIAR_TRAIT_MAX': nvReadBalanceNum('familiar', 'FAMILIAR_TRAIT_MAX', 3),
+      'familiar.FAMILIAR_SYNC_MAX': nvReadBalanceNum('familiar', 'FAMILIAR_SYNC_MAX', 3),
+      'familiar.SWARM_REGEN': nvReadBalanceNum('familiar', 'SWARM_REGEN', 25),
+      'intent.PUPPET_ARRAY_MAX': nvReadBalanceNum('intent', 'PUPPET_ARRAY_MAX', 3),
+      'familiar.PUPPET_PART_SHIFT_MAX': nvReadBalanceNum('familiar', 'PUPPET_PART_SHIFT_MAX', 0.3),
+      'combat.FORMATION_PER_SIDE': nvReadBalanceNum('combat', 'FORMATION_PER_SIDE', 2),
+      'combat.FORMATION_EXTRA_SLOTS': nvReadBalanceNum('combat', 'FORMATION_EXTRA_SLOTS', 1),
+      'combat.FORMATION_RAISE_MAX': nvReadBalanceNum('combat', 'FORMATION_RAISE_MAX', 2),
+      'combat.TALISMAN_BOSS_CONTROL_TURNS': nvReadBalanceNum('combat', 'TALISMAN_BOSS_CONTROL_TURNS', 1),
+    });
+    const NV_REALM_CAP_TIERS = Object.freeze({
+      6: Object.freeze({
+        'combat.HO_THE_MAX': 0.66,
+        'combat.SHIELD_CAP_RATIO': 0.70,
+        'combat.GUARD_CAPACITY': 0.35,
+        'combat.GUARD_CAPACITY_BODY': 0.46,
+        'combat.HP_CAPACITY': 2.4,
+        'combat.HP_CAPACITY_BODY': 3.5,
+        'combat.PHAP_LUC_CAPACITY': 0.60,
+        'combat.CHILL_CAP': 0.45,
+        'combat.EFFECT_CHANCE_MAX': 0.88,
+        'combat.DETONATE_RATIO': 0.90,
+        'combat.ENDURE_HEAL_MAX': 0.55,
+        'breakthrough.BACKLASH_CAP': 0.15,
+        'breakthrough.SO_DAN_TOI_DA': 2,
+        'familiar.FAMILIAR_BAG_MAX': 30,
+        'familiar.FAMILIAR_FIELD_MAX': 6,
+        'familiar.FAMILIAR_SKILL_MAX': 5,
+        'familiar.FAMILIAR_PASSIVE_MAX': 5,
+        'familiar.FAMILIAR_TRAIT_MAX': 4,
+        'familiar.FAMILIAR_SYNC_MAX': 4,
+        'familiar.SWARM_REGEN': 30,
+        'intent.PUPPET_ARRAY_MAX': 4,
+        'familiar.PUPPET_PART_SHIFT_MAX': 0.35,
+        'combat.FORMATION_PER_SIDE': 3,
+        'combat.FORMATION_EXTRA_SLOTS': 2,
+        'combat.FORMATION_RAISE_MAX': 3,
+        'combat.TALISMAN_BOSS_CONTROL_TURNS': 1,
+      }),
+      7: Object.freeze({
+        'combat.HO_THE_MAX': 0.72,
+        'combat.SHIELD_CAP_RATIO': 0.80,
+        'combat.GUARD_CAPACITY': 0.40,
+        'combat.GUARD_CAPACITY_BODY': 0.52,
+        'combat.HP_CAPACITY': 2.8,
+        'combat.HP_CAPACITY_BODY': 4.0,
+        'combat.PHAP_LUC_CAPACITY': 0.70,
+        'combat.CHILL_CAP': 0.50,
+        'combat.EFFECT_CHANCE_MAX': 0.90,
+        'combat.DETONATE_RATIO': 1.00,
+        'combat.ENDURE_HEAL_MAX': 0.60,
+        'breakthrough.BACKLASH_CAP': 0.15,
+        'breakthrough.SO_DAN_TOI_DA': 3,
+        'familiar.FAMILIAR_BAG_MAX': 35,
+        'familiar.FAMILIAR_FIELD_MAX': 6,
+        'familiar.FAMILIAR_SKILL_MAX': 5,
+        'familiar.FAMILIAR_PASSIVE_MAX': 5,
+        'familiar.FAMILIAR_TRAIT_MAX': 4,
+        'familiar.FAMILIAR_SYNC_MAX': 4,
+        'familiar.SWARM_REGEN': 35,
+        'intent.PUPPET_ARRAY_MAX': 4,
+        'familiar.PUPPET_PART_SHIFT_MAX': 0.40,
+        'combat.FORMATION_PER_SIDE': 3,
+        'combat.FORMATION_EXTRA_SLOTS': 2,
+        'combat.FORMATION_RAISE_MAX': 3,
+        'combat.TALISMAN_BOSS_CONTROL_TURNS': 2,
+      }),
+      8: Object.freeze({
+        'combat.HO_THE_MAX': 0.78,
+        'combat.SHIELD_CAP_RATIO': 0.90,
+        'combat.GUARD_CAPACITY': 0.45,
+        'combat.GUARD_CAPACITY_BODY': 0.58,
+        'combat.HP_CAPACITY': 3.2,
+        'combat.HP_CAPACITY_BODY': 4.5,
+        'combat.PHAP_LUC_CAPACITY': 0.80,
+        'combat.CHILL_CAP': 0.55,
+        'combat.EFFECT_CHANCE_MAX': 0.92,
+        'combat.DETONATE_RATIO': 1.10,
+        'combat.ENDURE_HEAL_MAX': 0.65,
+        'breakthrough.BACKLASH_CAP': 0.15,
+        'breakthrough.SO_DAN_TOI_DA': 3,
+        'familiar.FAMILIAR_BAG_MAX': 40,
+        'familiar.FAMILIAR_FIELD_MAX': 7,
+        'familiar.FAMILIAR_SKILL_MAX': 6,
+        'familiar.FAMILIAR_PASSIVE_MAX': 6,
+        'familiar.FAMILIAR_TRAIT_MAX': 5,
+        'familiar.FAMILIAR_SYNC_MAX': 5,
+        'familiar.SWARM_REGEN': 40,
+        'intent.PUPPET_ARRAY_MAX': 5,
+        'familiar.PUPPET_PART_SHIFT_MAX': 0.45,
+        'combat.FORMATION_PER_SIDE': 4,
+        'combat.FORMATION_EXTRA_SLOTS': 3,
+        'combat.FORMATION_RAISE_MAX': 4,
+        'combat.TALISMAN_BOSS_CONTROL_TURNS': 2,
+      }),
+    });
+    nvApplyBalanceSafe({ 'combat.REALM_MAX': 8 });
+    let lastCapTier = null;
+    const syncRealmCaps = (cg) => {
+      const n = Number(cg);
+      const tier = Number.isFinite(n) && n >= 6 ? Math.min(8, Math.floor(n)) : 0;
+      if (tier === lastCapTier) return false;
+      lastCapTier = tier;
+      const target = tier >= 6 ? NV_REALM_CAP_TIERS[tier] : NV_BASE_REALM_CAPS;
+      return nvApplyBalanceSafe({ ...target });
+    };
+    try {
+      syncRealmCaps(safeState(tt)?.run?.nhanVat?.canhGioi ?? 0);
+    } catch {}
+
     let lastDockCg = '__init__';
     let lastKmSeed = null;
     let lastKmLen = -1;
@@ -24004,6 +24368,9 @@ const patchLegacyCountryRefs = (mod) => {
         }
         return;
       }
+      try {
+        syncRealmCaps(nv.canhGioi ?? 0);
+      } catch {}
       try {
         if ((nv.canhGioi ?? 0) === 0 && (nv.linhCan === 'linh_can.vo' || nv.linhCan?.pham === 'vo') && !run.__nvVoLinhCanHinted) {
           run.__nvVoLinhCanHinted = true;

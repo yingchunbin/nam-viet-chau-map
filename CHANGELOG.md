@@ -9,6 +9,16 @@ Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`n
 ### Chưa phát hành
 - Không có thay đổi nào đang chờ.
 
+## [1.7.15]
+
+### Cải thiện hiệu năng & Cân bằng
+- **Giảm giật lag bản đồ trên thiết bị di động**: vẽ tĩnh vầng linh khí thủ lĩnh thế giới khi có thay đổi (không vẽ lại liên tục lúc đứng yên); ẩn chi tiết địa hình ngoài khung nhìn, gom lịch ẩn/hiện khi tải nhiều mảnh địa hình cùng lúc và thu gọn chi tiết nhỏ ở góc nhìn xa khớp chuẩn khung nhìn gốc; chống rò rỉ bộ lắng nghe khi mở lại bản đồ; ghi nhớ bí cảnh gần nhất và lộ trình chỉ đường khi kéo bản đồ.
+- **Nâng cấp chỉ số & bản sắc riêng theo 8 lối tu cho toàn bộ công pháp, pháp khí**: đưa uy lực `154` món và linh lực `98` món dưới chuẩn về đúng bậc; bổ sung chiêu thức, nội tại kích hoạt và điều kiện cộng hưởng theo đủ 8 lối tu (*Kiếm, Đốt/Kích nổ, Độc/Huyết, Hàn/Khống chế, Thể/Phản đòn, Phá giáp/Ám sát, Phù/Trận/Hạo nhiên, Trường sinh/Hồi dư*); tận dụng toàn bộ `14` dòng chỉ số bị động và `20` hiệu ứng chiến đấu đúng chuẩn hệ thống trong khi giữ mọi chỉ số dưới trần; xóa sạch tình trạng trùng khuôn cơ chế (đạt `3.507 / 3.512` kiểu khác biệt, cụm lớn nhất chỉ còn `2` món).
+- **Cân bằng lại `15` dị hỏa**: điều chỉnh sức mạnh tăng đều qua các cảnh giới (xóa nghịch lý *Huyền Băng Lãnh Hỏa* mạnh hơn *Nam Hải Tiên Diễm*), nâng giá 3 dị hỏa bậc *Hợp Thể* đang kẹt sàn và bổ sung hiệu ứng đặc trưng cho toàn bộ `15` ngọn dị hỏa.
+- **Tự động nới trần chiến đấu cho bậc cao**: giữ nguyên trần gốc ở *Phàm – Hóa Thần*, tự nâng dần hộ thể, hộ thuẫn, khí huyết, pháp lực, khống chế, kích nổ và giới hạn đan đột phá khi lên *Luyện Hư*, *Hợp Thể* và *Đại Thừa*, tự quay về mức gốc khi hạ bậc hoặc bắt đầu lượt mới.
+- **Đồng bộ trần & cân bằng thực thể phụ trợ ở 3 cảnh giới cao**: tự động nâng trần và giữ an toàn cho linh thú, ngự linh, linh trùng, khôi lỗi, trận pháp và phù lục ở *Luyện Hư*, *Hợp Thể*, *Đại Thừa* để không bị lệch nhịp khi bản gốc cập nhật.
+- **Bổ sung lực lượng chiến đấu bậc cao**: thêm `6` thiên kiêu (*Luyện Hư – Đại Thừa*), `5` linh trùng (*Nguyên Anh – Đại Thừa*), `3` khôi lỗi và `6` linh kiện khôi lỗi (*Luyện Hư – Đại Thừa*).
+
 ## [1.7.14]
 
 ### Sửa lỗi & Cân bằng

@@ -23,12 +23,16 @@
       turns: 2
       ratio: 0.14
       chance: 0.75
+    - kind: burn
+      turns: 2
+      ratio: 0.16
+      chance: 0.58
     uy: 0.96
     phi: 9
   bi_dong:
     toc_do: 0.48
     ho_the: 0.027
-    khi_huyet: 0.033
+    khi_huyet: 0.06
     chi_so:
       can_cot: 2
       dao_tam: 1
@@ -72,10 +76,14 @@
       chance: 0.8
     uy: 0.68
     phi: 17
+    bonusIf:
+      when:
+        targetStatus: poison
+      add: 0.33
   bi_dong:
     toc_do: 0.66
     ho_the: 0.034
-    khi_huyet: 0.041
+    khi_huyet: 0.082
     chi_so:
       than_phap: 3
       than_thuc: 1
@@ -119,16 +127,31 @@
       chance: 0.8
     uy: 0.71
     phi: 40
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.36
   bi_dong:
     toc_do: 1.08
     ho_the: 0.054
-    khi_huyet: 0.063
+    khi_huyet: 0.126
     chi_so:
       than_phap: 5
       than_thuc: 3
   gia: 64000
   mo_ta: Kiếm quyết lưu truyền trên đỉnh Lang Biang tuyết phủ, kiếm khí lạnh buốt cuốn theo gió đại ngàn. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetDebuffs: 2
+    do: effect
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.21
+      chance: 0.64
 - id: item.nam_viet_dm_tq_lang_biang_tuyet_kiem
   ten: 'Tàn Quyển: Lang Biang Tuyết Lĩnh Kiếm Quyết'
   loai: nguyen_lieu
@@ -169,13 +192,18 @@
   bi_dong:
     toc_do: 1.08
     ho_the: 0.053
-    khi_huyet: 0.07
+    khi_huyet: 0.128
     chi_so:
       can_cot: 5
       than_phap: 2
   gia: 66000
   mo_ta: Đao lục mô phỏng tiếng sấm dãy Trường Sơn mùa giông bão, một đao chém xuống lôi hỏa bùng nổ. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
+  net:
+  - 'on': hit
+    own: true
+    do: heal
+    ratio: 0.12
 - id: item.nam_viet_dm_tq_truong_son_loi_dao
   ten: 'Tàn Quyển: Trường Sơn Lôi Đình Đao Lục'
   loai: nguyen_lieu
@@ -217,12 +245,19 @@
   bi_dong:
     toc_do: 1.68
     ho_the: 0.08
-    khi_huyet: 0.09
+    khi_huyet: 0.148
     chi_so:
       ngo_tinh: 7
       than_thuc: 5
+      dao_tam: 9
   gia: 160000
   mo_ta: Trận đồ thượng cổ ghi chép thế đá ngầm Vạn Lý Thạch Sàng ngoài Hoàng Sa, bố trận vây khốn cường địch giữa biển khơi. [Vật phẩm Mod Nam Việt]
+  net:
+  - 'on': cast
+    own: true
+    do: stackUy
+    ratio: 0.15
+    max: 3
 - id: item.nam_viet_dm_tq_hoang_sa_thach_tran
   ten: 'Tàn Quyển: Hoàng Sa Thạch Sàng Trận Đồ'
   loai: nguyen_lieu
@@ -263,7 +298,7 @@
   bi_dong:
     toc_do: 2.64
     ho_the: 0.09
-    khi_huyet: 0.1
+    khi_huyet: 0.205
     chi_so:
       ngo_tinh: 10
       dao_tam: 8

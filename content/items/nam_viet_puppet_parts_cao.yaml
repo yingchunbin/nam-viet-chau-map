@@ -1,0 +1,104 @@
+# Linh kiện khôi lỗi bậc cao (cg=6..8) — Mod Nam Việt
+
+- id: item.nam_viet_pp_dong_son_thu_cg6
+  ten: Đông Sơn Thanh Đồng Thủ
+  loai: puppet_part
+  tag: [chi_khai_bao]
+  pham_cap: 10
+  canh_gioi: 6
+  he: [kim]
+  gia: 22000
+  part:
+    slot: head
+    line: ho_quai.dong_khoi
+    ai: guard_owner
+    shift:
+      hp: 0.18
+      speed: -0.18
+  mo_ta: Đầu khôi đúc từ thanh đồng cổ khắc hoa văn chim lạc, trong hốc mắt khắc lệnh hộ chủ kiên định, khiến khôi luôn chen lên chắn trước mọi nguy hiểm.
+
+- id: item.nam_viet_pp_dong_son_than_cg6
+  ten: Đông Sơn Cổ Văn Giáp Thân
+  loai: puppet_part
+  tag: [chi_khai_bao]
+  pham_cap: 10
+  canh_gioi: 6
+  he: [tho]
+  gia: 25000
+  part:
+    slot: body
+    line: ho_quai.dong_khoi
+    trait: phan_chan
+    shift:
+      hp: 0.25
+      speed: -0.25
+  mo_ta: Thân giáp ba lớp lót đá cổ, mặt ngoài chạm vân trống đồng; lực va chạm đập vào thân đều dội ngược lại khiến đối phương chùn tay.
+
+- id: item.nam_viet_pp_bach_dang_ty_cg7
+  ten: Bạch Đằng Thiết Mộc Tí
+  loai: puppet_part
+  tag: [chi_khai_bao]
+  pham_cap: 11
+  canh_gioi: 7
+  he: [kim, thuy]
+  gia: 68000
+  part:
+    slot: arm
+    line: ho_quai.co_chien_khoi
+    skill: chieu.co_chien_tram
+    tier: 3
+    shift:
+      dmg: 0.22
+      hp: -0.22
+  mo_ta: Cánh tay khôi ghép từ gỗ lim nghìn năm bọc sắt lạnh, bên trong giấu cơ quan phóng đao mạnh mẽ, đổi lại phần giáp vai phải chừa rãnh nên thân khôi mỏng hơn.
+
+- id: item.nam_viet_pp_bach_dang_than_cg7
+  ten: Bạch Đằng Trầm Thiết Thân
+  loai: puppet_part
+  tag: [chi_khai_bao]
+  pham_cap: 11
+  canh_gioi: 7
+  he: [tho, thuy]
+  gia: 72000
+  part:
+    slot: body
+    line: ho_quai.co_chien_khoi
+    trait: giap_da
+    shift:
+      hp: 0.28
+      speed: -0.28
+  mo_ta: Khung thân dày nặng chìm sâu trong nước xiết không lay chuyển, giúp chiến khôi đứng vững giữa mưa tên bão kiếm.
+
+- id: item.nam_viet_pp_thien_co_thu_cg8
+  ten: Thăng Long Thiên Cơ Thủ
+  loai: puppet_part
+  tag: [chi_khai_bao]
+  pham_cap: 12
+  canh_gioi: 8
+  he: [kim, loi]
+  gia: 190000
+  part:
+    slot: head
+    line: ho_quai.thien_co_khoi
+    ai: interrupt
+    shift:
+      speed: 0.20
+      hp: -0.20
+  mo_ta: Đầu khôi khảm ngọc linh tinh xảo, cảm ứng tức thời mỗi khi đối thủ tụ khí xuất chiêu để lao lên ngắt nhịp.
+
+- id: item.nam_viet_pp_thien_co_than_cg8
+  ten: Thăng Long Liên Trận Thân
+  loai: puppet_part
+  tag: [chi_khai_bao]
+  pham_cap: 12
+  canh_gioi: 8
+  he: [kim, loi]
+  gia: 220000
+  part:
+    slot: body
+    line: ho_quai.thien_co_khoi
+    trait: ket_tran
+    shift:
+      hp: 0.22
+      speed: -0.22
+  mo_ta: Lồng ngực khôi khắc sẵn trận đồ liên hoàn, khi đứng cạnh đồng đội tự nối mạch hộ thể và chia sẻ linh lực phòng ngự.
