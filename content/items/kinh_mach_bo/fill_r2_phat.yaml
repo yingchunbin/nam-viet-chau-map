@@ -306,7 +306,7 @@
     phi: 18
     bonusIf:
       when:
-        targetDebuffs: 1
+        targetDebuffs: 2
       add: 0.28
   bi_dong:
     toc_do: 0.324

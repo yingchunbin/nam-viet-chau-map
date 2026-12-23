@@ -1,3 +1,10 @@
+## v1.7.21 (2026-12-23)
+
+- Khắc phục 212 lỗi kiểm định trên 23 tệp vật phẩm:
+  - Điều chỉnh 130 điều kiện kích hoạt yêu cầu số lượng hiệu ứng bất lợi tối thiểu (89 ở nội tại, 41 ở chiêu thức) từ 1 lên 2 cho đúng quy tắc kiểm định.
+  - Bổ sung chỉ định `to: heal` cho 82 dòng thưởng theo điều kiện trên chiêu hồi phục.
+- Mở khóa lại các vật phẩm và dây chuyền phụ thuộc liên quan như Tản Viên Bạch Ngọc Bút, Cổ Loa Huyền Trận Kỳ (và bí cảnh Cổ Loa Mê Trận), cũng như bảo vật luyện đan Hoàng Kim Hóa Thần Kỳ.
+
 # Nhật ký thay đổi (Changelog)
 
 Tất cả các thay đổi đáng chú ý của mod **Nam Việt Tu Tiên** (`nam_viet`) sẽ được ghi nhận tại đây.

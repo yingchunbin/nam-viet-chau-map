@@ -733,6 +733,7 @@
       when:
         targetStatus: chill
       add: 0.33
+      to: heal
   bi_dong:
     chi_so:
       ngo_tinh: 5

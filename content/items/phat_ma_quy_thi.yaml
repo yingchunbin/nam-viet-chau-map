@@ -15,9 +15,7 @@
     toc_do: 0.21
     khang_tam_ma: 0.05
   gia: 260
-  mo_ta: Tâm pháp nhập môn của thiền viện Trúc Lâm Yên Tử, ngồi nghe tiếng chuông
-    chùa giữa sương sớm mà lòng lặng như nước giếng cổ, tâm ma khó bề quấy nhiễu.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Tâm pháp nhập môn của thiền viện Trúc Lâm Yên Tử, ngồi nghe tiếng chuông chùa giữa sương sớm mà lòng lặng như nước giếng cổ, tâm ma khó bề quấy nhiễu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -63,9 +61,7 @@
       dao_tam: 3
       can_cot: 2
   gia: 9200
-  mo_ta: Phật môn ngoại công truyền từ cổ tự Yên Tử, chưởng lực vàng rực như tượng
-    đồng mười trượng, đánh tan tà chướng và tẩy sạch uế khí trên thân. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Phật môn ngoại công truyền từ cổ tự Yên Tử, chưởng lực vàng rực như tượng đồng mười trượng, đánh tan tà chướng và tẩy sạch uế khí trên thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_phat_hoang_ban_nhuoc_kinh
   ten: Phật Hoàng Bát Nhã Kinh
   loai: cong_phap
@@ -109,9 +105,7 @@
       dao_tam: 6
       ngo_tinh: 4
   gia: 408000
-  mo_ta: Chân kinh tối thượng tương truyền do Phật Hoàng để lại trên đỉnh Ngọa Vân,
-    một chữ buông ra là kim quang phổ chiếu, đốt rụi ma chướng khắp bát phương. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Chân kinh tối thượng tương truyền do Phật Hoàng để lại trên đỉnh Ngọa Vân, một chữ buông ra là kim quang phổ chiếu, đốt rụi ma chướng khắp bát phương. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -152,14 +146,13 @@
       when:
         targetStatus: poison
       add: 0.3
+      to: heal
   bi_dong:
     khang_tam_ma: 0.05
     chi_so:
       dao_tam: 2
   gia: 1100
-  mo_ta: Dùi mõ gõ từ gỗ mít cổ thụ chùa Trúc Lâm, gõ ba tiếng đều đặn không chỉ tĩnh
-    tâm dưỡng thương mà còn khiến tiểu quỷ nghe tiếng tự động lui bước. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Dùi mõ gõ từ gỗ mít cổ thụ chùa Trúc Lâm, gõ ba tiếng đều đặn không chỉ tĩnh tâm dưỡng thương mà còn khiến tiểu quỷ nghe tiếng tự động lui bước. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
 - id: item.nam_viet_pm_dong_dinh_bat_nha_chung
   ten: Đồng Đỉnh Bát Nhã Chung
@@ -194,9 +187,7 @@
       dao_tam: 4
       can_cot: 3
   gia: 73000
-  mo_ta: Chuông đồng cổ đúc theo lệ cũ chùa Đồng, mỗi hồi chuông ngân lên hóa thành
-    màn kim quang hộ thể, đao kiếm hay tà chú đều dội ngược trở ra. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Chuông đồng cổ đúc theo lệ cũ chùa Đồng, mỗi hồi chuông ngân lên hóa thành màn kim quang hộ thể, đao kiếm hay tà chú đều dội ngược trở ra. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
     when:
@@ -245,6 +236,7 @@
         - quy
         - thi
       add: 0.39
+      to: heal
   bi_dong:
     ho_the: 0.152
     khang_tam_ma: 0.1
@@ -254,8 +246,7 @@
   noi_tai:
     be_quan_linh_khi: 1
   gia: 89000
-  mo_ta: Đài sen vàng khảm xá lợi cao tăng đắc đạo, ngồi lên bế quan thì linh khí
-    tự tụ, ra trận thì tẩy sạch độc chướng cho cả đồng môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đài sen vàng khảm xá lợi cao tăng đắc đạo, ngồi lên bế quan thì linh khí tự tụ, ra trận thì tẩy sạch độc chướng cho cả đồng môn. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
     when:
@@ -303,8 +294,7 @@
     chi_so:
       than_thuc: 2
   gia: 250
-  mo_ta: Ma công nhập môn lấy tinh huyết thúc đẩy kinh mạch, xuất chiêu tàn độc nhưng
-    càng luyện lâu càng dễ nghe tiếng thì thầm lúc nửa đêm. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ma công nhập môn lấy tinh huyết thúc đẩy kinh mạch, xuất chiêu tàn độc nhưng càng luyện lâu càng dễ nghe tiếng thì thầm lúc nửa đêm. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_thien_ma_doat_hon_kinh
   ten: Thiên Ma Đoạt Hồn Kinh
   loai: cong_phap
@@ -343,8 +333,7 @@
       than_thuc: 4
       than_phap: 2
   gia: 27500
-  mo_ta: Ma kinh thượng thừa luyện từ huyết sát và ma hỏa, mỗi đòn đánh xuống đều
-    hút lấy tinh nguyên đối thủ bù đắp cho bản thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ma kinh thượng thừa luyện từ huyết sát và ma hỏa, mỗi đòn đánh xuống đều hút lấy tinh nguyên đối thủ bù đắp cho bản thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_co_viet_huyet_hai_ma_kinh
   ten: Cổ Việt Huyết Hải Ma Kinh
   loai: cong_phap
@@ -384,8 +373,7 @@
       than_thuc: 6
       than_phap: 4
   gia: 416000
-  mo_ta: Tiên phẩm ma công thất truyền từ thời loạn lạc phương Nam, một niệm vung
-    tay hóa thành biển máu sôi sục nuốt chửng sinh cơ vạn vật. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên phẩm ma công thất truyền từ thời loạn lạc phương Nam, một niệm vung tay hóa thành biển máu sôi sục nuốt chửng sinh cơ vạn vật. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_huyet_ngoc_ma_dao
   ten: Huyết Ngọc Ma Đao
   loai: phap_khi
@@ -421,8 +409,7 @@
       than_phap: 5
       can_cot: 2
   gia: 3600
-  mo_ta: Thanh đao mài từ đá huyết ngọc ngâm trong sát khí chiến trường xưa, càng
-    chém nhiều máu đao khí càng đỏ rực hung hãn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thanh đao mài từ đá huyết ngọc ngâm trong sát khí chiến trường xưa, càng chém nhiều máu đao khí càng đỏ rực hung hãn. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
   net:
   - 'on': struck
@@ -468,8 +455,7 @@
       than_thuc: 4
       than_phap: 3
   gia: 74500
-  mo_ta: Đại phiên dệt bằng tơ tằm nhuộm huyết lệ oan hồn, phất lên một cái gió tanh
-    nổi dậy, cướp đoạt hộ thể linh quang của kẻ địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đại phiên dệt bằng tơ tằm nhuộm huyết lệ oan hồn, phất lên một cái gió tanh nổi dậy, cướp đoạt hộ thể linh quang của kẻ địch. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -517,8 +503,7 @@
       than_thuc: 5
       can_cot: 3
   gia: 86500
-  mo_ta: Ma đỉnh ba chân khắc hình đầu lâu cổ quái, mở nắp đỉnh liền tỏa ra ma khí
-    ăn mòn kinh mạch, luyện hóa huyết nhục địch thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ma đỉnh ba chân khắc hình đầu lâu cổ quái, mở nắp đỉnh liền tỏa ra ma khí ăn mòn kinh mạch, luyện hóa huyết nhục địch thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
     when:
@@ -570,9 +555,7 @@
     chi_so:
       than_thuc: 3
   gia: 1150
-  mo_ta: Quỷ công lưu truyền từ ải Quỷ Môn Quan nơi biên ải mù sương, điểm một đạo
-    quỷ ấn lên hồn phách địch thủ khiến chúng lạnh thấu xương tủy. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Quỷ công lưu truyền từ ải Quỷ Môn Quan nơi biên ải mù sương, điểm một đạo quỷ ấn lên hồn phách địch thủ khiến chúng lạnh thấu xương tủy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_u_minh_van_quy_kinh
   ten: U Minh Vạn Quỷ Kinh
   loai: cong_phap
@@ -611,8 +594,7 @@
       than_thuc: 5
       ngo_tinh: 2
   gia: 74500
-  mo_ta: Chân kinh triệu hồi âm binh Quỷ Môn Quan, mỗi khi thi triển như có trăm ngàn
-    bóng quỷ gào khóc kéo lê xiềng xích giữa ban ngày. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chân kinh triệu hồi âm binh Quỷ Môn Quan, mỗi khi thi triển như có trăm ngàn bóng quỷ gào khóc kéo lê xiềng xích giữa ban ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_diem_la_phan_quan_dao_kinh
   ten: Diêm La Phán Quan Đạo Kinh
   loai: cong_phap
@@ -653,8 +635,7 @@
       than_thuc: 6
       dao_tam: 4
   gia: 412000
-  mo_ta: Tiên kinh tối cao của quỷ đạo phương Nam, một nét bút phán sinh tử vạch ngang
-    trời, tước đoạt linh lực và định sẵn giờ tàn của đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên kinh tối cao của quỷ đạo phương Nam, một nét bút phán sinh tử vạch ngang trời, tước đoạt linh lực và định sẵn giờ tàn của đối thủ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -690,14 +671,13 @@
     chi_so:
       than_thuc: 2
   gia: 240
-  mo_ta: Gậy tang quấn giấy trắng vẽ bùa Quỷ Môn Quan, nhìn thì tưởng đồ tang ma nhưng
-    gõ trúng đầu là thần hồn choáng váng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Gậy tang quấn giấy trắng vẽ bùa Quỷ Môn Quan, nhìn thì tưởng đồ tang ma nhưng gõ trúng đầu là thần hồn choáng váng. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
   net:
   - 'on': hit
     own: true
     when:
-      targetDebuffs: 1
+      targetDebuffs: 2
     do: effect
     effect:
       kind: chill
@@ -735,9 +715,7 @@
     chi_so:
       than_thuc: 4
   gia: 9400
-  mo_ta: Chiếc chuông đồng nhỏ đúc ở Quỷ Môn Quan, lắc nhẹ ba hồi khiến hồn phách
-    địch thủ đông cứng, thậm chí giữ lại được một tia linh hồn qua kiếp nạn. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Chiếc chuông đồng nhỏ đúc ở Quỷ Môn Quan, lắc nhẹ ba hồi khiến hồn phách địch thủ đông cứng, thậm chí giữ lại được một tia linh hồn qua kiếp nạn. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_thap_dien_sinh_tu_bo
   ten: Thập Điện Sinh Tử Bộ
   loai: phap_khi
@@ -775,8 +753,7 @@
       than_thuc: 5
       dao_tam: 3
   gia: 87500
-  mo_ta: Cuốn sổ bìa đen ghi tên âm hồn qua ải Quỷ Môn, mỗi trang lật ra đều rút bớt
-    dương thọ và phá tan hộ thể của kẻ bị điểm tên. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cuốn sổ bìa đen ghi tên âm hồn qua ải Quỷ Môn, mỗi trang lật ra đều rút bớt dương thọ và phá tan hộ thể của kẻ bị điểm tên. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -802,8 +779,7 @@
       dao_tam: 2
     ho_the: 0.05
   gia: 250
-  mo_ta: Công pháp cổ quái từ Cương Thi Cổ Mộ, dùng âm khí đất sâu rèn xương cốt cứng
-    như đồng đen, tuy người hơi cứng đơ nhưng chịu đòn cực lì. [Vật phẩm Mod Nam Việt]
+  mo_ta: Công pháp cổ quái từ Cương Thi Cổ Mộ, dùng âm khí đất sâu rèn xương cốt cứng như đồng đen, tuy người hơi cứng đơ nhưng chịu đòn cực lì. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': kill
     do: bloodDrain
@@ -848,8 +824,7 @@
       can_cot: 4
       than_thuc: 2
   gia: 26000
-  mo_ta: Bí điển của Cương Thi Cổ Mộ, luyện thành thi sát hộ thân kèm móng tay thấm
-    độc, kẻ nào chém trúng cũng bị thi khí phản phệ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bí điển của Cương Thi Cổ Mộ, luyện thành thi sát hộ thân kèm móng tay thấm độc, kẻ nào chém trúng cũng bị thi khí phản phệ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_han_thi_bat_hu_dao_kinh
   ten: Hàn Thi Bất Hủ Đạo Kinh
   loai: cong_phap
@@ -892,9 +867,7 @@
       can_cot: 6
       than_thuc: 3
   gia: 85500
-  mo_ta: Đạo kinh tối cao biến nhục thân thành Bất Hủ Hàn Thi, ngàn năm không mục
-    rữa, đứng yên cho địch chém cũng chỉ nghe tiếng leng keng như gõ vào đá. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Đạo kinh tối cao biến nhục thân thành Bất Hủ Hàn Thi, ngàn năm không mục rữa, đứng yên cho địch chém cũng chỉ nghe tiếng leng keng như gõ vào đá. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_quan_tai_thiet_an
   ten: Quan Tài Thiết Ấn
   loai: phap_khi
@@ -929,8 +902,7 @@
     chi_so:
       can_cot: 3
   gia: 3500
-  mo_ta: Ấn sắt đúc từ đinh đóng quan tài ngàn năm ở Cương Thi Cổ Mộ, nện xuống nặng
-    như núi đá kèm theo mùi đất cổ nồng nặc. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ấn sắt đúc từ đinh đóng quan tài ngàn năm ở Cương Thi Cổ Mộ, nện xuống nặng như núi đá kèm theo mùi đất cổ nồng nặc. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_co_mo_tran_thi_phu
   ten: Cổ Mộ Trấn Thi Phù
   loai: phap_khi
@@ -965,8 +937,7 @@
       than_thuc: 4
       can_cot: 2
   gia: 72000
-  mo_ta: Đạo phù vàng viết bằng chu sa trộn máu dơi cổ mộ, dán lên trán đối thủ liền
-    khiến chúng cứng đờ tại chỗ như cương thi chờ lệnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đạo phù vàng viết bằng chu sa trộn máu dơi cổ mộ, dán lên trán đối thủ liền khiến chúng cứng đờ tại chỗ như cương thi chờ lệnh. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
     when:
@@ -1018,8 +989,7 @@
       can_cot: 6
       than_thuc: 4
   gia: 414000
-  mo_ta: Bộ giáp kết từ hàng trăm mảnh ngọc bích khâm liệm cổ vương, tỏa hàn khí bảo
-    toàn nhục thân bất hoại qua vạn kiếp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bộ giáp kết từ hàng trăm mảnh ngọc bích khâm liệm cổ vương, tỏa hàn khí bảo toàn nhục thân bất hoại qua vạn kiếp. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -1064,8 +1034,7 @@
       than_phap: 1
       khi_van: 1
   gia: 1180
-  mo_ta: Tâm pháp truyền lại từ động Hồ Ly ven Hồ Tây, liếc mắt một cái tựa sóng nước
-    mùa thu khiến đối thủ ngẩn ngơ quên cả xuất chiêu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tâm pháp truyền lại từ động Hồ Ly ven Hồ Tây, liếc mắt một cái tựa sóng nước mùa thu khiến đối thủ ngẩn ngơ quên cả xuất chiêu. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -1107,9 +1076,7 @@
       than_phap: 5
       khi_van: 3
   gia: 75500
-  mo_ta: Bí điển của dòng hồ tiên chín đuôi Hồ Tây, mượn âm dương giao hòa hút lấy
-    nguyên khí đối phương, càng đánh càng uyển chuyển khó lường. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Bí điển của dòng hồ tiên chín đuôi Hồ Tây, mượn âm dương giao hòa hút lấy nguyên khí đối phương, càng đánh càng uyển chuyển khó lường. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_hong_tran_nhu_mong_tien_kinh
   ten: Hồng Trần Như Mộng Tiên Kinh
   loai: cong_phap
@@ -1149,8 +1116,7 @@
       than_phap: 6
       khi_van: 5
   gia: 414000
-  mo_ta: Tiên kinh Hợp Hoan tối thượng, dệt mộng hồng trần phủ kín bát phương, khiến
-    chư cường giả tự nguyện dâng hiến linh lực trong cơn say. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tiên kinh Hợp Hoan tối thượng, dệt mộng hồng trần phủ kín bát phương, khiến chư cường giả tự nguyện dâng hiến linh lực trong cơn say. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_tram_huong_tinh_phien
   ten: Trầm Hương Tình Phiến
   loai: phap_khi
@@ -1184,8 +1150,7 @@
       khi_van: 1
       than_phap: 1
   gia: 240
-  mo_ta: Chiếc quạt nan chạm gỗ trầm hương, phẩy nhẹ liền tỏa mùi hoa sen Hồ Tây thoang
-    thoảng giúp thân pháp thêm phần phiêu dật. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chiếc quạt nan chạm gỗ trầm hương, phẩy nhẹ liền tỏa mùi hoa sen Hồ Tây thoang thoảng giúp thân pháp thêm phần phiêu dật. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_ho_ly_ngoc_tram
   ten: Hồ Ly Ngọc Trâm
   loai: phap_khi
@@ -1226,8 +1191,7 @@
       than_phap: 3
       khi_van: 2
   gia: 9000
-  mo_ta: Cây trâm bạch ngọc khắc hình đuôi hồ ly uốn lượn, rút từ búi tóc phóng ra
-    nhanh như chớp, xuyên thủng hộ thể mà đoạt lấy linh quang. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cây trâm bạch ngọc khắc hình đuôi hồ ly uốn lượn, rút từ búi tóc phóng ra nhanh như chớp, xuyên thủng hộ thể mà đoạt lấy linh quang. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_dao_hoa_linh_lung_dai
   ten: Đào Hoa Linh Lung Đái
   loai: phap_khi
@@ -1261,8 +1225,7 @@
       than_phap: 5
       khi_van: 4
   gia: 86500
-  mo_ta: Dải lụa đào thêu hoa sen Hồ Tây, tung ra mềm mại như mây khói nhưng trói
-    chặt tứ chi đối thủ không tài nào vùng vẫy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Dải lụa đào thêu hoa sen Hồ Tây, tung ra mềm mại như mây khói nhưng trói chặt tứ chi đối thủ không tài nào vùng vẫy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -1297,8 +1260,7 @@
     chi_so:
       than_thuc: 2
   gia: 250
-  mo_ta: Pháp quyết nuôi cổ trùng của sơn dân vùng Lam Sơn, dẫn độc khí rừng sâu vào
-    kinh mạch, ra tay lặng lẽ nhưng chất độc ngấm rất dai. [Vật phẩm Mod Nam Việt]
+  mo_ta: Pháp quyết nuôi cổ trùng của sơn dân vùng Lam Sơn, dẫn độc khí rừng sâu vào kinh mạch, ra tay lặng lẽ nhưng chất độc ngấm rất dai. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
     do: effect
@@ -1344,8 +1306,7 @@
       than_thuc: 3
       ngo_tinh: 1
   gia: 3600
-  mo_ta: Độc kinh ghi chép cách phối hợp ngàn loài sâu bọ rừng rậm, một chưởng vỗ
-    ra liền hóa thành sương độc lan tràn khắp trận. [Vật phẩm Mod Nam Việt]
+  mo_ta: Độc kinh ghi chép cách phối hợp ngàn loài sâu bọ rừng rậm, một chưởng vỗ ra liền hóa thành sương độc lan tràn khắp trận. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_van_doc_phat_no_dao_kinh
   ten: Vạn Độc Phát Nổ Đạo Kinh
   loai: cong_phap
@@ -1385,8 +1346,7 @@
       than_thuc: 5
       ngo_tinh: 4
   gia: 87500
-  mo_ta: Đạo kinh dung hợp cổ độc và địa hỏa, không chỉ gieo rắc kịch độc mà còn kích
-    nổ toàn bộ độc tố đang tích tụ trong người địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đạo kinh dung hợp cổ độc và địa hỏa, không chỉ gieo rắc kịch độc mà còn kích nổ toàn bộ độc tố đang tích tụ trong người địch. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_pm_ong_nua_kich_doc
   ten: Ống Nứa Kịch Độc
   loai: phap_khi
@@ -1423,8 +1383,7 @@
       than_thuc: 4
       than_phap: 2
   gia: 26500
-  mo_ta: Nhìn qua chỉ là ống nứa bình thường của người đi rừng, nhưng bên trong chứa
-    hàng trăm cây châm tẩm nhựa độc bảy bước gục ngã. [Vật phẩm Mod Nam Việt]
+  mo_ta: Nhìn qua chỉ là ống nứa bình thường của người đi rừng, nhưng bên trong chứa hàng trăm cây châm tẩm nhựa độc bảy bước gục ngã. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
     own: true
@@ -1475,8 +1434,7 @@
   noi_tai:
     luyen_dan_them: 1
   gia: 75500
-  mo_ta: Đỉnh đồng đen dùng để luyện cổ lẫn luyện độc đan, mở nắp ra sương tím cuồn
-    cuộn làm kịch độc trong người kẻ địch đồng loạt phát tác. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đỉnh đồng đen dùng để luyện cổ lẫn luyện độc đan, mở nắp ra sương tím cuồn cuộn làm kịch độc trong người kẻ địch đồng loạt phát tác. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true
@@ -1530,8 +1488,7 @@
       than_thuc: 6
       ngo_tinh: 4
   gia: 419000
-  mo_ta: Hồ lô ngọc đen nuôi dưỡng Cổ Vương ngàn năm vùng rừng thiêng nước độc, rút
-    nút hồ lô một cái là thiên địa biến sắc trong màn độc vụ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Hồ lô ngọc đen nuôi dưỡng Cổ Vương ngàn năm vùng rừng thiêng nước độc, rút nút hồ lô một cái là thiên địa biến sắc trong màn độc vụ. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
     own: true

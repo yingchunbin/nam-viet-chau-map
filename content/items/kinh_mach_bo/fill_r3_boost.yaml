@@ -11,9 +11,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại núi rừng Tây Nguyên, khi vận hành
-    tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường
-    tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại núi rừng Tây Nguyên, khi vận hành tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -39,9 +37,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành chiếc bảo đỉnh, vừa giúp thúc đẩy
-    đan hỏa bừng cháy, vừa có thể hóa giải độc chướng, hồi phục khí huyết không dứt
-    lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành chiếc bảo đỉnh, vừa giúp thúc đẩy đan hỏa bừng cháy, vừa có thể hóa giải độc chướng, hồi phục khí huyết không dứt lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thanh Linh Trảm Tà
     hoi: 0
@@ -69,9 +65,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Truyền thừa đan đạo bậc Kết Đan lưu lại dấu ấn rừng lim Yên Tử, mỗi khi thi
-    triển đều kéo theo dòng nhựa sống cuồn cuộn vang vọng đất trời. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Truyền thừa đan đạo bậc Kết Đan lưu lại dấu ấn rừng lim Yên Tử, mỗi khi thi triển đều kéo theo dòng nhựa sống cuồn cuộn vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vạn Thảo Trấn Hải
     hoi: 1
@@ -106,10 +100,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thanh mộc linh khí dạt dào,
-    giúp người tu hành vững bước Kết Đan và dễ dàng ôn dưỡng ngũ tạng và hàn gắn kinh
-    mạch. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thanh mộc linh khí dạt dào, giúp người tu hành vững bước Kết Đan và dễ dàng ôn dưỡng ngũ tạng và hàn gắn kinh mạch. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 3
   bi_dong:
     chi_so:
@@ -137,9 +128,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Viên linh đan mang đậm khí tức Mộc vùng núi rừng Tây Nguyên, mỗi khi thôi
-    động liền tỏa ra sinh cơ xanh biếc tựa chồi non, giúp tu sĩ Kết Đan triệu hồi
-    dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Viên linh đan mang đậm khí tức Mộc vùng núi rừng Tây Nguyên, mỗi khi thôi động liền tỏa ra sinh cơ xanh biếc tựa chồi non, giúp tu sĩ Kết Đan triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bách Thảo Đoạn Giang
     hoi: 0
@@ -162,9 +151,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Tương truyền xuất thế từ thung lũng Bách Thảo, bên trong ẩn chứa dòng nhựa
-    sống cuồn cuộn; người bước vào cảnh giới Kết Đan dùng để tôi luyện Kim Đan và
-    đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ thung lũng Bách Thảo, bên trong ẩn chứa dòng nhựa sống cuồn cuộn; người bước vào cảnh giới Kết Đan dùng để tôi luyện Kim Đan và đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Chuyển Kiên Cố
     hoi: 1
@@ -178,7 +165,7 @@
   - 'on': hit
     own: true
     when:
-      targetDebuffs: 1
+      targetDebuffs: 2
     do: effect
     effect:
       kind: poison
@@ -201,9 +188,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, mặt chiến cổ dẫn dắt vầng sáng ngọc lục
-    bảo dịu mát cuộn chảy khắp kinh mạch, hóa giải độc chướng, hồi phục khí huyết
-    không dứt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, mặt chiến cổ dẫn dắt vầng sáng ngọc lục bảo dịu mát cuộn chảy khắp kinh mạch, hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -225,9 +210,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tinh hoa cổ
-    thụ ngàn năm, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tinh hoa cổ thụ ngàn năm, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -252,9 +235,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi đại ngàn Trường Sơn, giúp người
-    tu đạo phát huy uy năng rung chuyển sơn hà, từng bước tỏa ra sức sống mãnh liệt
-    giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi đại ngàn Trường Sơn, giúp người tu đạo phát huy uy năng rung chuyển sơn hà, từng bước tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Hủy Diệt
     hoi: 0
@@ -268,7 +249,7 @@
   - 'on': hit
     own: true
     when:
-      targetDebuffs: 1
+      targetDebuffs: 2
     do: effect
     effect:
       kind: poison
@@ -293,9 +274,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Mỗi lần tế xuất, thanh mộc linh khí dạt dào theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, thanh mộc linh khí dạt dào theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ An Thần
     hoi: 1
@@ -326,9 +305,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hương thảo mộc thanh khiết,
-    đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hương thảo mộc thanh khiết, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 4.39
   bi_dong:
     chi_so:
@@ -339,7 +316,7 @@
   net:
   - 'on': hit
     when:
-      targetDebuffs: 1
+      targetDebuffs: 2
     do: effect
     effect:
       kind: poison
@@ -358,10 +335,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát
-    liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong
-    chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Trảm Tà
     hoi: 0
@@ -391,9 +365,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành
-    tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường
-    vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Trấn Hải
     hoi: 1
@@ -419,9 +391,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành viên linh đan, vừa giúp phát huy uy
-    năng rung chuyển sơn hà, vừa có thể hóa giải độc chướng, hồi phục khí huyết không
-    dứt lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành viên linh đan, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể hóa giải độc chướng, hồi phục khí huyết không dứt lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -448,9 +418,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Truyền thừa đan đạo bậc Nguyên Anh lưu lại dấu ấn thung lũng Bách Thảo, mỗi
-    khi thi triển đều kéo theo vầng sáng ngọc lục bảo dịu mát vang vọng đất trời.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa đan đạo bậc Nguyên Anh lưu lại dấu ấn thung lũng Bách Thảo, mỗi khi thi triển đều kéo theo vầng sáng ngọc lục bảo dịu mát vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Đoạn Giang
     hoi: 0
@@ -475,9 +443,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sinh cơ xanh biếc tựa chồi non,
-    giúp người tu hành vững bước Hóa Thần và dễ dàng triệu hồi dây leo linh mộc trói
-    chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sinh cơ xanh biếc tựa chồi non, giúp người tu hành vững bước Hóa Thần và dễ dàng triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -499,9 +465,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Chiếc bảo đỉnh mang đậm khí tức Mộc vùng rừng lim Yên Tử, mỗi khi thôi động
-    liền tỏa ra thanh mộc linh khí dạt dào, giúp tu sĩ Hóa Thần ôn dưỡng ngũ tạng
-    và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Chiếc bảo đỉnh mang đậm khí tức Mộc vùng rừng lim Yên Tử, mỗi khi thôi động liền tỏa ra thanh mộc linh khí dạt dào, giúp tu sĩ Hóa Thần ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Sát Phạt
     hoi: 0
@@ -537,9 +501,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Tương truyền xuất thế từ đại ngàn Trường Sơn, bên trong ẩn chứa tinh hoa
-    cổ thụ ngàn năm; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không
-    và tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ đại ngàn Trường Sơn, bên trong ẩn chứa tinh hoa cổ thụ ngàn năm; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Thủ Nhất
     hoi: 1
@@ -564,9 +526,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, viên linh đan dẫn dắt thanh mộc linh khí
-    dạt dào cuộn chảy khắp kinh mạch, đâm chồi nảy lộc, biến suy thành thịnh. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, viên linh đan dẫn dắt thanh mộc linh khí dạt dào cuộn chảy khắp kinh mạch, đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.98
   bi_dong:
     chi_so:
@@ -587,8 +547,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát dòng nhựa sống
-    cuồn cuộn, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát dòng nhựa sống cuồn cuộn, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Chấn Nhạc
     hoi: 0
@@ -622,9 +581,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi rừng lim Yên Tử, giúp người
-    tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước hóa giải độc chướng, hồi
-    phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi rừng lim Yên Tử, giúp người tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Hộ Tâm
     hoi: 1
@@ -653,9 +610,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Mỗi lần tế xuất, vầng sáng ngọc lục bảo dịu mát theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực.
-    Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, vầng sáng ngọc lục bảo dịu mát theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -683,8 +638,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm,
-    đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -710,10 +664,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát
-    liền đâm chồi nảy lộc, biến suy thành thịnh, biến chuyển thế cục chỉ trong chớp
-    mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền đâm chồi nảy lộc, biến suy thành thịnh, biến chuyển thế cục chỉ trong chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Bạt Sơn
     hoi: 0
@@ -741,9 +692,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại thung lũng Bách Thảo, khi vận hành
-    tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường
-    xé rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại thung lũng Bách Thảo, khi vận hành tạo thành dược lực thuần hậu, bồi bổ nguyên khí, trợ lực đắc lực trên con đường xé rách hư không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Vô Cấu
     hoi: 1
@@ -772,9 +721,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành viên linh đan, vừa giúp hợp nhất đạo
-    vận vào từng thức, vừa có thể ôn dưỡng ngũ tạng và hàn gắn kinh mạch lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành viên linh đan, vừa giúp hợp nhất đạo vận vào từng thức, vừa có thể ôn dưỡng ngũ tạng và hàn gắn kinh mạch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
   bi_dong:
     chi_so:
@@ -795,9 +742,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Truyền thừa đan đạo bậc Luyện Hư lưu lại dấu ấn đại ngàn Trường Sơn, mỗi
-    khi thi triển đều kéo theo dòng nhựa sống cuồn cuộn vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa đan đạo bậc Luyện Hư lưu lại dấu ấn đại ngàn Trường Sơn, mỗi khi thi triển đều kéo theo dòng nhựa sống cuồn cuộn vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Xuyên Vân
     hoi: 0
@@ -823,9 +768,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tinh hoa cổ thụ ngàn năm, giúp
-    người tu hành vững bước Luyện Hư và dễ dàng tỏa ra sức sống mãnh liệt giữa chốn
-    tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tinh hoa cổ thụ ngàn năm, giúp người tu hành vững bước Luyện Hư và dễ dàng tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Thủ Nhất
     hoi: 1
@@ -854,9 +797,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Viên linh đan mang đậm khí tức Mộc vùng núi rừng Tây Nguyên, mỗi khi thôi
-    động liền tỏa ra dòng nhựa sống cuồn cuộn, giúp tu sĩ Hợp Thể tỏa ra sức sống
-    mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Viên linh đan mang đậm khí tức Mộc vùng núi rừng Tây Nguyên, mỗi khi thôi động liền tỏa ra dòng nhựa sống cuồn cuộn, giúp tu sĩ Hợp Thể tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -883,9 +824,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Tương truyền xuất thế từ thung lũng Bách Thảo, bên trong ẩn chứa dòng nhựa
-    sống cuồn cuộn; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và
-    tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ thung lũng Bách Thảo, bên trong ẩn chứa dòng nhựa sống cuồn cuộn; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Chấn Nhạc
     hoi: 0
@@ -916,9 +855,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, lò luyện linh dẫn dắt tinh hoa cổ thụ ngàn
-    năm cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, lò luyện linh dẫn dắt tinh hoa cổ thụ ngàn năm cuộn chảy khắp kinh mạch, triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Hộ Tâm
     hoi: 1
@@ -950,9 +887,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát thanh mộc linh
-    khí dạt dào, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát thanh mộc linh khí dạt dào, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   bi_dong:
     chi_so:
@@ -984,9 +919,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi núi rừng Tây Nguyên, giúp người
-    tu đạo khuấy động phong vân càn khôn, từng bước triệu hồi dây leo linh mộc trói
-    chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi núi rừng Tây Nguyên, giúp người tu đạo khuấy động phong vân càn khôn, từng bước triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Kinh Thiên
     hoi: 0
@@ -1018,9 +951,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Mỗi lần tế xuất, tinh hoa cổ thụ ngàn năm theo từng nhịp hô hấp lan tỏa khắp
-    chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tinh hoa cổ thụ ngàn năm theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại dược lực thuần hậu, bồi bổ nguyên khí đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Kim Cang
     hoi: 1
@@ -1050,9 +981,7 @@
   - .XX.
   tag:
   - doc
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tiếng gió rít như oan hồn
-    thì thầm, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tiếng gió rít như oan hồn thì thầm, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -1075,9 +1004,7 @@
   - .XX
   tag:
   - doc
-  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát
-    liền triệu hồi bóng ma quấy nhiễu tinh thần đối thủ, biến chuyển thế cục chỉ trong
-    chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền triệu hồi bóng ma quấy nhiễu tinh thần đối thủ, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyết Độc Oanh Liệt
     hoi: 0
@@ -1104,9 +1031,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành
-    tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con
-    đường vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con đường vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cổ Độc Ngưng Bích
     hoi: 1
@@ -1131,10 +1056,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp phát huy
-    uy năng rung chuyển sơn hà, vừa có thể ôn dưỡng ngũ tạng và hàn gắn kinh mạch
-    lúc lâm nguy. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp phát huy uy năng rung chuyển sơn hà, vừa có thể ôn dưỡng ngũ tạng và hàn gắn kinh mạch lúc lâm nguy. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -1157,9 +1079,7 @@
   - X.
   tag:
   - doc
-  mo_ta: Truyền thừa độc đạo bậc Nguyên Anh lưu lại dấu ấn thung lũng Bách Thảo, mỗi
-    khi thi triển đều kéo theo thanh mộc linh khí dạt dào vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa độc đạo bậc Nguyên Anh lưu lại dấu ấn thung lũng Bách Thảo, mỗi khi thi triển đều kéo theo thanh mộc linh khí dạt dào vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vạn Độc Hủy Diệt
     hoi: 0
@@ -1182,9 +1102,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng khí tức tịch diệt nơi cửu tuyền,
-    giúp người tu hành vững bước Nguyên Anh và dễ dàng tung đòn ám sát bất ngờ từ
-    góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng khí tức tịch diệt nơi cửu tuyền, giúp người tu hành vững bước Nguyên Anh và dễ dàng tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiên Độc An Thần
     hoi: 1
@@ -1215,9 +1133,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Mặt chiến cổ mang đậm khí tức Ám vùng rừng tràm U Minh Hạ, mỗi khi thôi động
-    liền tỏa ra tiếng gió rít như oan hồn thì thầm, giúp tu sĩ Nguyên Anh ăn mòn sinh
-    cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mặt chiến cổ mang đậm khí tức Ám vùng rừng tràm U Minh Hạ, mỗi khi thôi động liền tỏa ra tiếng gió rít như oan hồn thì thầm, giúp tu sĩ Nguyên Anh ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -1240,9 +1156,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Tương truyền xuất thế từ vực thẳm Đá Đen, bên trong ẩn chứa u minh quỷ khí
-    âm trầm; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và
-    tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ vực thẳm Đá Đen, bên trong ẩn chứa u minh quỷ khí âm trầm; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Kinh Thiên
     hoi: 0
@@ -1279,9 +1193,7 @@
   - X.X
   tag:
   - doc
-  mo_ta: Lấy tinh túy độc đạo làm cốt lõi, môn công pháp dẫn dắt sát ý lạnh lẽo ẩn
-    sau bóng tối cuộn chảy khắp kinh mạch, hấp thu âm khí để nuôi dưỡng sát chiêu
-    độc môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy độc đạo làm cốt lõi, môn công pháp dẫn dắt sát ý lạnh lẽo ẩn sau bóng tối cuộn chảy khắp kinh mạch, hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -1305,9 +1217,7 @@
   - ..XX
   tag:
   - doc
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tiếng gió rít
-    như oan hồn thì thầm, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tiếng gió rít như oan hồn thì thầm, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Bạt Sơn
     hoi: 0
@@ -1336,9 +1246,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Ghi chép lại bí thuật độc đạo thất truyền nơi rừng lim Yên Tử, giúp người
-    tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước tỏa ra sức sống mãnh liệt
-    giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật độc đạo thất truyền nơi rừng lim Yên Tử, giúp người tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Vô Cấu
     hoi: 1
@@ -1362,9 +1270,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp
-    chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy uy lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.98
   bi_dong:
     chi_so:
@@ -1389,9 +1295,7 @@
   - X.
   tag:
   - doc
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm,
-    đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. Linh quang lưu chuyển
-    khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Sát Phạt
     hoi: 0
@@ -1420,10 +1324,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát
-    liền che giấu tung tích hoàn toàn khỏi thần thức dò xét, biến chuyển thế cục chỉ
-    trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền che giấu tung tích hoàn toàn khỏi thần thức dò xét, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Thủ Nhất
     hoi: 1
@@ -1447,9 +1348,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại hang sâu Cửu U, khi vận hành tạo
-    thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con đường
-    cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại hang sâu Cửu U, khi vận hành tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con đường cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -1473,9 +1372,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành bài mật chú, vừa giúp mượn thế thiên
-    địa áp đảo tâm thần, vừa có thể hấp thu âm khí để nuôi dưỡng sát chiêu độc môn
-    lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành bài mật chú, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể hấp thu âm khí để nuôi dưỡng sát chiêu độc môn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Chấn Nhạc
     hoi: 0
@@ -1501,9 +1398,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Truyền thừa độc đạo bậc Đại Thừa lưu lại dấu ấn bãi tha ma cổ, mỗi khi thi
-    triển đều kéo theo khí tức tịch diệt nơi cửu tuyền vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa độc đạo bậc Đại Thừa lưu lại dấu ấn bãi tha ma cổ, mỗi khi thi triển đều kéo theo khí tức tịch diệt nơi cửu tuyền vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -1531,9 +1426,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng
-    ánh sáng, giúp người tu hành vững bước Đại Thừa và dễ dàng triệu hồi bóng ma quấy
-    nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng ánh sáng, giúp người tu hành vững bước Đại Thừa và dễ dàng triệu hồi bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Trảm Tà
     hoi: 0
@@ -1563,9 +1456,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Môn công pháp mang đậm khí tức Mộc vùng đại ngàn Trường Sơn, mỗi khi thôi
-    động liền tỏa ra sinh cơ xanh biếc tựa chồi non, giúp tu sĩ Đại Thừa tỏa ra sức
-    sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Môn công pháp mang đậm khí tức Mộc vùng đại ngàn Trường Sơn, mỗi khi thôi động liền tỏa ra sinh cơ xanh biếc tựa chồi non, giúp tu sĩ Đại Thừa tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Trấn Hải
     hoi: 1
@@ -1589,9 +1480,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Tương truyền xuất thế từ núi rừng Tây Nguyên, bên trong ẩn chứa vầng sáng
-    ngọc lục bảo dịu mát; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên
-    đạo và đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ núi rừng Tây Nguyên, bên trong ẩn chứa vầng sáng ngọc lục bảo dịu mát; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -1614,9 +1503,7 @@
   - X.
   tag:
   - doc
-  mo_ta: Lấy tinh túy độc đạo làm cốt lõi, môn công pháp dẫn dắt hương thảo mộc thanh
-    khiết cuộn chảy khắp kinh mạch, tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy độc đạo làm cốt lõi, môn công pháp dẫn dắt hương thảo mộc thanh khiết cuộn chảy khắp kinh mạch, tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Oanh Liệt
     hoi: 0
@@ -1639,9 +1526,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức tịch
-    diệt nơi cửu tuyền, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức tịch diệt nơi cửu tuyền, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Kiên Cố
     hoi: 1
@@ -1670,9 +1555,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Ghi chép lại bí thuật độc đạo thất truyền nơi rừng tràm U Minh Hạ, giúp người
-    tu đạo mang theo khí thế di sơn đảo hải, từng bước ăn mòn sinh cơ và gặm nhấm
-    đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật độc đạo thất truyền nơi rừng tràm U Minh Hạ, giúp người tu đạo mang theo khí thế di sơn đảo hải, từng bước ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -1697,9 +1580,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Mỗi lần tế xuất, huyết quang mờ ảo lúc ẩn lúc hiện theo từng nhịp hô hấp
-    lan tỏa khắp chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc
-    đầy uy lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, huyết quang mờ ảo lúc ẩn lúc hiện theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Xuyên Vân
     hoi: 0
@@ -1728,9 +1609,7 @@
   - X..
   tag:
   - doc
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm,
-    đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Bình Ba
     hoi: 1
@@ -1759,10 +1638,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát
-    liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong
-    chớp mắt. Khí thế bức người khiến đối thủ chưa đánh đã thấy e dè. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong chớp mắt. Khí thế bức người khiến đối thủ chưa đánh đã thấy e dè. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -1788,9 +1664,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành
-    tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con
-    đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Phá Không
     hoi: 0
@@ -1819,9 +1693,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành chiếc bảo đỉnh, vừa giúp mang theo
-    khí thế di sơn đảo hải, vừa có thể hấp thu âm khí để nuôi dưỡng sát chiêu độc
-    môn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành chiếc bảo đỉnh, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể hấp thu âm khí để nuôi dưỡng sát chiêu độc môn lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Bất Động
     hoi: 1
@@ -1849,9 +1721,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Truyền thừa độc đạo bậc Đại Thừa lưu lại dấu ấn bãi tha ma cổ, mỗi khi thi
-    triển đều kéo theo khí tức tịch diệt nơi cửu tuyền vang vọng đất trời. Linh quang
-    lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa độc đạo bậc Đại Thừa lưu lại dấu ấn bãi tha ma cổ, mỗi khi thi triển đều kéo theo khí tức tịch diệt nơi cửu tuyền vang vọng đất trời. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -1872,9 +1742,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng
-    ánh sáng, giúp người tu hành vững bước Đại Thừa và dễ dàng tung đòn ám sát bất
-    ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng ánh sáng, giúp người tu hành vững bước Đại Thừa và dễ dàng tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Bạt Sơn
     hoi: 0
@@ -1904,9 +1772,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Môn công pháp mang đậm khí tức Mộc vùng đại ngàn Trường Sơn, mỗi khi thôi
-    động liền tỏa ra tinh hoa cổ thụ ngàn năm, giúp tu sĩ Đại Thừa đâm chồi nảy lộc,
-    biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Môn công pháp mang đậm khí tức Mộc vùng đại ngàn Trường Sơn, mỗi khi thôi động liền tỏa ra tinh hoa cổ thụ ngàn năm, giúp tu sĩ Đại Thừa đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Vô Cấu
     hoi: 1
@@ -1937,9 +1803,7 @@
   - X..
   tag:
   - doc
-  mo_ta: Tương truyền xuất thế từ núi rừng Tây Nguyên, bên trong ẩn chứa thanh mộc
-    linh khí dạt dào; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo
-    và ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ núi rừng Tây Nguyên, bên trong ẩn chứa thanh mộc linh khí dạt dào; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và ôn dưỡng ngũ tạng và hàn gắn kinh mạch. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -1963,9 +1827,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Lấy tinh túy độc đạo làm cốt lõi, môn công pháp dẫn dắt dòng nhựa sống cuồn
-    cuộn cuộn chảy khắp kinh mạch, đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Lấy tinh túy độc đạo làm cốt lõi, môn công pháp dẫn dắt dòng nhựa sống cuồn cuộn cuộn chảy khắp kinh mạch, đâm chồi nảy lộc, biến suy thành thịnh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Sát Phạt
     hoi: 0
@@ -1998,9 +1860,7 @@
   - XX.
   tag:
   - doc
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát ý lạnh lẽo
-    ẩn sau bóng tối, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát ý lạnh lẽo ẩn sau bóng tối, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Thủ Nhất
     hoi: 1
@@ -2029,9 +1889,7 @@
   - .XX.
   tag:
   - doc
-  mo_ta: Ghi chép lại bí thuật độc đạo thất truyền nơi rừng tràm U Minh Hạ, giúp người
-    tu đạo mang theo khí thế di sơn đảo hải, từng bước hấp thu âm khí để nuôi dưỡng
-    sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật độc đạo thất truyền nơi rừng tràm U Minh Hạ, giúp người tu đạo mang theo khí thế di sơn đảo hải, từng bước hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -2055,9 +1913,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Mỗi lần tế xuất, sát ý lạnh lẽo ẩn sau bóng tối theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy
-    uy lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, sát ý lạnh lẽo ẩn sau bóng tối theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Chấn Nhạc
     hoi: 0
@@ -2092,9 +1948,7 @@
   - X..
   tag:
   - doc
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh mộc linh khí dạt dào,
-    đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh mộc linh khí dạt dào, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Hộ Tâm
     hoi: 1
@@ -2118,10 +1972,7 @@
   - X.
   tag:
   - ma
-  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát
-    liền triệu hồi bóng ma quấy nhiễu tinh thần đối thủ, biến chuyển thế cục chỉ trong
-    chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền triệu hồi bóng ma quấy nhiễu tinh thần đối thủ, biến chuyển thế cục chỉ trong chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -2153,9 +2004,7 @@
   - XX..
   tag:
   - ma
-  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại bãi tha ma cổ, khi vận hành tạo thành
-    sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường xé rách
-    hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại bãi tha ma cổ, khi vận hành tạo thành sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường xé rách hư không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: U Hồn Kinh Thiên
     hoi: 0
@@ -2188,9 +2037,7 @@
   - ..X
   tag:
   - ma
-  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành bài mật chú, vừa giúp hợp nhất đạo
-    vận vào từng thức, vừa có thể triệu hồi bóng ma quấy nhiễu tinh thần đối thủ lúc
-    lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành bài mật chú, vừa giúp hợp nhất đạo vận vào từng thức, vừa có thể triệu hồi bóng ma quấy nhiễu tinh thần đối thủ lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiên Ma Kim Cang
     hoi: 1
@@ -2223,9 +2070,7 @@
   - XX
   tag:
   - ma
-  mo_ta: Truyền thừa ma đạo bậc Luyện Hư lưu lại dấu ấn rừng tràm U Minh Hạ, mỗi khi
-    thi triển đều kéo theo sát ý lạnh lẽo ẩn sau bóng tối vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa ma đạo bậc Luyện Hư lưu lại dấu ấn rừng tràm U Minh Hạ, mỗi khi thi triển đều kéo theo sát ý lạnh lẽo ẩn sau bóng tối vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 6.43
   bi_dong:
     chi_so:
@@ -2243,9 +2088,7 @@
   - X.
   tag:
   - ma
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng huyết quang mờ ảo lúc ẩn lúc
-    hiện, giúp người tu hành vững bước Luyện Hư và dễ dàng tung đòn ám sát bất ngờ
-    từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng huyết quang mờ ảo lúc ẩn lúc hiện, giúp người tu hành vững bước Luyện Hư và dễ dàng tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Ma Diễm Oanh Liệt
     hoi: 0
@@ -2271,9 +2114,7 @@
   - XX
   tag:
   - ma
-  mo_ta: Sợi tàn hồn mang đậm khí tức Ám vùng bãi tha ma cổ, mỗi khi thôi động liền
-    tỏa ra u minh quỷ khí âm trầm, giúp tu sĩ Luyện Hư hấp thu âm khí để nuôi dưỡng
-    sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Sợi tàn hồn mang đậm khí tức Ám vùng bãi tha ma cổ, mỗi khi thôi động liền tỏa ra u minh quỷ khí âm trầm, giúp tu sĩ Luyện Hư hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Luyện Hồn Ngưng Bích
     hoi: 1
@@ -2302,9 +2143,7 @@
   - XXX
   tag:
   - ma
-  mo_ta: Tương truyền xuất thế từ hang sâu Cửu U, bên trong ẩn chứa tiếng gió rít
-    như oan hồn thì thầm; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không
-    và tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ hang sâu Cửu U, bên trong ẩn chứa tiếng gió rít như oan hồn thì thầm; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -2330,9 +2169,7 @@
   - X..
   tag:
   - ma
-  mo_ta: Lấy tinh túy ma đạo làm cốt lõi, mặt chiến cổ dẫn dắt sát ý lạnh lẽo ẩn sau
-    bóng tối cuộn chảy khắp kinh mạch, che giấu tung tích hoàn toàn khỏi thần thức
-    dò xét. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ma đạo làm cốt lõi, mặt chiến cổ dẫn dắt sát ý lạnh lẽo ẩn sau bóng tối cuộn chảy khắp kinh mạch, che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Chấn Nhạc
     hoi: 0
@@ -2365,9 +2202,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức tịch
-    diệt nơi cửu tuyền, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức tịch diệt nơi cửu tuyền, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Hộ Tâm
     hoi: 1
@@ -2395,9 +2230,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Ghi chép lại bí thuật ma đạo thất truyền nơi bãi tha ma cổ, giúp người tu
-    đạo hợp nhất đạo vận vào từng thức, từng bước tung đòn ám sát bất ngờ từ góc chết
-    sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ma đạo thất truyền nơi bãi tha ma cổ, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   bi_dong:
     chi_so:
@@ -2422,9 +2255,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Mỗi lần tế xuất, sát ý lạnh lẽo ẩn sau bóng tối theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại sát ý ngút trời, lấy tà khí làm căn bản đầy uy lực.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, sát ý lạnh lẽo ẩn sau bóng tối theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sát ý ngút trời, lấy tà khí làm căn bản đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Bạt Sơn
     hoi: 0
@@ -2453,9 +2284,7 @@
   - X.X
   tag:
   - ma
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang khí tức tịch diệt nơi cửu
-    tuyền, đặc biệt hữu dụng khi tu sĩ Hợp Thể cần dung hội vạn pháp. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang khí tức tịch diệt nơi cửu tuyền, đặc biệt hữu dụng khi tu sĩ Hợp Thể cần dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -2480,9 +2309,7 @@
   - XXX
   tag:
   - ma
-  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát
-    liền hấp thu âm khí để nuôi dưỡng sát chiêu độc môn, biến chuyển thế cục chỉ trong
-    chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền hấp thu âm khí để nuôi dưỡng sát chiêu độc môn, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Sát Phạt
     hoi: 0
@@ -2510,9 +2337,7 @@
   - X.
   tag:
   - ma
-  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại vực thẳm Đá Đen, khi vận hành tạo
-    thành sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường
-    dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại vực thẳm Đá Đen, khi vận hành tạo thành sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Vô Cấu
     hoi: 1
@@ -2539,9 +2364,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành món pháp khí, vừa giúp khuấy động phong
-    vân càn khôn, vừa có thể ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành món pháp khí, vừa giúp khuấy động phong vân càn khôn, vừa có thể ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 10.0
   bi_dong:
     chi_so:
@@ -2565,9 +2388,7 @@
   - X.
   tag:
   - ma
-  mo_ta: Truyền thừa ma đạo bậc Hợp Thể lưu lại dấu ấn hang sâu Cửu U, mỗi khi thi
-    triển đều kéo theo huyết quang mờ ảo lúc ẩn lúc hiện vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa ma đạo bậc Hợp Thể lưu lại dấu ấn hang sâu Cửu U, mỗi khi thi triển đều kéo theo huyết quang mờ ảo lúc ẩn lúc hiện vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Xuyên Vân
     hoi: 0
@@ -2600,9 +2421,7 @@
   - XX
   tag:
   - ma
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng u minh quỷ khí âm trầm, giúp
-    người tu hành vững bước Hợp Thể và dễ dàng hấp thu âm khí để nuôi dưỡng sát chiêu
-    độc môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng u minh quỷ khí âm trầm, giúp người tu hành vững bước Hợp Thể và dễ dàng hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt An Thần
     hoi: 1
@@ -2639,9 +2458,7 @@
   - .X.
   tag:
   - ma
-  mo_ta: Phương pháp ấn mang đậm khí tức Ám vùng vực thẳm Đá Đen, mỗi khi thôi động
-    liền tỏa ra sát ý lạnh lẽo ẩn sau bóng tối, giúp tu sĩ Hợp Thể che giấu tung tích
-    hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Ám vùng vực thẳm Đá Đen, mỗi khi thôi động liền tỏa ra sát ý lạnh lẽo ẩn sau bóng tối, giúp tu sĩ Hợp Thể che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -2662,9 +2479,7 @@
   - X..
   tag:
   - ma
-  mo_ta: Tương truyền xuất thế từ bãi tha ma cổ, bên trong ẩn chứa u minh quỷ khí
-    âm trầm; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và triệu hồi
-    bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ bãi tha ma cổ, bên trong ẩn chứa u minh quỷ khí âm trầm; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và triệu hồi bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Chấn Nhạc
     hoi: 0
@@ -2695,9 +2510,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Lấy tinh túy ma đạo làm cốt lõi, bài mật chú dẫn dắt huyết quang mờ ảo lúc
-    ẩn lúc hiện cuộn chảy khắp kinh mạch, che giấu tung tích hoàn toàn khỏi thần thức
-    dò xét. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ma đạo làm cốt lõi, bài mật chú dẫn dắt huyết quang mờ ảo lúc ẩn lúc hiện cuộn chảy khắp kinh mạch, che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Hộ Tâm
     hoi: 1
@@ -2723,9 +2536,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tiếng gió rít
-    như oan hồn thì thầm, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tiếng gió rít như oan hồn thì thầm, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   bi_dong:
     chi_so:
@@ -2748,9 +2559,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Ghi chép lại bí thuật ma đạo thất truyền nơi vực thẳm Đá Đen, giúp người
-    tu đạo khuấy động phong vân càn khôn, từng bước tung đòn ám sát bất ngờ từ góc
-    chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ma đạo thất truyền nơi vực thẳm Đá Đen, giúp người tu đạo khuấy động phong vân càn khôn, từng bước tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Kinh Thiên
     hoi: 0
@@ -2782,9 +2591,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Mỗi lần tế xuất, sát ý lạnh lẽo ẩn sau bóng tối theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại sát ý ngút trời, lấy tà khí làm căn bản đầy uy lực.
-    Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, sát ý lạnh lẽo ẩn sau bóng tối theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sát ý ngút trời, lấy tà khí làm căn bản đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Kim Cang
     hoi: 1
@@ -2816,9 +2623,7 @@
   - XXX
   tag:
   - ma
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát ý lạnh lẽo ẩn sau bóng
-    tối, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát ý lạnh lẽo ẩn sau bóng tối, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -2849,10 +2654,7 @@
   - X
   tag:
   - ma
-  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát
-    liền che giấu tung tích hoàn toàn khỏi thần thức dò xét, biến chuyển thế cục chỉ
-    trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền che giấu tung tích hoàn toàn khỏi thần thức dò xét, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Oanh Liệt
     hoi: 0
@@ -2878,9 +2680,7 @@
   - X..
   tag:
   - ma
-  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại rừng tràm U Minh Hạ, khi vận hành
-    tạo thành sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường
-    chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại rừng tràm U Minh Hạ, khi vận hành tạo thành sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Ngưng Bích
     hoi: 1
@@ -2914,9 +2714,7 @@
   - XX
   tag:
   - ma
-  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành món pháp khí, vừa giúp mang theo khí
-    thế di sơn đảo hải, vừa có thể tung đòn ám sát bất ngờ từ góc chết sau lưng lúc
-    lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Ám thuần khiết ngưng tụ thành món pháp khí, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể tung đòn ám sát bất ngờ từ góc chết sau lưng lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -2939,9 +2737,7 @@
   - X.
   tag:
   - ma
-  mo_ta: Truyền thừa ma đạo bậc Đại Thừa lưu lại dấu ấn bãi tha ma cổ, mỗi khi thi
-    triển đều kéo theo u minh quỷ khí âm trầm vang vọng đất trời. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Truyền thừa ma đạo bậc Đại Thừa lưu lại dấu ấn bãi tha ma cổ, mỗi khi thi triển đều kéo theo u minh quỷ khí âm trầm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Hủy Diệt
     hoi: 0
@@ -2977,9 +2773,7 @@
   - XX
   tag:
   - ma
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng
-    ánh sáng, giúp người tu hành vững bước Đại Thừa và dễ dàng hấp thu âm khí để nuôi
-    dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng màn sương đen kịt nuốt chửng ánh sáng, giúp người tu hành vững bước Đại Thừa và dễ dàng hấp thu âm khí để nuôi dưỡng sát chiêu độc môn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng An Thần
     hoi: 1
@@ -3007,9 +2801,7 @@
   - XXX
   tag:
   - ma
-  mo_ta: Phương pháp ấn mang đậm khí tức Ám vùng rừng tràm U Minh Hạ, mỗi khi thôi
-    động liền tỏa ra tiếng gió rít như oan hồn thì thầm, giúp tu sĩ Đại Thừa ăn mòn
-    sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Ám vùng rừng tràm U Minh Hạ, mỗi khi thôi động liền tỏa ra tiếng gió rít như oan hồn thì thầm, giúp tu sĩ Đại Thừa ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -3033,9 +2825,7 @@
   - X..
   tag:
   - ma
-  mo_ta: Tương truyền xuất thế từ vực thẳm Đá Đen, bên trong ẩn chứa u minh quỷ khí
-    âm trầm; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và tung
-    đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ vực thẳm Đá Đen, bên trong ẩn chứa u minh quỷ khí âm trầm; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và tung đòn ám sát bất ngờ từ góc chết sau lưng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh Trảm Tà
     hoi: 0
@@ -3067,9 +2857,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Lấy tinh túy ma đạo làm cốt lõi, bài mật chú dẫn dắt khí tức tịch diệt nơi
-    cửu tuyền cuộn chảy khắp kinh mạch, ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ma đạo làm cốt lõi, bài mật chú dẫn dắt khí tức tịch diệt nơi cửu tuyền cuộn chảy khắp kinh mạch, ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Trấn Hải
     hoi: 1
@@ -3100,8 +2888,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát u minh quỷ khí
-    âm trầm, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát u minh quỷ khí âm trầm, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -3121,9 +2908,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Ghi chép lại bí thuật ma đạo thất truyền nơi rừng tràm U Minh Hạ, giúp người
-    tu đạo mang theo khí thế di sơn đảo hải, từng bước triệu hồi bóng ma quấy nhiễu
-    tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ma đạo thất truyền nơi rừng tràm U Minh Hạ, giúp người tu đạo mang theo khí thế di sơn đảo hải, từng bước triệu hồi bóng ma quấy nhiễu tinh thần đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Đoạn Giang
     hoi: 0
@@ -3156,9 +2941,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Mỗi lần tế xuất, tiếng gió rít như oan hồn thì thầm theo từng nhịp hô hấp
-    lan tỏa khắp chu thiên, mang lại sát ý ngút trời, lấy tà khí làm căn bản đầy uy
-    lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tiếng gió rít như oan hồn thì thầm theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sát ý ngút trời, lấy tà khí làm căn bản đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Yên Tử Kiên Cố
     hoi: 1
@@ -3190,9 +2973,7 @@
   - XX.
   tag:
   - ma
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát ý lạnh lẽo ẩn sau bóng
-    tối, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. Linh quang
-    lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát ý lạnh lẽo ẩn sau bóng tối, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -3216,9 +2997,7 @@
   - .X.
   tag:
   - ma
-  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát
-    liền ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch, biến chuyển thế cục chỉ trong
-    chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là u minh quỷ khí âm trầm; một khi kích phát liền ăn mòn sinh cơ và gặm nhấm đạo tâm kẻ địch, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Hoàng Liên Xuyên Vân
     hoi: 0
@@ -3249,9 +3028,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại Ngũ Hành Sơn, khi vận hành tạo thành
-    linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường
-    cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại Ngũ Hành Sơn, khi vận hành tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -3281,9 +3058,7 @@
   - .X
   tag:
   - ngu_thu
-  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp mượn thế
-    thiên địa áp đảo tâm thần, vừa có thể dựng nên lũy đất vững chãi chống đỡ mọi
-    sát chiêu lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vạn Thú Chấn Nhạc
     hoi: 0
@@ -3312,9 +3087,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Truyền thừa ngự thú bậc Hóa Thần lưu lại dấu ấn vách đá Đồng Văn, mỗi khi
-    thi triển đều kéo theo uy thế nặng tựa Thái Sơn vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa ngự thú bậc Hóa Thần lưu lại dấu ấn vách đá Đồng Văn, mỗi khi thi triển đều kéo theo uy thế nặng tựa Thái Sơn vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bách Thú Hộ Tâm
     hoi: 1
@@ -3345,9 +3118,7 @@
   - XX
   tag:
   - ngu_thu
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng địa mạch cuộn trào dưới lòng
-    đất, giúp người tu hành vững bước Hóa Thần và dễ dàng tích tụ hậu thổ chi lực
-    bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng địa mạch cuộn trào dưới lòng đất, giúp người tu hành vững bước Hóa Thần và dễ dàng tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.98
   bi_dong:
     chi_so:
@@ -3371,9 +3142,7 @@
   - X.
   tag:
   - ngu_thu
-  mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng Ngũ Hành Sơn, mỗi khi thôi động liền
-    tỏa ra hoàng thổ chi khí trầm ngưng, giúp tu sĩ Hóa Thần trấn áp thân pháp khiến
-    đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng Ngũ Hành Sơn, mỗi khi thôi động liền tỏa ra hoàng thổ chi khí trầm ngưng, giúp tu sĩ Hóa Thần trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thần Thú Kinh Thiên
     hoi: 0
@@ -3403,9 +3172,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa uy thế nặng
-    tựa Thái Sơn; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và
-    trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa uy thế nặng tựa Thái Sơn; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Hùng Sư Kim Cang
     hoi: 1
@@ -3436,9 +3203,7 @@
   - XX
   tag:
   - ngu_thu
-  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt ánh vàng đất ấm
-    áp mà kiên cố cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động
-    trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt ánh vàng đất ấm áp mà kiên cố cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -3462,9 +3227,7 @@
   - .X.
   tag:
   - ngu_thu
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát uy thế nặng
-    tựa Thái Sơn, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát uy thế nặng tựa Thái Sơn, khiến kình địch chao đảo trước uy thế Hóa Thần. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Oanh Liệt
     hoi: 0
@@ -3495,9 +3258,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi Ngũ Hành Sơn, giúp người tu
-    đạo mượn thế thiên địa áp đảo tâm thần, từng bước gọi dậy thạch trụ khổng lồ nghiền
-    nát trận địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi Ngũ Hành Sơn, giúp người tu đạo mượn thế thiên địa áp đảo tâm thần, từng bước gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Ngưng Bích
     hoi: 1
@@ -3533,9 +3294,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Mỗi lần tế xuất, hoàng thổ chi khí trầm ngưng theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy
-    uy lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, hoàng thổ chi khí trầm ngưng theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.36
   bi_dong:
     chi_so:
@@ -3561,9 +3320,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang địa mạch cuộn trào dưới
-    lòng đất, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang địa mạch cuộn trào dưới lòng đất, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Phá Không
     hoi: 0
@@ -3595,10 +3352,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích
-    phát liền trấn áp thân pháp khiến đối thủ nặng nề như đeo chì, biến chuyển thế
-    cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích phát liền trấn áp thân pháp khiến đối thủ nặng nề như đeo chì, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Bất Động
     hoi: 1
@@ -3634,10 +3388,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại Ngũ Hành Sơn, khi vận hành tạo thành
-    linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường
-    cảm ngộ tinh không. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại Ngũ Hành Sơn, khi vận hành tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường cảm ngộ tinh không. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -3659,9 +3410,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp mượn thế
-    thiên địa áp đảo tâm thần, vừa có thể ổn định căn cơ, giúp đạo tâm bất động trước
-    ngoại ma lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Trảm Tà
     hoi: 0
@@ -3693,9 +3442,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Truyền thừa ngự thú bậc Hóa Thần lưu lại dấu ấn vách đá Đồng Văn, mỗi khi
-    thi triển đều kéo theo ánh vàng đất ấm áp mà kiên cố vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa ngự thú bậc Hóa Thần lưu lại dấu ấn vách đá Đồng Văn, mỗi khi thi triển đều kéo theo ánh vàng đất ấm áp mà kiên cố vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Kim Cang
     hoi: 1
@@ -3730,9 +3477,7 @@
   - .XX.
   tag:
   - ngu_thu
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hơi thở núi non ngàn năm bất
-    động, giúp người tu hành vững bước Hóa Thần và dễ dàng dựng nên lũy đất vững chãi
-    chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng hơi thở núi non ngàn năm bất động, giúp người tu hành vững bước Hóa Thần và dễ dàng dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.36
   bi_dong:
     chi_so:
@@ -3752,9 +3497,7 @@
   - .X.
   tag:
   - ngu_thu
-  mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng Ngũ Hành Sơn, mỗi khi thôi động liền
-    tỏa ra uy thế nặng tựa Thái Sơn, giúp tu sĩ Hóa Thần ổn định căn cơ, giúp đạo
-    tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng Ngũ Hành Sơn, mỗi khi thôi động liền tỏa ra uy thế nặng tựa Thái Sơn, giúp tu sĩ Hóa Thần ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Hủy Diệt
     hoi: 0
@@ -3788,9 +3531,7 @@
   - .XX.
   tag:
   - ngu_thu
-  mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa ánh vàng
-    đất ấm áp mà kiên cố; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không
-    và ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa ánh vàng đất ấm áp mà kiên cố; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Ngưng Bích
     hoi: 1
@@ -3826,9 +3567,7 @@
   - X.X
   tag:
   - ngu_thu
-  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt địa mạch cuộn trào
-    dưới lòng đất cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động
-    trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt địa mạch cuộn trào dưới lòng đất cuộn chảy khắp kinh mạch, ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -3854,9 +3593,7 @@
   - .X.
   tag:
   - ngu_thu
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ánh vàng đất
-    ấm áp mà kiên cố, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ánh vàng đất ấm áp mà kiên cố, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Hủy Diệt
     hoi: 0
@@ -3890,9 +3627,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi đất tổ Phong Châu, giúp người
-    tu đạo hợp nhất đạo vận vào từng thức, từng bước gọi dậy thạch trụ khổng lồ nghiền
-    nát trận địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi đất tổ Phong Châu, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Trấn Hải
     hoi: 1
@@ -3919,9 +3654,7 @@
   - ..X
   tag:
   - ngu_thu
-  mo_ta: Mỗi lần tế xuất, uy thế nặng tựa Thái Sơn theo từng nhịp hô hấp lan tỏa khắp
-    chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy uy
-    lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, uy thế nặng tựa Thái Sơn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   bi_dong:
     chi_so:
@@ -3944,9 +3677,7 @@
   - X.
   tag:
   - ngu_thu
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hơi thở núi non ngàn năm
-    bất động, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hơi thở núi non ngàn năm bất động, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Trảm Tà
     hoi: 0
@@ -3974,10 +3705,7 @@
   - XX
   tag:
   - ngu_thu
-  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích
-    phát liền trấn áp thân pháp khiến đối thủ nặng nề như đeo chì, biến chuyển thế
-    cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích phát liền trấn áp thân pháp khiến đối thủ nặng nề như đeo chì, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Kim Cang
     hoi: 1
@@ -4012,9 +3740,7 @@
   - .X.
   tag:
   - ngu_thu
-  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại đất tổ Phong Châu, khi vận hành
-    tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực
-    trên con đường xé rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại đất tổ Phong Châu, khi vận hành tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường xé rách hư không. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -4040,9 +3766,7 @@
   - X..
   tag:
   - ngu_thu
-  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp hợp nhất
-    đạo vận vào từng thức, vừa có thể gọi dậy thạch trụ khổng lồ nghiền nát trận địa
-    lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành chiếc linh bội, vừa giúp hợp nhất đạo vận vào từng thức, vừa có thể gọi dậy thạch trụ khổng lồ nghiền nát trận địa lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Đoạn Giang
     hoi: 0
@@ -4076,9 +3800,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Truyền thừa ngự thú bậc Luyện Hư lưu lại dấu ấn dãy Tản Viên hùng vĩ, mỗi
-    khi thi triển đều kéo theo bức tường đá cổ kính uy nghiêm vang vọng đất trời.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa ngự thú bậc Luyện Hư lưu lại dấu ấn dãy Tản Viên hùng vĩ, mỗi khi thi triển đều kéo theo bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Kiên Cố
     hoi: 1
@@ -4111,9 +3833,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng uy thế nặng tựa Thái Sơn, giúp
-    người tu hành vững bước Luyện Hư và dễ dàng trấn áp thân pháp khiến đối thủ nặng
-    nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng uy thế nặng tựa Thái Sơn, giúp người tu hành vững bước Luyện Hư và dễ dàng trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   bi_dong:
     chi_so:
@@ -4136,9 +3856,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng đất tổ Phong Châu, mỗi khi thôi động
-    liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Luyện Hư gọi dậy thạch
-    trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng đất tổ Phong Châu, mỗi khi thôi động liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Luyện Hư gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Xuyên Vân
     hoi: 0
@@ -4172,9 +3890,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Tương truyền xuất thế từ Ngũ Hành Sơn, bên trong ẩn chứa bức tường đá cổ
-    kính uy nghiêm; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và
-    gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ Ngũ Hành Sơn, bên trong ẩn chứa bức tường đá cổ kính uy nghiêm; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Bình Ba
     hoi: 1
@@ -4207,9 +3923,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt bức tường đá cổ
-    kính uy nghiêm cuộn chảy khắp kinh mạch, gọi dậy thạch trụ khổng lồ nghiền nát
-    trận địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt bức tường đá cổ kính uy nghiêm cuộn chảy khắp kinh mạch, gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -4231,9 +3945,7 @@
   - X...
   tag:
   - ngu_thu
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hoàng thổ chi
-    khí trầm ngưng, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hoàng thổ chi khí trầm ngưng, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -4257,9 +3969,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi vách đá Đồng Văn, giúp người
-    tu đạo khuấy động phong vân càn khôn, từng bước tích tụ hậu thổ chi lực bảo vệ
-    toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi vách đá Đồng Văn, giúp người tu đạo khuấy động phong vân càn khôn, từng bước tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Phá Không
     hoi: 0
@@ -4289,9 +3999,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Mỗi lần tế xuất, hơi thở núi non ngàn năm bất động theo từng nhịp hô hấp
-    lan tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ
-    chiến đầy uy lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, hơi thở núi non ngàn năm bất động theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Bất Động
     hoi: 1
@@ -4323,8 +4031,7 @@
   - XX
   tag:
   - ngu_thu
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hoàng thổ chi khí trầm ngưng,
-    đặc biệt hữu dụng khi tu sĩ Hợp Thể cần dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hoàng thổ chi khí trầm ngưng, đặc biệt hữu dụng khi tu sĩ Hợp Thể cần dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   bi_dong:
     chi_so:
@@ -4346,9 +4053,7 @@
   - X.
   tag:
   - ngu_thu
-  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích
-    phát liền tích tụ hậu thổ chi lực bảo vệ toàn thân, biến chuyển thế cục chỉ trong
-    chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích phát liền tích tụ hậu thổ chi lực bảo vệ toàn thân, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Oanh Liệt
     hoi: 0
@@ -4386,9 +4091,7 @@
   - .XX.
   tag:
   - ngu_thu
-  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại vách đá Đồng Văn, khi vận hành tạo
-    thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên
-    con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại vách đá Đồng Văn, khi vận hành tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Vô Cấu
     hoi: 1
@@ -4423,9 +4126,7 @@
   - .X.
   tag:
   - ngu_thu
-  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp khuấy động
-    phong vân càn khôn, vừa có thể trấn áp thân pháp khiến đối thủ nặng nề như đeo
-    chì lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp khuấy động phong vân càn khôn, vừa có thể trấn áp thân pháp khiến đối thủ nặng nề như đeo chì lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -4451,9 +4152,7 @@
   - .XX.
   tag:
   - ngu_thu
-  mo_ta: Truyền thừa ngự thú bậc Hợp Thể lưu lại dấu ấn Ngũ Hành Sơn, mỗi khi thi
-    triển đều kéo theo bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa ngự thú bậc Hợp Thể lưu lại dấu ấn Ngũ Hành Sơn, mỗi khi thi triển đều kéo theo bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Sát Phạt
     hoi: 0
@@ -4483,9 +4182,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh vàng đất ấm áp mà kiên cố,
-    giúp người tu hành vững bước Hợp Thể và dễ dàng trấn áp thân pháp khiến đối thủ
-    nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh vàng đất ấm áp mà kiên cố, giúp người tu hành vững bước Hợp Thể và dễ dàng trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Thủ Nhất
     hoi: 1
@@ -4515,9 +4212,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Món pháp khí mang đậm khí tức Thổ vùng vách đá Đồng Văn, mỗi khi thôi động
-    liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Hợp Thể ổn định căn
-    cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  mo_ta: Món pháp khí mang đậm khí tức Thổ vùng vách đá Đồng Văn, mỗi khi thôi động liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Hợp Thể ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   bi_dong:
     chi_so:
@@ -4540,9 +4235,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Tương truyền xuất thế từ đất tổ Phong Châu, bên trong ẩn chứa uy thế nặng
-    tựa Thái Sơn; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và tích
-    tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ đất tổ Phong Châu, bên trong ẩn chứa uy thế nặng tựa Thái Sơn; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Chấn Nhạc
     hoi: 0
@@ -4569,9 +4262,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt ánh vàng đất ấm
-    áp mà kiên cố cuộn chảy khắp kinh mạch, tích tụ hậu thổ chi lực bảo vệ toàn thân.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy ngự thú làm cốt lõi, phương pháp ấn dẫn dắt ánh vàng đất ấm áp mà kiên cố cuộn chảy khắp kinh mạch, tích tụ hậu thổ chi lực bảo vệ toàn thân. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Hộ Tâm
     hoi: 1
@@ -4604,9 +4295,7 @@
   - X..
   tag:
   - ngu_thu
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hoàng thổ chi
-    khí trầm ngưng, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hoàng thổ chi khí trầm ngưng, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -4628,9 +4317,7 @@
   - X.
   tag:
   - ngu_thu
-  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi dãy Tản Viên hùng vĩ, giúp
-    người tu đạo mang theo khí thế di sơn đảo hải, từng bước ổn định căn cơ, giúp
-    đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật ngự thú thất truyền nơi dãy Tản Viên hùng vĩ, giúp người tu đạo mang theo khí thế di sơn đảo hải, từng bước ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Kinh Thiên
     hoi: 0
@@ -4655,9 +4342,7 @@
   - X.
   tag:
   - ngu_thu
-  mo_ta: Mỗi lần tế xuất, địa mạch cuộn trào dưới lòng đất theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến
-    đầy uy lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, địa mạch cuộn trào dưới lòng đất theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Kim Cang
     hoi: 1
@@ -4687,9 +4372,7 @@
   - ..XX
   tag:
   - ngu_thu
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang bức tường đá cổ kính uy
-    nghiêm, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang bức tường đá cổ kính uy nghiêm, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 15.71
   bi_dong:
     chi_so:
@@ -4715,10 +4398,7 @@
   - X.
   tag:
   - ngu_thu
-  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích
-    phát liền ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma, biến chuyển thế
-    cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là hoàng thổ chi khí trầm ngưng; một khi kích phát liền ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Oanh Liệt
     hoi: 0
@@ -4747,9 +4427,7 @@
   - XXX
   tag:
   - ngu_thu
-  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại dãy Tản Viên hùng vĩ, khi vận hành
-    tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực
-    trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại dãy Tản Viên hùng vĩ, khi vận hành tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Ngưng Bích
     hoi: 1
@@ -4779,9 +4457,7 @@
   - .XX.
   tag:
   - ngu_thu
-  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp mang theo
-    khí thế di sơn đảo hải, vừa có thể ổn định căn cơ, giúp đạo tâm bất động trước
-    ngoại ma lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Thổ thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể ổn định căn cơ, giúp đạo tâm bất động trước ngoại ma lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -4805,9 +4481,7 @@
   - X..
   tag:
   - ngu_thu
-  mo_ta: Truyền thừa ngự thú bậc Đại Thừa lưu lại dấu ấn đất tổ Phong Châu, mỗi khi
-    thi triển đều kéo theo bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa ngự thú bậc Đại Thừa lưu lại dấu ấn đất tổ Phong Châu, mỗi khi thi triển đều kéo theo bức tường đá cổ kính uy nghiêm vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh Hủy Diệt
     hoi: 0
@@ -4838,9 +4512,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh vàng đất ấm áp mà kiên cố,
-    giúp người tu hành vững bước Đại Thừa và dễ dàng dựng nên lũy đất vững chãi chống
-    đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh vàng đất ấm áp mà kiên cố, giúp người tu hành vững bước Đại Thừa và dễ dàng dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh An Thần
     hoi: 1
@@ -4870,9 +4542,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Cuốn chân kinh mang đậm khí tức Thổ vùng dãy Tản Viên hùng vĩ, mỗi khi thôi
-    động liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Đại Thừa trấn áp
-    thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cuốn chân kinh mang đậm khí tức Thổ vùng dãy Tản Viên hùng vĩ, mỗi khi thôi động liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Đại Thừa trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -4894,9 +4564,7 @@
   - XX.
   tag:
   - ngu_thu
-  mo_ta: Tương truyền xuất thế từ vách đá Đồng Văn, bên trong ẩn chứa uy thế nặng
-    tựa Thái Sơn; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và
-    gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ vách đá Đồng Văn, bên trong ẩn chứa uy thế nặng tựa Thái Sơn; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh Bạt Sơn
     hoi: 0
@@ -4929,9 +4597,7 @@
   - XX.
   tag:
   - loi_phap
-  mo_ta: Lấy tinh túy lôi pháp làm cốt lõi, ống ngọc tiêu dẫn dắt tử tiêu thần lôi
-    chớp giật cuộn chảy khắp kinh mạch, giáng xuống nhanh như tia chớp không kịp trở
-    tay. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy lôi pháp làm cốt lõi, ống ngọc tiêu dẫn dắt tử tiêu thần lôi chớp giật cuộn chảy khắp kinh mạch, giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -4959,9 +4625,7 @@
   - XX
   tag:
   - loi_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tử tiêu thần
-    lôi chớp giật, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tử tiêu thần lôi chớp giật, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tử Lôi Bạt Sơn
     hoi: 0
@@ -4996,9 +4660,7 @@
   - .X.
   tag:
   - loi_phap
-  mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi đèo Hải Vân sấm động, giúp
-    người tu đạo hợp nhất đạo vận vào từng thức, từng bước giáng xuống nhanh như tia
-    chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi đèo Hải Vân sấm động, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiên Lôi Vô Cấu
     hoi: 1
@@ -5021,9 +4683,7 @@
   - XX
   tag:
   - loi_phap
-  mo_ta: Mỗi lần tế xuất, hồ quang điện tím nhảy múa theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, hồ quang điện tím nhảy múa theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
   bi_dong:
     chi_so:
@@ -5047,8 +4707,7 @@
   - X.
   tag:
   - loi_phap
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tử tiêu thần lôi chớp giật,
-    đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tử tiêu thần lôi chớp giật, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lôi Đình Sát Phạt
     hoi: 0
@@ -5077,9 +4736,7 @@
   - XXX
   tag:
   - loi_phap
-  mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát
-    liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp
-    mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Kinh Lôi Thủ Nhất
     hoi: 1
@@ -5103,9 +4760,7 @@
   - XX
   tag:
   - loi_phap
-  mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại đèo Hải Vân sấm động, khi vận hành
-    tạo thành sấm sét giáng trần, chính khí lẫm liệt, trợ lực đắc lực trên con đường
-    xé rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại đèo Hải Vân sấm động, khi vận hành tạo thành sấm sét giáng trần, chính khí lẫm liệt, trợ lực đắc lực trên con đường xé rách hư không. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -5135,9 +4790,7 @@
   - .X.
   tag:
   - loi_phap
-  mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành lò luyện linh, vừa giúp hợp nhất đạo
-    vận vào từng thức, vừa có thể tôi luyện nhục thân dưới cơn mưa lôi kiếp lúc lâm
-    nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành lò luyện linh, vừa giúp hợp nhất đạo vận vào từng thức, vừa có thể tôi luyện nhục thân dưới cơn mưa lôi kiếp lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Đoạn Giang
     hoi: 0
@@ -5168,9 +4821,7 @@
   - XXX
   tag:
   - loi_phap
-  mo_ta: Truyền thừa lôi pháp bậc Hợp Thể lưu lại dấu ấn mây đen Thần Tiêu, mỗi khi
-    thi triển đều kéo theo hồ quang điện tím nhảy múa vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa lôi pháp bậc Hợp Thể lưu lại dấu ấn mây đen Thần Tiêu, mỗi khi thi triển đều kéo theo hồ quang điện tím nhảy múa vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -5199,9 +4850,7 @@
   - X...
   tag:
   - loi_phap
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng lôi đình chính khí uy nghiêm,
-    giúp người tu hành vững bước Hợp Thể và dễ dàng đánh tan âm tà và làm tê liệt
-    kinh mạch địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng lôi đình chính khí uy nghiêm, giúp người tu hành vững bước Hợp Thể và dễ dàng đánh tan âm tà và làm tê liệt kinh mạch địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Phá Không
     hoi: 0
@@ -5228,9 +4877,7 @@
   - .XX.
   tag:
   - loi_phap
-  mo_ta: Lò luyện linh mang đậm khí tức Lôi vùng biển mây Fansipan, mỗi khi thôi động
-    liền tỏa ra lôi đình chính khí uy nghiêm, giúp tu sĩ Hợp Thể nổ tung giữa không
-    trung tạo nên chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lò luyện linh mang đậm khí tức Lôi vùng biển mây Fansipan, mỗi khi thôi động liền tỏa ra lôi đình chính khí uy nghiêm, giúp tu sĩ Hợp Thể nổ tung giữa không trung tạo nên chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Kim Cang
     hoi: 1
@@ -5256,9 +4903,7 @@
   - XX
   tag:
   - loi_phap
-  mo_ta: Tương truyền xuất thế từ đèo Hải Vân sấm động, bên trong ẩn chứa tử tiêu
-    thần lôi chớp giật; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp
-    và giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ đèo Hải Vân sấm động, bên trong ẩn chứa tử tiêu thần lôi chớp giật; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   bi_dong:
     chi_so:
@@ -5282,9 +4927,7 @@
   - X.
   tag:
   - loi_phap
-  mo_ta: Lấy tinh túy lôi pháp làm cốt lõi, thanh bảo đao dẫn dắt ánh chớp trắng lóa
-    xé tan màn đêm cuộn chảy khắp kinh mạch, nổ tung giữa không trung tạo nên chấn
-    động kinh hồn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy lôi pháp làm cốt lõi, thanh bảo đao dẫn dắt ánh chớp trắng lóa xé tan màn đêm cuộn chảy khắp kinh mạch, nổ tung giữa không trung tạo nên chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Xuyên Vân
     hoi: 0
@@ -5314,9 +4957,7 @@
   - XXX
   tag:
   - loi_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hồ quang điện
-    tím nhảy múa, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát hồ quang điện tím nhảy múa, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Kiên Cố
     hoi: 1
@@ -5340,9 +4981,7 @@
   - XX
   tag:
   - loi_phap
-  mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi biển mây Fansipan, giúp người
-    tu đạo khuấy động phong vân càn khôn, từng bước nổ tung giữa không trung tạo nên
-    chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi biển mây Fansipan, giúp người tu đạo khuấy động phong vân càn khôn, từng bước nổ tung giữa không trung tạo nên chấn động kinh hồn. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -5368,9 +5007,7 @@
   - .X.
   tag:
   - loi_phap
-  mo_ta: Mỗi lần tế xuất, tử tiêu thần lôi chớp giật theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tử tiêu thần lôi chớp giật theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sấm sét giáng trần, chính khí lẫm liệt đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Bạt Sơn
     hoi: 0
@@ -5401,9 +5038,7 @@
   - X.X
   tag:
   - loi_phap
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang luồng điện mang sức hủy
-    diệt kinh người, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang luồng điện mang sức hủy diệt kinh người, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -5432,9 +5067,7 @@
   - X.
   tag:
   - loi_phap
-  mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát
-    liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp
-    mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Phá Không
     hoi: 0
@@ -5464,9 +5097,7 @@
   - XX.
   tag:
   - loi_phap
-  mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại đỉnh Sóc Sơn, khi vận hành tạo thành
-    sấm sét giáng trần, chính khí lẫm liệt, trợ lực đắc lực trên con đường chạm ngưỡng
-    tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Lôi kết tụ qua năm tháng tại đỉnh Sóc Sơn, khi vận hành tạo thành sấm sét giáng trần, chính khí lẫm liệt, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Bất Động
     hoi: 1
@@ -5496,9 +5127,7 @@
   - XXX
   tag:
   - loi_phap
-  mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành lò luyện linh, vừa giúp mang theo
-    khí thế di sơn đảo hải, vừa có thể giáng xuống nhanh như tia chớp không kịp trở
-    tay lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Lôi thuần khiết ngưng tụ thành lò luyện linh, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể giáng xuống nhanh như tia chớp không kịp trở tay lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 15.71
   bi_dong:
     chi_so:
@@ -5521,9 +5150,7 @@
   - X.
   tag:
   - loi_phap
-  mo_ta: Truyền thừa lôi pháp bậc Đại Thừa lưu lại dấu ấn đèo Hải Vân sấm động, mỗi
-    khi thi triển đều kéo theo hồ quang điện tím nhảy múa vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa lôi pháp bậc Đại Thừa lưu lại dấu ấn đèo Hải Vân sấm động, mỗi khi thi triển đều kéo theo hồ quang điện tím nhảy múa vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Kinh Thiên
     hoi: 0
@@ -5557,9 +5184,7 @@
   - XXX
   tag:
   - loi_phap
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tử tiêu thần lôi chớp giật,
-    giúp người tu hành vững bước Đại Thừa và dễ dàng tôi luyện nhục thân dưới cơn
-    mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tử tiêu thần lôi chớp giật, giúp người tu hành vững bước Đại Thừa và dễ dàng tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Bình Ba
     hoi: 1
@@ -5592,9 +5217,7 @@
   - XX
   tag:
   - loi_phap
-  mo_ta: Ống ngọc tiêu mang đậm khí tức Lôi vùng đỉnh Sóc Sơn, mỗi khi thôi động liền
-    tỏa ra tiếng sấm rền vang chấn động, giúp tu sĩ Đại Thừa tôi luyện nhục thân dưới
-    cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ống ngọc tiêu mang đậm khí tức Lôi vùng đỉnh Sóc Sơn, mỗi khi thôi động liền tỏa ra tiếng sấm rền vang chấn động, giúp tu sĩ Đại Thừa tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -5622,9 +5245,7 @@
   - .XX.
   tag:
   - loi_phap
-  mo_ta: Tương truyền xuất thế từ biển mây Fansipan, bên trong ẩn chứa hồ quang điện
-    tím nhảy múa; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và
-    tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ biển mây Fansipan, bên trong ẩn chứa hồ quang điện tím nhảy múa; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và tôi luyện nhục thân dưới cơn mưa lôi kiếp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Sát Phạt
     hoi: 0
@@ -5660,9 +5281,7 @@
   - X
   tag:
   - phong_phap
-  mo_ta: Lấy tinh túy phong pháp làm cốt lõi, đoạn khẩu quyết dẫn dắt khí tức phiêu
-    diêu tựa cánh hạc cuộn chảy khắp kinh mạch, khiến chiêu thức trở nên biến ảo khôn
-    lường. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy phong pháp làm cốt lõi, đoạn khẩu quyết dẫn dắt khí tức phiêu diêu tựa cánh hạc cuộn chảy khắp kinh mạch, khiến chiêu thức trở nên biến ảo khôn lường. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -5687,9 +5306,7 @@
   - X...
   tag:
   - phong_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức phiêu
-    diêu tựa cánh hạc, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức phiêu diêu tựa cánh hạc, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cuồng Phong Xuyên Vân
     hoi: 0
@@ -5718,9 +5335,7 @@
   - X.
   tag:
   - phong_phap
-  mo_ta: Ghi chép lại bí thuật phong pháp thất truyền nơi đỉnh Bạch Mã, giúp người
-    tu đạo hợp nhất đạo vận vào từng thức, từng bước chém ra vô số phong nhận vô thanh
-    vô tức. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật phong pháp thất truyền nơi đỉnh Bạch Mã, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước chém ra vô số phong nhận vô thanh vô tức. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiên Phong Bình Ba
     hoi: 1
@@ -5751,9 +5366,7 @@
   - XX
   tag:
   - phong_phap
-  mo_ta: Mỗi lần tế xuất, khí tức phiêu diêu tựa cánh hạc theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại mượn thế gió lốc, thân pháp phiêu diêu đầy uy lực.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, khí tức phiêu diêu tựa cánh hạc theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại mượn thế gió lốc, thân pháp phiêu diêu đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
   bi_dong:
     chi_so:
@@ -5778,9 +5391,7 @@
   - X.
   tag:
   - phong_phap
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh phong nhẹ bẫng vô
-    hình, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang thanh phong nhẹ bẫng vô hình, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phi Phong Phá Không
     hoi: 0
@@ -5811,10 +5422,7 @@
   - XXX
   tag:
   - phong_phap
-  mo_ta: Ẩn sâu trong từng đường nét là thanh phong nhẹ bẫng vô hình; một khi kích
-    phát liền khiến chiêu thức trở nên biến ảo khôn lường, biến chuyển thế cục chỉ
-    trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là thanh phong nhẹ bẫng vô hình; một khi kích phát liền khiến chiêu thức trở nên biến ảo khôn lường, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vô Ảnh Bất Động
     hoi: 1
@@ -5841,9 +5449,7 @@
   - XX
   tag:
   - phong_phap
-  mo_ta: Tinh hoa hệ Phong kết tụ qua năm tháng tại đỉnh Bạch Mã, khi vận hành tạo
-    thành mượn thế gió lốc, thân pháp phiêu diêu, trợ lực đắc lực trên con đường xé
-    rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Phong kết tụ qua năm tháng tại đỉnh Bạch Mã, khi vận hành tạo thành mượn thế gió lốc, thân pháp phiêu diêu, trợ lực đắc lực trên con đường xé rách hư không. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -5870,9 +5476,7 @@
   - .X.
   tag:
   - phong_phap
-  mo_ta: Khí vận Phong thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp hợp nhất
-    đạo vận vào từng thức, vừa có thể cuốn tung bụi mù, làm rối loạn tầm nhìn đối
-    phương lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Phong thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp hợp nhất đạo vận vào từng thức, vừa có thể cuốn tung bụi mù, làm rối loạn tầm nhìn đối phương lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Bạt Sơn
     hoi: 0
@@ -5908,9 +5512,7 @@
   - .X.
   tag:
   - thuy_phap
-  mo_ta: Truyền thừa thủy pháp bậc Hợp Thể lưu lại dấu ấn sóng bạc Hồng Hà, mỗi khi
-    thi triển đều kéo theo thủy khí trong vắt tựa ngọc lưu ly vang vọng đất trời.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa thủy pháp bậc Hợp Thể lưu lại dấu ấn sóng bạc Hồng Hà, mỗi khi thi triển đều kéo theo thủy khí trong vắt tựa ngọc lưu ly vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -5935,9 +5537,7 @@
   - X.
   tag:
   - thuy_phap
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thủy khí trong vắt tựa ngọc
-    lưu ly, giúp người tu hành vững bước Hợp Thể và dễ dàng bao bọc thân thể bằng
-    màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thủy khí trong vắt tựa ngọc lưu ly, giúp người tu hành vững bước Hợp Thể và dễ dàng bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thương Hải Oanh Liệt
     hoi: 0
@@ -5968,9 +5568,7 @@
   - XX..
   tag:
   - thuy_phap
-  mo_ta: Bài mật chú mang đậm khí tức Thủy vùng biển sâu Nam Hải, mỗi khi thôi động
-    liền tỏa ra hơi nước lạnh mát từ long uyên, giúp tu sĩ Hợp Thể dẫn thủy triều
-    dâng trào cuốn phăng đội hình địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bài mật chú mang đậm khí tức Thủy vùng biển sâu Nam Hải, mỗi khi thôi động liền tỏa ra hơi nước lạnh mát từ long uyên, giúp tu sĩ Hợp Thể dẫn thủy triều dâng trào cuốn phăng đội hình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thủy Ngưng Bích
     hoi: 1
@@ -5994,9 +5592,7 @@
   - XX
   tag:
   - thuy_phap
-  mo_ta: Tương truyền xuất thế từ động Phong Nha, bên trong ẩn chứa bích thủy ba đào
-    cuồn cuộn; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và cuốn
-    hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ động Phong Nha, bên trong ẩn chứa bích thủy ba đào cuồn cuộn; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và cuốn hút linh lực thiên địa như sông đổ ra biển. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   bi_dong:
     chi_so:
@@ -6028,9 +5624,7 @@
   - X.
   tag:
   - thuy_phap
-  mo_ta: Lấy tinh túy thủy pháp làm cốt lõi, bộ tâm pháp dẫn dắt bích thủy ba đào
-    cuồn cuộn cuộn chảy khắp kinh mạch, bao bọc thân thể bằng màn nước xoay tròn.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy thủy pháp làm cốt lõi, bộ tâm pháp dẫn dắt bích thủy ba đào cuồn cuộn cuộn chảy khắp kinh mạch, bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bích Ba Hủy Diệt
     hoi: 0
@@ -6060,9 +5654,7 @@
   - XXX
   tag:
   - thuy_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sóng ngầm cuộn
-    xiết dưới đáy sâu, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sóng ngầm cuộn xiết dưới đáy sâu, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thủy Long An Thần
     hoi: 1
@@ -6097,9 +5689,7 @@
   - XX
   tag:
   - thuy_phap
-  mo_ta: Ghi chép lại bí thuật thủy pháp thất truyền nơi biển sâu Nam Hải, giúp người
-    tu đạo khuấy động phong vân càn khôn, từng bước bao bọc thân thể bằng màn nước
-    xoay tròn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật thủy pháp thất truyền nơi biển sâu Nam Hải, giúp người tu đạo khuấy động phong vân càn khôn, từng bước bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -6128,9 +5718,7 @@
   - X..
   tag:
   - thuy_phap
-  mo_ta: Mỗi lần tế xuất, làn sương lam dịu nhẹ mà thâm sâu theo từng nhịp hô hấp
-    lan tỏa khắp chu thiên, mang lại sóng nước cuồn cuộn, liên miên không dứt đầy
-    uy lực. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, làn sương lam dịu nhẹ mà thâm sâu theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại sóng nước cuồn cuộn, liên miên không dứt đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -6158,9 +5746,7 @@
   - X
   tag:
   - thuy_phap
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hơi nước lạnh mát từ long
-    uyên, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang hơi nước lạnh mát từ long uyên, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Kinh Thiên
     hoi: 0
@@ -6192,10 +5778,7 @@
   - X..
   tag:
   - thuy_phap
-  mo_ta: Ẩn sâu trong từng đường nét là bích thủy ba đào cuồn cuộn; một khi kích phát
-    liền tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng, biến chuyển thế
-    cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bích thủy ba đào cuồn cuộn; một khi kích phát liền tẩy rửa tạp chất trong đan điền giúp tâm cảnh bình lặng, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Cổ Bình Ba
     hoi: 1
@@ -6226,9 +5809,7 @@
   - XX
   tag:
   - thuy_phap
-  mo_ta: Tinh hoa hệ Thủy kết tụ qua năm tháng tại cửu nhánh sông Cửu Long, khi vận
-    hành tạo thành sóng nước cuồn cuộn, liên miên không dứt, trợ lực đắc lực trên
-    con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Thủy kết tụ qua năm tháng tại cửu nhánh sông Cửu Long, khi vận hành tạo thành sóng nước cuồn cuộn, liên miên không dứt, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -6255,9 +5836,7 @@
   - X.
   tag:
   - thuy_phap
-  mo_ta: Khí vận Thủy thuần khiết ngưng tụ thành bộ tâm pháp, vừa giúp mang theo khí
-    thế di sơn đảo hải, vừa có thể lấy nhu thắng cương, hóa giải đòn đánh hiểm hóc
-    lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Thủy thuần khiết ngưng tụ thành bộ tâm pháp, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể lấy nhu thắng cương, hóa giải đòn đánh hiểm hóc lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Oanh Liệt
     hoi: 0
@@ -6290,9 +5869,7 @@
   - XXX
   tag:
   - thuy_phap
-  mo_ta: Truyền thừa thủy pháp bậc Đại Thừa lưu lại dấu ấn động Phong Nha, mỗi khi
-    thi triển đều kéo theo sóng ngầm cuộn xiết dưới đáy sâu vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa thủy pháp bậc Đại Thừa lưu lại dấu ấn động Phong Nha, mỗi khi thi triển đều kéo theo sóng ngầm cuộn xiết dưới đáy sâu vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Ngưng Bích
     hoi: 1
@@ -6323,9 +5900,7 @@
   - XX
   tag:
   - thuy_phap
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thủy khí trong vắt tựa ngọc
-    lưu ly, giúp người tu hành vững bước Đại Thừa và dễ dàng bao bọc thân thể bằng
-    màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng thủy khí trong vắt tựa ngọc lưu ly, giúp người tu hành vững bước Đại Thừa và dễ dàng bao bọc thân thể bằng màn nước xoay tròn. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -6354,9 +5929,7 @@
   - XXX
   tag:
   - bang_phap
-  mo_ta: Đoạn khẩu quyết mang đậm khí tức Băng vùng hàn đàm Bắc Bộ, mỗi khi thôi động
-    liền tỏa ra làn hơi lạnh đóng băng cả không khí, giúp tu sĩ Luyện Hư phủ kín mặt
-    đất bằng gai băng sắc nhọn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Đoạn khẩu quyết mang đậm khí tức Băng vùng hàn đàm Bắc Bộ, mỗi khi thôi động liền tỏa ra làn hơi lạnh đóng băng cả không khí, giúp tu sĩ Luyện Hư phủ kín mặt đất bằng gai băng sắc nhọn. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -6386,9 +5959,7 @@
   - ..XX
   tag:
   - bang_phap
-  mo_ta: Tương truyền xuất thế từ suối băng Mẫu Sơn, bên trong ẩn chứa sương giá ngưng
-    kết không tan; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và tạo
-    nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ suối băng Mẫu Sơn, bên trong ẩn chứa sương giá ngưng kết không tan; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và tạo nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Hàn Băng Chấn Nhạc
     hoi: 0
@@ -6421,9 +5992,7 @@
   - X.X
   tag:
   - bang_phap
-  mo_ta: Lấy tinh túy băng pháp làm cốt lõi, bức trận đồ dẫn dắt vầng sáng lam nhạt
-    tĩnh mịch cuộn chảy khắp kinh mạch, đóng băng huyết mạch và làm chậm phản ứng
-    đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy băng pháp làm cốt lõi, bức trận đồ dẫn dắt vầng sáng lam nhạt tĩnh mịch cuộn chảy khắp kinh mạch, đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Băng Phách Hộ Tâm
     hoi: 1
@@ -6458,9 +6027,7 @@
   - XX
   tag:
   - bang_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát làn hơi lạnh
-    đóng băng cả không khí, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát làn hơi lạnh đóng băng cả không khí, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
   bi_dong:
     chi_so:
@@ -6481,9 +6048,7 @@
   - X.
   tag:
   - bang_phap
-  mo_ta: Ghi chép lại bí thuật băng pháp thất truyền nơi hàn đàm Bắc Bộ, giúp người
-    tu đạo hợp nhất đạo vận vào từng thức, từng bước giữ cho thần thức luôn tỉnh táo
-    như mặt hồ băng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật băng pháp thất truyền nơi hàn đàm Bắc Bộ, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vạn Tái Kinh Thiên
     hoi: 0
@@ -6522,9 +6087,7 @@
   - XXX
   tag:
   - bang_phap
-  mo_ta: Mỗi lần tế xuất, tinh thể băng ngọc trong suốt theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại hàn khí ngưng kết, đóng băng sinh cơ đầy uy lực.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tinh thể băng ngọc trong suốt theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại hàn khí ngưng kết, đóng băng sinh cơ đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Băng Tuyết Kim Cang
     hoi: 1
@@ -6560,9 +6123,7 @@
   - XX
   tag:
   - bang_phap
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang huyền băng hàn khí thấu
-    xương, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang huyền băng hàn khí thấu xương, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -6594,10 +6155,7 @@
   - .X.
   tag:
   - bang_phap
-  mo_ta: Ẩn sâu trong từng đường nét là huyền băng hàn khí thấu xương; một khi kích
-    phát liền đóng băng huyết mạch và làm chậm phản ứng đối thủ, biến chuyển thế cục
-    chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là huyền băng hàn khí thấu xương; một khi kích phát liền đóng băng huyết mạch và làm chậm phản ứng đối thủ, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Oanh Liệt
     hoi: 0
@@ -6628,9 +6186,7 @@
   - X...
   tag:
   - bang_phap
-  mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại đỉnh Ô Quy Hồ, khi vận hành tạo
-    thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường dung
-    hội vạn pháp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại đỉnh Ô Quy Hồ, khi vận hành tạo thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -6654,9 +6210,7 @@
   - X.
   tag:
   - bang_phap
-  mo_ta: Khí vận Băng thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp khuấy động
-    phong vân càn khôn, vừa có thể phong ấn thương thế và ngăn chặn độc tố lan rộng
-    lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Băng thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp khuấy động phong vân càn khôn, vừa có thể phong ấn thương thế và ngăn chặn độc tố lan rộng lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Xuyên Vân
     hoi: 0
@@ -6692,9 +6246,7 @@
   - XXX
   tag:
   - bang_phap
-  mo_ta: Truyền thừa băng pháp bậc Hợp Thể lưu lại dấu ấn suối băng Mẫu Sơn, mỗi khi
-    thi triển đều kéo theo huyền băng hàn khí thấu xương vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa băng pháp bậc Hợp Thể lưu lại dấu ấn suối băng Mẫu Sơn, mỗi khi thi triển đều kéo theo huyền băng hàn khí thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Bình Ba
     hoi: 1
@@ -6730,9 +6282,7 @@
   - X
   tag:
   - bang_phap
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng huyền băng hàn khí thấu xương,
-    giúp người tu hành vững bước Hợp Thể và dễ dàng phong ấn thương thế và ngăn chặn
-    độc tố lan rộng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng huyền băng hàn khí thấu xương, giúp người tu hành vững bước Hợp Thể và dễ dàng phong ấn thương thế và ngăn chặn độc tố lan rộng. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   bi_dong:
     chi_so:
@@ -6752,9 +6302,7 @@
   - X.
   tag:
   - bang_phap
-  mo_ta: Mặt chiến cổ mang đậm khí tức Băng vùng đỉnh Ô Quy Hồ, mỗi khi thôi động
-    liền tỏa ra làn hơi lạnh đóng băng cả không khí, giúp tu sĩ Hợp Thể giữ cho thần
-    thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mặt chiến cổ mang đậm khí tức Băng vùng đỉnh Ô Quy Hồ, mỗi khi thôi động liền tỏa ra làn hơi lạnh đóng băng cả không khí, giúp tu sĩ Hợp Thể giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Phá Không
     hoi: 0
@@ -6784,9 +6332,7 @@
   - XXX
   tag:
   - bang_phap
-  mo_ta: Tương truyền xuất thế từ hàn đàm Bắc Bộ, bên trong ẩn chứa sương giá ngưng
-    kết không tan; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và tạo
-    nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ hàn đàm Bắc Bộ, bên trong ẩn chứa sương giá ngưng kết không tan; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và tạo nên hàn vực lạnh giá khiến kẻ địch run rẩy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Bất Động
     hoi: 1
@@ -6822,9 +6368,7 @@
   - XX
   tag:
   - bang_phap
-  mo_ta: Lấy tinh túy băng pháp làm cốt lõi, đoạn khẩu quyết dẫn dắt bông tuyết trắng
-    xóa lạnh lẽo cuộn chảy khắp kinh mạch, phong ấn thương thế và ngăn chặn độc tố
-    lan rộng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy băng pháp làm cốt lõi, đoạn khẩu quyết dẫn dắt bông tuyết trắng xóa lạnh lẽo cuộn chảy khắp kinh mạch, phong ấn thương thế và ngăn chặn độc tố lan rộng. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -6852,9 +6396,7 @@
   - .X.
   tag:
   - bang_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bông tuyết trắng
-    xóa lạnh lẽo, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bông tuyết trắng xóa lạnh lẽo, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Đoạn Giang
     hoi: 0
@@ -6884,9 +6426,7 @@
   - XX.
   tag:
   - bang_phap
-  mo_ta: Ghi chép lại bí thuật băng pháp thất truyền nơi đỉnh Tuyết Lĩnh, giúp người
-    tu đạo mang theo khí thế di sơn đảo hải, từng bước phủ kín mặt đất bằng gai băng
-    sắc nhọn. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật băng pháp thất truyền nơi đỉnh Tuyết Lĩnh, giúp người tu đạo mang theo khí thế di sơn đảo hải, từng bước phủ kín mặt đất bằng gai băng sắc nhọn. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -6911,9 +6451,7 @@
   - XX.
   tag:
   - bang_phap
-  mo_ta: Mỗi lần tế xuất, bông tuyết trắng xóa lạnh lẽo theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại hàn khí ngưng kết, đóng băng sinh cơ đầy uy lực.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, bông tuyết trắng xóa lạnh lẽo theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại hàn khí ngưng kết, đóng băng sinh cơ đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Oanh Liệt
     hoi: 0
@@ -6947,9 +6485,7 @@
   - ..XX
   tag:
   - bang_phap
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang làn hơi lạnh đóng băng cả
-    không khí, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang làn hơi lạnh đóng băng cả không khí, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên An Thần
     hoi: 1
@@ -6979,10 +6515,7 @@
   - XX.
   tag:
   - bang_phap
-  mo_ta: Ẩn sâu trong từng đường nét là huyền băng hàn khí thấu xương; một khi kích
-    phát liền phong ấn thương thế và ngăn chặn độc tố lan rộng, biến chuyển thế cục
-    chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là huyền băng hàn khí thấu xương; một khi kích phát liền phong ấn thương thế và ngăn chặn độc tố lan rộng, biến chuyển thế cục chỉ trong chớp mắt. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 15.71
   bi_dong:
     chi_so:
@@ -7007,9 +6540,7 @@
   - X.
   tag:
   - bang_phap
-  mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại đỉnh Tuyết Lĩnh, khi vận hành tạo
-    thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường chạm
-    ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Băng kết tụ qua năm tháng tại đỉnh Tuyết Lĩnh, khi vận hành tạo thành hàn khí ngưng kết, đóng băng sinh cơ, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Hủy Diệt
     hoi: 0
@@ -7051,9 +6582,7 @@
   - XXX
   tag:
   - bang_phap
-  mo_ta: Khí vận Băng thuần khiết ngưng tụ thành thanh bảo đao, vừa giúp mang theo
-    khí thế di sơn đảo hải, vừa có thể tạo nên hàn vực lạnh giá khiến kẻ địch run
-    rẩy lúc lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Băng thuần khiết ngưng tụ thành thanh bảo đao, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể tạo nên hàn vực lạnh giá khiến kẻ địch run rẩy lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh An Thần
     hoi: 1
@@ -7085,9 +6614,7 @@
   - XX
   tag:
   - bang_phap
-  mo_ta: Truyền thừa băng pháp bậc Đại Thừa lưu lại dấu ấn hàn đàm Bắc Bộ, mỗi khi
-    thi triển đều kéo theo vầng sáng lam nhạt tĩnh mịch vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa băng pháp bậc Đại Thừa lưu lại dấu ấn hàn đàm Bắc Bộ, mỗi khi thi triển đều kéo theo vầng sáng lam nhạt tĩnh mịch vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -7115,9 +6642,7 @@
   - .X.
   tag:
   - bang_phap
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng vầng sáng lam nhạt tĩnh mịch,
-    giúp người tu hành vững bước Đại Thừa và dễ dàng đóng băng huyết mạch và làm chậm
-    phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng vầng sáng lam nhạt tĩnh mịch, giúp người tu hành vững bước Đại Thừa và dễ dàng đóng băng huyết mạch và làm chậm phản ứng đối thủ. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Trảm Tà
     hoi: 0
@@ -7148,9 +6673,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng đỉnh núi Kim Nhan, mỗi khi thôi
-    động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ Luyện Khí rít gió như ngàn
-    mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng đỉnh núi Kim Nhan, mỗi khi thôi động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ Luyện Khí rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   linh_luc: 2
   bi_dong:
     chi_so:
@@ -7173,9 +6696,7 @@
   - .XX
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ lò rèn cổ Cổ Loa, bên trong ẩn chứa ánh bạc sắc
-    lạnh thấu xương; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch
-    và ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ lò rèn cổ Cổ Loa, bên trong ẩn chứa ánh bạc sắc lạnh thấu xương; người bước vào cảnh giới Luyện Khí dùng để khơi thông kinh mạch và ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Kim Cương Bạt Sơn
     hoi: 0
@@ -7207,9 +6728,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, môn công pháp dẫn dắt bạch kim kiếm quang
-    lạnh lẽo cuộn chảy khắp kinh mạch, chém rách lớp phòng ngự mỏng manh. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, môn công pháp dẫn dắt bạch kim kiếm quang lạnh lẽo cuộn chảy khắp kinh mạch, chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Liên Hoa Vô Cấu
     hoi: 1
@@ -7243,9 +6762,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức kim
-    thạch vang vọng, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát khí tức kim thạch vang vọng, khiến kình địch chao đảo trước uy thế Luyện Khí. [Vật phẩm Mod Nam Việt]
   linh_luc: 1.4
   bi_dong:
     toc_do: 0.04
@@ -7265,9 +6782,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi đỉnh núi Kim Nhan, giúp người
-    tu đạo tích tụ linh khí thành dòng, từng bước ngưng tụ kiếm ý sắc bén không gì
-    cản nổi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi đỉnh núi Kim Nhan, giúp người tu đạo tích tụ linh khí thành dòng, từng bước ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bát Nhã Sát Phạt
     hoi: 0
@@ -7281,7 +6796,7 @@
   - 'on': hit
     own: true
     when:
-      targetDebuffs: 1
+      targetDebuffs: 2
     do: effect
     effect:
       kind: bleed
@@ -7302,9 +6817,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -7327,8 +6840,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát khí kim qua thiết mã,
-    đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát khí kim qua thiết mã, đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Hủy Diệt
     hoi: 0
@@ -7360,10 +6872,7 @@
   - .X
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền tôi luyện kinh mạch rắn rỏi tựa thần thiết, biến chuyển thế cục chỉ
-    trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền tôi luyện kinh mạch rắn rỏi tựa thần thiết, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh An Thần
     hoi: 1
@@ -7395,9 +6904,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận
-    hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con
-    đường tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   linh_luc: 3
   bi_dong:
     chi_so:
@@ -7421,9 +6928,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành mặt chiến cổ, vừa giúp thúc đẩy đan
-    hỏa bừng cháy, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành mặt chiến cổ, vừa giúp thúc đẩy đan hỏa bừng cháy, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Trảm Tà
     hoi: 0
@@ -7456,9 +6961,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Kết Đan lưu lại dấu ấn đỉnh núi Kim Nhan, mỗi khi
-    thi triển đều kéo theo khí tức kim thạch vang vọng vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Kết Đan lưu lại dấu ấn đỉnh núi Kim Nhan, mỗi khi thi triển đều kéo theo khí tức kim thạch vang vọng vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phổ Độ Trấn Hải
     hoi: 1
@@ -7490,9 +6993,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sát khí kim qua thiết mã, giúp
-    người tu hành vững bước Nguyên Anh và dễ dàng xuyên thủng giáp trụ kình địch.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sát khí kim qua thiết mã, giúp người tu hành vững bước Nguyên Anh và dễ dàng xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -7506,7 +7007,7 @@
   net:
   - 'on': hit
     when:
-      targetDebuffs: 1
+      targetDebuffs: 2
     do: effect
     effect:
       kind: bleed
@@ -7524,9 +7025,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Bài mật chú mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động
-    liền tỏa ra khí tức kim thạch vang vọng, giúp tu sĩ Nguyên Anh ngưng tụ kiếm ý
-    sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bài mật chú mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động liền tỏa ra khí tức kim thạch vang vọng, giúp tu sĩ Nguyên Anh ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Đoạn Giang
     hoi: 0
@@ -7562,9 +7061,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa ánh
-    bạc sắc lạnh thấu xương; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển
-    nguyên lực và ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa ánh bạc sắc lạnh thấu xương; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Kiên Cố
     hoi: 1
@@ -7591,9 +7088,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, món pháp khí dẫn dắt kim mang chói lòa
-    như sương thu cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, món pháp khí dẫn dắt kim mang chói lòa như sương thu cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   linh_luc: 4.39
   bi_dong:
     chi_so:
@@ -7619,9 +7114,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát khí kim
-    qua thiết mã, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát khí kim qua thiết mã, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Xuyên Vân
     hoi: 0
@@ -7654,9 +7147,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi lò rèn cổ Cổ Loa, giúp người
-    tu đạo phát huy uy năng rung chuyển sơn hà, từng bước ngưng tụ kiếm ý sắc bén
-    không gì cản nổi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi lò rèn cổ Cổ Loa, giúp người tu đạo phát huy uy năng rung chuyển sơn hà, từng bước ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Bình Ba
     hoi: 1
@@ -7694,9 +7185,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, kim mang chói lòa như sương thu theo từng nhịp hô hấp lan
-    tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, kim mang chói lòa như sương thu theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -7720,9 +7209,7 @@
   - XX.
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát khí kim qua thiết mã,
-    đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát khí kim qua thiết mã, đặc biệt hữu dụng khi tu sĩ Hóa Thần cần cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -7749,9 +7236,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền chém rách lớp phòng ngự mỏng manh, biến chuyển thế cục chỉ trong chớp
-    mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền chém rách lớp phòng ngự mỏng manh, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Oanh Liệt
     hoi: 0
@@ -7784,9 +7269,7 @@
   - XX..
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại đỉnh núi Kim Nhan, khi vận hành
-    tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường
-    cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại đỉnh núi Kim Nhan, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường cảm ngộ tinh không. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Kiên Cố
     hoi: 1
@@ -7815,9 +7298,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành món pháp khí, vừa giúp mượn thế thiên
-    địa áp đảo tâm thần, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc
-    lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành món pháp khí, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.98
   bi_dong:
     chi_so:
@@ -7847,9 +7328,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Hóa Thần lưu lại dấu ấn mỏ tinh thiết Hoàng Liên,
-    mỗi khi thi triển đều kéo theo sát khí kim qua thiết mã vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Hóa Thần lưu lại dấu ấn mỏ tinh thiết Hoàng Liên, mỗi khi thi triển đều kéo theo sát khí kim qua thiết mã vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Linh Đoạn Giang
     hoi: 0
@@ -7882,9 +7361,7 @@
   - .XX.
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng kim mang chói lòa như sương
-    thu, giúp người tu hành vững bước Hóa Thần và dễ dàng rít gió như ngàn mũi tên
-    bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng kim mang chói lòa như sương thu, giúp người tu hành vững bước Hóa Thần và dễ dàng rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Kiên Cố
     hoi: 1
@@ -7919,9 +7396,7 @@
   - X
   tag:
   - phat
-  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi
-    động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ Luyện Hư xuyên thủng giáp
-    trụ kình địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ Luyện Hư xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -7947,9 +7422,7 @@
   - XX.
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa khí tức kim
-    thạch vang vọng; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và
-    rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa khí tức kim thạch vang vọng; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Linh Xuyên Vân
     hoi: 0
@@ -7979,9 +7452,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, môn công pháp dẫn dắt ánh bạc sắc lạnh
-    thấu xương cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, môn công pháp dẫn dắt ánh bạc sắc lạnh thấu xương cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên An Thần
     hoi: 1
@@ -8015,9 +7486,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát kim mang chói
-    lòa như sương thu, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát kim mang chói lòa như sương thu, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
   bi_dong:
     chi_so:
@@ -8038,9 +7507,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi bãi cọc Bạch Đằng, giúp người
-    tu đạo hợp nhất đạo vận vào từng thức, từng bước rít gió như ngàn mũi tên bạc
-    lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi bãi cọc Bạch Đằng, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Linh Phá Không
     hoi: 0
@@ -8072,9 +7539,7 @@
   - .XX.
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, sát khí kim qua thiết mã theo từng nhịp hô hấp lan tỏa khắp
-    chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, sát khí kim qua thiết mã theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Ngưng Bích
     hoi: 1
@@ -8108,8 +7573,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát khí kim qua thiết mã,
-    đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang sát khí kim qua thiết mã, đặc biệt hữu dụng khi tu sĩ Luyện Hư cần xé rách hư không. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -8133,9 +7597,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt.
-    Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Hủy Diệt
     hoi: 0
@@ -8170,9 +7632,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận
-    hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con
-    đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -8201,9 +7661,7 @@
   - X..
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành bài mật chú, vừa giúp khuấy động phong
-    vân càn khôn, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành bài mật chú, vừa giúp khuấy động phong vân càn khôn, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Xuyên Vân
     hoi: 0
@@ -8233,9 +7691,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Hợp Thể lưu lại dấu ấn đỉnh núi Kim Nhan, mỗi khi
-    thi triển đều kéo theo bạch kim kiếm quang lạnh lẽo vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Hợp Thể lưu lại dấu ấn đỉnh núi Kim Nhan, mỗi khi thi triển đều kéo theo bạch kim kiếm quang lạnh lẽo vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Ngưng Bích
     hoi: 1
@@ -8273,9 +7729,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh bạc sắc lạnh thấu xương,
-    giúp người tu hành vững bước Hợp Thể và dễ dàng tôi luyện kinh mạch rắn rỏi tựa
-    thần thiết. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh bạc sắc lạnh thấu xương, giúp người tu hành vững bước Hợp Thể và dễ dàng tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   bi_dong:
     chi_so:
@@ -8299,9 +7753,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Cuốn chân kinh mang đậm khí tức Kim vùng mỏ tinh thiết Hoàng Liên, mỗi khi
-    thôi động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ Hợp Thể chém rách
-    lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cuốn chân kinh mang đậm khí tức Kim vùng mỏ tinh thiết Hoàng Liên, mỗi khi thôi động liền tỏa ra tinh khí Canh Kim sắc bén, giúp tu sĩ Hợp Thể chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Kinh Thiên
     hoi: 0
@@ -8329,9 +7781,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ bãi cọc Bạch Đằng, bên trong ẩn chứa sát khí kim
-    qua thiết mã; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và rít
-    gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ bãi cọc Bạch Đằng, bên trong ẩn chứa sát khí kim qua thiết mã; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Bất Động
     hoi: 1
@@ -8363,9 +7813,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt sát khí kim qua
-    thiết mã cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt sát khí kim qua thiết mã cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -8396,9 +7844,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ánh bạc sắc
-    lạnh thấu xương, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát ánh bạc sắc lạnh thấu xương, khiến kình địch chao đảo trước uy thế Hợp Thể. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Trảm Tà
     hoi: 0
@@ -8427,9 +7873,7 @@
   - XX.
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi mỏ tinh thiết Hoàng Liên,
-    giúp người tu đạo khuấy động phong vân càn khôn, từng bước chém rách lớp phòng
-    ngự mỏng manh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi mỏ tinh thiết Hoàng Liên, giúp người tu đạo khuấy động phong vân càn khôn, từng bước chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Trấn Hải
     hoi: 1
@@ -8464,9 +7908,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, bạch kim kiếm quang lạnh lẽo theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, bạch kim kiếm quang lạnh lẽo theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -8492,9 +7934,7 @@
   - XX.
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang bạch kim kiếm quang lạnh
-    lẽo, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang bạch kim kiếm quang lạnh lẽo, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh Đoạn Giang
     hoi: 0
@@ -8526,9 +7966,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền rít gió như ngàn mũi tên bạc lao tới, biến chuyển thế cục chỉ trong
-    chớp mắt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền rít gió như ngàn mũi tên bạc lao tới, biến chuyển thế cục chỉ trong chớp mắt. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Kiên Cố
     hoi: 1
@@ -8559,9 +7997,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại lò rèn cổ Cổ Loa, khi vận hành tạo
-    thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường chạm
-    ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại lò rèn cổ Cổ Loa, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   bi_dong:
     chi_so:
@@ -8584,9 +8020,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành cuốn chân kinh, vừa giúp mang theo
-    khí thế di sơn đảo hải, vừa có thể xuyên thủng giáp trụ kình địch lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành cuốn chân kinh, vừa giúp mang theo khí thế di sơn đảo hải, vừa có thể xuyên thủng giáp trụ kình địch lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Hủy Diệt
     hoi: 0
@@ -8596,7 +8030,7 @@
     phi: 28
     bonusIf:
       when:
-        targetDebuffs: 1
+        targetDebuffs: 2
       add: 0.36
   canh_gioi: 8
   gia: 389500
@@ -8620,9 +8054,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Đại Thừa lưu lại dấu ấn bãi cọc Bạch Đằng, mỗi khi
-    thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Đại Thừa lưu lại dấu ấn bãi cọc Bạch Đằng, mỗi khi thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Bình Ba
     hoi: 1
@@ -8656,9 +8088,7 @@
   - .XX.
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh bạc sắc lạnh thấu xương,
-    giúp người tu hành vững bước Đại Thừa và dễ dàng rít gió như ngàn mũi tên bạc
-    lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh bạc sắc lạnh thấu xương, giúp người tu hành vững bước Đại Thừa và dễ dàng rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   linh_luc: 22.44
   bi_dong:
     chi_so:
@@ -8682,9 +8112,7 @@
   - .XX.
   tag:
   - phat
-  mo_ta: Bài mật chú mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động
-    liền tỏa ra ánh bạc sắc lạnh thấu xương, giúp tu sĩ Đại Thừa xuyên thủng giáp
-    trụ kình địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Bài mật chú mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động liền tỏa ra ánh bạc sắc lạnh thấu xương, giúp tu sĩ Đại Thừa xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Yên Tử Phá Không
     hoi: 0
@@ -8717,9 +8145,7 @@
   - XX.
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa tinh
-    khí Canh Kim sắc bén; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên
-    đạo và tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa tinh khí Canh Kim sắc bén; người bước vào cảnh giới Đại Thừa dùng để chạm ngưỡng tiên đạo và tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh Bất Động
     hoi: 1
@@ -8757,9 +8183,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, viên linh đan dẫn dắt thanh mộc linh khí
-    dạt dào cuộn chảy khắp kinh mạch, hóa giải độc chướng, hồi phục khí huyết không
-    dứt. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy đan đạo làm cốt lõi, viên linh đan dẫn dắt thanh mộc linh khí dạt dào cuộn chảy khắp kinh mạch, hóa giải độc chướng, hồi phục khí huyết không dứt. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -8786,9 +8210,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sinh cơ xanh
-    biếc tựa chồi non, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sinh cơ xanh biếc tựa chồi non, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Bạt Sơn
     hoi: 0
@@ -8826,9 +8248,7 @@
   tag:
   - dan
   - dan_dao
-  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi thung lũng Bách Thảo, giúp
-    người tu đạo hợp nhất đạo vận vào từng thức, từng bước tỏa ra sức sống mãnh liệt
-    giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật đan đạo thất truyền nơi thung lũng Bách Thảo, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Vô Cấu
     hoi: 1
@@ -8863,9 +8283,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp
-    chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy uy lực. Linh
-    quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, dòng nhựa sống cuồn cuộn theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại chướng khí âm độc, ăn mòn kinh mạch từng tấc đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -8889,9 +8307,7 @@
   - .X.
   tag:
   - doc
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang vầng sáng ngọc lục bảo dịu
-    mát, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang vầng sáng ngọc lục bảo dịu mát, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Sát Phạt
     hoi: 0
@@ -8921,10 +8337,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát
-    liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong
-    chớp mắt. Phù văn cổ xưa khẽ rung lên mỗi khi gặp cường địch. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là thanh mộc linh khí dạt dào; một khi kích phát liền tỏa ra sức sống mãnh liệt giữa chốn tử địa, biến chuyển thế cục chỉ trong chớp mắt. Phù văn cổ xưa khẽ rung lên mỗi khi gặp cường địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Thủ Nhất
     hoi: 1
@@ -8949,10 +8362,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành
-    tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con
-    đường vận chuyển nguyên lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Mộc kết tụ qua năm tháng tại đại ngàn Trường Sơn, khi vận hành tạo thành chướng khí âm độc, ăn mòn kinh mạch từng tấc, trợ lực đắc lực trên con đường vận chuyển nguyên lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 4.39
   bi_dong:
     chi_so:
@@ -8977,9 +8387,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp mượn thế
-    thiên địa áp đảo tâm thần, vừa có thể đâm chồi nảy lộc, biến suy thành thịnh lúc
-    lâm nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Mộc thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể đâm chồi nảy lộc, biến suy thành thịnh lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -9004,9 +8412,7 @@
   - XXX
   tag:
   - doc
-  mo_ta: Truyền thừa độc đạo bậc Hóa Thần lưu lại dấu ấn núi rừng Tây Nguyên, mỗi
-    khi thi triển đều kéo theo thanh mộc linh khí dạt dào vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa độc đạo bậc Hóa Thần lưu lại dấu ấn núi rừng Tây Nguyên, mỗi khi thi triển đều kéo theo thanh mộc linh khí dạt dào vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Linh Phá Không
     hoi: 0
@@ -9041,9 +8447,7 @@
   - X.
   tag:
   - doc
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sinh cơ xanh biếc tựa chồi non,
-    giúp người tu hành vững bước Hóa Thần và dễ dàng tỏa ra sức sống mãnh liệt giữa
-    chốn tử địa. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng sinh cơ xanh biếc tựa chồi non, giúp người tu hành vững bước Hóa Thần và dễ dàng tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Long Bất Động
     hoi: 1
@@ -9070,9 +8474,7 @@
   - XX
   tag:
   - doc
-  mo_ta: Phương pháp ấn mang đậm khí tức Mộc vùng rừng lim Yên Tử, mỗi khi thôi động
-    liền tỏa ra dòng nhựa sống cuồn cuộn, giúp tu sĩ Hóa Thần triệu hồi dây leo linh
-    mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Mộc vùng rừng lim Yên Tử, mỗi khi thôi động liền tỏa ra dòng nhựa sống cuồn cuộn, giúp tu sĩ Hóa Thần triệu hồi dây leo linh mộc trói chặt đối thủ. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.98
   bi_dong:
     chi_so:
@@ -9096,9 +8498,7 @@
   - XXX
   tag:
   - bang_phap
-  mo_ta: Tương truyền xuất thế từ suối băng Mẫu Sơn, bên trong ẩn chứa tinh thể băng
-    ngọc trong suốt; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và
-    giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ suối băng Mẫu Sơn, bên trong ẩn chứa tinh thể băng ngọc trong suốt; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -9132,9 +8532,7 @@
   - .X.
   tag:
   - bang_phap
-  mo_ta: Lấy tinh túy băng pháp làm cốt lõi, mặt chiến cổ dẫn dắt huyền băng hàn khí
-    thấu xương cuộn chảy khắp kinh mạch, giữ cho thần thức luôn tỉnh táo như mặt hồ
-    băng. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy băng pháp làm cốt lõi, mặt chiến cổ dẫn dắt huyền băng hàn khí thấu xương cuộn chảy khắp kinh mạch, giữ cho thần thức luôn tỉnh táo như mặt hồ băng. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thái Linh Đoạn Giang
     hoi: 0
@@ -9171,9 +8569,7 @@
   - XX.
   tag:
   - bang_phap
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bông tuyết trắng
-    xóa lạnh lẽo, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát bông tuyết trắng xóa lạnh lẽo, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Linh Kiên Cố
     hoi: 1
@@ -9205,9 +8601,7 @@
   - X
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi mỏ tinh thiết Hoàng Liên,
-    giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước ngưng tụ kiếm ý sắc bén
-    không gì cản nổi. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi mỏ tinh thiết Hoàng Liên, giúp người tu đạo thúc đẩy đan hỏa bừng cháy, từng bước ngưng tụ kiếm ý sắc bén không gì cản nổi. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -9227,9 +8621,7 @@
   - X...
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. Linh
-    quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh Xuyên Vân
     hoi: 0
@@ -9264,9 +8656,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang kim mang chói lòa như sương
-    thu, đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang kim mang chói lòa như sương thu, đặc biệt hữu dụng khi tu sĩ Kết Đan cần tôi luyện Kim Đan. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Yên Tử Bình Ba
     hoi: 1
@@ -9299,10 +8689,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt.
-    Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt. Chân nguyên nhờ đó mà trở nên cô đọng, tinh thuần hơn bội phần. [Vật phẩm Mod Nam Việt]
   linh_luc: 3
   bi_dong:
     chi_so:
@@ -9323,10 +8710,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận
-    hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con
-    đường tôi luyện Kim Đan. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường tôi luyện Kim Đan. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Hồng Lĩnh Phá Không
     hoi: 0
@@ -9354,9 +8738,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp thúc đẩy
-    đan hỏa bừng cháy, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm
-    nguy. [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp thúc đẩy đan hỏa bừng cháy, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Ngũ Hành Bất Động
     hoi: 1
@@ -9385,9 +8767,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Kết Đan lưu lại dấu ấn đỉnh núi Kim Nhan, mỗi khi
-    thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Kết Đan lưu lại dấu ấn đỉnh núi Kim Nhan, mỗi khi thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -9414,9 +8794,7 @@
   - X
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tinh khí Canh Kim sắc bén, giúp
-    người tu hành vững bước Nguyên Anh và dễ dàng rít gió như ngàn mũi tên bạc lao
-    tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng tinh khí Canh Kim sắc bén, giúp người tu hành vững bước Nguyên Anh và dễ dàng rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -9443,9 +8821,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động
-    liền tỏa ra kim mang chói lòa như sương thu, giúp tu sĩ Nguyên Anh rít gió như
-    ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng lò rèn cổ Cổ Loa, mỗi khi thôi động liền tỏa ra kim mang chói lòa như sương thu, giúp tu sĩ Nguyên Anh rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phổ Đà Đoạn Giang
     hoi: 0
@@ -9477,9 +8853,7 @@
   - .XX
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa tinh
-    khí Canh Kim sắc bén; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên
-    lực và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa tinh khí Canh Kim sắc bén; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trúc Lâm Kiên Cố
     hoi: 1
@@ -9507,9 +8881,7 @@
   - .X
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt ánh bạc sắc lạnh
-    thấu xương cuộn chảy khắp kinh mạch, tôi luyện kinh mạch rắn rỏi tựa thần thiết.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt ánh bạc sắc lạnh thấu xương cuộn chảy khắp kinh mạch, tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
   linh_luc: 4
   bi_dong:
     chi_so:
@@ -9533,9 +8905,7 @@
   - ..XX
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát kim mang chói
-    lòa như sương thu, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát kim mang chói lòa như sương thu, khiến kình địch chao đảo trước uy thế Nguyên Anh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiên Bảo Xuyên Vân
     hoi: 0
@@ -9562,9 +8932,7 @@
   - XX..
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi lò rèn cổ Cổ Loa, giúp người
-    tu đạo phát huy uy năng rung chuyển sơn hà, từng bước rít gió như ngàn mũi tên
-    bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi lò rèn cổ Cổ Loa, giúp người tu đạo phát huy uy năng rung chuyển sơn hà, từng bước rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lạc Hồng Bình Ba
     hoi: 1
@@ -9594,9 +8962,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa
-    khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. Đạo
-    vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, tinh khí Canh Kim sắc bén theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.61
   bi_dong:
     chi_so:
@@ -9623,9 +8989,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang ánh bạc sắc lạnh thấu xương,
-    đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang ánh bạc sắc lạnh thấu xương, đặc biệt hữu dụng khi tu sĩ Nguyên Anh cần vận chuyển nguyên lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Đông Hải Phá Không
     hoi: 0
@@ -9654,10 +9018,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền tôi luyện kinh mạch rắn rỏi tựa thần thiết, biến chuyển thế cục chỉ
-    trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod
-    Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền tôi luyện kinh mạch rắn rỏi tựa thần thiết, biến chuyển thế cục chỉ trong chớp mắt. Mỗi thức xuất ra đều mang theo dư âm trầm hùng. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.65
   bi_dong:
     chi_so:
@@ -9682,10 +9043,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại đỉnh núi Kim Nhan, khi vận hành
-    tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường
-    cảm ngộ tinh không. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại đỉnh núi Kim Nhan, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường cảm ngộ tinh không. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bắc Đẩu Kinh Thiên
     hoi: 0
@@ -9719,10 +9077,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp mượn thế
-    thiên địa áp đảo tâm thần, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết
-    lúc lâm nguy. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm
-    Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp mượn thế thiên địa áp đảo tâm thần, vừa có thể tôi luyện kinh mạch rắn rỏi tựa thần thiết lúc lâm nguy. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tây Thiên Kim Cang
     hoi: 1
@@ -9746,9 +9101,7 @@
   - XX
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Hóa Thần lưu lại dấu ấn mỏ tinh thiết Hoàng Liên,
-    mỗi khi thi triển đều kéo theo khí tức kim thạch vang vọng vang vọng đất trời.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Hóa Thần lưu lại dấu ấn mỏ tinh thiết Hoàng Liên, mỗi khi thi triển đều kéo theo khí tức kim thạch vang vọng vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.98
   bi_dong:
     chi_so:
@@ -9777,9 +9130,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bạch kim kiếm quang lạnh lẽo,
-    giúp người tu hành vững bước Hóa Thần và dễ dàng chém rách lớp phòng ngự mỏng
-    manh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bạch kim kiếm quang lạnh lẽo, giúp người tu hành vững bước Hóa Thần và dễ dàng chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vô Trần Oanh Liệt
     hoi: 0
@@ -9805,9 +9156,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi
-    động liền tỏa ra bạch kim kiếm quang lạnh lẽo, giúp tu sĩ Luyện Hư chém rách lớp
-    phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi động liền tỏa ra bạch kim kiếm quang lạnh lẽo, giúp tu sĩ Luyện Hư chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   linh_luc: 9.18
   bi_dong:
     chi_so:
@@ -9833,9 +9182,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa kim mang chói
-    lòa như sương thu; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không
-    và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa kim mang chói lòa như sương thu; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Diệu Pháp Xuyên Vân
     hoi: 0
@@ -9870,9 +9217,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt ánh bạc sắc lạnh
-    thấu xương cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt ánh bạc sắc lạnh thấu xương cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Chân Như Bình Ba
     hoi: 1
@@ -9909,9 +9254,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tinh khí Canh
-    Kim sắc bén, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam
-    Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát tinh khí Canh Kim sắc bén, khiến kình địch chao đảo trước uy thế Luyện Hư. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   bi_dong:
     chi_so:
@@ -9936,9 +9279,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi bãi cọc Bạch Đằng, giúp người
-    tu đạo hợp nhất đạo vận vào từng thức, từng bước xuyên thủng giáp trụ kình địch.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi bãi cọc Bạch Đằng, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Đại Nhật Phá Không
     hoi: 0
@@ -9963,9 +9304,7 @@
   - XX.
   tag:
   - phat
-  mo_ta: Mỗi lần tế xuất, sát khí kim qua thiết mã theo từng nhịp hô hấp lan tỏa khắp
-    chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. Linh quang
-    lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Mỗi lần tế xuất, sát khí kim qua thiết mã theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại Phật quang phổ chiếu, hàng ma phục yêu đầy uy lực. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 14.28
   bi_dong:
     chi_so:
@@ -9990,8 +9329,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang ánh bạc sắc lạnh thấu xương,
-    đặc biệt hữu dụng khi tu sĩ Hợp Thể cần dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
+  mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang ánh bạc sắc lạnh thấu xương, đặc biệt hữu dụng khi tu sĩ Hợp Thể cần dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Cửu Phẩm Kinh Thiên
     hoi: 0
@@ -10022,9 +9360,7 @@
   - .X
   tag:
   - phat
-  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích
-    phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt.
-    Khí thế bức người khiến đối thủ chưa đánh đã thấy e dè. [Vật phẩm Mod Nam Việt]
+  mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt. Khí thế bức người khiến đối thủ chưa đánh đã thấy e dè. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vi Trần Kim Cang
     hoi: 1
@@ -10060,10 +9396,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận
-    hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con
-    đường dung hội vạn pháp. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Tinh hoa hệ Kim kết tụ qua năm tháng tại mỏ tinh thiết Hoàng Liên, khi vận hành tạo thành Phật quang phổ chiếu, hàng ma phục yêu, trợ lực đắc lực trên con đường dung hội vạn pháp. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   bi_dong:
     chi_so:
@@ -10086,9 +9419,7 @@
   - .XX.
   tag:
   - phat
-  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp khuấy động
-    phong vân càn khôn, vừa có thể chém rách lớp phòng ngự mỏng manh lúc lâm nguy.
-    [Vật phẩm Mod Nam Việt]
+  mo_ta: Khí vận Kim thuần khiết ngưng tụ thành phương pháp ấn, vừa giúp khuấy động phong vân càn khôn, vừa có thể chém rách lớp phòng ngự mỏng manh lúc lâm nguy. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Hộ Pháp Oanh Liệt
     hoi: 0
@@ -10127,9 +9458,7 @@
   - X
   tag:
   - phat
-  mo_ta: Truyền thừa Phật môn bậc Nguyên Anh lưu lại dấu ấn bãi cọc Bạch Đằng, mỗi
-    khi thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật
-    phẩm Mod Nam Việt]
+  mo_ta: Truyền thừa Phật môn bậc Nguyên Anh lưu lại dấu ấn bãi cọc Bạch Đằng, mỗi khi thi triển đều kéo theo ánh bạc sắc lạnh thấu xương vang vọng đất trời. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phật Quang Vi Ấn
     hoi: 0
@@ -10163,9 +9492,7 @@
   - X.
   tag:
   - phat
-  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh bạc sắc lạnh thấu xương,
-    giúp người tu hành vững bước Nguyên Anh và dễ dàng rít gió như ngàn mũi tên bạc
-    lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh bạc sắc lạnh thấu xương, giúp người tu hành vững bước Nguyên Anh và dễ dàng rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phật Quang Vi Ấn
     hoi: 0
@@ -10198,9 +9525,7 @@
   - ..XX
   tag:
   - phat
-  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi
-    động liền tỏa ra sát khí kim qua thiết mã, giúp tu sĩ Luyện Hư tôi luyện kinh
-    mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
+  mo_ta: Phương pháp ấn mang đậm khí tức Kim vùng bãi cọc Bạch Đằng, mỗi khi thôi động liền tỏa ra sát khí kim qua thiết mã, giúp tu sĩ Luyện Hư tôi luyện kinh mạch rắn rỏi tựa thần thiết. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phật Quang Vi Ấn
     hoi: 0
@@ -10229,9 +9554,7 @@
   - .XX.
   tag:
   - phat
-  mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa sát khí kim
-    qua thiết mã; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và rít
-    gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
+  mo_ta: Tương truyền xuất thế từ đỉnh núi Kim Nhan, bên trong ẩn chứa sát khí kim qua thiết mã; người bước vào cảnh giới Luyện Hư dùng để xé rách hư không và rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Phật Quang Vi Ấn
     hoi: 0
@@ -10257,9 +9580,7 @@
   - XXX
   tag:
   - phat
-  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt sát khí kim qua
-    thiết mã cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. Linh
-    quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Lấy tinh túy Phật môn làm cốt lõi, phương pháp ấn dẫn dắt sát khí kim qua thiết mã cuộn chảy khắp kinh mạch, rít gió như ngàn mũi tên bạc lao tới. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiền Quang Vi Ấn
     hoi: 0
@@ -10286,9 +9607,7 @@
   - .X.
   tag:
   - phat
-  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát khí kim
-    qua thiết mã, khiến kình địch chao đảo trước uy thế Nguyên Anh. Linh quang lưu
-    chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
+  mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát khí kim qua thiết mã, khiến kình địch chao đảo trước uy thế Nguyên Anh. Linh quang lưu chuyển khiến tà khí khó lòng xâm nhập. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiền Quang Vi Ấn
     hoi: 0
