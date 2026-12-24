@@ -677,11 +677,11 @@
   gia: 67840
   linh_luc: 6
   bi_dong:
-    khi_huyet: 0.246
-    khang_tam_ma: 0.04
+    khi_huyet: 0.163
+    khang_tam_ma: 0.027
     chi_so:
-      dao_tam: 4
-      can_cot: 4
+      dao_tam: 3
+      can_cot: 3
   mo_ta: Bảo kính soi thấu hư ảnh trên biển, phản chấn đòn tấn công tinh thần. [Độc quyền Chiến Trường Bạch Đằng · Luyện Hư]
   net:
   - 'on': hit
@@ -818,11 +818,11 @@
   gia: 153500
   bi_dong:
     chi_so:
-      than_phap: 4
-      can_cot: 2
-    ho_the: 0.16
-    khi_huyet: 0.301
-    an_tuc: 0.21
+      than_phap: 2
+      can_cot: 1
+    ho_the: 0.076
+    khi_huyet: 0.142
+    an_tuc: 0.1
   mo_ta: Thần kiếm Hợp Thể từng chém đứt sóng thần, uy chấn cả hai bờ Đại Việt – Nam Hải. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
   linh_luc: 11
   net:
@@ -896,11 +896,11 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.52
-    khi_huyet: 0.16
+    khi_huyet: 0.123
     chi_so:
-      than_thuc: 7
-      dao_tam: 9
-    khang_tam_ma: 0.08
+      than_thuc: 5
+      dao_tam: 7
+    khang_tam_ma: 0.061
   mo_ta: Đạo điển quân cơ Hợp Thể, lấy ý niệm điều phối sát khí như muôn binh. [Độc quyền Chiến Trường Bạch Đằng · Hợp Thể]
   net:
   - 'on': eyeStruck

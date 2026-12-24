@@ -228,10 +228,10 @@
   linh_luc: 6
   bi_dong:
     chi_so:
-      than_phap: 3
-      dao_tam: 2
-    khi_huyet: 0.232
-    toc_do: 0.23
+      than_phap: 2
+      dao_tam: 1
+    khi_huyet: 0.154
+    toc_do: 0.15
   mo_ta: Ẩn chứa hào quang thần lôi thanh tẩy mọi uế khí trần gian, chiếc bảo đỉnh Thiên Kiếp Lôi Châu Đồ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với cường giả Luyện Hư. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_09
   ten: Thái Thanh Thần Lôi Chỉ
@@ -333,11 +333,11 @@
   linh_luc: 15.12
   bi_dong:
     chi_so:
-      ngo_tinh: 8
-      dao_tam: 6
-    khi_huyet: 0.153
+      ngo_tinh: 6
+      dao_tam: 5
+    khi_huyet: 0.121
     toc_do: 1.9
-    dot_pha: 0.11
+    dot_pha: 0.087
   mo_ta: Từng đường nét trên Đô Thiên Thần Lôi Tâm Quyết đều phảng phất hào quang thần lôi thanh tẩy mọi uế khí trần gian, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_12
   ten: Lôi Công Chấn Nhạc Chùy
@@ -520,10 +520,10 @@
   linh_luc: 8.92
   bi_dong:
     chi_so:
-      dao_tam: 5
-      khi_van: 4
-    ho_the: 0.158
-    toc_do: 0.41
+      dao_tam: 3
+      khi_van: 3
+    ho_the: 0.11
+    toc_do: 0.29
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hào quang thần lôi thanh tẩy mọi uế khí trần gian cùng sự tinh diệu của Cửu Châu Chấn Lôi Phiên mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_18
   ten: Thiên Kiếp Đoạn Hồn Chỉ
@@ -636,11 +636,11 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      dao_tam: 4
-      than_thuc: 3
-    khi_huyet: 0.341
-    toc_do: 1.06
-    khang_tam_ma: 0.2
+      dao_tam: 3
+      than_thuc: 2
+    khi_huyet: 0.216
+    toc_do: 0.67
+    khang_tam_ma: 0.127
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ lôi quang chói lòa lóe sáng trong chớp mắt cùng sự tinh diệu của Tử Tiêu Lôi Ngục Chung mà tu sĩ Phá Hư kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_22
   ten: Cửu Tiêu Thần Lôi Trảm Pháp
@@ -767,10 +767,10 @@
   linh_luc: 24.64
   bi_dong:
     chi_so:
-      ngo_tinh: 13
-      dao_tam: 10
-      khi_van: 10
-    khi_huyet: 0.201
+      ngo_tinh: 10
+      dao_tam: 8
+      khi_van: 8
+    khi_huyet: 0.158
     toc_do: 3.02
     phap_luc: 0.24
   mo_ta: Từng đường nét trên Đại Đạo Lôi Nguyên Tổng Quyển đều phảng phất hào quang thần lôi thanh tẩy mọi uế khí trần gian, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với bậc Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
@@ -793,10 +793,10 @@
   linh_luc: 14.01
   bi_dong:
     chi_so:
-      dao_tam: 8
-      can_cot: 7
-    ho_the: 0.189
-    toc_do: 0.66
+      dao_tam: 6
+      can_cot: 5
+    ho_the: 0.144
+    toc_do: 0.5
   mo_ta: Không chỉ tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, Huyền Hoàng Lôi Trì Ấn còn gợi lên lôi quang chói lòa lóe sáng trong chớp mắt khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_27
   ten: Cửu Thiên Thần Lôi Bảo Tháp
@@ -909,12 +909,12 @@
   linh_luc: 9.54
   bi_dong:
     chi_so:
-      than_phap: 3
-      ngo_tinh: 2
-      than_thuc: 8
-    khi_huyet: 0.125
+      than_phap: 2
+      ngo_tinh: 1
+      than_thuc: 6
+    khi_huyet: 0.09
     toc_do: 1.04
-    an_tuc: 0.19
+    an_tuc: 0.14
   mo_ta: Cửu Thiên Thanh Phong Tâm Kinh là quyển chân kinh dành cho cảnh giới phá vỡ hư không, mang theo thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_31
   ten: Bát Quái Phong Ấn Phiến
@@ -931,10 +931,10 @@
   linh_luc: 6
   bi_dong:
     chi_so:
-      than_phap: 2
+      than_phap: 1
       khi_van: 1
-      dao_tam: 8
-    toc_do: 0.45
+      dao_tam: 5
+    toc_do: 0.3
   mo_ta: Không chỉ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, Bát Quái Phong Ấn Phiến còn gợi lên tiếng gió rít lạnh lẽo bên tai như lời cảnh báo khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_32
   ten: Cuồng Phong Bạo Vũ Trận
@@ -1025,11 +1025,11 @@
   linh_luc: 9.9
   bi_dong:
     chi_so:
-      than_phap: 5
-      dao_tam: 3
-    khi_huyet: 0.119
+      than_phap: 4
+      dao_tam: 2
+    khi_huyet: 0.087
     toc_do: 1.24
-    dot_pha: 0.1
+    dot_pha: 0.073
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ làn gió thanh nhẹ lướt qua không để lại dấu vết cùng sự tinh diệu của Hạo Thiên Ngự Phong Tổng Quyết mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_35
   ten: Thiên Bằng Phá Không Dực
@@ -1306,10 +1306,10 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      can_cot: 5
-      than_phap: 5
-    ho_the: 0.158
-    toc_do: 0.43
+      can_cot: 4
+      than_phap: 3
+    ho_the: 0.104
+    toc_do: 0.28
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bạch Hổ Ngự Phong Chiến Bào, cơn cuồng phong gào thét cuốn phăng mây mù liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_45
   ten: Phá Không Tật Phong Chỉ
@@ -1417,10 +1417,10 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      than_phap: 5
-      khi_van: 4
-    khi_huyet: 0.328
-    toc_do: 0.96
+      than_phap: 4
+      khi_van: 3
+    khi_huyet: 0.255
+    toc_do: 0.75
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Cửu Tiêu Phong Đế Ấn mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2c_49
   ten: Vô Thượng Cuồng Phong Kiếm Vực
@@ -1585,10 +1585,10 @@
   linh_luc: 14.01
   bi_dong:
     chi_so:
-      than_phap: 9
-      can_cot: 7
-    ho_the: 0.186
-    toc_do: 0.68
+      than_phap: 7
+      can_cot: 5
+    ho_the: 0.138
+    toc_do: 0.51
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Cửu Thiên Côn Bằng Dực mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck

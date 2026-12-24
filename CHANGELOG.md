@@ -1,3 +1,8 @@
+## v1.7.25 (2026-12-24)
+
+- Cân chỉnh chỉ số bị động của 289 tâm pháp và bảo vật thuộc Hư phẩm, Đạo phẩm và Thượng Tiên phẩm (bao gồm các bộ kinh mạch cảnh giới cao và pháp khí Hoàng Kim) về đúng ngưỡng cân bằng của từng phẩm cấp.
+- Đưa giá bán của 17 pháp khí Hoàng Kim bậc Hư phẩm, Đạo phẩm và Thượng Tiên phẩm về đúng khung giá quy định, đồng thời điều chỉnh tốc độ tu luyện của 2 bảo vật Phong Pháp vượt trần.
+
 ## v1.7.24 (2026-12-24)
 
 - Sửa nốt 2 mục bị loại khi nạp: điều chỉnh cảnh giới chữa sẹo đột phá của Thiên Liên Hoàng Liên Sơn về Đại Thừa và cập nhật dòng trùng của Thiên Hỏa Kim Tằm Mẫu sang Kim Trùng.

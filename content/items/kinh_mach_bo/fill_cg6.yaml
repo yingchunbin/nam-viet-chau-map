@@ -53,11 +53,11 @@
   linh_luc: 9.45
   bi_dong:
     chi_so:
-      ngo_tinh: 6
+      ngo_tinh: 5
       khi_van: 3
     toc_do: 1.22
-    khi_huyet: 0.135
-    an_tuc: 0.19
+    khi_huyet: 0.118
+    an_tuc: 0.17
   mo_ta: Ẩn chứa linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, quyển chân kinh Thái Hư Vô Tướng Tâm Kinh giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f2_03
   ten: Nam Thiên Vô Ngã Đạo Ấn
@@ -425,11 +425,11 @@
   linh_luc: 9.52
   bi_dong:
     chi_so:
-      than_phap: 5
-      dao_tam: 3
-      than_thuc: 8
+      than_phap: 3
+      dao_tam: 2
+      than_thuc: 5
     toc_do: 1.24
-    khi_huyet: 0.125
+    khi_huyet: 0.078
   mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Đông Sơn Bạch Đế Kiếm Điển, ngân mang lẫm liệt đủ sức chém đứt sơn thạch liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -879,12 +879,12 @@
   linh_luc: 9.48
   bi_dong:
     chi_so:
-      can_cot: 3
-      dao_tam: 2
-      than_thuc: 8
+      can_cot: 2
+      dao_tam: 1
+      than_thuc: 6
     toc_do: 1.04
-    khi_huyet: 0.132
-    an_tuc: 0.19
+    khi_huyet: 0.093
+    an_tuc: 0.13
   mo_ta: Từng đường nét trên Tản Viên Sơn Thần Lục đều phảng phất hơi thở đại địa hun đúc nên ý chí bất khuất, tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại. Đối với tu sĩ Hồn Thai kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f2_25
   ten: Hoàng Long Trấn Địa Ấn
@@ -1036,11 +1036,11 @@
   linh_luc: 9.7
   bi_dong:
     chi_so:
-      than_phap: 5
-      than_thuc: 2
-      dao_tam: 8
+      than_phap: 4
+      than_thuc: 1
+      dao_tam: 5
     toc_do: 1.13
-    khi_huyet: 0.12
+    khi_huyet: 0.079
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ tia chớp xanh tím mang theo sức mạnh phá hủy cùng sự tinh diệu của Thiên Lôi Chấn Nhạc Điển mà bậc Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1113,10 +1113,10 @@
   linh_luc: 9.65
   bi_dong:
     chi_so:
-      than_phap: 6
+      than_phap: 5
       ngo_tinh: 3
     toc_do: 1.22
-    khi_huyet: 0.13
+    khi_huyet: 0.116
   mo_ta: Cửu Thiên Cuồng Phong Kinh là quyển chân kinh dành cho cường giả Luyện Hư, mang theo tiếng gió rít lạnh lẽo bên tai như lời cảnh báo, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit

@@ -134,11 +134,11 @@
   bi_dong:
     chi_so:
       dao_tam: 1
-      ngo_tinh: 1
-    toc_do: 0.39
-    khi_huyet: 0.247
+      ngo_tinh: 0
+    toc_do: 0.18
+    khi_huyet: 0.112
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.077
   mo_ta: Từng đường nét trên Lưu Vân Long Uyên Đỉnh đều phảng phất làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -305,7 +305,7 @@
       dao_tam: 5
       than_thuc: 3
     toc_do: 1.24
-    khi_huyet: 0.134
+    khi_huyet: 0.126
   mo_ta: Ẩn chứa từng giọt cam lộ trong veo gột rửa tạp chất, bí pháp Giao Long Hải Uyên Công lấy y đạo cứu nhân, ôn dưỡng kinh mạch và phục hồi thương thế, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': shieldBroken
@@ -426,10 +426,10 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      dao_tam: 3
-      ngo_tinh: 2
-    toc_do: 0.65
-    khi_huyet: 0.28
+      dao_tam: 2
+      ngo_tinh: 1
+    toc_do: 0.44
+    khi_huyet: 0.192
   mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Ngân Hà Thanh Ba Kính còn gợi lên hàn lưu thấu xương ẩn dưới mặt nước tĩnh lặng khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_14
   ten: Vân Mộng Giao Long Đạo Điển
@@ -625,11 +625,11 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      dao_tam: 6
-      ngo_tinh: 4
-    toc_do: 0.31
-    khi_huyet: 0.287
-    an_tuc: 0.21
+      dao_tam: 5
+      ngo_tinh: 3
+    toc_do: 0.23
+    khi_huyet: 0.216
+    an_tuc: 0.16
   mo_ta: Từng đường nét trên Hàn Đàm Thanh Ba Kính đều phảng phất dòng nước ngầm thâm sâu lặng lẽ mà vô tận, tôi luyện nhục thân cứng cỏi tựa thần thiết bất hoại. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_20
   ten: Bạch Lãng Hải Uyên Công
@@ -746,11 +746,11 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 3
-    toc_do: 1.06
-    khi_huyet: 0.355
-    an_tuc: 0.24
+      dao_tam: 3
+      ngo_tinh: 2
+    toc_do: 0.79
+    khi_huyet: 0.266
+    an_tuc: 0.18
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Tĩnh Hải Cam Lộ Trản còn gợi lên thế nước chảy xiết như thác đổ ngàn thước khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -948,10 +948,10 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      dao_tam: 9
-      ngo_tinh: 7
-    toc_do: 0.6
-    khi_huyet: 0.359
+      dao_tam: 7
+      ngo_tinh: 5
+    toc_do: 0.47
+    khi_huyet: 0.282
     phap_luc: 0.24
   mo_ta: Hải Long Cam Lộ Trản là món pháp khí dành cho đỉnh phong Đại Thừa, mang theo tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông, lấy thân xác phàm trần đối đầu trực diện với thiên uy. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_30
@@ -1133,8 +1133,8 @@
     chi_so:
       dao_tam: 1
       than_thuc: 1
-    toc_do: 0.39
-    khi_huyet: 0.252
+    toc_do: 0.24
+    khi_huyet: 0.153
   mo_ta: Từng đường nét trên Băng Phách Sương Kiếm Hạp đều phảng phất từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Đối với tu sĩ Hồn Thai kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1298,12 +1298,12 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      dao_tam: 5
-      than_phap: 2
+      dao_tam: 3
+      than_phap: 1
     toc_do: 1.24
-    khi_huyet: 0.135
+    khi_huyet: 0.084
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.106
   mo_ta: Băng Tâm Tuyết Vực Công là bí pháp dành cho cường giả Luyện Hư, mang theo từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1331,10 +1331,10 @@
   linh_luc: 6
   bi_dong:
     chi_so:
-      dao_tam: 4
-      than_thuc: 2
-    toc_do: 0.21
-    khi_huyet: 0.24
+      dao_tam: 3
+      than_thuc: 1
+    toc_do: 0.13
+    khi_huyet: 0.153
   mo_ta: Không chỉ lấy thân xác phàm trần đối đầu trực diện với thiên uy, Lãnh Nguyệt Sương Kiếm Hạp còn gợi lên hào quang băng phách trong suốt tựa pha lê khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_42
   ten: Hàn Ngọc Sương Phách Tâm Pháp
@@ -1534,12 +1534,12 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      dao_tam: 3
-      than_thuc: 2
-      than_phap: 9
-    toc_do: 0.65
-    khi_huyet: 0.301
-    khang_tam_ma: 0.18
+      dao_tam: 1
+      than_thuc: 1
+      than_phap: 4
+    toc_do: 0.29
+    khi_huyet: 0.134
+    khang_tam_ma: 0.08
   mo_ta: Ẩn chứa lớp huyền băng cứng rắn hơn cả tinh thiết, chiếc bảo đỉnh Thiên Tuyết Băng Tinh Đỉnh dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_48
   ten: Băng Hà Huyền Băng Điển
@@ -1691,12 +1691,12 @@
   linh_luc: 14.28
   bi_dong:
     chi_so:
-      dao_tam: 8
-      than_phap: 6
+      dao_tam: 6
+      than_phap: 4
     toc_do: 1.92
-    khi_huyet: 0.165
-    khang_tam_ma: 0.18
-    an_tuc: 0.21
+    khi_huyet: 0.113
+    khang_tam_ma: 0.124
+    an_tuc: 0.14
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Băng Phù Ngưng Băng Chú còn gợi lên sương giá thấu tủy khiến dòng máu như ngưng đọng khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_53
   ten: Hàn Tinh Băng Tinh Đỉnh
@@ -1714,12 +1714,12 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      dao_tam: 6
-      than_thuc: 4
-      can_cot: 9
-    toc_do: 0.36
-    khi_huyet: 0.279
-    khang_tam_ma: 0.18
+      dao_tam: 3
+      than_thuc: 2
+      can_cot: 4
+    toc_do: 0.17
+    khi_huyet: 0.132
+    khang_tam_ma: 0.085
   mo_ta: Ẩn chứa hào quang băng phách trong suốt tựa pha lê, chiếc bảo đỉnh Hàn Tinh Băng Tinh Đỉnh dựng nên bức tường hộ thể vững vàng trước mọi sóng gió, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_54
   ten: Ngọc Tuyết Huyền Băng Điển
@@ -1929,10 +1929,10 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      dao_tam: 6
-      than_thuc: 5
-    toc_do: 0.86
-    khi_huyet: 0.338
+      dao_tam: 5
+      than_thuc: 4
+    toc_do: 0.67
+    khi_huyet: 0.263
   mo_ta: Không chỉ tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, Lãnh Sương Ngọc Tuyết Bội còn gợi lên sương giá thấu tủy khiến dòng máu như ngưng đọng khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': consume
@@ -2120,10 +2120,10 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      dao_tam: 8
-      than_thuc: 6
-    toc_do: 0.67
-    khi_huyet: 0.342
+      dao_tam: 6
+      than_thuc: 5
+    toc_do: 0.54
+    khi_huyet: 0.274
   mo_ta: Không chỉ dựng nên bức tường hộ thể vững vàng trước mọi sóng gió, Sương Hàn Ngọc Tuyết Bội còn gợi lên sương giá thấu tủy khiến dòng máu như ngưng đọng khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
@@ -2372,10 +2372,10 @@
   linh_luc: 9.18
   bi_dong:
     chi_so:
-      ngo_tinh: 6
+      ngo_tinh: 5
       can_cot: 3
     toc_do: 1.22
-    khi_huyet: 0.127
+    khi_huyet: 0.114
   mo_ta: Linh Mộc Thanh Mộc Công là bí pháp dành cho tu sĩ Hồn Thai kỳ, mang theo dây leo linh mộc ẩn hiện theo từng nhịp thở, lấy thân xác phàm trần đối đầu trực diện với thiên uy. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -2403,8 +2403,8 @@
     chi_so:
       ngo_tinh: 1
       khi_van: 1
-    toc_do: 0.39
-    khi_huyet: 0.239
+    toc_do: 0.24
+    khi_huyet: 0.149
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Thanh Tùng Bích Đằng Châu, mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': consume
@@ -2648,10 +2648,10 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      ngo_tinh: 3
-      khi_van: 2
-    toc_do: 0.65
-    khi_huyet: 0.299
+      ngo_tinh: 2
+      khi_van: 1
+    toc_do: 0.43
+    khi_huyet: 0.199
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Cổ Mộc Hồi Xuân Bình, mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2891,10 +2891,10 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      ngo_tinh: 4
-      khi_van: 3
-    toc_do: 1.06
-    khi_huyet: 0.319
+      ngo_tinh: 3
+      khi_van: 2
+    toc_do: 0.82
+    khi_huyet: 0.248
     phap_luc: 0.24
   mo_ta: Lan Nhược Ngọc Liên Bội là miếng ngọc bội dành cho bậc Đại Thừa, mang theo dây leo linh mộc ẩn hiện theo từng nhịp thở, mượn quy luật trận pháp để khống chế cục diện chiến trường. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_r2d_92
@@ -3071,8 +3071,8 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      ngo_tinh: 10
-      khi_van: 7
-    toc_do: 0.54
-    khi_huyet: 0.362
+      ngo_tinh: 8
+      khi_van: 6
+    toc_do: 0.43
+    khi_huyet: 0.286
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ mộc khí thuần hậu nuôi dưỡng căn cơ bền vững cùng sự tinh diệu của Thanh Đế Thanh Mộc Đỉnh mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]

@@ -605,11 +605,11 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 1.04
-    khi_huyet: 0.129
+    khi_huyet: 0.09
     chi_so:
-      ngo_tinh: 4
-      khi_van: 2
-      dao_tam: 8
+      ngo_tinh: 3
+      khi_van: 1
+      dao_tam: 5
   mo_ta: Ẩn chứa dây leo linh mộc ẩn hiện theo từng nhịp thở, pho cổ thư Cam Lộ Vạn Thọ Thư từng giọt độc tố đều đủ sức ăn mòn hộ thể chân khí, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_thanh_de_truong_sinh_p2
   ten: Linh Đằng Dưỡng Sinh Lư
@@ -674,10 +674,10 @@
   gia: 32000
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 1
-    ho_the: 0.129
-    khi_huyet: 0.243
+      dao_tam: 1
+      than_thuc: 0
+    ho_the: 0.053
+    khi_huyet: 0.1
   mo_ta: Linh Tuyền Nhu Đạo Cầm là món pháp khí dành cho bậc Luyện Hư, mang theo dòng nước ngầm thâm sâu lặng lẽ mà vô tận, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -789,7 +789,7 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.121
+    khi_huyet: 0.111
     chi_so:
       ngo_tinh: 6
       than_thuc: 3
@@ -1022,12 +1022,12 @@
   linh_luc: 6
   bi_dong:
     chi_so:
-      can_cot: 4
-      dao_tam: 3
-    ho_the: 0.128
-    khi_huyet: 0.238
+      can_cot: 2
+      dao_tam: 1
+    ho_the: 0.047
+    khi_huyet: 0.088
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.063
   mo_ta: Ẩn chứa bụi đá mù mịt dựng thành bức tường thành kiên cố, viên linh châu Hùng Vương Huyền Hoàng Châu bày binh bố trận ngay trong từng đường vận chuyển linh lực, đặc biệt phù hợp với bậc Luyện Hư. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_lac_viet_hoang_co_p1
   ten: Trấn Nhạc Tụ Khí Đồ
@@ -1048,12 +1048,12 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.04
-    khi_huyet: 0.133
+    khi_huyet: 0.087
     chi_so:
-      can_cot: 4
-      dao_tam: 2
+      can_cot: 3
+      dao_tam: 1
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.111
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ hậu thổ dày đặc trấn áp mọi dao động xung quanh cùng sự tinh diệu của Trấn Nhạc Tụ Khí Đồ mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_lac_viet_hoang_co_p2
   ten: Sơn Nhạc Hoàng Chung Bàn
@@ -1171,12 +1171,12 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 0.98
-    khi_huyet: 0.135
+    khi_huyet: 0.084
     chi_so:
-      can_cot: 5
-      dao_tam: 2
+      can_cot: 3
+      dao_tam: 1
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.106
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Bất Động Đồ, lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -1287,11 +1287,11 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.04
-    khi_huyet: 0.127
+    khi_huyet: 0.09
     chi_so:
-      ngo_tinh: 4
-      khi_van: 2
-      than_thuc: 8
+      ngo_tinh: 3
+      khi_van: 1
+      than_thuc: 5
   mo_ta: Xuân Phong Linh Mạch Thư là pho cổ thư dành cho cảnh giới phá vỡ hư không, mang theo ánh lục bảo ôn hòa lan tỏa khắp kinh mạch, ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_chu_tuoc_dan_hoa_p4
   ten: Phần Thiên Kích
@@ -1312,10 +1312,10 @@
   bi_dong:
     chi_so:
       ngo_tinh: 1
-      than_thuc: 1
-    ho_the: 0.127
-    khi_huyet: 0.237
-    khang_tam_ma: 0.16
+      than_thuc: 0
+    ho_the: 0.04
+    khi_huyet: 0.075
+    khang_tam_ma: 0.051
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ ngọn chân hỏa thuần thanh rèn giũa thần hồn cùng sự tinh diệu của Phần Thiên Kích mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
   net:
@@ -1420,11 +1420,11 @@
   linh_luc: 9
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.12
+    khi_huyet: 0.11
     chi_so:
       than_phap: 6
       khi_van: 3
-    an_tuc: 0.19
+    an_tuc: 0.17
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Tật Phong Kinh Hồng Đồ mà cường giả Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_bach_long_hai_trieu_p4
   ten: Hồng Hà Tụ Thủy Sáo
@@ -1445,11 +1445,11 @@
   linh_luc: 7.18
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_phap: 8
-    ho_the: 0.129
-    khi_huyet: 0.247
-    toc_do: 0.19
+      dao_tam: 1
+      than_phap: 2
+    ho_the: 0.035
+    khi_huyet: 0.067
+    toc_do: 0.05
   mo_ta: Hồng Hà Tụ Thủy Sáo là món pháp khí dành cho bậc Luyện Hư, mang theo hơi nước mát lạnh quấn quýt như sương mù trên sông, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_cuu_u_van_doc_p1
   ten: Tàng Ảnh Đoạt Phách Chú
@@ -1546,11 +1546,11 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.124
+    khi_huyet: 0.074
     chi_so:
-      ngo_tinh: 6
-      khi_van: 3
-      dao_tam: 8
+      ngo_tinh: 4
+      khi_van: 2
+      dao_tam: 4
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ mộc khí thuần hậu nuôi dưỡng căn cơ bền vững cùng sự tinh diệu của Bách Thảo Thanh Tâm Chú mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1574,10 +1574,10 @@
   gia: 30500
   bi_dong:
     chi_so:
-      than_thuc: 3
-    ho_the: 0.128
-    khi_huyet: 0.236
-    khang_tam_ma: 0.02
+      than_thuc: 2
+    ho_the: 0.07
+    khi_huyet: 0.13
+    khang_tam_ma: 0.011
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Minh Tuyền Mặc Ảnh Bội, bóng tối thâm trầm nuốt chửng mọi thanh âm liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
   net:
@@ -1707,7 +1707,7 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.119
+    khi_huyet: 0.11
     chi_so:
       than_thuc: 6
       than_phap: 3
@@ -1739,10 +1739,10 @@
   linh_luc: 6.3
   bi_dong:
     chi_so:
-      than_phap: 2
-      can_cot: 2
-    ho_the: 0.135
-    khi_huyet: 0.247
+      than_phap: 1
+      can_cot: 1
+    ho_the: 0.063
+    khi_huyet: 0.114
   mo_ta: Trảm Nguyệt Thiết Cốt Kích là cây thần kích dành cho tu sĩ Hồn Thai kỳ, mang theo luồng kiếm khí canh kim rít lên xé gió, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -1866,13 +1866,13 @@
   linh_luc: 9
   bi_dong:
     toc_do: 1.04
-    khi_huyet: 0.126
+    khi_huyet: 0.06
     chi_so:
-      than_phap: 4
-      can_cot: 2
-      than_thuc: 8
+      than_phap: 2
+      can_cot: 1
+      than_thuc: 4
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.082
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Phá Quân Sát Ý Thức còn gợi lên tinh hoa bạch kim tôi luyện qua ngàn độ lửa hòa quyện cùng tia hỏa tinh lấp lánh ẩn chứa sức thiêu đốt kinh người khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -1898,10 +1898,10 @@
   gia: 51000
   bi_dong:
     chi_so:
-      ngo_tinh: 2
-      khi_van: 1
-    ho_the: 0.119
-    khi_huyet: 0.249
+      ngo_tinh: 1
+      khi_van: 0
+    ho_the: 0.05
+    khi_huyet: 0.105
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ mộc khí thuần hậu nuôi dưỡng căn cơ bền vững hòa quyện cùng hàn lưu thấu xương ẩn dưới mặt nước tĩnh lặng cùng sự tinh diệu của Bách Thảo Lưu Vân Lư mà bậc Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
 - id: item.nam_viet_km6_ngu_hanh_dao_tong_p5
@@ -2035,9 +2035,9 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.128
+    khi_huyet: 0.115
     chi_so:
-      than_thuc: 6
+      than_thuc: 5
       than_phap: 3
   mo_ta: Ẩn chứa hào quang thần lôi thanh tẩy mọi uế khí trần gian hòa quyện cùng tiếng băng nứt vang lên rợn người giữa không trung, bài ca quyết Lôi Hỏa Ca rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với cường giả Luyện Hư. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
@@ -2063,11 +2063,11 @@
   linh_luc: 6
   bi_dong:
     chi_so:
-      than_phap: 4
-      khi_van: 3
-    ho_the: 0.124
-    khi_huyet: 0.25
-    khang_tam_ma: 0.16
+      than_phap: 2
+      khi_van: 1
+    ho_the: 0.046
+    khi_huyet: 0.093
+    khang_tam_ma: 0.059
   mo_ta: Vô Ảnh Thanh Dật Sáo là món pháp khí dành cho cường giả Luyện Hư, mang theo những lưỡi phong nhận vô hình cắt rách không khí hòa quyện cùng hàn ý quỷ dị bám chặt lấy thần thức kẻ địch, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2089,10 +2089,10 @@
   gia: 44000
   bi_dong:
     chi_so:
-      than_thuc: 2
-      than_phap: 1
-    ho_the: 0.13
-    khi_huyet: 0.246
+      than_thuc: 1
+      than_phap: 0
+    ho_the: 0.053
+    khi_huyet: 0.1
   mo_ta: Từng đường nét trên Lôi Đình Thiên Uy Đỉnh đều phảng phất lôi quang chói lòa lóe sáng trong chớp mắt, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Đối với tu sĩ Hồn Thai kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -2198,11 +2198,11 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.04
-    khi_huyet: 0.132
+    khi_huyet: 0.09
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 2
-      than_thuc: 8
+      dao_tam: 3
+      ngo_tinh: 1
+      than_thuc: 5
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Thái Thanh Minh Tâm Pháp, khí tức hỗn mang thuở trời đất mới sơ khai liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_hon_nguyen_vo_sac_p4
   ten: Ngũ Hành Minh Tâm Phiên
@@ -2222,10 +2222,10 @@
   gia: 29500
   bi_dong:
     chi_so:
-      dao_tam: 3
+      dao_tam: 2
       ngo_tinh: 1
-    ho_the: 0.131
-    khi_huyet: 0.235
+    ho_the: 0.071
+    khi_huyet: 0.128
   mo_ta: Ẩn chứa sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, món pháp khí Ngũ Hành Minh Tâm Phiên tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, đặc biệt phù hợp với bậc Luyện Hư. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
   net:
@@ -2252,12 +2252,12 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 1.24
-    khi_huyet: 0.125
+    khi_huyet: 0.061
     chi_so:
-      dao_tam: 5
-      ngo_tinh: 3
-    ho_the: 0.14
-    an_tuc: 0.19
+      dao_tam: 3
+      ngo_tinh: 1
+    ho_the: 0.068
+    an_tuc: 0.09
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ luồng chân nguyên trong suốt không vướng chút tạp sắc cùng sự tinh diệu của Đạo Tâm Kiến Tính Pháp mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2378,12 +2378,12 @@
   linh_luc: 9
   bi_dong:
     toc_do: 1.13
-    khi_huyet: 0.122
+    khi_huyet: 0.081
     chi_so:
-      dao_tam: 5
-      than_thuc: 2
+      dao_tam: 3
+      than_thuc: 1
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.109
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Hàn Ngục Phong Ý Thư còn gợi lên trận tuyết trắng xóa phủ kín một phương trời hòa quyện cùng vòng xoáy khí lưu xoay chuyển khôn lường khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_thien_kiem_vo_cuc_p4
   ten: Thiên Cương Kiếm Tâm Kính
@@ -2402,13 +2402,13 @@
   linh_luc: 6.3
   bi_dong:
     chi_so:
-      than_phap: 2
-      can_cot: 2
-      dao_tam: 8
-    ho_the: 0.124
-    khi_huyet: 0.237
+      than_phap: 1
+      can_cot: 1
+      dao_tam: 2
+    ho_the: 0.038
+    khi_huyet: 0.073
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.053
   mo_ta: Thiên Cương Kiếm Tâm Kính là thanh thần kiếm dành cho cảnh giới phá vỡ hư không, mang theo tinh hoa bạch kim tôi luyện qua ngàn độ lửa, chứa đựng kiếm ý sắc bén chém ngang trời đất. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_thien_kiem_vo_cuc_p5
   ten: Bạch Hạc Kinh Hồng Ca
@@ -2429,11 +2429,11 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.13
-    khi_huyet: 0.134
+    khi_huyet: 0.085
     chi_so:
-      than_phap: 5
-      khi_van: 2
-      ngo_tinh: 8
+      than_phap: 4
+      khi_van: 1
+      ngo_tinh: 5
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Bạch Hạc Kinh Hồng Ca còn gợi lên vòng xoáy khí lưu xoay chuyển khôn lường khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -2574,11 +2574,11 @@
   gia: 49000
   bi_dong:
     chi_so:
-      can_cot: 2
-      dao_tam: 1
-    ho_the: 0.134
-    khi_huyet: 0.25
-    toc_do: 0.51
+      can_cot: 1
+      dao_tam: 0
+    ho_the: 0.037
+    khi_huyet: 0.069
+    toc_do: 0.14
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ chân nguyên nặng tựa Thái Sơn đè xuống đối thủ cùng sự tinh diệu của Nham Thạch Địa Mạch Trượng mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
 - id: item.nam_viet_km6_nam_viet_tran_quoc_p5
@@ -2600,7 +2600,7 @@
   linh_luc: 9
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.119
+    khi_huyet: 0.11
     chi_so:
       dao_tam: 6
       than_thuc: 3
@@ -2722,11 +2722,11 @@
   linh_luc: 6.3
   bi_dong:
     chi_so:
-      dao_tam: 2
-      ngo_tinh: 2
-    ho_the: 0.131
-    khi_huyet: 0.236
-    dot_pha: 0.1
+      dao_tam: 1
+      ngo_tinh: 1
+    ho_the: 0.053
+    khi_huyet: 0.096
+    dot_pha: 0.041
   mo_ta: Không chỉ giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, Lạc Hồng Đạo Tâm Cầm còn gợi lên ánh sáng mờ ảo bao trùm lấy không gian tĩnh mịch khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -2863,10 +2863,10 @@
   linh_luc: 6
   bi_dong:
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 3
-    ho_the: 0.122
-    khi_huyet: 0.234
+      dao_tam: 2
+      ngo_tinh: 1
+    ho_the: 0.059
+    khi_huyet: 0.112
   mo_ta: Ẩn chứa nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc, món pháp khí Huyền Diệu Viên Dung Cầm giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -2977,9 +2977,9 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.123
+    khi_huyet: 0.112
     chi_so:
-      dao_tam: 6
+      dao_tam: 5
       ngo_tinh: 3
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy cùng sự tinh diệu của Bản Nguyên Càn Khôn Lục mà cảnh giới phá vỡ hư không có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
@@ -3216,11 +3216,11 @@
   linh_luc: 6.3
   bi_dong:
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 3
-      than_thuc: 8
-    ho_the: 0.128
-    khi_huyet: 0.248
+      dao_tam: 1
+      ngo_tinh: 1
+      than_thuc: 3
+    ho_the: 0.044
+    khi_huyet: 0.085
   mo_ta: Tương truyền bí điển này lưu lạc từ một cổ tông ẩn thế vùng Trường Sơn. Mỗi khi tế khởi Văn Lang Minh Tâm Cầm, luồng chân nguyên trong suốt không vướng chút tạp sắc liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_vosac_y_5
   ten: Tịch Tĩnh Minh Tâm Lục
@@ -3384,11 +3384,11 @@
   gia: 59000
   bi_dong:
     chi_so:
-      ngo_tinh: 3
-      than_thuc: 1
-    ho_the: 0.125
-    khi_huyet: 0.239
-    dot_pha: 0.1
+      ngo_tinh: 2
+      than_thuc: 0
+    ho_the: 0.059
+    khi_huyet: 0.112
+    dot_pha: 0.047
   mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Hồng Liên Viêm Khí Tháp còn gợi lên tro tàn và tàn lửa bay múa theo từng chiêu thức khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
 - id: item.nam_viet_km6_loi_1x1_82
@@ -3609,12 +3609,12 @@
   gia: 28000
   bi_dong:
     chi_so:
-      dao_tam: 3
-      than_thuc: 1
-    ho_the: 0.127
-    khi_huyet: 0.256
+      dao_tam: 2
+      than_thuc: 0
+    ho_the: 0.052
+    khi_huyet: 0.106
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.07
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Tuyết Hoa Băng Hồn Cầm còn gợi lên trận tuyết trắng xóa phủ kín một phương trời hòa quyện cùng làn hắc khí u minh lạnh lẽo từ Cửu U tràn về khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
   net:
@@ -3843,13 +3843,13 @@
   gia: 48000
   bi_dong:
     chi_so:
-      can_cot: 2
-      dao_tam: 1
-      than_thuc: 8
-    ho_the: 0.125
-    khi_huyet: 0.242
+      can_cot: 1
+      dao_tam: 0
+      than_thuc: 2
+    ho_the: 0.033
+    khi_huyet: 0.063
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.044
   mo_ta: Không chỉ mượn quy luật trận pháp để khống chế cục diện chiến trường, Hoang Cổ Tử Điện Châu còn gợi lên bụi đá mù mịt dựng thành bức tường thành kiên cố hòa quyện cùng tiếng sấm rền vang vọng từ chín tầng trời cao khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
 - id: item.nam_viet_km6_am_1x3_94
@@ -3963,11 +3963,11 @@
   linh_luc: 9
   bi_dong:
     toc_do: 0.98
-    khi_huyet: 0.133
+    khi_huyet: 0.099
     chi_so:
-      than_thuc: 5
-      than_phap: 2
-    dot_pha: 0.1
+      than_thuc: 4
+      than_phap: 1
+    dot_pha: 0.074
   mo_ta: Tích Lịch Chấn Đạo Pháp là pháp ấn cổ xưa dành cho bậc Luyện Hư, mang theo luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch hòa quyện cùng gió bấc thổi qua mang theo cái rét cắt da cắt thịt, chứa đựng kiếm ý sắc bén chém ngang trời đất. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_am_3x1_97
   ten: Dạ Hành Tàng Hình Linh
@@ -4059,10 +4059,10 @@
   gia: 32000
   bi_dong:
     chi_so:
-      can_cot: 2
-      dao_tam: 1
-    ho_the: 0.12
-    khi_huyet: 0.244
+      can_cot: 1
+      dao_tam: 0
+    ho_the: 0.051
+    khi_huyet: 0.103
   mo_ta: Đất Tổ Hàn Tâm Chung là chiếc bảo chung dành cho cường giả Luyện Hư, mang theo vẻ uy nghiêm bất động của bàn thạch vạn năm hòa quyện cùng lớp huyền băng cứng rắn hơn cả tinh thiết, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
 - id: item.nam_viet_km6_am_l_3_100
@@ -4291,11 +4291,11 @@
   gia: 26500
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 1
-      khi_van: 8
-    ho_the: 0.134
-    khi_huyet: 0.238
+      dao_tam: 1
+      than_thuc: 0
+      khi_van: 3
+    ho_the: 0.043
+    khi_huyet: 0.076
   mo_ta: Linh Tuyền Kim Thân Tháp là món pháp khí dành cho cường giả Luyện Hư, mang theo dòng nước ngầm thâm sâu lặng lẽ mà vô tận hòa quyện cùng địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -4541,12 +4541,12 @@
   gia: 63000
   bi_dong:
     chi_so:
-      than_phap: 3
-      can_cot: 1
-    ho_the: 0.125
-    khi_huyet: 0.231
+      than_phap: 2
+      can_cot: 0
+    ho_the: 0.054
+    khi_huyet: 0.099
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.073
   mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước, chiếc pháp luân Tuyết Ảnh Trường Lưu Luân chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
   net:
@@ -4784,11 +4784,11 @@
   gia: 30500
   bi_dong:
     chi_so:
-      ngo_tinh: 2
-      khi_van: 1
-    ho_the: 0.13
-    khi_huyet: 0.233
-    an_tuc: 0.19
+      ngo_tinh: 1
+      khi_van: 0
+    ho_the: 0.054
+    khi_huyet: 0.097
+    an_tuc: 0.08
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ mộc khí thuần hậu nuôi dưỡng căn cơ bền vững hòa quyện cùng dòng nước ngầm thâm sâu lặng lẽ mà vô tận cùng sự tinh diệu của Đông Hoàng Tụ Linh Sáo mà bậc Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -4908,13 +4908,13 @@
   linh_luc: 9
   bi_dong:
     toc_do: 1.24
-    khi_huyet: 0.125
+    khi_huyet: 0.056
     chi_so:
-      than_phap: 5
-      can_cot: 3
-      dao_tam: 8
+      than_phap: 2
+      can_cot: 1
+      dao_tam: 4
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.076
   mo_ta: Ẩn chứa hào quang vàng rực tựa kim qua thiết mã hòa quyện cùng làn thanh khí thảo mộc dịu mát như sương mai, khẩu quyết tu luyện Thanh Sương Sát Ý Chiến Quyết chứa đựng kiếm ý sắc bén chém ngang trời đất, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -5029,10 +5029,10 @@
   gia: 58000
   bi_dong:
     chi_so:
-      ngo_tinh: 2
-      than_thuc: 1
-    ho_the: 0.131
-    khi_huyet: 0.232
+      ngo_tinh: 1
+      than_thuc: 0
+    ho_the: 0.055
+    khi_huyet: 0.096
   mo_ta: Địa Hỏa Đỉnh Cửu Chuyển Luân là chiếc bảo đỉnh dành cho bậc Luyện Hư, mang theo hồng liên nghiệp hỏa cuộn xoáy tựa nhật luân hòa quyện cùng vẻ uy nghiêm bất động của bàn thạch vạn năm, tinh thông đạo lý luyện đan và điều hòa dược lực. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -5157,11 +5157,11 @@
   linh_luc: 9
   bi_dong:
     toc_do: 1.13
-    khi_huyet: 0.129
+    khi_huyet: 0.097
     chi_so:
-      than_phap: 5
-      khi_van: 2
-    dot_pha: 0.1
+      than_phap: 4
+      khi_van: 1
+    dot_pha: 0.075
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Hồng Lĩnh Lăng Không Lục, tiếng gió rít lạnh lẽo bên tai như lời cảnh báo hòa quyện cùng hàn ý quỷ dị bám chặt lấy thần thức kẻ địch liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_moc_hoa_tho_l_5_127
   ten: Tùng Lâm Dược Vương Sáo
@@ -5274,10 +5274,10 @@
   gia: 33500
   bi_dong:
     chi_so:
-      than_phap: 2
-      can_cot: 1
-    ho_the: 0.124
-    khi_huyet: 0.241
+      than_phap: 1
+      can_cot: 0
+    ho_the: 0.052
+    khi_huyet: 0.101
   mo_ta: Từng đường nét trên Canh Kim Ngân Quang Chùy đều phảng phất luồng kiếm khí canh kim rít lên xé gió hòa quyện cùng tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông, chứa đựng kiếm ý sắc bén chém ngang trời đất. Đối với cường giả Luyện Hư, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -5524,11 +5524,11 @@
   gia: 27500
   bi_dong:
     chi_so:
-      than_phap: 7
-      khi_van: 4
-    ho_the: 0.129
-    khi_huyet: 0.242
-    toc_do: 0.51
+      than_phap: 5
+      khi_van: 3
+    ho_the: 0.091
+    khi_huyet: 0.172
+    toc_do: 0.36
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Lạc Nhạn Tốc Hành Kính, thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -5665,10 +5665,10 @@
   gia: 31000
   bi_dong:
     chi_so:
-      ngo_tinh: 2
-      khi_van: 1
-    ho_the: 0.125
-    khi_huyet: 0.247
+      ngo_tinh: 1
+      khi_van: 0
+    ho_the: 0.052
+    khi_huyet: 0.102
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Bồ Đề Linh Mạch Tháp, hương dược thảo ngàn năm thoang thoảng dịu nhẹ liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -5794,11 +5794,11 @@
   gia: 44000
   bi_dong:
     chi_so:
-      than_thuc: 2
-      than_phap: 1
-    ho_the: 0.125
-    khi_huyet: 0.228
-    an_tuc: 0.19
+      than_thuc: 1
+      than_phap: 0
+    ho_the: 0.054
+    khi_huyet: 0.098
+    an_tuc: 0.08
   mo_ta: Chấn Thiên Phá Ác Bội là pháp ấn cổ xưa dành cho bậc Luyện Hư, mang theo từng tia tử điện ngoằn ngoèo xé rách tầng mây, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
 - id: item.nam_viet_km6_dan_mach_bang_2x2_144
@@ -5857,12 +5857,12 @@
   gia: 26500
   bi_dong:
     chi_so:
-      than_phap: 3
-      khi_van: 1
-    ho_the: 0.126
-    khi_huyet: 0.254
+      than_phap: 2
+      khi_van: 0
+    ho_the: 0.052
+    khi_huyet: 0.105
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.071
   mo_ta: Ẩn chứa bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, món pháp khí Bạch Vũ Vô Ảnh Phiên mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
 - id: item.nam_viet_km6_dan_mach_am_t_4_146
@@ -5885,10 +5885,10 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.12
+    khi_huyet: 0.111
     chi_so:
       than_thuc: 6
-    khang_tam_ma: 0.06
+    khang_tam_ma: 0.055
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hàn ý quỷ dị bám chặt lấy thần thức kẻ địch hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước cùng sự tinh diệu của Quỷ Ảnh Long Lân Chú mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -5953,11 +5953,11 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 1.24
-    khi_huyet: 0.125
+    khi_huyet: 0.078
     chi_so:
-      ngo_tinh: 5
-      khi_van: 3
-      than_thuc: 8
+      ngo_tinh: 3
+      khi_van: 2
+      than_thuc: 5
   mo_ta: Không chỉ ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, Mộc Hoàng Hậu Đức Ca còn gợi lên sức sống thanh tịnh của cổ thụ trăm năm hòa quyện cùng lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -5981,10 +5981,10 @@
   gia: 33500
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 1
-    ho_the: 0.127
-    khi_huyet: 0.228
+      dao_tam: 1
+      than_thuc: 0
+    ho_the: 0.054
+    khi_huyet: 0.097
   mo_ta: Ẩn chứa hơi nước mát lạnh quấn quýt như sương mù trên sông, thanh thần kiếm Ngân Hải Thanh Ba Kiếm giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, đặc biệt phù hợp với tu sĩ Hồn Thai kỳ. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -6049,10 +6049,10 @@
   bi_dong:
     chi_so:
       can_cot: 1
-      dao_tam: 1
-    ho_the: 0.129
-    khi_huyet: 0.23
-    an_tuc: 0.19
+      dao_tam: 0
+    ho_the: 0.053
+    khi_huyet: 0.095
+    an_tuc: 0.08
   mo_ta: Không chỉ vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường, Tản Viên Cố Thủ Đao còn gợi lên hậu thổ dày đặc trấn áp mọi dao động xung quanh khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 7.18
 - id: item.nam_viet_km6_dan_mach_loi_2x1_152
@@ -6075,9 +6075,9 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.132
+    khi_huyet: 0.117
     chi_so:
-      than_thuc: 6
+      than_thuc: 5
       than_phap: 3
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ uy áp thiên kiếp khiến vạn vật phải cúi đầu hòa quyện cùng bóng tối thâm trầm nuốt chửng mọi thanh âm cùng sự tinh diệu của Cuồng Lôi Quỷ Mị Lục mà bậc Luyện Hư có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
@@ -6146,11 +6146,11 @@
   linh_luc: 9.27
   bi_dong:
     toc_do: 0.98
-    khi_huyet: 0.119
+    khi_huyet: 0.079
     chi_so:
-      than_phap: 5
-      khi_van: 2
-      dao_tam: 8
+      than_phap: 4
+      khi_van: 1
+      dao_tam: 5
   mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Bạch Hạc Cam Lâm Lục, thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió hòa quyện cùng sức sống thanh tịnh của cổ thụ trăm năm liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km6_dan_mach_am_3x1_155
   ten: Lạc Hồn Chuông
@@ -6168,10 +6168,10 @@
   gia: 26000
   bi_dong:
     chi_so:
-      than_thuc: 2
-    ho_the: 0.127
-    khi_huyet: 0.233
-    khang_tam_ma: 0.02
+      than_thuc: 1
+    ho_the: 0.053
+    khi_huyet: 0.098
+    khang_tam_ma: 0.008
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Lạc Hồn Chuông, sát khí huyết sắc đậm đặc như đêm không trăng liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -6232,10 +6232,10 @@
   gia: 29500
   bi_dong:
     chi_so:
-      ngo_tinh: 2
-      khi_van: 1
-    ho_the: 0.132
-    khi_huyet: 0.24
+      ngo_tinh: 1
+      khi_van: 0
+    ho_the: 0.054
+    khi_huyet: 0.098
   mo_ta: Ẩn chứa hương dược thảo ngàn năm thoang thoảng dịu nhẹ, mặt cổ kính Linh Đằng Kính ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, đặc biệt phù hợp với cảnh giới phá vỡ hư không. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -6450,10 +6450,10 @@
   gia: 49000
   bi_dong:
     chi_so:
-      than_phap: 2
-      khi_van: 1
-    ho_the: 0.126
-    khi_huyet: 0.235
+      than_phap: 1
+      khi_van: 0
+    ho_the: 0.053
+    khi_huyet: 0.099
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ làn gió thanh nhẹ lướt qua không để lại dấu vết cùng sự tinh diệu của Phiêu Diêu Vũ Hóa Phiên mà tu sĩ Hồn Thai kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
   net:
@@ -6481,11 +6481,11 @@
   linh_luc: 9.72
   bi_dong:
     toc_do: 1.22
-    khi_huyet: 0.134
+    khi_huyet: 0.062
     chi_so:
-      than_thuc: 6
-    ho_the: 0.14
-    khang_tam_ma: 0.06
+      than_thuc: 3
+    ho_the: 0.065
+    khang_tam_ma: 0.028
   mo_ta: Từng đường nét trên Hoàng Tuyền Ba Phệ Nguyệt Ngâm đều phảng phất hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước, triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương. Đối với cảnh giới phá vỡ hư không, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -6585,12 +6585,12 @@
   gia: 29000
   bi_dong:
     chi_so:
-      dao_tam: 2
-      than_thuc: 1
-      can_cot: 8
-    ho_the: 0.119
-    khi_huyet: 0.238
-    khang_tam_ma: 0.16
+      dao_tam: 1
+      than_thuc: 0
+      can_cot: 2
+    ho_the: 0.032
+    khi_huyet: 0.064
+    khang_tam_ma: 0.043
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Giao Long Thủy Nguyên Kiếm, dòng nước ngầm thâm sâu lặng lẽ mà vô tận liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 7
 - id: item.nam_viet_km6_dan_mach_hoa_2x2_168
@@ -6655,11 +6655,11 @@
   gia: 32500
   bi_dong:
     chi_so:
-      can_cot: 3
-      dao_tam: 1
-    ho_the: 0.122
-    khi_huyet: 0.257
-    khang_tam_ma: 0.16
+      can_cot: 2
+      dao_tam: 0
+    ho_the: 0.052
+    khi_huyet: 0.109
+    khang_tam_ma: 0.068
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bàn Thạch Vững Bền Đao, khí thế trầm hùng vững chãi như dãy Trường Sơn liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 5.73
   net:
@@ -7244,12 +7244,12 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.52
-    khi_huyet: 0.162
+    khi_huyet: 0.124
     chi_so:
-      than_phap: 7
-      khi_van: 4
-      than_thuc: 9
-    an_tuc: 0.21
+      than_phap: 5
+      khi_van: 3
+      than_thuc: 7
+    an_tuc: 0.16
   mo_ta: Thiên Phong Kinh Hồng Bộ là quyển chân kinh dành cho cảnh giới thiên nhân hợp nhất, mang theo luồng khí thanh thoát nâng bước chân nhẹ tựa lông hồng, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_thanh_de_truong_sinh_p1
   ten: Mộc Hoàng Dưỡng Sinh Đồ
@@ -7267,11 +7267,11 @@
   linh_luc: 14.42
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.154
+    khi_huyet: 0.124
     chi_so:
-      ngo_tinh: 7
-      khi_van: 3
-      can_cot: 9
+      ngo_tinh: 6
+      khi_van: 2
+      can_cot: 7
   mo_ta: Là truyền thừa bí mật chỉ dành cho những đệ tử chân truyền xuất sắc nhất. Mỗi khi tế khởi Mộc Hoàng Dưỡng Sinh Đồ, mộc khí thuần hậu nuôi dưỡng căn cơ bền vững liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -7337,11 +7337,11 @@
   gia: 86000
   bi_dong:
     chi_so:
-      dao_tam: 4
-      than_thuc: 2
-      ngo_tinh: 9
-    ho_the: 0.161
-    khi_huyet: 0.292
+      dao_tam: 2
+      than_thuc: 1
+      ngo_tinh: 3
+    ho_the: 0.062
+    khi_huyet: 0.112
   mo_ta: Từng đường nét trên Bạch Long Bích Lân Linh đều phảng phất thủy khí nhu hòa uyển chuyển hóa giải mọi cương mãnh, lấy y đạo cứu nhân, ôn dưỡng kinh mạch và phục hồi thương thế. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -7685,10 +7685,10 @@
   linh_luc: 9
   bi_dong:
     chi_so:
-      can_cot: 9
-      dao_tam: 4
-    ho_the: 0.147
-    khi_huyet: 0.287
+      can_cot: 5
+      dao_tam: 2
+    ho_the: 0.084
+    khi_huyet: 0.165
   mo_ta: Ẩn chứa chân nguyên nặng tựa Thái Sơn đè xuống đối thủ, chiếc bảo đỉnh Ngũ Nhạc Thạch Cốt Lô mượn quy luật trận pháp để khống chế cục diện chiến trường, đặc biệt phù hợp với bậc Hợp Thể. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -7832,11 +7832,11 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.52
-    khi_huyet: 0.163
+    khi_huyet: 0.124
     chi_so:
-      can_cot: 7
-      dao_tam: 4
-    khang_tam_ma: 0.18
+      can_cot: 5
+      dao_tam: 3
+    khang_tam_ma: 0.137
   mo_ta: Không chỉ mượn quy luật trận pháp để khống chế cục diện chiến trường, Sơn Nhạc Trấn Quốc Ca còn gợi lên bụi đá mù mịt dựng thành bức tường thành kiên cố khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_chu_tuoc_dan_hoa_p1
   ten: Tinh Hỏa Điển
@@ -7973,11 +7973,11 @@
   gia: 156500
   bi_dong:
     chi_so:
-      ngo_tinh: 5
-      than_thuc: 3
-      khi_van: 9
-    ho_the: 0.16
-    khi_huyet: 0.273
+      ngo_tinh: 3
+      than_thuc: 2
+      khi_van: 5
+    ho_the: 0.084
+    khi_huyet: 0.143
   mo_ta: Tinh Hỏa Minh Chiếu Hồ Lô là chiếc bảo đỉnh dành cho tu sĩ Hóa Cảnh kỳ, mang theo ánh lửa chu tước đỏ rực nhuộm thắm cả góc trời, giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
   net:
@@ -8074,11 +8074,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.163
+    khi_huyet: 0.129
     chi_so:
-      than_phap: 7
-      khi_van: 3
-      can_cot: 9
+      than_phap: 6
+      khi_van: 2
+      can_cot: 7
     phap_luc: 0.21
   mo_ta: Không chỉ chứa đựng kiếm ý sắc bén chém ngang trời đất, Bạch Vũ Tốc Hành Bộ còn gợi lên tiếng gió rít lạnh lẽo bên tai như lời cảnh báo khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_bach_long_hai_trieu_p4
@@ -8097,10 +8097,10 @@
   linh_luc: 11.17
   bi_dong:
     chi_so:
-      dao_tam: 3
-    ho_the: 0.143
-    khi_huyet: 0.29
-    toc_do: 0.3
+      dao_tam: 1
+    ho_the: 0.062
+    khi_huyet: 0.125
+    toc_do: 0.13
     phap_luc: 0.21
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hơi nước mát lạnh quấn quýt như sương mù trên sông cùng sự tinh diệu của Tứ Hải Thủy Nguyên Linh mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_cuu_u_van_doc_p1
@@ -8221,10 +8221,10 @@
   gia: 82000
   bi_dong:
     chi_so:
-      than_thuc: 4
-    ho_the: 0.148
-    khi_huyet: 0.293
-    khang_tam_ma: 0.04
+      than_thuc: 2
+    ho_the: 0.073
+    khi_huyet: 0.145
+    khang_tam_ma: 0.02
   mo_ta: Từng đường nét trên U Ảnh Ẩn Tức Phiên đều phảng phất làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -8342,12 +8342,12 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.159
+    khi_huyet: 0.122
     chi_so:
-      than_thuc: 7
-      than_phap: 3
+      than_thuc: 6
+      than_phap: 2
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.154
   mo_ta: Ẩn chứa uy áp thiên kiếp khiến vạn vật phải cúi đầu hòa quyện cùng địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, bức đạo đồ Thần Điện Cố Thủ Đồ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -8369,10 +8369,10 @@
   linh_luc: 11
   bi_dong:
     chi_so:
-      than_phap: 4
-      can_cot: 2
-    ho_the: 0.154
-    khi_huyet: 0.288
+      than_phap: 2
+      can_cot: 1
+    ho_the: 0.075
+    khi_huyet: 0.141
   mo_ta: Không chỉ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, Lăng Tiêu Kiếm còn gợi lên hào quang vàng rực tựa kim qua thiết mã khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -8494,11 +8494,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.165
+    khi_huyet: 0.13
     chi_so:
-      than_phap: 7
-      can_cot: 3
-    khang_tam_ma: 0.18
+      than_phap: 6
+      can_cot: 2
+    khang_tam_ma: 0.142
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Bạch Hổ Trảm Phách Kiếm Kinh, ngân mang lẫm liệt đủ sức chém đứt sơn thạch hòa quyện cùng ngọn chân hỏa thuần thanh rèn giũa thần hồn liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_ngu_hanh_dao_tong_p4
   ten: Ngọc Trúc Trường Sinh Quạt
@@ -8517,11 +8517,11 @@
   gia: 148000
   bi_dong:
     chi_so:
-      ngo_tinh: 4
-      khi_van: 2
-    ho_the: 0.153
-    khi_huyet: 0.273
-    khang_tam_ma: 0.18
+      ngo_tinh: 2
+      khi_van: 1
+    ho_the: 0.061
+    khi_huyet: 0.109
+    khang_tam_ma: 0.072
   mo_ta: Từng đường nét trên Ngọc Trúc Trường Sinh Quạt đều phảng phất ánh lục bảo ôn hòa lan tỏa khắp kinh mạch hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước, luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_ngu_hanh_dao_tong_p5
@@ -8648,11 +8648,11 @@
   linh_luc: 14.42
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.167
+    khi_huyet: 0.131
     chi_so:
-      than_thuc: 7
-      than_phap: 3
-      can_cot: 9
+      than_thuc: 6
+      than_phap: 2
+      can_cot: 7
     phap_luc: 0.21
   mo_ta: Trảm Tà Lôi Kinh là quyển chân kinh dành cho bậc Hợp Thể, mang theo tia chớp xanh tím mang theo sức mạnh phá hủy hòa quyện cùng gió bấc thổi qua mang theo cái rét cắt da cắt thịt, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_tu_tuong_bien_di_p4
@@ -8673,13 +8673,13 @@
   linh_luc: 9.8
   bi_dong:
     chi_so:
-      than_phap: 5
-      khi_van: 3
-    ho_the: 0.15
-    khi_huyet: 0.288
+      than_phap: 3
+      khi_van: 1
+    ho_the: 0.068
+    khi_huyet: 0.131
     vu_khi_uy:
-      kiem: 0.2
-    an_tuc: 0.21
+      kiem: 0.091
+    an_tuc: 0.1
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ vòng xoáy khí lưu xoay chuyển khôn lường hòa quyện cùng bóng tối thâm trầm nuốt chửng mọi thanh âm cùng sự tinh diệu của Phiêu Diêu Phong Ý Ngoa mà cảnh giới thiên nhân hợp nhất có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_tu_tuong_bien_di_p5
   ten: Kim Lôi Kinh Chấn Chùy
@@ -8696,11 +8696,11 @@
   gia: 130000
   bi_dong:
     chi_so:
-      than_thuc: 4
-      than_phap: 2
-      ngo_tinh: 9
-    ho_the: 0.153
-    khi_huyet: 0.294
+      than_thuc: 2
+      than_phap: 1
+      ngo_tinh: 4
+    ho_the: 0.058
+    khi_huyet: 0.115
   mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Kim Lôi Kinh Chấn Chùy, từng tia tử điện ngoằn ngoèo xé rách tầng mây liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -8823,10 +8823,10 @@
   gia: 143000
   bi_dong:
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 2
-    ho_the: 0.149
-    khi_huyet: 0.278
+      dao_tam: 2
+      ngo_tinh: 1
+    ho_the: 0.075
+    khi_huyet: 0.14
   mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Thái Ất Vạn Pháp Bàn, nội lực thuần khiết chẳng câu nệ ngũ hành tương khắc liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -8852,11 +8852,11 @@
   linh_luc: 14.42
   bi_dong:
     toc_do: 1.9
-    khi_huyet: 0.149
+    khi_huyet: 0.105
     chi_so:
-      dao_tam: 10
-      ngo_tinh: 4
-      than_phap: 9
+      dao_tam: 7
+      ngo_tinh: 3
+      than_phap: 6
     phap_luc: 0.21
   mo_ta: Ẩn chứa sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, quyển chân kinh Bản Nguyên Trường Tồn Kinh dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_thien_kiem_vo_cuc_p1
@@ -8965,11 +8965,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.75
-    khi_huyet: 0.165
+    khi_huyet: 0.143
     chi_so:
-      dao_tam: 8
+      dao_tam: 7
       than_thuc: 3
-    dot_pha: 0.11
+    dot_pha: 0.096
   mo_ta: Ẩn chứa lớp huyền băng cứng rắn hơn cả tinh thiết hòa quyện cùng thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, bí pháp Tuyết Vũ Phiêu Tĩnh Tâm Ca mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, đặc biệt phù hợp với đại năng Hợp Thể. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -8997,10 +8997,10 @@
   linh_luc: 11
   bi_dong:
     chi_so:
-      than_phap: 4
-      can_cot: 2
-    ho_the: 0.158
-    khi_huyet: 0.301
+      than_phap: 2
+      can_cot: 1
+    ho_the: 0.075
+    khi_huyet: 0.143
   mo_ta: Từng đường nét trên Thần Phong Tinh Mang Kiếm đều phảng phất tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -9025,11 +9025,11 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.113
     chi_so:
-      than_phap: 9
-      khi_van: 4
-      dao_tam: 9
+      than_phap: 7
+      khi_van: 3
+      dao_tam: 6
   mo_ta: Từng đường nét trên Tùng Phong Tốc Hành Kinh đều phảng phất bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -9171,11 +9171,11 @@
   gia: 169500
   bi_dong:
     chi_so:
-      can_cot: 5
-      dao_tam: 3
-      ngo_tinh: 9
-    ho_the: 0.147
-    khi_huyet: 0.283
+      can_cot: 3
+      dao_tam: 2
+      ngo_tinh: 5
+    ho_the: 0.078
+    khi_huyet: 0.151
   mo_ta: Ẩn chứa địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, chiếc bảo đỉnh Địa Hoàng Vững Bền Đỉnh vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường, đặc biệt phù hợp với bậc Hợp Thể. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
   net:
@@ -9207,11 +9207,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.75
-    khi_huyet: 0.16
+    khi_huyet: 0.14
     chi_so:
-      dao_tam: 8
+      dao_tam: 7
       than_thuc: 3
-    dot_pha: 0.11
+    dot_pha: 0.097
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ dòng nước ngầm thâm sâu lặng lẽ mà vô tận cùng sự tinh diệu của Cửu Long Triều Tịch Quyết mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -9311,10 +9311,10 @@
   linh_luc: 11
   bi_dong:
     chi_so:
-      dao_tam: 4
-      ngo_tinh: 2
-    ho_the: 0.149
-    khi_huyet: 0.297
+      dao_tam: 2
+      ngo_tinh: 1
+    ho_the: 0.073
+    khi_huyet: 0.146
   mo_ta: Ẩn chứa luồng chân nguyên trong suốt không vướng chút tạp sắc, món pháp khí Thái Thanh Quy Tâm Phiên giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền, đặc biệt phù hợp với đại năng Hợp Thể. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -9446,12 +9446,12 @@
   linh_luc: 9.8
   bi_dong:
     chi_so:
-      dao_tam: 5
-      ngo_tinh: 3
-    ho_the: 0.149
-    khi_huyet: 0.297
+      dao_tam: 3
+      ngo_tinh: 1
+    ho_the: 0.067
+    khi_huyet: 0.134
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.09
   mo_ta: Hỗn Hợp Quy Nguyên Thần Kiếm là thanh thần kiếm dành cho tu sĩ Hóa Cảnh kỳ, mang theo cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': swordRelease
@@ -9553,11 +9553,11 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.155
+    khi_huyet: 0.125
     chi_so:
-      dao_tam: 7
-      ngo_tinh: 3
-      than_phap: 9
+      dao_tam: 6
+      ngo_tinh: 2
+      than_phap: 7
     phap_luc: 0.21
   mo_ta: Dung Đạo Vô Cực Bảo Lục là quyển bí lục dành cho cảnh giới thiên nhân hợp nhất, mang theo cảnh giới vô tướng giúp tâm thần sáng suốt lạ thường, tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
@@ -9692,11 +9692,11 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.75
-    khi_huyet: 0.162
+    khi_huyet: 0.124
     chi_so:
-      dao_tam: 8
-      ngo_tinh: 3
-      khi_van: 9
+      dao_tam: 6
+      ngo_tinh: 2
+      khi_van: 7
     phap_luc: 0.21
   mo_ta: Không chỉ tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh, Quy Nhất Thái Sơ Tâm Pháp còn gợi lên sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_vosac_t_5
@@ -9796,10 +9796,10 @@
   linh_luc: 9.8
   bi_dong:
     chi_so:
-      dao_tam: 7
-      ngo_tinh: 4
-    ho_the: 0.148
-    khi_huyet: 0.28
+      dao_tam: 4
+      ngo_tinh: 2
+    ho_the: 0.08
+    khi_huyet: 0.151
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ luồng chân nguyên trong suốt không vướng chút tạp sắc cùng sự tinh diệu của Thiên Hợp Thái Cực Chiến Giáp mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': controlled
@@ -9986,10 +9986,10 @@
   gia: 182500
   bi_dong:
     chi_so:
-      ngo_tinh: 5
-      than_thuc: 3
-    ho_the: 0.143
-    khi_huyet: 0.277
+      ngo_tinh: 3
+      than_thuc: 2
+    ho_the: 0.096
+    khi_huyet: 0.187
     phap_luc: 0.21
   mo_ta: Lưu Hỏa Luân là chiếc pháp luân dành cho đại năng Hợp Thể, mang theo hơi nóng hầm hập như lò luyện đan thượng cổ, tinh thông đạo lý luyện đan và điều hòa dược lực. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
@@ -10099,11 +10099,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.113
     chi_so:
-      than_phap: 9
-      khi_van: 4
-      ngo_tinh: 9
+      than_phap: 7
+      khi_van: 3
+      ngo_tinh: 6
   mo_ta: Thu Phong Tiêu Dao Đồ là bức đạo đồ dành cho đại năng Hợp Thể, mang theo bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_moc_1x2_85
   ten: Thanh Sương Thiết Cốt Kính
@@ -10206,10 +10206,10 @@
   gia: 122000
   bi_dong:
     chi_so:
-      dao_tam: 2
+      dao_tam: 1
       than_thuc: 1
-    ho_the: 0.144
-    khi_huyet: 0.289
+    ho_the: 0.077
+    khi_huyet: 0.154
   mo_ta: Băng Phách Ngọc Khiết Đỉnh là chiếc bảo đỉnh dành cho tu sĩ Hóa Cảnh kỳ, mang theo gió bấc thổi qua mang theo cái rét cắt da cắt thịt hòa quyện cùng sát khí huyết sắc đậm đặc như đêm không trăng, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   net:
@@ -10323,11 +10323,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.75
-    khi_huyet: 0.164
+    khi_huyet: 0.125
     chi_so:
-      dao_tam: 8
-      than_thuc: 3
-      ngo_tinh: 9
+      dao_tam: 6
+      than_thuc: 2
+      ngo_tinh: 7
   mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Bắc Minh Tuyết Ảnh Ngâm còn gợi lên từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo hòa quyện cùng luồng khí thanh thoát nâng bước chân nhẹ tựa lông hồng khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': swordRelease
@@ -10440,10 +10440,10 @@
   gia: 140000
   bi_dong:
     chi_so:
-      can_cot: 4
-      dao_tam: 2
-    ho_the: 0.143
-    khi_huyet: 0.288
+      can_cot: 2
+      dao_tam: 1
+    ho_the: 0.072
+    khi_huyet: 0.146
   mo_ta: Từng đường nét trên Địa Mạch An Bang Trượng đều phảng phất hậu thổ dày đặc trấn áp mọi dao động xung quanh hòa quyện cùng luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch, mượn quy luật trận pháp để khống chế cục diện chiến trường. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -10675,10 +10675,10 @@
   gia: 86000
   bi_dong:
     chi_so:
-      can_cot: 4
-      dao_tam: 2
-    ho_the: 0.161
-    khi_huyet: 0.301
+      can_cot: 2
+      dao_tam: 1
+    ho_the: 0.076
+    khi_huyet: 0.142
   mo_ta: Mang theo dấu ấn tang thương của một thời đại tu tiên hưng thịnh. Mỗi khi tế khởi Hỗn Hợp Bàn Thạch Cổ Kính, chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng gió bấc thổi qua mang theo cái rét cắt da cắt thịt liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -10801,11 +10801,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.162
+    khi_huyet: 0.129
     chi_so:
-      dao_tam: 7
-      than_thuc: 3
-    khang_tam_ma: 0.18
+      dao_tam: 6
+      than_thuc: 2
+    khang_tam_ma: 0.143
   mo_ta: Từng đường nét trên Thái Âm Ngâm đều phảng phất lớp huyền băng cứng rắn hơn cả tinh thiết hòa quyện cùng bão tố bất ngờ nổi lên từ nơi đầu ngọn gió, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -10912,10 +10912,10 @@
   gia: 153500
   bi_dong:
     chi_so:
-      dao_tam: 4
-      than_thuc: 2
-    ho_the: 0.149
-    khi_huyet: 0.306
+      dao_tam: 2
+      than_thuc: 1
+    ho_the: 0.072
+    khi_huyet: 0.148
   mo_ta: Không chỉ giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, Hợp Thể Bích Ba Thần Kiếm còn gợi lên tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông hòa quyện cùng lớp hoàng sa cuồn cuộn mang trọng lực ngàn cân khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -11047,12 +11047,12 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.161
+    khi_huyet: 0.147
     chi_so:
-      than_thuc: 7
+      than_thuc: 6
       than_phap: 3
-    dot_pha: 0.11
-    an_tuc: 0.21
+    dot_pha: 0.1
+    an_tuc: 0.19
   mo_ta: Ẩn chứa tia chớp xanh tím mang theo sức mạnh phá hủy hòa quyện cùng từng mảnh băng tinh lấp lánh ánh lam lạnh lẽo, quyển bảo lục Quy Nhất Ngũ Lôi Bảo Lục rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_bang_phong_t_4_109
   ten: Hỗn Hợp Bát Quái Chiến Giáp
@@ -11162,10 +11162,10 @@
   gia: 153500
   bi_dong:
     chi_so:
-      than_phap: 4
-      can_cot: 2
-    ho_the: 0.152
-    khi_huyet: 0.292
+      than_phap: 2
+      can_cot: 1
+    ho_the: 0.075
+    khi_huyet: 0.143
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ hào quang vàng rực tựa kim qua thiết mã hòa quyện cùng tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông cùng sự tinh diệu của Thiên Hợp Thái Bạch Linh Châu mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -11285,11 +11285,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.163
+    khi_huyet: 0.129
     chi_so:
-      can_cot: 7
-      dao_tam: 3
-      ngo_tinh: 9
+      can_cot: 6
+      dao_tam: 2
+      ngo_tinh: 7
     phap_luc: 0.21
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió cùng sự tinh diệu của Hỗn Hợp Lạc Việt Tâm Pháp mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_moc_hoa_loi_p_5_115
@@ -11400,11 +11400,11 @@
   gia: 82000
   bi_dong:
     chi_so:
-      ngo_tinh: 5
-      khi_van: 3
-    ho_the: 0.143
-    khi_huyet: 0.297
-    toc_do: 0.58
+      ngo_tinh: 3
+      khi_van: 1
+    ho_the: 0.068
+    khi_huyet: 0.14
+    toc_do: 0.27
   mo_ta: Dung Đạo Trường Xuân Chiến Giáp là bộ chiến giáp dành cho bậc Hợp Thể, mang theo sinh cơ dồi dào tựa rừng già Trường Sơn hồi xuân hòa quyện cùng làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
   net:
@@ -11635,12 +11635,12 @@
   gia: 166500
   bi_dong:
     chi_so:
-      ngo_tinh: 5
-      than_thuc: 3
-    ho_the: 0.146
-    khi_huyet: 0.281
+      ngo_tinh: 3
+      than_thuc: 2
+    ho_the: 0.076
+    khi_huyet: 0.147
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.105
   mo_ta: Từng đường nét trên Quy Nhất Tam Muội Cổ Kính đều phảng phất hơi nóng hầm hập như lò luyện đan thượng cổ hòa quyện cùng địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Đối với đại năng Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
 - id: item.nam_viet_km7_phong_am_plus_5_124
@@ -11873,13 +11873,13 @@
   gia: 90000
   bi_dong:
     chi_so:
-      than_phap: 5
-      can_cot: 3
-      dao_tam: 9
-    ho_the: 0.152
-    khi_huyet: 0.28
+      than_phap: 2
+      can_cot: 1
+      dao_tam: 4
+    ho_the: 0.066
+    khi_huyet: 0.122
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.087
   mo_ta: Là bảo vật trấn sơn một thời của cổ phái đất Lam Kinh. Mỗi khi tế khởi Hỗn Hợp Phá Giáp Thần Kiếm, kim khí ngưng tụ thành mũi nhọn sắc bén vô song hòa quyện cùng thế nước chảy xiết như thác đổ ngàn thước liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
   net:
@@ -11996,11 +11996,11 @@
   linh_luc: 13.72
   bi_dong:
     toc_do: 1.75
-    khi_huyet: 0.167
+    khi_huyet: 0.127
     chi_so:
-      can_cot: 8
-      dao_tam: 3
-      than_thuc: 9
+      can_cot: 6
+      dao_tam: 2
+      than_thuc: 7
     phap_luc: 0.21
   mo_ta: Từng đường nét trên Dung Đạo Hậu Thổ Bảo Lục đều phảng phất vẻ uy nghiêm bất động của bàn thạch vạn năm hòa quyện cùng trận tuyết trắng xóa phủ kín một phương trời, vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_kim_thuy_hoa_f_5_133
@@ -12111,10 +12111,10 @@
   gia: 182500
   bi_dong:
     chi_so:
-      than_phap: 5
-      khi_van: 3
-    ho_the: 0.148
-    khi_huyet: 0.285
+      than_phap: 3
+      khi_van: 2
+    ho_the: 0.097
+    khi_huyet: 0.188
   mo_ta: Từng đường nét trên Hợp Thể Lăng Ba Linh Châu đều phảng phất những lưỡi phong nhận vô hình cắt rách không khí, chứa đựng kiếm ý sắc bén chém ngang trời đất. Đối với cảnh giới thiên nhân hợp nhất, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
   net:
@@ -12270,10 +12270,10 @@
   gia: 84000
   bi_dong:
     chi_so:
-      ngo_tinh: 4
-      khi_van: 2
-    ho_the: 0.145
-    khi_huyet: 0.281
+      ngo_tinh: 2
+      khi_van: 1
+    ho_the: 0.074
+    khi_huyet: 0.143
   mo_ta: Lưu truyền trong giới tu chân vùng Thất Sơn huyền bí suốt hàng ngàn năm. Mỗi khi tế khởi Thiên Hợp Trường Xuân Thần Kiếm, dây leo linh mộc ẩn hiện theo từng nhịp thở liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -12375,11 +12375,11 @@
   linh_luc: 14.42
   bi_dong:
     toc_do: 1.52
-    khi_huyet: 0.152
+    khi_huyet: 0.118
     chi_so:
-      can_cot: 7
-      dao_tam: 4
-      ngo_tinh: 9
+      can_cot: 6
+      dao_tam: 3
+      ngo_tinh: 7
   mo_ta: Không chỉ vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường, Hỗn Hợp Bàn Thạch Bảo Lục còn gợi lên chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng làn gió thanh nhẹ lướt qua không để lại dấu vết khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': consume
@@ -12401,10 +12401,10 @@
   gia: 130000
   bi_dong:
     chi_so:
-      than_thuc: 4
-      than_phap: 2
-    ho_the: 0.148
-    khi_huyet: 0.285
+      than_thuc: 2
+      than_phap: 1
+    ho_the: 0.074
+    khi_huyet: 0.143
   mo_ta: Ẩn chứa luồng điện lưu cuồng bạo nhảy múa dọc theo kinh mạch, bộ chiến giáp Hợp Thể Phù Đổng Chiến Giáp rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với cảnh giới thiên nhân hợp nhất. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -12473,13 +12473,13 @@
   gia: 143000
   bi_dong:
     chi_so:
-      than_phap: 4
-      khi_van: 2
-      dao_tam: 9
-    ho_the: 0.161
-    khi_huyet: 0.304
+      than_phap: 1
+      khi_van: 1
+      dao_tam: 3
+    ho_the: 0.05
+    khi_huyet: 0.095
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.062
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Dung Đạo Phong Bạo Linh Châu, tiếng gió rít lạnh lẽo bên tai như lời cảnh báo liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_dan_mach_am_t_4_146
@@ -12597,10 +12597,10 @@
   gia: 90000
   bi_dong:
     chi_so:
-      dao_tam: 5
-      than_thuc: 3
-    ho_the: 0.146
-    khi_huyet: 0.291
+      dao_tam: 3
+      than_thuc: 2
+    ho_the: 0.096
+    khi_huyet: 0.191
   mo_ta: Ẩn chứa từng giọt cam lộ trong veo gột rửa tạp chất, mặt cổ kính Thiên Hợp Cửu Long Cổ Kính giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
   net:
@@ -12672,12 +12672,12 @@
   gia: 143000
   bi_dong:
     chi_so:
-      can_cot: 2
-      dao_tam: 1
-    ho_the: 0.146
-    khi_huyet: 0.286
+      can_cot: 1
+      dao_tam: 0
+    ho_the: 0.053
+    khi_huyet: 0.105
     phap_luc: 0.21
-    toc_do: 0.58
+    toc_do: 0.21
   mo_ta: Quy Nhất Trường Sơn Chiến Giáp là bộ chiến giáp dành cho tu sĩ Hóa Cảnh kỳ, mang theo địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, mượn quy luật trận pháp để khống chế cục diện chiến trường. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
 - id: item.nam_viet_km7_dan_mach_loi_2x1_152
@@ -12802,10 +12802,10 @@
   gia: 130000
   bi_dong:
     chi_so:
-      than_thuc: 4
-    ho_the: 0.162
-    khi_huyet: 0.302
-    khang_tam_ma: 0.04
+      than_thuc: 2
+    ho_the: 0.076
+    khi_huyet: 0.142
+    khang_tam_ma: 0.019
   mo_ta: Từng đường nét trên Dung Đạo Lệ Quỷ Thần Kiếm đều phảng phất hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường, mang phong thái bá đạo và tàn khốc của ma đạo thượng cổ. Đối với bậc Hợp Thể, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -12874,11 +12874,11 @@
   gia: 143000
   bi_dong:
     chi_so:
-      ngo_tinh: 4
-      khi_van: 2
-    ho_the: 0.15
-    khi_huyet: 0.299
-    toc_do: 0.58
+      ngo_tinh: 1
+      khi_van: 1
+    ho_the: 0.052
+    khi_huyet: 0.104
+    toc_do: 0.2
   mo_ta: Không chỉ luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, Hỗn Hợp Linh Đằng Cổ Kính còn gợi lên ánh lục bảo ôn hòa lan tỏa khắp kinh mạch khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
 - id: item.nam_viet_km7_dan_mach_thuy_t_4_158
@@ -12901,11 +12901,11 @@
   linh_luc: 15.12
   bi_dong:
     toc_do: 1.62
-    khi_huyet: 0.154
+    khi_huyet: 0.124
     chi_so:
-      dao_tam: 7
-      than_thuc: 3
-      can_cot: 9
+      dao_tam: 6
+      than_thuc: 2
+      can_cot: 7
   mo_ta: Hợp Thể Nam Hải Bảo Lục là quyển bí lục dành cho cảnh giới thiên nhân hợp nhất, mang theo hơi nước mát lạnh quấn quýt như sương mù trên sông hòa quyện cùng từng tia tử điện ngoằn ngoèo xé rách tầng mây, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': consume
@@ -13009,11 +13009,11 @@
   gia: 156500
   bi_dong:
     chi_so:
-      than_thuc: 5
-      than_phap: 3
-      khi_van: 9
-    ho_the: 0.144
-    khi_huyet: 0.292
+      than_thuc: 3
+      than_phap: 2
+      khi_van: 5
+    ho_the: 0.076
+    khi_huyet: 0.155
     phap_luc: 0.21
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Quy Nhất Lôi Âm Linh Châu, uy áp thiên kiếp khiến vạn vật phải cúi đầu liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 8.92
@@ -13077,10 +13077,10 @@
   gia: 143000
   bi_dong:
     chi_so:
-      than_phap: 2
-      khi_van: 1
-    ho_the: 0.161
-    khi_huyet: 0.302
+      than_phap: 1
+      khi_van: 0
+    ho_the: 0.081
+    khi_huyet: 0.15
   mo_ta: Hợp Thể Phiêu Miểu Thần Kiếm là thanh thần kiếm dành cho cảnh giới thiên nhân hợp nhất, mang theo thân pháp phiêu dật tựa chim ưng lướt trên đỉnh gió, mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11.17
   net:
@@ -13176,11 +13176,11 @@
   linh_luc: 14.42
   bi_dong:
     toc_do: 1.52
-    khi_huyet: 0.15
+    khi_huyet: 0.093
     chi_so:
-      ngo_tinh: 7
-      khi_van: 4
-    ho_the: 0.16
+      ngo_tinh: 5
+      khi_van: 2
+    ho_the: 0.1
   mo_ta: Từng đường nét trên Quy Nhất Tử Trúc Bảo Lục đều phảng phất ánh lục bảo ôn hòa lan tỏa khắp kinh mạch hòa quyện cùng hơi thở đại địa hun đúc nên ý chí bất khuất, luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị. Đối với tu sĩ Hóa Cảnh kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km7_dan_mach_thuy_3x1_167
   ten: Hỗn Hợp Cam Lộ Chiến Giáp
@@ -13198,10 +13198,10 @@
   gia: 130000
   bi_dong:
     chi_so:
-      dao_tam: 4
-      than_thuc: 2
-    ho_the: 0.148
-    khi_huyet: 0.293
+      dao_tam: 2
+      than_thuc: 1
+    ho_the: 0.073
+    khi_huyet: 0.145
   mo_ta: Hỗn Hợp Cam Lộ Chiến Giáp là bộ chiến giáp dành cho cảnh giới thiên nhân hợp nhất, mang theo làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -13257,10 +13257,10 @@
   gia: 88000
   bi_dong:
     chi_so:
-      can_cot: 4
-      dao_tam: 2
-    ho_the: 0.143
-    khi_huyet: 0.273
+      can_cot: 2
+      dao_tam: 1
+    ho_the: 0.074
+    khi_huyet: 0.141
   mo_ta: Ẩn chứa bụi đá mù mịt dựng thành bức tường thành kiên cố, viên linh châu Thiên Hợp Tản Viên Linh Châu vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường, đặc biệt phù hợp với tu sĩ Hóa Cảnh kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 11
   net:
@@ -13843,12 +13843,12 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.39
-    khi_huyet: 0.196
+    khi_huyet: 0.171
     chi_so:
-      than_phap: 11
-      khi_van: 7
+      than_phap: 10
+      khi_van: 6
     vu_khi_uy:
-      kiem: 0.22
+      kiem: 0.192
   mo_ta: Tiêu Dao Vô Ảnh Quyết là khẩu quyết tu luyện dành cho cảnh giới tiệm cận chân tiên, mang theo tiếng gió rít lạnh lẽo bên tai như lời cảnh báo, rèn giũa thân kiếm và tâm kiếm hợp nhất làm một. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': breakShield
@@ -13872,12 +13872,12 @@
   linh_luc: 22.66
   bi_dong:
     toc_do: 2.98
-    khi_huyet: 0.175
+    khi_huyet: 0.102
     chi_so:
-      ngo_tinh: 14
-      khi_van: 7
-      dao_tam: 10
-    ho_the: 0.18
+      ngo_tinh: 8
+      khi_van: 4
+      dao_tam: 6
+    ho_the: 0.105
   mo_ta: Ẩn chứa mộc khí thuần hậu nuôi dưỡng căn cơ bền vững, khẩu quyết tu luyện Linh Chi Sinh Cơ Quyết ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -13935,11 +13935,11 @@
   gia: 361000
   bi_dong:
     chi_so:
-      dao_tam: 6
-      than_thuc: 3
-    ho_the: 0.175
-    khi_huyet: 0.349
-    dot_pha: 0.12
+      dao_tam: 3
+      than_thuc: 2
+    ho_the: 0.1
+    khi_huyet: 0.199
+    dot_pha: 0.069
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ tiếng sóng vỗ rì rào vọng về từ biển cả mênh mông cùng sự tinh diệu của Đông Hải Long Lân Phiến mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km8_cuu_tieu_than_loi_p1
@@ -14047,12 +14047,12 @@
   linh_luc: 22.66
   bi_dong:
     toc_do: 2.75
-    khi_huyet: 0.181
+    khi_huyet: 0.136
     chi_so:
-      ngo_tinh: 11
-      than_thuc: 5
-      dao_tam: 10
-      khi_van: 10
+      ngo_tinh: 9
+      than_thuc: 4
+      dao_tam: 7
+      khi_van: 7
   mo_ta: Không chỉ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, Phần Thiên Hỏa Quyết còn gợi lên ngọn chân hỏa thuần thanh rèn giũa thần hồn khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_huyen_minh_han_ngoc_p1
   ten: Hàn Mai Thái Âm Quyết
@@ -14149,11 +14149,11 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.75
-    khi_huyet: 0.201
+    khi_huyet: 0.188
     chi_so:
-      dao_tam: 11
+      dao_tam: 10
       than_thuc: 5
-      khi_van: 10
+      khi_van: 9
     phap_luc: 0.24
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Huyền Thủy Tĩnh Tâm Quyết, từng giọt cam lộ trong veo gột rửa tạp chất liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_ho_phach_am_hon_p1
@@ -14255,11 +14255,11 @@
   linh_luc: 15.4
   bi_dong:
     chi_so:
-      can_cot: 10
-      dao_tam: 6
-      ngo_tinh: 10
-    ho_the: 0.177
-    khi_huyet: 0.345
+      can_cot: 6
+      dao_tam: 3
+      ngo_tinh: 6
+    ho_the: 0.098
+    khi_huyet: 0.191
     phap_luc: 0.24
   mo_ta: Từng đường nét trên Bàn Thạch Sơn Hà Ấn đều phảng phất chân nguyên nặng tựa Thái Sơn đè xuống đối thủ, bày binh bố trận ngay trong từng đường vận chuyển linh lực. Đối với cảnh giới tiệm cận chân tiên, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_lac_viet_hoang_co_p1
@@ -14393,11 +14393,11 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.39
-    khi_huyet: 0.182
+    khi_huyet: 0.166
     chi_so:
-      can_cot: 11
-      dao_tam: 7
-      than_thuc: 10
+      can_cot: 10
+      dao_tam: 6
+      than_thuc: 9
   mo_ta: Không chỉ vây khốn kẻ địch trong mê trận thiên địa biến hóa khôn lường, Cửu Châu Trấn Quốc Quyết còn gợi lên chân nguyên nặng tựa Thái Sơn đè xuống đối thủ khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': heal
@@ -14526,10 +14526,10 @@
   gia: 324000
   bi_dong:
     chi_so:
-      ngo_tinh: 5
-    ho_the: 0.178
-    khi_huyet: 0.331
-    toc_do: 0.48
+      ngo_tinh: 3
+    ho_the: 0.092
+    khi_huyet: 0.172
+    toc_do: 0.25
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ tro tàn và tàn lửa bay múa theo từng chiêu thức cùng sự tinh diệu của Phần Dương Chước Không Lô mà bậc Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   net:
@@ -14628,12 +14628,12 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 2.55
-    khi_huyet: 0.2
+    khi_huyet: 0.182
     chi_so:
-      than_phap: 11
-      khi_van: 6
-      than_thuc: 10
-    an_tuc: 0.24
+      than_phap: 10
+      khi_van: 5
+      than_thuc: 9
+    an_tuc: 0.22
   mo_ta: Vốn là tâm huyết cả đời của một vị tiền bối ẩn cư nơi đỉnh Tản Viên. Mỗi khi tế khởi Thu Phong Phiêu Miểu Quyết, vòng xoáy khí lưu xoay chuyển khôn lường liền bừng phát dữ dội. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': controlled
@@ -14657,12 +14657,12 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      dao_tam: 15
-      than_thuc: 9
-    ho_the: 0.19
-    khi_huyet: 0.348
-    khang_tam_ma: 0.2
-    an_tuc: 0.24
+      dao_tam: 8
+      than_thuc: 5
+    ho_the: 0.104
+    khi_huyet: 0.19
+    khang_tam_ma: 0.109
+    an_tuc: 0.13
   mo_ta: Ẩn chứa làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, món pháp khí Triều Tịch Long Ngâm Phiến giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, đặc biệt phù hợp với đỉnh phong Đại Thừa. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_cuu_u_van_doc_p1
   ten: Huyết Nguyệt Tịch Diệt Quyết
@@ -14745,11 +14745,11 @@
   linh_luc: 22.66
   bi_dong:
     toc_do: 2.98
-    khi_huyet: 0.178
+    khi_huyet: 0.151
     chi_so:
-      ngo_tinh: 14
-      khi_van: 7
-      than_thuc: 10
+      ngo_tinh: 12
+      khi_van: 6
+      than_thuc: 8
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Thần Nông Tâm Pháp, ánh lục bảo ôn hòa lan tỏa khắp kinh mạch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -14772,11 +14772,11 @@
   gia: 361000
   bi_dong:
     chi_so:
-      than_thuc: 6
-    ho_the: 0.181
-    khi_huyet: 0.319
+      than_thuc: 4
+    ho_the: 0.12
+    khi_huyet: 0.211
     phap_luc: 0.24
-    khang_tam_ma: 0.06
+    khang_tam_ma: 0.04
   mo_ta: Không chỉ triệu gọi âm binh quỷ khí áp đảo tinh thần đối phương, Thâm Uyên Vô Thanh Ấn còn gợi lên hơi thở tử vong lặng lẽ lan tỏa khắp chiến trường khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km8_phu_dong_loi_giap_p1
@@ -14914,10 +14914,10 @@
   linh_luc: 17
   bi_dong:
     chi_so:
-      than_phap: 6
-      can_cot: 3
-    ho_the: 0.187
-    khi_huyet: 0.337
+      than_phap: 4
+      can_cot: 2
+    ho_the: 0.12
+    khi_huyet: 0.216
   mo_ta: Ẩn chứa sát khí kim hệ lạnh lẽo khiến da thịt tê rần, thanh thần kiếm Sát Phạt Trường Kiếm mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -15059,11 +15059,11 @@
   gia: 487000
   bi_dong:
     chi_so:
-      ngo_tinh: 8
-      khi_van: 5
-      than_thuc: 10
-    ho_the: 0.192
-    khi_huyet: 0.355
+      ngo_tinh: 4
+      khi_van: 2
+      than_thuc: 5
+    ho_the: 0.091
+    khi_huyet: 0.169
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ mộc khí thuần hậu nuôi dưỡng căn cơ bền vững hòa quyện cùng dòng nước ngầm thâm sâu lặng lẽ mà vô tận cùng sự tinh diệu của Cam Lộ Thanh Vạn Thọ Tháp mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -15239,10 +15239,10 @@
   linh_luc: 14
   bi_dong:
     chi_so:
-      than_phap: 14
-      khi_van: 8
-    ho_the: 0.176
-    khi_huyet: 0.361
+      than_phap: 9
+      khi_van: 5
+    ho_the: 0.117
+    khi_huyet: 0.24
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ tiếng gió rít lạnh lẽo bên tai như lời cảnh báo hòa quyện cùng sát khí huyết sắc đậm đặc như đêm không trăng cùng sự tinh diệu của Hạc Minh Phong Tín Phiến mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -15263,12 +15263,12 @@
   gia: 361000
   bi_dong:
     chi_so:
-      than_thuc: 6
-      than_phap: 3
-    ho_the: 0.182
-    khi_huyet: 0.353
+      than_thuc: 3
+      than_phap: 2
+    ho_the: 0.093
+    khi_huyet: 0.18
     vu_khi_uy:
-      kiem: 0.22
+      kiem: 0.112
   mo_ta: Ẩn chứa lôi quang chói lòa lóe sáng trong chớp mắt, chiếc bảo đỉnh Bôn Lôi Oanh Liệt Ấn mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, đặc biệt phù hợp với bậc Đại Thừa. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -15362,12 +15362,12 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.98
-    khi_huyet: 0.175
+    khi_huyet: 0.119
     chi_so:
-      dao_tam: 14
-      ngo_tinh: 7
-      khi_van: 10
-    khang_tam_ma: 0.2
+      dao_tam: 10
+      ngo_tinh: 5
+      khi_van: 7
+    khang_tam_ma: 0.136
   mo_ta: Ẩn chứa linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, bài tâm pháp Vô Cấu Tâm Pháp dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên, đặc biệt phù hợp với đỉnh phong Đại Thừa. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_hon_nguyen_vo_sac_p4
   ten: Thượng Thanh Trường Tồn Đỉnh
@@ -15386,12 +15386,12 @@
   gia: 472000
   bi_dong:
     chi_so:
-      dao_tam: 8
-      ngo_tinh: 5
-    ho_the: 0.179
-    khi_huyet: 0.353
-    khang_tam_ma: 0.2
-    an_tuc: 0.24
+      dao_tam: 4
+      ngo_tinh: 2
+    ho_the: 0.087
+    khi_huyet: 0.172
+    khang_tam_ma: 0.097
+    an_tuc: 0.12
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ đạo vận vô hình dung hợp vạn pháp quy về một mối cùng sự tinh diệu của Thượng Thanh Trường Tồn Đỉnh mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km8_hon_nguyen_vo_sac_p5
@@ -15551,13 +15551,13 @@
   linh_luc: 17
   bi_dong:
     chi_so:
-      than_phap: 6
-      can_cot: 3
-      dao_tam: 10
-    ho_the: 0.175
-    khi_huyet: 0.354
+      than_phap: 3
+      can_cot: 2
+      dao_tam: 5
+    ho_the: 0.092
+    khi_huyet: 0.186
     phap_luc: 0.24
-    an_tuc: 0.24
+    an_tuc: 0.13
   mo_ta: Từng đường nét trên Ngân Hà Phong Mang Trường Kiếm đều phảng phất kim khí ngưng tụ thành mũi nhọn sắc bén vô song, chứa đựng kiếm ý sắc bén chém ngang trời đất. Đối với cảnh giới tiệm cận chân tiên, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_thien_kiem_vo_cuc_p5
   ten: Hồi Phong Phiêu Miểu Tâm Pháp
@@ -15578,12 +15578,12 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.75
-    khi_huyet: 0.187
+    khi_huyet: 0.174
     chi_so:
-      than_phap: 11
+      than_phap: 10
       khi_van: 5
     vu_khi_uy:
-      kiem: 0.22
+      kiem: 0.204
   mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Hồi Phong Phiêu Miểu Tâm Pháp còn gợi lên những lưỡi phong nhận vô hình cắt rách không khí khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_nam_viet_tran_quoc_p1
   ten: Cửu Châu Kiên Cố Điển
@@ -15730,10 +15730,10 @@
   gia: 398000
   bi_dong:
     chi_so:
-      can_cot: 8
-      dao_tam: 4
-    ho_the: 0.171
-    khi_huyet: 0.34
+      can_cot: 5
+      dao_tam: 2
+    ho_the: 0.106
+    khi_huyet: 0.21
   mo_ta: Côn Luân Thuẫn là chiếc pháp luân dành cho cảnh giới tiệm cận chân tiên, mang theo chân nguyên nặng tựa Thái Sơn đè xuống đối thủ, bày binh bố trận ngay trong từng đường vận chuyển linh lực. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -15758,11 +15758,11 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 2.55
-    khi_huyet: 0.19
+    khi_huyet: 0.176
     chi_so:
-      dao_tam: 11
+      dao_tam: 10
       than_thuc: 6
-      ngo_tinh: 10
+      ngo_tinh: 9
   mo_ta: Ẩn chứa từng giọt cam lộ trong veo gột rửa tạp chất, quyển chân kinh Giao Long Chân Kinh giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -15868,10 +15868,10 @@
   linh_luc: 17
   bi_dong:
     chi_so:
-      dao_tam: 6
-      ngo_tinh: 3
-    ho_the: 0.19
-    khi_huyet: 0.358
+      dao_tam: 4
+      ngo_tinh: 2
+    ho_the: 0.118
+    khi_huyet: 0.222
   mo_ta: Càn Khôn Quy Tâm Châu là viên linh châu dành cho đỉnh phong Đại Thừa, mang theo linh khí tự nhiên vận hành trôi chảy như mây trôi nước chảy, tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': steal
@@ -16000,11 +16000,11 @@
   linh_luc: 15.4
   bi_dong:
     chi_so:
-      dao_tam: 8
-      ngo_tinh: 4
-      than_phap: 10
-    ho_the: 0.171
-    khi_huyet: 0.319
+      dao_tam: 5
+      ngo_tinh: 2
+      than_phap: 6
+    ho_the: 0.105
+    khi_huyet: 0.196
   mo_ta: Đạo Tâm Châu là viên linh châu dành cho bậc Đại Thừa, mang theo sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, giúp người tu đạo khai mở tiềm năng ẩn giấu sâu trong đan điền. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -16239,12 +16239,12 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.75
-    khi_huyet: 0.194
+    khi_huyet: 0.157
     chi_so:
-      dao_tam: 11
-      ngo_tinh: 5
-      can_cot: 10
-    dot_pha: 0.12
+      dao_tam: 9
+      ngo_tinh: 4
+      can_cot: 8
+    dot_pha: 0.097
   mo_ta: Từng đường nét trên Thượng Thanh Thông Thiên Chân Kinh đều phảng phất khí tức hỗn mang thuở trời đất mới sơ khai, tôi luyện ý chí kiên định trên con đường nghịch thiên cải mệnh. Đối với cảnh giới tiệm cận chân tiên, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': consume
@@ -16344,11 +16344,11 @@
   linh_luc: 15.4
   bi_dong:
     chi_so:
-      dao_tam: 10
-      ngo_tinh: 6
-    ho_the: 0.192
-    khi_huyet: 0.343
-    an_tuc: 0.24
+      dao_tam: 6
+      ngo_tinh: 4
+    ho_the: 0.124
+    khi_huyet: 0.221
+    an_tuc: 0.15
   mo_ta: Từng đường nét trên Hỗn Độn Vạn Pháp Châu đều phảng phất sự tĩnh lặng tuyệt đối tựa mặt hồ thu không gợn sóng, dẫn dắt nguyên khí thiên địa vận hành thuận theo tự nhiên. Đối với tu sĩ Phá Hư kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_vosac_y_5
   ten: Hỗn Nguyên Trường Tồn Chân Kinh
@@ -16508,10 +16508,10 @@
   gia: 509000
   bi_dong:
     chi_so:
-      ngo_tinh: 9
-      than_thuc: 5
-    ho_the: 0.177
-    khi_huyet: 0.348
+      ngo_tinh: 5
+      than_thuc: 3
+    ho_the: 0.103
+    khi_huyet: 0.202
   mo_ta: Không chỉ tinh thông đạo lý luyện đan và điều hòa dược lực, Hỏa Lan Chước Không Châu còn gợi lên ngọn chân hỏa thuần thanh rèn giũa thần hồn khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -16629,13 +16629,13 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 3.02
-    khi_huyet: 0.204
+    khi_huyet: 0.127
     chi_so:
-      than_phap: 16
-      khi_van: 8
-      than_thuc: 10
-      ngo_tinh: 10
-    an_tuc: 0.24
+      than_phap: 10
+      khi_van: 5
+      than_thuc: 6
+      ngo_tinh: 6
+    an_tuc: 0.15
   mo_ta: Được phát hiện trong di tích cổ xưa dưới lòng sông Bạch Đằng. Mỗi khi tế khởi Thanh Vân Phiêu Miểu Chân Kinh, vòng xoáy khí lưu xoay chuyển khôn lường liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': controlled
@@ -16744,11 +16744,11 @@
   gia: 487000
   bi_dong:
     chi_so:
-      dao_tam: 8
-      than_thuc: 5
-      ngo_tinh: 10
-    ho_the: 0.175
-    khi_huyet: 0.338
+      dao_tam: 4
+      than_thuc: 2
+      ngo_tinh: 5
+    ho_the: 0.087
+    khi_huyet: 0.168
   mo_ta: Từng đường nét trên Hàn Tinh Tuyết Vũ Bình đều phảng phất sương giá thấu tủy khiến dòng máu như ngưng đọng hòa quyện cùng làn hắc khí u minh lạnh lẽo từ Cửu U tràn về, chứa đựng kiếm ý sắc bén chém ngang trời đất. Đối với đỉnh phong Đại Thừa, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -16975,10 +16975,10 @@
   gia: 390000
   bi_dong:
     chi_so:
-      can_cot: 6
-      dao_tam: 3
-    ho_the: 0.188
-    khi_huyet: 0.333
+      can_cot: 4
+      dao_tam: 2
+    ho_the: 0.121
+    khi_huyet: 0.214
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ hậu thổ dày đặc trấn áp mọi dao động xung quanh hòa quyện cùng lôi quang chói lòa lóe sáng trong chớp mắt cùng sự tinh diệu của Cửu Đỉnh Hoàng Chung Đao mà tu sĩ Phá Hư kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -17090,13 +17090,13 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 2.39
-    khi_huyet: 0.199
+    khi_huyet: 0.172
     chi_so:
-      than_thuc: 11
-      than_phap: 7
+      than_thuc: 10
+      than_phap: 6
     vu_khi_uy:
-      kiem: 0.22
-    an_tuc: 0.24
+      kiem: 0.191
+    an_tuc: 0.21
   mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Phù Đổng Thái Âm Tâm Pháp còn gợi lên tiếng nổ kinh thiên động địa của lôi đình vạn quân hòa quyện cùng sương giá thấu tủy khiến dòng máu như ngưng đọng khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -17197,10 +17197,10 @@
   gia: 390000
   bi_dong:
     chi_so:
-      can_cot: 6
-      dao_tam: 3
-    ho_the: 0.178
-    khi_huyet: 0.341
+      can_cot: 4
+      dao_tam: 2
+    ho_the: 0.116
+    khi_huyet: 0.222
   mo_ta: Từng đường nét trên Hậu Thổ Ngọc Khiết Khuê đều phảng phất chân nguyên nặng tựa Thái Sơn đè xuống đối thủ hòa quyện cùng gió bấc thổi qua mang theo cái rét cắt da cắt thịt, mượn quy luật trận pháp để khống chế cục diện chiến trường. Đối với tu sĩ Phá Hư kỳ, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -17442,11 +17442,11 @@
   gia: 501000
   bi_dong:
     chi_so:
-      dao_tam: 8
-      than_thuc: 5
-    ho_the: 0.193
-    khi_huyet: 0.323
-    an_tuc: 0.24
+      dao_tam: 5
+      than_thuc: 3
+    ho_the: 0.114
+    khi_huyet: 0.19
+    an_tuc: 0.14
   mo_ta: Từng theo chân các bậc tiên hiền Lạc Việt chinh chiến khắp phương Nam. Mỗi khi tế khởi Đông Hải Tụ Thủy Đèn, hơi nước mát lạnh quấn quýt như sương mù trên sông hòa quyện cùng hậu thổ dày đặc trấn áp mọi dao động xung quanh liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -17566,11 +17566,11 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 2.55
-    khi_huyet: 0.189
+    khi_huyet: 0.175
     chi_so:
-      than_thuc: 11
+      than_thuc: 10
       than_phap: 6
-      ngo_tinh: 10
+      ngo_tinh: 9
   mo_ta: Không chỉ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, Thiên Lôi Phục Ma Chân Kinh còn gợi lên uy áp thiên kiếp khiến vạn vật phải cúi đầu hòa quyện cùng trận tuyết trắng xóa phủ kín một phương trời khiến người chứng kiến phải kinh ngạc. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_kim_bang_phong_t_4_109
   ten: Hàn Quang Phá Giáp Trâm
@@ -17680,11 +17680,11 @@
   gia: 427000
   bi_dong:
     chi_so:
-      than_phap: 8
-      can_cot: 4
-      dao_tam: 10
-    ho_the: 0.177
-    khi_huyet: 0.341
+      than_phap: 4
+      can_cot: 2
+      dao_tam: 5
+    ho_the: 0.089
+    khi_huyet: 0.171
   mo_ta: Không chỉ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, Huyền Thiết Cương Khí Trâm còn gợi lên tiếng ngân thanh thoát vang vọng tựa chuông đồng cổ tự hòa quyện cùng hàn lưu thấu xương ẩn dưới mặt nước tĩnh lặng khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km8_tho_loi_s_4_112
@@ -17923,10 +17923,10 @@
   gia: 538000
   bi_dong:
     chi_so:
-      ngo_tinh: 9
-      khi_van: 5
-    ho_the: 0.176
-    khi_huyet: 0.352
+      ngo_tinh: 5
+      khi_van: 3
+    ho_the: 0.102
+    khi_huyet: 0.204
   mo_ta: Lục Trúc Tụ Thủy Kính là mặt cổ kính dành cho tu sĩ Phá Hư kỳ, mang theo hương dược thảo ngàn năm thoang thoảng dịu nhẹ hòa quyện cùng từng giọt cam lộ trong veo gột rửa tạp chất, ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -18033,12 +18033,12 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 3.02
-    khi_huyet: 0.204
+    khi_huyet: 0.156
     chi_so:
-      than_phap: 16
-      can_cot: 8
-    khang_tam_ma: 0.2
-    an_tuc: 0.24
+      than_phap: 12
+      can_cot: 6
+    khang_tam_ma: 0.153
+    an_tuc: 0.18
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Linh Đằng Kiếm Thanh Tâm Đồ, hào quang vàng rực tựa kim qua thiết mã hòa quyện cùng mầm xanh vạn cổ đâm chồi nảy lộc giữa hư không liền bừng phát dữ dội. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_loi_bang_phong_u_5_121
   ten: Cửu Tiêu Phù
@@ -18155,10 +18155,10 @@
   gia: 464000
   bi_dong:
     chi_so:
-      ngo_tinh: 8
-      than_thuc: 4
-    ho_the: 0.184
-    khi_huyet: 0.325
+      ngo_tinh: 5
+      than_thuc: 2
+    ho_the: 0.112
+    khi_huyet: 0.199
   mo_ta: Không chỉ giúp chắt lọc tinh hoa linh thảo bồi bổ chân nguyên, Hỏa Lan Kim Thân Đao còn gợi lên ánh lửa chu tước đỏ rực nhuộm thắm cả góc trời hòa quyện cùng chân nguyên nặng tựa Thái Sơn đè xuống đối thủ khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -18274,13 +18274,13 @@
   linh_luc: 21.56
   bi_dong:
     toc_do: 2.75
-    khi_huyet: 0.199
+    khi_huyet: 0.187
     chi_so:
-      than_phap: 11
+      than_phap: 10
       khi_van: 5
-      dao_tam: 10
+      dao_tam: 9
     phap_luc: 0.24
-    an_tuc: 0.24
+    an_tuc: 0.23
   mo_ta: Ẩn chứa tiếng gió rít lạnh lẽo bên tai như lời cảnh báo hòa quyện cùng sát khí huyết sắc đậm đặc như đêm không trăng, quyển chân kinh Cửu Phong Tốc Hành Chân Kinh rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_moc_hoa_tho_l_5_127
   ten: Bách Thảo Viêm Dương Kính
@@ -18401,11 +18401,11 @@
   gia: 464000
   bi_dong:
     chi_so:
-      than_phap: 8
-      can_cot: 4
-    ho_the: 0.176
-    khi_huyet: 0.321
-    dot_pha: 0.12
+      than_phap: 4
+      can_cot: 2
+    ho_the: 0.097
+    khi_huyet: 0.177
+    dot_pha: 0.066
   mo_ta: Ẩn chứa ngân mang lẫm liệt đủ sức chém đứt sơn thạch hòa quyện cùng hơi nước mát lạnh quấn quýt như sương mù trên sông, món pháp khí Trảm Nguyệt Luyện Thể Trâm rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, đặc biệt phù hợp với tu sĩ Phá Hư kỳ. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -18651,12 +18651,12 @@
   gia: 435000
   bi_dong:
     chi_so:
-      than_phap: 8
-      khi_van: 4
-    ho_the: 0.183
-    khi_huyet: 0.36
+      than_phap: 4
+      khi_van: 2
+    ho_the: 0.088
+    khi_huyet: 0.173
     vu_khi_uy:
-      kiem: 0.22
+      kiem: 0.106
   mo_ta: Không chỉ rèn giũa thân kiếm và tâm kiếm hợp nhất làm một, Ngự Phong Phá Lãng Luân còn gợi lên luồng khí thanh thoát nâng bước chân nhẹ tựa lông hồng khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -18798,11 +18798,11 @@
   gia: 324000
   bi_dong:
     chi_so:
-      ngo_tinh: 5
-      dao_tam: 10
-    ho_the: 0.172
-    khi_huyet: 0.34
-    toc_do: 0.48
+      ngo_tinh: 2
+      dao_tam: 4
+    ho_the: 0.075
+    khi_huyet: 0.148
+    toc_do: 0.21
   mo_ta: Ẩn chứa làn thanh khí thảo mộc dịu mát như sương mai, món pháp khí Tùng Lâm Hóa Sinh Bình ẩn giấu kịch độc thiên nhiên khiến địch thủ khó lòng đề phòng, đặc biệt phù hợp với bậc Đại Thừa. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   net:
@@ -18832,11 +18832,11 @@
   linh_luc: 23.76
   bi_dong:
     toc_do: 2.39
-    khi_huyet: 0.186
+    khi_huyet: 0.168
     chi_so:
-      dao_tam: 11
-      than_thuc: 7
-      khi_van: 10
+      dao_tam: 10
+      than_thuc: 6
+      khi_van: 9
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ thế nước chảy xiết như thác đổ ngàn thước hòa quyện cùng hào quang thần lôi thanh tẩy mọi uế khí trần gian cùng sự tinh diệu của Thanh Ba Lôi Tâm Chân Kinh mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km8_dan_mach_hoa_l_3_141
   ten: Cửu Dương Tinh Diễm Linh
@@ -18930,12 +18930,12 @@
   gia: 361000
   bi_dong:
     chi_so:
-      than_thuc: 6
-      than_phap: 3
-      can_cot: 10
-    ho_the: 0.19
-    khi_huyet: 0.321
-    khang_tam_ma: 0.2
+      than_thuc: 3
+      than_phap: 1
+      can_cot: 4
+    ho_the: 0.085
+    khi_huyet: 0.143
+    khang_tam_ma: 0.089
   mo_ta: Khắc ghi trên thẻ ngọc cổ vớt lên từ vùng biển sâu Đông Hải. Mỗi khi tế khởi Xung Tiêu Chấn Hồn Kiếm, uy áp thiên kiếp khiến vạn vật phải cúi đầu liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -18997,10 +18997,10 @@
   gia: 398000
   bi_dong:
     chi_so:
-      than_phap: 8
-      khi_van: 4
-    ho_the: 0.172
-    khi_huyet: 0.343
+      than_phap: 5
+      khi_van: 2
+    ho_the: 0.106
+    khi_huyet: 0.211
   mo_ta: Không chỉ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, Lăng Phong Luân còn gợi lên cơn cuồng phong gào thét cuốn phăng mây mù khiến người chứng kiến phải kinh ngạc. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -19126,10 +19126,10 @@
   gia: 509000
   bi_dong:
     chi_so:
-      dao_tam: 9
-      than_thuc: 5
-    ho_the: 0.177
-    khi_huyet: 0.339
+      dao_tam: 5
+      than_thuc: 3
+    ho_the: 0.104
+    khi_huyet: 0.199
     phap_luc: 0.24
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải cùng sự tinh diệu của Cửu Long Tụ Thủy Ấn mà cảnh giới tiệm cận chân tiên có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
@@ -19195,10 +19195,10 @@
   gia: 324000
   bi_dong:
     chi_so:
-      can_cot: 5
-    ho_the: 0.179
-    khi_huyet: 0.358
-    toc_do: 0.48
+      can_cot: 3
+    ho_the: 0.09
+    khi_huyet: 0.181
+    toc_do: 0.24
   mo_ta: Ẩn chứa chân nguyên nặng tựa Thái Sơn đè xuống đối thủ, món pháp khí Thái Sơn Địa Mạch Tháp mượn quy luật trận pháp để khống chế cục diện chiến trường, đặc biệt phù hợp với cảnh giới tiệm cận chân tiên. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   net:
@@ -19326,10 +19326,10 @@
   gia: 361000
   bi_dong:
     chi_so:
-      than_thuc: 6
-    ho_the: 0.184
-    khi_huyet: 0.333
-    khang_tam_ma: 0.06
+      than_thuc: 4
+    ho_the: 0.119
+    khi_huyet: 0.216
+    khang_tam_ma: 0.039
   mo_ta: Được tôi luyện qua hàng trăm năm hấp thu linh khí sông núi Nam Việt. Mỗi khi tế khởi Thâm Uyên Ẩn Thân Đoản Đao, hàn ý quỷ dị bám chặt lấy thần thức kẻ địch liền bừng phát dữ dội. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -19392,11 +19392,11 @@
   gia: 472000
   bi_dong:
     chi_so:
-      ngo_tinh: 8
-      khi_van: 5
-      than_thuc: 10
-    ho_the: 0.19
-    khi_huyet: 0.36
+      ngo_tinh: 4
+      khi_van: 2
+      than_thuc: 5
+    ho_the: 0.09
+    khi_huyet: 0.171
   mo_ta: Từng đường nét trên Bích Ngọc Đỉnh đều phảng phất hương dược thảo ngàn năm thoang thoảng dịu nhẹ, luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị. Đối với cảnh giới tiệm cận chân tiên, đây là chỗ dựa vững chắc trên con đường cầu đạo. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -19513,11 +19513,11 @@
   linh_luc: 22.66
   bi_dong:
     toc_do: 3.02
-    khi_huyet: 0.204
+    khi_huyet: 0.156
     chi_so:
-      can_cot: 16
-      dao_tam: 8
-      than_thuc: 10
+      can_cot: 12
+      dao_tam: 6
+      than_thuc: 8
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ hậu thổ dày đặc trấn áp mọi dao động xung quanh hòa quyện cùng vòng xoáy khí lưu xoay chuyển khôn lường cùng sự tinh diệu của Trấn Nhạc Thạch Cốt Bí Lục mà đỉnh phong Đại Thừa có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': hit
@@ -19542,12 +19542,12 @@
   gia: 509000
   bi_dong:
     chi_so:
-      than_thuc: 9
-      than_phap: 5
-    ho_the: 0.188
-    khi_huyet: 0.36
+      than_thuc: 4
+      than_phap: 2
+    ho_the: 0.087
+    khi_huyet: 0.166
     vu_khi_uy:
-      kiem: 0.22
+      kiem: 0.102
   mo_ta: Không chỉ mỗi đường kiếm vung lên đều mang khí thế nhất kiếm phá vạn pháp, Kinh Lôi Oanh Liệt Kích còn gợi lên lôi quang chói lòa lóe sáng trong chớp mắt khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
 - id: item.nam_viet_km8_dan_mach_bang_1x1_162
@@ -19610,10 +19610,10 @@
   gia: 324000
   bi_dong:
     chi_so:
-      than_phap: 5
-    ho_the: 0.18
-    khi_huyet: 0.33
-    toc_do: 0.48
+      than_phap: 3
+    ho_the: 0.093
+    khi_huyet: 0.171
+    toc_do: 0.25
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ luồng khí thanh thoát nâng bước chân nhẹ tựa lông hồng cùng sự tinh diệu của Vô Ảnh Tùy Phong Châu mà tu sĩ Phá Hư kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   linh_luc: 17.56
   net:
@@ -19712,11 +19712,11 @@
   linh_luc: 22.66
   bi_dong:
     toc_do: 2.39
-    khi_huyet: 0.19
+    khi_huyet: 0.171
     chi_so:
-      ngo_tinh: 11
-      khi_van: 7
-      dao_tam: 10
+      ngo_tinh: 10
+      khi_van: 6
+      dao_tam: 9
   mo_ta: Xuân Phong Dược Vương Chân Kinh là quyển chân kinh dành cho đỉnh phong Đại Thừa, mang theo sức sống thanh tịnh của cổ thụ trăm năm hòa quyện cùng hơi thở đại địa hun đúc nên ý chí bất khuất, luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị. Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': cast
@@ -19738,10 +19738,10 @@
   gia: 361000
   bi_dong:
     chi_so:
-      dao_tam: 6
-      than_thuc: 3
-    ho_the: 0.175
-    khi_huyet: 0.35
+      dao_tam: 4
+      than_thuc: 2
+    ho_the: 0.113
+    khi_huyet: 0.227
   mo_ta: Bắc Hải Vô Nhai Ấn là pháp ấn cổ xưa dành cho tu sĩ Phá Hư kỳ, mang theo làn sóng bích ba cuồn cuộn tựa thủy triều Đông Hải, giúp sinh cơ trong cơ thể luôn tràn đầy như suối nguồn. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17
   net:
@@ -19805,10 +19805,10 @@
   gia: 472000
   bi_dong:
     chi_so:
-      can_cot: 8
-      dao_tam: 5
-      than_thuc: 10
-    ho_the: 0.181
-    khi_huyet: 0.333
+      can_cot: 4
+      dao_tam: 2
+      than_thuc: 5
+    ho_the: 0.089
+    khi_huyet: 0.164
   mo_ta: Không chỉ bày binh bố trận ngay trong từng đường vận chuyển linh lực, Đất Tổ Kiên Cố Tháp còn gợi lên vẻ uy nghiêm bất động của bàn thạch vạn năm khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   linh_luc: 17

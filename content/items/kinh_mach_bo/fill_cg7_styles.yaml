@@ -53,11 +53,11 @@
   linh_luc: 14.42
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.128
     chi_so:
-      ngo_tinh: 9
-      dao_tam: 4
-    dot_pha: 0.11
+      ngo_tinh: 8
+      dao_tam: 3
+    dot_pha: 0.09
   mo_ta: Cửu Chuyển Đan Hỏa Kinh là quyển chân kinh dành cho bậc Hợp Thể, mang theo ánh lửa chu tước đỏ rực nhuộm thắm cả góc trời, kết hợp hỏa hầu tinh tế của bậc luyện đan đại sư. Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -387,11 +387,11 @@
   linh_luc: 14.1
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.109
     chi_so:
-      than_thuc: 9
-      than_phap: 9
-    khang_tam_ma: 0.1
+      than_thuc: 6
+      than_phap: 6
+    khang_tam_ma: 0.07
   mo_ta: Chỉ cần tĩnh tọa vận công, linh lực tự khắc xoay chuyển ôn dưỡng toàn thân. Chính nhờ bóng tối thâm trầm nuốt chửng mọi thanh âm cùng sự tinh diệu của U Minh Chướng Khí Kinh mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': kill
@@ -451,12 +451,12 @@
   linh_luc: 14.6
   bi_dong:
     toc_do: 1.52
-    khi_huyet: 0.163
+    khi_huyet: 0.116
     chi_so:
-      ngo_tinh: 7
-      than_thuc: 5
+      ngo_tinh: 5
+      than_thuc: 4
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.143
   mo_ta: Không chỉ luyện hóa độc chướng thành thủ đoạn công phạt quỷ dị, Thiên Tằm Độc Đỉnh Lục còn gợi lên hương dược thảo ngàn năm thoang thoảng dịu nhẹ khiến người chứng kiến phải kinh ngạc. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f4_15
   ten: Ngũ Độc Thực Tâm Phổ
@@ -1091,11 +1091,11 @@
   linh_luc: 14.55
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.092
     chi_so:
-      dao_tam: 9
-      ngo_tinh: 4
-    ho_the: 0.16
+      dao_tam: 6
+      ngo_tinh: 2
+    ho_the: 0.093
   mo_ta: Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. Chính nhờ khí thế trầm hùng vững chãi như dãy Trường Sơn cùng sự tinh diệu của Bát Nhã Tâm Tịnh Kinh mà đại năng Hợp Thể có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': struck
@@ -1163,11 +1163,11 @@
   linh_luc: 15.05
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.109
     chi_so:
-      dao_tam: 9
-      can_cot: 5
-      than_thuc: 9
+      dao_tam: 7
+      can_cot: 3
+      than_thuc: 6
   mo_ta: Phổ Hiền Từ Bi Bảo Sám là bản cổ phổ dành cho tu sĩ Hóa Cảnh kỳ, mang theo địa mạch ẩn sâu dưới lòng đất rùng mình thức tỉnh, hộ trì chánh niệm trước mọi tâm ma quấy nhiễu. Mang theo bên mình giúp tâm cảnh an định, tu vi tiến triển vững chắc từng ngày. [Vật phẩm Mod Nam Việt]
   net:
   - 'on': turnStart
@@ -1276,12 +1276,12 @@
   linh_luc: 14.8
   bi_dong:
     toc_do: 1.92
-    khi_huyet: 0.157
+    khi_huyet: 0.109
     chi_so:
-      than_phap: 9
-      dao_tam: 4
+      than_phap: 6
+      dao_tam: 3
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.139
   mo_ta: Âm thầm gia trì khí huyết và thần thức trong mọi hoàn cảnh hiểm nghèo. Chính nhờ tiếng gió rít lạnh lẽo bên tai như lời cảnh báo cùng sự tinh diệu của Thanh Phong Vô Ảnh Kiếm mà tu sĩ Hóa Cảnh kỳ có thể vững bước giữa muôn trùng hiểm nguy. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_km_f4_39
   ten: Cửu Tiêu Trảm Thiên Kiếm

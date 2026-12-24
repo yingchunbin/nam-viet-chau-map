@@ -120,13 +120,13 @@
   - kiem
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.37
     chi_so:
-      than_phap: 0.077
+      than_phap: 0.048
     khi_huyet: -0.021
     ho_the: -0.009
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.106
   net:
   - 'on': battleStart
     do: shield
@@ -186,14 +186,14 @@
   - kiem
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.51
     chi_so:
-      than_phap: 0.053
-      than_thuc: 9
+      than_phap: 0.029
+      than_thuc: 5
     khi_huyet: -0.036
     ho_the: -0.014
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.109
   net:
   - 'on': battleStart
     do: shield
@@ -250,12 +250,12 @@
   - kiem
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.26
     chi_so:
-      than_phap: 0.036
+      than_phap: 0.031
     khi_huyet: -0.059
     ho_the: -0.024
-    dot_pha: 0.12
+    dot_pha: 0.102
   net:
   - 'on': battleStart
     do: shield
@@ -369,13 +369,13 @@
   - the
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.38
     chi_so:
-      can_cot: 0.077
-      than_phap: 8
+      can_cot: 0.049
+      than_phap: 5
     khi_huyet: -0.021
     ho_the: -0.009
-    an_tuc: 0.19
+    an_tuc: 0.12
   net:
   - 'on': battleStart
     do: shield
@@ -424,10 +424,10 @@
   - the
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.67
     chi_so:
-      can_cot: 0.053
-      dao_tam: 9
+      can_cot: 0.038
+      dao_tam: 6
     khi_huyet: -0.036
     ho_the: -0.014
     phap_luc: 0.21
@@ -475,10 +475,10 @@
   - the
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.15
     chi_so:
-      can_cot: 0.036
-      than_thuc: 10
+      can_cot: 0.028
+      than_thuc: 8
     khi_huyet: -0.059
     ho_the: -0.024
   net:
@@ -588,13 +588,13 @@
   - phat
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.37
     chi_so:
-      dao_tam: 0.077
+      dao_tam: 0.048
     khi_huyet: -0.021
     ho_the: -0.009
     vu_khi_uy:
-      kiem: 0.17
+      kiem: 0.106
   net:
   - 'on': battleStart
     do: shield
@@ -644,12 +644,12 @@
   - phat
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.75
     chi_so:
-      dao_tam: 0.053
+      dao_tam: 0.042
     khi_huyet: -0.036
     ho_the: -0.014
-    dot_pha: 0.11
+    dot_pha: 0.087
   net:
   - 'on': battleStart
     do: shield
@@ -697,13 +697,13 @@
   - phat
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.15
     chi_so:
-      dao_tam: 0.036
-      ngo_tinh: 10
+      dao_tam: 0.028
+      ngo_tinh: 8
     khi_huyet: -0.059
     ho_the: -0.024
-    an_tuc: 0.24
+    an_tuc: 0.19
   net:
   - 'on': battleStart
     do: shield
@@ -923,10 +923,10 @@
   - am
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.15
     chi_so:
-      than_thuc: 0.036
-      dao_tam: 10
+      than_thuc: 0.028
+      dao_tam: 8
     khi_huyet: -0.059
     ho_the: -0.024
   net:
@@ -1040,10 +1040,10 @@
   - nho
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.38
     chi_so:
-      ngo_tinh: 0.077
-      than_thuc: 8
+      ngo_tinh: 0.049
+      than_thuc: 5
     khi_huyet: -0.021
     ho_the: -0.009
     phap_luc: 0.19
@@ -1159,10 +1159,10 @@
   - nho
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.15
     chi_so:
-      ngo_tinh: 0.036
-      than_thuc: 10
+      ngo_tinh: 0.028
+      than_thuc: 8
     khi_huyet: -0.059
     ho_the: -0.024
   net:
@@ -1632,12 +1632,12 @@
   - hoa_phap
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.25
     chi_so:
-      than_thuc: 0.036
+      than_thuc: 0.03
     khi_huyet: -0.059
     ho_the: -0.022
-    dot_pha: 0.12
+    dot_pha: 0.101
   net:
   - 'on': struck
     do: shield
@@ -2009,12 +2009,12 @@
   - bang_phap
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.66
     chi_so:
-      dao_tam: 0.053
+      dao_tam: 0.037
     khi_huyet: -0.036
     ho_the: -0.012
-    khang_tam_ma: 0.18
+    khang_tam_ma: 0.127
   net:
   - 'on': battleStart
     do: shield
@@ -2189,10 +2189,10 @@
   - kim_phap
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.38
     chi_so:
-      can_cot: 0.077
-      dao_tam: 8
+      can_cot: 0.048
+      dao_tam: 5
     khi_huyet: -0.021
     ho_the: -0.007
     phap_luc: 0.19
@@ -2627,10 +2627,10 @@
   - tho_phap
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.39
     chi_so:
-      can_cot: 0.077
-      than_thuc: 8
+      can_cot: 0.049
+      than_thuc: 5
     khi_huyet: -0.021
     ho_the: -0.01
   net:
@@ -2678,10 +2678,10 @@
   - tho_phap
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.66
     chi_so:
-      can_cot: 0.053
-      ngo_tinh: 9
+      can_cot: 0.037
+      ngo_tinh: 6
     khi_huyet: -0.036
     ho_the: -0.01
     phap_luc: 0.21
@@ -2728,10 +2728,10 @@
   - tho_phap
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.14
     chi_so:
-      can_cot: 0.036
-      than_thuc: 10
+      can_cot: 0.028
+      than_thuc: 8
     khi_huyet: -0.059
     ho_the: -0.02
     phap_luc: 0.24
@@ -2848,9 +2848,9 @@
   - phong_phap
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.64
+    toc_do: 0.59
     chi_so:
-      than_phap: 0.077
+      than_phap: 0.07
     khi_huyet: -0.021
     ho_the: -0.009
   net:
@@ -2912,9 +2912,9 @@
   - phong_phap
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.98
+    toc_do: 0.92
     chi_so:
-      than_phap: 0.053
+      than_phap: 0.05
     khi_huyet: -0.036
     ho_the: -0.014
     phap_luc: 0.21
@@ -3085,12 +3085,12 @@
   - am_phap
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.43
     chi_so:
-      than_thuc: 0.077
+      than_thuc: 0.055
     khi_huyet: -0.021
     ho_the: -0.006
-    dot_pha: 0.1
+    dot_pha: 0.072
   net:
   - 'on': hit
     do: bloodDrain
@@ -3134,13 +3134,13 @@
   - am_phap
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.64
     chi_so:
-      than_thuc: 0.053
+      than_thuc: 0.036
     khi_huyet: -0.033
     ho_the: -0.014
     vu_khi_uy:
-      kiem: 0.2
+      kiem: 0.137
   net:
   - 'on': turnStart
     do: spirit
@@ -3423,10 +3423,10 @@
   - dan_dao
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.15
     chi_so:
-      ngo_tinh: 0.036
-      than_thuc: 10
+      ngo_tinh: 0.028
+      than_thuc: 8
     khi_huyet: -0.059
     ho_the: -0.022
   net:
@@ -3534,17 +3534,17 @@
   - khi
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.37
     chi_so:
-      can_cot: 0.077
+      can_cot: 0.047
     khi_huyet: -0.021
     ho_the: -0.004
-    khang_tam_ma: 0.16
+    khang_tam_ma: 0.099
   net:
   - 'on': struck
     do: shield
     ratio: 0.17
-  gia: 90200
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg7_a
   ten: Thái Sơ Huyền Thiết Lô
@@ -3598,7 +3598,7 @@
   - 'on': hit
     do: nextUy
     ratio: 0.18
-  gia: 251120
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg8_a
   ten: Thái Cổ Chú Kiếm Tháp
@@ -3772,9 +3772,9 @@
   - phu
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.57
     chi_so:
-      than_thuc: 0.077
+      than_thuc: 0.073
     khi_huyet: -0.021
     ho_the: -0.005
   net:
@@ -3826,10 +3826,10 @@
   - phu
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.66
     chi_so:
-      than_thuc: 0.053
-      dao_tam: 9
+      than_thuc: 0.037
+      dao_tam: 6
     khi_huyet: -0.036
     ho_the: -0.01
   net:
@@ -3876,13 +3876,13 @@
   - phu
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.01
     chi_so:
-      than_thuc: 0.036
-      than_phap: 10
+      than_thuc: 0.025
+      than_phap: 7
     khi_huyet: -0.059
     ho_the: -0.02
-    dot_pha: 0.12
+    dot_pha: 0.082
   net:
   - 'on': struck
     do: shield
@@ -4048,13 +4048,13 @@
   - tran_phap
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.66
     chi_so:
-      ngo_tinh: 0.053
-      than_phap: 9
+      ngo_tinh: 0.037
+      than_phap: 6
     khi_huyet: -0.036
     ho_the: -0.011
-    an_tuc: 0.21
+    an_tuc: 0.15
   net:
   - 'on': struck
     do: shield
@@ -4109,10 +4109,10 @@
   - tran_phap
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.14
     chi_so:
-      ngo_tinh: 0.036
-      than_thuc: 10
+      ngo_tinh: 0.028
+      than_thuc: 8
     khi_huyet: -0.059
     ho_the: -0.021
   net:
@@ -4356,14 +4356,14 @@
   - ngu_linh
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.13
     chi_so:
-      khi_van: 0.036
+      khi_van: 0.027
     khi_huyet: -0.059
     ho_the: -0.024
     vu_khi_uy:
-      kiem: 0.22
-    an_tuc: 0.24
+      kiem: 0.168
+    an_tuc: 0.18
   net:
   - 'on': battleStart
     do: shield
@@ -4499,9 +4499,9 @@
   - ngu_linh
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.57
     chi_so:
-      ngo_tinh: 0.077
+      ngo_tinh: 0.073
     khi_huyet: -0.021
     ho_the: -0.005
   net:
@@ -4626,13 +4626,13 @@
   - ngu_linh
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.14
     chi_so:
-      ngo_tinh: 0.036
-      than_thuc: 10
+      ngo_tinh: 0.028
+      than_thuc: 8
     khi_huyet: -0.059
     ho_the: -0.02
-    an_tuc: 0.24
+    an_tuc: 0.18
   net:
   - 'on': struck
     do: shield
@@ -4753,16 +4753,16 @@
   - ma
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.57
     chi_so:
-      than_thuc: 0.077
+      than_thuc: 0.073
     khi_huyet: -0.021
     ho_the: -0.004
   net:
   - 'on': struck
     do: shield
     ratio: 0.17
-  gia: 90200
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_cg7_a
   ten: Hỗn Độn Ma Tôn Kích
@@ -4812,17 +4812,17 @@
   - ma
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.74
     chi_so:
-      than_thuc: 0.053
+      than_thuc: 0.042
     khi_huyet: -0.031
     ho_the: -0.014
-    dot_pha: 0.11
+    dot_pha: 0.086
   net:
   - 'on': turnStart
     do: spirit
     ratio: 0.18
-  gia: 251120
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_cg8_a
   ten: Thái Cổ Cửu U Ma Phủ
@@ -4996,9 +4996,9 @@
   - ngu_linh
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.56
     chi_so:
-      can_cot: 0.077
+      can_cot: 0.072
     khi_huyet: -0.021
     ho_the: -0.003
   net:
@@ -5008,7 +5008,7 @@
   - 'on': cast
     do: essence
     ratio: 0.05
-  gia: 92400
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
@@ -5077,7 +5077,7 @@
     status: poison
     turns: 1
     to: foes
-  gia: 257250
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
@@ -5133,10 +5133,10 @@
   - ngu_linh
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.13
     chi_so:
-      can_cot: 0.036
-      khi_van: 10
+      can_cot: 0.028
+      khi_van: 8
     khi_huyet: -0.059
     ho_the: -0.018
     phap_luc: 0.24
@@ -5144,7 +5144,7 @@
   - 'on': struck
     do: shield
     ratio: 0.15
-  gia: 714000
+  gia: 700000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: thi
@@ -5285,7 +5285,7 @@
   - 'on': kill
     do: bloodDrain
     ratio: 0.12
-  gia: 92400
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -5336,17 +5336,17 @@
   - ngu_linh
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.65
     chi_so:
-      than_thuc: 0.053
+      than_thuc: 0.037
     khi_huyet: -0.036
     ho_the: -0.008
-    khang_tam_ma: 0.18
+    khang_tam_ma: 0.124
   net:
   - 'on': struck
     do: shield
     ratio: 0.14
-  gia: 257250
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -5410,7 +5410,7 @@
     status: decay
     turns: 1
     chance: 0.5
-  gia: 714000
+  gia: 700000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
     loai: hon
@@ -5530,7 +5530,7 @@
   - 'on': hit
     do: heal
     ratio: 0.17
-  gia: 90200
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_doc_cg7_a
   ten: U Minh Khổng Tước Châm
@@ -5583,7 +5583,7 @@
   - 'on': struck
     do: shield
     ratio: 0.18
-  gia: 251120
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_doc_cg8_a
   ten: Thái Cổ Thiên Độc Vương Bình
@@ -5626,12 +5626,12 @@
   - doc
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.24
     chi_so:
-      ngo_tinh: 0.036
+      ngo_tinh: 0.03
     khi_huyet: -0.059
     ho_the: -0.019
-    dot_pha: 0.12
+    dot_pha: 0.101
   net:
   - 'on': struck
     do: shield
@@ -5756,7 +5756,7 @@
   - 'on': turnStart
     do: spirit
     ratio: 0.17
-  gia: 90200
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg7_a
   ten: Xuân Phong Mê Tâm Phiên
@@ -5809,7 +5809,7 @@
     do: effect
     to: foes
     effect: *id067
-  gia: 251120
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg8_a
   ten: Thái Cổ Mộng Hoa Cầm
@@ -5851,10 +5851,10 @@
   - hop_hoan
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.14
     chi_so:
-      than_phap: 0.036
-      ngo_tinh: 10
+      than_phap: 0.028
+      ngo_tinh: 8
     khi_huyet: -0.059
     ho_the: -0.019
   net:
@@ -5970,17 +5970,17 @@
   - ma
   linh_luc: 6.62
   bi_dong:
-    toc_do: 0.6
+    toc_do: 0.37
     chi_so:
-      can_cot: 0.077
+      can_cot: 0.048
     khi_huyet: -0.014
     ho_the: -0.009
-    khang_tam_ma: 0.16
+    khang_tam_ma: 0.1
   net:
   - 'on': turnStart
     do: spirit
     ratio: 0.14
-  gia: 94600
+  gia: 90000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_huyet_cg7_a
   ten: Huyết Hải Cuồng Long Kích
@@ -6033,9 +6033,9 @@
   - ma
   linh_luc: 10.29
   bi_dong:
-    toc_do: 0.94
+    toc_do: 0.89
     chi_so:
-      can_cot: 0.053
+      can_cot: 0.05
     khi_huyet: -0.036
     ho_the: -0.007
   net:
@@ -6047,7 +6047,7 @@
     base: taken
     ratio: 0.22
     to: target
-  gia: 263380
+  gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_ma_huyet_cg8_a
   ten: Thái Cổ Tu La Huyết Đỉnh
@@ -6093,15 +6093,15 @@
   - ma
   linh_luc: 16.17
   bi_dong:
-    toc_do: 1.48
+    toc_do: 1.13
     chi_so:
-      can_cot: 0.036
-      dao_tam: 10
+      can_cot: 0.027
+      dao_tam: 8
     khi_huyet: -0.059
     ho_the: -0.017
   net:
   - 'on': struck
     do: shield
     ratio: 0.16
-  gia: 731000
+  gia: 700000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
