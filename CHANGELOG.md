@@ -1,3 +1,8 @@
+## v1.7.31 (2026-12-24)
+
+- Tăng độ ổn định khi trò chơi gốc có bản cập nhật mới: các điều chỉnh mở rộng của bản đồ Nam Việt nay tự động bỏ qua an toàn nếu trò chơi gốc thay đổi cấu trúc bên trong, tránh gây lỗi đứng game.
+- Đồng bộ cách nạp kiểm tra quốc gia khi khởi động để giữ ổn định mà không can thiệp sâu vào nhân trò chơi gốc.
+
 ## v1.7.30 (2026-12-24)
 
 - Bổ sung 12 đan dược mới lấp đầy các khoảng trống trên con đường tu luyện: 3 đan phá bình cảnh (Hóa Thần, Luyện Hư, Hợp Thể), 1 thang thuốc dưỡng tâm hồi phục cho Phàm Nhân, 2 thang đan chữa vết rạn đột phá (Luyện Khí, Hóa Thần) và 6 đan dưỡng phẩm từ Kết Đan tới Đại Thừa.

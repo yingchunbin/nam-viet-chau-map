@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.30', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.31', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.30';
+    const ver = nvDiagState.version || '1.7.31';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.30',
+      version: 'v1.7.31',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Tăng độ ổn định khi trò chơi gốc có bản cập nhật mới: các điều chỉnh mở rộng của bản đồ Nam Việt nay tự động bỏ qua an toàn nếu có thay đổi từ trò chơi gốc, tránh gây lỗi đứng game.',
+        'Đồng bộ cách nạp kiểm tra quốc gia khi khởi động để giữ ổn định lâu dài.'
+      ]
+    },
+    {
+      version: 'v1.7.30',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Bổ sung 12 đan dược mới: 3 đan phá bình cảnh (Hóa Thần, Luyện Hư, Hợp Thể), 1 thang thuốc dưỡng tâm hồi phục cho Phàm Nhân, 2 thang đan chữa vết rạn đột phá (Luyện Khí, Hóa Thần) và 6 đan dưỡng phẩm từ Kết Đan tới Đại Thừa.',
         'Thêm 3 kỳ ngộ trùng kết cho cường giả Luyện Hư, Hợp Thể và Đại Thừa để phá cũ kết mới, rèn đúc lại căn cơ.',
@@ -944,7 +953,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.30');
+      const MOD_VERSION = String(mod?.version || '1.7.31');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -12610,58 +12619,62 @@ const NAM_VIET_QUOC_MAP = [
   },
 ];
 
-const installQuocGiaValidatePatch = () => {
+const installQuocGiaValidatePatch = (mod) => {
   try {
-    const entry = globalThis.__tuTienPatch?.['core/content/validate/index'];
-    if (!entry || typeof entry[0] !== 'string' || typeof entry[1] !== 'function' || !Array.isArray(entry[2])) {
+    if (typeof mod?.patch !== 'function') {
+      console.warn('[mod_nam_viet] Bỏ qua patch core/content/validate/index.validateContent: không có mod.patch');
       return false;
     }
-    const names = entry[0].split(',').map((s) => s.trim());
-    const idx = names.indexOf('validateContent');
-    if (idx < 0 || typeof entry[2][idx] !== 'function') return false;
-    const orig = entry[1]()[idx];
-    if (typeof orig !== 'function' || orig.__nvQuocGiaPatched) return false;
+    mod.patch('core/content/validate/index', 'validateContent', (orig) => {
+      if (typeof orig !== 'function' || orig.__nvQuocGiaPatched) return orig;
+      let warned = false;
+      const wrapped = function (content, opts) {
+        try {
+          if (Array.isArray(opts?.quocGia) && opts.quocGia.includes('dai_viet') && content?.quocGia instanceof Map) {
+            const qg = content.quocGia;
+            for (const spec of NAM_VIET_QUOC_MAP) {
+              const baseEntry = qg.get(spec.oldId);
+              const existing = qg.get(spec.newId);
+              const srcEntry = baseEntry ?? existing;
+              const nextEntry = { id: spec.newId };
 
-    const wrapped = function (content, opts) {
-      if (Array.isArray(opts?.quocGia) && opts.quocGia.includes('dai_viet') && content?.quocGia instanceof Map) {
-        const qg = content.quocGia;
-        for (const spec of NAM_VIET_QUOC_MAP) {
-          const baseEntry = qg.get(spec.oldId);
-          const existing = qg.get(spec.newId);
-          const srcEntry = baseEntry ?? existing;
-          const nextEntry = { id: spec.newId };
+              const giaMua = srcEntry?.gia_mua ?? spec.defaults.gia_mua;
+              if (giaMua && typeof giaMua === 'object') {
+                nextEntry.gia_mua = { ...giaMua };
+              }
+              const giaBan = srcEntry?.gia_ban ?? spec.defaults.gia_ban;
+              if (giaBan && typeof giaBan === 'object') {
+                nextEntry.gia_ban = { ...giaBan };
+              }
+              const phiPhuongThi = srcEntry?.phi_phuong_thi ?? spec.defaults.phi_phuong_thi;
+              if (typeof phiPhuongThi === 'number') {
+                nextEntry.phi_phuong_thi = phiPhuongThi;
+              }
+              nextEntry.vao_dat = Array.isArray(existing?.vao_dat) && existing.vao_dat.length > 0
+                ? [...existing.vao_dat]
+                : [...spec.vao_dat];
 
-          const giaMua = srcEntry?.gia_mua ?? spec.defaults.gia_mua;
-          if (giaMua && typeof giaMua === 'object') {
-            nextEntry.gia_mua = { ...giaMua };
+              qg.delete(spec.oldId);
+              qg.set(spec.newId, nextEntry);
+            }
           }
-          const giaBan = srcEntry?.gia_ban ?? spec.defaults.gia_ban;
-          if (giaBan && typeof giaBan === 'object') {
-            nextEntry.gia_ban = { ...giaBan };
+        } catch (err) {
+          if (!warned) {
+            warned = true;
+            console.warn('[mod_nam_viet] Fallback core/content/validate/index.validateContent:', err);
           }
-          const phiPhuongThi = srcEntry?.phi_phuong_thi ?? spec.defaults.phi_phuong_thi;
-          if (typeof phiPhuongThi === 'number') {
-            nextEntry.phi_phuong_thi = phiPhuongThi;
-          }
-          nextEntry.vao_dat = Array.isArray(existing?.vao_dat) && existing.vao_dat.length > 0
-            ? [...existing.vao_dat]
-            : [...spec.vao_dat];
-
-          qg.delete(spec.oldId);
-          qg.set(spec.newId, nextEntry);
         }
-      }
-      return orig.call(this, content, opts);
-    };
-    wrapped.__nvQuocGiaPatched = true;
-    entry[2][idx](wrapped);
+        return orig.call(this, content, opts);
+      };
+      wrapped.__nvQuocGiaPatched = true;
+      return wrapped;
+    });
     return true;
-  } catch {
+  } catch (err) {
+    console.warn('[mod_nam_viet] Bỏ qua patch core/content/validate/index.validateContent:', err);
     return false;
   }
 };
-
-installQuocGiaValidatePatch();
 
 const getActiveBosses = (wb) => {
   if (!wb) return [];
@@ -20724,7 +20737,7 @@ const patchLegacyCountryRefs = (mod) => {
     tt.__nvMucDaPortraitUrl = mod.assetUrl('img/npc/muc_da_lao_nhan.webp');
     tt.__nvDonateQrUrl = typeof mod.assetUrl === 'function' ? mod.assetUrl('img/donate_qr.webp') : '';
     setTimeout(() => { try { tt.__nvMucDaNative?.syncMapTracker?.(safeState(tt)?.run); } catch {} }, 400);
-    installQuocGiaValidatePatch();
+    installQuocGiaValidatePatch(mod);
     patchLegacyCountryRefs(mod);
 
     // 1. Cấu hình Ấn triện cổ phong & phân cấp nhãn bản đồ 4.4x
@@ -23085,25 +23098,14 @@ const patchLegacyCountryRefs = (mod) => {
           if (r < 6) return orig(realm);
           return Math.round(orig(5) * (mult[r] ?? 12));
         };
-        let patched = false;
         try {
-          mod.patch('core/kernel/realms', 'linhThachGoc', wrapLtg);
-          patched = true;
-        } catch {}
-        if (!patched) {
-          try {
-            const p = globalThis.__tuTienPatch?.['core/kernel/realms'];
-            if (p && typeof p[0] === 'string' && typeof p[1] === 'function' && Array.isArray(p[2])) {
-              const names = p[0].split(',').map((s) => s.trim());
-              const idx = names.indexOf('linhThachGoc');
-              if (idx >= 0 && typeof p[2][idx] === 'function') {
-                const orig = p[1]()[idx];
-                if (typeof orig === 'function') {
-                  p[2][idx](wrapLtg(orig));
-                }
-              }
-            }
-          } catch {}
+          if (typeof mod?.patch === 'function') {
+            mod.patch('core/kernel/realms', 'linhThachGoc', wrapLtg);
+          } else {
+            console.warn('[mod_nam_viet] Bỏ qua patch core/kernel/realms.linhThachGoc: không có mod.patch');
+          }
+        } catch (err) {
+          console.warn('[mod_nam_viet] Bỏ qua patch core/kernel/realms.linhThachGoc:', err);
         }
       })();
 
@@ -23117,26 +23119,31 @@ const patchLegacyCountryRefs = (mod) => {
     // =========================================================================
     const patchCore = (modulePath, fnName, wrapperFactory) => {
       try {
-        if (typeof mod.patch === 'function') {
-          mod.patch(modulePath, fnName, wrapperFactory);
-          return true;
+        if (typeof mod?.patch !== 'function') {
+          console.warn(`[mod_nam_viet] Bỏ qua patch ${modulePath}.${fnName}: không có mod.patch`);
+          return false;
         }
-      } catch {}
-      try {
-        const entry = globalThis.__tuTienPatch?.[modulePath];
-        if (entry && typeof entry[0] === 'string' && typeof entry[1] === 'function' && Array.isArray(entry[2])) {
-          const names = entry[0].split(',').map((s) => s.trim());
-          const idx = names.indexOf(fnName);
-          if (idx >= 0 && typeof entry[2][idx] === 'function') {
-            const orig = entry[1]()[idx];
-            if (typeof orig === 'function') {
-              entry[2][idx](wrapperFactory(orig));
-              return true;
+        mod.patch(modulePath, fnName, (orig) => {
+          const wrapped = wrapperFactory(orig);
+          if (typeof wrapped !== 'function') return orig;
+          let warned = false;
+          return function (...args) {
+            try {
+              return wrapped.apply(this, args);
+            } catch (err) {
+              if (!warned) {
+                warned = true;
+                console.warn(`[mod_nam_viet] Fallback ${modulePath}.${fnName}:`, err);
+              }
+              return orig.apply(this, args);
             }
-          }
-        }
-      } catch {}
-      return false;
+          };
+        });
+        return true;
+      } catch (err) {
+        console.warn(`[mod_nam_viet] Bỏ qua patch ${modulePath}.${fnName}:`, err);
+        return false;
+      }
     };
 
     const getCoreModule = (modulePath) => {
