@@ -1,3 +1,11 @@
+## v1.7.33 (2026-12-24)
+
+- Sửa lỗi nút Khoe vật phẩm bị ẩn trên một số máy khi xem đồ có phẩm chất đặc biệt, khi dùng giao diện tiếng Anh, khi nút hành động hiện trễ hoặc khi mở túi đồ chồng lên cửa tiệm, chợ.
+- Đổi cách Khoe vật phẩm sang đính kèm ngay phía trên ô nhập trò chuyện để bạn gõ thêm lời nhắn rồi gửi cùng lúc; có nút `×` để hủy đính kèm bất cứ lúc nào.
+- Thêm **Bách Bảo Giám** (đặt trong tab **Thế Cục** kế bên **Boss Hoàng Kim**, nút rộng dễ bấm trên cả điện thoại và máy tính): tra cứu nhanh toàn bộ vật phẩm trong trò chơi, lọc đa chiều theo loại, phẩm cấp, cảnh giới, hệ và công dụng, gợi ý nơi tìm, xem chi tiết và khoe đồ đang sở hữu, cuộn mượt không giật lag.
+- Sửa lỗi báo nhầm chưa đạt cảnh giới Trúc Cơ khi ghi danh Chiến trường Bạch Đằng.
+- Tự động bật chế độ tự đánh khi tỉ thí với người chơi khác (vẫn bật/tắt tay được).
+
 ## v1.7.32 (2026-12-24)
 
 - Sửa lỗi khẩn cấp khiến các tính năng mở rộng của bản đồ Nam Việt bị bỏ qua khi khởi động: kích hoạt lại đầy đủ gia tộc trong thành trấn, cảnh giới thế lực, cân bằng linh thạch cảnh giới cao, hải trình vượt biển, bí cảnh, lọc vật phẩm cửa hàng, đấu giá hội, lời thoại nhân vật, khóa tử chiến Boss Hoàng Kim và gợi ý tân thủ.

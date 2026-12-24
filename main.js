@@ -79,6 +79,10 @@
     }
     return GRADE_NUM_MAP[s] || 1;
   };
+  const nvFoldVi = (s) => {
+    if (!s) return '';
+    return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+  };
   const TYPE_SHORT = {
     cong_phap: 'Công pháp',
     phap_khi: 'Pháp khí',
@@ -325,7 +329,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.32', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.33', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +358,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.32';
+    const ver = nvDiagState.version || '1.7.33';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +430,21 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.32',
+      version: 'v1.7.33',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Sửa lỗi nút Khoe vật phẩm bị ẩn trên một số máy khi xem đồ có phẩm chất đặc biệt hoặc khi mở túi đồ chồng lên cửa tiệm, chợ.',
+        'Đổi cách Khoe vật phẩm sang đính kèm ngay phía trên ô nhập trò chuyện để bạn gõ thêm lời nhắn rồi gửi cùng lúc; có nút × để hủy đính kèm bất cứ lúc nào.',
+        'Thêm Bách Bảo Giám (đặt trong tab Thế Cục kế bên Boss Hoàng Kim, nút rộng dễ bấm trên cả điện thoại và máy tính): tra cứu nhanh toàn bộ vật phẩm trong trò chơi, lọc đa chiều theo loại, phẩm cấp, cảnh giới, hệ và công dụng, gợi ý nơi tìm, xem chi tiết và khoe đồ đang sở hữu, cuộn mượt không giật lag.',
+        'Sửa lỗi báo nhầm chưa đạt cảnh giới Trúc Cơ khi ghi danh Chiến trường Bạch Đằng.',
+        'Tự động bật chế độ tự đánh khi tỉ thí với người chơi khác (vẫn bật/tắt tay được).'
+      ]
+    },
+    {
+      version: 'v1.7.32',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Sửa lỗi khẩn cấp khiến các tính năng mở rộng của bản đồ Nam Việt không được nạp kịp lúc khởi động: kích hoạt lại đầy đủ việc hiển thị gia tộc, cảnh giới thế lực, cân bằng linh thạch, hải trình, bí cảnh, cửa hàng, đấu giá hội, đối thoại nhân vật, khóa tử chiến Boss Hoàng Kim và gợi ý tân thủ.',
         'Đưa các bước nâng trần và điều chỉnh linh thú về đúng giai đoạn khởi động để trò chơi vận hành mượt mà và ổn định.'
@@ -962,7 +978,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.32');
+      const MOD_VERSION = String(mod?.version || '1.7.33');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -2111,6 +2127,43 @@
           .nv-gh-item-chip.g-6 { border-color: rgba(70, 120, 156, 0.55); color: #2d5572; background: rgba(220, 235, 245, 0.6); }
           .nv-gh-item-chip.g-7 { border-color: rgba(123, 66, 184, 0.55); color: #572a87; background: rgba(235, 222, 250, 0.6); }
           .nv-gh-item-chip.g-8 { border-color: #c96f2d; color: #8f4714; background: rgba(252, 234, 214, 0.96); }
+          .nv-gh-item-chip.g-9 { border-color: #b45309; color: #78350f; background: rgba(254, 240, 200, 0.96); }
+          .nv-gh-item-chip.g-10 { border-color: #3b6ea5; color: #1e3a5f; background: rgba(219, 234, 254, 0.96); }
+          .nv-gh-item-chip.g-11 { border-color: #8b2635; color: #5c121e; background: rgba(250, 224, 228, 0.96); }
+          .nv-gh-item-chip.g-12 { border-color: #b8860b; color: #6b4c00; background: linear-gradient(135deg, rgba(255, 248, 220, 0.98), rgba(252, 230, 175, 0.96)); }
+          .nv-gh-attach-bar {
+            display: none;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 10px 4px;
+            border-top: 1px solid rgba(156, 126, 84, 0.35);
+            background: rgba(244, 234, 212, 0.92);
+            font-size: 11.5px;
+            color: #5b4528;
+          }
+          .nv-gh-attach-bar.open { display: flex; }
+          .nv-gh-attach-label { flex: 0 0 auto; opacity: 0.85; font-weight: 600; }
+          .nv-gh-attach-chip {
+            max-width: 100%;
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            cursor: default;
+          }
+          .nv-gh-attach-clear {
+            flex: 0 0 auto;
+            margin-left: auto;
+            border: none;
+            background: transparent;
+            color: #7a2f22;
+            font-size: 15px;
+            line-height: 1;
+            padding: 0 4px;
+            cursor: pointer;
+            font-weight: 700;
+          }
+          .nv-gh-attach-clear:hover { color: #a12e1d; }
           .nv-item-share-btn {
             display: inline-flex;
             align-items: center;
@@ -3922,6 +3975,23 @@
       const noteBar = document.createElement('div');
       noteBar.className = 'nv-gh-note';
 
+      const attachBar = document.createElement('div');
+      attachBar.className = 'nv-gh-attach-bar';
+      const attachLabel = document.createElement('span');
+      attachLabel.className = 'nv-gh-attach-label';
+      attachLabel.textContent = 'Đính kèm:';
+      const attachChip = document.createElement('span');
+      attachChip.className = 'nv-gh-attach-chip nv-gh-item-chip';
+      const attachClearBtn = document.createElement('button');
+      attachClearBtn.type = 'button';
+      attachClearBtn.className = 'nv-gh-attach-clear';
+      attachClearBtn.title = 'Hủy đính kèm';
+      attachClearBtn.setAttribute('aria-label', 'Hủy đính kèm');
+      attachClearBtn.textContent = '×';
+      attachBar.appendChild(attachLabel);
+      attachBar.appendChild(attachChip);
+      attachBar.appendChild(attachClearBtn);
+
       const foot = document.createElement('div');
       foot.className = 'nv-gh-foot';
       const input = document.createElement('input');
@@ -4036,6 +4106,7 @@
       panel.appendChild(list);
       panel.appendChild(duelOverlay);
       panel.appendChild(noteBar);
+      panel.appendChild(attachBar);
       panel.appendChild(foot);
 
       const menu = document.createElement('div');
@@ -4483,7 +4554,7 @@
       const whisperTabs = new Map(); // peerId -> { id, name, messages: [], unread: false, lastTs: 0 }
       let pendingInvite = null;
       let activeDuel = null;
-      let duelAuto = false;
+      let duelAuto = true;
       let duelAutoTimer = null;
 
       const clearDuelAutoTimer = () => {
@@ -4817,6 +4888,8 @@
         }
         panel.classList.add('open');
         btn.setAttribute('aria-expanded', 'true');
+        duelAutoBtn.classList.toggle('on', duelAuto);
+        duelAutoBtn.setAttribute('aria-pressed', duelAuto ? 'true' : 'false');
         positionPanelBelowHud();
         renderDuel();
       };
@@ -6694,9 +6767,10 @@
         menu.style.top = `${top}px`;
       };
 
-      const NV_ITEM_LINK_RE = /\[\[nv_item:([a-zA-Z0-9_.\-]+)\]\]/g;
+      const nvItemBaseId = (id) => (tt?.itemBase ? tt.itemBase(id) : String(id || '').split('~')[0]);
+      const NV_ITEM_LINK_RE = /\[\[nv_item:([a-zA-Z0-9_.\-~]+)\]\]/g;
       const openSharedItemTip = (itemId) => {
-        const def = tt?.content?.items?.get?.(itemId);
+        const def = tt?.content?.items?.get?.(itemId) || tt?.content?.items?.get?.(nvItemBaseId(itemId));
         if (!def) return;
         let overlay = document.getElementById('nv-item-tip-overlay');
         if (!overlay) {
@@ -7039,7 +7113,7 @@
           }
           const fullToken = match[0];
           const itemId = match[1];
-          const def = tt?.content?.items?.get?.(itemId);
+          const def = tt?.content?.items?.get?.(itemId) || tt?.content?.items?.get?.(nvItemBaseId(itemId));
           if (def) {
             const chip = document.createElement('button');
             chip.type = 'button';
@@ -7070,15 +7144,17 @@
           while (cur && steps < 18) {
             const mp = cur.memoizedProps;
             const cand = mp?.it?.id || mp?.item?.id;
-            if (cand && typeof cand === 'string' && tt.content.items.get(cand)) {
-              return cand;
+            if (cand && typeof cand === 'string') {
+              if (tt.content.items.get(cand)) return cand;
+              const baseCand = nvItemBaseId(cand);
+              if (baseCand && tt.content.items.get(baseCand)) return cand;
             }
             cur = cur.return;
             steps++;
           }
         } catch {}
         try {
-          const titleEl = el.querySelector?.('.bnv-tt-dau > b');
+          const titleEl = el.querySelector?.('.bnv-tt-dau > b, .bnv-tt-ten');
           const title = String(titleEl?.textContent || '').trim();
           if (!title) return '';
           const metaTxt = String(el.querySelector?.('.hud-phu')?.textContent || '').toLowerCase();
@@ -7086,7 +7162,11 @@
           const items = tt.content.items;
           if (typeof items.forEach === 'function') {
             items.forEach((def, id) => {
-              if (def && String(def.ten || '').trim() === title) matches.push({ id, def });
+              if (!def) return;
+              const candNames = [def.ten, def.ten_en, def.name, def.en?.ten];
+              if (candNames.some((n) => n && String(n).trim() === title)) {
+                matches.push({ id, def });
+              }
             });
           }
           if (matches.length === 1) return matches[0].id;
@@ -7114,49 +7194,102 @@
         }
       };
 
-      const shareItemToChat = (itemId) => {
-        const def = tt?.content?.items?.get?.(itemId);
-        if (!def) return;
-        if (!connected || !ws) {
-          showNvMiniToast('Hãy mở kênh Giang Hồ để chia sẻ vật phẩm.');
+      let pendingItemAttachment = null;
+      const clearPendingItemAttachment = () => {
+        pendingItemAttachment = null;
+        attachBar.classList.remove('open');
+        attachChip.textContent = '';
+        attachChip.className = 'nv-gh-attach-chip nv-gh-item-chip';
+      };
+      const setPendingItemAttachment = (att) => {
+        if (!att || !att.itemId) {
+          clearPendingItemAttachment();
           return;
         }
-        const snap = readPlayerSnapshot();
-        if (snap.rawName && snap.name !== lastJoinedName) {
-          lastJoinedName = snap.name;
-          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
+        const gNum = Number(att.gradeNum) || 1;
+        pendingItemAttachment = {
+          itemId: String(att.itemId),
+          name: String(att.name || att.itemId),
+          gradeNum: gNum,
+        };
+        attachChip.textContent = `[${pendingItemAttachment.name}]`;
+        attachChip.className = `nv-gh-attach-chip nv-gh-item-chip g-${gNum}`;
+        attachBar.classList.add('open');
+      };
+      attachClearBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        clearPendingItemAttachment();
+      });
+
+      const shareItemToChat = (itemId) => {
+        const def = tt?.content?.items?.get?.(itemId) || tt?.content?.items?.get?.(nvItemBaseId(itemId));
+        if (!def) return;
+        const willOpen = !panel.classList.contains('open');
+        panel.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        closeMenu();
+        if (willOpen) {
+          unreadChatCount = 0;
+          updateUnreadBadge();
         }
-        const ok = sendJson({
-          type: 'chat',
-          id: snap.id,
-          name: snap.name,
-          realm: snap.realm,
-          text: `[[nv_item:${itemId}]]`,
+        positionPanelBelowHud();
+        if (!connected && !ws) connect();
+        renderMessages();
+        setPendingItemAttachment({
+          itemId,
+          name: String(def.ten || itemId),
+          gradeNum: gradeNumOf(def.pham_cap),
         });
-        if (ok) {
-          showNvMiniToast(`Đã đính kèm [${String(def.ten || itemId)}] lên kênh Giang Hồ.`);
-        } else {
-          showNvMiniToast('Hãy mở kênh Giang Hồ để chia sẻ vật phẩm.');
-        }
+        try { input.focus(); } catch {}
       };
 
-      const NV_OWNED_BTN_TEXT_RE = /^(Dùng|Trang bị|Tháo|Vứt|Cất|Mở|Luyện|Hợp|Ăn|Uống|Học|Khóa|Mở khóa|Lắp|Đặt|Thu hồi)$/i;
-      const NV_OWNED_BTN_ATTR_RE = /(khóa|mở khóa|vứt|dùng|trang bị|tháo|cất)/i;
-      const NV_SHOP_PRICE_RE = /Giá\s[\s\S]{0,40}\/\s*món/i;
+      const NV_OWNED_BTN_TEXT_RE = /^(Dùng|Trang bị|Tháo|Vứt|Cất|Mở|Luyện|Hợp|Ăn|Uống|Học|Khóa|Mở khóa|Lắp|Đặt|Thu hồi|Use|Equip|Unequip|Drop|Discard|Store|Stash|Put in|Take out|Open|Refine|Craft|Combine|Eat|Drink|Consume|Learn|Lock|Unlock|Mount|Place|Recall|Retrieve|Socket|Sell|Split|Deposit|Withdraw)$/i;
+      const NV_OWNED_BTN_ATTR_RE = /(khóa|mở khóa|vứt|dùng|trang bị|tháo|cất|lock|unlock|drop|discard|use|equip|unequip|store|stash|deposit|withdraw|sell)/i;
+      const NV_SHOP_PRICE_RE = /((Giá\s[\s\S]{0,40}\/\s*món)|(Price\s[\s\S]{0,40}\/\s*(item|each)))/i;
 
       const isPlayerOwningItem = (itemId) => {
         if (!itemId) return false;
+        const targetBase = nvItemBaseId(itemId);
+        const matchesId = (cand) => {
+          if (!cand) return false;
+          const sid = String(cand);
+          return sid === itemId || (targetBase && nvItemBaseId(sid) === targetBase);
+        };
         try {
           const nv = safeState(tt)?.run?.nhanVat;
           if (!nv) return false;
-          if ((Number(nv.tuiDo?.[itemId]) || 0) > 0) return true;
+          const tuiDo = nv.tuiDo;
+          if (tuiDo instanceof Map) {
+            if ((Number(tuiDo.get(itemId)) || 0) > 0) return true;
+            for (const [k, qty] of tuiDo.entries()) {
+              if ((Number(qty) || 0) > 0 && matchesId(k)) return true;
+            }
+          } else if (Array.isArray(tuiDo)) {
+            for (const entry of tuiDo) {
+              if (!entry) continue;
+              if (typeof entry === 'string') {
+                if (matchesId(entry)) return true;
+              } else if (typeof entry === 'object') {
+                const eid = entry.id || entry.itemId || '';
+                const eqty = entry.qty ?? entry.soLuong ?? entry.count ?? 1;
+                if ((Number(eqty) || 0) > 0 && matchesId(eid)) return true;
+              }
+            }
+          } else if (tuiDo && typeof tuiDo === 'object') {
+            if ((Number(tuiDo[itemId]) || 0) > 0) return true;
+            for (const [k, qty] of Object.entries(tuiDo)) {
+              if ((Number(qty) || 0) > 0 && matchesId(k)) return true;
+            }
+          }
           const tb = nv.trangBi;
           if (tb && typeof tb === 'object') {
-            const vals = Array.isArray(tb) ? tb : Object.values(tb);
+            const vals = tb instanceof Map
+              ? Array.from(tb.values())
+              : (Array.isArray(tb) ? tb : Object.values(tb));
             for (const v of vals) {
               if (!v) continue;
-              if (v === itemId) return true;
-              if (typeof v === 'object' && (v.id === itemId || v.itemId === itemId)) return true;
+              const vid = typeof v === 'string' ? v : (v.id || v.itemId || '');
+              if (matchesId(vid)) return true;
             }
           }
         } catch {}
@@ -7228,12 +7361,12 @@
             const modal = getItemModalRoot(el);
             const itemId = getNativeItemIdFromEl(el);
             const rawText = String(el.textContent || '');
-            const inShopUi = Boolean(
-              NV_SHOP_PRICE_RE.test(rawText)
-              || el.closest?.('.hud-tiem, .hud-shop, .cho, .phuong-thi, [data-shop]')
-            );
-            const actionRow = inShopUi ? null : findNativeActionRow(el);
+            const hasShopPrice = NV_SHOP_PRICE_RE.test(rawText);
+            const directShopList = Boolean(el.closest?.('.hud-tiem-list, .hud-shop-list, .cho-list, .phuong-thi-list, [data-shop-item]'));
+            const ancestorShopUi = Boolean(el.closest?.('.hud-tiem, .hud-shop, .cho, .phuong-thi, [data-shop]'));
+            const actionRow = (hasShopPrice || directShopList) ? null : findNativeActionRow(el);
             const owned = itemId ? isPlayerOwningItem(itemId) : false;
+            const inShopUi = Boolean(hasShopPrice || directShopList || (ancestorShopUi && !(owned && actionRow)));
 
             // Remove stale button if DOM node/modal was reused for shop / unowned / non-action tooltip
             if (!itemId || inShopUi || !actionRow || !owned) {
@@ -9157,7 +9290,8 @@
           signupBtn.addEventListener('click', () => {
             if (!gate.ok) { setBtNotice(gate.message); return; }
             const snap = readPlayerSnapshot(true);
-            sendBtReq({ type: 'bt_signup', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), name: snap.name, realm: gate.cg, snapshot: snap });
+            const btSnap = (snap && typeof snap === 'object') ? { ...snap, realm: gate.cg } : { realm: gate.cg };
+            sendBtReq({ type: 'bt_signup', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), name: snap.name, realm: gate.cg, snapshot: btSnap });
           });
 
           const isBattleOpen = phase === 'battle' || phase === 'offline';
@@ -9546,7 +9680,20 @@
       /* === BACH_DANG_V170_END === */
 
       const doSend = () => {
-        const raw = String(input.value || '').trim().slice(0, MAX_LEN);
+        const token = pendingItemAttachment ? `[[nv_item:${pendingItemAttachment.itemId}]]` : '';
+        const userText = String(input.value || '').trim();
+        let raw = '';
+        if (token) {
+          if (!userText) {
+            raw = token;
+          } else {
+            const maxTextLen = Math.max(0, MAX_LEN - token.length - 1);
+            const safeText = userText.slice(0, maxTextLen).trim();
+            raw = safeText ? `${safeText} ${token}` : token;
+          }
+        } else {
+          raw = userText.slice(0, MAX_LEN);
+        }
         if (!raw) return;
         const now = Date.now();
         if (now - lastSendAt < RATE_LIMIT_MS) {
@@ -9581,6 +9728,7 @@
         if (sent) {
           lastSendAt = now;
           input.value = '';
+          if (token) clearPendingItemAttachment();
           showNote('');
         } else {
           showNote('Không gửi được tin, kiểm tra kết nối.');
@@ -9637,6 +9785,7 @@
         if (btn.parentNode !== row) {
           row.appendChild(btn);
         }
+        try { tt.__nvMountCodexBtn?.(); } catch {}
       };
 
       btn.addEventListener('click', (e) => {
@@ -9663,6 +9812,7 @@
 
       let pvpAutoOn = false;
       let pvpAutoUserDisabled = false;
+      let pvpNativeAutoClicked = false;
       let pvpAutoTimer = null;
       let pvpAutoMicroTimer = null;
       const PVP_BLOCKED_ACTIONS = new Set(['thu_hoi', 'goi_lai', 'bay_tran', 'go_tran', 'thieu_dot', 'bo_chay']);
@@ -9698,12 +9848,13 @@
         for (const el of bars) {
           if (el.querySelector('.tran-nut-nhat-ky')) return el;
         }
-        return null;
+        return document.querySelector('.tran-hanh-dong');
       };
 
       const isPvpCombatRunning = () => {
         const tr = safeState(tt)?.run?.tran;
-        return Boolean(tr && tr.pvp);
+        if (activePvpRoom && activePvpRoom.status !== 'het' && activePvpRoom.status !== 'huy') return true;
+        return Boolean(tr && (tr.pvp || tr.choKhach));
       };
 
       const hasEndCombatBtn = (bar) => {
@@ -9850,9 +10001,27 @@
       const syncPvpAutoButton = () => {
         const bar = findPvpActionBar();
         const existing = document.getElementById('nv-pvp-auto-btn');
-        if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar) || bar.querySelector('.combat-automation')) {
+        if (!bar || !isPvpCombatRunning() || hasEndCombatBtn(bar)) {
           if (existing) existing.remove();
+          pvpNativeAutoClicked = false;
           if (pvpAutoOn || pvpAutoUserDisabled) stopPvpAuto(true);
+          return;
+        }
+        if (bar.querySelector('.combat-automation')) {
+          if (existing) existing.remove();
+          if (pvpAutoOn) stopPvpAuto(false);
+          if (!pvpAutoUserDisabled && !pvpNativeAutoClicked) {
+            const nativeAutoBtn = bar.querySelector('.combat-automation button[aria-pressed="false"], .combat-automation button.nut-tu-danh');
+            if (nativeAutoBtn && !nativeAutoBtn.disabled) {
+              const pressed = nativeAutoBtn.getAttribute('aria-pressed');
+              if (pressed === 'false') {
+                pvpNativeAutoClicked = true;
+                nativeAutoBtn.click();
+              } else if (pressed === 'true') {
+                pvpNativeAutoClicked = true;
+              }
+            }
+          }
           return;
         }
         if (!pvpAutoOn && !pvpAutoUserDisabled) {
@@ -9915,13 +10084,53 @@
         let ghObsTimer = 0;
         let skipTooltipInFlush = false;
         let tipScanTimer = 0;
-        const scheduleTooltipScan = () => {
+        let tipRetryTimer = 0;
+        const hasUninjectedTooltip = () => {
+          try {
+            const tips = document.querySelectorAll?.('.bnv-tt');
+            if (!tips || !tips.length) return false;
+            for (const el of tips) {
+              if (!el) continue;
+              const modal = getItemModalRoot(el);
+              if (!el.querySelector?.('.nv-item-share-btn') && !modal?.querySelector?.('.nv-item-share-btn')) {
+                return true;
+              }
+            }
+          } catch {}
+          return false;
+        };
+        const scheduleTooltipScan = (allowRetry = true) => {
           if (tipScanTimer) return;
           tipScanTimer = setTimeout(() => {
             tipScanTimer = 0;
             try { scanNativeItemTooltips(); } catch {}
+            if (allowRetry && hasUninjectedTooltip()) {
+              if (tipRetryTimer) clearTimeout(tipRetryTimer);
+              tipRetryTimer = setTimeout(() => {
+                tipRetryTimer = 0;
+                try { scanNativeItemTooltips(); } catch {}
+              }, 180);
+            }
           }, 70);
         };
+        let tipPointerTimer = 0;
+        const onPointerUpTooltipFallback = () => {
+          try {
+            if (!document.querySelector?.('.bnv-tt')) return;
+          } catch {
+            return;
+          }
+          if (tipPointerTimer) clearTimeout(tipPointerTimer);
+          tipPointerTimer = setTimeout(() => {
+            tipPointerTimer = 0;
+            try {
+              if (document.querySelector?.('.bnv-tt')) scheduleTooltipScan(true);
+            } catch {}
+          }, 120);
+        };
+        try {
+          document.addEventListener('pointerup', onPointerUpTooltipFallback, { passive: true });
+        } catch {}
         const runGhObsFlush = () => {
           ghObsTimer = 0;
           const skipTip = skipTooltipInFlush;
@@ -9964,11 +10173,970 @@
       });
       document.addEventListener('click', () => closeMenu());
 
+      if (tt && typeof tt === 'object') {
+        tt.__nvOpenItemTip = openItemTip;
+        tt.__nvIsOwningItem = isPlayerOwningItem;
+        tt.__nvShareItemToChat = shareItemToChat;
+      }
+
       renderMessages();
       if (isValidWsUrl(readServerUrl())) connect();
     } catch {
       // Không làm ảnh hưởng trò chơi chính nếu UI chat lỗi
     }
+  };
+
+  // --- Bách Bảo Giám: tra cứu nhanh toàn bộ vật phẩm (lazy build 1 lần, phân trang 48, 0 img trên list) ---
+  const NV_CODEX_FALLBACK_GRADE_MAP = {
+    phan_pham: 1,
+    pham_pham: 1,
+    hoang_pham: 2,
+    huyen_pham: 3,
+    dia_pham: 4,
+    thien_pham: 5,
+    hu_pham: 10,
+    dao_pham: 11,
+    tien_pham: 12,
+  };
+  const NV_CODEX_CRAFT_TYPES = new Set([
+    'dan_duoc', 'phap_khi', 'phap_bao', 'tran_van', 'tran_ban', 'linh_phu', 'phu_luc', 'khoi_loi', 'thi',
+  ]);
+  const NV_CODEX_CG_NAMES = [
+    'Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa',
+  ];
+  const NV_CODEX_FLAG = {
+    DOT_PHA: 1,
+    PHA_BINH_CANH: 2,
+    CHUA_CHAN_TON: 4,
+    DUONG_PHAM: 8,
+    TANG_TU_VI: 16,
+    BAN_MENH: 32,
+    THUOC_BO: 64,
+  };
+
+  const nvCodexEntries = (col) => {
+    if (!col) return [];
+    if (typeof col.entries === 'function') return Array.from(col.entries());
+    if (Array.isArray(col)) return col.map((v, i) => [v?.id ?? String(i), v]);
+    if (typeof col === 'object') return Object.entries(col);
+    return [];
+  };
+
+  const buildItemCodexIndex = (content, helpers) => {
+    const h = helpers || {};
+    const gradeMap = h.NV_GRADE_NAME_MAP || NV_CODEX_FALLBACK_GRADE_MAP;
+    const toGrade12 = typeof h.nvPhamCapNum === 'function'
+      ? h.nvPhamCapNum
+      : (val) => {
+        if (typeof val === 'number') return Number.isFinite(val) ? val : 0;
+        if (typeof val === 'string') {
+          const k = val.trim().toLowerCase();
+          if (k in gradeMap) return gradeMap[k];
+          const n = Number(k);
+          return Number.isFinite(n) ? n : 0;
+        }
+        return 0;
+      };
+    const isBlockedShop = typeof h.isBlockedFromRegularShop === 'function'
+      ? h.isBlockedFromRegularShop
+      : (it, id) => {
+        if (typeof id === 'string' && id.startsWith('item.nam_viet_hk_')) return true;
+        if (!it || typeof it !== 'object') return false;
+        const pc = toGrade12(it.pham_cap);
+        const cg = Number(it.canh_gioi ?? 0);
+        if (pc >= 6 || cg >= 6) return true;
+        const tags = Array.isArray(it.tag) ? it.tag : [];
+        return tags.some((t) => t === 'chi_khai_bao' || t === 'hu_pham' || t === 'dao_pham' || t === 'tien_pham' || t === 'dot_pha' || t === 'pha_binh_canh');
+      };
+    const hasExtAuction = typeof h.hasExtendedAuctionTag === 'function'
+      ? h.hasExtendedAuctionTag
+      : (it) => {
+        if (!it || typeof it !== 'object') return false;
+        if (it.loai === 'cong_phap' || it.loai === 'phap_khi' || it.loai === 'hoi_phuc' || it.loai === 'dot_pha') return true;
+        if (it.dot_pha) return true;
+        const dung = Array.isArray(it.dung) ? it.dung : [];
+        return dung.some((d) => d && typeof d === 'object' && ('pha_binh_canh' in d || 'duong_pham' in d || 'heal' in d || 'heal_breakthrough_scar' in d || 'heal_cell' in d));
+      };
+
+    const biCanhMap = new Map();
+    const enemyMap = new Map();
+    const eventMap = new Map();
+    const lootToItems = new Map();
+    const addSrc = (map, itemId, label) => {
+      if (!itemId || !label) return;
+      const key = String(itemId);
+      let arr = map.get(key);
+      if (!arr) { arr = []; map.set(key, arr); }
+      if (arr.length < 4 && !arr.includes(label)) arr.push(label);
+    };
+    const collectItemIds = (node, out, depth) => {
+      if (!node || depth > 4) return;
+      if (typeof node === 'string') {
+        if (node.startsWith('item.')) out.push(node);
+        return;
+      }
+      if (Array.isArray(node)) {
+        for (let i = 0; i < node.length; i++) collectItemIds(node[i], out, depth + 1);
+        return;
+      }
+      if (typeof node === 'object') {
+        if (typeof node.item === 'string' && node.item.startsWith('item.')) out.push(node.item);
+        if (typeof node.itemId === 'string' && node.itemId.startsWith('item.')) out.push(node.itemId);
+        if (typeof node.vat_pham === 'string' && node.vat_pham.startsWith('item.')) out.push(node.vat_pham);
+        if (typeof node.add_item === 'string' && node.add_item.startsWith('item.')) out.push(node.add_item);
+        if (typeof node.id === 'string' && node.id.startsWith('item.')) out.push(node.id);
+        if (node.roi) collectItemIds(node.roi, out, depth + 1);
+        if (node.thuong) collectItemIds(node.thuong, out, depth + 1);
+        if (node.reward) collectItemIds(node.reward, out, depth + 1);
+        if (node.items) collectItemIds(node.items, out, depth + 1);
+        if (node.dong) collectItemIds(node.dong, out, depth + 1);
+        if (node.choices) collectItemIds(node.choices, out, depth + 1);
+        if (node.effects) collectItemIds(node.effects, out, depth + 1);
+      }
+    };
+
+    try {
+      for (const [lid, ldef] of nvCodexEntries(content?.loot)) {
+        const ids = [];
+        collectItemIds(ldef, ids, 0);
+        if (ids.length) lootToItems.set(String(lid), ids);
+      }
+    } catch {}
+    try {
+      for (const [, bdef] of nvCodexEntries(content?.biCanh)) {
+        if (!bdef || typeof bdef !== 'object') continue;
+        const bName = String(bdef.ten || bdef.name || bdef.id || '').trim();
+        if (!bName) continue;
+        const ids = [];
+        collectItemIds(bdef, ids, 0);
+        if (typeof bdef.loot === 'string' && lootToItems.has(bdef.loot)) {
+          ids.push(...lootToItems.get(bdef.loot));
+        }
+        for (let i = 0; i < ids.length; i++) addSrc(biCanhMap, ids[i], bName);
+      }
+    } catch {}
+    try {
+      for (const [, edef] of nvCodexEntries(content?.enemies)) {
+        if (!edef || typeof edef !== 'object') continue;
+        const eName = String(edef.ten || edef.name || edef.id || '').trim();
+        if (!eName) continue;
+        const ids = [];
+        if (edef.roi) collectItemIds(edef.roi, ids, 0);
+        if (typeof edef.loot === 'string' && lootToItems.has(edef.loot)) {
+          ids.push(...lootToItems.get(edef.loot));
+        }
+        for (let i = 0; i < ids.length; i++) addSrc(enemyMap, ids[i], eName);
+      }
+    } catch {}
+    try {
+      for (const [, evdef] of nvCodexEntries(content?.encounters)) {
+        if (!evdef || typeof evdef !== 'object') continue;
+        const evName = String(evdef.ten || evdef.name || evdef.id || '').trim();
+        if (!evName) continue;
+        const ids = [];
+        collectItemIds(evdef.choices || evdef.effects || evdef.thuong || evdef.reward, ids, 0);
+        for (let i = 0; i < ids.length; i++) addSrc(eventMap, ids[i], evName);
+      }
+    } catch {}
+
+    const list = [];
+    const loaiSet = new Set();
+    const heSet = new Set();
+    const rawItems = nvCodexEntries(content?.items);
+    for (let i = 0; i < rawItems.length; i++) {
+      const pair = rawItems[i];
+      const def = pair[1];
+      if (!def || typeof def !== 'object') continue;
+      const id = String(def.id || pair[0] || '').trim();
+      if (!id) continue;
+      const baseId = id.split('~')[0];
+      const name = String(def.ten || def.name || id);
+      const loai = String(def.loai || 'khac');
+      const loaiLabel = TYPE_SHORT[loai] || loai;
+      loaiSet.add(loai);
+
+      const gRaw = toGrade12(def.pham_cap);
+      const grade12 = gRaw >= 1 ? Math.min(12, Math.floor(gRaw)) : 1;
+      const cgNum = Number(def.canh_gioi);
+      const cg = Number.isFinite(cgNum) ? Math.max(0, Math.min(8, Math.floor(cgNum))) : 0;
+
+      const heArr = Array.isArray(def.he)
+        ? def.he.map((x) => String(x)).filter(Boolean)
+        : (def.he ? [String(def.he)] : []);
+      let heLabels = '';
+      for (let j = 0; j < heArr.length; j++) {
+        heSet.add(heArr[j]);
+        const lbl = ELEM_SHORT[heArr[j]] || heArr[j];
+        heLabels = heLabels ? `${heLabels} ${lbl}` : lbl;
+      }
+
+      const giaRaw = Number(def.gia ?? def.value ?? 0);
+      const gia = Number.isFinite(giaRaw) ? Math.max(0, giaRaw) : 0;
+      const isNV = id.startsWith('item.nam_viet_');
+
+      const tags = Array.isArray(def.tag) ? def.tag : [];
+      const dung = Array.isArray(def.dung) ? def.dung : [];
+      let flags = 0;
+      if (def.dot_pha || tags.includes('dot_pha')) flags |= NV_CODEX_FLAG.DOT_PHA;
+      if (tags.includes('pha_binh_canh')) flags |= NV_CODEX_FLAG.PHA_BINH_CANH;
+      if (tags.includes('chua_chan_ton') || tags.includes('heal_breakthrough_scar')) flags |= NV_CODEX_FLAG.CHUA_CHAN_TON;
+      if (tags.includes('duong_pham')) flags |= NV_CODEX_FLAG.DUONG_PHAM;
+      if (def.ban_menh || tags.includes('ban_menh') || loai === 'phap_bao') flags |= NV_CODEX_FLAG.BAN_MENH;
+      if (def.bo || def.set || tags.includes('bo')) flags |= NV_CODEX_FLAG.THUOC_BO;
+      for (let j = 0; j < dung.length; j++) {
+        const d = dung[j];
+        if (!d || typeof d !== 'object') continue;
+        if ('pha_binh_canh' in d) flags |= NV_CODEX_FLAG.PHA_BINH_CANH;
+        if ('heal_breakthrough_scar' in d || 'heal_cell' in d || 'chan_ton' in d) flags |= NV_CODEX_FLAG.CHUA_CHAN_TON;
+        if ('duong_pham' in d) flags |= NV_CODEX_FLAG.DUONG_PHAM;
+        if ('tu_vi' in d || 'linh_luc' in d || 'exp' in d || 'tang_tu_vi' in d) flags |= NV_CODEX_FLAG.TANG_TU_VI;
+        if ('dot_pha' in d) flags |= NV_CODEX_FLAG.DOT_PHA;
+      }
+
+      const srcList = [];
+      if (!isBlockedShop(def, id)) srcList.push('Tiệm thường');
+      if (hasExtAuction(def) || grade12 >= 6 || cg >= 6) srcList.push('Đấu giá');
+      const bc = biCanhMap.get(id) || biCanhMap.get(baseId);
+      if (bc && bc.length) srcList.push(`Bí cảnh: ${bc.join(', ')}`);
+      const en = enemyMap.get(id) || enemyMap.get(baseId);
+      if (en && en.length) srcList.push(`Rơi quái/Boss: ${en.join(', ')}`);
+      const ev = eventMap.get(id) || eventMap.get(baseId);
+      if (ev && ev.length) srcList.push('Cơ duyên / Sự kiện');
+      if (flags & NV_CODEX_FLAG.BAN_MENH) srcList.push('Bản mệnh');
+      if (NV_CODEX_CRAFT_TYPES.has(loai)) srcList.push('Thử / Chế tạo');
+      if (!srcList.length) srcList.push('Khám phá / Kỳ ngộ');
+
+      const srcShort = srcList.slice(0, 2);
+      const srcHint = srcList.join(' · ');
+      const q = nvFoldVi(`${name} ${loaiLabel} ${heLabels} ${id}`);
+
+      list.push({
+        id,
+        baseId,
+        def,
+        name,
+        q,
+        loai,
+        loaiLabel,
+        grade12,
+        cg,
+        heArr,
+        heLabels,
+        gia,
+        isNV,
+        flags,
+        srcHint,
+        srcShort,
+      });
+    }
+
+    return {
+      items: list,
+      loaiList: Array.from(loaiSet).sort((a, b) => (TYPE_SHORT[a] || a).localeCompare(TYPE_SHORT[b] || b, 'vi')),
+      heList: Array.from(heSet).sort((a, b) => (ELEM_SHORT[a] || a).localeCompare(ELEM_SHORT[b] || b, 'vi')),
+    };
+  };
+
+  const setupItemCodex = (tt, mod) => {
+    if (typeof document === 'undefined' || tt?.__nvCodexBound) return;
+    if (tt) tt.__nvCodexBound = true;
+
+    const STYLE_ID = 'nv-codex-style';
+    if (!document.getElementById(STYLE_ID)) {
+      const st = document.createElement('style');
+      st.id = STYLE_ID;
+      st.textContent = `
+        #nv-codex-btn,
+        .hud-the-cuc button[data-nv-codex-tab] {
+          flex: 1 1 auto;
+          width: 100%;
+          min-width: 140px;
+          max-width: 100%;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 6px;
+          padding: 7px 14px;
+          min-height: 36px;
+          border-radius: 8px;
+          border: 1px solid #9c7b52;
+          background: #efe3c8;
+          color: #5b1a14;
+          font-family: inherit;
+          font-size: 13px;
+          font-weight: 700;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          cursor: pointer;
+          box-shadow: 0 1px 0 rgba(255,255,255,0.5) inset;
+          box-sizing: border-box;
+        }
+        #nv-codex-btn:hover,
+        .hud-the-cuc button[data-nv-codex-tab]:hover { background: #e6d5b2; border-color: #7d241c; }
+        #nv-codex-overlay {
+          position: fixed;
+          inset: 0;
+          z-index: 12055;
+          display: none;
+          align-items: center;
+          justify-content: center;
+          padding: 12px;
+          background: rgba(24, 18, 12, 0.58);
+          pointer-events: auto !important;
+        }
+        #nv-codex-overlay.open { display: flex; }
+        .nv-codex-card {
+          width: min(760px, 100%);
+          max-height: 88vh;
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          background: #f5efe2;
+          color: #2b2319;
+          border: 1.5px solid #6b4e31;
+          border-radius: 10px;
+          box-shadow: 0 18px 46px rgba(0,0,0,0.44);
+          font-family: inherit;
+        }
+        .nv-codex-head {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 9px 14px;
+          background: #e8dcc4;
+          border-bottom: 1px solid #c6b291;
+          flex: 0 0 auto;
+        }
+        .nv-codex-title { font-weight: 700; font-size: 15px; color: #5b1a14; }
+        .nv-codex-sub { font-size: 11px; color: #6e5940; }
+        .nv-codex-close {
+          min-width: 34px;
+          min-height: 34px;
+          border-radius: 6px;
+          border: 1px solid #b59d78;
+          background: #f4ebd7;
+          color: #5b1a14;
+          font-size: 18px;
+          cursor: pointer;
+        }
+        .nv-codex-controls {
+          padding: 9px 12px;
+          display: flex;
+          flex-direction: column;
+          gap: 7px;
+          background: #efe6d4;
+          border-bottom: 1px solid #d4c3a3;
+          flex: 0 0 auto;
+        }
+        .nv-codex-search-row { display: flex; gap: 6px; align-items: center; }
+        .nv-codex-search-wrap { position: relative; flex: 1 1 auto; min-width: 0; display: flex; }
+        .nv-codex-search {
+          width: 100%;
+          box-sizing: border-box;
+          padding: 6px 28px 6px 9px;
+          border-radius: 6px;
+          border: 1px solid #bfa982;
+          background: #fcf8ef;
+          color: #2b2319;
+          font-size: 13px;
+          font-family: inherit;
+        }
+        .nv-codex-clear-q {
+          position: absolute;
+          right: 4px;
+          top: 50%;
+          transform: translateY(-50%);
+          border: none;
+          background: transparent;
+          color: #7a6244;
+          font-size: 16px;
+          cursor: pointer;
+          padding: 2px 6px;
+          display: none;
+        }
+        .nv-codex-clear-q.show { display: inline-block; }
+        .nv-codex-reset {
+          flex: 0 0 auto;
+          padding: 6px 9px;
+          border-radius: 6px;
+          border: 1px solid #a98960;
+          background: #e9d9ba;
+          color: #5b1a14;
+          font-size: 12px;
+          font-weight: 700;
+          cursor: pointer;
+          white-space: nowrap;
+        }
+        .nv-codex-filters {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 5px;
+        }
+        .nv-codex-select {
+          width: 100%;
+          min-width: 0;
+          padding: 4px 5px;
+          border-radius: 5px;
+          border: 1px solid #bfa982;
+          background: #fcf8ef;
+          color: #3a2d1d;
+          font-size: 11.5px;
+          font-family: inherit;
+        }
+        .nv-codex-meta {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 5px 12px;
+          font-size: 11.5px;
+          color: #5e4b34;
+          background: #f3ebda;
+          border-bottom: 1px solid #ded0b6;
+          flex: 0 0 auto;
+        }
+        .nv-codex-list {
+          flex: 1 1 auto;
+          min-height: 160px;
+          overflow-y: auto;
+          -webkit-overflow-scrolling: touch;
+          padding: 8px 10px;
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+        }
+        .nv-codex-row {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 7px 10px;
+          border-radius: 7px;
+          border: 1px solid #d5c3a3;
+          background: rgba(255, 252, 244, 0.9);
+          cursor: pointer;
+          text-align: left;
+          font-family: inherit;
+        }
+        .nv-codex-row:hover { border-color: #9e6b40; background: #faf1de; }
+        .nv-codex-row.selected { border-color: #7d241c; box-shadow: 0 0 0 1px rgba(125,36,28,0.35) inset; }
+        .nv-codex-row-main { flex: 1 1 auto; min-width: 0; }
+        .nv-codex-name {
+          font-size: 13px;
+          font-weight: 700;
+          color: #2b2319;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .nv-codex-row.g-2 .nv-codex-name { color: #2b5f32; }
+        .nv-codex-row.g-3 .nv-codex-name { color: #29517f; }
+        .nv-codex-row.g-4 .nv-codex-name { color: #583474; }
+        .nv-codex-row.g-5 .nv-codex-name { color: #8c520e; }
+        .nv-codex-row.g-6 .nv-codex-name { color: #2d5572; }
+        .nv-codex-row.g-7 .nv-codex-name { color: #572a87; }
+        .nv-codex-row.g-8 .nv-codex-name { color: #8f4714; }
+        .nv-codex-row.g-9 .nv-codex-name { color: #78350f; }
+        .nv-codex-row.g-10 .nv-codex-name { color: #1e3a5f; }
+        .nv-codex-row.g-11 .nv-codex-name { color: #5c121e; }
+        .nv-codex-row.g-12 .nv-codex-name { color: #6b4c00; }
+        .nv-codex-info {
+          font-size: 11px;
+          color: #6b5840;
+          margin-top: 2px;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .nv-codex-tags {
+          flex: 0 0 auto;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: flex-end;
+          gap: 3px;
+          max-width: 44%;
+        }
+        .nv-codex-tag {
+          font-size: 10.5px;
+          padding: 1px 6px;
+          border-radius: 999px;
+          border: 1px solid #c9b592;
+          background: #f1e6cf;
+          color: #5a4226;
+          white-space: nowrap;
+          max-width: 150px;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .nv-codex-detail {
+          display: none;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 7px 12px;
+          border-top: 1px solid #d4c3a3;
+          background: #ece0c8;
+          font-size: 11.5px;
+          color: #3d2b1a;
+          flex: 0 0 auto;
+        }
+        .nv-codex-detail.open { display: flex; }
+        .nv-codex-detail-text { flex: 1 1 auto; min-width: 0; line-height: 1.35; }
+        .nv-codex-detail-actions { flex: 0 0 auto; display: flex; gap: 5px; }
+        .nv-codex-act-btn {
+          padding: 4px 9px;
+          border-radius: 6px;
+          border: 1px solid #7d241c;
+          background: #7d241c;
+          color: #fdf7eb;
+          font-size: 11.5px;
+          font-weight: 700;
+          cursor: pointer;
+          white-space: nowrap;
+        }
+        .nv-codex-act-btn.sec {
+          background: #f6eedc;
+          color: #5b1a14;
+          border-color: #a98960;
+        }
+        .nv-codex-pager {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          padding: 7px 12px;
+          border-top: 1px solid #d4c3a3;
+          background: #e8dcc4;
+          flex: 0 0 auto;
+        }
+        .nv-codex-page-btn {
+          padding: 4px 12px;
+          border-radius: 6px;
+          border: 1px solid #a98960;
+          background: #f6eedc;
+          color: #5b1a14;
+          font-size: 12px;
+          font-weight: 700;
+          cursor: pointer;
+        }
+        .nv-codex-page-btn:disabled { opacity: 0.45; cursor: default; }
+        .nv-codex-empty {
+          text-align: center;
+          padding: 28px 12px;
+          color: #776249;
+          font-size: 13px;
+        }
+        @media (max-width: 520px) {
+          #nv-codex-overlay { padding: 8px; }
+          .nv-codex-card { max-height: calc(100dvh - 110px); }
+          .nv-codex-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .nv-codex-tags { max-width: 38%; }
+          #nv-codex-btn,
+          .hud-the-cuc button[data-nv-codex-tab] { flex: 1 1 100%; width: 100%; font-size: 13px; padding: 8px 12px; }
+        }
+        @media (max-width: 420px) {
+          .nv-codex-tag { max-width: 110px; }
+        }
+      `;
+      document.head.appendChild(st);
+    }
+
+    const PAGE_SIZE = 48;
+    let indexData = null;
+    let filtered = [];
+    let currentPage = 1;
+    let selectedEntry = null;
+    let searchTimer = 0;
+
+    const btn = document.createElement('button');
+    btn.id = 'nv-codex-btn';
+    btn.type = 'button';
+    btn.dataset.nvCodexTab = '1';
+    btn.textContent = 'Bách Bảo Giám';
+    btn.title = 'Mở Bách Bảo Giám — tra cứu toàn bộ vật phẩm';
+
+    const mountCodexBtn = () => {
+      // Remove any stale button from HUD chat row
+      const staleInHud = document.querySelectorAll('.hud-hanh-dong #nv-codex-btn');
+      for (let i = 0; i < staleInHud.length; i++) staleInHud[i].remove();
+      const panel = document.querySelector('.hud-the-cuc');
+      if (!panel) return;
+      const tabBar = panel.querySelector(':scope > .nv-the-cuc-fallback-tabs') || panel.firstElementChild;
+      if (!tabBar || tabBar === panel.querySelector(':scope > .cuon')) return;
+      const wbTab = tabBar.querySelector('button[data-nv-wb-tab]');
+      if (!wbTab) return;
+      const existing = tabBar.querySelectorAll('#nv-codex-btn, button[data-nv-codex-tab]');
+      for (let i = 0; i < existing.length; i++) {
+        if (existing[i] !== btn) existing[i].remove();
+      }
+      if (btn.parentNode !== tabBar || wbTab.nextSibling !== btn) {
+        tabBar.insertBefore(btn, wbTab.nextSibling);
+      }
+    };
+    if (tt && typeof tt === 'object') tt.__nvMountCodexBtn = mountCodexBtn;
+
+    const overlay = document.createElement('div');
+    overlay.id = 'nv-codex-overlay';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', 'Bách Bảo Giám');
+
+    overlay.innerHTML = `
+      <div class="nv-codex-card">
+        <div class="nv-codex-head">
+          <div>
+            <div class="nv-codex-title">Bách Bảo Giám</div>
+            <div class="nv-codex-sub">Tra cứu nhanh toàn bộ vật phẩm & nơi tìm</div>
+          </div>
+          <button type="button" class="nv-codex-close" aria-label="Đóng">×</button>
+        </div>
+        <div class="nv-codex-controls">
+          <div class="nv-codex-search-row">
+            <div class="nv-codex-search-wrap">
+              <input type="search" class="nv-codex-search" placeholder="Tìm theo tên, loại, hệ (có dấu hoặc không dấu)..." autocomplete="off">
+              <button type="button" class="nv-codex-clear-q" aria-label="Xóa tìm kiếm">×</button>
+            </div>
+            <button type="button" class="nv-codex-reset">Xóa lọc</button>
+          </div>
+          <div class="nv-codex-filters">
+            <select class="nv-codex-select" data-f="loai" aria-label="Loại vật phẩm"><option value="">Loại: Tất cả</option></select>
+            <select class="nv-codex-select" data-f="grade" aria-label="Phẩm cấp">
+              <option value="">Phẩm: Tất cả</option>
+              <option value="1">1 · Phàm phẩm</option>
+              <option value="2">2 · Hoàng phẩm</option>
+              <option value="3">3 · Huyền phẩm</option>
+              <option value="4">4 · Địa phẩm</option>
+              <option value="5">5 · Thiên phẩm</option>
+              <option value="6">6 · Tiên phẩm</option>
+              <option value="7">7 · Thần phẩm</option>
+              <option value="8">8 · Đạo phẩm</option>
+              <option value="9">9 · Thượng Tiên</option>
+              <option value="10">10 · Hư phẩm</option>
+              <option value="11">11 · Đạo phẩm (cao)</option>
+              <option value="12">12 · Thượng Tiên (cao)</option>
+            </select>
+            <select class="nv-codex-select" data-f="cg" aria-label="Cảnh giới">
+              <option value="">Cảnh giới: Tất cả</option>
+              <option value="0">0 · Phàm Nhân</option>
+              <option value="1">1 · Luyện Khí</option>
+              <option value="2">2 · Trúc Cơ</option>
+              <option value="3">3 · Kết Đan</option>
+              <option value="4">4 · Nguyên Anh</option>
+              <option value="5">5 · Hóa Thần</option>
+              <option value="6">6 · Luyện Hư</option>
+              <option value="7">7 · Hợp Thể</option>
+              <option value="8">8 · Đại Thừa</option>
+            </select>
+            <select class="nv-codex-select" data-f="he" aria-label="Hệ"><option value="">Hệ: Tất cả</option></select>
+            <select class="nv-codex-select" data-f="use" aria-label="Công dụng">
+              <option value="">Công dụng: Tất cả</option>
+              <option value="dot_pha">Đột phá</option>
+              <option value="pha_binh_canh">Phá bình cảnh</option>
+              <option value="chua_chan_ton">Chữa chấn tổn</option>
+              <option value="duong_pham">Dưỡng phẩm</option>
+              <option value="tang_tu_vi">Tăng tu vi</option>
+              <option value="ban_menh">Bản mệnh</option>
+              <option value="thuoc_bo">Thuộc bộ</option>
+            </select>
+            <select class="nv-codex-select" data-f="sort" aria-label="Sắp xếp">
+              <option value="grade_desc">Sắp xếp: Phẩm cao → thấp</option>
+              <option value="grade_asc">Sắp xếp: Phẩm thấp → cao</option>
+              <option value="cg_desc">Sắp xếp: Cảnh giới cao → thấp</option>
+              <option value="price_desc">Sắp xếp: Giá cao → thấp</option>
+              <option value="name_asc">Sắp xếp: Tên A → Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="nv-codex-meta">
+          <span class="nv-codex-count">Đang chuẩn bị dữ liệu...</span>
+          <span class="nv-codex-page-info">Trang 1/1</span>
+        </div>
+        <div class="nv-codex-list"></div>
+        <div class="nv-codex-detail">
+          <div class="nv-codex-detail-text"></div>
+          <div class="nv-codex-detail-actions">
+            <button type="button" class="nv-codex-act-btn sec" data-act="tip">Chi tiết</button>
+            <button type="button" class="nv-codex-act-btn" data-act="share" style="display:none;">Khoe</button>
+          </div>
+        </div>
+        <div class="nv-codex-pager">
+          <button type="button" class="nv-codex-page-btn" data-p="prev">← Trước</button>
+          <span class="nv-codex-page-num">1 / 1</span>
+          <button type="button" class="nv-codex-page-btn" data-p="next">Sau →</button>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(overlay);
+
+    const closeBtn = overlay.querySelector('.nv-codex-close');
+    const searchInput = overlay.querySelector('.nv-codex-search');
+    const clearQBtn = overlay.querySelector('.nv-codex-clear-q');
+    const resetBtn = overlay.querySelector('.nv-codex-reset');
+    const listEl = overlay.querySelector('.nv-codex-list');
+    const countEl = overlay.querySelector('.nv-codex-count');
+    const pageInfoEl = overlay.querySelector('.nv-codex-page-info');
+    const pageNumEl = overlay.querySelector('.nv-codex-page-num');
+    const prevBtn = overlay.querySelector('[data-p="prev"]');
+    const nextBtn = overlay.querySelector('[data-p="next"]');
+    const detailBar = overlay.querySelector('.nv-codex-detail');
+    const detailText = overlay.querySelector('.nv-codex-detail-text');
+    const detailTipBtn = overlay.querySelector('[data-act="tip"]');
+    const detailShareBtn = overlay.querySelector('[data-act="share"]');
+
+    const selLoai = overlay.querySelector('[data-f="loai"]');
+    const selGrade = overlay.querySelector('[data-f="grade"]');
+    const selCg = overlay.querySelector('[data-f="cg"]');
+    const selHe = overlay.querySelector('[data-f="he"]');
+    const selUse = overlay.querySelector('[data-f="use"]');
+    const selSort = overlay.querySelector('[data-f="sort"]');
+
+    const USE_MASK_MAP = {
+      dot_pha: NV_CODEX_FLAG.DOT_PHA,
+      pha_binh_canh: NV_CODEX_FLAG.PHA_BINH_CANH,
+      chua_chan_ton: NV_CODEX_FLAG.CHUA_CHAN_TON,
+      duong_pham: NV_CODEX_FLAG.DUONG_PHAM,
+      tang_tu_vi: NV_CODEX_FLAG.TANG_TU_VI,
+      ban_menh: NV_CODEX_FLAG.BAN_MENH,
+      thuoc_bo: NV_CODEX_FLAG.THUOC_BO,
+    };
+
+    const ensureIndex = () => {
+      if (indexData) return indexData;
+      const content = tt?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
+      indexData = buildItemCodexIndex(content, tt?.__nvCodexHelpers);
+      const fragLoai = document.createDocumentFragment();
+      for (let i = 0; i < indexData.loaiList.length; i++) {
+        const l = indexData.loaiList[i];
+        const opt = document.createElement('option');
+        opt.value = l;
+        opt.textContent = TYPE_SHORT[l] || l;
+        fragLoai.appendChild(opt);
+      }
+      selLoai.appendChild(fragLoai);
+      const fragHe = document.createDocumentFragment();
+      for (let i = 0; i < indexData.heList.length; i++) {
+        const h = indexData.heList[i];
+        const opt = document.createElement('option');
+        opt.value = h;
+        opt.textContent = ELEM_SHORT[h] || h;
+        fragHe.appendChild(opt);
+      }
+      selHe.appendChild(fragHe);
+      return indexData;
+    };
+
+    const openTipForEntry = (entry) => {
+      if (!entry) return;
+      const phamTxt = gradeLabelOf(entry.grade12) || `Phẩm ${entry.grade12}`;
+      const cgTxt = `Cần ${NV_CODEX_CG_NAMES[entry.cg] || `Cảnh giới ${entry.cg}`}`;
+      const baseMoTa = String(entry.def?.mo_ta || '').trim();
+      const moTa = baseMoTa ? `${baseMoTa}\n\nTìm ở đâu: ${entry.srcHint}` : `Tìm ở đâu: ${entry.srcHint}`;
+      try {
+        tt?.__nvOpenItemTip?.({
+          id: entry.id,
+          name: entry.name,
+          pham: phamTxt,
+          loai: entry.loaiLabel,
+          he: entry.heArr.map((x) => ELEM_SHORT[x] || x).join(' / '),
+          canCanhGioi: cgTxt,
+          gia: entry.gia,
+          moTa,
+        });
+      } catch {}
+    };
+
+    const updateDetailBar = (entry) => {
+      selectedEntry = entry;
+      if (!entry) {
+        detailBar.classList.remove('open');
+        return;
+      }
+      detailText.textContent = `Tìm ở đâu (${entry.name}): ${entry.srcHint}`;
+      const owned = !!(tt?.__nvIsOwningItem?.(entry.id));
+      detailShareBtn.style.display = owned ? 'inline-block' : 'none';
+      detailBar.classList.add('open');
+    };
+
+    const renderPage = () => {
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      countEl.textContent = `Tìm thấy ${total.toLocaleString('vi-VN')} vật phẩm · Trang ${currentPage}/${totalPages}`;
+      pageInfoEl.textContent = `${PAGE_SIZE}/trang`;
+      pageNumEl.textContent = `${currentPage} / ${totalPages}`;
+      prevBtn.disabled = currentPage <= 1;
+      nextBtn.disabled = currentPage >= totalPages;
+
+      listEl.textContent = '';
+      if (!total) {
+        const empty = document.createElement('div');
+        empty.className = 'nv-codex-empty';
+        empty.textContent = 'Không tìm thấy vật phẩm phù hợp.';
+        listEl.appendChild(empty);
+        return;
+      }
+
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const end = Math.min(total, start + PAGE_SIZE);
+      const frag = document.createDocumentFragment();
+      for (let i = start; i < end; i++) {
+        const it = filtered[i];
+        const row = document.createElement('button');
+        row.type = 'button';
+        row.className = `nv-codex-row g-${it.grade12}`;
+        if (selectedEntry && selectedEntry.id === it.id) row.classList.add('selected');
+        row.dataset.idx = String(i);
+
+        const main = document.createElement('div');
+        main.className = 'nv-codex-row-main';
+        const nm = document.createElement('div');
+        nm.className = 'nv-codex-name';
+        nm.textContent = it.name;
+        const info = document.createElement('div');
+        info.className = 'nv-codex-info';
+        const phamLbl = gradeShortOf(it.grade12) ? `${gradeShortOf(it.grade12)} phẩm` : `P${it.grade12}`;
+        const cgLbl = NV_CODEX_CG_NAMES[it.cg] || `CG ${it.cg}`;
+        const priceLbl = it.gia > 0 ? ` · ${it.gia.toLocaleString('vi-VN')} LT` : '';
+        info.textContent = `${phamLbl} · ${it.loaiLabel} · ${cgLbl}${priceLbl}`;
+        main.appendChild(nm);
+        main.appendChild(info);
+
+        const tagsWrap = document.createElement('div');
+        tagsWrap.className = 'nv-codex-tags';
+        for (let t = 0; t < it.srcShort.length; t++) {
+          const sp = document.createElement('span');
+          sp.className = 'nv-codex-tag';
+          sp.textContent = it.srcShort[t];
+          tagsWrap.appendChild(sp);
+        }
+
+        row.appendChild(main);
+        row.appendChild(tagsWrap);
+        frag.appendChild(row);
+      }
+      listEl.appendChild(frag);
+      listEl.scrollTop = 0;
+    };
+
+    const applyFilters = () => {
+      const data = ensureIndex();
+      const needle = nvFoldVi(searchInput.value.trim());
+      clearQBtn.classList.toggle('show', searchInput.value.length > 0);
+      const loaiVal = selLoai.value;
+      const gradeVal = selGrade.value ? Number(selGrade.value) : 0;
+      const cgVal = selCg.value !== '' ? Number(selCg.value) : -1;
+      const heVal = selHe.value;
+      const useMask = USE_MASK_MAP[selUse.value] || 0;
+      const sortVal = selSort.value;
+
+      const src = data.items;
+      const out = [];
+      for (let i = 0; i < src.length; i++) {
+        const it = src[i];
+        if (needle && !it.q.includes(needle)) continue;
+        if (loaiVal && it.loai !== loaiVal) continue;
+        if (gradeVal && it.grade12 !== gradeVal) continue;
+        if (cgVal >= 0 && it.cg !== cgVal) continue;
+        if (heVal && !it.heArr.includes(heVal)) continue;
+        if (useMask && (it.flags & useMask) === 0) continue;
+        out.push(it);
+      }
+
+      if (sortVal === 'grade_asc') {
+        out.sort((a, b) => a.grade12 - b.grade12 || a.cg - b.cg || a.name.localeCompare(b.name, 'vi'));
+      } else if (sortVal === 'cg_desc') {
+        out.sort((a, b) => b.cg - a.cg || b.grade12 - a.grade12 || a.name.localeCompare(b.name, 'vi'));
+      } else if (sortVal === 'price_desc') {
+        out.sort((a, b) => b.gia - a.gia || b.grade12 - a.grade12 || a.name.localeCompare(b.name, 'vi'));
+      } else if (sortVal === 'name_asc') {
+        out.sort((a, b) => a.name.localeCompare(b.name, 'vi'));
+      } else {
+        out.sort((a, b) => b.grade12 - a.grade12 || b.cg - a.cg || a.name.localeCompare(b.name, 'vi'));
+      }
+
+      filtered = out;
+      currentPage = 1;
+      renderPage();
+    };
+
+    const closeCodex = () => overlay.classList.remove('open');
+    const openCodex = () => {
+      overlay.classList.add('open');
+      ensureIndex();
+      applyFilters();
+      try { searchInput.focus(); } catch {}
+    };
+
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (overlay.classList.contains('open')) closeCodex();
+      else openCodex();
+    });
+    closeBtn.addEventListener('click', closeCodex);
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) closeCodex();
+    });
+    searchInput.addEventListener('input', () => {
+      clearQBtn.classList.toggle('show', searchInput.value.length > 0);
+      if (searchTimer) clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        searchTimer = 0;
+        applyFilters();
+      }, 80);
+    });
+    clearQBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      clearQBtn.classList.remove('show');
+      applyFilters();
+      try { searchInput.focus(); } catch {}
+    });
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      selLoai.value = '';
+      selGrade.value = '';
+      selCg.value = '';
+      selHe.value = '';
+      selUse.value = '';
+      selSort.value = 'grade_desc';
+      updateDetailBar(null);
+      applyFilters();
+    });
+    [selLoai, selGrade, selCg, selHe, selUse, selSort].forEach((sel) => {
+      sel.addEventListener('change', applyFilters);
+    });
+    prevBtn.addEventListener('click', () => {
+      if (currentPage > 1) { currentPage--; renderPage(); }
+    });
+    nextBtn.addEventListener('click', () => {
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage < totalPages) { currentPage++; renderPage(); }
+    });
+    listEl.addEventListener('click', (e) => {
+      const row = e.target?.closest?.('.nv-codex-row');
+      if (!row) return;
+      const idx = Number(row.dataset.idx);
+      const entry = filtered[idx];
+      if (!entry) return;
+      const prevSel = listEl.querySelector('.nv-codex-row.selected');
+      if (prevSel) prevSel.classList.remove('selected');
+      row.classList.add('selected');
+      updateDetailBar(entry);
+      openTipForEntry(entry);
+    });
+    detailTipBtn.addEventListener('click', () => openTipForEntry(selectedEntry));
+    detailShareBtn.addEventListener('click', () => {
+      if (!selectedEntry) return;
+      if (tt?.__nvIsOwningItem?.(selectedEntry.id)) {
+        closeCodex();
+        tt.__nvShareItemToChat?.(selectedEntry.id);
+      }
+    });
+
+    mountCodexBtn();
   };
 
   const setupNhanGioiModTab = (tt, mod) => {
@@ -21127,6 +22295,9 @@ const installReadyCorePatches = (tt, mod) => {
       const dung = Array.isArray(it.dung) ? it.dung : [];
       return dung.some((d) => d && typeof d === 'object' && ('pha_binh_canh' in d || 'duong_pham' in d || 'heal' in d || 'heal_breakthrough_scar' in d || 'heal_cell' in d));
     };
+    if (tt && typeof tt === 'object') {
+      tt.__nvCodexHelpers = { NV_GRADE_NAME_MAP, nvPhamCapNum, isBlockedFromRegularShop, hasExtendedAuctionTag };
+    }
     patchCore('core/encounter/shop/market', 'shelfPool', (orig) => (...args) => {
       const res = orig(...args);
       return Array.isArray(res) ? res.filter((it) => it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, it?.id)) : res;
@@ -23255,6 +24426,7 @@ const installReadyCorePatches = (tt, mod) => {
     (tt.__nvTrackC ??= createTrackCSystems(tt)).registerRuntimeAndUI(mod);
     try { setupNhanGioiModTab(tt, mod); } catch (err) { console.warn('[nam_viet] setupNhanGioiModTab error:', err); }
     try { setupGiangHoWorldChat(tt, mod); } catch {}
+    try { setupItemCodex(tt, mod); } catch {}
     const dock = mod.ui.addDock({
       id: 'nam_viet_chau',
       title: 'Nam Việt Châu',
@@ -23644,7 +24816,7 @@ const installReadyCorePatches = (tt, mod) => {
           if (now - lastOverlayCheck < 1000) return cachedOverlayOpen;
           lastOverlayCheck = now;
           cachedOverlayOpen = document.querySelector(
-            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open'
+            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open, #nv-codex-overlay.open'
           ) !== null;
           return cachedOverlayOpen;
         };
@@ -24213,8 +25385,8 @@ const installReadyCorePatches = (tt, mod) => {
         }
         const st0 = safeState(tt);
         const bosses0 = getActiveBosses(st0?.run?.modData?.nam_viet?.worldBoss);
-        const sig = `${bossTabActive ? '1' : '0'}|${bosses0.map((b) => `${b.enemyId}@${b.slotId}`).join(',')}|${panel.querySelectorAll('button:not([data-nv-wb-tab])').length}`;
-        if (sig === lastTheCucSig && panel.querySelector('button[data-nv-wb-tab]')) return;
+        const sig = `${bossTabActive ? '1' : '0'}|${bosses0.map((b) => `${b.enemyId}@${b.slotId}`).join(',')}|${panel.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])').length}`;
+        if (sig === lastTheCucSig && panel.querySelector('button[data-nv-wb-tab]') && panel.querySelector('button[data-nv-codex-tab]')) return;
         isSyncingTheCuc = true;
         try {
           lastTheCucSig = sig;
@@ -24232,8 +25404,9 @@ const installReadyCorePatches = (tt, mod) => {
             panel.insertBefore(tabBar, cuon);
           }
         }
+        try { tabBar.style.flexWrap = 'wrap'; } catch {}
 
-        const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab])'));
+        const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])'));
         for (const nb of nativeBtns) {
           if (!nb.dataset.nvWbBound) {
             nb.dataset.nvWbBound = '1';
@@ -24257,6 +25430,7 @@ const installReadyCorePatches = (tt, mod) => {
           });
           tabBar.appendChild(wbTab);
         }
+        try { tt.__nvMountCodexBtn?.(); } catch {}
 
         const sampleInactive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'false' || b.getAttribute('aria-pressed') === 'false') || nativeBtns[0];
         const sampleActive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'true' || b.getAttribute('aria-pressed') === 'true');
