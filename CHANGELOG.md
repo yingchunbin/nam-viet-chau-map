@@ -1,3 +1,8 @@
+## v1.7.29 (2026-12-24)
+
+- Khắc phục lỗi thiếu dữ liệu khi tính phạt thất bại trước đó, nguy cơ đốt thọ nguyên và tỷ lệ vẫn lạc lúc đột phá ở ba cảnh giới Luyện Hư, Hợp Thể và Đại Thừa.
+- Cân lại giá trị và hiệu quả của Luyện Hư Phá Giới Đan cho tương xứng với các đan dược phá giới cùng bậc Hợp Thể.
+
 ## v1.7.28 (2026-12-24)
 
 - Sửa lỗi chặn oan khi thăng phẩm bản mệnh pháp bảo ở cảnh giới Luyện Hư trở lên (nhất là mốc lên Hư phẩm) và đồng bộ ngưỡng tâm huyết cho các bậc thấp khi có đủ linh thạch và thọ nguyên.

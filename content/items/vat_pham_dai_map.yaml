@@ -146,13 +146,13 @@
   - tu_vi: 8
   - stat:
       dao_tam: 5
-  gia: 48000
+  gia: 88000
   icon: nv_icon_036.webp
   mo_ta: Bảo đan luyện từ lôi tinh và tuyết liên cổ, trợ giúp tu sĩ Luyện Hư xung kích bình cảnh hợp nhất nguyên thần. [Vật phẩm Mod Nam Việt]
   dot_pha:
     canh_gioi: 7
-    ti_le: 0.2
-    tam_ma: 6
+    ti_le: 0.16
+    tam_ma: 12
 - id: item.nam_viet_hop_the_an_than_hoan
   ten: Hợp Thể An Thần Hoàn
   loai: dan_duoc

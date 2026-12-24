@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.28', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.29', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.28';
+    const ver = nvDiagState.version || '1.7.29';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.28',
+      version: 'v1.7.29',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Sửa lỗi thiếu dữ liệu khi tính phạt thất bại trước đó, nguy cơ đốt thọ nguyên và tỷ lệ vẫn lạc lúc đột phá ở ba cảnh giới Luyện Hư, Hợp Thể và Đại Thừa.',
+        'Cân lại giá trị và hiệu quả của Luyện Hư Phá Giới Đan cho tương xứng với các đan dược phá giới cùng bậc Hợp Thể.'
+      ]
+    },
+    {
+      version: 'v1.7.28',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Sửa lỗi chặn oan khi thăng phẩm bản mệnh pháp bảo ở cảnh giới Luyện Hư trở lên (nhất là mốc lên Hư phẩm) và đồng bộ ngưỡng tâm huyết cho các bậc thấp khi đủ linh thạch và thọ nguyên.',
         'Sửa lỗi truyền thiếu cảnh giới khi nuốt pháp khí lấy điểm và khi bồi văn cấp cao cho bản mệnh pháp bảo, giúp tính đúng bậc vật phẩm phù hợp theo cảnh giới.'
@@ -925,7 +934,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.28');
+      const MOD_VERSION = String(mod?.version || '1.7.29');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;

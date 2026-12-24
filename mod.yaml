@@ -1,6 +1,6 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.7.28
+version: 1.7.29
 api_version: 1
 author: Nam Việt Modding
 description: |
@@ -157,6 +157,15 @@ balance:
   breakthrough.REALM_BREAKTHROUGH_BASE.6: 0.04
   breakthrough.REALM_BREAKTHROUGH_BASE.7: 0.03
   breakthrough.REALM_BREAKTHROUGH_BASE.8: 0.02
+  breakthrough.PREV_FAIL_PENALTY.6: 0.10
+  breakthrough.PREV_FAIL_PENALTY.7: 0.12
+  breakthrough.PREV_FAIL_PENALTY.8: 0.15
+  breakthrough.THIEU_DOT.tiLe.6: 0.05
+  breakthrough.THIEU_DOT.tiLe.7: 0.04
+  breakthrough.THIEU_DOT.tiLe.8: 0.03
+  breakthrough.FAIL_DEATH_BELOW.6: 0.18
+  breakthrough.FAIL_DEATH_BELOW.7: 0.20
+  breakthrough.FAIL_DEATH_BELOW.8: 0.25
   # Index 0-based (9, 10, 11) tương ứng với phẩm 10, 11, 12 (hu_pham, dao_pham, tien_pham);
   # không đụng vào index 8 của phẩm 9 (PHAM_RESERVED cho bản 0.4).
   economy.STOCK_BY_GRADE.9: 1
