@@ -1,0 +1,83 @@
+- id: ev.nam_viet_trung_ket_luyen_hu
+  ten: Hư Không Chiếu Ảnh — Trùng Kết Luyện Hư
+  kind: su_kien
+  tags:
+    noi:
+      - linh_mach
+      - son_thuy
+      - di_tich
+    canh_gioi:
+      - 6
+  requires:
+    canh_gioi: 6
+    co_the_trung_ket: true
+  weight: 2
+  text: >-
+    Giữa tầng mây tĩnh lặng tại {dia_danh}, hư không bỗng gợn sóng như mặt nước thu.
+    Một tia sáng thanh khiết từ long mạch rọi thẳng xuống đỉnh đầu, soi rõ những tì vết
+    còn vương trong nền tảng Luyện Hư của ngươi. Nếu nương theo linh cơ này mà phá cũ
+    kết mới, có thể rèn đúc lại căn cơ thuần khiết hơn xưa.
+  choices:
+    - text: Nương linh cơ phá cũ kết mới, trùng kết Luyện Hư
+      effects:
+        - trung_ket: true
+    - text: Thu liễm tâm thần, tạm giữ căn cơ hiện tại
+      effects:
+        - time: 0.02
+        - log: Ngươi khép mắt điều tức, gác lại ý niệm trùng kết để giữ vững đạo tâm.
+
+- id: ev.nam_viet_trung_ket_hop_the
+  ten: Đạo Vận Giao Hòa — Trùng Kết Hợp Thể
+  kind: su_kien
+  tags:
+    noi:
+      - linh_mach
+      - son_thuy
+      - di_tich
+    canh_gioi:
+      - 7
+  requires:
+    canh_gioi: 7
+    co_the_trung_ket: true
+  weight: 2
+  text: >-
+    Nơi thâm sơn cổ địa {dia_danh}, khí đất trời giao hòa thành từng vòng đạo vận huyền ảo.
+    Nguyên thần và nhục thân của ngươi đồng loạt cộng hưởng, phơi bày chỗ chưa viên mãn
+    từ lần độ kiếp trước. Thời cơ hiếm có để tán rồi lại tụ, tôi luyện căn cơ Hợp Thể
+    lên một tầm cao mới.
+  choices:
+    - text: Mượn đạo vận trời đất, trùng kết Hợp Thể
+      effects:
+        - trung_ket: true
+    - text: Ghi nhớ cảm ngộ, chậm rãi rời đi
+      effects:
+        - time: 0.02
+        - log: Ngươi khắc sâu đạo vận vào thần thức rồi nhẹ nhàng rời khỏi cổ địa.
+
+- id: ev.nam_viet_trung_ket_dai_thua
+  ten: Cửu Thiên Ấn Quang — Trùng Kết Đại Thừa
+  kind: su_kien
+  tags:
+    noi:
+      - linh_mach
+      - son_thuy
+      - di_tich
+    canh_gioi:
+      - 8
+  requires:
+    canh_gioi: 8
+    co_the_trung_ket: true
+  weight: 2
+  text: >-
+    Tầng mây phía trên {dia_danh} bỗng rẽ lối, để lộ chín đạo tiên quang rực rỡ chiếu
+    xuống gian trần. Đại Thừa đạo quả trong đan điền khẽ rung động như muốn rũ bỏ lớp
+    bụi cũ, tìm lại bản nguyên hoàn mỹ trước ngưỡng phi thăng. Một niệm phá đi kết lại,
+    thành bại đều nằm ở bản lĩnh hôm nay.
+  choices:
+    - text: Nghênh đón chín đạo tiên quang, trùng kết Đại Thừa
+      effects:
+        - trung_ket: true
+    - text: Củng cố đạo quả hiện tại, không mạo hiểm phá đi
+      effects:
+        - time: 0.02
+        - log: Ngươi trầm giọng thu hồi linh thức, giữ vững đạo quả hiện hữu.

@@ -1,3 +1,10 @@
+## v1.7.30 (2026-12-24)
+
+- Bổ sung 12 đan dược mới lấp đầy các khoảng trống trên con đường tu luyện: 3 đan phá bình cảnh (Hóa Thần, Luyện Hư, Hợp Thể), 1 thang thuốc dưỡng tâm hồi phục cho Phàm Nhân, 2 thang đan chữa vết rạn đột phá (Luyện Khí, Hóa Thần) và 6 đan dưỡng phẩm từ Kết Đan tới Đại Thừa.
+- Thêm 3 kỳ ngộ trùng kết dành cho cường giả Luyện Hư, Hợp Thể và Đại Thừa, giúp phá cũ kết mới để rèn đúc lại căn cơ thuần khiết hơn.
+- Mở rộng đấu giá hội bậc cao đón nhận thêm các loại đan dưỡng phẩm thượng hạng mà vẫn giữ chặt quy định không bày bán vật phẩm bậc cao tại tiệm thường.
+- Ghi rõ nguy cơ tẩu hỏa khi trùng kết ở ba đại cảnh giới Luyện Hư, Hợp Thể và Đại Thừa theo nhịp độ khó tăng dần.
+
 ## v1.7.29 (2026-12-24)
 
 - Khắc phục lỗi thiếu dữ liệu khi tính phạt thất bại trước đó, nguy cơ đốt thọ nguyên và tỷ lệ vẫn lạc lúc đột phá ở ba cảnh giới Luyện Hư, Hợp Thể và Đại Thừa.

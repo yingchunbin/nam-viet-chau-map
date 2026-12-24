@@ -1,6 +1,6 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.7.29
+version: 1.7.30
 api_version: 1
 author: Nam Việt Modding
 description: |
@@ -166,6 +166,9 @@ balance:
   breakthrough.FAIL_DEATH_BELOW.6: 0.18
   breakthrough.FAIL_DEATH_BELOW.7: 0.20
   breakthrough.FAIL_DEATH_BELOW.8: 0.25
+  breakthrough.REFORGE_FIRE_RISK.6: 0.18
+  breakthrough.REFORGE_FIRE_RISK.7: 0.20
+  breakthrough.REFORGE_FIRE_RISK.8: 0.25
   # Index 0-based (9, 10, 11) tương ứng với phẩm 10, 11, 12 (hu_pham, dao_pham, tien_pham);
   # không đụng vào index 8 của phẩm 9 (PHAM_RESERVED cho bản 0.4).
   economy.STOCK_BY_GRADE.9: 1

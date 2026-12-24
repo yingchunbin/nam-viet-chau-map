@@ -1,0 +1,175 @@
+- id: item.nam_viet_hoa_than_thau_gioi_dan
+  ten: Hóa Thần Thấu Giới Đan
+  loai: dan_duoc
+  pham_cap: 7
+  canh_gioi: 5
+  he: [hoa, kim]
+  dung:
+    - pha_binh_canh:
+        canh_gioi: 5
+        phan: 0.3
+    - tu_luyen:
+        nam: 1.5
+        he_so: 1.4
+  gia: 24000
+  tag: [dot_pha, pha_binh_canh]
+  mo_ta: Viên đan đỏ rực như than hồng ủ trong lò cổ trăm năm, linh lực cuộn trào giúp tu sĩ Hóa Thần lay chuyển bình cảnh, mở lối vấn đỉnh hư không. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_luyen_hu_khai_khieu_dan
+  ten: Thái Hư Khai Khiếu Đan
+  loai: dan_duoc
+  pham_cap: 10
+  canh_gioi: 6
+  he: [thuy, phong]
+  dung:
+    - pha_binh_canh:
+        canh_gioi: 6
+        phan: 0.28
+    - tu_luyen:
+        nam: 2.0
+        he_so: 1.45
+  gia: 76000
+  tag: [hu_pham, dot_pha, pha_binh_canh]
+  mo_ta: Hư đan trong veo tựa giọt sương rơi giữa biển mây, nuốt vào khai thông khiếu huyệt ẩn sâu trong nguyên thần, trợ lực phá tan bình cảnh Luyện Hư. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_hop_the_doat_dao_dan
+  ten: Hợp Đạo Phá Bích Đan
+  loai: dan_duoc
+  pham_cap: 11
+  canh_gioi: 7
+  he: [vo_sac]
+  dung:
+    - pha_binh_canh:
+        canh_gioi: 7
+        phan: 0.25
+    - dao_tam: 4
+  gia: 138000
+  tag: [dao_pham, dot_pha, pha_binh_canh]
+  mo_ta: Đạo đan ngưng tụ khí vận núi sông phương Nam, giúp cường giả Hợp Thể vững vàng đạo tâm và xung kích bức tường ngăn cách trước thềm Đại Thừa. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_thanh_tam_thao_thang
+  ten: Thanh Tâm Thảo Thang
+  loai: dan_duoc
+  pham_cap: 2
+  canh_gioi: 0
+  he: [moc, thuy]
+  dung:
+    - heal: 1
+    - tam_ma: -2
+  gia: 55
+  mo_ta: Chén thuốc thảo mộc thanh mát hái nơi bờ suối đầu nguồn, uống vào lắng dịu khí huyết tán loạn và gột bớt tâm ma cho người mới bước chân vào đạo đồ. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_an_mach_ngu_linh_hoan
+  ten: An Mạch Ngũ Linh Hoàn
+  loai: dan_duoc
+  pham_cap: 3
+  canh_gioi: 1
+  he: [moc, tho]
+  dung:
+    - heal: 2
+    - heal_breakthrough_scar: 2
+  gia: 240
+  mo_ta: Hoàn thuốc màu lục nhạt hòa trộn năm vị linh thảo vùng đồng bằng, nhẹ nhàng hàn gắn kinh mạch bị xước sau những lần xung kích Trúc Cơ ở cảnh giới Luyện Khí. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_mau_son_tu_tam_dan
+  ten: Mẫu Sơn Tụ Tâm Đan
+  loai: dan_duoc
+  pham_cap: 7
+  canh_gioi: 5
+  he: [bang, thuy]
+  dung:
+    - heal: 5
+    - heal_breakthrough_scar: 6
+    - tam_ma: -8
+  gia: 19500
+  tag: [chi_khai_bao]
+  mo_ta: Linh đan luyện cùng băng tuyết đỉnh Mẫu Sơn, hơi lạnh thanh khiết len lỏi vào từng sợi thần thức, vá lành vết sẹo đột phá Luyện Hư cho tu sĩ Hóa Thần và đẩy lùi tâm ma. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_kim_dan_duong_nguyen_dan
+  ten: Kim Đan Dưỡng Nguyên Đan
+  loai: dan_duoc
+  pham_cap: 5
+  canh_gioi: 3
+  he: [tho, kim]
+  dung:
+    - tu_vi: 6
+    - duong_pham:
+        canh_gioi: 3
+        nam: 5
+  gia: 2450
+  mo_ta: Viên đan vàng óng tròn trịa, linh khí trầm ổn chảy chậm vào kim đan như suối nguồn bất tuyệt, bồi đắp căn cơ suốt năm năm ròng. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_nguyen_anh_on_hon_dan
+  ten: Nguyên Anh Ôn Hồn Đan
+  loai: dan_duoc
+  pham_cap: 6
+  canh_gioi: 4
+  he: [thuy, moc]
+  dung:
+    - tu_vi: 8
+    - duong_pham:
+        canh_gioi: 4
+        nam: 8
+  gia: 6400
+  tag: [chi_khai_bao]
+  mo_ta: Đan dược tỏa hương sen thanh khiết, bao bọc lấy nguyên anh như tấm áo lụa sương, âm thầm ôn dưỡng thần hồn qua tám năm khổ tu. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_hoa_than_ho_dao_dan
+  ten: Hóa Thần Hộ Đạo Đan
+  loai: dan_duoc
+  pham_cap: 7
+  canh_gioi: 5
+  he: [hoa, tho]
+  dung:
+    - tu_vi: 10
+    - duong_pham:
+        canh_gioi: 5
+        nam: 12
+  gia: 16800
+  tag: [chi_khai_bao]
+  mo_ta: Linh đan hun đúc từ tinh hoa mạch đất cổ, giữ lửa nguyên thần cháy bền vững, bảo hộ nền tảng đạo cơ trong mười hai năm tu luyện. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_luyen_hu_duong_chan_dan
+  ten: Luyện Hư Dưỡng Chân Đan
+  loai: dan_duoc
+  pham_cap: 10
+  canh_gioi: 6
+  he: [phong, thuy]
+  dung:
+    - tu_vi: 12
+    - duong_pham:
+        canh_gioi: 6
+        nam: 18
+  gia: 62000
+  tag: [hu_pham]
+  mo_ta: Bảo đan kết từ gió biển Nam Hải và sương mù hư không, giúp tu sĩ Luyện Hư gột rửa tạp khí, bồi bổ chân nguyên suốt mười tám năm. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_hop_the_cung_dao_dan
+  ten: Hợp Thể Củng Đạo Đan
+  loai: dan_duoc
+  pham_cap: 11
+  canh_gioi: 7
+  he: [vo_sac]
+  dung:
+    - tu_vi: 15
+    - duong_pham:
+        canh_gioi: 7
+        nam: 25
+  gia: 108000
+  tag: [dao_pham]
+  mo_ta: Viên đan mang sắc ngọc trầm mặc, ẩn chứa đạo vận đất trời, củng cố mối liên kết giữa thân xác và nguyên thần suốt hai mươi lăm năm. [Vật phẩm Mod Nam Việt]
+
+- id: item.nam_viet_dp_dai_thua_tien_nguyen_dan
+  ten: Đại Thừa Tiên Nguyên Đan
+  loai: dan_duoc
+  pham_cap: 12
+  canh_gioi: 8
+  he: [kim, thuy]
+  dung:
+    - tu_vi: 20
+    - duong_pham:
+        canh_gioi: 8
+        nam: 35
+  gia: 356000
+  tag: [tien_pham]
+  mo_ta: Tiên đan rạng rỡ hào quang chín sắc, chắt lọc tinh khí ngoài khơi Trường Sa, bồi đắp tiên nguyên vững chãi qua ba mươi lăm năm tuế nguyệt. [Vật phẩm Mod Nam Việt]

@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.29', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.30', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.29';
+    const ver = nvDiagState.version || '1.7.30';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.29',
+      version: 'v1.7.30',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Bổ sung 12 đan dược mới: 3 đan phá bình cảnh (Hóa Thần, Luyện Hư, Hợp Thể), 1 thang thuốc dưỡng tâm hồi phục cho Phàm Nhân, 2 thang đan chữa vết rạn đột phá (Luyện Khí, Hóa Thần) và 6 đan dưỡng phẩm từ Kết Đan tới Đại Thừa.',
+        'Thêm 3 kỳ ngộ trùng kết cho cường giả Luyện Hư, Hợp Thể và Đại Thừa để phá cũ kết mới, rèn đúc lại căn cơ.',
+        'Mở rộng đấu giá hội bậc cao đón nhận thêm đan dưỡng phẩm thượng hạng và ghi rõ nguy cơ tẩu hỏa khi trùng kết bậc cao.'
+      ]
+    },
+    {
+      version: 'v1.7.29',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Sửa lỗi thiếu dữ liệu khi tính phạt thất bại trước đó, nguy cơ đốt thọ nguyên và tỷ lệ vẫn lạc lúc đột phá ở ba cảnh giới Luyện Hư, Hợp Thể và Đại Thừa.',
         'Cân lại giá trị và hiệu quả của Luyện Hư Phá Giới Đan cho tương xứng với các đan dược phá giới cùng bậc Hợp Thể.'
@@ -934,7 +944,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.29');
+      const MOD_VERSION = String(mod?.version || '1.7.30');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -23064,19 +23074,7 @@ const patchLegacyCountryRefs = (mod) => {
 
     // 9. Mở khóa sinh Gia tộc cho ID địa danh Nam Việt (dd.*) & scale cảnh giới Thế lực / Linh thạch / Ngự linh CG 6-8
     if (typeof mod.patch === 'function') {
-      try {
-        mod.patch('core/world/faction_gen', 'burgOf', (orig) => (place) => {
-          const base = orig(place);
-          if (base !== undefined) return base;
-          if (!place?.id || typeof place.id !== 'string' || !place.id.startsWith('dd.')) return undefined;
-          let h = 2166136261;
-          for (let i = 0; i < place.id.length; i++) {
-            h ^= place.id.charCodeAt(i);
-            h = Math.imul(h, 16777619);
-          }
-          return (h >>> 0) + 100000;
-        });
-      } catch {}
+      // (core/world/faction_gen.burgOf được gộp chung với Fix 7 ở phía dưới)
 
       // (core/world/faction.realmRange được gộp chung ở phía dưới)
 
@@ -23499,7 +23497,7 @@ const patchLegacyCountryRefs = (mod) => {
       if (it.loai === 'cong_phap' || it.loai === 'phap_khi' || it.loai === 'hoi_phuc' || it.loai === 'dot_pha') return true;
       if (it.dot_pha) return true;
       const dung = Array.isArray(it.dung) ? it.dung : [];
-      return dung.some((d) => d && typeof d === 'object' && ('pha_binh_canh' in d || 'heal' in d || 'heal_breakthrough_scar' in d || 'heal_cell' in d));
+      return dung.some((d) => d && typeof d === 'object' && ('pha_binh_canh' in d || 'duong_pham' in d || 'heal' in d || 'heal_breakthrough_scar' in d || 'heal_cell' in d));
     };
     patchCore('core/encounter/shop/market', 'shelfPool', (orig) => (...args) => {
       const res = orig(...args);
@@ -24194,11 +24192,19 @@ const patchLegacyCountryRefs = (mod) => {
       return res;
     });
 
-    // --- Fix 7: Gia tộc trong thành trấn (burgOf + giaTocGoc) ---
+    // --- Fix 7: Gia tộc trong thành trấn (burgOf + giaTocGoc, đã gộp patch mục 9) ---
     patchCore('core/world/faction_gen', 'burgOf', (orig) => (dd) => {
       if (!dd) return undefined;
       if (typeof dd.burg === 'number') return dd.burg;
-      return orig(dd);
+      const base = orig(dd);
+      if (base !== undefined) return base;
+      if (!dd.id || typeof dd.id !== 'string' || !dd.id.startsWith('dd.')) return undefined;
+      let h = 2166136261;
+      for (let i = 0; i < dd.id.length; i++) {
+        h ^= dd.id.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0) + 100000;
     });
 
     const NAM_VIET_CLAN_SURNAMES = [
