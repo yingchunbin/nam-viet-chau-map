@@ -329,7 +329,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.34', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.35', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -358,7 +358,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.34';
+    const ver = nvDiagState.version || '1.7.35';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,13 +426,83 @@
     return text;
   };
 
+  // Mở thẻ chi tiết vật phẩm gốc của game 0.3.5 (itemCard + modal), tự động nổi trên Bách Bảo Giám & Giang Hồ
+  const nvOpenNativeItemModal = (ttApi, rawId, opts = {}) => {
+    try {
+      const kit = ttApi?.ui?.kit || (typeof window !== 'undefined' ? window.tuTien?.ui?.kit : null);
+      if (typeof kit?.itemCard !== 'function' || typeof kit?.modal !== 'function') return false;
+      const baseId = ttApi?.itemBase ? ttApi.itemBase(rawId) : String(rawId || '').split('~')[0];
+      if (!baseId) return false;
+      const content = ttApi?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
+      const def = content?.items?.get?.(String(rawId || '')) || content?.items?.get?.(baseId);
+      if (!def) return false;
+      const card = kit.itemCard({ id: baseId });
+      if (!card) return false;
+      const title = String(opts.title || def.ten || baseId);
+      const note = opts.note ? String(opts.note).trim() : '';
+      const statusText = opts.status ? String(opts.status) : '';
+      const m = kit.modal({
+        title,
+        size: 'sm',
+        closeOnBackdrop: true,
+        mount(host) {
+          const wrap = document.createElement('div');
+          wrap.className = 'nv-native-item-modal-body';
+          wrap.appendChild(card);
+          if (statusText) {
+            const stRow = document.createElement('div');
+            stRow.className = 'nv-native-item-note';
+            const ok = opts.statusOk !== undefined ? Boolean(opts.statusOk) : (statusText !== 'Đứt mạch' && statusText !== 'Khóa');
+            const badge = document.createElement('span');
+            badge.className = `bnv-tt-nhan ${ok ? 'tot' : 'xau'}`;
+            badge.textContent = statusText;
+            stRow.appendChild(badge);
+            if (opts.heSoText) {
+              const hs = document.createElement('span');
+              hs.textContent = ` · Hệ số ${opts.heSoText}`;
+              stRow.appendChild(hs);
+            }
+            wrap.appendChild(stRow);
+          }
+          if (note) {
+            const noteEl = document.createElement('div');
+            noteEl.className = 'nv-native-item-note';
+            noteEl.textContent = note;
+            wrap.appendChild(noteEl);
+          }
+          host.appendChild(wrap);
+          try {
+            const bd = host.closest?.('.ui-modal-backdrop');
+            if (bd) bd.style.zIndex = '100010';
+          } catch {}
+        },
+      });
+      if (m?.closed && typeof m.closed.then === 'function') {
+        m.closed.then(() => { try { card.destroy?.(); } catch {} });
+      }
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
   // --- Wave 74: Tab thông tin "Nam Việt" trong panel Nhân Giới (Lớp | Địa điểm | Chỉ hướng | Nam Việt) ---
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.34',
+      version: 'v1.7.35',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Đồng bộ thẻ chi tiết vật phẩm sang đúng giao diện gốc của trò chơi khi bấm xem đồ khoe trên Kênh Thế giới, khi soi trang bị người chơi khác và khi tra cứu trong Bách Bảo Giám — hiển thị đầy đủ viền phẩm cấp, ấn phái, hệ, yêu cầu cảnh giới, chiêu thức và hiệu ứng, luôn nổi rõ phía trên các cửa sổ đang mở.',
+        'Đổi toàn bộ 6 ô lọc và sắp xếp trong Bách Bảo Giám sang khung thả xuống giấy dó có dấu tích đỏ nâu chuẩn gốc, tự động lật lên trên khi sát đáy màn hình, không còn bị mở danh sách nền tối mặc định của trình duyệt trên điện thoại.',
+        'Đồng bộ bảng màu phẩm cấp và ngũ hành trên thẻ đồ khoe và danh sách Bách Bảo Giám theo đúng tông màu của trò chơi gốc để thống nhất thị giác.'
+      ]
+    },
+    {
+      version: 'v1.7.34',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Sửa nút Bách Bảo Giám trong bảng Thế cục: đồng bộ đúng kiểu nút và kích thước với các mục Tất cả, Lễ hội, Boss Hoàng Kim để nằm gọn ngay kế bên trong cùng hàng, không còn bị tách thành thanh ngang lớn bên dưới.',
         'Sửa lỗi khung chi tiết vật phẩm bị che phía sau Bách Bảo Giám: nay chạm thẳng vào bất kỳ dòng vật phẩm nào trong danh sách là bảng chi tiết hiện ngay phía trên, rõ ràng và dễ đọc.'
@@ -987,7 +1057,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.34');
+      const MOD_VERSION = String(mod?.version || '1.7.35');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -2128,18 +2198,19 @@
             vertical-align: baseline;
           }
           .nv-gh-item-chip:hover { filter: brightness(0.95); text-decoration: underline; }
-          .nv-gh-item-chip.g-1 { border-color: rgba(124, 111, 89, 0.55); color: #5f533f; }
-          .nv-gh-item-chip.g-2 { border-color: rgba(63, 122, 70, 0.5); color: #2b5f32; background: rgba(226, 241, 224, 0.55); }
-          .nv-gh-item-chip.g-3 { border-color: rgba(63, 110, 163, 0.5); color: #29517f; background: rgba(222, 235, 248, 0.55); }
-          .nv-gh-item-chip.g-4 { border-color: rgba(116, 74, 148, 0.5); color: #583474; background: rgba(235, 226, 245, 0.55); }
-          .nv-gh-item-chip.g-5 { border-color: rgba(184, 115, 32, 0.55); color: #8c520e; background: rgba(250, 236, 212, 0.6); }
-          .nv-gh-item-chip.g-6 { border-color: rgba(70, 120, 156, 0.55); color: #2d5572; background: rgba(220, 235, 245, 0.6); }
-          .nv-gh-item-chip.g-7 { border-color: rgba(123, 66, 184, 0.55); color: #572a87; background: rgba(235, 222, 250, 0.6); }
-          .nv-gh-item-chip.g-8 { border-color: #c96f2d; color: #8f4714; background: rgba(252, 234, 214, 0.96); }
-          .nv-gh-item-chip.g-9 { border-color: #b45309; color: #78350f; background: rgba(254, 240, 200, 0.96); }
-          .nv-gh-item-chip.g-10 { border-color: #3b6ea5; color: #1e3a5f; background: rgba(219, 234, 254, 0.96); }
-          .nv-gh-item-chip.g-11 { border-color: #8b2635; color: #5c121e; background: rgba(250, 224, 228, 0.96); }
-          .nv-gh-item-chip.g-12 { border-color: #b8860b; color: #6b4c00; background: linear-gradient(135deg, rgba(255, 248, 220, 0.98), rgba(252, 230, 175, 0.96)); }
+          .nv-gh-item-chip.g-1 { border-color: var(--ui-line-strong, rgba(43, 43, 43, 0.55)); color: var(--ui-ink, #2b2b2b); }
+          .nv-gh-item-chip.g-2 { border-color: color-mix(in srgb, var(--pham-2, #4f8a3c) 55%, transparent); color: var(--pham-2, #4f8a3c); background: color-mix(in srgb, var(--pham-2, #4f8a3c) 12%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-3 { border-color: color-mix(in srgb, var(--pham-3, #4a68a6) 55%, transparent); color: var(--pham-3, #4a68a6); background: color-mix(in srgb, var(--pham-3, #4a68a6) 12%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-4 { border-color: color-mix(in srgb, var(--pham-4, #7a4ba3) 55%, transparent); color: var(--pham-4, #7a4ba3); background: color-mix(in srgb, var(--pham-4, #7a4ba3) 12%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-5 { border-color: color-mix(in srgb, var(--pham-5, #c9661a) 55%, transparent); color: var(--pham-5, #c9661a); background: color-mix(in srgb, var(--pham-5, #c9661a) 12%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-6 { border-color: color-mix(in srgb, var(--pham-6, #c64a96) 55%, transparent); color: var(--pham-6, #c64a96); background: color-mix(in srgb, var(--pham-6, #c64a96) 12%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-7 { border-color: color-mix(in srgb, var(--pham-7, #b52a24) 60%, transparent); color: var(--pham-7, #b52a24); background: color-mix(in srgb, var(--pham-7, #b52a24) 12%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-8 { border-color: color-mix(in srgb, var(--pham-8, #8a4fc0) 65%, transparent); color: var(--pham-8, #8a4fc0); background: color-mix(in srgb, var(--pham-8, #8a4fc0) 14%, var(--ui-paper, #f0e9d6)); }
+          /* Bậc mở rộng của mod (9..12): bám theo bảng màu 0.3.5 */
+          .nv-gh-item-chip.g-9 { border-color: var(--ui-gold, #9a7322); color: var(--ui-gold, #9a7322); background: color-mix(in srgb, var(--ui-gold, #9a7322) 14%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-10 { border-color: var(--pham-3, #4a68a6); color: var(--pham-3, #4a68a6); background: color-mix(in srgb, var(--pham-3, #4a68a6) 14%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-11 { border-color: var(--pham-8, #8a4fc0); color: var(--pham-8, #8a4fc0); background: color-mix(in srgb, var(--pham-8, #8a4fc0) 16%, var(--ui-paper, #f0e9d6)); }
+          .nv-gh-item-chip.g-12 { border-color: var(--pham-7, #b52a24); color: var(--pham-7, #b52a24); background: linear-gradient(135deg, color-mix(in srgb, var(--ui-gold, #9a7322) 18%, var(--ui-paper, #f0e9d6)), color-mix(in srgb, var(--pham-7, #b52a24) 14%, var(--ui-paper, #f0e9d6))); }
           .nv-gh-attach-bar {
             display: none;
             align-items: center;
@@ -2217,36 +2288,36 @@
             width: min(360px, 100%);
             max-height: 82vh;
             overflow-y: auto;
-            background: #f5ebd6;
-            color: #3a2b1d;
-            border: 1.5px solid #9c7d50;
-            border-radius: 8px;
-            box-shadow: 0 10px 28px rgba(18, 10, 4, 0.45);
+            background: var(--ui-paper, #f0e9d6);
+            color: var(--ui-ink, #2b2b2b);
+            border: 1px solid var(--ui-line-strong, rgba(43, 43, 43, 0.55));
+            border-radius: 4px;
+            box-shadow: 0 10px 28px rgba(var(--ui-ink-rgb, 43, 43, 43), 0.35);
             padding: 12px 14px;
             box-sizing: border-box;
-            font-size: 12.5px;
+            font-size: calc(12.5px * var(--co-chu, 1));
             line-height: 1.45;
           }
           .nv-item-tip-top {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-bottom: 1px solid #ccb792;
+            border-bottom: 1px solid var(--ui-line, rgba(43, 43, 43, 0.25));
             padding-bottom: 6px;
             margin-bottom: 8px;
           }
           .nv-item-tip-title {
-            font-size: 15px;
+            font-size: calc(15px * var(--co-chu, 1));
             font-weight: 700;
-            color: #7d241c;
+            color: var(--ui-accent, #7a1f1a);
           }
           .nv-item-tip-close {
             width: 26px;
             height: 26px;
-            border: 1px solid #a88b61;
-            border-radius: 4px;
-            background: #efe2c8;
-            color: #6b2d22;
+            border: 1px solid var(--ui-line-strong, rgba(43, 43, 43, 0.55));
+            border-radius: 2px;
+            background: var(--ui-paper, #f0e9d6);
+            color: var(--ui-accent, #7a1f1a);
             font-size: 16px;
             line-height: 1;
             cursor: pointer;
@@ -2261,9 +2332,9 @@
             width: 58px;
             height: 58px;
             flex: 0 0 58px;
-            border-radius: 5px;
-            border: 1.5px solid #8a6c44;
-            background: #ebe0c8;
+            border-radius: 2px;
+            border: 1px solid var(--ui-line, rgba(43, 43, 43, 0.25));
+            background: rgba(var(--ui-ink-rgb, 43, 43, 43), 0.06);
             object-fit: contain;
             padding: 2px;
             box-sizing: border-box;
@@ -2272,44 +2343,44 @@
             display: flex;
             flex-direction: column;
             gap: 2px;
-            font-size: 12px;
-            color: #54412c;
+            font-size: calc(12px * var(--co-chu, 1));
+            color: var(--ui-ink-soft, #6b6558);
           }
           .nv-item-tip-immortal {
             display: inline-block;
             align-self: flex-start;
             font-size: 10.5px;
             font-weight: 700;
-            color: #8f4714;
-            background: #fae9cc;
-            border: 1px solid #c9923e;
-            border-radius: 4px;
+            color: var(--pham-8, #8a4fc0);
+            background: color-mix(in srgb, var(--pham-8, #8a4fc0) 10%, var(--ui-paper, #f0e9d6));
+            border: 1px solid color-mix(in srgb, var(--pham-8, #8a4fc0) 55%, transparent);
+            border-radius: 3px;
             padding: 0 5px;
             margin-top: 2px;
           }
           .nv-item-tip-sec {
-            border-top: 1px solid #d9c7a6;
+            border-top: 1px solid var(--ui-line, rgba(43, 43, 43, 0.25));
             padding-top: 6px;
             margin-top: 6px;
           }
           .nv-item-tip-sec-title {
-            font-size: 11.5px;
+            font-size: calc(11.5px * var(--co-chu, 1));
             font-weight: 700;
-            color: #7d241c;
+            color: var(--ui-accent, #7a1f1a);
             margin-bottom: 3px;
           }
           .nv-item-tip-row {
             display: flex;
             justify-content: space-between;
             gap: 8px;
-            font-size: 12px;
+            font-size: calc(12px * var(--co-chu, 1));
             padding: 1px 0;
           }
           .nv-item-tip-desc {
             font-style: italic;
-            color: #5f4f3c;
+            color: var(--ui-ink-soft, #6b6558);
             margin-top: 6px;
-            border-top: 1px dashed #d3c09e;
+            border-top: 1px dashed var(--ui-line, rgba(43, 43, 43, 0.25));
             padding-top: 6px;
           }
           #nv-pvp-auto-btn {
@@ -3457,16 +3528,16 @@
             max-height: calc(100dvh - 56px);
             display: flex;
             flex-direction: column;
-            background: var(--giay, #f5efe0);
-            border: 1px solid #9d825d;
-            border-radius: 8px;
-            box-shadow: 0 8px 28px rgba(24, 14, 6, 0.42);
-            color: #3d2b1a;
+            background: var(--ui-paper, #f0e9d6);
+            border: 1px solid var(--ui-line-strong, rgba(43, 43, 43, 0.55));
+            border-radius: 4px;
+            box-shadow: 0 8px 28px rgba(var(--ui-ink-rgb, 43, 43, 43), 0.35);
+            color: var(--ui-ink, #2b2b2b);
             overflow: hidden;
           }
           .nv-gh-tip-body {
             padding: 10px 13px 13px;
-            font-size: 12px;
+            font-size: calc(12px * var(--co-chu, 1));
             line-height: 1.42;
             overflow-y: auto;
             -webkit-overflow-scrolling: touch;
@@ -3480,28 +3551,28 @@
             font-weight: 700;
             padding: 2px 7px;
             border-radius: 4px;
-            border: 1px solid #3c7d42;
-            color: #2f6e35;
-            background: rgba(60, 125, 66, 0.08);
+            border: 1px solid var(--sinh, #3f8a4a);
+            color: var(--sinh, #3f8a4a);
+            background: rgba(63, 138, 74, 0.08);
             white-space: nowrap;
             flex: 0 0 auto;
           }
           .nv-gh-tip-status.off {
-            border-color: #9e8c72;
-            color: #70604a;
-            background: rgba(158, 140, 114, 0.12);
+            border-color: var(--ui-line, rgba(43, 43, 43, 0.25));
+            color: var(--ui-ink-soft, #6b6558);
+            background: rgba(var(--ui-ink-rgb, 43, 43, 43), 0.06);
           }
           .nv-gh-tip-sec {
             font-size: 11px;
             font-weight: 700;
-            color: #7f2a1f;
+            color: var(--ui-accent, #7a1f1a);
             margin-top: 3px;
             padding-top: 4px;
-            border-top: 1px solid rgba(157, 130, 93, 0.28);
+            border-top: 1px solid var(--ui-line, rgba(43, 43, 43, 0.25));
           }
           .nv-gh-tip-bullet {
             font-size: 11.5px;
-            color: #3d2b1a;
+            color: var(--ui-ink, #2b2b2b);
             padding-left: 12px;
             position: relative;
           }
@@ -3509,11 +3580,11 @@
             content: '•';
             position: absolute;
             left: 2px;
-            color: #7f2a1f;
+            color: var(--ui-accent, #7a1f1a);
           }
-          .nv-gh-tip-val-good { color: #2f6e35; }
-          .nv-gh-tip-val-bad { color: #9c2b1e; }
-          .nv-gh-tip-meta { font-size: 11px; color: #7a5c39; font-weight: 600; }
+          .nv-gh-tip-val-good { color: var(--sinh, #3f8a4a); }
+          .nv-gh-tip-val-bad { color: var(--khac, #b3322a); }
+          .nv-gh-tip-meta { font-size: 11px; color: var(--ui-ink-soft, #6b6558); font-weight: 600; }
           .nv-gh-ins-tabs {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -4199,8 +4270,8 @@
         loi: '雷', bang: '冰', phong: '風', am: '暗', vo_sac: '無',
       };
       const NV_HE_COLORS = {
-        kim: '#c8a84b', moc: '#4d9b56', thuy: '#3b82b6', hoa: '#c9503d', tho: '#9c7848',
-        loi: '#8b5cc4', bang: '#5fa9cc', phong: '#63a89a', am: '#5a4e6b', vo_sac: '#9a9284',
+        kim: 'var(--he-kim, #c3cad3)', moc: 'var(--he-moc, #8fb27a)', thuy: 'var(--he-thuy, #7fa3c4)', hoa: 'var(--he-hoa, #d58a6c)', tho: 'var(--he-tho, #d2b36e)',
+        loi: 'var(--he-loi, #a68cc8)', bang: 'var(--he-bang, #b5dbe6)', phong: 'var(--he-phong, #9cc7b4)', am: 'var(--he-am, #5b4a78)', vo_sac: 'var(--he-vo_sac, #a39b8c)',
       };
       const getNativePatchFn = (modulePath, exportName) => {
         try {
@@ -4285,6 +4356,13 @@
 
       const openItemTip = (rawDetail) => {
         if (!rawDetail) return;
+        if (rawDetail.id && nvOpenNativeItemModal(tt, rawDetail.id, {
+          title: rawDetail.name,
+          status: rawDetail.status,
+          statusOk: rawDetail.statusOk,
+          heSoText: rawDetail.heSo,
+          note: rawDetail.note,
+        })) return;
         const viewerContent = tt?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
         const localDef = (rawDetail.id && viewerContent?.items?.get) ? viewerContent.items.get(String(rawDetail.id)) : null;
         const artObj = localDef ? getNativeItemArtObj(localDef, viewerContent) : null;
@@ -6779,8 +6857,10 @@
       const nvItemBaseId = (id) => (tt?.itemBase ? tt.itemBase(id) : String(id || '').split('~')[0]);
       const NV_ITEM_LINK_RE = /\[\[nv_item:([a-zA-Z0-9_.\-~]+)\]\]/g;
       const openSharedItemTip = (itemId) => {
-        const def = tt?.content?.items?.get?.(itemId) || tt?.content?.items?.get?.(nvItemBaseId(itemId));
+        const baseId = nvItemBaseId(itemId);
+        const def = tt?.content?.items?.get?.(itemId) || tt?.content?.items?.get?.(baseId);
         if (!def) return;
+        if (nvOpenNativeItemModal(tt, baseId, { title: def.ten || baseId })) return;
         let overlay = document.getElementById('nv-item-tip-overlay');
         if (!overlay) {
           overlay = document.createElement('div');
@@ -10555,16 +10635,29 @@
           grid-template-columns: repeat(3, minmax(0, 1fr));
           gap: 5px;
         }
-        .nv-codex-select {
+        .nv-codex-dd-btn {
           width: 100%;
           min-width: 0;
-          padding: 4px 5px;
-          border-radius: 5px;
-          border: 1px solid #bfa982;
-          background: #fcf8ef;
-          color: #3a2d1d;
-          font-size: 11.5px;
-          font-family: inherit;
+          box-sizing: border-box;
+        }
+        .ui-popup.nv-codex-popup {
+          z-index: 100020;
+        }
+        .ui-modal-backdrop:has(.nv-native-item-modal-body) {
+          z-index: 100010 !important;
+        }
+        .nv-native-item-modal-body {
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+        }
+        .nv-native-item-note {
+          font-size: calc(11.5px * var(--co-chu, 1));
+          color: var(--ui-ink-soft, #6b6558);
+          border-top: 1px dashed var(--ui-line, rgba(43, 43, 43, 0.25));
+          padding-top: 6px;
+          line-height: 1.45;
+          white-space: pre-line;
         }
         .nv-codex-meta {
           display: flex;
@@ -10612,17 +10705,18 @@
           overflow: hidden;
           text-overflow: ellipsis;
         }
-        .nv-codex-row.g-2 .nv-codex-name { color: #2b5f32; }
-        .nv-codex-row.g-3 .nv-codex-name { color: #29517f; }
-        .nv-codex-row.g-4 .nv-codex-name { color: #583474; }
-        .nv-codex-row.g-5 .nv-codex-name { color: #8c520e; }
-        .nv-codex-row.g-6 .nv-codex-name { color: #2d5572; }
-        .nv-codex-row.g-7 .nv-codex-name { color: #572a87; }
-        .nv-codex-row.g-8 .nv-codex-name { color: #8f4714; }
-        .nv-codex-row.g-9 .nv-codex-name { color: #78350f; }
-        .nv-codex-row.g-10 .nv-codex-name { color: #1e3a5f; }
-        .nv-codex-row.g-11 .nv-codex-name { color: #5c121e; }
-        .nv-codex-row.g-12 .nv-codex-name { color: #6b4c00; }
+        .nv-codex-row.g-2 .nv-codex-name { color: var(--pham-2, #4f8a3c); }
+        .nv-codex-row.g-3 .nv-codex-name { color: var(--pham-3, #4a68a6); }
+        .nv-codex-row.g-4 .nv-codex-name { color: var(--pham-4, #7a4ba3); }
+        .nv-codex-row.g-5 .nv-codex-name { color: var(--pham-5, #c9661a); }
+        .nv-codex-row.g-6 .nv-codex-name { color: var(--pham-6, #c64a96); }
+        .nv-codex-row.g-7 .nv-codex-name { color: var(--pham-7, #b52a24); }
+        .nv-codex-row.g-8 .nv-codex-name { color: var(--pham-8, #8a4fc0); }
+        /* Bậc mở rộng của mod (9..12): bám theo bảng màu 0.3.5 */
+        .nv-codex-row.g-9 .nv-codex-name { color: var(--ui-gold, #9a7322); }
+        .nv-codex-row.g-10 .nv-codex-name { color: var(--pham-3, #4a68a6); }
+        .nv-codex-row.g-11 .nv-codex-name { color: var(--pham-8, #8a4fc0); }
+        .nv-codex-row.g-12 .nv-codex-name { color: var(--pham-7, #b52a24); }
         .nv-codex-info {
           font-size: 11px;
           color: #6b5840;
@@ -10768,8 +10862,9 @@
     overlay.setAttribute('aria-modal', 'true');
     overlay.setAttribute('aria-label', 'Bách Bảo Giám');
 
+    const DD_ARROW_SVG = '<svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>';
     overlay.innerHTML = `
-      <div class="nv-codex-card">
+      <div class="nv-codex-card hud-khung">
         <div class="nv-codex-head">
           <div>
             <div class="nv-codex-title">Bách Bảo Giám</div>
@@ -10786,52 +10881,12 @@
             <button type="button" class="nv-codex-reset">Xóa lọc</button>
           </div>
           <div class="nv-codex-filters">
-            <select class="nv-codex-select" data-f="loai" aria-label="Loại vật phẩm"><option value="">Loại: Tất cả</option></select>
-            <select class="nv-codex-select" data-f="grade" aria-label="Phẩm cấp">
-              <option value="">Phẩm: Tất cả</option>
-              <option value="1">1 · Phàm phẩm</option>
-              <option value="2">2 · Hoàng phẩm</option>
-              <option value="3">3 · Huyền phẩm</option>
-              <option value="4">4 · Địa phẩm</option>
-              <option value="5">5 · Thiên phẩm</option>
-              <option value="6">6 · Tiên phẩm</option>
-              <option value="7">7 · Thần phẩm</option>
-              <option value="8">8 · Đạo phẩm</option>
-              <option value="9">9 · Thượng Tiên</option>
-              <option value="10">10 · Hư phẩm</option>
-              <option value="11">11 · Đạo phẩm (cao)</option>
-              <option value="12">12 · Thượng Tiên (cao)</option>
-            </select>
-            <select class="nv-codex-select" data-f="cg" aria-label="Cảnh giới">
-              <option value="">Cảnh giới: Tất cả</option>
-              <option value="0">0 · Phàm Nhân</option>
-              <option value="1">1 · Luyện Khí</option>
-              <option value="2">2 · Trúc Cơ</option>
-              <option value="3">3 · Kết Đan</option>
-              <option value="4">4 · Nguyên Anh</option>
-              <option value="5">5 · Hóa Thần</option>
-              <option value="6">6 · Luyện Hư</option>
-              <option value="7">7 · Hợp Thể</option>
-              <option value="8">8 · Đại Thừa</option>
-            </select>
-            <select class="nv-codex-select" data-f="he" aria-label="Hệ"><option value="">Hệ: Tất cả</option></select>
-            <select class="nv-codex-select" data-f="use" aria-label="Công dụng">
-              <option value="">Công dụng: Tất cả</option>
-              <option value="dot_pha">Đột phá</option>
-              <option value="pha_binh_canh">Phá bình cảnh</option>
-              <option value="chua_chan_ton">Chữa chấn tổn</option>
-              <option value="duong_pham">Dưỡng phẩm</option>
-              <option value="tang_tu_vi">Tăng tu vi</option>
-              <option value="ban_menh">Bản mệnh</option>
-              <option value="thuoc_bo">Thuộc bộ</option>
-            </select>
-            <select class="nv-codex-select" data-f="sort" aria-label="Sắp xếp">
-              <option value="grade_desc">Sắp xếp: Phẩm cao → thấp</option>
-              <option value="grade_asc">Sắp xếp: Phẩm thấp → cao</option>
-              <option value="cg_desc">Sắp xếp: Cảnh giới cao → thấp</option>
-              <option value="price_desc">Sắp xếp: Giá cao → thấp</option>
-              <option value="name_asc">Sắp xếp: Tên A → Z</option>
-            </select>
+            <button type="button" class="ui-select ui-field-sm nv-codex-dd-btn" data-f="loai" aria-haspopup="listbox" aria-expanded="false" aria-label="Loại vật phẩm"><span class="ui-select-label">Loại: Tất cả</span><span class="ui-select-arrow" aria-hidden="true">${DD_ARROW_SVG}</span></button>
+            <button type="button" class="ui-select ui-field-sm nv-codex-dd-btn" data-f="grade" aria-haspopup="listbox" aria-expanded="false" aria-label="Phẩm cấp"><span class="ui-select-label">Phẩm: Tất cả</span><span class="ui-select-arrow" aria-hidden="true">${DD_ARROW_SVG}</span></button>
+            <button type="button" class="ui-select ui-field-sm nv-codex-dd-btn" data-f="cg" aria-haspopup="listbox" aria-expanded="false" aria-label="Cảnh giới"><span class="ui-select-label">Cảnh giới: Tất cả</span><span class="ui-select-arrow" aria-hidden="true">${DD_ARROW_SVG}</span></button>
+            <button type="button" class="ui-select ui-field-sm nv-codex-dd-btn" data-f="he" aria-haspopup="listbox" aria-expanded="false" aria-label="Hệ"><span class="ui-select-label">Hệ: Tất cả</span><span class="ui-select-arrow" aria-hidden="true">${DD_ARROW_SVG}</span></button>
+            <button type="button" class="ui-select ui-field-sm nv-codex-dd-btn" data-f="use" aria-haspopup="listbox" aria-expanded="false" aria-label="Công dụng"><span class="ui-select-label">Công dụng: Tất cả</span><span class="ui-select-arrow" aria-hidden="true">${DD_ARROW_SVG}</span></button>
+            <button type="button" class="ui-select ui-field-sm nv-codex-dd-btn" data-f="sort" aria-haspopup="listbox" aria-expanded="false" aria-label="Sắp xếp"><span class="ui-select-label">Sắp xếp: Phẩm cao → thấp</span><span class="ui-select-arrow" aria-hidden="true">${DD_ARROW_SVG}</span></button>
           </div>
         </div>
         <div class="nv-codex-meta">
@@ -10870,12 +10925,195 @@
     const detailTipBtn = overlay.querySelector('[data-act="tip"]');
     const detailShareBtn = overlay.querySelector('[data-act="share"]');
 
-    const selLoai = overlay.querySelector('[data-f="loai"]');
-    const selGrade = overlay.querySelector('[data-f="grade"]');
-    const selCg = overlay.querySelector('[data-f="cg"]');
-    const selHe = overlay.querySelector('[data-f="he"]');
-    const selUse = overlay.querySelector('[data-f="use"]');
-    const selSort = overlay.querySelector('[data-f="sort"]');
+    let activeCodexPopup = null;
+    let activeCodexBtn = null;
+    const closeActiveCodexPopup = () => {
+      if (activeCodexPopup && activeCodexPopup.parentNode) activeCodexPopup.parentNode.removeChild(activeCodexPopup);
+      activeCodexPopup = null;
+      if (activeCodexBtn) {
+        activeCodexBtn.setAttribute('aria-expanded', 'false');
+        activeCodexBtn = null;
+      }
+    };
+    document.addEventListener('click', (e) => {
+      if (!activeCodexPopup) return;
+      if (activeCodexPopup.contains(e.target) || (activeCodexBtn && activeCodexBtn.contains(e.target))) return;
+      closeActiveCodexPopup();
+    }, true);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && activeCodexPopup) {
+        e.stopPropagation();
+        closeActiveCodexPopup();
+      }
+    }, true);
+    window.addEventListener('resize', () => { if (activeCodexPopup) closeActiveCodexPopup(); });
+
+    const createCodexDropdown = (triggerBtn, initialOptions, initialValue, onChange) => {
+      const labelEl = triggerBtn.querySelector('.ui-select-label') || triggerBtn;
+      let opts = Array.isArray(initialOptions) ? initialOptions.slice() : [];
+      let currentVal = initialValue !== undefined && initialValue !== null ? String(initialValue) : '';
+      const syncLabel = () => {
+        const hit = opts.find((o) => String(o.value) === currentVal) || opts[0];
+        labelEl.textContent = hit ? String(hit.label) : '';
+      };
+      syncLabel();
+      triggerBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (activeCodexBtn === triggerBtn && activeCodexPopup) {
+          closeActiveCodexPopup();
+          return;
+        }
+        closeActiveCodexPopup();
+        const rect = triggerBtn.getBoundingClientRect();
+        const popup = document.createElement('div');
+        popup.className = 'ui-popup nv-codex-popup';
+        popup.setAttribute('data-popup-layer', '1');
+        const list = document.createElement('div');
+        list.className = 'ui-option-list has-selection';
+        list.setAttribute('role', 'listbox');
+        if (!opts.length) {
+          const empty = document.createElement('div');
+          empty.className = 'ui-option-empty';
+          empty.textContent = 'Không có.';
+          list.appendChild(empty);
+        } else {
+          for (let i = 0; i < opts.length; i++) {
+            const o = opts[i];
+            const valStr = String(o.value);
+            const item = document.createElement('div');
+            item.className = valStr === currentVal ? 'ui-option selected' : 'ui-option';
+            item.setAttribute('role', 'option');
+            item.setAttribute('aria-selected', valStr === currentVal ? 'true' : 'false');
+            item.textContent = String(o.label);
+            item.addEventListener('click', (ev) => {
+              ev.stopPropagation();
+              const changed = currentVal !== valStr;
+              currentVal = valStr;
+              syncLabel();
+              closeActiveCodexPopup();
+              if (changed && typeof onChange === 'function') onChange(currentVal);
+            });
+            list.appendChild(item);
+          }
+        }
+        popup.appendChild(list);
+        const popW = Math.min(Math.max(rect.width, 168), Math.max(168, window.innerWidth - 16));
+        let left = rect.left;
+        if (left + popW > window.innerWidth - 8) left = Math.max(8, window.innerWidth - 8 - popW);
+        if (left < 8) left = 8;
+        const spaceBelow = window.innerHeight - rect.bottom - 10;
+        const spaceAbove = rect.top - 10;
+        const flipUp = spaceBelow < 180 && spaceAbove > spaceBelow;
+        const maxH = Math.max(120, Math.min(280, flipUp ? spaceAbove : spaceBelow));
+        popup.style.left = `${Math.round(left)}px`;
+        popup.style.width = `${Math.round(popW)}px`;
+        popup.style.maxHeight = `${Math.round(maxH)}px`;
+        if (flipUp) {
+          popup.style.bottom = `${Math.round(window.innerHeight - rect.top + 2)}px`;
+          popup.style.top = 'auto';
+        } else {
+          popup.style.top = `${Math.round(rect.bottom + 2)}px`;
+          popup.style.bottom = 'auto';
+        }
+        document.body.appendChild(popup);
+        triggerBtn.setAttribute('aria-expanded', 'true');
+        activeCodexPopup = popup;
+        activeCodexBtn = triggerBtn;
+        const selEl = list.querySelector('.ui-option.selected');
+        if (selEl && typeof selEl.scrollIntoView === 'function') {
+          try { selEl.scrollIntoView({ block: 'nearest' }); } catch {}
+        }
+      });
+      return {
+        get value() { return currentVal; },
+        set value(v) {
+          currentVal = v !== undefined && v !== null ? String(v) : '';
+          syncLabel();
+        },
+        setOptions(nextOpts) {
+          opts = Array.isArray(nextOpts) ? nextOpts.slice() : [];
+          if (!opts.some((o) => String(o.value) === currentVal)) currentVal = opts[0] ? String(opts[0].value) : '';
+          syncLabel();
+        },
+      };
+    };
+
+    const selLoai = createCodexDropdown(
+      overlay.querySelector('[data-f="loai"]'),
+      [{ value: '', label: 'Loại: Tất cả' }],
+      '',
+      () => applyFilters()
+    );
+    const selGrade = createCodexDropdown(
+      overlay.querySelector('[data-f="grade"]'),
+      [
+        { value: '', label: 'Phẩm: Tất cả' },
+        { value: '1', label: '1 · Phàm phẩm' },
+        { value: '2', label: '2 · Hoàng phẩm' },
+        { value: '3', label: '3 · Huyền phẩm' },
+        { value: '4', label: '4 · Địa phẩm' },
+        { value: '5', label: '5 · Thiên phẩm' },
+        { value: '6', label: '6 · Tiên phẩm' },
+        { value: '7', label: '7 · Thần phẩm' },
+        { value: '8', label: '8 · Đạo phẩm' },
+        { value: '9', label: '9 · Thượng Tiên' },
+        { value: '10', label: '10 · Hư phẩm' },
+        { value: '11', label: '11 · Đạo phẩm (cao)' },
+        { value: '12', label: '12 · Thượng Tiên (cao)' },
+      ],
+      '',
+      () => applyFilters()
+    );
+    const selCg = createCodexDropdown(
+      overlay.querySelector('[data-f="cg"]'),
+      [
+        { value: '', label: 'Cảnh giới: Tất cả' },
+        { value: '0', label: '0 · Phàm Nhân' },
+        { value: '1', label: '1 · Luyện Khí' },
+        { value: '2', label: '2 · Trúc Cơ' },
+        { value: '3', label: '3 · Kết Đan' },
+        { value: '4', label: '4 · Nguyên Anh' },
+        { value: '5', label: '5 · Hóa Thần' },
+        { value: '6', label: '6 · Luyện Hư' },
+        { value: '7', label: '7 · Hợp Thể' },
+        { value: '8', label: '8 · Đại Thừa' },
+      ],
+      '',
+      () => applyFilters()
+    );
+    const selHe = createCodexDropdown(
+      overlay.querySelector('[data-f="he"]'),
+      [{ value: '', label: 'Hệ: Tất cả' }],
+      '',
+      () => applyFilters()
+    );
+    const selUse = createCodexDropdown(
+      overlay.querySelector('[data-f="use"]'),
+      [
+        { value: '', label: 'Công dụng: Tất cả' },
+        { value: 'dot_pha', label: 'Đột phá' },
+        { value: 'pha_binh_canh', label: 'Phá bình cảnh' },
+        { value: 'chua_chan_ton', label: 'Chữa chấn tổn' },
+        { value: 'duong_pham', label: 'Dưỡng phẩm' },
+        { value: 'tang_tu_vi', label: 'Tăng tu vi' },
+        { value: 'ban_menh', label: 'Bản mệnh' },
+        { value: 'thuoc_bo', label: 'Thuộc bộ' },
+      ],
+      '',
+      () => applyFilters()
+    );
+    const selSort = createCodexDropdown(
+      overlay.querySelector('[data-f="sort"]'),
+      [
+        { value: 'grade_desc', label: 'Sắp xếp: Phẩm cao → thấp' },
+        { value: 'grade_asc', label: 'Sắp xếp: Phẩm thấp → cao' },
+        { value: 'cg_desc', label: 'Sắp xếp: Cảnh giới cao → thấp' },
+        { value: 'price_desc', label: 'Sắp xếp: Giá cao → thấp' },
+        { value: 'name_asc', label: 'Sắp xếp: Tên A → Z' },
+      ],
+      'grade_desc',
+      () => applyFilters()
+    );
 
     const USE_MASK_MAP = {
       dot_pha: NV_CODEX_FLAG.DOT_PHA,
@@ -10891,24 +11129,14 @@
       if (indexData) return indexData;
       const content = tt?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
       indexData = buildItemCodexIndex(content, tt?.__nvCodexHelpers);
-      const fragLoai = document.createDocumentFragment();
-      for (let i = 0; i < indexData.loaiList.length; i++) {
-        const l = indexData.loaiList[i];
-        const opt = document.createElement('option');
-        opt.value = l;
-        opt.textContent = TYPE_SHORT[l] || l;
-        fragLoai.appendChild(opt);
-      }
-      selLoai.appendChild(fragLoai);
-      const fragHe = document.createDocumentFragment();
-      for (let i = 0; i < indexData.heList.length; i++) {
-        const h = indexData.heList[i];
-        const opt = document.createElement('option');
-        opt.value = h;
-        opt.textContent = ELEM_SHORT[h] || h;
-        fragHe.appendChild(opt);
-      }
-      selHe.appendChild(fragHe);
+      selLoai.setOptions([
+        { value: '', label: 'Loại: Tất cả' },
+        ...indexData.loaiList.map((l) => ({ value: l, label: TYPE_SHORT[l] || l })),
+      ]);
+      selHe.setOptions([
+        { value: '', label: 'Hệ: Tất cả' },
+        ...indexData.heList.map((h) => ({ value: h, label: ELEM_SHORT[h] || h })),
+      ]);
       return indexData;
     };
 
@@ -10916,8 +11144,10 @@
       if (!entry) return;
       const phamTxt = gradeLabelOf(entry.grade12) || `Phẩm ${entry.grade12}`;
       const cgTxt = `Cần ${NV_CODEX_CG_NAMES[entry.cg] || `Cảnh giới ${entry.cg}`}`;
+      const noteTxt = entry.srcHint ? `Tìm ở đâu: ${entry.srcHint}` : '';
       const baseMoTa = String(entry.def?.mo_ta || '').trim();
-      const moTa = baseMoTa ? `${baseMoTa}\n\nTìm ở đâu: ${entry.srcHint}` : `Tìm ở đâu: ${entry.srcHint}`;
+      const moTa = baseMoTa && noteTxt ? `${baseMoTa}\n\n${noteTxt}` : (baseMoTa || noteTxt);
+      if (nvOpenNativeItemModal(tt, entry.id, { title: entry.name, note: noteTxt })) return;
       try {
         tt?.__nvOpenItemTip?.({
           id: entry.id,
@@ -10928,6 +11158,7 @@
           canCanhGioi: cgTxt,
           gia: entry.gia,
           moTa,
+          note: noteTxt,
         });
       } catch {}
     };
@@ -11048,7 +11279,10 @@
       renderPage();
     };
 
-    const closeCodex = () => overlay.classList.remove('open');
+    const closeCodex = () => {
+      closeActiveCodexPopup();
+      overlay.classList.remove('open');
+    };
     const openCodex = () => {
       overlay.classList.add('open');
       ensureIndex();
@@ -11080,6 +11314,7 @@
       try { searchInput.focus(); } catch {}
     });
     resetBtn.addEventListener('click', () => {
+      closeActiveCodexPopup();
       searchInput.value = '';
       selLoai.value = '';
       selGrade.value = '';
@@ -11089,9 +11324,6 @@
       selSort.value = 'grade_desc';
       updateDetailBar(null);
       applyFilters();
-    });
-    [selLoai, selGrade, selCg, selHe, selUse, selSort].forEach((sel) => {
-      sel.addEventListener('change', applyFilters);
     });
     prevBtn.addEventListener('click', () => {
       if (currentPage > 1) { currentPage--; renderPage(); }
@@ -24801,7 +25033,7 @@ const installReadyCorePatches = (tt, mod) => {
           if (now - lastOverlayCheck < 1000) return cachedOverlayOpen;
           lastOverlayCheck = now;
           cachedOverlayOpen = document.querySelector(
-            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open, #nv-codex-overlay.open'
+            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open, #nv-gh-item-tip.open, #nv-codex-overlay.open'
           ) !== null;
           return cachedOverlayOpen;
         };

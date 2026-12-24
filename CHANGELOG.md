@@ -1,3 +1,9 @@
+## v1.7.35 (2026-12-24)
+
+- Đồng bộ thẻ chi tiết vật phẩm sang đúng giao diện gốc của trò chơi khi bấm xem đồ khoe trên **Kênh Thế giới**, khi soi trang bị người chơi khác và khi tra cứu trong **Bách Bảo Giám** — hiển thị đầy đủ viền phẩm cấp, ấn phái, hệ, yêu cầu cảnh giới, chiêu thức và hiệu ứng, luôn nổi rõ phía trên các cửa sổ đang mở.
+- Đổi toàn bộ 6 ô lọc và sắp xếp trong **Bách Bảo Giám** sang khung thả xuống giấy dó có dấu tích đỏ nâu chuẩn gốc, tự động lật lên trên khi sát đáy màn hình, không còn bị mở danh sách nền tối mặc định của trình duyệt trên điện thoại.
+- Đồng bộ bảng màu phẩm cấp và ngũ hành trên thẻ đồ khoe và danh sách **Bách Bảo Giám** theo đúng tông màu của trò chơi gốc để thống nhất thị giác.
+
 ## v1.7.34 (2026-12-24)
 
 - Sửa nút **Bách Bảo Giám** trong bảng **Thế cục**: đồng bộ đúng kiểu nút và kích thước với các mục **Tất cả**, **Lễ hội**, **Boss Hoàng Kim** để nằm gọn ngay kế bên trong cùng hàng, không còn bị tách thành thanh ngang lớn bên dưới.
