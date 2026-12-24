@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.26', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.27', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.26';
+    const ver = nvDiagState.version || '1.7.27';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,17 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.26',
+      version: 'v1.7.27',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Bổ sung mã ấn ký hợp lệ cho 4 pháp khí Hoàng Kim bậc Hợp Thể và Đại Thừa thuộc hệ Âm Pháp và Phù Lục, khắc phục triệt để lỗi loại bỏ dây chuyền sang thủ lĩnh và sự kiện liên quan.'
+      ]
+    },
+    {
+      version: 'v1.7.26',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Nâng cấp toàn diện 104 Thủ lĩnh Hoàng Kim: bổ sung đặc tính chiến đấu riêng theo bản sắc từng vị, tăng hộ thể, phân hóa sức mạnh theo lối đánh và mở rộng chiêu thức bậc Đại Thừa.',
         'Cân chỉnh lại 60 yêu thú cảnh giới Luyện Hư, Hợp Thể và Đại Thừa để tăng độ bền bỉ, hộ thể và sát thương tương xứng với cảnh giới cao.',
@@ -908,7 +916,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.26');
+      const MOD_VERSION = String(mod?.version || '1.7.27');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;

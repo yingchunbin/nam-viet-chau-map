@@ -3855,6 +3855,7 @@
       ratio: 0.3
       chance: 0.85
     - kind: mark
+      mark: am_an
       turns: 2
       ratio: 0.2
       chance: 0.72
@@ -3926,6 +3927,7 @@
       chance: 0.85
       stacks: 2
     - kind: mark
+      mark: am_an
       turns: 2
       ratio: 0.25
       chance: 0.75
@@ -4729,6 +4731,7 @@
       chance: 0.81
       stacks: 2
     - kind: mark
+      mark: loi_an
       turns: 2
       ratio: 0.2
       chance: 0.72
@@ -4801,6 +4804,7 @@
       chance: 0.84
       stacks: 3
     - kind: mark
+      mark: loi_an
       turns: 2
       ratio: 0.25
       chance: 0.75

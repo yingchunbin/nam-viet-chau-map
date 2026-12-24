@@ -1,3 +1,7 @@
+## v1.7.27 (2026-12-24)
+
+- Bổ sung mã ấn ký hợp lệ cho 4 pháp khí Hoàng Kim bậc Hợp Thể và Đại Thừa thuộc hệ Âm Pháp và Phù Lục (`am_an`, `loi_an`), khắc phục triệt để lỗi loại bỏ dây chuyền sang thủ lĩnh và sự kiện liên quan.
+
 ## v1.7.26 (2026-12-24)
 
 - Nâng cấp toàn diện 104 Thủ lĩnh Hoàng Kim (26 dòng từ Hóa Thần tới Đại Thừa): bổ sung đặc tính chiến đấu riêng theo bản sắc từng vị, tăng hộ thể và phân hóa sức mạnh rõ rệt theo lối đánh, mở rộng thêm chiêu thức đặc trưng cho bậc Đại Thừa và cho phép 6 vị đỉnh phong hành động 2 lần mỗi lượt.
