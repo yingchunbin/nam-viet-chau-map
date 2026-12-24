@@ -1,3 +1,8 @@
+## v1.7.28 (2026-12-24)
+
+- Sửa lỗi chặn oan khi thăng phẩm bản mệnh pháp bảo ở cảnh giới Luyện Hư trở lên (nhất là mốc lên Hư phẩm) và đồng bộ ngưỡng tâm huyết cho các bậc thấp khi có đủ linh thạch và thọ nguyên.
+- Sửa lỗi kiểm tra cảnh giới chưa được truyền đúng khi nuốt pháp khí lấy điểm và khi bồi văn cấp cao cho bản mệnh pháp bảo, giúp tính đúng bậc vật phẩm phù hợp theo cảnh giới hiện tại.
+
 ## v1.7.27 (2026-12-24)
 
 - Bổ sung mã ấn ký hợp lệ cho 4 pháp khí Hoàng Kim bậc Hợp Thể và Đại Thừa thuộc hệ Âm Pháp và Phù Lục (`am_an`, `loi_an`), khắc phục triệt để lỗi loại bỏ dây chuyền sang thủ lĩnh và sự kiện liên quan.

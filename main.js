@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.27', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.28', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.27';
+    const ver = nvDiagState.version || '1.7.28';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.27',
+      version: 'v1.7.28',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Sửa lỗi chặn oan khi thăng phẩm bản mệnh pháp bảo ở cảnh giới Luyện Hư trở lên (nhất là mốc lên Hư phẩm) và đồng bộ ngưỡng tâm huyết cho các bậc thấp khi đủ linh thạch và thọ nguyên.',
+        'Sửa lỗi truyền thiếu cảnh giới khi nuốt pháp khí lấy điểm và khi bồi văn cấp cao cho bản mệnh pháp bảo, giúp tính đúng bậc vật phẩm phù hợp theo cảnh giới.'
+      ]
+    },
+    {
+      version: 'v1.7.27',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Bổ sung mã ấn ký hợp lệ cho 4 pháp khí Hoàng Kim bậc Hợp Thể và Đại Thừa thuộc hệ Âm Pháp và Phù Lục, khắc phục triệt để lỗi loại bỏ dây chuyền sang thủ lĩnh và sự kiện liên quan.'
       ]
@@ -916,7 +925,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.27');
+      const MOD_VERSION = String(mod?.version || '1.7.28');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -11876,18 +11885,20 @@
       } else if (nextG === 12) {
         if (cg < 8) return 'Cần cảnh giới Đại Thừa để lên Thượng Tiên phẩm.';
         if (exp < 580) return 'Cần tầng Đạo Thành (580 tâm huyết) để lên Thượng Tiên phẩm.';
+      } else if (cg < 6) {
+        if (exp < 200) return 'Cần tầng Viên mãn.';
+      } else if (cg === 6) {
+        if (exp < 360) return 'Cần tầng Thông Linh (360 tâm huyết).';
       } else {
-        return orig(ch);
+        if (exp < 580) return 'Cần tầng Đạo Thành (580 tâm huyết).';
       }
-      const placeErr = typeof natalSrc?.natalPlaceError === 'function' ? natalSrc.natalPlaceError(ch) : null;
-      if (placeErr) return placeErr;
       const quote = natalSrc?.ascendQuote?.(ch, n);
       if (!quote) return orig(ch);
       if ((ch.linhThach ?? 0) < quote.stone) return 'Thiếu linh thạch.';
       if (typeof natalSrc?.burnable === 'function' && !natalSrc.burnable(ch, quote.essence)) {
         return 'Thọ nguyên còn quá ít để đốt tinh huyết.';
       }
-      return orig(ch);
+      return null;
     });
 
     safePatch('core/character/natal', 'applyAscend', (orig) => (ch, ok) => {
@@ -11901,14 +11912,18 @@
       return res;
     });
 
-    safePatch('core/character/natal', 'devourPoints', (orig) => (natal, foodGrade) => {
+    safePatch('core/character/natal', 'devourPoints', (orig) => (natal, foodGrade, canhGioi) => {
       const bal = tt.core?.['balance/natal'] ?? {};
       const gap = bal.NATAL_DEVOUR_LOW_GAP ?? 3;
       const lowRatio = bal.NATAL_DEVOUR_LOW_RATIO ?? 0.5;
-      const base = orig(natal, foodGrade);
-      // orig checks foodGrade <= natal.grade - gap; fix using gRank across [7 -> 10]
-      const rawLow = foodGrade <= natal.grade - gap;
-      const rankLow = gRank(foodGrade) <= gRank(natal.grade) - gap;
+      const natalSrc = getSrc('core/character/natal');
+      const base = orig(natal, foodGrade, canhGioi);
+      const feedGrade = typeof natalSrc?.runeFeedGrade === 'function'
+        ? natalSrc.runeFeedGrade(natal, canhGioi)
+        : natal.grade;
+      // orig checks foodGrade <= feedGrade - gap; fix using gRank across [7 -> 10]
+      const rawLow = foodGrade <= feedGrade - gap;
+      const rankLow = gRank(foodGrade) <= gRank(feedGrade) - gap;
       if (rawLow === rankLow) return base;
       return rankLow ? base * lowRatio : base / lowRatio;
     });
@@ -11923,11 +11938,11 @@
       return orig(ch, runeId, foodGrade);
     });
 
-    safePatch('core/character/natal', 'runeUpgradeBlock', (orig) => (natal, level, foodGrade) => {
+    safePatch('core/character/natal', 'runeUpgradeBlock', (orig) => (natal, level, foodGrade, canhGioi) => {
       const nv = safeState(tt)?.run?.nhanVat;
-      const cg = nv?.natal === natal ? nv.canhGioi : null;
+      const cg = canhGioi !== undefined ? canhGioi : (nv?.natal === natal ? nv.canhGioi : null);
       if ((cg == null || cg <= 5) && level < 4 && (natal?.grade ?? 0) < 10 && (foodGrade ?? 0) < 10) {
-        return orig(natal, level, foodGrade);
+        return orig(natal, level, foodGrade, canhGioi);
       }
       const bal = tt.core?.['balance/natal'] ?? {};
       const maxLv = bal.NATAL_RUNE_MAX_LEVEL ?? RUNE_MAX_LEVEL;
@@ -11936,7 +11951,11 @@
       if (level >= realmMaxLv) return 'Văn này đã đạt trần cảnh giới hiện tại.';
       const ptsLen = (bal.NATAL_RUNE_LEVEL_POINTS ?? [10, 30]).length;
       const highGap = bal.NATAL_RUNE_HIGH_GAP ?? 0;
-      if (level >= ptsLen && gRank(foodGrade) < gRank(natal.grade) - highGap) {
+      const natalSrc = getSrc('core/character/natal');
+      const feedGrade = typeof natalSrc?.runeFeedGrade === 'function'
+        ? natalSrc.runeFeedGrade(natal, cg)
+        : natal.grade;
+      if (level >= ptsLen && gRank(foodGrade) < gRank(feedGrade) - highGap) {
         return 'Món quá yếu để bồi văn cấp cao.';
       }
       return null;
