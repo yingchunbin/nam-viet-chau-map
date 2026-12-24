@@ -1,3 +1,8 @@
+## v1.7.32 (2026-12-24)
+
+- Sửa lỗi khẩn cấp khiến các tính năng mở rộng của bản đồ Nam Việt bị bỏ qua khi khởi động: kích hoạt lại đầy đủ gia tộc trong thành trấn, cảnh giới thế lực, cân bằng linh thạch cảnh giới cao, hải trình vượt biển, bí cảnh, lọc vật phẩm cửa hàng, đấu giá hội, lời thoại nhân vật, khóa tử chiến Boss Hoàng Kim và gợi ý tân thủ.
+- Đưa các điều chỉnh mở rộng về đúng thời điểm khởi động để trò chơi hoạt động trọn vẹn và ổn định.
+
 ## v1.7.31 (2026-12-24)
 
 - Tăng độ ổn định khi trò chơi gốc có bản cập nhật mới: các điều chỉnh mở rộng của bản đồ Nam Việt nay tự động bỏ qua an toàn nếu trò chơi gốc thay đổi cấu trúc bên trong, tránh gây lỗi đứng game.
