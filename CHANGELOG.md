@@ -1,3 +1,8 @@
+## v1.7.34 (2026-12-24)
+
+- Sửa nút **Bách Bảo Giám** trong bảng **Thế cục**: đồng bộ đúng kiểu nút và kích thước với các mục **Tất cả**, **Lễ hội**, **Boss Hoàng Kim** để nằm gọn ngay kế bên trong cùng hàng, không còn bị tách thành thanh ngang lớn bên dưới.
+- Sửa lỗi khung chi tiết vật phẩm bị che phía sau **Bách Bảo Giám**: nay chạm thẳng vào bất kỳ dòng vật phẩm nào trong danh sách là bảng chi tiết hiện ngay phía trên, rõ ràng và dễ đọc.
+
 ## v1.7.33 (2026-12-24)
 
 - Sửa lỗi nút Khoe vật phẩm bị ẩn trên một số máy khi xem đồ có phẩm chất đặc biệt, khi dùng giao diện tiếng Anh, khi nút hành động hiện trễ hoặc khi mở túi đồ chồng lên cửa tiệm, chợ.

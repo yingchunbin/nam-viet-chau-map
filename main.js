@@ -329,7 +329,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.33', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.34', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -358,7 +358,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.33';
+    const ver = nvDiagState.version || '1.7.34';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -430,9 +430,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.33',
+      version: 'v1.7.34',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Sửa nút Bách Bảo Giám trong bảng Thế cục: đồng bộ đúng kiểu nút và kích thước với các mục Tất cả, Lễ hội, Boss Hoàng Kim để nằm gọn ngay kế bên trong cùng hàng, không còn bị tách thành thanh ngang lớn bên dưới.',
+        'Sửa lỗi khung chi tiết vật phẩm bị che phía sau Bách Bảo Giám: nay chạm thẳng vào bất kỳ dòng vật phẩm nào trong danh sách là bảng chi tiết hiện ngay phía trên, rõ ràng và dễ đọc.'
+      ]
+    },
+    {
+      version: 'v1.7.33',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Sửa lỗi nút Khoe vật phẩm bị ẩn trên một số máy khi xem đồ có phẩm chất đặc biệt hoặc khi mở túi đồ chồng lên cửa tiệm, chợ.',
         'Đổi cách Khoe vật phẩm sang đính kèm ngay phía trên ô nhập trò chuyện để bạn gõ thêm lời nhắn rồi gửi cùng lúc; có nút × để hủy đính kèm bất cứ lúc nào.',
@@ -978,7 +987,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.33');
+      const MOD_VERSION = String(mod?.version || '1.7.34');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -3435,7 +3444,7 @@
           #nv-gh-item-tip {
             position: fixed;
             inset: 0;
-            z-index: 50;
+            z-index: 100010;
             display: none;
             align-items: center;
             justify-content: center;
@@ -10446,38 +10455,10 @@
       const st = document.createElement('style');
       st.id = STYLE_ID;
       st.textContent = `
-        #nv-codex-btn,
-        .hud-the-cuc button[data-nv-codex-tab] {
-          flex: 1 1 auto;
-          width: 100%;
-          min-width: 140px;
-          max-width: 100%;
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          gap: 6px;
-          padding: 7px 14px;
-          min-height: 36px;
-          border-radius: 8px;
-          border: 1px solid #9c7b52;
-          background: #efe3c8;
-          color: #5b1a14;
-          font-family: inherit;
-          font-size: 13px;
-          font-weight: 700;
-          white-space: nowrap;
-          overflow: hidden;
-          text-overflow: ellipsis;
-          cursor: pointer;
-          box-shadow: 0 1px 0 rgba(255,255,255,0.5) inset;
-          box-sizing: border-box;
-        }
-        #nv-codex-btn:hover,
-        .hud-the-cuc button[data-nv-codex-tab]:hover { background: #e6d5b2; border-color: #7d241c; }
         #nv-codex-overlay {
           position: fixed;
           inset: 0;
-          z-index: 12055;
+          z-index: 44;
           display: none;
           align-items: center;
           justify-content: center;
@@ -10733,8 +10714,6 @@
           .nv-codex-card { max-height: calc(100dvh - 110px); }
           .nv-codex-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
           .nv-codex-tags { max-width: 38%; }
-          #nv-codex-btn,
-          .hud-the-cuc button[data-nv-codex-tab] { flex: 1 1 100%; width: 100%; font-size: 13px; padding: 8px 12px; }
         }
         @media (max-width: 420px) {
           .nv-codex-tag { max-width: 110px; }
@@ -10767,6 +10746,12 @@
       if (!tabBar || tabBar === panel.querySelector(':scope > .cuon')) return;
       const wbTab = tabBar.querySelector('button[data-nv-wb-tab]');
       if (!wbTab) return;
+      const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])'));
+      const sampleInactive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'false' || b.getAttribute('aria-pressed') === 'false') || nativeBtns[0];
+      if (sampleInactive && btn.className !== sampleInactive.className) {
+        btn.className = sampleInactive.className;
+      }
+      btn.setAttribute('aria-selected', 'false');
       const existing = tabBar.querySelectorAll('#nv-codex-btn, button[data-nv-codex-tab]');
       for (let i = 0; i < existing.length; i++) {
         if (existing[i] !== btn) existing[i].remove();

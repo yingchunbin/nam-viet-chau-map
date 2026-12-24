@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.33-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.34-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -73,7 +73,7 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 
 ### Hoạt động & Tính năng đặc sắc
 - **Kênh Giang Hồ & Báo tin chưa đọc**: Truyền âm trò chuyện kênh chung hoặc nhắn mật riêng cùng đạo hữu Nam Việt ngay trong game; chạm vào tên đạo hữu để xem hồ sơ hoặc mở lời mời. Khi chưa mở bảng mà có tin mới, nút **Giang Hồ** sẽ hiện số tin chưa đọc (tối đa `99+`) và tự xóa khi bạn mở xem. Có thể bật/tắt tùy ý trong cài đặt bản mở rộng.
-- **Bách Bảo Giám**: Nút **Bảo Giám** ngay cạnh nút **Giang Hồ** giúp tra cứu nhanh toàn bộ vật phẩm trong trò chơi, lọc đa chiều theo loại, phẩm cấp, cảnh giới, hệ, nguồn và công dụng, gợi ý nơi tìm, xem chi tiết và khoe đồ đang sở hữu, cuộn mượt không giật lag.
+- **Bách Bảo Giám**: Nút **Bách Bảo Giám** nằm gọn ngay trong hàng tab **Thế cục** kế bên **Boss Hoàng Kim** giúp tra cứu nhanh toàn bộ vật phẩm trong trò chơi, lọc đa chiều theo loại, phẩm cấp, cảnh giới, hệ, nguồn và công dụng, gợi ý nơi tìm, chạm thẳng vào vật phẩm để xem chi tiết và khoe đồ đang sở hữu, cuộn mượt không giật lag.
 - **Tỉ thí giao hữu**: Chạm tên đạo hữu trong *Giang Hồ* để mời so tài trực tiếp trên lôi đài gốc của game — có nút **Tự** đánh từng lượt (không có tốc chiến), an toàn hoàn toàn không mất đồ, khí huyết hay thọ nguyên thật.
 - **Mời đội**: Lập đội tối đa **3 đồng hành** cùng đạo hữu khác để sát cánh trong các trận chiến đơn; thanh đội hình hiện rõ khí huyết từng thành viên.
 - **Trao đổi**: Giao dịch linh thạch và vật phẩm an toàn qua 2 bước cùng xác nhận (**Sẵn sàng** → **Trao đổi**), tự mở khóa lại nếu có chỉnh sửa. **Cấm giao dịch vật phẩm Bất diệt** (vật mang sang kiếp mới) để giữ sự công bằng giữa các kiếp tu luyện.
