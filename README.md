@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.25-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.26-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -152,7 +152,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.25`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.26`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -185,6 +185,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.23`** | Cân chỉnh lại phí linh lực của `1.038` chiêu thức cảnh giới cao (Luyện Hư – Đại Thừa), điều chỉnh công dụng Kỳ Nam Thủy Ngọc và Ngưng Đạo Bảo Đan, sửa thuộc tính thủ lĩnh, thân pháp quái và phân loại thể tu cho hai vị thiên kiêu. |
 | **`v1.7.24`** | Sửa nốt `2` mục bị loại khi nạp (Thiên Liên Hoàng Liên Sơn, Thiên Hỏa Kim Tằm Mẫu), cân chỉnh chỉ số bị động của `463` tâm pháp và bảo vật, hạ linh lực của `533` công pháp đấu pháp và pháp khí có chiêu, chỉnh tốc độ tu luyện của `9` món và đưa giá của `15` vật phẩm về đúng khung từng phẩm cấp. |
 | **`v1.7.25`** | Cân chỉnh chỉ số bị động của `289` tâm pháp và bảo vật bậc Hư phẩm, Đạo phẩm và Thượng Tiên phẩm về đúng ngưỡng cân bằng, đồng thời đưa giá của `17` pháp khí Hoàng Kim và tốc độ tu luyện của `2` bảo vật Phong Pháp về đúng chuẩn từng phẩm cấp. |
+| **`v1.7.26`** | Nâng cấp `104` Thủ lĩnh Hoàng Kim (bổ sung đặc tính riêng, tăng hộ thể, phân hóa sức mạnh theo lối đánh, mở rộng chiêu thức bậc Đại Thừa và cho `6` vị đỉnh phong hành động `2` lần mỗi lượt), cân lại `60` yêu thú *Luyện Hư – Đại Thừa* và chỉnh thời gian luyện hóa, nâng bậc bản mệnh pháp bảo ở ba bậc cao nhất tăng dần đều. |
 
 ---
 

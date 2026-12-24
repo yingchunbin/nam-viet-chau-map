@@ -1,3 +1,9 @@
+## v1.7.26 (2026-12-24)
+
+- Nâng cấp toàn diện 104 Thủ lĩnh Hoàng Kim (26 dòng từ Hóa Thần tới Đại Thừa): bổ sung đặc tính chiến đấu riêng theo bản sắc từng vị, tăng hộ thể và phân hóa sức mạnh rõ rệt theo lối đánh, mở rộng thêm chiêu thức đặc trưng cho bậc Đại Thừa và cho phép 6 vị đỉnh phong hành động 2 lần mỗi lượt.
+- Cân chỉnh lại 60 yêu thú cảnh giới Luyện Hư, Hợp Thể và Đại Thừa để tăng độ bền bỉ, hộ thể và sát thương tương xứng với cảnh giới cao.
+- Điều chỉnh thời gian luyện hóa, tinh luyện, thăng phẩm, phóng thích, tôi luyện và huyết tế bản mệnh pháp bảo ở ba bậc cao nhất (Hư phẩm, Đạo phẩm, Thượng Tiên phẩm) tăng dần đều thay vì đi ngang.
+
 ## v1.7.25 (2026-12-24)
 
 - Cân chỉnh chỉ số bị động của 289 tâm pháp và bảo vật thuộc Hư phẩm, Đạo phẩm và Thượng Tiên phẩm (bao gồm các bộ kinh mạch cảnh giới cao và pháp khí Hoàng Kim) về đúng ngưỡng cân bằng của từng phẩm cấp.

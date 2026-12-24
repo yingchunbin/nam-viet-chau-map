@@ -134,8 +134,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
+    uy: 0.709
     phi: 8
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.15
+      chance: 0.57
   canh_gioi: 3
   gia: 1850
   bi_dong:
@@ -159,6 +164,11 @@
     scope: self
     uy: 0.91
     phi: 8
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.25
+      chance: 0.65
   canh_gioi: 3
   gia: 1850
   net:
@@ -241,8 +251,18 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.84
     phi: 18
+    effects:
+    - kind: mark
+      turns: 2
+      mark: moc_an
+      ratio: 0.22
+      chance: 0.64
+    bonusIf:
+      when:
+        targetHpBelow: 0.55
+      add: 0.25
   canh_gioi: 4
   gia: 6950
   net:
@@ -282,6 +302,14 @@
     scope: self
     uy: 1.11
     phi: 18
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.72
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 4
   gia: 6950
   net:
@@ -341,8 +369,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 14
+    uy: 0.684
+    phi: 15
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.66
   canh_gioi: 4
   gia: 5350
   net:
@@ -373,6 +406,11 @@
     scope: self
     uy: 0.96
     phi: 15
+    effects:
+    - kind: empower
+      turns: 2
+      ratio: 0.22
+      chance: 0.75
   canh_gioi: 4
   gia: 5900
   bi_dong:
@@ -424,8 +462,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.77
     phi: 17
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.69
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.28
   canh_gioi: 4
   gia: 6400
   bi_dong:
@@ -471,8 +517,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.03
+    uy: 0.617
     phi: 31
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.2
+      chance: 0.68
+    - kind: sunder
+      turns: 3
+      ratio: 0.11
+      chance: 0.7
   canh_gioi: 5
   gia: 22200
   bi_dong:
@@ -504,11 +559,20 @@
   mo_ta: Tương truyền xuất thế từ đại ngàn Trường Sơn, bên trong ẩn chứa tinh hoa cổ thụ ngàn năm; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và tỏa ra sức sống mãnh liệt giữa chốn tử địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Thủ Nhất
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.03
     phi: 28
+    effects:
+    - kind: endure
+      turns: 1
+      ratio: 0.27
+      chance: 0.74
+    bonusIf:
+      when:
+        selfShield: true
+      add: 0.25
   canh_gioi: 5
   gia: 18800
   bi_dong:
@@ -700,6 +764,14 @@
     scope: self
     uy: 1.04
     phi: 49
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.33
+      chance: 0.81
+    - kind: cleanse
+      count: 2
+      chance: 0.84
   canh_gioi: 6
   gia: 51500
   net:
@@ -781,6 +853,15 @@
         targetStatus: chill
         minStacks: 2
       add: 0.26
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.33
+      chance: 0.84
+    - kind: empower
+      turns: 3
+      ratio: 0.28
+      chance: 0.78
   canh_gioi: 6
   gia: 62000
   bi_dong: {}
@@ -830,7 +911,7 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.64
     phi: 89
     bonusIf:
       when:
@@ -839,6 +920,16 @@
         - quy
         - thi
       add: 0.38
+    effects:
+    - kind: mark
+      turns: 3
+      mark: moc_an
+      ratio: 0.31
+      chance: 0.78
+    - kind: empower
+      turns: 3
+      ratio: 0.31
+      chance: 0.82
   canh_gioi: 7
   gia: 176000
   bi_dong:
@@ -925,8 +1016,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.515
     phi: 84
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.24
+      chance: 0.73
+    - kind: decay
+      turns: 3
+      ratio: 0.29
+      chance: 0.76
   canh_gioi: 7
   gia: 137000
   net:
@@ -1010,12 +1110,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.86
+    uy: 0.723
     phi: 15
     bonusIf:
       when: &id002
         targetHpBelow: 0.6
       add: 0.26
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.17
+      chance: 0.61
   canh_gioi: 4
   gia: 5900
   bi_dong: {}
@@ -1042,6 +1147,11 @@
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.17
+      chance: 0.61
   canh_gioi: 4
   gia: 6400
   bi_dong: {}
@@ -1085,8 +1195,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 14
+    uy: 0.689
+    phi: 15
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.17
+      chance: 0.61
   canh_gioi: 4
   gia: 5350
   bi_dong:
@@ -1113,6 +1228,10 @@
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: steal
+      count: 1
+      chance: 0.61
   canh_gioi: 4
   gia: 5900
   net:
@@ -1223,8 +1342,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.83
     phi: 30
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.26
+      chance: 0.68
+    bonusIf:
+      when:
+        targetHpBelow: 0.55
+      add: 0.25
   canh_gioi: 5
   gia: 20400
   bi_dong:
@@ -1254,6 +1382,15 @@
     scope: self
     uy: 1.11
     phi: 30
+    effects:
+    - kind: reflect
+      turns: 2
+      ratio: 0.29
+      chance: 0.77
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 5
   gia: 20400
   bi_dong:
@@ -1301,8 +1438,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 24
+    uy: 0.68
+    phi: 25
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.26
+      chance: 0.68
+    bonusIf:
+      when:
+        targetHpBelow: 0.55
+      add: 0.25
   canh_gioi: 5
   gia: 15400
   bi_dong:
@@ -1332,6 +1478,15 @@
     scope: self
     uy: 0.96
     phi: 26
+    effects:
+    - kind: reflect
+      turns: 2
+      ratio: 0.29
+      chance: 0.77
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 5
   gia: 17000
   bi_dong:
@@ -1378,8 +1533,12 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.767
     phi: 28
+    effects:
+    - kind: steal
+      count: 1
+      chance: 0.7
   canh_gioi: 5
   gia: 18800
   bi_dong: {}
@@ -1464,6 +1623,11 @@
     scope: self
     uy: 1.11
     phi: 150
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.82
   canh_gioi: 8
   gia: 492000
   bi_dong:
@@ -1509,8 +1673,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.747
     phi: 141
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.14
+      chance: 0.82
   canh_gioi: 8
   gia: 380000
   bi_dong:
@@ -1586,8 +1755,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.757
     phi: 141
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.14
+      chance: 0.78
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.28
   canh_gioi: 8
   gia: 417000
   bi_dong:
@@ -1612,11 +1790,20 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang tinh hoa cổ thụ ngàn năm, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Bình Ba
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.04
     phi: 140
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.35
+      chance: 0.87
+    bonusIf:
+      when:
+        selfShield: true
+      add: 0.25
   canh_gioi: 8
   gia: 417000
   net:
@@ -1670,8 +1857,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
-    phi: 140
+    uy: 0.615
+    phi: 139
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.24
+      chance: 0.78
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.28
   canh_gioi: 8
   gia: 455000
   bi_dong:
@@ -1701,6 +1897,11 @@
     scope: self
     uy: 1.03
     phi: 139
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.82
   canh_gioi: 8
   gia: 455000
   bi_dong: {}
@@ -1748,11 +1949,20 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.507
     phi: 150
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.26
+      chance: 0.8
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.82
   canh_gioi: 8
   gia: 467400
   bi_dong: {}
@@ -1863,7 +2073,7 @@
   mo_ta: Thoạt nhìn bình dị nhưng khi rót linh lực vào liền bùng phát sát ý lạnh lẽo ẩn sau bóng tối, khiến kình địch chao đảo trước uy thế Đại Thừa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Thủ Nhất
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.03
@@ -1871,6 +2081,11 @@
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.35
+      chance: 0.87
   canh_gioi: 8
   gia: 432250
   bi_dong: {}
@@ -1956,6 +2171,15 @@
     scope: self
     uy: 1.04
     phi: 140
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.4
+      chance: 0.9
+    - kind: poison
+      turns: 3
+      ratio: 0.26
+      chance: 0.82
   canh_gioi: 8
   gia: 417000
   bi_dong:
@@ -2094,8 +2318,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.68
     phi: 49
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.2
+      chance: 0.7
   canh_gioi: 6
   gia: 46500
   bi_dong: {}
@@ -2175,8 +2404,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.647
     phi: 49
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.23
+      chance: 0.72
+    bonusIf:
+      when:
+        targetHpBelow: 0.55
+      add: 0.25
   canh_gioi: 6
   gia: 51500
   net:
@@ -2210,6 +2448,11 @@
     scope: self
     uy: 1.03
     phi: 48
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.32
+      chance: 0.78
   canh_gioi: 6
   gia: 57000
   bi_dong: {}
@@ -2261,8 +2504,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.758
     phi: 49
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.27
+      chance: 0.74
   canh_gioi: 6
   gia: 57000
   bi_dong: {}
@@ -2315,8 +2563,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.768
     phi: 84
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.13
+      chance: 0.73
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.28
   canh_gioi: 7
   gia: 137000
   bi_dong:
@@ -2340,11 +2597,20 @@
   mo_ta: Tinh hoa hệ Ám kết tụ qua năm tháng tại vực thẳm Đá Đen, khi vận hành tạo thành sát ý ngút trời, lấy tà khí làm căn bản, trợ lực đắc lực trên con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên Vô Cấu
-    hoi: 1
+    hoi: 2
     dang: thu
     scope: self
     uy: 1.04
     phi: 83
+    effects:
+    - kind: charge
+      turns: 2
+      ratio: 0.52
+      chance: 0.85
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 7
   gia: 137000
   bi_dong: {}
@@ -2485,11 +2751,15 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.761
     phi: 84
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: steal
+      count: 2
+      chance: 0.76
   canh_gioi: 7
   gia: 150000
   bi_dong: {}
@@ -2513,11 +2783,16 @@
   mo_ta: Lấy tinh túy ma đạo làm cốt lõi, bài mật chú dẫn dắt huyết quang mờ ảo lúc ẩn lúc hiện cuộn chảy khắp kinh mạch, che giấu tung tích hoàn toàn khỏi thần thức dò xét. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Nam Việt Hộ Tâm
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.03
     phi: 82
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.32
+      chance: 0.88
   canh_gioi: 7
   gia: 163000
   bi_dong: {}
@@ -2565,12 +2840,21 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.03
-    phi: 92
+    uy: 0.571
+    phi: 91
     bonusIf:
       when: &id004
         targetShield: true
       add: 0.26
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.22
+      chance: 0.78
+    - kind: sunder
+      turns: 3
+      ratio: 0.13
+      chance: 0.73
   canh_gioi: 7
   gia: 189500
   net:
@@ -2599,6 +2883,14 @@
     scope: self
     uy: 1.03
     phi: 82
+    effects:
+    - kind: steal
+      count: 2
+      chance: 0.73
+    bonusIf:
+      when:
+        selfShield: true
+      add: 0.25
   canh_gioi: 7
   gia: 163000
   bi_dong:
@@ -2660,8 +2952,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.471
     phi: 141
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.28
+      chance: 0.78
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.8
   canh_gioi: 8
   gia: 380000
   net:
@@ -2781,6 +3082,11 @@
     scope: self
     uy: 1.04
     phi: 140
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.34
+      chance: 0.9
   canh_gioi: 8
   gia: 417000
   bi_dong:
@@ -2831,8 +3137,22 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.489
     phi: 141
+    effects:
+    - kind: mark
+      turns: 3
+      mark: am_an
+      ratio: 0.34
+      chance: 0.8
+    - kind: bleed
+      turns: 3
+      ratio: 0.24
+      chance: 0.82
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.3
   canh_gioi: 8
   gia: 417000
   net:
@@ -2868,6 +3188,15 @@
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.4
+      chance: 0.93
+    - kind: bleed
+      turns: 3
+      ratio: 0.24
+      chance: 0.78
   canh_gioi: 8
   gia: 455000
   bi_dong: {}
@@ -3064,8 +3393,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 24
+    uy: 0.684
+    phi: 25
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.11
+      chance: 0.66
   canh_gioi: 5
   gia: 15400
   net:
@@ -3148,12 +3482,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 24
+    uy: 0.614
+    phi: 25
     bonusIf:
       when:
         selfShield: true
       add: 0.27
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.18
+      chance: 0.68
   canh_gioi: 5
   gia: 14630
   bi_dong:
@@ -3175,11 +3514,16 @@
   mo_ta: Tương truyền xuất thế từ dãy Tản Viên hùng vĩ, bên trong ẩn chứa uy thế nặng tựa Thái Sơn; người bước vào cảnh giới Hóa Thần dùng để cảm ngộ tinh không và trấn áp thân pháp khiến đối thủ nặng nề như đeo chì. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Hùng Sư Kim Cang
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 0.91
     phi: 25
+    effects:
+    - kind: endure
+      turns: 1
+      ratio: 0.27
+      chance: 0.74
   canh_gioi: 5
   gia: 15400
   bi_dong:
@@ -3233,8 +3577,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.86
+    uy: 0.709
     phi: 26
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.32
+      chance: 0.7
   canh_gioi: 5
   gia: 17000
   bi_dong:
@@ -3416,12 +3765,18 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.777
     phi: 28
     bonusIf:
       when:
         selfShield: true
       add: 0.27
+    effects:
+    - kind: mark
+      turns: 2
+      mark: thu_an
+      ratio: 0.25
+      chance: 0.66
   canh_gioi: 5
   gia: 17860
   bi_dong:
@@ -3503,8 +3858,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.86
+    uy: 0.531
     phi: 26
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.11
+      chance: 0.68
+    - kind: bleed
+      turns: 3
+      ratio: 0.18
+      chance: 0.7
   canh_gioi: 5
   gia: 17000
   net:
@@ -3599,12 +3963,21 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.625
     phi: 49
     bonusIf:
       when:
         selfShield: true
       add: 0.29
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.35
+      chance: 0.74
+    - kind: sunder
+      turns: 3
+      ratio: 0.12
+      chance: 0.7
   canh_gioi: 6
   gia: 54150
   bi_dong: {}
@@ -3635,6 +4008,15 @@
     scope: self
     uy: 1.04
     phi: 49
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.32
+      chance: 0.81
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 6
   gia: 46500
   bi_dong: {}
@@ -3683,8 +4065,18 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.557
     phi: 49
+    effects:
+    - kind: mark
+      turns: 3
+      mark: thu_an
+      ratio: 0.28
+      chance: 0.7
+    - kind: bleed
+      turns: 3
+      ratio: 0.2
+      chance: 0.72
   canh_gioi: 6
   gia: 46500
   net:
@@ -3772,8 +4164,21 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.611
     phi: 49
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.28
+      chance: 0.81
+    - kind: sunder
+      turns: 3
+      ratio: 0.12
+      chance: 0.74
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.3
   canh_gioi: 6
   gia: 51500
   net:
@@ -3808,6 +4213,11 @@
     scope: self
     uy: 1.03
     phi: 48
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.28
+      chance: 0.84
   canh_gioi: 6
   gia: 57000
   net:
@@ -3859,15 +4269,24 @@
   mo_ta: Sợi tàn hồn mang đậm khí tức Thổ vùng đất tổ Phong Châu, mỗi khi thôi động liền tỏa ra hơi thở núi non ngàn năm bất động, giúp tu sĩ Luyện Hư gọi dậy thạch trụ khổng lồ nghiền nát trận địa. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Xuyên Vân
-    hoi: 0
+    hoi: 2
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.754
     phi: 49
     bonusIf:
       when:
         selfShield: true
       add: 0.29
+    effects:
+    - kind: charge
+      turns: 2
+      ratio: 0.49
+      chance: 0.84
+    - kind: sunder
+      turns: 3
+      ratio: 0.12
+      chance: 0.7
   canh_gioi: 6
   gia: 54150
   bi_dong: {}
@@ -3901,6 +4320,11 @@
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.33
+      chance: 0.78
   canh_gioi: 6
   gia: 57000
   bi_dong:
@@ -4010,6 +4434,11 @@
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.52
+      chance: 0.85
   canh_gioi: 7
   gia: 150000
   net:
@@ -4059,7 +4488,7 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.768
     phi: 84
     bonusIf:
       when:
@@ -4068,6 +4497,9 @@
         - quy
         - thi
       add: 0.38
+    effects:
+    - kind: slow
+      chance: 0.73
   canh_gioi: 7
   gia: 137000
   net:
@@ -4094,11 +4526,24 @@
   mo_ta: Tinh hoa hệ Thổ kết tụ qua năm tháng tại vách đá Đồng Văn, khi vận hành tạo thành linh khế tương thông, triệu hồi mãnh thú trợ chiến, trợ lực đắc lực trên con đường dung hội vạn pháp. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trường Sơn Vô Cấu
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.11
     phi: 89
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.32
+      chance: 0.88
+    - kind: reflect
+      turns: 3
+      ratio: 0.36
+      chance: 0.82
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.3
   canh_gioi: 7
   gia: 176000
   net:
@@ -4193,6 +4638,15 @@
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.35
+      chance: 0.82
+    - kind: empower
+      turns: 3
+      ratio: 0.31
+      chance: 0.85
   canh_gioi: 7
   gia: 163000
   net:
@@ -4323,8 +4777,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
-    phi: 140
+    uy: 0.744
+    phi: 139
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.14
+      chance: 0.8
   canh_gioi: 8
   gia: 455000
   bi_dong:
@@ -4345,11 +4804,24 @@
   mo_ta: Mỗi lần tế xuất, địa mạch cuộn trào dưới lòng đất theo từng nhịp hô hấp lan tỏa khắp chu thiên, mang lại linh khế tương thông, triệu hồi mãnh thú trợ chiến đầy uy lực. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Bạch Đằng Kim Cang
-    hoi: 1
+    hoi: 2
     dang: thu
     scope: self
     uy: 1.04
     phi: 140
+    effects:
+    - kind: charge
+      turns: 2
+      ratio: 0.56
+      chance: 0.9
+    - kind: reflect
+      turns: 3
+      ratio: 0.4
+      chance: 0.93
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.24
   canh_gioi: 8
   gia: 380000
   bi_dong:
@@ -4404,11 +4876,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.611
     phi: 141
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.24
+      chance: 0.82
   canh_gioi: 8
   gia: 370500
   bi_dong: {}
@@ -4515,7 +4992,7 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng ánh vàng đất ấm áp mà kiên cố, giúp người tu hành vững bước Đại Thừa và dễ dàng dựng nên lũy đất vững chãi chống đỡ mọi sát chiêu. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Lam Kinh An Thần
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.03
@@ -4523,6 +5000,14 @@
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 0.85
+    - kind: endure
+      turns: 2
+      ratio: 0.35
+      chance: 0.87
   canh_gioi: 8
   gia: 455000
   net:
@@ -4631,8 +5116,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.653
     phi: 49
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.23
+      chance: 0.7
   canh_gioi: 6
   gia: 51500
   bi_dong:
@@ -4663,11 +5153,16 @@
   mo_ta: Ghi chép lại bí thuật lôi pháp thất truyền nơi đèo Hải Vân sấm động, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước giáng xuống nhanh như tia chớp không kịp trở tay. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Thiên Lôi Vô Cấu
-    hoi: 1
+    hoi: 2
     dang: thu
     scope: self
     uy: 1.11
     phi: 52
+    effects:
+    - kind: charge
+      turns: 2
+      ratio: 0.49
+      chance: 0.78
   canh_gioi: 6
   gia: 62000
   bi_dong:
@@ -4713,11 +5208,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.771
     phi: 49
     bonusIf:
       when: *id004
       add: 0.26
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.35
+      chance: 0.72
   canh_gioi: 6
   gia: 44180
   bi_dong: {}
@@ -4739,11 +5239,19 @@
   mo_ta: Ẩn sâu trong từng đường nét là tử tiêu thần lôi chớp giật; một khi kích phát liền phá vỡ huyễn cảnh và trấn nhiếp tà ma, biến chuyển thế cục chỉ trong chớp mắt. Đạo vận thâm sâu ẩn hiện sau từng nhịp thở. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Kinh Lôi Thủ Nhất
-    hoi: 1
+    hoi: 2
     dang: thu
     scope: self
     uy: 1.04
     phi: 49
+    effects:
+    - kind: haste
+      turns: 2
+      chance: 0.81
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 6
   gia: 46500
   bi_dong:
@@ -4796,12 +5304,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.766
     phi: 49
     bonusIf:
       when:
         selfShield: true
       add: 0.29
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.12
+      chance: 0.74
   canh_gioi: 6
   gia: 48920
   bi_dong:
@@ -4965,6 +5478,11 @@
     scope: self
     uy: 1.04
     phi: 83
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.52
+      chance: 0.88
   canh_gioi: 7
   gia: 137000
   bi_dong:
@@ -5013,8 +5531,18 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.768
     phi: 84
+    effects:
+    - kind: mark
+      turns: 3
+      mark: loi_an
+      ratio: 0.31
+      chance: 0.73
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.28
   canh_gioi: 7
   gia: 150000
   net:
@@ -5105,6 +5633,15 @@
     scope: self
     uy: 1.04
     phi: 140
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.4
+      chance: 0.87
+    bonusIf:
+      when:
+        selfShield: true
+      add: 0.25
   canh_gioi: 8
   gia: 417000
   net:
@@ -5312,11 +5849,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.673
     phi: 49
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.2
+      chance: 0.7
   canh_gioi: 6
   gia: 55580
   bi_dong: {}
@@ -5579,6 +6121,11 @@
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.35
+      chance: 0.82
   canh_gioi: 7
   gia: 176000
   bi_dong: {}
@@ -5630,7 +6177,7 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.768
     phi: 84
     bonusIf:
       when:
@@ -5639,6 +6186,11 @@
         - quy
         - thi
       add: 0.34
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.13
+      chance: 0.73
   canh_gioi: 7
   gia: 137000
   bi_dong:
@@ -5666,6 +6218,10 @@
       when:
         targetStatus: chill
       add: 0.31
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 0.85
   canh_gioi: 7
   gia: 130150
   bi_dong:
@@ -5784,11 +6340,16 @@
     hoi: 1
     dang: thu
     scope: self
-    uy: 1.15
-    phi: 155
+    uy: 1.14
+    phi: 154
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.14
+      chance: 0.82
   canh_gioi: 8
   gia: 529000
   bi_dong:
@@ -5842,11 +6403,14 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.752
     phi: 141
     bonusIf:
       when: *id002
       add: 0.26
+    effects:
+    - kind: slow
+      chance: 0.8
   canh_gioi: 8
   gia: 380000
   net:
@@ -5965,7 +6529,7 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.825
     phi: 52
     bonusIf:
       when:
@@ -5974,6 +6538,11 @@
         - quy
         - thi
       add: 0.34
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.12
+      chance: 0.7
   canh_gioi: 6
   gia: 62000
   net:
@@ -5998,11 +6567,16 @@
     hoi: 1
     dang: thu
     scope: self
-    uy: 1.15
+    uy: 1.14
     phi: 54
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.12
+      chance: 0.7
   canh_gioi: 6
   gia: 67000
   net:
@@ -6216,11 +6790,14 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.93
+    uy: 0.753
     phi: 83
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: slow
+      chance: 0.76
   canh_gioi: 7
   gia: 163000
   net:
@@ -6258,6 +6835,11 @@
       when:
         targetStatus: chill
       add: 0.31
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.36
+      chance: 0.85
   canh_gioi: 7
   gia: 167200
   bi_dong:
@@ -6308,8 +6890,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.757
     phi: 84
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.38
+      chance: 0.78
   canh_gioi: 7
   gia: 137000
   net:
@@ -6402,8 +6989,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.94
+    uy: 0.768
     phi: 84
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.13
+      chance: 0.73
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.28
   canh_gioi: 7
   gia: 150000
   net:
@@ -6488,11 +7084,16 @@
   mo_ta: Cổ vật lưu lạc chốn giang hồ Nam Việt, thân mang làn hơi lạnh đóng băng cả không khí, đặc biệt hữu dụng khi tu sĩ Đại Thừa cần chạm ngưỡng tiên đạo. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Huyền Thiên An Thần
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.11
     phi: 150
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.35
+      chance: 0.93
   canh_gioi: 8
   gia: 492000
   net:
@@ -6788,8 +7389,12 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
+    uy: 0.7
     phi: 2
+    effects:
+    - kind: righteous
+      turns: 2
+      chance: 0.58
   canh_gioi: 1
   gia: 185
   net:
@@ -6846,8 +7451,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
+    uy: 0.698
     phi: 8
+    effects:
+    - kind: shieldBreak
+      turns: 1
+      ratio: 0.24
+      chance: 0.59
+    bonusIf:
+      when:
+        targetHpBelow: 0.55
+      add: 0.25
   canh_gioi: 3
   gia: 1850
   net:
@@ -6880,6 +7494,10 @@
     scope: self
     uy: 0.91
     phi: 8
+    effects:
+    - kind: righteous
+      turns: 2
+      chance: 0.65
   canh_gioi: 3
   gia: 1850
   bi_dong:
@@ -7031,12 +7649,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.86
+    uy: 0.718
     phi: 15
     bonusIf:
       when:
         targetDebuffs: 2
       add: 0.25
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.66
   canh_gioi: 4
   gia: 5600
   bi_dong: {}
@@ -7069,6 +7692,14 @@
     scope: self
     uy: 0.96
     phi: 15
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.72
+    bonusIf:
+      when:
+        selfHpBelow: 0.6
+      add: 0.28
   canh_gioi: 4
   gia: 5900
   net:
@@ -7120,12 +7751,18 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 14
+    uy: 0.694
+    phi: 15
     bonusIf:
       when:
         targetDebuffs: 2
       add: 0.25
+    effects:
+    - kind: mark
+      turns: 2
+      mark: phat_an
+      ratio: 0.22
+      chance: 0.61
   canh_gioi: 4
   gia: 5080
   bi_dong:
@@ -7334,8 +7971,12 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 24
+    uy: 0.661
+    phi: 25
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.77
   canh_gioi: 5
   gia: 15400
   net:
@@ -7667,11 +8308,19 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.03
-    phi: 92
+    uy: 0.654
+    phi: 91
     bonusIf:
       when: *id003
       add: 0.26
+    effects:
+    - kind: righteous
+      turns: 3
+      chance: 0.88
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.38
+      chance: 0.73
   canh_gioi: 7
   gia: 189500
   net:
@@ -7784,11 +8433,16 @@
   mo_ta: Tương truyền xuất thế từ bãi cọc Bạch Đằng, bên trong ẩn chứa sát khí kim qua thiết mã; người bước vào cảnh giới Hợp Thể dùng để dung hội vạn pháp và rít gió như ngàn mũi tên bạc lao tới. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Tản Viên Bất Động
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 1.11
     phi: 89
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.32
+      chance: 0.88
   canh_gioi: 7
   gia: 176000
   net:
@@ -7850,8 +8504,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.644
     phi: 89
+    effects:
+    - kind: righteous
+      turns: 3
+      chance: 0.82
+    - kind: sunder
+      turns: 3
+      ratio: 0.13
+      chance: 0.76
   canh_gioi: 7
   gia: 176000
   net:
@@ -7881,6 +8543,15 @@
     scope: self
     uy: 1.03
     phi: 82
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.35
+      chance: 0.82
+    bonusIf:
+      when:
+        selfShield: true
+      add: 0.25
   canh_gioi: 7
   gia: 163000
   net:
@@ -7940,8 +8611,21 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.03
-    phi: 155
+    uy: 0.63
+    phi: 154
+    effects:
+    - kind: mark
+      turns: 3
+      mark: phat_an
+      ratio: 0.34
+      chance: 0.8
+    - kind: righteous
+      turns: 3
+      chance: 0.93
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.3
   canh_gioi: 8
   gia: 529000
   bi_dong:
@@ -7974,6 +8658,11 @@
     scope: self
     uy: 1.03
     phi: 139
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.4
+      chance: 0.9
   canh_gioi: 8
   gia: 455000
   net:
@@ -8118,12 +8807,21 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.618
     phi: 150
     bonusIf:
       when:
         targetDebuffs: 2
       add: 0.35
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.34
+      chance: 0.93
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.42
+      chance: 0.78
   canh_gioi: 8
   gia: 492030
   bi_dong:
@@ -8216,12 +8914,22 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.65
     phi: 52
     bonusIf:
       when:
         targetDebuffs: 2
       add: 0.35
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.33
+      chance: 0.81
+    - kind: mark
+      turns: 3
+      mark: moc_an
+      ratio: 0.28
+      chance: 0.74
   canh_gioi: 6
   gia: 62000
   net:
@@ -8313,8 +9021,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.86
+    uy: 0.599
     phi: 15
+    effects:
+    - kind: poison
+      turns: 2
+      ratio: 0.17
+      chance: 0.64
+    - kind: decay
+      turns: 2
+      ratio: 0.25
+      chance: 0.66
   canh_gioi: 4
   gia: 5900
   net:
@@ -8345,6 +9062,18 @@
     scope: self
     uy: 1.11
     phi: 18
+    effects:
+    - kind: regen
+      turns: 2
+      ratio: 0.28
+      chance: 0.75
+    - kind: cleanse
+      count: 1
+      chance: 0.69
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.3
   canh_gioi: 4
   gia: 6950
   bi_dong: {}
@@ -8455,6 +9184,14 @@
     scope: self
     uy: 0.91
     phi: 25
+    effects:
+    - kind: steal
+      count: 1
+      chance: 0.66
+    - kind: empower
+      turns: 2
+      ratio: 0.25
+      chance: 0.77
   canh_gioi: 5
   gia: 15400
   bi_dong: {}
@@ -8575,7 +9312,7 @@
     hoi: 1
     dang: thu
     scope: self
-    uy: 1.15
+    uy: 1.14
     phi: 54
     bonusIf:
       when:
@@ -8584,6 +9321,11 @@
         - quy
         - thi
       add: 0.3
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.49
+      chance: 0.78
   canh_gioi: 6
   gia: 67000
   bi_dong:
@@ -8671,6 +9413,11 @@
         - quy
         - thi
       add: 0.3
+    effects:
+    - kind: empower
+      turns: 2
+      ratio: 0.19
+      chance: 0.71
   canh_gioi: 3
   gia: 2350
   bi_dong: {}
@@ -8746,6 +9493,14 @@
     scope: self
     uy: 0.91
     phi: 8
+    effects:
+    - kind: righteous
+      turns: 2
+      chance: 0.65
+    - kind: regen
+      turns: 2
+      ratio: 0.25
+      chance: 0.68
   canh_gioi: 3
   gia: 1850
   bi_dong:
@@ -8856,11 +9611,23 @@
   mo_ta: Tương truyền xuất thế từ mỏ tinh thiết Hoàng Liên, bên trong ẩn chứa tinh khí Canh Kim sắc bén; người bước vào cảnh giới Nguyên Anh dùng để vận chuyển nguyên lực và xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Trúc Lâm Kiên Cố
-    hoi: 1
+    hoi: 3
     dang: thu
     scope: self
     uy: 0.96
     phi: 15
+    effects:
+    - kind: righteous
+      turns: 2
+      chance: 0.72
+    - kind: endure
+      turns: 1
+      ratio: 0.24
+      chance: 0.75
+    bonusIf:
+      when:
+        targetDebuffs: 2
+      add: 0.24
   canh_gioi: 4
   gia: 5900
   bi_dong: {}
@@ -8940,6 +9707,14 @@
     scope: self
     uy: 1.11
     phi: 18
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.75
+    - kind: regen
+      turns: 2
+      ratio: 0.28
+      chance: 0.69
   canh_gioi: 4
   gia: 6950
   bi_dong:
@@ -8995,8 +9770,20 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 0.81
-    phi: 14
+    uy: 0.569
+    phi: 15
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.69
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.64
+    bonusIf:
+      when:
+        selfShield: true
+      add: 0.26
   canh_gioi: 4
   gia: 5350
   bi_dong: {}
@@ -9083,8 +9870,21 @@
     hoi: 1
     dang: thu
     scope: self
-    uy: 1.15
+    uy: 1.14
     phi: 31
+    effects:
+    - kind: reflect
+      turns: 2
+      ratio: 0.29
+      chance: 0.74
+    - kind: empower
+      turns: 2
+      ratio: 0.25
+      chance: 0.77
+    bonusIf:
+      when:
+        selfGuardUp: true
+      add: 0.26
   canh_gioi: 5
   gia: 22200
   bi_dong:
@@ -9133,11 +9933,19 @@
   mo_ta: Không phô trương thanh thế nhưng lại ẩn tàng bạch kim kiếm quang lạnh lẽo, giúp người tu hành vững bước Hóa Thần và dễ dàng chém rách lớp phòng ngự mỏng manh. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vô Trần Oanh Liệt
-    hoi: 0
+    hoi: 2
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.804
     phi: 30
+    effects:
+    - kind: charge
+      turns: 2
+      ratio: 0.46
+      chance: 0.77
+    - kind: righteous
+      turns: 2
+      chance: 0.8
   canh_gioi: 5
   gia: 20400
   bi_dong:
@@ -9282,11 +10090,24 @@
   mo_ta: Ghi chép lại bí thuật Phật môn thất truyền nơi bãi cọc Bạch Đằng, giúp người tu đạo hợp nhất đạo vận vào từng thức, từng bước xuyên thủng giáp trụ kình địch. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Đại Nhật Phá Không
-    hoi: 0
+    hoi: 2
     dang: cong
     scope: single
-    uy: 1.03
+    uy: 0.832
     phi: 54
+    effects:
+    - kind: haste
+      turns: 2
+      chance: 0.84
+    - kind: mark
+      turns: 3
+      mark: phat_an
+      ratio: 0.28
+      chance: 0.7
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.32
   canh_gioi: 6
   gia: 67000
   bi_dong:
@@ -9363,11 +10184,18 @@
   mo_ta: Ẩn sâu trong từng đường nét là bạch kim kiếm quang lạnh lẽo; một khi kích phát liền xuyên thủng giáp trụ kình địch, biến chuyển thế cục chỉ trong chớp mắt. Khí thế bức người khiến đối thủ chưa đánh đã thấy e dè. [Vật phẩm Mod Nam Việt]
   chieu:
     ten: Vi Trần Kim Cang
-    hoi: 1
+    hoi: 2
     dang: thu
     scope: self
     uy: 1.04
     phi: 83
+    effects:
+    - kind: haste
+      turns: 2
+      chance: 0.85
+    - kind: righteous
+      turns: 3
+      chance: 0.88
   canh_gioi: 7
   gia: 137000
   net:
@@ -9425,8 +10253,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.626
     phi: 89
+    effects:
+    - kind: righteous
+      turns: 3
+      chance: 0.82
+    - kind: empower
+      turns: 3
+      ratio: 0.31
+      chance: 0.85
   canh_gioi: 7
   gia: 176000
   net:
@@ -9531,8 +10367,16 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.797
     phi: 52
+    effects:
+    - kind: righteous
+      turns: 3
+      chance: 0.81
+    bonusIf:
+      when:
+        targetControlled: true
+      add: 0.28
   canh_gioi: 6
   gia: 62000
   bi_dong:
@@ -9560,8 +10404,13 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.815
     phi: 52
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.35
+      chance: 0.74
   canh_gioi: 6
   gia: 62000
   bi_dong: {}
@@ -9613,8 +10462,17 @@
     hoi: 0
     dang: cong
     scope: single
-    uy: 1.0
+    uy: 0.848
     phi: 18
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.61
+    bonusIf:
+      when:
+        targetHpBelow: 0.55
+      add: 0.25
   canh_gioi: 4
   gia: 6950
   bi_dong:

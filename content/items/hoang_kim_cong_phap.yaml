@@ -3,10 +3,10 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id001
+  he:
   - kim
   - phong
-  hinh: &id003
+  hinh:
   - AA
   - BB
   tag:
@@ -20,7 +20,7 @@
     dang: cong
     hoi: 2
     scope: spread
-    effects: &id002
+    effects:
     - kind: sunder
       turns: 2
       ratio: 0.12
@@ -48,8 +48,10 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id001
-  hinh: &id005
+  he:
+  - kim
+  - phong
+  hinh:
   - A.
   - AB
   - .B
@@ -60,21 +62,35 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vạn Kiếm Quy Nguyên
+    ten: Thanh Phong Trảm Hư
     dang: cong
     hoi: 2
     scope: spread
-    effects: *id002
-    uy: 0.572
-    phi: 47
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.13
+      chance: 0.75
+    - kind: empower
+      turns: 2
+      chance: 0.78
+      ratio: 0.25
+    uy: 0.566
+    phi: 48
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.28
   bi_dong: {}
 - id: item.nam_viet_hk_cp_kiem_cg7_a
   ten: Hợp Thể Vô Cực Kiếm Điển
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id001
-  hinh: &id006
+  he:
+  - kim
+  - phong
+  hinh:
   - AB
   - A.
   tag:
@@ -84,13 +100,25 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vạn Kiếm Quy Nguyên
+    ten: Cửu Tiêu Kiếm Vực
     dang: cong
     hoi: 2
-    scope: spread
-    effects: *id002
-    uy: 0.578
-    phi: 82
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.14
+      chance: 0.8
+    - kind: empower
+      turns: 3
+      chance: 0.83
+      ratio: 0.3
+    uy: 0.452
+    phi: 85
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.34
   bi_dong:
     vu_khi_uy:
       kiem: 0.2
@@ -99,8 +127,10 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id001
-  hinh: &id007
+  he:
+  - kim
+  - phong
+  hinh:
   - AB.
   - .AB
   tag:
@@ -110,13 +140,27 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Kiếm Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vạn Kiếm Quy Nguyên
+    ten: Thái Thượng Kiếm Tôn Quyết
     dang: cong
     hoi: 2
-    scope: spread
-    effects: *id002
-    uy: 0.584
-    phi: 139
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: empower
+      turns: 3
+      chance: 0.88
+      ratio: 0.35
+    uy: 0.45
+    phi: 147
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.4
+    pierce: 0.25
   net:
   - 'on': hit
     own: true
@@ -127,10 +171,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id004
+  he:
   - tho
   - kim
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -154,8 +200,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id004
-  hinh: *id005
+  he:
+  - tho
+  - kim
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -176,8 +227,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id004
-  hinh: *id006
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -202,8 +257,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id004
-  hinh: *id007
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -231,9 +290,9 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id008
+  he:
   - kim
-  hinh: &id011
+  hinh:
   - XX
   - XX
   tag:
@@ -259,8 +318,9 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id008
-  hinh: &id013
+  he:
+  - kim
+  hinh:
   - X.
   - XX
   - .X
@@ -284,8 +344,9 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id008
-  hinh: &id014
+  he:
+  - kim
+  hinh:
   - XX
   - X.
   tag:
@@ -313,8 +374,9 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id008
-  hinh: &id015
+  he:
+  - kim
+  hinh:
   - XXX
   - .X.
   tag:
@@ -337,10 +399,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id009
+  he:
   - phong
   - am
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -352,7 +416,7 @@
     dang: cong
     hoi: 2
     scope: all
-    effects: &id010
+    effects:
     - kind: chill
       turns: 2
       ratio: 0.12
@@ -385,8 +449,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id009
-  hinh: *id005
+  he:
+  - phong
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -394,18 +463,26 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cửu Khúc Chấn Tâm
+    ten: Thập Tuyệt Loạn Hồn Khúc
     dang: cong
     hoi: 2
     scope: all
-    effects: *id010
-    uy: 0.456
-    phi: 47
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.13
+      chance: 0.75
+    - kind: mark
+      turns: 2
+      chance: 0.77
+      mark: phong_an
+      ratio: 0.25
+    uy: 0.454
+    phi: 48
     bonusIf:
-      when: &id024
-        targetStatus: chill
-        minStacks: 2
-      add: 0.26
+      when:
+        targetHpBelow: 0.45
+      add: 0.36
   net:
   - 'on': hit
     own: true
@@ -417,8 +494,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id009
-  hinh: *id006
+  he:
+  - phong
+  - am
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -426,13 +507,27 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cửu Khúc Chấn Tâm
+    ten: Thiên Âm Phá Thần Điệu
     dang: cong
     hoi: 2
     scope: all
-    effects: *id010
-    uy: 0.461
-    phi: 82
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.14
+      chance: 0.8
+    - kind: mark
+      turns: 3
+      chance: 0.8
+      mark: phong_an
+      ratio: 0.3
+    uy: 0.456
+    phi: 85
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.42
+    pierce: 0.2
   net:
   - 'on': hit
     own: true
@@ -444,8 +539,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id009
-  hinh: *id007
+  he:
+  - phong
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -453,21 +552,38 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Âm Luật, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cửu Khúc Chấn Tâm
+    ten: Thái Sơ Tuyệt Hưởng Ca
     dang: cong
     hoi: 2
     scope: all
-    effects: *id010
-    uy: 0.465
-    phi: 139
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: mark
+      turns: 3
+      chance: 0.83
+      mark: phong_an
+      ratio: 0.35
+    uy: 0.457
+    phi: 147
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.48
+    pierce: 0.35
 - id: item.nam_viet_hk_cp_nho_cg5_a
   ten: Chính Khí Hóa Thần Thư
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id012
+  he:
   - tho
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -491,8 +607,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id012
-  hinh: *id013
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -518,8 +638,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id012
-  hinh: *id014
+  he:
+  - tho
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -540,8 +663,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id012
-  hinh: *id015
+  he:
+  - tho
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -571,10 +697,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id016
+  he:
   - am
   - phong
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -586,7 +714,7 @@
     dang: cong
     hoi: 2
     scope: single
-    effects: &id017
+    effects:
     - kind: afterimage
       turns: 1
       ratio: 0.4
@@ -602,7 +730,7 @@
   - 'on': shieldBroken
     do: effect
     to: foes
-    effect: &id039
+    effect:
       kind: chill
       turns: 2
       ratio: 0.12
@@ -612,8 +740,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id016
-  hinh: *id005
+  he:
+  - am
+  - phong
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -621,13 +754,25 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: U Ảnh Truy Hồn
+    ten: Hư Vô Đoạt Mệnh
     dang: cong
     hoi: 2
     scope: single
-    effects: *id017
-    uy: 0.728
-    phi: 47
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.46
+      chance: 0.9
+    - kind: shieldBreak
+      ratio: 0.42
+      chance: 0.75
+      turns: 2
+    uy: 0.726
+    phi: 48
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.3
   net:
   - 'on': hit
     own: true
@@ -639,8 +784,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id016
-  hinh: *id006
+  he:
+  - am
+  - phong
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -648,13 +797,25 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: U Ảnh Truy Hồn
+    ten: Vô Ảnh Thí Thần Quyết
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id017
-    uy: 0.728
-    phi: 80
+    scope: spread
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.52
+      chance: 0.95
+    - kind: shieldBreak
+      ratio: 0.46
+      chance: 0.8
+      turns: 3
+    uy: 0.543
+    phi: 85
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.36
   net:
   - 'on': struck
     do: effect
@@ -668,8 +829,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id016
-  hinh: *id007
+  he:
+  - am
+  - phong
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -677,21 +842,36 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ám Sát, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: U Ảnh Truy Hồn
+    ten: Tịch Diệt Ám Đạo
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id017
-    uy: 0.728
-    phi: 135
+    scope: all
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.58
+      chance: 1.0
+    - kind: shieldBreak
+      ratio: 0.5
+      chance: 0.85
+      turns: 3
+    uy: 0.433
+    phi: 147
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.42
+    pierce: 0.25
 - id: item.nam_viet_hk_cp_hoa_phap_cg5_a
   ten: Chu Tước Luyện Hỏa Quyết
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id018
+  he:
   - hoa
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -703,7 +883,7 @@
     dang: cong
     hoi: 2
     scope: all
-    effects: &id019
+    effects:
     - kind: burn
       turns: 2
       ratio: 0.18
@@ -726,8 +906,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id018
-  hinh: *id013
+  he:
+  - hoa
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -735,25 +919,32 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Chu Tước Phần Nguyên
+    ten: Nam Minh Li Hỏa Kiếp
     dang: cong
     hoi: 2
     scope: all
-    effects: *id019
-    uy: 0.604
-    phi: 53
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.22
+      chance: 0.78
+    uy: 0.527
+    phi: 48
     bonusIf:
       when:
-        targetShield: true
-      add: 0.26
+        targetStatus: burn
+      add: 0.28
   bi_dong: {}
 - id: item.nam_viet_hk_cp_hoa_phap_cg7_a
   ten: Hợp Thể Phần Thiên Liệt Diễm
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id018
-  hinh: *id014
+  he:
+  - hoa
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -761,13 +952,27 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Chu Tước Phần Nguyên
+    ten: Phần Thiên Chu Tước Ấn
     dang: cong
     hoi: 2
     scope: all
-    effects: *id019
-    uy: 0.604
-    phi: 90
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.26
+      chance: 0.81
+      stacks: 2
+    - kind: sunder
+      turns: 2
+      ratio: 0.1
+      chance: 0.7
+    uy: 0.373
+    phi: 85
+    pierce: 0.2
+    bonusIf:
+      when:
+        targetStatus: burn
+      add: 0.34
   bi_dong:
     phap_luc: 0.21
 - id: item.nam_viet_hk_cp_hoa_phap_cg8_a
@@ -775,8 +980,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id018
-  hinh: *id015
+  he:
+  - hoa
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -784,17 +992,27 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Hỏa Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Chu Tước Phần Nguyên
+    ten: Hồng Liên Nghiệp Hỏa Đạo
     dang: cong
     hoi: 2
     scope: all
-    effects: *id019
-    uy: 0.604
-    phi: 151
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.3
+      chance: 0.84
+      stacks: 3
+    - kind: sunder
+      turns: 2
+      ratio: 0.11
+      chance: 0.75
+    uy: 0.353
+    phi: 147
+    pierce: 0.35
     bonusIf:
       when:
-        targetDebuffs: 2
-      add: 0.34
+        targetStatus: burn
+      add: 0.4
   net:
   - 'on': hit
     own: true
@@ -805,9 +1023,11 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id020
+  he:
   - loi
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -819,7 +1039,7 @@
     dang: cong
     hoi: 3
     scope: all
-    effects: &id021
+    effects:
     - kind: empower
       turns: 2
       ratio: 0.2
@@ -836,8 +1056,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id020
-  hinh: *id013
+  he:
+  - loi
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -845,13 +1069,24 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Thiên Kiếp Hàng Thế
+    ten: Cửu Tiêu Thần Lôi Giáng
     dang: cong
     hoi: 3
     scope: all
-    effects: *id021
-    uy: 0.495
-    phi: 49
+    effects:
+    - kind: empower
+      turns: 2
+      ratio: 0.25
+      chance: 0.9
+    - kind: detonate
+      ratio: 0.83
+      chance: 0.85
+    uy: 0.471
+    phi: 48
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.3
   bi_dong:
     phap_luc: 0.19
     chi_so:
@@ -861,8 +1096,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id020
-  hinh: *id014
+  he:
+  - loi
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -870,13 +1108,25 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Thiên Kiếp Hàng Thế
+    ten: Tử Điện Phạt Thiên Kiếp
     dang: cong
     hoi: 3
     scope: all
-    effects: *id021
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.3
+      chance: 0.95
+    - kind: detonate
+      ratio: 0.95
+      chance: 0.89
     uy: 0.471
-    phi: 80
+    phi: 85
+    pierce: 0.2
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.36
   net:
   - 'on': cast
     own: true
@@ -888,8 +1138,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id020
-  hinh: *id015
+  he:
+  - loi
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -897,22 +1150,36 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Lôi Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Thiên Kiếp Hàng Thế
+    ten: Hồng Mông Lôi Đế Đạo
     dang: cong
     hoi: 3
     scope: all
-    effects: *id021
-    uy: 0.476
-    phi: 136
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.35
+      chance: 1.0
+    - kind: detonate
+      ratio: 1.0
+      chance: 0.93
+    uy: 0.471
+    phi: 147
+    pierce: 0.35
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.42
   bi_dong: {}
 - id: item.nam_viet_hk_cp_bang_phap_cg5_a
   ten: Hàn Ngọc Ngưng Băng Quyết
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id022
+  he:
   - bang
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -924,7 +1191,7 @@
     dang: cong
     hoi: 1
     scope: spread
-    effects: &id023
+    effects:
     - kind: chill
       turns: 2
       ratio: 0.12
@@ -948,8 +1215,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id022
-  hinh: *id013
+  he:
+  - bang
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -957,13 +1228,29 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Huyền Băng Tịch Diệt
+    ten: Vạn Cổ Hàn Uyên Quyết
     dang: cong
     hoi: 1
     scope: spread
-    effects: *id023
-    uy: 0.501
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.13
+      chance: 0.8
+    - kind: mark
+      turns: 2
+      chance: 0.84
+      mark: bang_an
+      ratio: 0.25
+    uy: 0.488
     phi: 48
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.4
   net:
   - 'on': hit
     own: true
@@ -974,8 +1261,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id022
-  hinh: *id014
+  he:
+  - bang
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -983,24 +1273,40 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Huyền Băng Tịch Diệt
+    ten: Băng Phong Cửu Trọng Thiên
     dang: cong
     hoi: 1
-    scope: spread
-    effects: *id023
-    uy: 0.505
-    phi: 83
+    scope: all
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.14
+      chance: 0.85
+    - kind: mark
+      turns: 3
+      chance: 0.85
+      mark: bang_an
+      ratio: 0.3
+    uy: 0.394
+    phi: 85
     bonusIf:
-      when: *id024
-      add: 0.26
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.46
   bi_dong: {}
 - id: item.nam_viet_hk_cp_bang_phap_cg8_a
   ten: Đại Thừa Thái Âm Băng Điển
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id022
-  hinh: *id015
+  he:
+  - bang
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1008,13 +1314,31 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Băng Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Huyền Băng Tịch Diệt
+    ten: Thái Hư Tuyệt Băng Đạo
     dang: cong
     hoi: 1
-    scope: spread
-    effects: *id023
-    uy: 0.51
-    phi: 142
+    scope: all
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: mark
+      turns: 3
+      chance: 0.85
+      mark: bang_an
+      ratio: 0.35
+    uy: 0.406
+    phi: 147
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.52
+    pierce: 0.25
   bi_dong:
     an_tuc: 0.24
 - id: item.nam_viet_hk_cp_kim_phap_cg5_a
@@ -1022,9 +1346,11 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id025
+  he:
   - kim
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1036,7 +1362,7 @@
     dang: cong
     hoi: 2
     scope: single
-    effects: &id026
+    effects:
     - kind: bleed
       turns: 2
       ratio: 0.2
@@ -1048,7 +1374,7 @@
     uy: 0.719
     phi: 30
     bonusIf:
-      when: &id029
+      when:
         targetHpBelow: 0.6
       add: 0.26
   bi_dong: {}
@@ -1057,8 +1383,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id025
-  hinh: *id013
+  he:
+  - kim
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1066,21 +1396,36 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Bạch Hổ Trảm Thiên
+    ten: Canh Kim Phá Hư Nhận
     dang: cong
     hoi: 2
     scope: single
-    effects: *id026
-    uy: 0.726
-    phi: 47
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.24
+      chance: 0.78
+    - kind: shieldBreak
+      ratio: 0.42
+      chance: 0.78
+      turns: 2
+    uy: 0.693
+    phi: 48
+    bonusIf:
+      when:
+        targetHpBelow: 0.6
+      add: 0.32
   bi_dong: {}
 - id: item.nam_viet_hk_cp_kim_phap_cg7_a
   ten: Hợp Thể Bạch Hổ Phá Quân Điển
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id025
-  hinh: *id014
+  he:
+  - kim
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1088,13 +1433,26 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Bạch Hổ Trảm Thiên
+    ten: Sát Phạt Kim Đế Ấn
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id026
-    uy: 0.734
-    phi: 82
+    scope: spread
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.28
+      chance: 0.81
+      stacks: 2
+    - kind: shieldBreak
+      ratio: 0.46
+      chance: 0.83
+      turns: 3
+    uy: 0.436
+    phi: 85
+    bonusIf:
+      when:
+        targetHpBelow: 0.6
+      add: 0.38
   bi_dong: {}
   net:
   - 'on': consume
@@ -1105,8 +1463,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id025
-  hinh: *id015
+  he:
+  - kim
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1114,28 +1475,37 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Kim Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Bạch Hổ Trảm Thiên
+    ten: Thái Bạch Đoạn Đạo Kiếm
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id026
-    uy: 0.741
-    phi: 139
+    scope: all
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.32
+      chance: 0.84
+      stacks: 3
+    - kind: shieldBreak
+      ratio: 0.5
+      chance: 0.85
+      turns: 3
+    uy: 0.333
+    phi: 147
     bonusIf:
       when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.42
+        targetHpBelow: 0.6
+      add: 0.44
+    pierce: 0.25
 - id: item.nam_viet_hk_cp_moc_phap_cg5_a
   ten: Trường Xuân Dưỡng Sinh Quyết
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id027
+  he:
   - moc
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1155,8 +1525,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id027
-  hinh: *id013
+  he:
+  - moc
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1177,8 +1551,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id027
-  hinh: *id014
+  he:
+  - moc
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1204,8 +1581,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id027
-  hinh: *id015
+  he:
+  - moc
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1230,9 +1610,11 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id028
+  he:
   - tho
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1254,8 +1636,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id028
-  hinh: *id013
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1276,8 +1662,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id028
-  hinh: *id014
+  he:
+  - tho
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1301,8 +1690,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id028
-  hinh: *id015
+  he:
+  - tho
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1326,9 +1718,11 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id030
+  he:
   - phong
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1340,7 +1734,7 @@
     dang: cong
     hoi: 2
     scope: spread
-    effects: &id031
+    effects:
     - kind: afterimage
       turns: 1
       ratio: 0.4
@@ -1348,7 +1742,8 @@
     uy: 0.661
     phi: 27
     bonusIf:
-      when: *id029
+      when:
+        targetHpBelow: 0.6
       add: 0.26
   net:
   - 'on': hit
@@ -1361,8 +1756,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id030
-  hinh: *id013
+  he:
+  - phong
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1370,13 +1769,21 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cửu Phương Phong Quyển
+    ten: Cuồng Phong Xé Hư Không
     dang: cong
     hoi: 2
     scope: spread
-    effects: *id031
-    uy: 0.661
-    phi: 47
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.46
+      chance: 0.9
+    uy: 0.671
+    phi: 48
+    bonusIf:
+      when:
+        targetHpBelow: 0.6
+      add: 0.32
   net:
   - 'on': hit
     own: true
@@ -1394,8 +1801,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id030
-  hinh: *id014
+  he:
+  - phong
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1403,13 +1813,25 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cửu Phương Phong Quyển
+    ten: Thiên Cương Phong Bạo Trận
     dang: cong
     hoi: 2
-    scope: spread
-    effects: *id031
-    uy: 0.661
-    phi: 80
+    scope: all
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.52
+      chance: 0.95
+    - kind: haste
+      turns: 2
+      ratio: 0.2
+      chance: 0.8
+    uy: 0.435
+    phi: 85
+    bonusIf:
+      when:
+        targetHpBelow: 0.6
+      add: 0.38
   bi_dong: {}
   net:
   - 'on': controlled
@@ -1422,8 +1844,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id030
-  hinh: *id015
+  he:
+  - phong
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1431,13 +1856,26 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Phong Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cửu Phương Phong Quyển
+    ten: Tiêu Dao Phong Thần Đạo
     dang: cong
     hoi: 2
-    scope: spread
-    effects: *id031
-    uy: 0.661
-    phi: 135
+    scope: all
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.58
+      chance: 1.0
+    - kind: haste
+      turns: 2
+      ratio: 0.2
+      chance: 0.85
+    uy: 0.433
+    phi: 147
+    bonusIf:
+      when:
+        targetHpBelow: 0.6
+      add: 0.44
+    pierce: 0.25
   net:
   - 'on': hit
     own: true
@@ -1454,9 +1892,11 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id032
+  he:
   - am
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1469,7 +1909,7 @@
     hoi: 2
     controlChance: 0.8
     controlTurns: 1
-    effects: &id033
+    effects:
     - kind: decay
       turns: 2
       ratio: 0.22
@@ -1485,8 +1925,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id032
-  hinh: *id013
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1494,18 +1938,23 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vĩnh Dạ Giáng Lâm
+    ten: Huyền U Phong Thần
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
-    effects: *id033
-    uy: 0.957
-    phi: 53
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.24
+      chance: 0.75
+    uy: 0.858
+    phi: 48
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.35
+        targetStatus: decay
+      add: 0.25
+      to: control
   net:
   - 'on': hit
     own: true
@@ -1516,8 +1965,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id032
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1525,28 +1977,36 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vĩnh Dạ Giáng Lâm
+    ten: Thâm Minh Tỏa Giới
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
-    effects: *id033
-    uy: 0.957
-    phi: 90
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.27
+      chance: 0.8
+    - kind: slow
+      chance: 0.72
+    uy: 0.532
+    phi: 85
+    scope: spread
     bonusIf:
       when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.37
+        targetStatus: decay
+      add: 0.31
+      to: control
 - id: item.nam_viet_hk_cp_am_phap_cg8_a
   ten: Đại Thừa Vĩnh Dạ Thái Cổ Kinh
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id032
-  hinh: *id015
+  he:
+  - am
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1554,14 +2014,27 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ám Pháp, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vĩnh Dạ Giáng Lâm
+    ten: Thái Âm Tịch Thiên
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
-    effects: *id033
-    uy: 0.957
-    phi: 151
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+      stacks: 2
+    - kind: slow
+      chance: 0.75
+    uy: 0.588
+    phi: 147
+    scope: spread
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.37
+      to: control
   bi_dong: {}
   net:
   - 'on': kill
@@ -1572,10 +2045,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id034
+  he:
   - hoa
   - moc
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1600,8 +2075,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id034
-  hinh: *id005
+  he:
+  - hoa
+  - moc
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1626,8 +2106,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id034
-  hinh: *id006
+  he:
+  - hoa
+  - moc
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1653,8 +2137,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id034
-  hinh: *id007
+  he:
+  - hoa
+  - moc
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1676,10 +2164,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id035
+  he:
   - kim
   - hoa
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1704,8 +2194,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id035
-  hinh: *id005
+  he:
+  - kim
+  - hoa
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1729,8 +2224,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id035
-  hinh: *id006
+  he:
+  - kim
+  - hoa
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1757,8 +2256,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id035
-  hinh: *id007
+  he:
+  - kim
+  - hoa
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1788,10 +2291,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id036
+  he:
   - loi
   - tho
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1804,7 +2309,7 @@
     hoi: 2
     controlChance: 0.8
     controlTurns: 1
-    effects: &id037
+    effects:
     - kind: sunder
       turns: 2
       ratio: 0.12
@@ -1822,8 +2327,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id036
-  hinh: *id005
+  he:
+  - loi
+  - tho
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1831,14 +2341,30 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vạn Phù Trấn Hồn
+    ten: Thiên Cang Cấm Linh Phù
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
-    effects: *id037
-    uy: 0.72
-    phi: 49
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.13
+      chance: 0.75
+    - kind: regen
+      turns: 3
+      ratio: 0.3
+      chance: 0.83
+    uy: 0.68
+    phi: 48
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.25
+      to: control
   bi_dong:
     chi_so:
       than_phap: 8
@@ -1847,8 +2373,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id036
-  hinh: *id006
+  he:
+  - loi
+  - tho
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1856,14 +2386,31 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vạn Phù Trấn Hồn
+    ten: Thần Tiêu Trấn Đạo Lục
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
-    effects: *id037
-    uy: 0.686
-    phi: 80
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.14
+      chance: 0.8
+    - kind: regen
+      turns: 3
+      ratio: 0.34
+      chance: 0.87
+    uy: 0.507
+    phi: 85
+    scope: spread
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.31
+      to: control
   net:
   - 'on': struck
     do: effect
@@ -1878,8 +2425,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id036
-  hinh: *id007
+  he:
+  - loi
+  - tho
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1887,18 +2438,32 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Phù Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Vạn Phù Trấn Hồn
+    ten: Thái Thượng Sắc Lệnh Phù
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
-    effects: *id037
-    uy: 0.693
-    phi: 136
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: regen
+      turns: 3
+      ratio: 0.38
+      chance: 0.91
+    uy: 0.559
+    phi: 147
+    scope: spread
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.4
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.37
+      to: control
   net:
   - 'on': hit
     own: true
@@ -1915,10 +2480,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id038
+  he:
   - tho
   - thuy
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1939,8 +2506,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id038
-  hinh: *id005
+  he:
+  - tho
+  - thuy
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1960,14 +2532,22 @@
   - 'on': shieldBroken
     do: effect
     to: foes
-    effect: *id039
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.65
 - id: item.nam_viet_hk_cp_tran_cg7_a
   ten: Hợp Thể Tam Tài Tứ Linh Điển
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id038
-  hinh: *id006
+  he:
+  - tho
+  - thuy
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1992,8 +2572,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id038
-  hinh: *id007
+  he:
+  - tho
+  - thuy
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2018,10 +2602,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id040
+  he:
   - moc
   - tho
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2047,8 +2633,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id040
-  hinh: *id005
+  he:
+  - moc
+  - tho
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2077,8 +2668,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id040
-  hinh: *id006
+  he:
+  - moc
+  - tho
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2103,8 +2698,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id040
-  hinh: *id007
+  he:
+  - moc
+  - tho
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2135,10 +2734,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id041
+  he:
   - kim
   - tho
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2160,8 +2761,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id041
-  hinh: *id005
+  he:
+  - kim
+  - tho
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2186,8 +2792,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id041
-  hinh: *id006
+  he:
+  - kim
+  - tho
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2210,8 +2820,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id041
-  hinh: *id007
+  he:
+  - kim
+  - tho
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2240,10 +2854,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id042
+  he:
   - am
   - hoa
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2256,7 +2872,7 @@
     hoi: 2
     scope: spread
     ma_hoa: true
-    effects: &id043
+    effects:
     - kind: decay
       turns: 2
       ratio: 0.22
@@ -2286,8 +2902,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id042
-  hinh: *id005
+  he:
+  - am
+  - hoa
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2295,18 +2916,25 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Ma Khí Phần Tâm
+    ten: Thiên Ma Loạn Đạo
     dang: cong
     hoi: 2
     scope: spread
     ma_hoa: true
-    effects: *id043
-    uy: 0.497
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.24
+      chance: 0.75
+    - kind: detonate
+      ratio: 0.83
+      chance: 0.85
+    uy: 0.484
     phi: 42
     bonusIf:
       when:
         targetStatus: decay
-      add: 0.34
+      add: 0.28
   net:
   - 'on': hit
     own: true
@@ -2317,8 +2945,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id042
-  hinh: *id006
+  he:
+  - am
+  - hoa
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2326,14 +2958,25 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Ma Khí Phần Tâm
+    ten: Vạn Ma Quy Tông Ấn
     dang: cong
     hoi: 2
-    scope: spread
+    scope: all
     ma_hoa: true
-    effects: *id043
-    uy: 0.497
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.27
+      chance: 0.8
+    - kind: detonate
+      ratio: 0.95
+      chance: 0.89
+    uy: 0.376
     phi: 72
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.34
   bi_dong: {}
   net:
   - 'on': kill
@@ -2344,8 +2987,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id042
-  hinh: *id007
+  he:
+  - am
+  - hoa
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2353,14 +3000,27 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ma Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Ma Khí Phần Tâm
+    ten: Thái Cổ Ma Đế Diệt
     dang: cong
     hoi: 2
-    scope: spread
+    scope: all
     ma_hoa: true
-    effects: *id043
-    uy: 0.497
-    phi: 121
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+      stacks: 2
+    - kind: detonate
+      ratio: 1.0
+      chance: 0.93
+    uy: 0.366
+    phi: 122
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.4
+    pierce: 0.25
   net:
   - 'on': hit
     own: true
@@ -2378,10 +3038,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id044
+  he:
   - tho
   - am
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2412,8 +3074,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id044
-  hinh: *id005
+  he:
+  - tho
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2438,8 +3105,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id044
-  hinh: *id006
+  he:
+  - tho
+  - am
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2467,8 +3138,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id044
-  hinh: *id007
+  he:
+  - tho
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2489,9 +3164,11 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id045
+  he:
   - am
-  hinh: *id011
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2505,7 +3182,7 @@
     hoi: 1
     scope: spread
     ma_hoa: true
-    effects: &id046
+    effects:
     - kind: chill
       turns: 2
       ratio: 0.12
@@ -2522,8 +3199,12 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id045
-  hinh: *id013
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2532,21 +3213,26 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Âm Ty Chiêu Hồn
+    ten: Hoàng Tuyền Dẫn Lộ
     dang: cong
     hoi: 1
     scope: spread
     ma_hoa: true
-    effects: *id046
-    uy: 0.409
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.13
+      chance: 0.75
+    - kind: bleed
+      turns: 3
+      ratio: 0.24
+      chance: 0.69
+    uy: 0.378
     phi: 42
     bonusIf:
       when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.31
+        targetStatus: chill
+      add: 0.26
   net:
   - 'on': hit
     own: true
@@ -2563,8 +3249,11 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id045
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2573,14 +3262,27 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Âm Ty Chiêu Hồn
+    ten: U Minh Quỷ Đế Lệnh
     dang: cong
     hoi: 1
-    scope: spread
+    scope: all
     ma_hoa: true
-    effects: *id046
-    uy: 0.409
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.14
+      chance: 0.8
+    - kind: bleed
+      turns: 3
+      ratio: 0.28
+      chance: 0.72
+      stacks: 2
+    uy: 0.279
     phi: 72
+    bonusIf:
+      when:
+        targetStatus: chill
+      add: 0.32
   bi_dong:
     khi_huyet: 0.31
 - id: item.nam_viet_hk_cp_quy_cg8_a
@@ -2588,8 +3290,11 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id045
-  hinh: *id015
+  he:
+  - am
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2598,14 +3303,29 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Quỷ Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Âm Ty Chiêu Hồn
+    ten: Vạn Cổ Luân Hồi Hồn
     dang: cong
     hoi: 1
-    scope: spread
+    scope: all
     ma_hoa: true
-    effects: *id046
-    uy: 0.409
-    phi: 121
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: bleed
+      turns: 3
+      ratio: 0.32
+      chance: 0.75
+      stacks: 3
+    uy: 0.257
+    phi: 122
+    bonusIf:
+      when:
+        targetStatus: chill
+      add: 0.38
+    pierce: 0.25
   bi_dong: {}
   net:
   - 'on': heal
@@ -2618,10 +3338,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id047
+  he:
   - moc
   - am
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2634,7 +3356,7 @@
     hoi: 2
     scope: single
     ma_hoa: true
-    effects: &id048
+    effects:
     - kind: detonate
       ratio: 0.6
       chance: 0.85
@@ -2655,8 +3377,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id047
-  hinh: *id005
+  he:
+  - moc
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2664,25 +3391,39 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cổ Trùng Bạo Phát
+    ten: Vạn Cổ Phệ Linh
     dang: cong
     hoi: 2
     scope: single
     ma_hoa: true
-    effects: *id048
-    uy: 0.629
+    effects:
+    - kind: detonate
+      ratio: 0.72
+      chance: 0.89
+    - kind: steal
+      turns: 2
+      chance: 0.85
+      count: 1
+    uy: 0.617
     phi: 42
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.32
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.39
 - id: item.nam_viet_hk_cp_doc_cg7_a
   ten: Hợp Thể Vạn Độc Phệ Tâm Điển
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id047
-  hinh: *id006
+  he:
+  - moc
+  - am
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2690,14 +3431,28 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cổ Trùng Bạo Phát
+    ten: U Minh Độc Kiếp
     dang: cong
     hoi: 2
-    scope: single
+    scope: spread
     ma_hoa: true
-    effects: *id048
-    uy: 0.629
+    effects:
+    - kind: detonate
+      ratio: 0.84
+      chance: 0.93
+    - kind: steal
+      turns: 2
+      chance: 0.85
+      count: 2
+    uy: 0.457
     phi: 72
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.45
   bi_dong: {}
   net:
   - 'on': cast
@@ -2708,8 +3463,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id047
-  hinh: *id007
+  he:
+  - moc
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2717,27 +3476,41 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Độc Đạo, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Cổ Trùng Bạo Phát
+    ten: Thiên Cổ Hóa Độc Đạo
     dang: cong
     hoi: 2
-    scope: single
+    scope: all
     ma_hoa: true
-    effects: *id048
-    uy: 0.629
-    phi: 121
+    effects:
+    - kind: detonate
+      ratio: 0.96
+      chance: 0.97
+    - kind: steal
+      turns: 2
+      chance: 0.85
+      count: 2
+    uy: 0.361
+    phi: 122
     bonusIf:
-      when: *id029
-      add: 0.26
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.51
+    pierce: 0.25
   bi_dong: {}
 - id: item.nam_viet_hk_cp_hop_hoan_cg5_a
   ten: Xuân Phong Mị Tâm Khúc
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id049
+  he:
   - moc
   - phong
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2761,8 +3534,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id049
-  hinh: *id005
+  he:
+  - moc
+  - phong
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2782,8 +3560,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id049
-  hinh: *id006
+  he:
+  - moc
+  - phong
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2811,8 +3593,12 @@
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id049
-  hinh: *id007
+  he:
+  - moc
+  - phong
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2836,10 +3622,12 @@
   loai: cong_phap
   pham_cap: 7
   canh_gioi: 5
-  he: &id050
+  he:
   - hoa
   - am
-  hinh: *id003
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2854,13 +3642,11 @@
     scope: spread
     ma_hoa: true
     effects:
-    - &id051
-      kind: bleed
+    - kind: bleed
       turns: 2
       ratio: 0.2
       chance: 0.75
-    - &id052
-      kind: charge
+    - kind: charge
       turns: 2
       chance: 0.68
       ratio: 0.4
@@ -2872,8 +3658,13 @@
   loai: cong_phap
   pham_cap: 10
   canh_gioi: 6
-  he: *id050
-  hinh: *id005
+  he:
+  - hoa
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2882,16 +3673,26 @@
   gia: 86000
   mo_ta: Bí điển Hoàng Kim cảnh giới Luyện Hư của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Tu La Phệ Huyết
+    ten: Huyết Sát Cuồng Ma
     dang: cong
     hoi: 2
     scope: spread
     ma_hoa: true
     effects:
-    - *id051
-    - *id052
-    uy: 0.493
+    - kind: bleed
+      turns: 2
+      ratio: 0.24
+      chance: 0.78
+    - kind: charge
+      turns: 2
+      chance: 0.74
+      ratio: 0.46
+    uy: 0.46
     phi: 42
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.28
   bi_dong:
     chi_so:
       khi_van: 8
@@ -2900,8 +3701,12 @@
   loai: cong_phap
   pham_cap: 11
   canh_gioi: 7
-  he: *id050
-  hinh: *id006
+  he:
+  - hoa
+  - am
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2910,24 +3715,39 @@
   gia: 235000
   mo_ta: Bí điển Hoàng Kim cảnh giới Hợp Thể của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Tu La Phệ Huyết
+    ten: Tu La Huyết Hải Kiếp
     dang: cong
     hoi: 2
-    scope: spread
+    scope: all
     ma_hoa: true
     effects:
-    - *id051
-    - *id052
-    uy: 0.493
+    - kind: bleed
+      turns: 3
+      ratio: 0.28
+      chance: 0.81
+      stacks: 2
+    - kind: charge
+      turns: 3
+      chance: 0.8
+      ratio: 0.52
+    uy: 0.299
     phi: 72
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.34
   bi_dong: {}
 - id: item.nam_viet_hk_cp_ma_huyet_cg8_a
   ten: Đại Thừa Thái Cổ Tu La Kinh
   loai: cong_phap
   pham_cap: 12
   canh_gioi: 8
-  he: *id050
-  hinh: *id007
+  he:
+  - hoa
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2936,16 +3756,28 @@
   gia: 630000
   mo_ta: Bí điển Hoàng Kim cảnh giới Đại Thừa của Ma Huyết, ghi chép yếu quyết tối thượng chỉ lưu truyền qua các trận quyết chiến Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   chieu:
-    ten: Tu La Phệ Huyết
+    ten: Vạn Cổ Huyết Tôn Đạo
     dang: cong
     hoi: 2
-    scope: spread
+    scope: all
     ma_hoa: true
     effects:
-    - *id051
-    - *id052
-    uy: 0.493
+    - kind: bleed
+      turns: 3
+      ratio: 0.32
+      chance: 0.84
+      stacks: 3
+    - kind: charge
+      turns: 3
+      chance: 0.86
+      ratio: 0.58
+    uy: 0.274
     phi: 122
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.4
+    pierce: 0.25
   bi_dong: {}
   net:
   - 'on': cast

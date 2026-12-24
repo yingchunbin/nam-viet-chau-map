@@ -325,7 +325,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.25', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.26', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -354,7 +354,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.25';
+    const ver = nvDiagState.version || '1.7.26';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,9 +426,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.25',
+      version: 'v1.7.26',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Nâng cấp toàn diện 104 Thủ lĩnh Hoàng Kim: bổ sung đặc tính chiến đấu riêng theo bản sắc từng vị, tăng hộ thể, phân hóa sức mạnh theo lối đánh và mở rộng chiêu thức bậc Đại Thừa.',
+        'Cân chỉnh lại 60 yêu thú cảnh giới Luyện Hư, Hợp Thể và Đại Thừa để tăng độ bền bỉ, hộ thể và sát thương tương xứng với cảnh giới cao.',
+        'Điều chỉnh thời gian luyện hóa và nâng bậc bản mệnh pháp bảo ở ba bậc cao nhất (Hư phẩm, Đạo phẩm, Thượng Tiên phẩm) tăng dần đều thay vì đi ngang.'
+      ]
+    },
+    {
+      version: 'v1.7.25',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Cân chỉnh chỉ số bị động của 289 tâm pháp và bảo vật bậc Hư phẩm, Đạo phẩm và Thượng Tiên phẩm về đúng ngưỡng cân bằng từng phẩm cấp.',
         'Đưa giá bán của 17 pháp khí Hoàng Kim bậc Hư phẩm, Đạo phẩm và Thượng Tiên phẩm về đúng khung giá quy định.'
@@ -898,7 +908,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.25');
+      const MOD_VERSION = String(mod?.version || '1.7.26');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -11467,12 +11477,12 @@
         'natal.NATAL_MAX_BASE_GRADE': 12,
         'natal.NATAL_MAX_GRADE': 12,
         'natal.NATAL_GRADE_CAP': 10,
-        'natal.NATAL_REFINE_YEARS': [0.5, 1, 2, 4, 8, 16, 24, 36, 50, 50, 50],
-        'natal.NATAL_ESSENCE_YEARS': [3, 5, 10, 20, 40, 80, 140, 220, 340, 340, 340],
-        'natal.NATAL_ASCEND_YEARS': [0, 3, 6, 12, 25, 50, 90, 150, 240, 240, 240],
-        'natal.NATAL_RELEASE_YEARS': [1, 2, 4, 8, 15, 30, 50, 80, 120, 120, 120],
-        'natal.NATAL_TEMPER_YEARS': [1, 2, 3, 5, 8, 15, 25, 40, 60, 60, 60],
-        'natal.NATAL_BLOOD_SACRIFICE_YEARS': [0.1, 0.1, 0.2, 0.4, 0.8, 1.5, 2.5, 4, 6, 6, 6],
+        'natal.NATAL_REFINE_YEARS': [0.5, 1, 2, 4, 8, 16, 24, 36, 50, 68, 90],
+        'natal.NATAL_ESSENCE_YEARS': [3, 5, 10, 20, 40, 80, 140, 220, 340, 460, 610],
+        'natal.NATAL_ASCEND_YEARS': [0, 3, 6, 12, 25, 50, 90, 150, 240, 325, 430],
+        'natal.NATAL_RELEASE_YEARS': [1, 2, 4, 8, 15, 30, 50, 80, 120, 162, 216],
+        'natal.NATAL_TEMPER_YEARS': [1, 2, 3, 5, 8, 15, 25, 40, 60, 80, 108],
+        'natal.NATAL_BLOOD_SACRIFICE_YEARS': [0.1, 0.1, 0.2, 0.4, 0.8, 1.5, 2.5, 4, 6, 8, 11],
         'natal.NATAL_TIER_EXP': TIER_EXP,
         'natal.NATAL_GRID_MULT': GRID_MULT,
         'natal.NATAL_SLOTS_BY_TIER': SLOTS_BY_TIER,

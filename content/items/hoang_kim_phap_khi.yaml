@@ -3,10 +3,10 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id001
+  he:
   - kim
   - phong
-  hinh: &id004
+  hinh:
   - AB
   - A.
   tag:
@@ -18,7 +18,7 @@
     dang: cong
     hoi: 2
     scope: single
-    effects: &id002
+    effects:
     - kind: bleed
       turns: 2
       ratio: 0.2
@@ -30,7 +30,7 @@
     uy: 0.626
     phi: 24
     bonusIf:
-      when: &id034
+      when:
         targetStatus: bleed
         minStacks: 2
       add: 0.28
@@ -43,9 +43,9 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id003
+  he:
   - kim
-  hinh: &id005
+  hinh:
   - XXX
   - .X.
   tag:
@@ -75,8 +75,10 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id001
-  hinh: &id007
+  he:
+  - kim
+  - phong
+  hinh:
   - AB.
   - .AB
   tag:
@@ -84,17 +86,26 @@
   - hoang_kim
   - kiem
   chieu:
-    ten: Kinh Hồng Phá Không
+    ten: Lạc Nhật Xuyên Vân Kiếm
     dang: cong
     hoi: 2
     scope: single
-    effects: *id002
-    uy: 0.631
-    phi: 42
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.24
+      chance: 0.78
+    - kind: haste
+      turns: 2
+      chance: 0.86
+      ratio: 0.2
+    uy: 0.675
+    phi: 48
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.35
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.34
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -109,8 +120,9 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id003
-  hinh: &id010
+  he:
+  - kim
+  hinh:
   - XX
   - XX
   tag:
@@ -142,8 +154,10 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id001
-  hinh: &id011
+  he:
+  - kim
+  - phong
+  hinh:
   - AA
   - BB
   tag:
@@ -151,13 +165,27 @@
   - hoang_kim
   - kiem
   chieu:
-    ten: Kinh Hồng Phá Không
+    ten: Thiên Ngoại Phi Tiên
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id002
-    uy: 0.626
-    phi: 71
+    scope: spread
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.28
+      chance: 0.81
+      stacks: 2
+    - kind: haste
+      turns: 3
+      chance: 0.91
+      ratio: 0.2
+    uy: 0.425
+    phi: 85
+    bonusIf:
+      when:
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.4
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -174,8 +202,9 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id003
-  hinh: &id012
+  he:
+  - kim
+  hinh:
   - X.
   - XX
   - .X
@@ -206,8 +235,10 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id001
-  hinh: &id013
+  he:
+  - kim
+  - phong
+  hinh:
   - A.
   - AB
   - .B
@@ -216,13 +247,28 @@
   - hoang_kim
   - kiem
   chieu:
-    ten: Kinh Hồng Phá Không
+    ten: Kiếm Phá Cửu Trọng Hư
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id002
-    uy: 0.639
-    phi: 123
+    scope: all
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.32
+      chance: 0.84
+      stacks: 3
+    - kind: haste
+      turns: 3
+      chance: 0.96
+      ratio: 0.2
+    uy: 0.321
+    phi: 147
+    bonusIf:
+      when:
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.46
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kiếm Đạo, rèn từ tinh thiết cổ sơn Nam Việt, kiếm khí sắc bén chém rách hư không. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -239,8 +285,9 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id003
-  hinh: &id014
+  he:
+  - kim
+  hinh:
   - XX
   - X.
   tag:
@@ -268,10 +315,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id006
+  he:
   - tho
   - kim
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -281,7 +330,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id008
+    effects:
     - kind: sunder
       turns: 2
       ratio: 0.14
@@ -306,9 +355,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id009
+  he:
   - tho
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -334,20 +385,35 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id006
-  hinh: *id007
+  he:
+  - tho
+  - kim
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - the
   chieu:
-    ten: Bàn Thạch Chấn Nhạc
+    ten: Khai Sơn Phá Thạch
     dang: cong
     hoi: 1
     scope: single
-    effects: *id008
-    uy: 0.687
-    phi: 50
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    - kind: slow
+      turns: 3
+      chance: 0.84
+    uy: 0.651
+    phi: 48
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.26
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -360,8 +426,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id009
-  hinh: *id010
+  he:
+  - tho
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -388,20 +457,35 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id006
-  hinh: *id011
+  he:
+  - tho
+  - kim
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - the
   chieu:
-    ten: Bàn Thạch Chấn Nhạc
+    ten: Thần Lực Băng Thiên
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id008
-    uy: 0.7
-    phi: 86
+    scope: spread
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    - kind: slow
+      turns: 3
+      chance: 0.85
+    uy: 0.493
+    phi: 85
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.32
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -415,8 +499,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id009
-  hinh: *id012
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -443,20 +531,38 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id006
-  hinh: *id013
+  he:
+  - tho
+  - kim
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - the
   chieu:
-    ten: Bàn Thạch Chấn Nhạc
+    ten: Bất Diệt Bá Thể Quyền
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id008
-    uy: 0.629
-    phi: 131
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: slow
+      turns: 3
+      chance: 0.85
+    uy: 0.406
+    phi: 147
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.38
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thể Tu, nặng tựa núi Trường Sơn, chuyên tôi luyện gân cốt và khí huyết đến mức đao thương bất nhập. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: trong_binh
@@ -466,8 +572,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id009
-  hinh: *id014
+  he:
+  - tho
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -496,9 +605,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id015
+  he:
   - kim
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -509,7 +620,7 @@
     hoi: 2
     controlChance: 0.8
     controlTurns: 1
-    effects: &id016
+    effects:
     - kind: cleanse
       count: 1
       chance: 0.85
@@ -522,9 +633,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id017
+  he:
   - vo_sac
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -553,21 +666,32 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id015
-  hinh: *id005
+  he:
+  - kim
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - phat
   chieu:
-    ten: Phạn Âm Hàng Ma
+    ten: Kim Cang Phục Tà Ấn
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
-    effects: *id016
-    uy: 0.914
-    phi: 53
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.9
+    uy: 0.818
+    phi: 48
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.25
+      to: control
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -579,8 +703,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id017
-  hinh: *id010
+  he:
+  - vo_sac
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -607,21 +734,36 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id015
-  hinh: *id010
+  he:
+  - kim
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - phat
   chieu:
-    ten: Phạn Âm Hàng Ma
+    ten: Đại Nhật Như Lai Chú
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
-    effects: *id016
-    uy: 0.914
-    phi: 90
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 0.95
+    - kind: righteous
+      turns: 2
+      chance: 0.85
+    uy: 0.487
+    phi: 85
+    scope: spread
+    bonusIf:
+      when:
+        targetEvil: true
+      add: 0.31
+      to: control
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -635,8 +777,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id017
-  hinh: *id012
+  he:
+  - vo_sac
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -662,25 +808,37 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id015
-  hinh: *id012
+  he:
+  - kim
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - phat
   chieu:
-    ten: Phạn Âm Hàng Ma
+    ten: Vô Lượng Quang Minh Độ
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
-    effects: *id016
-    uy: 0.914
-    phi: 151
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 1.0
+    - kind: righteous
+      turns: 2
+      chance: 0.9
+    uy: 0.535
+    phi: 147
+    scope: spread
     bonusIf:
       when:
-        targetDebuffs: 2
-      add: 0.38
+        targetEvil: true
+      add: 0.37
+      to: control
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phật Môn, thấm đẫm phật lực thanh tịnh nơi cổ tự danh sơn, tiếng chuông vang lên đủ chấn nhiếp tâm ma. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phat_cg8_b
@@ -688,8 +846,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id017
-  hinh: *id014
+  he:
+  - vo_sac
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -716,10 +877,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id018
+  he:
   - phong
   - am
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -730,7 +893,7 @@
     hoi: 2
     controlChance: 0.8
     controlTurns: 1
-    effects: &id019
+    effects:
     - kind: slow
       turns: 2
       chance: 0.75
@@ -752,9 +915,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id020
+  he:
   - am
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -780,26 +945,37 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id018
-  hinh: *id007
+  he:
+  - phong
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - am
   chieu:
-    ten: Đoạn Hồn Thanh Tiêu
+    ten: Cửu Tiêu Tỏa Phách Âm
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
-    effects: *id019
-    uy: 0.642
-    phi: 45
+    effects:
+    - kind: slow
+      turns: 2
+      chance: 0.78
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    uy: 0.669
+    phi: 48
     bonusIf:
-      when: &id024
-        targetStatus: chill
-        minStacks: 2
-      add: 0.26
+      when:
+        targetStatus: sunder
+      add: 0.22
+      to: control
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -808,8 +984,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id020
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -835,25 +1014,38 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id018
-  hinh: *id011
+  he:
+  - phong
+  - am
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - am
   chieu:
-    ten: Đoạn Hồn Thanh Tiêu
+    ten: Trấn Hồn Thiên Nhạc
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
-    effects: *id019
-    uy: 0.656
-    phi: 78
+    effects:
+    - kind: slow
+      turns: 2
+      chance: 0.81
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    uy: 0.509
+    phi: 85
+    scope: spread
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.34
+        targetStatus: sunder
+      add: 0.28
+      to: control
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_cg7_b
@@ -861,8 +1053,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id020
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -887,25 +1083,40 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id018
-  hinh: *id013
+  he:
+  - phong
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - am
   chieu:
-    ten: Đoạn Hồn Thanh Tiêu
+    ten: Thái Cổ Tuyệt Hồn Ba
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
-    effects: *id019
-    uy: 0.669
-    phi: 135
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
+    effects:
+    - kind: slow
+      turns: 2
+      chance: 0.84
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    uy: 0.572
+    phi: 147
+    scope: spread
     bonusIf:
-      when: &id038
-        targetHpBelow: 0.6
-      add: 0.26
+      when:
+        targetStatus: sunder
+      add: 0.34
+      to: control
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Âm Luật, lấy thanh âm làm đao kiếm vô hình, tiếng sáo tiếng cầm nhẹ nhàng mà xuyên thẳng vào thức hải đối thủ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -914,8 +1125,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id020
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -941,9 +1155,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id021
+  he:
   - tho
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -953,7 +1169,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id022
+    effects:
     - kind: righteous
       turns: 2
       chance: 0.85
@@ -978,9 +1194,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id023
+  he:
   - vo_sac
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1010,20 +1228,37 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id021
-  hinh: *id005
+  he:
+  - tho
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - nho
   chieu:
-    ten: Hạo Nhiên Chính Khí
+    ten: Văn Tâm Phá Ma
     dang: cong
     hoi: 1
     scope: single
-    effects: *id022
-    uy: 0.684
-    phi: 49
+    effects:
+    - kind: righteous
+      turns: 2
+      chance: 0.9
+    - kind: regen
+      turns: 3
+      ratio: 0.25
+      chance: 0.7
+    uy: 0.659
+    phi: 48
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.3
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg6_b
@@ -1031,8 +1266,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id023
-  hinh: *id010
+  he:
+  - vo_sac
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1059,23 +1297,37 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id021
-  hinh: *id010
+  he:
+  - tho
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - nho
   chieu:
-    ten: Hạo Nhiên Chính Khí
+    ten: Thánh Nhân Lập Ngôn
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id022
-    uy: 0.697
+    scope: spread
+    effects:
+    - kind: righteous
+      turns: 3
+      chance: 0.95
+    - kind: regen
+      turns: 3
+      ratio: 0.29
+      chance: 0.74
+    uy: 0.494
     phi: 85
     bonusIf:
-      when: *id024
-      add: 0.26
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.36
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -1091,8 +1343,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id023
-  hinh: *id012
+  he:
+  - vo_sac
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1113,7 +1369,7 @@
   - 'on': shieldBroken
     do: effect
     to: foes
-    effect: &id067
+    effect:
       kind: chill
       turns: 2
       ratio: 0.12
@@ -1125,24 +1381,39 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id021
-  hinh: *id012
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - nho
   chieu:
-    ten: Hạo Nhiên Chính Khí
+    ten: Thái Hư Chính Đạo Thiên
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id022
-    uy: 0.71
-    phi: 146
+    scope: all
+    effects:
+    - kind: righteous
+      turns: 3
+      chance: 1.0
+    - kind: regen
+      turns: 3
+      ratio: 0.33
+      chance: 0.78
+    uy: 0.395
+    phi: 147
     bonusIf:
       when:
-        targetStatus: sunder
-      add: 0.4
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.42
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Nho Đạo, ngưng tụ hạo nhiên chính khí của bậc đại nho, một nét bút hạ xuống đủ định càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_nho_cg8_b
@@ -1150,8 +1421,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id023
-  hinh: *id014
+  he:
+  - vo_sac
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1180,10 +1454,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id025
+  he:
   - am
   - phong
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1193,7 +1469,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id026
+    effects:
     - kind: bleed
       turns: 2
       ratio: 0.25
@@ -1224,9 +1500,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id027
+  he:
   - am
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1252,20 +1530,36 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id025
-  hinh: *id007
+  he:
+  - am
+  - phong
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - am_sat
   chieu:
-    ten: Nhất Kích Tất Sát
+    ten: Đoạn Mệnh Vô Thanh
     dang: cong
     hoi: 1
     scope: single
-    effects: *id026
-    uy: 0.586
-    phi: 47
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.29
+      chance: 0.83
+    - kind: regen
+      turns: 3
+      ratio: 0.3
+      chance: 0.81
+    uy: 0.571
+    phi: 48
+    bonusIf:
+      when:
+        targetHpBelow: 0.4
+      add: 0.35
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -1283,8 +1577,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id027
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1313,20 +1610,37 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id025
-  hinh: *id011
+  he:
+  - am
+  - phong
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - am_sat
   chieu:
-    ten: Nhất Kích Tất Sát
+    ten: Ám Dạ Thần Sát
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id026
-    uy: 0.598
-    phi: 81
+    scope: spread
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.33
+      chance: 0.85
+      stacks: 2
+    - kind: regen
+      turns: 3
+      ratio: 0.34
+      chance: 0.85
+    uy: 0.355
+    phi: 85
+    bonusIf:
+      when:
+        targetHpBelow: 0.4
+      add: 0.41
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -1341,8 +1655,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id027
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1366,24 +1684,39 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id025
-  hinh: *id013
+  he:
+  - am
+  - phong
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - am_sat
   chieu:
-    ten: Nhất Kích Tất Sát
+    ten: Tuyệt Ảnh Trảm Đạo
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id026
-    uy: 0.61
-    phi: 139
+    scope: all
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.37
+      chance: 0.85
+      stacks: 3
+    - kind: regen
+      turns: 3
+      ratio: 0.38
+      chance: 0.89
+    uy: 0.274
+    phi: 147
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.36
+        targetHpBelow: 0.4
+      add: 0.47
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Sát, rèn trong bóng tối không thấy ánh mặt trời, xuất thủ im lìm không một tiếng gió nhưng đoạt mệnh trong nháy mắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -1392,8 +1725,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id027
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1420,9 +1756,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id028
+  he:
   - hoa
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1432,7 +1770,7 @@
     dang: cong
     hoi: 1
     scope: spread
-    effects: &id029
+    effects:
     - kind: burn
       turns: 3
       ratio: 0.2
@@ -1440,7 +1778,7 @@
     uy: 0.522
     phi: 30
     bonusIf:
-      when: &id062
+      when:
         targetShield: true
       add: 0.26
   gia: 27000
@@ -1451,9 +1789,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id030
+  he:
   - hoa
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1479,20 +1819,31 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id028
-  hinh: *id005
+  he:
+  - hoa
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - hoa_phap
   chieu:
-    ten: Phần Thiên Liệt Diễm
+    ten: Liệt Nhật Phần Nguyên
     dang: cong
     hoi: 1
     scope: spread
-    effects: *id029
-    uy: 0.585
-    phi: 53
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.24
+      chance: 0.83
+    uy: 0.5
+    phi: 48
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.32
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -1505,8 +1856,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id030
-  hinh: *id010
+  he:
+  - hoa
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1534,20 +1888,35 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id028
-  hinh: *id010
+  he:
+  - hoa
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - hoa_phap
   chieu:
-    ten: Phần Thiên Liệt Diễm
+    ten: Hồng Hoang Hỏa Hải
     dang: cong
     hoi: 1
-    scope: spread
-    effects: *id029
-    uy: 0.585
-    phi: 90
+    scope: all
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.28
+      chance: 0.85
+      stacks: 2
+    - kind: detonate
+      ratio: 0.55
+      chance: 0.8
+    uy: 0.308
+    phi: 85
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.38
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -1569,8 +1938,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id030
-  hinh: *id012
+  he:
+  - hoa
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1595,20 +1968,37 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id028
-  hinh: *id012
+  he:
+  - hoa
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - hoa_phap
   chieu:
-    ten: Phần Thiên Liệt Diễm
+    ten: Thái Dương Chân Hỏa Ấn
     dang: cong
     hoi: 1
-    scope: spread
-    effects: *id029
-    uy: 0.585
-    phi: 151
+    scope: all
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.32
+      chance: 0.85
+      stacks: 3
+    - kind: detonate
+      ratio: 0.67
+      chance: 0.84
+    uy: 0.296
+    phi: 147
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.44
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hỏa Pháp, hấp thu tinh hoa địa hỏa ngàn năm, ngọn lửa bùng lên đủ thiêu rụi cả biển mây. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -1623,8 +2013,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id030
-  hinh: *id014
+  he:
+  - hoa
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1649,9 +2042,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id031
+  he:
   - loi
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1661,7 +2056,7 @@
     dang: cong
     hoi: 2
     scope: spread
-    effects: &id032
+    effects:
     - kind: sunder
       turns: 2
       ratio: 0.15
@@ -1680,9 +2075,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id033
+  he:
   - loi
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1710,24 +2107,35 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id031
-  hinh: *id005
+  he:
+  - loi
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - loi_phap
   chieu:
-    ten: Cửu Tiêu Lạc Lôi
+    ten: Ngũ Lôi Oanh Đỉnh
     dang: cong
     hoi: 2
     scope: spread
-    effects: *id032
-    uy: 0.513
-    phi: 43
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    - kind: charge
+      turns: 2
+      chance: 0.76
+      ratio: 0.46
+    uy: 0.561
+    phi: 48
     bonusIf:
       when:
-        targetStatus: shieldBreak
-      add: 0.33
+        targetNoShield: true
+      add: 0.25
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_loi_phap_cg6_b
@@ -1735,8 +2143,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id033
-  hinh: *id010
+  he:
+  - loi
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1763,20 +2174,35 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id031
-  hinh: *id010
+  he:
+  - loi
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - loi_phap
   chieu:
-    ten: Cửu Tiêu Lạc Lôi
+    ten: Thiên Phạt Lôi Đế Kích
     dang: cong
     hoi: 2
-    scope: spread
-    effects: *id032
-    uy: 0.523
-    phi: 74
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    - kind: charge
+      turns: 3
+      chance: 0.82
+      ratio: 0.52
+    uy: 0.446
+    phi: 85
+    bonusIf:
+      when:
+        targetNoShield: true
+      add: 0.31
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -1786,8 +2212,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id033
-  hinh: *id012
+  he:
+  - loi
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1814,20 +2244,38 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id031
-  hinh: *id012
+  he:
+  - loi
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - loi_phap
   chieu:
-    ten: Cửu Tiêu Lạc Lôi
+    ten: Hồng Mông Lôi Hải
     dang: cong
     hoi: 2
-    scope: spread
-    effects: *id032
-    uy: 0.533
-    phi: 128
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: charge
+      turns: 3
+      chance: 0.88
+      ratio: 0.58
+    uy: 0.45
+    phi: 147
+    bonusIf:
+      when:
+        targetNoShield: true
+      add: 0.37
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Lôi Pháp, chứa đựng uy năng thiên kiếp cuồng bạo, mỗi lần thúc động đều kèm theo sấm sét rền vang. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -1838,8 +2286,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id033
-  hinh: *id014
+  he:
+  - loi
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1863,9 +2314,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id035
+  he:
   - bang
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1876,7 +2329,7 @@
     hoi: 2
     controlChance: 0.8
     controlTurns: 1
-    effects: &id036
+    effects:
     - kind: chill
       turns: 2
       ratio: 0.15
@@ -1884,7 +2337,9 @@
     uy: 0.928
     phi: 30
     bonusIf:
-      when: *id034
+      when:
+        targetStatus: bleed
+        minStacks: 2
       add: 0.28
   gia: 27000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hóa Thần thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -1894,9 +2349,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id037
+  he:
   - bang
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1922,21 +2379,33 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id035
-  hinh: *id005
+  he:
+  - bang
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - bang_phap
   chieu:
-    ten: Vạn Lý Băng Phong
+    ten: Hàn Triều Tỏa Linh
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
-    effects: *id036
-    uy: 0.928
-    phi: 53
+    effects:
+    - kind: chill
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    uy: 0.831
+    phi: 48
+    bonusIf:
+      when:
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.34
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -1949,8 +2418,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id037
-  hinh: *id010
+  he:
+  - bang
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -1975,21 +2447,36 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id035
-  hinh: *id010
+  he:
+  - bang
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - bang_phap
   chieu:
-    ten: Vạn Lý Băng Phong
+    ten: Tuyệt Địa Băng Ngục
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
-    effects: *id036
-    uy: 0.928
-    phi: 90
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    - kind: slow
+      chance: 0.72
+    uy: 0.523
+    phi: 85
+    bonusIf:
+      when:
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.4
+    scope: spread
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -2000,8 +2487,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id037
-  hinh: *id012
+  he:
+  - bang
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2027,24 +2518,38 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id035
-  hinh: *id012
+  he:
+  - bang
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - bang_phap
   chieu:
-    ten: Vạn Lý Băng Phong
+    ten: Vĩnh Kiếp Băng Phong Giới
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
-    effects: *id036
-    uy: 0.928
-    phi: 151
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
+    effects:
+    - kind: chill
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: slow
+      chance: 0.75
+    uy: 0.588
+    phi: 147
     bonusIf:
-      when: *id038
-      add: 0.26
+      when:
+        targetStatus: bleed
+        minStacks: 2
+      add: 0.46
+    scope: spread
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Băng Pháp, tôi luyện từ hàn băng vạn năm nơi đỉnh tuyết, hàn khí tỏa ra đủ đóng băng cả linh lực đối phương. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -2053,8 +2558,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id037
-  hinh: *id014
+  he:
+  - bang
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2080,9 +2588,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id039
+  he:
   - kim
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2092,7 +2602,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id040
+    effects:
     - kind: sunder
       turns: 2
       ratio: 0.15
@@ -2120,9 +2630,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id041
+  he:
   - kim
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2148,20 +2660,35 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id039
-  hinh: *id005
+  he:
+  - kim
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - kim_phap
   chieu:
-    ten: Canh Kim Phá Giáp
+    ten: Cửu Trọng Kim Nhận
     dang: cong
     hoi: 1
     scope: single
-    effects: *id040
-    uy: 0.541
-    phi: 49
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.85
+    - kind: bleed
+      turns: 3
+      ratio: 0.3
+      chance: 0.81
+    uy: 0.488
+    phi: 48
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.28
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -2180,8 +2707,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id041
-  hinh: *id010
+  he:
+  - kim
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2207,20 +2737,36 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id039
-  hinh: *id010
+  he:
+  - kim
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - kim_phap
   chieu:
-    ten: Canh Kim Phá Giáp
+    ten: Thiên Cương Phá Thần
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id040
-    uy: 0.551
-    phi: 86
+    scope: spread
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    - kind: bleed
+      turns: 3
+      ratio: 0.34
+      chance: 0.84
+      stacks: 2
+    uy: 0.352
+    phi: 85
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.34
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -2232,8 +2778,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id041
-  hinh: *id012
+  he:
+  - kim
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2257,24 +2807,39 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id039
-  hinh: *id012
+  he:
+  - kim
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - kim_phap
   chieu:
-    ten: Canh Kim Phá Giáp
+    ten: Vạn Cổ Kim Đế Trảm
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id040
-    uy: 0.494
-    phi: 130
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: bleed
+      turns: 3
+      ratio: 0.38
+      chance: 0.85
+      stacks: 3
+    uy: 0.274
+    phi: 147
     bonusIf:
       when:
         targetStatus: bleed
-      add: 0.37
+      add: 0.4
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Kim Pháp, ngưng tụ canh kim chi khí sắc bén vô song, chuyên phá hộ thể chân nguyên và giáp trụ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: kiem
@@ -2284,8 +2849,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id041
-  hinh: *id014
+  he:
+  - kim
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2314,9 +2882,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id042
+  he:
   - moc
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2326,7 +2896,7 @@
     dang: hoi_phuc
     hoi: 2
     scope: self
-    effects: &id043
+    effects:
     - kind: regen
       turns: 3
       ratio: 0.3
@@ -2351,9 +2921,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id044
+  he:
   - moc
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2379,20 +2951,36 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id042
-  hinh: *id005
+  he:
+  - moc
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - moc_phap
   chieu:
-    ten: Thanh Đế Cam Lâm
+    ten: Vạn Mộc Phùng Xuân
     dang: hoi_phuc
     hoi: 2
     scope: self
-    effects: *id043
-    uy: 1.12
-    phi: 53
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.34
+      chance: 0.89
+    - kind: bleed
+      turns: 3
+      ratio: 0.3
+      chance: 0.8
+    uy: 1.03
+    phi: 48
+    bonusIf:
+      when:
+        selfHpBelow: 0.5
+      add: 0.3
+      to: heal
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -2402,8 +2990,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id044
-  hinh: *id010
+  he:
+  - moc
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2427,24 +3018,36 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id042
-  hinh: *id010
+  he:
+  - moc
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - moc_phap
   chieu:
-    ten: Thanh Đế Cam Lâm
+    ten: Cửu Thiên Sinh Cơ Quyết
     dang: hoi_phuc
     hoi: 2
-    scope: self
-    effects: *id043
-    uy: 1.12
-    phi: 90
+    scope: weakest
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.38
+      chance: 0.93
+    - kind: bleed
+      turns: 3
+      ratio: 0.34
+      chance: 0.83
+      stacks: 2
+    uy: 1.06
+    phi: 85
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.37
+        selfHpBelow: 0.5
+      add: 0.36
       to: heal
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -2453,8 +3056,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id044
-  hinh: *id012
+  he:
+  - moc
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2478,23 +3085,37 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id042
-  hinh: *id012
+  he:
+  - moc
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - moc_phap
   chieu:
-    ten: Thanh Đế Cam Lâm
+    ten: Thái Ất Trường Sinh Mộc
     dang: hoi_phuc
     hoi: 2
-    scope: self
-    effects: *id043
-    uy: 1.12
-    phi: 151
+    scope: allies
+    effects:
+    - kind: regen
+      turns: 3
+      ratio: 0.4
+      chance: 0.97
+    - kind: bleed
+      turns: 3
+      ratio: 0.38
+      chance: 0.85
+      stacks: 3
+    uy: 1.09
+    phi: 147
     bonusIf:
-      when: *id038
-      add: 0.26
+      when:
+        selfHpBelow: 0.5
+      add: 0.42
       to: heal
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Mộc Pháp, mang theo sinh cơ dạt dào của rừng già đại ngàn, vừa có thể quấn trói địch nhân vừa hồi phục thương thế. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -2505,8 +3126,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id044
-  hinh: *id014
+  he:
+  - moc
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2531,9 +3155,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id045
+  he:
   - tho
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2543,7 +3169,7 @@
     dang: thu
     hoi: 3
     shieldTurns: 2
-    effects: &id046
+    effects:
     - kind: endure
       turns: 2
       ratio: 0.25
@@ -2562,9 +3188,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id047
+  he:
   - tho
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2590,27 +3218,32 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id045
-  hinh: *id005
+  he:
+  - tho
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - tho_phap
   chieu:
-    ten: Sơn Nhạc Hộ Thể
+    ten: Cửu Trấn Hậu Thổ
     dang: thu
     hoi: 3
     shieldTurns: 2
-    effects: *id046
-    uy: 1.12
-    phi: 53
-    bonusIf:
-      when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.3
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.3
+      chance: 0.9
+    - kind: shieldBreak
+      ratio: 0.39
+      chance: 0.73
+      turns: 2
+    uy: 1.03
+    phi: 48
+    scope: self
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tho_phap_cg6_b
@@ -2618,8 +3251,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id047
-  hinh: *id010
+  he:
+  - tho
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2644,20 +3280,32 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id045
-  hinh: *id010
+  he:
+  - tho
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - tho_phap
   chieu:
-    ten: Sơn Nhạc Hộ Thể
+    ten: Thần Sơn Bất Động
     dang: thu
     hoi: 3
-    shieldTurns: 2
-    effects: *id046
-    uy: 1.12
-    phi: 90
+    shieldTurns: 3
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.35
+      chance: 0.95
+    - kind: shieldBreak
+      ratio: 0.43
+      chance: 0.78
+      turns: 3
+    uy: 1.06
+    phi: 85
+    scope: self
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2669,8 +3317,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id047
-  hinh: *id012
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2696,20 +3348,33 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id045
-  hinh: *id012
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - tho_phap
   chieu:
-    ten: Sơn Nhạc Hộ Thể
+    ten: Thái Cổ Hậu Thổ Ấn
     dang: thu
     hoi: 3
-    shieldTurns: 2
-    effects: *id046
-    uy: 1.12
-    phi: 151
+    shieldTurns: 3
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.4
+      chance: 1.0
+    - kind: shieldBreak
+      ratio: 0.47
+      chance: 0.83
+      turns: 3
+    uy: 1.09
+    phi: 147
+    scope: allies
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thổ Pháp, trầm ổn hậu trọng như đại địa, phòng ngự kiên cố không gì lay chuyển nổi. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -2719,8 +3384,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id047
-  hinh: *id014
+  he:
+  - tho
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2746,9 +3414,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id048
+  he:
   - phong
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2758,7 +3428,7 @@
     dang: cong
     hoi: 2
     scope: single
-    effects: &id049
+    effects:
     - kind: haste
       turns: 1
       chance: 0.85
@@ -2776,9 +3446,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id050
+  he:
   - phong
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2806,20 +3478,31 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id048
-  hinh: *id005
+  he:
+  - phong
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - phong_phap
   chieu:
-    ten: Cuồng Phong Phá Lãng
+    ten: Cửu Thiên Liệt Phong
     dang: cong
     hoi: 2
     scope: single
-    effects: *id049
-    uy: 0.988
-    phi: 53
+    effects:
+    - kind: haste
+      turns: 2
+      chance: 0.9
+      ratio: 0.2
+    uy: 0.894
+    phi: 48
+    bonusIf:
+      when:
+        targetStatus: mark
+      add: 0.4
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2839,8 +3522,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id050
-  hinh: *id010
+  he:
+  - phong
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2870,20 +3556,35 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id048
-  hinh: *id010
+  he:
+  - phong
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - phong_phap
   chieu:
-    ten: Cuồng Phong Phá Lãng
+    ten: Hư Không Phong Trảm
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id049
-    uy: 0.988
-    phi: 90
+    scope: spread
+    effects:
+    - kind: haste
+      turns: 3
+      chance: 0.95
+      ratio: 0.2
+    - kind: afterimage
+      turns: 1
+      ratio: 0.38
+      chance: 0.85
+    uy: 0.535
+    phi: 85
+    bonusIf:
+      when:
+        targetStatus: mark
+      add: 0.46
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2903,8 +3604,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id050
-  hinh: *id012
+  he:
+  - phong
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2932,23 +3637,37 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id048
-  hinh: *id012
+  he:
+  - phong
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - phong_phap
   chieu:
-    ten: Cuồng Phong Phá Lãng
+    ten: Thái Hư Vô Cực Phong
     dang: cong
     hoi: 2
-    scope: single
-    effects: *id049
-    uy: 0.988
-    phi: 151
+    scope: all
+    effects:
+    - kind: haste
+      turns: 3
+      chance: 1.0
+      ratio: 0.2
+    - kind: afterimage
+      turns: 1
+      ratio: 0.44
+      chance: 0.9
+    uy: 0.426
+    phi: 147
     bonusIf:
-      when: *id038
-      add: 0.26
+      when:
+        targetStatus: mark
+      add: 0.52
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phong Pháp, linh động biến ảo như gió ngàn trên biển lớn, xuất chiêu nhanh như chớp khiến địch khó lòng nắm bắt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -2963,8 +3682,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id050
-  hinh: *id014
+  he:
+  - phong
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -2989,9 +3711,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id051
+  he:
   - am
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3001,7 +3725,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id052
+    effects:
     - kind: decay
       turns: 2
       ratio: 0.25
@@ -3020,9 +3744,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id053
+  he:
   - am
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3048,27 +3774,31 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id051
-  hinh: *id005
+  he:
+  - am
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - am_phap
   chieu:
-    ten: Thâm Uyên Thực Hồn
+    ten: Huyền Minh Đoạt Phách
     dang: cong
     hoi: 1
     scope: single
-    effects: *id052
-    uy: 0.91
-    phi: 53
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.28
+      chance: 0.8
+    uy: 0.824
+    phi: 48
     bonusIf:
       when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.36
+        targetHpBelow: 0.5
+      add: 0.28
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_am_phap_cg6_b
@@ -3076,8 +3806,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id053
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3102,20 +3835,35 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id051
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - am_phap
   chieu:
-    ten: Thâm Uyên Thực Hồn
+    ten: Tịch Ám Phệ Đạo
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id052
-    uy: 0.91
-    phi: 90
+    scope: spread
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+    - kind: mark
+      turns: 2
+      ratio: 0.2
+      chance: 0.72
+    uy: 0.513
+    phi: 85
+    bonusIf:
+      when:
+        targetHpBelow: 0.5
+      add: 0.34
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -3125,8 +3873,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id053
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3152,20 +3904,38 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id051
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - am_phap
   chieu:
-    ten: Thâm Uyên Thực Hồn
+    ten: Vĩnh Hằng U Uyên
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id052
-    uy: 0.91
-    phi: 151
+    scope: all
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+      stacks: 2
+    - kind: mark
+      turns: 2
+      ratio: 0.25
+      chance: 0.75
+    uy: 0.418
+    phi: 147
+    bonusIf:
+      when:
+        targetHpBelow: 0.5
+      add: 0.4
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ám Pháp, tụ hợp âm khí thâm uyên, ăn mòn linh lực và che khuất giác quan của đối thủ trong màn đêm đặc quánh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3179,8 +3949,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id053
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3207,10 +3980,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id054
+  he:
   - hoa
   - moc
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3221,7 +3996,7 @@
     dang: hoi_phuc
     hoi: 2
     scope: self
-    effects: &id055
+    effects:
     - kind: cleanse
       count: 2
       chance: 0.85
@@ -3246,9 +4021,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id056
+  he:
   - hoa
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3275,25 +4052,39 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id054
-  hinh: *id007
+  he:
+  - hoa
+  - moc
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - dan
   - dan_dao
   chieu:
-    ten: Đan Hỏa Phần Tà
+    ten: Tử Kim Dược Hỏa Lô
     dang: hoi_phuc
     hoi: 2
     scope: self
-    effects: *id055
-    uy: 1.12
-    phi: 53
+    effects:
+    - kind: cleanse
+      count: 1
+      chance: 0.9
+    - kind: regen
+      turns: 3
+      ratio: 0.29
+      chance: 0.89
+    uy: 1.03
+    phi: 48
     bonusIf:
       when:
-        targetHpBelow: 0.45
-      add: 0.31
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.39
       to: heal
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
@@ -3309,8 +4100,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id056
-  hinh: *id010
+  he:
+  - hoa
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3339,21 +4133,40 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id054
-  hinh: *id011
+  he:
+  - hoa
+  - moc
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - dan
   - dan_dao
   chieu:
-    ten: Đan Hỏa Phần Tà
+    ten: Cửu Chuyển Hoàn Hồn Đan
     dang: hoi_phuc
     hoi: 2
-    scope: self
-    effects: *id055
-    uy: 1.12
-    phi: 90
+    scope: weakest
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 0.95
+    - kind: regen
+      turns: 3
+      ratio: 0.33
+      chance: 0.93
+    uy: 1.06
+    phi: 85
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.45
+      to: heal
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3365,8 +4178,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id056
-  hinh: *id012
+  he:
+  - hoa
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3391,21 +4208,41 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id054
-  hinh: *id013
+  he:
+  - hoa
+  - moc
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - dan
   - dan_dao
   chieu:
-    ten: Đan Hỏa Phần Tà
+    ten: Thái Ất Hồi Thiên Hỏa
     dang: hoi_phuc
     hoi: 2
-    scope: self
-    effects: *id055
-    uy: 1.12
-    phi: 151
+    scope: allies
+    effects:
+    - kind: cleanse
+      count: 2
+      chance: 1.0
+    - kind: regen
+      turns: 3
+      ratio: 0.37
+      chance: 0.97
+    uy: 1.09
+    phi: 147
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.51
+      to: heal
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Đan Đạo, kết tinh tinh hoa đan đạo Nam Việt, không chỉ dưỡng mạch luyện dược mà còn hộ thể giải độc cực mạnh. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_dan_cg8_b
@@ -3413,8 +4250,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id056
-  hinh: *id014
+  he:
+  - hoa
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3440,10 +4280,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id057
+  he:
   - kim
   - hoa
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3453,7 +4295,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id058
+    effects:
     - kind: shieldBreak
       turns: 2
       ratio: 0.4
@@ -3470,9 +4312,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id059
+  he:
   - kim
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3497,20 +4341,32 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id057
-  hinh: *id007
+  he:
+  - kim
+  - hoa
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - khi
   chieu:
-    ten: Thiên Công Chú Phá
+    ten: Bách Luyện Phá Bảo
     dang: cong
     hoi: 1
     scope: single
-    effects: *id058
-    uy: 0.896
-    phi: 53
+    effects:
+    - kind: shieldBreak
+      turns: 2
+      ratio: 0.44
+      chance: 0.85
+    uy: 0.811
+    phi: 48
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.32
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3525,8 +4381,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id059
-  hinh: *id010
+  he:
+  - kim
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3551,20 +4410,36 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id057
-  hinh: *id011
+  he:
+  - kim
+  - hoa
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - khi
   chieu:
-    ten: Thiên Công Chú Phá
+    ten: Thần Công Khai Thiên
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id058
-    uy: 0.896
-    phi: 90
+    scope: spread
+    effects:
+    - kind: shieldBreak
+      turns: 3
+      ratio: 0.48
+      chance: 0.85
+    - kind: sunder
+      turns: 2
+      ratio: 0.12
+      chance: 0.72
+    uy: 0.513
+    phi: 85
+    bonusIf:
+      when:
+        targetShield: true
+      add: 0.38
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -3579,8 +4454,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id059
-  hinh: *id012
+  he:
+  - kim
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3605,24 +4484,38 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id057
-  hinh: *id013
+  he:
+  - kim
+  - hoa
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - khi
   chieu:
-    ten: Thiên Công Chú Phá
+    ten: Hồng Mông Chú Đạo Chùy
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id058
-    uy: 0.896
-    phi: 151
+    scope: all
+    effects:
+    - kind: shieldBreak
+      turns: 3
+      ratio: 0.5
+      chance: 0.85
+    - kind: sunder
+      turns: 2
+      ratio: 0.13
+      chance: 0.77
+    uy: 0.416
+    phi: 147
     bonusIf:
       when:
-        targetDebuffs: 2
-      add: 0.38
+        targetShield: true
+      add: 0.44
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Khí Đạo, tác phẩm đỉnh cao của các đại tông sư luyện khí, lửa lò bất diệt và kim thiết bách luyện hợp nhất. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_khi_cg8_b
@@ -3630,8 +4523,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id059
-  hinh: *id014
+  he:
+  - kim
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3656,10 +4552,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id060
+  he:
   - loi
   - tho
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3669,7 +4567,7 @@
     dang: cong
     hoi: 1
     scope: spread
-    effects: &id061
+    effects:
     - kind: burn
       turns: 2
       ratio: 0.18
@@ -3697,9 +4595,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id063
+  he:
   - loi
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3727,23 +4627,35 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id060
-  hinh: *id007
+  he:
+  - loi
+  - tho
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - phu
   chieu:
-    ten: Thiên Sư Ngũ Lôi Phù
+    ten: Tử Vi Trấn Tà Lục
     dang: cong
     hoi: 1
     scope: spread
-    effects: *id061
-    uy: 0.674
-    phi: 53
+    effects:
+    - kind: burn
+      turns: 2
+      ratio: 0.22
+      chance: 0.78
+    uy: 0.589
+    phi: 48
     bonusIf:
-      when: *id062
-      add: 0.26
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.37
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -3763,8 +4675,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id063
-  hinh: *id010
+  he:
+  - loi
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3792,24 +4707,40 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id060
-  hinh: *id011
+  he:
+  - loi
+  - tho
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - phu
   chieu:
-    ten: Thiên Sư Ngũ Lôi Phù
+    ten: Thần Tiêu Thiên Phù
     dang: cong
     hoi: 1
-    scope: spread
-    effects: *id061
-    uy: 0.674
-    phi: 90
+    scope: all
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.26
+      chance: 0.81
+      stacks: 2
+    - kind: mark
+      turns: 2
+      ratio: 0.2
+      chance: 0.72
+    uy: 0.331
+    phi: 85
     bonusIf:
       when:
-        targetStatus: shieldBreak
-      add: 0.38
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.43
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_phu_cg7_b
@@ -3817,8 +4748,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id063
-  hinh: *id012
+  he:
+  - loi
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3843,20 +4778,42 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id060
-  hinh: *id013
+  he:
+  - loi
+  - tho
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - phu
   chieu:
-    ten: Thiên Sư Ngũ Lôi Phù
+    ten: Hỗn Nguyên Đạo Phù
     dang: cong
     hoi: 1
-    scope: spread
-    effects: *id061
-    uy: 0.674
-    phi: 151
+    scope: all
+    effects:
+    - kind: burn
+      turns: 3
+      ratio: 0.3
+      chance: 0.84
+      stacks: 3
+    - kind: mark
+      turns: 2
+      ratio: 0.25
+      chance: 0.75
+    uy: 0.315
+    phi: 147
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.49
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Phù Đạo, mỗi nét bút chu sa đều dẫn động thiên địa linh khí, chỉ trong một niệm có thể thành phù trấn yêu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -3867,8 +4824,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id063
-  hinh: *id014
+  he:
+  - loi
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3894,10 +4854,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id064
+  he:
   - tho
   - thuy
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3908,7 +4870,7 @@
     dang: thu
     hoi: 2
     shieldTurns: 2
-    effects: &id065
+    effects:
     - kind: reflect
       turns: 2
       ratio: 0.25
@@ -3922,9 +4884,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id066
+  he:
   - tho
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3951,25 +4915,30 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id064
-  hinh: *id007
+  he:
+  - tho
+  - thuy
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - tran
   - tran_phap
   chieu:
-    ten: Bát Quái Tỏa Linh Trận
+    ten: Cửu Cung Khốn Thiên
     dang: thu
     hoi: 2
     shieldTurns: 2
-    effects: *id065
-    uy: 1.12
-    phi: 53
-    bonusIf:
-      when:
-        targetHpBelow: 0.45
-      add: 0.34
+    effects:
+    - kind: reflect
+      turns: 2
+      ratio: 0.33
+      chance: 0.9
+    uy: 1.03
+    phi: 48
+    scope: self
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg6_b
@@ -3977,8 +4946,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id066
-  hinh: *id010
+  he:
+  - tho
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -3999,7 +4971,11 @@
   - 'on': shieldBroken
     do: effect
     to: foes
-    effect: *id067
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.65
   gia: 85800
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Luyện Hư thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_tran_cg7_a
@@ -4007,25 +4983,34 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id064
-  hinh: *id011
+  he:
+  - tho
+  - thuy
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - tran
   - tran_phap
   chieu:
-    ten: Bát Quái Tỏa Linh Trận
+    ten: Chu Thiên Tinh Đấu Trận
     dang: thu
-    hoi: 2
-    shieldTurns: 2
-    effects: *id065
-    uy: 1.12
-    phi: 90
-    bonusIf:
-      when:
-        targetHpBelow: 0.45
-      add: 0.4
+    hoi: 3
+    shieldTurns: 3
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.41
+      chance: 0.95
+    - kind: endure
+      turns: 1
+      ratio: 0.22
+      chance: 0.85
+    uy: 1.06
+    phi: 85
+    scope: self
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -4038,8 +5023,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id066
-  hinh: *id012
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4066,25 +5055,35 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id064
-  hinh: *id013
+  he:
+  - tho
+  - thuy
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - tran
   - tran_phap
   chieu:
-    ten: Bát Quái Tỏa Linh Trận
+    ten: Hỗn Độn Vạn Tượng Trận
     dang: thu
-    hoi: 2
-    shieldTurns: 2
-    effects: *id065
-    uy: 1.12
-    phi: 151
-    bonusIf:
-      when:
-        targetStatus: sunder
-      add: 0.36
+    hoi: 3
+    shieldTurns: 3
+    effects:
+    - kind: reflect
+      turns: 3
+      ratio: 0.49
+      chance: 1.0
+    - kind: endure
+      turns: 2
+      ratio: 0.27
+      chance: 0.9
+    uy: 1.09
+    phi: 147
+    scope: allies
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Trận Đạo, ẩn chứa huyền cơ bát quái cửu cung, bày trận trong nháy mắt biến hóa càn khôn. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   net:
@@ -4099,8 +5098,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id066
-  hinh: *id014
+  he:
+  - tho
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4131,10 +5133,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id068
+  he:
   - moc
   - tho
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4145,7 +5149,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id069
+    effects:
     - kind: empower
       turns: 2
       ratio: 0.2
@@ -4168,9 +5172,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id070
+  he:
   - moc
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4201,21 +5207,33 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id068
-  hinh: *id007
+  he:
+  - moc
+  - tho
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - ngu_thu
   - ngu_linh
   chieu:
-    ten: Vạn Thú Cộng Minh
+    ten: Bách Thú Triều Hoàng
     dang: cong
     hoi: 1
     scope: single
-    effects: *id069
-    uy: 0.882
-    phi: 53
+    effects:
+    - kind: empower
+      turns: 2
+      ratio: 0.25
+      chance: 0.9
+    uy: 0.798
+    phi: 48
+    bonusIf:
+      when:
+        selfStatus: empower
+      add: 0.26
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4230,8 +5248,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id070
-  hinh: *id010
+  he:
+  - moc
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4261,21 +5282,37 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id068
-  hinh: *id011
+  he:
+  - moc
+  - tho
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - ngu_thu
   - ngu_linh
   chieu:
-    ten: Vạn Thú Cộng Minh
+    ten: Thần Thú Hộ Đạo Ấn
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id069
-    uy: 0.882
-    phi: 90
+    scope: spread
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.3
+      chance: 0.95
+    - kind: bleed
+      turns: 2
+      ratio: 0.2
+      chance: 0.75
+    uy: 0.476
+    phi: 85
+    bonusIf:
+      when:
+        selfStatus: empower
+      add: 0.32
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4288,8 +5325,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id070
-  hinh: *id012
+  he:
+  - moc
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4320,21 +5361,39 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id068
-  hinh: *id013
+  he:
+  - moc
+  - tho
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - ngu_thu
   - ngu_linh
   chieu:
-    ten: Vạn Thú Cộng Minh
+    ten: Thái Cổ Thú Tôn Nộ
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id069
-    uy: 0.882
-    phi: 151
+    scope: all
+    effects:
+    - kind: empower
+      turns: 3
+      ratio: 0.35
+      chance: 1.0
+    - kind: bleed
+      turns: 2
+      ratio: 0.24
+      chance: 0.78
+    uy: 0.366
+    phi: 147
+    bonusIf:
+      when:
+        selfStatus: empower
+      add: 0.38
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ngự Thú, dùng để thông linh và cộng hưởng huyết mạch cùng các thượng cổ linh thú nơi núi rừng Nam Việt. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4346,8 +5405,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id070
-  hinh: *id014
+  he:
+  - moc
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4379,10 +5441,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id071
+  he:
   - kim
   - tho
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4393,7 +5457,7 @@
     dang: cong
     hoi: 1
     scope: single
-    effects: &id072
+    effects:
     - kind: sunder
       turns: 2
       ratio: 0.14
@@ -4423,9 +5487,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id073
+  he:
   - kim
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4456,21 +5522,37 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id071
-  hinh: *id007
+  he:
+  - kim
+  - tho
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - khoi_loi
   - ngu_linh
   chieu:
-    ten: Thiên Cơ Phá Trận
+    ten: Bách Quan Chấn Nhạc
     dang: cong
     hoi: 1
     scope: single
-    effects: *id072
-    uy: 0.693
-    phi: 50
+    effects:
+    - kind: sunder
+      turns: 2
+      ratio: 0.15
+      chance: 0.8
+    - kind: shieldBreak
+      ratio: 0.48
+      chance: 0.85
+      turns: 2
+    uy: 0.649
+    phi: 48
+    bonusIf:
+      when:
+        targetStatus: sunder
+      add: 0.28
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4489,8 +5571,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id073
-  hinh: *id010
+  he:
+  - kim
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4518,25 +5603,37 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id071
-  hinh: *id011
+  he:
+  - kim
+  - tho
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - khoi_loi
   - ngu_linh
   chieu:
-    ten: Thiên Cơ Phá Trận
+    ten: Thần Cơ Diễn Đạo
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id072
-    uy: 0.622
-    phi: 77
+    scope: spread
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+    - kind: shieldBreak
+      ratio: 0.5
+      chance: 0.85
+      turns: 3
+    uy: 0.493
+    phi: 85
     bonusIf:
       when:
-        targetDebuffs: 2
-      add: 0.31
+        targetStatus: sunder
+      add: 0.34
   gia: 204250
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4553,8 +5650,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id073
-  hinh: *id012
+  he:
+  - kim
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4582,25 +5683,40 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id071
-  hinh: *id013
+  he:
+  - kim
+  - tho
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - khoi_loi
   - ngu_linh
   chieu:
-    ten: Thiên Cơ Phá Trận
+    ten: Vạn Tượng Khôi Lỗi Vương
     dang: cong
     hoi: 1
-    scope: single
-    effects: *id072
-    uy: 0.635
-    phi: 132
+    scope: all
+    effects:
+    - kind: sunder
+      turns: 3
+      ratio: 0.15
+      chance: 0.85
+      stacks: 2
+    - kind: shieldBreak
+      ratio: 0.5
+      chance: 0.85
+      turns: 3
+    uy: 0.406
+    phi: 147
     bonusIf:
       when:
-        targetDebuffs: 2
-      add: 0.33
+        targetStatus: sunder
+      add: 0.4
+    pierce: 0.25
   gia: 551000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Khôi Lỗi, kết hợp tinh xảo giữa cơ quan thuật cổ đại và linh hạch kim thạch, điều khiển khôi lỗi như cánh tay nối dài. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4616,8 +5732,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id073
-  hinh: *id014
+  he:
+  - kim
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4647,10 +5766,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id074
+  he:
   - am
   - hoa
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4661,7 +5782,7 @@
     hoi: 1
     scope: single
     ma_hoa: true
-    effects: &id075
+    effects:
     - kind: bleed
       turns: 2
       ratio: 0.22
@@ -4679,9 +5800,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id076
+  he:
   - am
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4711,21 +5834,33 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id074
-  hinh: *id007
+  he:
+  - am
+  - hoa
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - ma
   chieu:
-    ten: Thiên Ma Diệt Thế
+    ten: Hắc Diễm Phệ Đạo
     dang: cong
     hoi: 1
     scope: single
     ma_hoa: true
-    effects: *id075
-    uy: 0.692
+    effects:
+    - kind: bleed
+      turns: 2
+      ratio: 0.26
+      chance: 0.78
+    uy: 0.657
     phi: 42
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.28
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -4744,8 +5879,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id076
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4769,21 +5907,38 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id074
-  hinh: *id011
+  he:
+  - am
+  - hoa
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - ma
   chieu:
-    ten: Thiên Ma Diệt Thế
+    ten: Cửu U Ma Thần Trảm
     dang: cong
     hoi: 1
-    scope: single
+    scope: spread
     ma_hoa: true
-    effects: *id075
-    uy: 0.692
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.3
+      chance: 0.81
+      stacks: 2
+    - kind: decay
+      turns: 2
+      ratio: 0.22
+      chance: 0.72
+    uy: 0.333
     phi: 72
+    bonusIf:
+      when:
+        targetStatus: bleed
+      add: 0.34
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -4803,8 +5958,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id076
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4829,24 +5988,40 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id074
-  hinh: *id013
+  he:
+  - am
+  - hoa
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - ma
   chieu:
-    ten: Thiên Ma Diệt Thế
+    ten: Vạn Cổ Ma Uyên
     dang: cong
     hoi: 1
-    scope: single
+    scope: all
     ma_hoa: true
-    effects: *id075
-    uy: 0.692
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.34
+      chance: 0.84
+      stacks: 3
+    - kind: decay
+      turns: 2
+      ratio: 0.24
+      chance: 0.77
+    uy: 0.245
     phi: 121
     bonusIf:
-      when: *id062
-      add: 0.26
+      when:
+        targetStatus: bleed
+      add: 0.4
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Đạo, mang theo ma khí cuồng bạo thôn phệ thiên địa, uy lực kinh thiên nhưng dễ dẫn động tâm ma phản phệ. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -4861,8 +6036,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id076
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4889,10 +6067,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id077
+  he:
   - tho
   - am
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4903,7 +6083,7 @@
     dang: thu
     hoi: 3
     shieldTurns: 2
-    effects: &id078
+    effects:
     - kind: endure
       turns: 2
       ratio: 0.25
@@ -4926,9 +6106,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id079
+  he:
   - tho
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -4958,24 +6140,30 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id077
-  hinh: *id007
+  he:
+  - tho
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - thi
   - ngu_linh
   chieu:
-    ten: Hàn Thi Chấn Địa
+    ten: Huyền Thi Thiết Bích
     dang: thu
     hoi: 3
     shieldTurns: 2
-    effects: *id078
-    uy: 1.12
-    phi: 53
-    bonusIf:
-      when: *id038
-      add: 0.26
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.3
+      chance: 0.9
+    uy: 1.03
+    phi: 48
+    scope: self
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -4986,8 +6174,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id079
-  hinh: *id010
+  he:
+  - tho
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5018,21 +6209,34 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id077
-  hinh: *id011
+  he:
+  - tho
+  - am
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - thi
   - ngu_linh
   chieu:
-    ten: Hàn Thi Chấn Địa
+    ten: Cương Thi Bất Hoại Thân
     dang: thu
     hoi: 3
-    shieldTurns: 2
-    effects: *id078
-    uy: 1.12
-    phi: 90
+    shieldTurns: 3
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.35
+      chance: 0.95
+    - kind: reflect
+      turns: 2
+      ratio: 0.25
+      chance: 0.8
+    uy: 1.06
+    phi: 85
+    scope: self
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5053,8 +6257,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id079
-  hinh: *id012
+  he:
+  - tho
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5087,28 +6295,35 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id077
-  hinh: *id013
+  he:
+  - tho
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - thi
   - ngu_linh
   chieu:
-    ten: Hàn Thi Chấn Địa
+    ten: Thái Cổ Thi Vương Khải
     dang: thu
     hoi: 3
-    shieldTurns: 2
-    effects: *id078
-    uy: 1.12
-    phi: 151
-    bonusIf:
-      when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.37
+    shieldTurns: 3
+    effects:
+    - kind: endure
+      turns: 2
+      ratio: 0.4
+      chance: 1.0
+    - kind: reflect
+      turns: 2
+      ratio: 0.33
+      chance: 0.85
+    uy: 1.09
+    phi: 147
+    scope: allies
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Thi Đạo, chế tác từ âm trầm thổ và hàn thiết cổ mộ, chuyên dưỡng luyện cương thi kim giáp bất hoại. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5123,8 +6338,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id079
-  hinh: *id014
+  he:
+  - tho
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5154,9 +6372,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id080
+  he:
   - am
-  hinh: *id014
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5169,7 +6389,7 @@
     controlChance: 0.8
     controlTurns: 1
     ma_hoa: true
-    effects: &id081
+    effects:
     - kind: decay
       turns: 2
       ratio: 0.22
@@ -5199,9 +6419,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id082
+  he:
   - am
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5236,23 +6458,39 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id080
-  hinh: *id005
+  he:
+  - am
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
   - quy
   - ngu_linh
   chieu:
-    ten: Vạn Quỷ Dạ Hành
+    ten: Âm Binh Quá Cảnh
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
     ma_hoa: true
-    effects: *id081
-    uy: 0.627
+    effects:
+    - kind: decay
+      turns: 2
+      ratio: 0.24
+      chance: 0.8
+    - kind: steal
+      turns: 2
+      chance: 0.74
+      count: 1
+    uy: 0.601
     phi: 42
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.24
+      to: control
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5263,8 +6501,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id082
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5295,23 +6536,40 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id080
-  hinh: *id010
+  he:
+  - am
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
   - quy
   - ngu_linh
   chieu:
-    ten: Vạn Quỷ Dạ Hành
+    ten: Thập Điện Diêm Vương Lệnh
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
     ma_hoa: true
-    effects: *id081
-    uy: 0.627
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.27
+      chance: 0.85
+    - kind: steal
+      turns: 2
+      chance: 0.79
+      count: 2
+    uy: 0.435
     phi: 72
+    scope: spread
+    bonusIf:
+      when:
+        targetStatus: decay
+      add: 0.3
+      to: control
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5326,8 +6584,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id082
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5356,26 +6618,42 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id080
-  hinh: *id012
+  he:
+  - am
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
   - quy
   - ngu_linh
   chieu:
-    ten: Vạn Quỷ Dạ Hành
+    ten: Cửu U Quỷ Hải Phệ
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
     ma_hoa: true
-    effects: *id081
-    uy: 0.627
-    phi: 122
+    effects:
+    - kind: decay
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+      stacks: 2
+    - kind: steal
+      turns: 2
+      chance: 0.84
+      count: 2
+    uy: 0.472
+    phi: 121
+    scope: spread
     bonusIf:
-      when: *id038
-      add: 0.26
+      when:
+        targetStatus: decay
+      add: 0.36
+      to: control
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Quỷ Đạo, tụ âm hồn oán khí nơi U Minh, mỗi lần phất lên đều nghe tiếng quỷ khóc thần sầu. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   ngu_linh:
@@ -5386,8 +6664,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id082
-  hinh: *id014
+  he:
+  - am
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5420,10 +6701,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id083
+  he:
   - moc
   - am
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5434,7 +6717,7 @@
     hoi: 1
     scope: spread
     ma_hoa: true
-    effects: &id084
+    effects:
     - kind: poison
       turns: 3
       ratio: 0.22
@@ -5453,9 +6736,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id085
+  he:
   - moc
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5484,21 +6769,33 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id083
-  hinh: *id007
+  he:
+  - moc
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - doc
   chieu:
-    ten: Vạn Độc Phệ Tâm
+    ten: Thất Tuyệt Hàn Độc
     dang: cong
     hoi: 1
     scope: spread
     ma_hoa: true
-    effects: *id084
-    uy: 0.455
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.26
+      chance: 0.83
+    uy: 0.425
     phi: 42
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.38
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -5512,8 +6809,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id085
-  hinh: *id010
+  he:
+  - moc
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5537,25 +6837,38 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id083
-  hinh: *id011
+  he:
+  - moc
+  - am
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - doc
   chieu:
-    ten: Vạn Độc Phệ Tâm
+    ten: Hủ Cốt Thiên Độc Vụ
     dang: cong
     hoi: 1
-    scope: spread
+    scope: all
     ma_hoa: true
-    effects: *id084
-    uy: 0.455
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+      stacks: 2
+    - kind: decay
+      turns: 2
+      ratio: 0.22
+      chance: 0.7
+    uy: 0.263
     phi: 72
     bonusIf:
       when:
-        targetDebuffs: 2
-      add: 0.38
+        targetHpBelow: 0.45
+      add: 0.44
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -5564,8 +6877,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id085
-  hinh: *id012
+  he:
+  - moc
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5590,21 +6907,40 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id083
-  hinh: *id013
+  he:
+  - moc
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - doc
   chieu:
-    ten: Vạn Độc Phệ Tâm
+    ten: Thái Cổ Độc Hải Kiếp
     dang: cong
     hoi: 1
-    scope: spread
+    scope: all
     ma_hoa: true
-    effects: *id084
-    uy: 0.455
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.34
+      chance: 0.85
+      stacks: 3
+    - kind: decay
+      turns: 2
+      ratio: 0.24
+      chance: 0.75
+    uy: 0.245
     phi: 121
+    bonusIf:
+      when:
+        targetHpBelow: 0.45
+      add: 0.5
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Độc Đạo, luyện từ trăm thứ độc trùng và kỳ thảo chướng khí rừng sâu, một giọt độc đủ làm tan rã hộ thể chân nguyên. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: am_khi
@@ -5617,8 +6953,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id085
-  hinh: *id014
+  he:
+  - moc
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5643,10 +6982,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id086
+  he:
   - moc
   - phong
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5658,7 +6999,7 @@
     controlChance: 0.8
     controlTurns: 1
     ma_hoa: true
-    effects: &id087
+    effects:
     - kind: afterimage
       turns: 1
       ratio: 0.4
@@ -5682,9 +7023,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id088
+  he:
   - phong
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5711,26 +7054,40 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id086
-  hinh: *id007
+  he:
+  - moc
+  - phong
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - hop_hoan
   chieu:
-    ten: Hồng Trần Mê Tâm
+    ten: Hoa Ảnh Tỏa Hồn
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.82
     controlTurns: 1
     ma_hoa: true
-    effects: *id087
-    uy: 0.597
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.46
+      chance: 0.9
+    - kind: slow
+      turns: 3
+      chance: 0.78
+    uy: 0.575
     phi: 42
     bonusIf:
       when:
-        targetStatus: poison
-      add: 0.33
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.4
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg6_b
@@ -5738,8 +7095,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id088
-  hinh: *id010
+  he:
+  - phong
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5763,22 +7123,41 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id086
-  hinh: *id011
+  he:
+  - moc
+  - phong
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - hop_hoan
   chieu:
-    ten: Hồng Trần Mê Tâm
+    ten: Thiên Mỵ Đảo Điên
     dang: khong_che
     hoi: 2
-    controlChance: 0.8
+    controlChance: 0.83
     controlTurns: 1
     ma_hoa: true
-    effects: *id087
-    uy: 0.597
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.52
+      chance: 0.95
+    - kind: slow
+      turns: 3
+      chance: 0.81
+    uy: 0.418
     phi: 72
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.46
+    scope: spread
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong: {}
@@ -5787,8 +7166,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id088
-  hinh: *id012
+  he:
+  - phong
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5808,7 +7191,11 @@
   - 'on': shieldBroken
     do: effect
     to: foes
-    effect: *id067
+    effect:
+      kind: chill
+      turns: 2
+      ratio: 0.12
+      chance: 0.65
   gia: 250000
   mo_ta: Chí bảo hộ thân Hoàng Kim cảnh giới Hợp Thể thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Tỏa linh quang hộ chủ từ đầu trận, chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_hk_pk_hop_hoan_cg8_a
@@ -5816,22 +7203,42 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id086
-  hinh: *id013
+  he:
+  - moc
+  - phong
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - hop_hoan
   chieu:
-    ten: Hồng Trần Mê Tâm
+    ten: Vạn Thế Tình Kiếp
     dang: khong_che
-    hoi: 2
-    controlChance: 0.8
-    controlTurns: 1
+    hoi: 3
+    controlChance: 0.85
+    controlTurns: 2
     ma_hoa: true
-    effects: *id087
-    uy: 0.597
+    effects:
+    - kind: afterimage
+      turns: 1
+      ratio: 0.58
+      chance: 1.0
+    - kind: slow
+      turns: 3
+      chance: 0.84
+    uy: 0.45
     phi: 122
+    bonusIf:
+      when:
+        targetRace:
+        - ma
+        - quy
+        - thi
+      add: 0.52
+    scope: spread
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Hợp Hoan, vẻ ngoài diễm lệ như hoa đào mùa xuân, nhưng ẩn chứa huyền cơ nhiếp hồn đoạt phách khó lường. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   bi_dong:
@@ -5842,8 +7249,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id088
-  hinh: *id014
+  he:
+  - phong
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5868,10 +7278,12 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id089
+  he:
   - hoa
   - am
-  hinh: *id004
+  hinh:
+  - AB
+  - A.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5883,7 +7295,7 @@
     hoi: 1
     scope: single
     ma_hoa: true
-    effects: &id090
+    effects:
     - kind: bleed
       turns: 3
       ratio: 0.22
@@ -5902,9 +7314,11 @@
   loai: phap_khi
   pham_cap: 7
   canh_gioi: 5
-  he: &id091
+  he:
   - hoa
-  hinh: *id005
+  hinh:
+  - XXX
+  - .X.
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5932,25 +7346,34 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id089
-  hinh: *id007
+  he:
+  - hoa
+  - am
+  hinh:
+  - AB.
+  - .AB
   tag:
   - chi_khai_bao
   - hoang_kim
   - ma_huyet
   - ma
   chieu:
-    ten: Huyết Hải Cuồng Đào
+    ten: Huyết Long Phá Thiên
     dang: cong
     hoi: 1
     scope: single
     ma_hoa: true
-    effects: *id090
-    uy: 0.607
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.26
+      chance: 0.83
+    uy: 0.566
     phi: 42
     bonusIf:
-      when: *id062
-      add: 0.26
+      when:
+        targetStatus: burn
+      add: 0.4
   gia: 78000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Luyện Hư thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -5960,8 +7383,11 @@
   loai: phap_khi
   pham_cap: hu_pham
   canh_gioi: 6
-  he: *id091
-  hinh: *id010
+  he:
+  - hoa
+  hinh:
+  - XX
+  - XX
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -5987,29 +7413,39 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id089
-  hinh: *id011
+  he:
+  - hoa
+  - am
+  hinh:
+  - AA
+  - BB
   tag:
   - chi_khai_bao
   - hoang_kim
   - ma_huyet
   - ma
   chieu:
-    ten: Huyết Hải Cuồng Đào
+    ten: Vạn Huyết Phần Nguyên
     dang: cong
-    hoi: 1
-    scope: single
+    hoi: 2
+    scope: spread
     ma_hoa: true
-    effects: *id090
-    uy: 0.607
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.3
+      chance: 0.85
+      stacks: 2
+    - kind: charge
+      turns: 2
+      ratio: 0.36
+      chance: 0.75
+    uy: 0.362
     phi: 72
     bonusIf:
       when:
-        targetRace:
-        - ma
-        - quy
-        - thi
-      add: 0.34
+        targetStatus: burn
+      add: 0.46
   gia: 215000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Hợp Thể thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -6023,8 +7459,12 @@
   loai: phap_khi
   pham_cap: dao_pham
   canh_gioi: 7
-  he: *id091
-  hinh: *id012
+  he:
+  - hoa
+  hinh:
+  - X.
+  - XX
+  - .X
   tag:
   - chi_khai_bao
   - hoang_kim
@@ -6054,22 +7494,41 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id089
-  hinh: *id013
+  he:
+  - hoa
+  - am
+  hinh:
+  - A.
+  - AB
+  - .B
   tag:
   - chi_khai_bao
   - hoang_kim
   - ma_huyet
   - ma
   chieu:
-    ten: Huyết Hải Cuồng Đào
+    ten: Huyết Ma Diệt Giới
     dang: cong
-    hoi: 1
-    scope: single
+    hoi: 2
+    scope: all
     ma_hoa: true
-    effects: *id090
-    uy: 0.607
-    phi: 121
+    effects:
+    - kind: bleed
+      turns: 3
+      ratio: 0.34
+      chance: 0.85
+      stacks: 3
+    - kind: charge
+      turns: 2
+      ratio: 0.42
+      chance: 0.81
+    uy: 0.27
+    phi: 122
+    bonusIf:
+      when:
+        targetStatus: burn
+      add: 0.52
+    pierce: 0.25
   gia: 580000
   mo_ta: Pháp khí Hoàng Kim cảnh giới Đại Thừa thuộc Ma Huyết, được tôi luyện trong huyết trì ngàn năm, lấy tinh huyết chiến trường làm nguồn sức mạnh cuồng bạo. Chỉ rơi từ Boss Hoàng Kim Nam Việt. [Vật phẩm Mod Nam Việt]
   vu_khi: dao
@@ -6083,8 +7542,11 @@
   loai: phap_khi
   pham_cap: tien_pham
   canh_gioi: 8
-  he: *id091
-  hinh: *id014
+  he:
+  - hoa
+  hinh:
+  - XX
+  - X.
   tag:
   - chi_khai_bao
   - hoang_kim
