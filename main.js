@@ -329,7 +329,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.35', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.36', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -358,7 +358,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.35';
+    const ver = nvDiagState.version || '1.7.36';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -426,11 +426,35 @@
     return text;
   };
 
-  // Mở thẻ chi tiết vật phẩm gốc của game 0.3.5 (itemCard + modal), tự động nổi trên Bách Bảo Giám & Giang Hồ
-  const nvOpenNativeItemModal = (ttApi, rawId, opts = {}) => {
+  // Mở thẻ chi tiết vật phẩm gốc của game 0.3.5 (itemCard) qua singleton portal trực tiếp dưới document.body
+  // để luôn nổi trên Hồ Sơ (#nv-gh-inspect: 45) & Bách Bảo Giám (#nv-codex-overlay: 44) và không bao giờ chồng lớp.
+  let nvActiveItemModal = null;
+  const nvCloseActiveItemModal = () => {
     try {
+      if (nvActiveItemModal && typeof nvActiveItemModal.close === 'function') {
+        const cur = nvActiveItemModal;
+        nvActiveItemModal = null;
+        cur.close();
+      } else {
+        nvActiveItemModal = null;
+      }
+    } catch {
+      nvActiveItemModal = null;
+    }
+    try {
+      if (typeof document !== 'undefined') {
+        const oldPortals = document.querySelectorAll('#nv-native-item-portal');
+        for (let i = 0; i < oldPortals.length; i++) oldPortals[i].remove();
+      }
+    } catch {}
+  };
+
+  const nvOpenNativeItemModal = (ttApi, rawId, opts = {}) => {
+    nvCloseActiveItemModal();
+    try {
+      if (typeof document === 'undefined' || !document.body) return false;
       const kit = ttApi?.ui?.kit || (typeof window !== 'undefined' ? window.tuTien?.ui?.kit : null);
-      if (typeof kit?.itemCard !== 'function' || typeof kit?.modal !== 'function') return false;
+      if (typeof kit?.itemCard !== 'function') return false;
       const baseId = ttApi?.itemBase ? ttApi.itemBase(rawId) : String(rawId || '').split('~')[0];
       if (!baseId) return false;
       const content = ttApi?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
@@ -438,50 +462,105 @@
       if (!def) return false;
       const card = kit.itemCard({ id: baseId });
       if (!card) return false;
+
       const title = String(opts.title || def.ten || baseId);
       const note = opts.note ? String(opts.note).trim() : '';
       const statusText = opts.status ? String(opts.status) : '';
-      const m = kit.modal({
-        title,
-        size: 'sm',
-        closeOnBackdrop: true,
-        mount(host) {
-          const wrap = document.createElement('div');
-          wrap.className = 'nv-native-item-modal-body';
-          wrap.appendChild(card);
-          if (statusText) {
-            const stRow = document.createElement('div');
-            stRow.className = 'nv-native-item-note';
-            const ok = opts.statusOk !== undefined ? Boolean(opts.statusOk) : (statusText !== 'Đứt mạch' && statusText !== 'Khóa');
-            const badge = document.createElement('span');
-            badge.className = `bnv-tt-nhan ${ok ? 'tot' : 'xau'}`;
-            badge.textContent = statusText;
-            stRow.appendChild(badge);
-            if (opts.heSoText) {
-              const hs = document.createElement('span');
-              hs.textContent = ` · Hệ số ${opts.heSoText}`;
-              stRow.appendChild(hs);
-            }
-            wrap.appendChild(stRow);
+
+      const backdrop = document.createElement('div');
+      backdrop.id = 'nv-native-item-portal';
+      backdrop.className = 'hud-man ui-modal-backdrop';
+      backdrop.style.cssText = 'position:fixed;inset:0;z-index:100050;display:flex;align-items:center;justify-content:center;padding:16px;';
+
+      const dialog = document.createElement('div');
+      dialog.className = 'hud-khung hud-popup ui-modal ui-modal-sm';
+      dialog.setAttribute('role', 'dialog');
+      dialog.setAttribute('aria-modal', 'true');
+      dialog.style.cssText = 'max-height:calc(100dvh - 48px);display:flex;flex-direction:column;';
+
+      const header = document.createElement('div');
+      header.className = 'ui-modal-header';
+      const titleEl = document.createElement('div');
+      titleEl.className = 'ui-modal-title';
+      titleEl.textContent = title;
+      const closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'ui-modal-close';
+      closeBtn.setAttribute('aria-label', 'Đóng');
+      closeBtn.textContent = '×';
+      header.appendChild(titleEl);
+      header.appendChild(closeBtn);
+
+      const body = document.createElement('div');
+      body.className = 'ui-modal-body';
+      body.style.cssText = 'overflow-y:auto;-webkit-overflow-scrolling:touch;';
+      body.appendChild(card);
+
+      if (statusText || note) {
+        const extra = document.createElement('div');
+        extra.className = 'nv-native-item-extra';
+        extra.style.cssText = 'margin-top:8px;padding-top:8px;border-top:1px solid var(--ui-line, rgba(43,43,43,0.22));color:var(--ui-ink-soft, #6b6558);font-size:12px;line-height:1.45;display:flex;flex-direction:column;gap:4px;';
+        if (statusText) {
+          const stRow = document.createElement('div');
+          const ok = opts.statusOk !== undefined ? Boolean(opts.statusOk) : (statusText !== 'Đứt mạch' && statusText !== 'Khóa');
+          const badge = document.createElement('span');
+          badge.className = `bnv-tt-nhan ${ok ? 'tot' : 'xau'}`;
+          badge.textContent = statusText;
+          stRow.appendChild(badge);
+          if (opts.heSoText) {
+            const hs = document.createElement('span');
+            hs.textContent = ` · Hệ số ${opts.heSoText}`;
+            stRow.appendChild(hs);
           }
-          if (note) {
-            const noteEl = document.createElement('div');
-            noteEl.className = 'nv-native-item-note';
-            noteEl.textContent = note;
-            wrap.appendChild(noteEl);
-          }
-          host.appendChild(wrap);
-          try {
-            const bd = host.closest?.('.ui-modal-backdrop');
-            if (bd) bd.style.zIndex = '100010';
-          } catch {}
-        },
-      });
-      if (m?.closed && typeof m.closed.then === 'function') {
-        m.closed.then(() => { try { card.destroy?.(); } catch {} });
+          extra.appendChild(stRow);
+        }
+        if (note) {
+          const noteEl = document.createElement('div');
+          noteEl.textContent = note;
+          extra.appendChild(noteEl);
+        }
+        body.appendChild(extra);
       }
+
+      dialog.appendChild(header);
+      dialog.appendChild(body);
+      backdrop.appendChild(dialog);
+
+      let closed = false;
+      const onKeyDown = (e) => {
+        if (e.key === 'Escape') {
+          e.stopPropagation();
+          close();
+        }
+      };
+      const close = () => {
+        if (closed) return;
+        closed = true;
+        try { document.removeEventListener('keydown', onKeyDown, true); } catch {}
+        try { card.destroy?.(); } catch {}
+        try { backdrop.remove(); } catch {}
+        if (nvActiveItemModal === handle) nvActiveItemModal = null;
+      };
+      const handle = { close, el: backdrop };
+
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        close();
+      });
+      backdrop.addEventListener('click', (e) => {
+        if (e.target === backdrop) {
+          e.stopPropagation();
+          close();
+        }
+      });
+      dialog.addEventListener('click', (e) => { e.stopPropagation(); });
+
+      nvActiveItemModal = handle;
+      document.addEventListener('keydown', onKeyDown, true);
+      document.body.appendChild(backdrop);
       return true;
     } catch {
+      nvCloseActiveItemModal();
       return false;
     }
   };
@@ -490,9 +569,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.35',
+      version: 'v1.7.36',
       date: '2026-12-24',
       open: true,
+      items: [
+        'Sửa dứt điểm lỗi thẻ chi tiết vật phẩm bị chìm phía sau bảng Hồ Sơ và Bách Bảo Giám khi bấm xem đồ, đồng thời tự động đóng thẻ cũ khi mở món mới để không bao giờ chồng nhiều hộp thoại lên nhau.',
+        'Đồng bộ màu chữ tên vật phẩm trên thẻ khoe đồ Kênh Thế giới và trong Bách Bảo Giám trùng khớp hoàn toàn với màu thưởng hoang dã và sự kiện của trò chơi gốc (từ Phàm phẩm tới Nghịch Thiên cầu vồng, rõ nét cả các bậc mở rộng).',
+        'Làm mới giao diện Hồ Sơ · Kinh mạch & Trang bị sát với bản gốc: ô huyệt chưa mở hiển thị viền nét đứt trong suốt, đan điền viền đỏ, chấm huyệt vàng, mảnh pháp khí hiện đúng viền và ánh sáng phẩm cấp cùng đường nối xanh phát sáng; dải Trang bị dùng đúng khung ô gốc kèm viền phẩm cấp / cầu vồng và tự hiện thêm ô Bản mệnh khi đang sở hữu.'
+      ]
+    },
+    {
+      version: 'v1.7.35',
+      date: '2026-12-24',
+      open: false,
       items: [
         'Đồng bộ thẻ chi tiết vật phẩm sang đúng giao diện gốc của trò chơi khi bấm xem đồ khoe trên Kênh Thế giới, khi soi trang bị người chơi khác và khi tra cứu trong Bách Bảo Giám — hiển thị đầy đủ viền phẩm cấp, ấn phái, hệ, yêu cầu cảnh giới, chiêu thức và hiệu ứng, luôn nổi rõ phía trên các cửa sổ đang mở.',
         'Đổi toàn bộ 6 ô lọc và sắp xếp trong Bách Bảo Giám sang khung thả xuống giấy dó có dấu tích đỏ nâu chuẩn gốc, tự động lật lên trên khi sát đáy màn hình, không còn bị mở danh sách nền tối mặc định của trình duyệt trên điện thoại.',
@@ -1057,7 +1146,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.35');
+      const MOD_VERSION = String(mod?.version || '1.7.36');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -2188,9 +2277,9 @@
             padding: 0 3px;
             margin: 0 1px;
             border-radius: 3px;
-            border: 1px solid rgba(138, 108, 68, 0.45);
-            background: rgba(248, 240, 222, 0.55);
-            color: #5a3c1f;
+            border: 1px solid rgba(138, 108, 68, 0.38);
+            background: rgba(248, 240, 222, 0.65);
+            color: var(--ui-ink, #2b2b2b);
             font-size: inherit;
             font-weight: 700;
             line-height: 1.25;
@@ -2198,19 +2287,36 @@
             vertical-align: baseline;
           }
           .nv-gh-item-chip:hover { filter: brightness(0.95); text-decoration: underline; }
-          .nv-gh-item-chip.g-1 { border-color: var(--ui-line-strong, rgba(43, 43, 43, 0.55)); color: var(--ui-ink, #2b2b2b); }
-          .nv-gh-item-chip.g-2 { border-color: color-mix(in srgb, var(--pham-2, #4f8a3c) 55%, transparent); color: var(--pham-2, #4f8a3c); background: color-mix(in srgb, var(--pham-2, #4f8a3c) 12%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-3 { border-color: color-mix(in srgb, var(--pham-3, #4a68a6) 55%, transparent); color: var(--pham-3, #4a68a6); background: color-mix(in srgb, var(--pham-3, #4a68a6) 12%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-4 { border-color: color-mix(in srgb, var(--pham-4, #7a4ba3) 55%, transparent); color: var(--pham-4, #7a4ba3); background: color-mix(in srgb, var(--pham-4, #7a4ba3) 12%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-5 { border-color: color-mix(in srgb, var(--pham-5, #c9661a) 55%, transparent); color: var(--pham-5, #c9661a); background: color-mix(in srgb, var(--pham-5, #c9661a) 12%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-6 { border-color: color-mix(in srgb, var(--pham-6, #c64a96) 55%, transparent); color: var(--pham-6, #c64a96); background: color-mix(in srgb, var(--pham-6, #c64a96) 12%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-7 { border-color: color-mix(in srgb, var(--pham-7, #b52a24) 60%, transparent); color: var(--pham-7, #b52a24); background: color-mix(in srgb, var(--pham-7, #b52a24) 12%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-8 { border-color: color-mix(in srgb, var(--pham-8, #8a4fc0) 65%, transparent); color: var(--pham-8, #8a4fc0); background: color-mix(in srgb, var(--pham-8, #8a4fc0) 14%, var(--ui-paper, #f0e9d6)); }
-          /* Bậc mở rộng của mod (9..12): bám theo bảng màu 0.3.5 */
-          .nv-gh-item-chip.g-9 { border-color: var(--ui-gold, #9a7322); color: var(--ui-gold, #9a7322); background: color-mix(in srgb, var(--ui-gold, #9a7322) 14%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-10 { border-color: var(--pham-3, #4a68a6); color: var(--pham-3, #4a68a6); background: color-mix(in srgb, var(--pham-3, #4a68a6) 14%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-11 { border-color: var(--pham-8, #8a4fc0); color: var(--pham-8, #8a4fc0); background: color-mix(in srgb, var(--pham-8, #8a4fc0) 16%, var(--ui-paper, #f0e9d6)); }
-          .nv-gh-item-chip.g-12 { border-color: var(--pham-7, #b52a24); color: var(--pham-7, #b52a24); background: linear-gradient(135deg, color-mix(in srgb, var(--ui-gold, #9a7322) 18%, var(--ui-paper, #f0e9d6)), color-mix(in srgb, var(--pham-7, #b52a24) 14%, var(--ui-paper, #f0e9d6))); }
+          /* Đồng bộ màu chữ vật phẩm trùng 100% với bản gốc 0.3.5 (.ten-vat.pham-1..8) */
+          .nv-gh-item-chip.pham-1, .nv-gh-item-chip.g-1, .nv-codex-name.pham-1 { color: var(--ui-ink, #2b2b2b); }
+          .nv-gh-item-chip.pham-2, .nv-gh-item-chip.g-2, .nv-codex-name.pham-2 { color: #4f8a3c; }
+          .nv-gh-item-chip.pham-3, .nv-gh-item-chip.g-3, .nv-codex-name.pham-3 { color: #4a68a6; }
+          .nv-gh-item-chip.pham-4, .nv-gh-item-chip.g-4, .nv-codex-name.pham-4 { color: #7a4ba3; }
+          .nv-gh-item-chip.pham-5, .nv-gh-item-chip.g-5, .nv-codex-name.pham-5 { color: #c9661a; }
+          .nv-gh-item-chip.pham-6, .nv-gh-item-chip.g-6, .nv-codex-name.pham-6 { color: #c64a96; }
+          .nv-gh-item-chip.pham-7, .nv-gh-item-chip.g-7, .nv-codex-name.pham-7 { color: #b52a24; }
+          .nv-gh-item-chip.pham-8, .nv-gh-item-chip.g-8, .nv-codex-name.pham-8 {
+            background-image: linear-gradient(90deg, #cf3f3a, #d68a14, #4c9634, #2c80bd, #7448bd, #c0378c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+          }
+          /* Bậc mở rộng của mod (9..12): màu rõ ràng, không làm mờ */
+          .nv-gh-item-chip.pham-9, .nv-gh-item-chip.g-9, .nv-codex-name.pham-9 { color: #9a7322; }
+          .nv-gh-item-chip.pham-10, .nv-gh-item-chip.g-10, .nv-codex-name.pham-10 { color: #5b8fb9; }
+          .nv-gh-item-chip.pham-11, .nv-gh-item-chip.g-11, .nv-codex-name.pham-11 { color: #9b5de5; }
+          .nv-gh-item-chip.pham-12, .nv-gh-item-chip.g-12, .nv-codex-name.pham-12 { color: #d96b1b; }
+          .nv-gh-item-chip.pham-2, .nv-gh-item-chip.g-2 { border-color: rgba(79, 138, 60, 0.45); }
+          .nv-gh-item-chip.pham-3, .nv-gh-item-chip.g-3 { border-color: rgba(74, 104, 166, 0.45); }
+          .nv-gh-item-chip.pham-4, .nv-gh-item-chip.g-4 { border-color: rgba(122, 75, 163, 0.45); }
+          .nv-gh-item-chip.pham-5, .nv-gh-item-chip.g-5 { border-color: rgba(201, 102, 26, 0.45); }
+          .nv-gh-item-chip.pham-6, .nv-gh-item-chip.g-6 { border-color: rgba(198, 74, 150, 0.45); }
+          .nv-gh-item-chip.pham-7, .nv-gh-item-chip.g-7 { border-color: rgba(181, 42, 36, 0.48); }
+          .nv-gh-item-chip.pham-8, .nv-gh-item-chip.g-8 { border-color: rgba(138, 79, 192, 0.55); }
+          .nv-gh-item-chip.pham-9, .nv-gh-item-chip.g-9 { border-color: rgba(154, 115, 34, 0.55); }
+          .nv-gh-item-chip.pham-10, .nv-gh-item-chip.g-10 { border-color: rgba(91, 143, 185, 0.55); }
+          .nv-gh-item-chip.pham-11, .nv-gh-item-chip.g-11 { border-color: rgba(155, 93, 229, 0.55); }
+          .nv-gh-item-chip.pham-12, .nv-gh-item-chip.g-12 { border-color: rgba(217, 107, 27, 0.6); }
           .nv-gh-attach-bar {
             display: none;
             align-items: center;
@@ -3645,13 +3751,13 @@
             min-width: 0;
             min-height: 0;
             border-radius: 3px;
-            background: rgba(212, 198, 173, 0.45);
-            border: 1px dashed rgba(130, 110, 82, 0.52);
+            background: transparent;
+            border: 1px dashed rgba(var(--ui-ink-rgb, 43, 43, 43), 0.3);
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 10px;
-            color: #7d241c;
+            color: var(--chu-do, #7d241c);
             box-sizing: border-box;
           }
           .nv-gh-km-cell.empty {
@@ -3660,29 +3766,30 @@
             pointer-events: none;
           }
           .nv-gh-km-cell.open {
-            background: rgba(114, 152, 194, 0.36);
-            border: 1px solid rgba(86, 118, 156, 0.55);
+            background: rgba(114, 152, 194, 0.28);
+            border: 1px solid rgba(110, 195, 255, 0.85);
+            box-shadow: inset 0 0 8px rgba(110, 195, 255, 0.35), 0 0 4px rgba(110, 195, 255, 0.28);
           }
-          .nv-gh-km-cell.open.el-kim { background: rgba(214, 189, 120, 0.38); border-color: rgba(168, 134, 52, 0.6); }
-          .nv-gh-km-cell.open.el-moc { background: rgba(118, 178, 124, 0.38); border-color: rgba(74, 128, 78, 0.6); }
-          .nv-gh-km-cell.open.el-thuy { background: rgba(108, 158, 206, 0.40); border-color: rgba(72, 116, 162, 0.6); }
-          .nv-gh-km-cell.open.el-hoa { background: rgba(212, 124, 108, 0.38); border-color: rgba(168, 78, 62, 0.6); }
-          .nv-gh-km-cell.open.el-tho { background: rgba(188, 156, 118, 0.40); border-color: rgba(142, 110, 72, 0.6); }
-          .nv-gh-km-cell.open.el-bang { background: rgba(142, 196, 214, 0.40); border-color: rgba(88, 144, 164, 0.6); }
-          .nv-gh-km-cell.open.el-loi { background: rgba(168, 132, 204, 0.38); border-color: rgba(122, 84, 158, 0.6); }
-          .nv-gh-km-cell.open.el-am { background: rgba(126, 108, 156, 0.40); border-color: rgba(88, 70, 118, 0.6); }
-          .nv-gh-km-cell.open.el-phong { background: rgba(132, 194, 178, 0.38); border-color: rgba(78, 142, 126, 0.6); }
+          .nv-gh-km-cell.open.el-kim { background: rgba(214, 189, 120, 0.36); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-moc { background: rgba(118, 178, 124, 0.36); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-thuy { background: rgba(108, 158, 206, 0.38); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-hoa { background: rgba(212, 124, 108, 0.36); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-tho { background: rgba(188, 156, 118, 0.38); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-bang { background: rgba(142, 196, 214, 0.38); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-loi { background: rgba(168, 132, 204, 0.36); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-am { background: rgba(126, 108, 156, 0.38); border-color: rgba(110, 195, 255, 0.85); }
+          .nv-gh-km-cell.open.el-phong { background: rgba(132, 194, 178, 0.36); border-color: rgba(110, 195, 255, 0.85); }
           .nv-gh-km-cell.blocked {
-            background: rgba(132, 118, 98, 0.34);
-            border: 1px solid rgba(118, 104, 84, 0.45);
+            background: transparent;
+            border: 1px dashed rgba(var(--ui-ink-rgb, 43, 43, 43), 0.3);
           }
           .nv-gh-km-cell.dan {
             z-index: 5;
-            background: rgba(249, 240, 224, 0.95);
-            border: 1.5px solid #9b2c22;
+            background: var(--giay, #f5efe0);
+            border: 2px solid var(--chu-do, #9b2c22);
             font-weight: 700;
-            font-size: 12px;
-            color: #9b2c22;
+            font-size: 13px;
+            color: var(--chu-do, #9b2c22);
           }
           .nv-gh-km-dot {
             position: absolute;
@@ -3692,8 +3799,8 @@
             width: 7px;
             height: 7px;
             border-radius: 50%;
-            background: #e5b832;
-            border: 1px solid rgba(90, 64, 20, 0.6);
+            background: #e0b62c;
+            border: 1px solid rgba(90, 64, 20, 0.65);
             z-index: 4;
             pointer-events: none;
           }
@@ -3711,7 +3818,7 @@
             border-radius: 4px;
             border: 1.5px solid #8a6c44;
             background: rgba(248, 240, 222, 0.92);
-            box-shadow: 0 1px 4px rgba(34, 20, 10, 0.22);
+            box-shadow: 0 0 8px rgba(110, 195, 255, 0.45);
             cursor: pointer;
             padding: 1px;
             overflow: hidden;
@@ -3729,15 +3836,23 @@
             justify-content: center;
             border-radius: 3px;
             border: 1.5px solid #8a6c44;
-            background: rgba(248, 240, 222, 0.90);
+            background: rgba(248, 240, 222, 0.9);
+            box-shadow: inset 0 0 6px rgba(110, 195, 255, 0.35);
             cursor: pointer;
             padding: 1px;
             overflow: hidden;
           }
-          .nv-gh-km-piece.g-2, .nv-gh-km-piece-cell.g-2 { border-color: #4f8c55; background: rgba(226, 241, 224, 0.94); }
-          .nv-gh-km-piece.g-3, .nv-gh-km-piece-cell.g-3 { border-color: #4a7db5; background: rgba(222, 235, 248, 0.94); }
-          .nv-gh-km-piece.g-4, .nv-gh-km-piece-cell.g-4 { border-color: #8458a6; background: rgba(235, 226, 245, 0.94); }
-          .nv-gh-km-piece.g-5, .nv-gh-km-piece-cell.g-5 { border-color: #c98632; background: rgba(250, 236, 212, 0.94); }
+          .nv-gh-km-piece.pham-2, .nv-gh-km-piece-cell.pham-2, .nv-gh-km-piece.g-2, .nv-gh-km-piece-cell.g-2 { border-color: #4f8a3c; box-shadow: 0 0 6px rgba(79, 138, 60, 0.45), inset 0 0 6px rgba(110, 195, 255, 0.32); }
+          .nv-gh-km-piece.pham-3, .nv-gh-km-piece-cell.pham-3, .nv-gh-km-piece.g-3, .nv-gh-km-piece-cell.g-3 { border-color: #4a68a6; box-shadow: 0 0 7px rgba(74, 104, 166, 0.5), inset 0 0 6px rgba(110, 195, 255, 0.38); }
+          .nv-gh-km-piece.pham-4, .nv-gh-km-piece-cell.pham-4, .nv-gh-km-piece.g-4, .nv-gh-km-piece-cell.g-4 { border-color: #7a4ba3; box-shadow: 0 0 8px rgba(122, 75, 163, 0.55), inset 0 0 6px rgba(110, 195, 255, 0.38); }
+          .nv-gh-km-piece.pham-5, .nv-gh-km-piece-cell.pham-5, .nv-gh-km-piece.g-5, .nv-gh-km-piece-cell.g-5 { border-color: #c9661a; box-shadow: 0 0 8px rgba(201, 102, 26, 0.55), inset 0 0 6px rgba(110, 195, 255, 0.38); }
+          .nv-gh-km-piece.pham-6, .nv-gh-km-piece-cell.pham-6, .nv-gh-km-piece.g-6, .nv-gh-km-piece-cell.g-6 { border-color: #c64a96; box-shadow: 0 0 9px rgba(198, 74, 150, 0.58), inset 0 0 6px rgba(110, 195, 255, 0.38); }
+          .nv-gh-km-piece.pham-7, .nv-gh-km-piece-cell.pham-7, .nv-gh-km-piece.g-7, .nv-gh-km-piece-cell.g-7 { border-color: #b52a24; box-shadow: 0 0 10px rgba(181, 42, 36, 0.6), inset 0 0 6px rgba(110, 195, 255, 0.38); }
+          .nv-gh-km-piece.pham-8, .nv-gh-km-piece-cell.pham-8, .nv-gh-km-piece.g-8, .nv-gh-km-piece-cell.g-8 {
+            border-color: #8a4fc0;
+            box-shadow: 0 0 10px rgba(116, 72, 189, 0.65), inset 0 0 8px rgba(110, 195, 255, 0.42);
+            background-image: linear-gradient(135deg, rgba(207,63,58,0.22), rgba(214,138,20,0.22), rgba(76,150,52,0.22), rgba(44,128,189,0.22), rgba(116,72,189,0.22), rgba(192,55,140,0.22));
+          }
           .nv-gh-km-piece img, .nv-gh-km-piece-cell img {
             width: 100%;
             height: 100%;
@@ -3755,35 +3870,47 @@
             text-align: center;
             word-break: break-word;
           }
-          .nv-gh-tb-row {
+          .nv-gh-tb-row.bnv-trang-bi-hang {
             display: flex;
             flex-wrap: wrap;
-            gap: 5px;
-            margin-top: 4px;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 6px;
           }
-          .nv-gh-tb-slot {
-            width: 44px;
-            height: 44px;
+          .nv-gh-tb-row .bnv-o {
+            width: 46px;
+            height: 46px;
+            flex: 0 0 46px;
             border-radius: 5px;
-            border: 1px dashed #b8a484;
-            background: rgba(235, 224, 202, 0.45);
+            background: #967d504d;
+            border: 1px solid rgba(138, 108, 68, 0.55);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 9px;
-            color: #7d674d;
+            font-size: 10px;
+            color: var(--ui-ink-soft, #6b6558);
             text-align: center;
             padding: 2px;
-            cursor: default;
-            overflow: hidden;
-          }
-          .nv-gh-tb-slot.filled {
-            border-style: solid;
-            border-color: #8c6b42;
-            background: rgba(255, 250, 238, 0.94);
             cursor: pointer;
+            overflow: hidden;
+            box-sizing: border-box;
           }
-          .nv-gh-tb-slot img { width: 100%; height: 100%; object-fit: contain; }
+          .nv-gh-tb-row .bnv-o.trong {
+            border: 1px dashed rgba(var(--ui-ink-rgb, 43, 43, 43), 0.35);
+            background: transparent;
+            cursor: default;
+          }
+          .nv-gh-tb-row .bnv-o.bm-slot {
+            margin: 6px auto 0;
+            border-style: dashed;
+            border-color: var(--chu-do, #9b2c22);
+          }
+          .nv-gh-tb-row .bnv-o img { width: 100%; height: 100%; object-fit: contain; display: block; }
+          .nv-gh-tb-row .bnv-o.pham-8 {
+            border-color: #8a4fc0;
+            box-shadow: 0 0 8px rgba(116, 72, 189, 0.6);
+            background-image: linear-gradient(135deg, rgba(207,63,58,0.28), rgba(214,138,20,0.28), rgba(76,150,52,0.28), rgba(44,128,189,0.28), rgba(116,72,189,0.28), rgba(192,55,140,0.28));
+          }
           .nv-gh-tip-head-row {
             display: flex;
             align-items: center;
@@ -5670,7 +5797,7 @@
               }
             };
             for (const p of placed) {
-              const gNum = Math.min(5, Math.max(1, Number(p.gradeNum) || 1));
+              const gNum = Math.min(12, Math.max(1, Number(p.gradeNum) || 1));
               const seenPCells = new Set();
               const rawPCells = Array.isArray(p.cells)
                 ? p.cells
@@ -5701,7 +5828,7 @@
                 for (const [cx, cy] of drawCells) {
                   const btnC = document.createElement('button');
                   btnC.type = 'button';
-                  btnC.className = `nv-gh-km-piece-cell g-${gNum}`;
+                  btnC.className = `nv-gh-km-piece-cell pham-${gNum} g-${gNum}`;
                   btnC.style.gridColumn = String(cx + 1);
                   btnC.style.gridRow = String(cy + 1);
                   btnC.style.zIndex = '3';
@@ -5748,7 +5875,7 @@
                   for (const [cx, cy] of boxCells) {
                     const btnC = document.createElement('button');
                     btnC.type = 'button';
-                    btnC.className = `nv-gh-km-piece-cell g-${gNum}`;
+                    btnC.className = `nv-gh-km-piece-cell pham-${gNum} g-${gNum}`;
                     btnC.style.gridColumn = String(cx + 1);
                     btnC.style.gridRow = String(cy + 1);
                     btnC.style.zIndex = '3';
@@ -5767,7 +5894,7 @@
                 } else {
                   const btnP = document.createElement('button');
                   btnP.type = 'button';
-                  btnP.className = `nv-gh-km-piece g-${gNum}`;
+                  btnP.className = `nv-gh-km-piece pham-${gNum} g-${gNum}`;
                   btnP.style.gridColumn = `${px + 1} / span ${pw}`;
                   btnP.style.gridRow = `${py + 1} / span ${ph}`;
                   btnP.style.zIndex = '3';
@@ -5808,11 +5935,13 @@
           if (Array.isArray(rNv?.trangBi) && rNv.trangBi.length > 0) {
             bodyWrap.appendChild(mkSec('Trang bị'));
             const tbRow = document.createElement('div');
-            tbRow.className = 'nv-gh-tb-row';
+            tbRow.className = 'nv-gh-tb-row bnv-trang-bi-hang';
             for (const slot of rNv.trangBi) {
-              const el = document.createElement(slot.item ? 'button' : 'div');
-              if (slot.item) el.type = 'button';
-              el.className = slot.item ? 'nv-gh-tb-slot filled' : 'nv-gh-tb-slot';
+              const hasItem = Boolean(slot.item);
+              const el = document.createElement(hasItem ? 'button' : 'div');
+              if (hasItem) el.type = 'button';
+              const gNum = hasItem ? gradeNumOf(slot.item.gradeNum ?? slot.item.pham_cap ?? slot.item.pham) : 0;
+              el.className = hasItem ? `bnv-o pham-${gNum}` : 'bnv-o trong';
               if (slot.item?.icon) {
                 const im = document.createElement('img');
                 im.src = String(slot.item.icon);
@@ -5823,7 +5952,7 @@
               } else {
                 el.textContent = String(slot.item?.name || slot.label || '');
               }
-              if (slot.item) {
+              if (hasItem) {
                 el.addEventListener('click', (e) => {
                   e.stopPropagation();
                   openItemTip(slot.item);
@@ -5832,6 +5961,34 @@
               tbRow.appendChild(el);
             }
             bodyWrap.appendChild(tbRow);
+            const bmData = rNv?.banMenh || s?.banMenh || null;
+            if (bmData) {
+              const bmWrap = document.createElement('div');
+              bmWrap.className = 'nv-gh-tb-row bnv-trang-bi-hang';
+              const bmObj = (typeof bmData === 'object') ? bmData : null;
+              const bmEl = document.createElement(bmObj?.id ? 'button' : 'div');
+              if (bmObj?.id) bmEl.type = 'button';
+              const bmG = bmObj ? gradeNumOf(bmObj.gradeNum ?? bmObj.pham_cap ?? bmObj.pham) : 0;
+              bmEl.className = `bnv-o bm-slot${bmG ? ` pham-${bmG}` : ' trong'}`;
+              if (bmObj?.icon) {
+                const im = document.createElement('img');
+                im.src = String(bmObj.icon);
+                im.alt = String(bmObj.name || 'Bản mệnh');
+                im.loading = 'lazy';
+                im.decoding = 'async';
+                bmEl.appendChild(im);
+              } else {
+                bmEl.textContent = String(bmObj?.name || 'Bản mệnh');
+              }
+              if (bmObj?.id) {
+                bmEl.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  openItemTip(bmObj);
+                });
+              }
+              bmWrap.appendChild(bmEl);
+              bodyWrap.appendChild(bmWrap);
+            }
           }
         };
 
@@ -7207,7 +7364,7 @@
             const chip = document.createElement('button');
             chip.type = 'button';
             const gNum = gradeNumOf(def.pham_cap);
-            chip.className = `nv-gh-item-chip g-${gNum}`;
+            chip.className = `nv-gh-item-chip ten-vat pham-${gNum} g-${gNum}`;
             chip.appendChild(document.createTextNode(`[${String(def.ten || itemId)}]`));
             chip.addEventListener('click', (e) => {
               e.stopPropagation();
@@ -7302,7 +7459,7 @@
           gradeNum: gNum,
         };
         attachChip.textContent = `[${pendingItemAttachment.name}]`;
-        attachChip.className = `nv-gh-attach-chip nv-gh-item-chip g-${gNum}`;
+        attachChip.className = `nv-gh-attach-chip nv-gh-item-chip ten-vat pham-${gNum} g-${gNum}`;
         attachBar.classList.add('open');
       };
       attachClearBtn.addEventListener('click', (e) => {
@@ -10705,18 +10862,24 @@
           overflow: hidden;
           text-overflow: ellipsis;
         }
-        .nv-codex-row.g-2 .nv-codex-name { color: var(--pham-2, #4f8a3c); }
-        .nv-codex-row.g-3 .nv-codex-name { color: var(--pham-3, #4a68a6); }
-        .nv-codex-row.g-4 .nv-codex-name { color: var(--pham-4, #7a4ba3); }
-        .nv-codex-row.g-5 .nv-codex-name { color: var(--pham-5, #c9661a); }
-        .nv-codex-row.g-6 .nv-codex-name { color: var(--pham-6, #c64a96); }
-        .nv-codex-row.g-7 .nv-codex-name { color: var(--pham-7, #b52a24); }
-        .nv-codex-row.g-8 .nv-codex-name { color: var(--pham-8, #8a4fc0); }
-        /* Bậc mở rộng của mod (9..12): bám theo bảng màu 0.3.5 */
-        .nv-codex-row.g-9 .nv-codex-name { color: var(--ui-gold, #9a7322); }
-        .nv-codex-row.g-10 .nv-codex-name { color: var(--pham-3, #4a68a6); }
-        .nv-codex-row.g-11 .nv-codex-name { color: var(--pham-8, #8a4fc0); }
-        .nv-codex-row.g-12 .nv-codex-name { color: var(--pham-7, #b52a24); }
+        .nv-codex-row.g-2 .nv-codex-name, .nv-codex-name.pham-2 { color: #4f8a3c; }
+        .nv-codex-row.g-3 .nv-codex-name, .nv-codex-name.pham-3 { color: #4a68a6; }
+        .nv-codex-row.g-4 .nv-codex-name, .nv-codex-name.pham-4 { color: #7a4ba3; }
+        .nv-codex-row.g-5 .nv-codex-name, .nv-codex-name.pham-5 { color: #c9661a; }
+        .nv-codex-row.g-6 .nv-codex-name, .nv-codex-name.pham-6 { color: #c64a96; }
+        .nv-codex-row.g-7 .nv-codex-name, .nv-codex-name.pham-7 { color: #b52a24; }
+        .nv-codex-row.g-8 .nv-codex-name, .nv-codex-name.pham-8 {
+          background-image: linear-gradient(90deg, #cf3f3a, #d68a14, #4c9634, #2c80bd, #7448bd, #c0378c);
+          -webkit-background-clip: text;
+          background-clip: text;
+          color: transparent;
+          display: inline-block;
+        }
+        /* Bậc mở rộng của mod (9..12): màu rõ ràng, không làm mờ */
+        .nv-codex-row.g-9 .nv-codex-name, .nv-codex-name.pham-9 { color: #9a7322; }
+        .nv-codex-row.g-10 .nv-codex-name, .nv-codex-name.pham-10 { color: #5b8fb9; }
+        .nv-codex-row.g-11 .nv-codex-name, .nv-codex-name.pham-11 { color: #9b5de5; }
+        .nv-codex-row.g-12 .nv-codex-name, .nv-codex-name.pham-12 { color: #d96b1b; }
         .nv-codex-info {
           font-size: 11px;
           color: #6b5840;
@@ -11210,7 +11373,7 @@
         const main = document.createElement('div');
         main.className = 'nv-codex-row-main';
         const nm = document.createElement('div');
-        nm.className = 'nv-codex-name';
+        nm.className = `nv-codex-name ten-vat pham-${Math.min(12, Math.max(1, Number(it.grade12) || 1))}`;
         nm.textContent = it.name;
         const info = document.createElement('div');
         info.className = 'nv-codex-info';

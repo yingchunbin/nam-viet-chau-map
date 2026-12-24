@@ -1,3 +1,9 @@
+## v1.7.36 (2026-12-24)
+
+- Sửa dứt điểm lỗi thẻ chi tiết vật phẩm bị chìm phía sau bảng **Hồ Sơ** và **Bách Bảo Giám** khi bấm xem đồ, đồng thời đảm bảo mỗi lần mở món mới sẽ tự động đóng thẻ cũ để không bao giờ chồng nhiều hộp thoại lên nhau.
+- Đồng bộ màu chữ tên vật phẩm trên **thẻ khoe đồ Kênh Thế giới** và trong **Bách Bảo Giám** trùng khớp hoàn toàn với màu thưởng hoang dã và sự kiện của trò chơi gốc (từ Phàm phẩm tới Nghịch Thiên cầu vồng, rõ nét cả các bậc mở rộng).
+- Làm mới giao diện **Hồ Sơ · Kinh mạch & Trang bị** sát với bản gốc: ô huyệt chưa mở hiển thị viền nét đứt trong suốt, đan điền viền đỏ, chấm huyệt vàng, mảnh pháp khí hiện đúng viền và ánh sáng phẩm cấp cùng đường nối xanh phát sáng; dải **Trang bị** dùng đúng khung ô gốc kèm viền phẩm cấp / cầu vồng và tự hiện thêm ô **Bản mệnh** khi người chơi đang sở hữu.
+
 ## v1.7.35 (2026-12-24)
 
 - Đồng bộ thẻ chi tiết vật phẩm sang đúng giao diện gốc của trò chơi khi bấm xem đồ khoe trên **Kênh Thế giới**, khi soi trang bị người chơi khác và khi tra cứu trong **Bách Bảo Giám** — hiển thị đầy đủ viền phẩm cấp, ấn phái, hệ, yêu cầu cảnh giới, chiêu thức và hiệu ứng, luôn nổi rõ phía trên các cửa sổ đang mở.
