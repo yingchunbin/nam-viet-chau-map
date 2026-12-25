@@ -1,3 +1,11 @@
+## v1.7.38 (2026-12-25)
+
+- Mở rộng chiều cao và tối ưu bố cục **Bách Bảo Giám** để hiển thị được nhiều vật phẩm hơn hẳn trên cả điện thoại lẫn máy tính; thu gọn khoảng cách thanh tìm kiếm và lưới 6 ô bộ lọc cho dễ nhìn và thao tác nhanh.
+- Bỏ các số thứ tự phía trước tên bậc trong danh sách chọn **Phẩm** và **Cảnh giới**, giúp hiển thị gọn gàng, tự nhiên hơn.
+- Việt hóa đầy đủ nhãn loại **Bộ phận khôi lỗi** thay cho tên tiếng Anh còn sót.
+- Gỡ bỏ thanh **Tìm ở đâu** và nút **Chi tiết** dư thừa phía dưới danh sách vật phẩm (bấm trực tiếp vào từng món đã mở sẵn thẻ chi tiết đầy đủ).
+- Sửa triệt để tra cứu nguồn gốc và bộ trang bị trong **Bách Bảo Giám**: quét đầy đủ bộ trang bị, đan phương, bảng rơi đồ, bí cảnh, yêu thú, cơ duyên, chuỗi sự kiện, xuất thân, nghi thức, thành tựu và thế cục; nhận diện chuẩn **Bất diệt**, **Dị bảo / Sự kiện đặc biệt** cho Nghịch Thiên, **Di tích khôi lỗi** cho bộ phận khôi lỗi, cùng nguồn thực tế tại **Đấu giá**, **Phường thị / Tiệm thường**, **Thương hội / Đặt hàng** hoặc **Bí cảnh / Rơi quái**.
+
 ## v1.7.37 (2026-12-25)
 
 - Thu gọn chiều cao hộp thoại chi tiết vật phẩm để ôm vừa nội dung thay vì kéo dài hết màn hình, vẫn cuộn mượt khi vật phẩm nhiều thông tin.
