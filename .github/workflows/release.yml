@@ -11,6 +11,8 @@ on:
       - "img/**"
       - "map/**"
       - "CHANGELOG.md"
+    tags:
+      - "v*.*.*"
   workflow_dispatch:
 
 permissions:
@@ -61,10 +63,10 @@ jobs:
           print(f"Detected version: {version}")
           EOF
 
-      - name: Đóng gói bản phát hành sạch
+      - name: Đóng gói bản phát hành sạch (tách img/vat/ sang assets CDN)
         run: python scripts/pack_release.py --out dist
 
-      - name: Tạo / cập nhật GitHub Release & đính kèm gói zip
+      - name: Tạo / cập nhật GitHub Release & đính kèm gói zip + manifest
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.meta.outputs.version }}
@@ -74,12 +76,16 @@ jobs:
           files: |
             dist/nam_viet_tu_tien.zip
             dist/nam_viet_tu_tien.zip.sha256
+            dist/assets_manifest.json
 
       - name: Chuẩn bị thư mục xuất bản GitHub Pages
         run: |
-          mkdir -p _site
+          rm -rf _site
+          mkdir -p _site/assets/img/vat
           cp dist/nam_viet_tu_tien.zip _site/
           cp dist/nam_viet_tu_tien.zip.sha256 _site/
+          cp dist/assets/assets_manifest.json _site/assets/
+          cp -a dist/assets/img/vat/. _site/assets/img/vat/
           cat << 'EOF' > _site/index.html
           <!doctype html>
           <html lang="vi">
@@ -152,6 +158,7 @@ jobs:
               <div class="links">
                 <a class="btn" href="./nam_viet_tu_tien.zip" download>Tải nam_viet_tu_tien.zip</a>
                 <a href="./nam_viet_tu_tien.zip.sha256">SHA-256 Checksum</a>
+                <a href="./assets/assets_manifest.json">Assets Manifest</a>
                 <a href="https://github.com/yingchunbin/nam-viet-chau-map">Repository</a>
                 <a href="https://github.com/yingchunbin/nam-viet-chau-map/releases">GitHub Releases</a>
               </div>

@@ -341,7 +341,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.40', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.41', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -370,7 +370,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.40';
+    const ver = nvDiagState.version || '1.7.41';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -581,9 +581,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.40',
+      version: 'v1.7.41',
       date: '2026-12-25',
       open: true,
+      items: [
+        'Giảm mạnh dung lượng gói cập nhật (từ **~26,6 MiB xuống ~4,0 MiB**, tiết kiệm **85%**): tách riêng kho hình minh họa vật phẩm lên máy chủ ảnh, vẫn giữ nguyên toàn bộ bản đồ trong gói cài để mở lên có bản đồ ngay.',
+        'Đồng bộ ảnh tự động hoàn toàn ở nền: không cần bấm nút thủ công; lần sau cập nhật chỉ tự tải đúng ảnh mới hoặc ảnh vừa thay đổi, tự dọn ảnh cũ không còn dùng.',
+        'An toàn khi mất mạng hoặc dùng bản cài đầy đủ cũ (tự chuyển về ảnh sẵn có nếu chưa tải xong).'
+      ]
+    },
+    {
+      version: 'v1.7.40',
+      date: '2026-12-25',
+      open: false,
       items: [
         'Tối ưu mạnh độ mượt khi kéo và phóng to/thu nhỏ bản đồ: nướng cứng toàn bộ **1.590** chi tiết núi non, cây cối, san hô và di tích vào ảnh nền bản đồ ở cả 3 mức thu phóng, bỏ hẳn lớp vẽ động và hàng nghìn lượt kiểm tra khung hình.',
         'Giảm kích thước file mã mod gần **119 KB** và không còn phải tải rời **77** ảnh trang trí bản đồ lúc mở game.',
@@ -1205,7 +1215,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.40');
+      const MOD_VERSION = String(mod?.version || '1.7.41');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -23457,6 +23467,255 @@ const installReadyCorePatches = (tt, mod) => {
     });
 };
 
+// ── v1.7.41: Đồng bộ tự động ảnh vật phẩm img/vat/ (full + slim build) ──────
+const NV_ASSETS_BASE_URL = 'https://yingchunbin.github.io/nam-viet-chau-map/assets/';
+const NV_ASSETS_MANIFEST_URL = NV_ASSETS_BASE_URL + 'assets_manifest.json';
+const NV_ASSETS_CACHE_NAME = 'nv-assets-v1';
+const NV_ASSETS_CONCURRENCY = 6;
+
+const nvAssetBlobUrls = new Map();       // Map<normRelPath, blobUrl>
+const nvAssetManifestMap = new Map();    // Map<normRelPath, sha>
+const nvItemIconRelToIds = new Map();    // Map<normRelPath, string[]>
+const nvRemoteItemRelPaths = new Set();  // relPaths missing locally (slim build)
+let nvAssetSyncStarted = false;
+
+function nvNormalizeAssetPath(relPath) {
+  return String(relPath || '').trim().replace(/^\.?\/+/, '');
+}
+
+function nvBuildRemoteAssetUrl(relPath, sha) {
+  const norm = nvNormalizeAssetPath(relPath);
+  if (!norm) return '';
+  const base = `${NV_ASSETS_BASE_URL}${norm}`;
+  return sha ? `${base}?v=${encodeURIComponent(String(sha))}` : base;
+}
+
+function nvGetItemIconUrl(relPath, modRef, remoteOnly = false) {
+  const norm = nvNormalizeAssetPath(relPath);
+  if (!norm) return '';
+  if (!remoteOnly && typeof modRef?.assetUrl === 'function') {
+    const localUrl = modRef.assetUrl(norm);
+    if (localUrl) return localUrl;
+  }
+  const blobUrl = nvAssetBlobUrls.get(norm);
+  if (blobUrl) return blobUrl;
+  const sha = nvAssetManifestMap.get(norm);
+  if (sha) return nvBuildRemoteAssetUrl(norm, sha);
+  return `${NV_ASSETS_BASE_URL}${norm}`;
+}
+
+function nvRecordItemIconRel(relPath, itemId) {
+  const norm = nvNormalizeAssetPath(relPath);
+  if (!norm || !itemId) return;
+  let arr = nvItemIconRelToIds.get(norm);
+  if (!arr) {
+    arr = [];
+    nvItemIconRelToIds.set(norm, arr);
+  }
+  if (!arr.includes(itemId)) arr.push(itemId);
+}
+
+function nvApplyItemIconUrl(ttRef, relPath, url) {
+  if (!ttRef?.assets?.set || !url) return 0;
+  const norm = nvNormalizeAssetPath(relPath);
+  const ids = nvItemIconRelToIds.get(norm);
+  if (!ids || ids.length === 0) return 0;
+  const itemIconUrls = (ttRef.__nvItemIconUrls ??= Object.create(null));
+  let updated = 0;
+  for (const id of ids) {
+    ttRef.assets.set('item', id, url);
+    itemIconUrls[id] = url;
+    updated += 1;
+  }
+  return updated;
+}
+
+function nvDiffAssetCache(manifestFiles, cachedUrls, baseUrl = NV_ASSETS_BASE_URL) {
+  const expected = new Map();
+  if (Array.isArray(manifestFiles)) {
+    for (const entry of manifestFiles) {
+      if (!entry || typeof entry !== 'object') continue;
+      const norm = nvNormalizeAssetPath(entry.path);
+      const sha = entry.sha != null ? String(entry.sha).trim() : '';
+      if (!norm || !sha) continue;
+      const url = `${baseUrl}${norm}?v=${encodeURIComponent(sha)}`;
+      expected.set(url, { path: norm, sha, url });
+    }
+  }
+  const cachedSet = new Set();
+  const toDelete = [];
+  if (cachedUrls) {
+    for (const raw of cachedUrls) {
+      const u = typeof raw === 'string' ? raw : (raw?.url || '');
+      if (!u) continue;
+      if (u.startsWith(baseUrl) && !expected.has(u)) {
+        toDelete.push(u);
+      } else if (expected.has(u)) {
+        cachedSet.add(u);
+      }
+    }
+  }
+  const toReuse = [];
+  const toDownload = [];
+  for (const [url, item] of expected.entries()) {
+    if (cachedSet.has(url)) toReuse.push(item);
+    else toDownload.push(item);
+  }
+  return { expectedCount: expected.size, toDelete, toReuse, toDownload };
+}
+
+async function nvRunWithConcurrency(items, concurrency, worker) {
+  const list = Array.isArray(items) ? items : [];
+  const limit = Math.max(1, Number(concurrency) || 1);
+  let nextIdx = 0;
+  const workers = [];
+  const count = Math.min(limit, list.length);
+  for (let w = 0; w < count; w += 1) {
+    workers.push((async () => {
+      while (nextIdx < list.length) {
+        const idx = nextIdx;
+        nextIdx += 1;
+        await worker(list[idx], idx);
+      }
+    })());
+  }
+  await Promise.all(workers);
+}
+
+async function nvSyncRemoteAssets(ttRef, modRef, opts = {}) {
+  const result = { ok: false, skipped: false, deleted: 0, reused: 0, downloaded: 0, failed: 0, manifestCount: 0 };
+  try {
+    if (!opts.force && nvAssetSyncStarted) {
+      result.skipped = true;
+      return result;
+    }
+    nvAssetSyncStarted = true;
+    // Bản full đã có đủ img/vat/ cục bộ -> bỏ qua fetch nền trừ khi ép force (hoặc thiếu file)
+    if (!opts.force && nvRemoteItemRelPaths.size === 0) {
+      result.ok = true;
+      result.skipped = true;
+      return result;
+    }
+    const fetchFn = opts.fetchFn || (typeof fetch === 'function' ? fetch : null);
+    if (!fetchFn) {
+      result.skipped = true;
+      return result;
+    }
+    const manifestUrl = opts.manifestUrl || NV_ASSETS_MANIFEST_URL;
+    const baseUrl = opts.baseUrl || NV_ASSETS_BASE_URL;
+    const cacheName = opts.cacheName || NV_ASSETS_CACHE_NAME;
+    const concurrency = opts.concurrency || NV_ASSETS_CONCURRENCY;
+
+    const mRes = await fetchFn(manifestUrl, { cache: 'no-cache' });
+    if (!mRes || !mRes.ok) return result;
+    const data = await mRes.json();
+    if (!data || data.v !== 1 || !Array.isArray(data.files)) return result;
+
+    nvAssetManifestMap.clear();
+    const validFiles = [];
+    for (const entry of data.files) {
+      if (!entry || typeof entry !== 'object') continue;
+      const norm = nvNormalizeAssetPath(entry.path);
+      const sha = entry.sha != null ? String(entry.sha).trim() : '';
+      if (!norm || !sha) continue;
+      nvAssetManifestMap.set(norm, sha);
+      validFiles.push({ path: norm, sha });
+      // Đăng ký/cập nhật ngay URL ?v=<sha> cho item đang dùng đường dẫn remote
+      if (opts.force || nvRemoteItemRelPaths.has(norm)) {
+        const versionedUrl = `${baseUrl}${norm}?v=${encodeURIComponent(sha)}`;
+        nvApplyItemIconUrl(ttRef, norm, versionedUrl);
+      }
+    }
+    result.manifestCount = validFiles.length;
+
+    const cachesApi = opts.cachesApi !== undefined ? opts.cachesApi : (typeof caches !== 'undefined' ? caches : null);
+    const createObjectURL = opts.createObjectURL || (typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function' ? URL.createObjectURL.bind(URL) : null);
+    if (!cachesApi || typeof cachesApi.open !== 'function' || !createObjectURL) {
+      result.ok = true;
+      return result;
+    }
+
+    const cache = await cachesApi.open(cacheName);
+    const keys = await cache.keys();
+    const diff = nvDiffAssetCache(validFiles, keys, baseUrl);
+
+    for (const staleUrl of diff.toDelete) {
+      try {
+        await cache.delete(staleUrl);
+        result.deleted += 1;
+      } catch {}
+    }
+
+    for (const item of diff.toReuse) {
+      try {
+        const cachedRes = await cache.match(item.url);
+        if (!cachedRes) continue;
+        const blob = await cachedRes.blob();
+        const blobUrl = createObjectURL(blob);
+        nvAssetBlobUrls.set(item.path, blobUrl);
+        if (opts.force || nvRemoteItemRelPaths.has(item.path)) {
+          nvApplyItemIconUrl(ttRef, item.path, blobUrl);
+        }
+        result.reused += 1;
+      } catch {
+        result.failed += 1;
+      }
+    }
+
+    await nvRunWithConcurrency(diff.toDownload, concurrency, async (item) => {
+      try {
+        const res = await fetchFn(item.url);
+        if (!res || !res.ok) {
+          result.failed += 1;
+          return;
+        }
+        try {
+          await cache.put(item.url, typeof res.clone === 'function' ? res.clone() : res);
+        } catch {}
+        const blob = await res.blob();
+        const blobUrl = createObjectURL(blob);
+        nvAssetBlobUrls.set(item.path, blobUrl);
+        if (opts.force || nvRemoteItemRelPaths.has(item.path)) {
+          nvApplyItemIconUrl(ttRef, item.path, blobUrl);
+        }
+        result.downloaded += 1;
+      } catch {
+        result.failed += 1;
+      }
+    });
+
+    result.ok = true;
+    return result;
+  } catch {
+    return result;
+  }
+}
+
+try {
+  globalThis.__nvAssetSync = Object.freeze({
+    BASE_URL: NV_ASSETS_BASE_URL,
+    MANIFEST_URL: NV_ASSETS_MANIFEST_URL,
+    CACHE_NAME: NV_ASSETS_CACHE_NAME,
+    CONCURRENCY: NV_ASSETS_CONCURRENCY,
+    normalizePath: nvNormalizeAssetPath,
+    buildRemoteUrl: nvBuildRemoteAssetUrl,
+    getItemIconUrl: (relPath, modRef, remoteOnly) => nvGetItemIconUrl(relPath, modRef, remoteOnly),
+    diffCache: nvDiffAssetCache,
+    runWithConcurrency: nvRunWithConcurrency,
+    syncRemoteAssets: (ttRef, modRef, opts) => nvSyncRemoteAssets(ttRef, modRef, opts),
+    getBlobUrlCount: () => nvAssetBlobUrls.size,
+    getManifestCount: () => nvAssetManifestMap.size,
+    getRemoteRelCount: () => nvRemoteItemRelPaths.size,
+    _resetForTest: () => {
+      nvAssetBlobUrls.clear();
+      nvAssetManifestMap.clear();
+      nvItemIconRelToIds.clear();
+      nvRemoteItemRelPaths.clear();
+      nvAssetSyncStarted = false;
+    },
+  });
+} catch {}
+
 (window.tuTienMods ??= []).push({
   id: 'nam_viet',
   boot(tt, mod) {
@@ -23515,9 +23774,13 @@ const installReadyCorePatches = (tt, mod) => {
       // Bỏ qua nhóm rỗng; ảnh Công pháp / Pháp khí mở rộng sẽ đăng ký theo nhu cầu (lazy) về sau.
       for (const [fn, ids] of Object.entries(ITEM_ICON_GROUPS)) {
         if (!Array.isArray(ids) || ids.length === 0) continue;
-        const url = typeof mod.assetUrl === 'function' ? mod.assetUrl(`img/vat/${fn}`) : '';
+        const relPath = `img/vat/${fn}`;
+        const localUrl = typeof mod.assetUrl === 'function' ? mod.assetUrl(relPath) : '';
+        const url = localUrl || nvGetItemIconUrl(relPath, mod, true);
+        if (!localUrl) nvRemoteItemRelPaths.add(relPath);
         if (!url) continue;
         for (const id of ids) {
+          nvRecordItemIconRel(relPath, id);
           tt.assets.set('item', id, url);
           itemIconUrls[id] = url;
         }
@@ -23532,10 +23795,14 @@ const installReadyCorePatches = (tt, mod) => {
         if (!groups || typeof groups !== 'object') return;
         for (const [fn, ids] of Object.entries(groups)) {
           if (!Array.isArray(ids)) continue;
-          const url = typeof mod.assetUrl === 'function' ? mod.assetUrl(`img/vat/${fn}`) : '';
+          const relPath = `img/vat/${fn}`;
+          const localUrl = typeof mod.assetUrl === 'function' ? mod.assetUrl(relPath) : '';
+          const url = localUrl || nvGetItemIconUrl(relPath, mod, true);
+          if (!localUrl) nvRemoteItemRelPaths.add(relPath);
           if (!url) continue;
           for (const id of ids) {
             if (typeof id === 'string' && id.startsWith('item.nam_viet_hk_')) {
+              nvRecordItemIconRel(relPath, id);
               tt.assets.set('item', id, url);
               hkIconUrls[id] = url;
             }
@@ -24974,6 +25241,7 @@ const installReadyCorePatches = (tt, mod) => {
     try { setupNhanGioiModTab(tt, mod); } catch (err) { console.warn('[nam_viet] setupNhanGioiModTab error:', err); }
     try { setupGiangHoWorldChat(tt, mod); } catch {}
     try { setupItemCodex(tt, mod); } catch {}
+    setTimeout(() => { try { nvSyncRemoteAssets(tt, mod); } catch {} }, 1500);
     const dock = mod.ui.addDock({
       id: 'nam_viet_chau',
       title: 'Nam Việt Châu',

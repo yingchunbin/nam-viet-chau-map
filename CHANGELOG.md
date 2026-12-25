@@ -1,3 +1,10 @@
+## v1.7.41 (2026-12-25)
+
+- Giảm mạnh dung lượng gói cập nhật (từ **~26,6 MiB xuống ~4,0 MiB**, tiết kiệm **85%**): tách riêng kho hình minh họa vật phẩm lên máy chủ ảnh, vẫn giữ nguyên toàn bộ bản đồ trong gói cài để mở lên có bản đồ ngay.
+- Đồng bộ ảnh tự động hoàn toàn ở nền: không cần bấm nút thủ công; lần sau cập nhật chỉ tự tải đúng ảnh mới hoặc ảnh vừa thay đổi, tự dọn ảnh cũ không còn dùng.
+- An toàn khi mất mạng hoặc dùng bản cài đầy đủ cũ (tự chuyển về ảnh sẵn có nếu chưa tải xong).
+- Lưu ý trên máy tính: giải nén thẳng vào thư mục `mods`, đừng để nguyên tệp `.zip`.
+
 ## v1.7.40 (2026-12-25)
 
 - Tối ưu mạnh độ mượt khi kéo và phóng to/thu nhỏ bản đồ: nướng cứng toàn bộ **1.590** chi tiết núi non, cây cối, san hô và di tích vào ảnh nền bản đồ ở cả 3 mức thu phóng, bỏ hẳn lớp vẽ động và hàng nghìn lượt kiểm tra khung hình.

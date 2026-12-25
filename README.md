@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.40-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.41-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -34,7 +34,7 @@ Sau khi cài bằng đường dẫn này, mỗi khi có phiên bản mới bạn
 2. Nạp tệp `.zip` vào mục **Mods** của trò chơi (hoặc giải nén giữ nguyên 5 thư mục/tệp chính nằm cùng cấp).
 3. Bật bản mở rộng **Nam Việt Tu Tiên** và bắt đầu hành trình mới tại Nam Việt Châu.
 
-> Gói cài đặt gọn nhẹ, chỉ gồm dữ liệu và hình ảnh cần thiết cho bản đồ **Nam Việt Châu**.
+> Lưu ý trên máy tính: giải nén thẳng vào thư mục `mods`, đừng để file `.zip`. Gói cài đặt từ **v1.7.41** gọn nhẹ (~**4,0 MiB**, tiết kiệm **85%**): vẫn giữ nguyên toàn bộ bản đồ trong gói cài và tự động đồng bộ kho hình vật phẩm ở nền (an toàn khi mất mạng).
 
 ---
 
