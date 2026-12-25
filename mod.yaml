@@ -1,6 +1,6 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.7.41
+version: 1.7.42
 api_version: 1
 author: Nam Việt Modding
 description: |
@@ -14,6 +14,22 @@ options:
     type: bool
     default: true
     hint: Bật để truyền âm cùng đạo hữu qua Kênh Thế Giới. Tắt nếu muốn hành tẩu một mình.
+  - key: nv_theme
+    label: Giao diện Nam Việt
+    type: choice
+    default: mac_dinh
+    hint: Chọn phong cách giao diện Giấy Dó hoặc Sơn Mài Đêm. Tải lại trang để áp dụng.
+    choices:
+      - { value: mac_dinh, label: Mặc định game }
+      - { value: giay_do, label: Giấy Dó (sáng dịu) }
+      - { value: son_mai_dem, label: Sơn Mài Đêm (tối) }
+    files:
+      giay_do: [theme/giay_do.css]
+      son_mai_dem: [theme/son_mai_dem.css]
+
+styles:
+  - theme/giay_do.css
+  - theme/son_mai_dem.css
 
 realms:
   - id: luyen_hu

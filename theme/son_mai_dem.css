@@ -1,0 +1,200 @@
+/* Nam Việt Tu Tiên — Theme "Sơn Mài Đêm" (dark mode cổ phong, tương phản cao)
+   Tuân thủ API theme 0.3.5d: dùng --ui-* & [data-ui="..."], siêu nhẹ, 0 JS. */
+
+:root {
+  color-scheme: dark;
+  --ui-paper: #1C1613;
+  --ui-paper-rgb: 28, 22, 19;
+  --ui-surface: #261E1A;
+  --ui-surface-rgb: 38, 30, 26;
+  --ui-panel: rgba(28, 22, 19, 0.94);
+
+  --ui-ink: #EAE0CE;
+  --ui-ink-rgb: 234, 224, 206;
+  --ui-ink-soft: #B8A994;
+  --ui-ink-soft-rgb: 184, 169, 148;
+
+  --ui-accent: #C84B3B;
+  --ui-accent-rgb: 200, 75, 59;
+  --ui-gold: #D4A94E;
+  --ui-gold-rgb: 212, 169, 78;
+  --ui-jade: #5BA58B;
+  --ui-jade-rgb: 91, 165, 139;
+  --ui-orange: #D98548;
+  --ui-orange-rgb: 217, 133, 72;
+  --ui-rose: #D17A8F;
+  --ui-rose-rgb: 209, 122, 143;
+  --ui-muted: #938472;
+  --ui-muted-rgb: 147, 132, 114;
+
+  --ui-line: #4A3B31;
+  --ui-line-strong: #D4A94E;
+  --ui-line-inner: rgba(212, 169, 78, 0.24);
+}
+
+body {
+  background-color: var(--ui-paper);
+  color: var(--ui-ink);
+}
+
+/* Khung panel & popup — 9-slice Sơn Mài thếp vàng, giữ tranh nền (.co-tranh) */
+[data-ui="panel"],
+[data-ui="modal"],
+.hud-khung:not(.mod-screen) {
+  color: var(--ui-ink);
+  border-image: url('panel_son_mai.svg') 24 fill / 12px stretch;
+  outline: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.55);
+}
+
+[data-ui="panel"].co-tranh,
+[data-ui="modal"].co-tranh,
+.hud-khung.co-tranh:not(.mod-screen) {
+  border-image: url('panel_son_mai.svg') 24 / 12px stretch;
+}
+
+/* Tiêu đề panel */
+[data-ui="title"],
+.hud-khung h1 {
+  color: var(--ui-gold);
+  border-bottom-color: var(--ui-line);
+}
+
+/* Nút bấm sơn mài */
+[data-ui="button"],
+.btn-act:not(.nut-chinh, .btn-danger, .btn-ghost, .btn-link),
+button.nut-nho:not(.nut-info) {
+  color: var(--ui-ink);
+  border-image: url('btn_son_mai.svg') 12 fill / 6px stretch;
+  box-shadow: none;
+}
+
+[data-ui="button_primary"],
+.nut-chinh,
+.btn-act.nut-chinh {
+  background-color: var(--ui-accent);
+  background-image: linear-gradient(180deg, #D25544 0%, #A9392B 100%);
+  color: #F6EFE2;
+  border: 1px solid #E0A85B;
+  box-shadow: none;
+}
+
+[data-ui="button_danger"],
+.btn-act.btn-danger {
+  background-color: #9F291E;
+  color: #F6EFE2;
+  border: 1px solid #D96556;
+  box-shadow: none;
+}
+
+[data-ui="button_text"] {
+  color: var(--ui-gold);
+}
+
+@media (hover: hover) {
+  [data-ui="button"]:hover:not(:disabled),
+  [data-ui="button_primary"]:hover:not(:disabled),
+  [data-ui="button_danger"]:hover:not(:disabled),
+  [data-ui="tab"]:hover:not(:disabled) {
+    filter: brightness(1.12);
+  }
+}
+
+/* Tab */
+[data-ui="tab"] {
+  color: var(--ui-ink-soft);
+  border-color: var(--ui-line);
+  background-color: rgba(28, 22, 19, 0.72);
+}
+
+[data-ui="tab_active"] {
+  color: var(--ui-gold);
+  border-color: var(--ui-gold);
+  background-color: var(--ui-surface);
+  font-weight: 600;
+}
+
+/* Thanh tiến trình */
+[data-ui="bar"],
+.hud-thanh .vach,
+.ui-progress-vach {
+  background-color: rgba(234, 224, 206, 0.1);
+  border: 1px solid var(--ui-line);
+}
+
+[data-ui="bar_fill"],
+.hud-thanh .day,
+.ui-progress-day {
+  background-color: var(--ui-jade);
+}
+
+/* Tooltip */
+[data-ui="tooltip"],
+.ui-hover-tip {
+  background-color: var(--ui-surface);
+  color: var(--ui-ink);
+  border: 1px solid var(--ui-gold);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
+}
+
+/* Ô vật phẩm — giữ nền phẩm cấp gốc, chỉ chỉnh viền sơn mài */
+[data-ui="item_tile"],
+.bnv-o {
+  border-color: var(--ui-line);
+}
+
+/* Xử lý icon mực đen của game gốc để không bị chìm trên nền tối:
+   chỉ áp dụng cho icon đơn sắc / SVG ký hiệu, KHÔNG chạm vào ảnh chân dung, vật phẩm màu hay bản đồ */
+.hud-khung svg:not([data-color]),
+.hud-khung img[src*="/img/icon/"],
+.hud-khung img[src*="/img/ui/"] {
+  filter: invert(0.86) sepia(0.18) saturate(0.75) brightness(1.06);
+}
+
+/* Nếu mod/game đánh dấu icon nét mực bên trong ô riêng (.nv-icon-ink), lót nền ngà ấm dịu mắt */
+.nv-icon-ink {
+  background-color: #EAE0CE;
+  border: 1px solid #4A3B31;
+  border-radius: 4px;
+  padding: 2px;
+}
+
+/* Form control tương phản cao ở dark mode */
+input,
+select,
+textarea {
+  background-color: #16110E;
+  color: var(--ui-ink);
+  border-color: var(--ui-line);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--ui-muted);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1.5px solid var(--ui-gold);
+  border-color: var(--ui-gold);
+}
+
+/* Scrollbar đồng bộ sơn mài đêm */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ui-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ui-line);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ui-gold);
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Minimal Giấy Dó 9-slice button frame (slice: 12) -->
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="2" fill="#F4ECDC" stroke="#9A742B" stroke-width="1.2"/>
+  <rect x="3" y="3" width="42" height="42" rx="1" fill="none" stroke="#C9B89A" stroke-width="0.75"/>
+  <g fill="none" stroke="#8E2B20" stroke-width="1.2" stroke-opacity="0.55">
+    <path d="M1 8V1h7M47 8V1h-7M1 40v7h7M47 40v7h-7"/>
+  </g>
+</svg>

@@ -1,0 +1,179 @@
+/* Nam Việt Tu Tiên — Theme "Giấy Dó" (sáng dịu, tương phản cao)
+   Tuân thủ API theme 0.3.5d: dùng --ui-* & [data-ui="..."], siêu nhẹ, 0 JS. */
+
+:root {
+  color-scheme: light;
+  --ui-paper: #F4ECDC;
+  --ui-paper-rgb: 244, 236, 220;
+  --ui-surface: #FBF6EC;
+  --ui-surface-rgb: 251, 246, 236;
+  --ui-panel: rgba(244, 236, 220, 0.94);
+
+  --ui-ink: #2A2118;
+  --ui-ink-rgb: 42, 33, 24;
+  --ui-ink-soft: #5F5041;
+  --ui-ink-soft-rgb: 95, 80, 65;
+
+  --ui-accent: #8E2B20;
+  --ui-accent-rgb: 142, 43, 32;
+  --ui-gold: #9A742B;
+  --ui-gold-rgb: 154, 116, 43;
+  --ui-jade: #2E6D5A;
+  --ui-jade-rgb: 46, 109, 90;
+  --ui-orange: #B05A1F;
+  --ui-orange-rgb: 176, 90, 31;
+  --ui-rose: #9E3B52;
+  --ui-rose-rgb: 158, 59, 82;
+  --ui-muted: #7C6E5D;
+  --ui-muted-rgb: 124, 110, 93;
+
+  --ui-line: #C9B89A;
+  --ui-line-strong: #9A742B;
+  --ui-line-inner: rgba(154, 116, 43, 0.28);
+}
+
+body {
+  background-color: var(--ui-paper);
+  color: var(--ui-ink);
+}
+
+/* Khung panel & popup — 9-slice Đông Sơn nhẹ, giữ nguyên nền khi có tranh (.co-tranh) */
+[data-ui="panel"],
+[data-ui="modal"],
+.hud-khung:not(.mod-screen) {
+  color: var(--ui-ink);
+  border-image: url('panel_dong_son.svg') 24 fill / 12px stretch;
+  outline: none;
+  box-shadow: 0 3px 10px rgba(42, 33, 24, 0.14);
+}
+
+[data-ui="panel"].co-tranh,
+[data-ui="modal"].co-tranh,
+.hud-khung.co-tranh:not(.mod-screen) {
+  border-image: url('panel_dong_son.svg') 24 / 12px stretch;
+}
+
+/* Tiêu đề panel */
+[data-ui="title"],
+.hud-khung h1 {
+  color: var(--ui-accent);
+  border-bottom-color: var(--ui-line);
+}
+
+/* Nút bấm cổ phong */
+[data-ui="button"],
+.btn-act:not(.nut-chinh, .btn-danger, .btn-ghost, .btn-link),
+button.nut-nho:not(.nut-info) {
+  color: var(--ui-ink);
+  border-image: url('btn_giay_do.svg') 12 fill / 6px stretch;
+  box-shadow: none;
+}
+
+[data-ui="button_primary"],
+.nut-chinh,
+.btn-act.nut-chinh {
+  background-color: var(--ui-accent);
+  background-image: linear-gradient(180deg, #A23428 0%, #7E241A 100%);
+  color: #FBF6EC;
+  border: 1px solid #631B13;
+  box-shadow: none;
+}
+
+[data-ui="button_danger"],
+.btn-act.btn-danger {
+  background-color: #9E2419;
+  color: #FBF6EC;
+  border: 1px solid #6E170F;
+  box-shadow: none;
+}
+
+[data-ui="button_text"] {
+  color: var(--ui-accent);
+}
+
+@media (hover: hover) {
+  [data-ui="button"]:hover:not(:disabled),
+  [data-ui="button_primary"]:hover:not(:disabled),
+  [data-ui="button_danger"]:hover:not(:disabled),
+  [data-ui="tab"]:hover:not(:disabled) {
+    filter: brightness(0.96);
+  }
+}
+
+/* Tab */
+[data-ui="tab"] {
+  color: var(--ui-ink-soft);
+  border-color: var(--ui-line);
+  background-color: rgba(244, 236, 220, 0.72);
+}
+
+[data-ui="tab_active"] {
+  color: var(--ui-accent);
+  border-color: var(--ui-gold);
+  background-color: var(--ui-surface);
+  font-weight: 600;
+}
+
+/* Thanh tiến trình */
+[data-ui="bar"],
+.hud-thanh .vach,
+.ui-progress-vach {
+  background-color: rgba(42, 33, 24, 0.14);
+  border: 1px solid var(--ui-line);
+}
+
+[data-ui="bar_fill"],
+.hud-thanh .day,
+.ui-progress-day {
+  background-color: var(--ui-jade);
+}
+
+/* Tooltip */
+[data-ui="tooltip"],
+.ui-hover-tip {
+  background-color: var(--ui-surface);
+  color: var(--ui-ink);
+  border: 1px solid var(--ui-gold);
+  box-shadow: 0 4px 14px rgba(42, 33, 24, 0.22);
+}
+
+/* Ô vật phẩm — giữ nền phẩm cấp gốc, chỉ chỉnh viền thanh lịch */
+[data-ui="item_tile"],
+.bnv-o {
+  border-color: var(--ui-line);
+}
+
+/* Form control tương phản cao */
+input,
+select,
+textarea {
+  background-color: var(--ui-surface);
+  color: var(--ui-ink);
+  border-color: var(--ui-line);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1.5px solid var(--ui-gold);
+  border-color: var(--ui-gold);
+}
+
+/* Scrollbar gọn nhẹ đồng bộ giấy dó */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ui-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ui-line);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ui-gold);
+}

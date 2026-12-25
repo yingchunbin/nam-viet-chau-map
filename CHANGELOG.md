@@ -1,3 +1,9 @@
+## v1.7.42 (2026-12-25)
+
+- Thêm 3 chế độ giao diện trong tùy chọn mod: Mặc định, Giấy Dó (sáng dịu, nét mực ấm) và Sơn Mài Đêm (tối, dễ nhìn ban đêm), dùng họa tiết viền Đông Sơn & sơn mài cổ phong nhẹ, không gây lag.
+- Nâng cấp 6 ấn triện bản đồ cũ lên nét sắc hơn (128×128), bổ sung thêm 8 ấn triện mới (phường thị, quan ải, gia tộc, di tích, khoáng mạch, ẩn sĩ, sào huyệt, khu tà) và 6 nhãn địa danh tiếng Việt còn thiếu.
+- Bổ sung biểu tượng cho nốt 18 vật phẩm còn thiếu (12 đan dược, 6 linh kiện khôi lỗi), đạt đủ biểu tượng cho toàn bộ vật phẩm Nam Việt.
+
 ## v1.7.41 (2026-12-25)
 
 - Giảm mạnh dung lượng gói cập nhật (từ **~26,6 MiB xuống ~4,0 MiB**, tiết kiệm **85%**): tách riêng kho hình minh họa vật phẩm lên máy chủ ảnh, vẫn giữ nguyên toàn bộ bản đồ trong gói cài để mở lên có bản đồ ngay.

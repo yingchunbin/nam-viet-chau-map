@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path
 
 CORE_FILES = ("mod.yaml", "main.js")
-CORE_DIRS = ("content", "img", "map")
+CORE_DIRS = ("content", "img", "map", "theme")
 EXCLUDED_DIRS = {"specs", "reports", "tools", "planner", "__pycache__"}
 EXCLUDED_SUFFIXES = {".py", ".pyc", ".md"}
 SPLIT_PREFIX = "img/vat/"

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <!-- Giấy Dó & Đông Sơn 9-slice panel frame (slice: 24) -->
+  <rect x="0.5" y="0.5" width="95" height="95" rx="2" fill="#FBF6EC" stroke="#C9B89A" stroke-width="1"/>
+  <rect x="4.5" y="4.5" width="87" height="87" fill="none" stroke="#9A742B" stroke-width="1" stroke-opacity="0.55"/>
+  <rect x="7.5" y="7.5" width="81" height="81" fill="none" stroke="#C9B89A" stroke-width="0.75" stroke-opacity="0.65"/>
+  <!-- Corner antique brackets + Đông Sơn geometric notches -->
+  <g fill="none" stroke="#8E2B20" stroke-width="1.5" stroke-opacity="0.65">
+    <path d="M2 16V2h14M2 10h8V2"/>
+    <path d="M94 16V2H80M94 10h-8V2"/>
+    <path d="M2 80v14h14M2 86h8v8"/>
+    <path d="M94 80v14H80M94 86h-8v8"/>
+  </g>
+  <!-- Subtle Đông Sơn bronze-drum corner studs & chevron ticks -->
+  <g fill="#9A742B" fill-opacity="0.45">
+    <circle cx="13" cy="13" r="1.8"/>
+    <circle cx="83" cy="13" r="1.8"/>
+    <circle cx="13" cy="83" r="1.8"/>
+    <circle cx="83" cy="83" r="1.8"/>
+  </g>
+  <g fill="none" stroke="#9A742B" stroke-width="0.9" stroke-opacity="0.38">
+    <circle cx="13" cy="13" r="4.5" stroke-dasharray="1.5 1.5"/>
+    <circle cx="83" cy="13" r="4.5" stroke-dasharray="1.5 1.5"/>
+    <circle cx="13" cy="83" r="4.5" stroke-dasharray="1.5 1.5"/>
+    <circle cx="83" cy="83" r="4.5" stroke-dasharray="1.5 1.5"/>
+    <path d="M36 4.5l3-2 3 2M54 4.5l3-2 3 2M36 91.5l3 2 3-2M54 91.5l3 2 3-2"/>
+  </g>
+</svg>
