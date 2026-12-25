@@ -1,3 +1,9 @@
+## v1.7.40 (2026-12-25)
+
+- Tối ưu mạnh độ mượt khi kéo và phóng to/thu nhỏ bản đồ: nướng cứng toàn bộ **1.590** chi tiết núi non, cây cối, san hô và di tích vào ảnh nền bản đồ ở cả 3 mức thu phóng, bỏ hẳn lớp vẽ động và hàng nghìn lượt kiểm tra khung hình.
+- Giảm kích thước file mã mod gần **119 KB** và không còn phải tải rời **77** ảnh trang trí bản đồ lúc mở game.
+- Không ảnh hưởng dữ liệu save cũ, giữ nguyên toàn bộ vị trí địa danh, tông môn, vòng boss và đường dẫn đường.
+
 ## v1.7.39 (2026-12-25)
 
 - Tương thích đầy đủ bản cập nhật game **0.3.5d** và chuyển bộ lọc kệ tiệm sang cơ chế mở rộng chính thức của game, giảm số điểm can thiệp lõi xuống tối thiểu để giữ trọn cơ chế gốc khi game cập nhật.
