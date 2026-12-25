@@ -1,3 +1,11 @@
+## v1.7.37 (2026-12-25)
+
+- Thu gọn chiều cao hộp thoại chi tiết vật phẩm để ôm vừa nội dung thay vì kéo dài hết màn hình, vẫn cuộn mượt khi vật phẩm nhiều thông tin.
+- Chuyển **Bách Bảo Giám** vào hiển thị trực tiếp bên trong bảng **Thế cục** (cùng vị trí với các mục **Tất cả**, **Lễ hội**, **Boss Hoàng Kim**), không còn bật cửa sổ che nền riêng — chuyển qua lại giữa các mục tự nhiên và mượt mà hơn.
+- Sửa lại đúng tên các bậc **Phẩm cấp** trong bộ lọc và danh sách **Bách Bảo Giám**: bậc 8 là **Nghịch Thiên**, xóa bỏ bậc 9 không tồn tại, và chuẩn hóa **Hư phẩm**, **Đạo phẩm**, **Thượng Tiên phẩm**.
+- Làm sạch bộ lọc **Công dụng** trong **Bách Bảo Giám**: bỏ mục **Bản mệnh** không có vật phẩm, sửa mục **Thuộc bộ** để nhận đủ toàn bộ 137 vật phẩm thuộc 45 bộ trang bị, và thêm mục **Bất diệt** để lọc nhanh các vật mang qua kiếp.
+- Chuẩn hóa lại gợi ý **Tìm ở đâu** đúng theo luật trò chơi gốc: chỉ gắn **Chế tạo** cho món thực sự có công thức chế tạo, chặn tuyệt đối vật phẩm **Nghịch Thiên** và **Bất diệt** khỏi gợi ý **Tiệm thường** / **Đặt hàng** / **Đấu giá**, và chỉ hiển thị **Đấu giá** cho những vật phẩm thực sự đủ điều kiện lên sàn.
+
 ## v1.7.36 (2026-12-24)
 
 - Sửa dứt điểm lỗi thẻ chi tiết vật phẩm bị chìm phía sau bảng **Hồ Sơ** và **Bách Bảo Giám** khi bấm xem đồ, đồng thời đảm bảo mỗi lần mở món mới sẽ tự động đóng thẻ cũ để không bao giờ chồng nhiều hộp thoại lên nhau.

@@ -37,7 +37,7 @@
     dao: 'Đạo', dao_pham: 'Đạo',
     thuong_tien: 'Thượng Tiên', thuong_tien_pham: 'Thượng Tiên',
   };
-  const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Thần', 'Đạo', 'Thượng Tiên', 'Hư', 'Đạo', 'Thượng Tiên'];
+  const GRADE_NUM_SHORT = ['', 'Phàm', 'Hoàng', 'Huyền', 'Địa', 'Thiên', 'Tiên', 'Thần', 'Nghịch Thiên', '', 'Hư', 'Đạo', 'Thượng Tiên'];
   const gradeShortOf = (g) => {
     if (typeof g === 'number' && Number.isFinite(g)) {
       const idx = Math.floor(g);
@@ -55,7 +55,8 @@
   const gradeLabelOf = (g) => {
     const sh = gradeShortOf(g);
     if (!sh) return '';
-    return /phẩm$/i.test(sh) ? sh : `${sh} phẩm`;
+    if (sh === 'Nghịch Thiên' || /phẩm$/i.test(sh)) return sh;
+    return `${sh} phẩm`;
   };
   const GRADE_NUM_MAP = {
     pham: 1, pham_pham: 1,
@@ -329,7 +330,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.36', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.37', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -358,7 +359,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.36';
+    const ver = nvDiagState.version || '1.7.37';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -476,7 +477,7 @@
       dialog.className = 'hud-khung hud-popup ui-modal ui-modal-sm';
       dialog.setAttribute('role', 'dialog');
       dialog.setAttribute('aria-modal', 'true');
-      dialog.style.cssText = 'max-height:calc(100dvh - 48px);display:flex;flex-direction:column;';
+      dialog.style.cssText = 'height:auto;min-height:0;max-height:85vh;max-height:85dvh;display:flex;flex-direction:column;';
 
       const header = document.createElement('div');
       header.className = 'ui-modal-header';
@@ -493,7 +494,7 @@
 
       const body = document.createElement('div');
       body.className = 'ui-modal-body';
-      body.style.cssText = 'overflow-y:auto;-webkit-overflow-scrolling:touch;';
+      body.style.cssText = 'flex:0 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;';
       body.appendChild(card);
 
       if (statusText || note) {
@@ -569,9 +570,21 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.37',
+      date: '2026-12-25',
+      open: true,
+      items: [
+        'Thu gọn chiều cao hộp thoại chi tiết vật phẩm để ôm vừa nội dung thay vì kéo dài hết màn hình, vẫn cuộn mượt khi vật phẩm nhiều thông tin.',
+        'Chuyển Bách Bảo Giám vào hiển thị trực tiếp bên trong bảng Thế cục (cùng vị trí với các mục Tất cả, Lễ hội, Boss Hoàng Kim), không còn bật cửa sổ che nền riêng — chuyển qua lại giữa các mục tự nhiên và mượt mà hơn.',
+        'Sửa lại đúng tên các bậc Phẩm cấp trong bộ lọc và danh sách Bách Bảo Giám: bậc 8 là Nghịch Thiên, xóa bỏ bậc 9 không tồn tại, và chuẩn hóa Hư phẩm, Đạo phẩm, Thượng Tiên phẩm.',
+        'Làm sạch bộ lọc Công dụng trong Bách Bảo Giám: bỏ mục Bản mệnh không có vật phẩm, sửa mục Thuộc bộ để nhận đủ toàn bộ 137 vật phẩm thuộc 45 bộ trang bị, và thêm mục Bất diệt để lọc nhanh các vật mang qua kiếp.',
+        'Chuẩn hóa lại gợi ý Tìm ở đâu đúng theo luật trò chơi gốc: chỉ gắn Chế tạo cho món thực sự có công thức chế tạo, chặn tuyệt đối vật phẩm Nghịch Thiên và Bất diệt khỏi gợi ý Tiệm thường / Đặt hàng / Đấu giá, và chỉ hiển thị Đấu giá cho những vật phẩm thực sự đủ điều kiện lên sàn.'
+      ]
+    },
+    {
       version: 'v1.7.36',
       date: '2026-12-24',
-      open: true,
+      open: false,
       items: [
         'Sửa dứt điểm lỗi thẻ chi tiết vật phẩm bị chìm phía sau bảng Hồ Sơ và Bách Bảo Giám khi bấm xem đồ, đồng thời tự động đóng thẻ cũ khi mở món mới để không bao giờ chồng nhiều hộp thoại lên nhau.',
         'Đồng bộ màu chữ tên vật phẩm trên thẻ khoe đồ Kênh Thế giới và trong Bách Bảo Giám trùng khớp hoàn toàn với màu thưởng hoang dã và sự kiện của trò chơi gốc (từ Phàm phẩm tới Nghịch Thiên cầu vồng, rõ nét cả các bậc mở rộng).',
@@ -1146,7 +1159,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.36');
+      const MOD_VERSION = String(mod?.version || '1.7.37');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -10444,9 +10457,6 @@
     dao_pham: 11,
     tien_pham: 12,
   };
-  const NV_CODEX_CRAFT_TYPES = new Set([
-    'dan_duoc', 'phap_khi', 'phap_bao', 'tran_van', 'tran_ban', 'linh_phu', 'phu_luc', 'khoi_loi', 'thi',
-  ]);
   const NV_CODEX_CG_NAMES = [
     'Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa',
   ];
@@ -10456,7 +10466,7 @@
     CHUA_CHAN_TON: 4,
     DUONG_PHAM: 8,
     TANG_TU_VI: 16,
-    BAN_MENH: 32,
+    BAT_DIET: 32,
     THUOC_BO: 64,
   };
 
@@ -10508,6 +10518,46 @@
     const enemyMap = new Map();
     const eventMap = new Map();
     const lootToItems = new Map();
+    const setItemIds = new Set();
+    const scanSets = (col) => {
+      for (const [, sdef] of nvCodexEntries(col)) {
+        if (!sdef || typeof sdef !== 'object' || !Array.isArray(sdef.mon)) continue;
+        for (let m = 0; m < sdef.mon.length; m++) {
+          const mid = sdef.mon[m];
+          if (typeof mid === 'string' && mid) {
+            setItemIds.add(mid);
+            setItemIds.add(mid.split('~')[0]);
+          }
+        }
+      }
+    };
+    try { scanSets(content?.sets); } catch {}
+    try { scanSets(content?.bo); } catch {}
+
+    const recipeOutputs = new Set();
+    const addRecipeOut = (val) => {
+      if (!val) return;
+      if (typeof val === 'string') {
+        recipeOutputs.add(val);
+        recipeOutputs.add(val.split('~')[0]);
+      } else if (typeof val === 'object') {
+        addRecipeOut(val.id);
+        addRecipeOut(val.item);
+        addRecipeOut(val.itemId);
+      }
+    };
+    try {
+      for (const [, rdef] of nvCodexEntries(content?.recipes)) {
+        if (!rdef || typeof rdef !== 'object') continue;
+        addRecipeOut(rdef.ket_qua);
+        addRecipeOut(rdef.output);
+        addRecipeOut(rdef.item);
+        addRecipeOut(rdef.itemId);
+      }
+    } catch {}
+
+    const topAuctionIds = new Set(Array.isArray(h.NV_TOP_AUCTION_IDS) ? h.NV_TOP_AUCTION_IDS : []);
+    const topAuctionRareId = String(h.NV_TOP_AUCTION_RARE_ID || '');
     const addSrc = (map, itemId, label) => {
       if (!itemId || !label) return;
       const key = String(itemId);
@@ -10627,8 +10677,8 @@
       if (tags.includes('pha_binh_canh')) flags |= NV_CODEX_FLAG.PHA_BINH_CANH;
       if (tags.includes('chua_chan_ton') || tags.includes('heal_breakthrough_scar')) flags |= NV_CODEX_FLAG.CHUA_CHAN_TON;
       if (tags.includes('duong_pham')) flags |= NV_CODEX_FLAG.DUONG_PHAM;
-      if (def.ban_menh || tags.includes('ban_menh') || loai === 'phap_bao') flags |= NV_CODEX_FLAG.BAN_MENH;
-      if (def.bo || def.set || tags.includes('bo')) flags |= NV_CODEX_FLAG.THUOC_BO;
+      if (def.theo_kiep) flags |= NV_CODEX_FLAG.BAT_DIET;
+      if (setItemIds.has(id) || setItemIds.has(baseId) || def.bo || def.set || tags.includes('bo')) flags |= NV_CODEX_FLAG.THUOC_BO;
       for (let j = 0; j < dung.length; j++) {
         const d = dung[j];
         if (!d || typeof d !== 'object') continue;
@@ -10639,18 +10689,36 @@
         if ('dot_pha' in d) flags |= NV_CODEX_FLAG.DOT_PHA;
       }
 
+      const isImmortal = Boolean(def.theo_kiep);
+      const isNghichThien = grade12 === 8;
+      const isNoMarket = isImmortal || isNghichThien;
+      const isTopNamedAuction = (topAuctionRareId && (id === topAuctionRareId || baseId === topAuctionRareId))
+        || topAuctionIds.has(id)
+        || topAuctionIds.has(baseId);
+      const isSpecialOrQuest = tags.some((t) => t === 'nhiem_vu' || t === 'quest' || t === 'chi_khai_bao' || t === 'su_kien' || t === 'khong_ban');
+      const isAuctionEligible = !isNoMarket && (
+        isTopNamedAuction
+        || (grade12 <= 6 && !isSpecialOrQuest)
+        || (grade12 === 7 && (loai === 'cong_phap' || loai === 'phap_khi' || loai === 'dot_pha') && !tags.includes('chi_luyen'))
+        || (grade12 >= 10 && hasExtAuction(def))
+      );
+
       const srcList = [];
-      if (!isBlockedShop(def, id)) srcList.push('Tiệm thường');
-      if (hasExtAuction(def) || grade12 >= 6 || cg >= 6) srcList.push('Đấu giá');
+      if (isImmortal) srcList.push('Bất diệt');
+      if (!isNoMarket && !isBlockedShop(def, id)) srcList.push('Tiệm thường');
+      if (isAuctionEligible) srcList.push('Đấu giá');
       const bc = biCanhMap.get(id) || biCanhMap.get(baseId);
       if (bc && bc.length) srcList.push(`Bí cảnh: ${bc.join(', ')}`);
       const en = enemyMap.get(id) || enemyMap.get(baseId);
       if (en && en.length) srcList.push(`Rơi quái/Boss: ${en.join(', ')}`);
       const ev = eventMap.get(id) || eventMap.get(baseId);
       if (ev && ev.length) srcList.push('Cơ duyên / Sự kiện');
-      if (flags & NV_CODEX_FLAG.BAN_MENH) srcList.push('Bản mệnh');
-      if (NV_CODEX_CRAFT_TYPES.has(loai)) srcList.push('Thử / Chế tạo');
-      if (!srcList.length) srcList.push('Khám phá / Kỳ ngộ');
+      if (recipeOutputs.has(id) || recipeOutputs.has(baseId)) srcList.push('Chế tạo');
+      if (!srcList.length) {
+        srcList.push(isNghichThien ? 'Sự kiện đặc biệt / Cơ duyên' : 'Chưa rõ nguồn');
+      } else if (isImmortal && srcList.length === 1) {
+        srcList.push('Sự kiện đặc biệt / Cơ duyên');
+      }
 
       const srcShort = srcList.slice(0, 2);
       const srcHint = srcList.join(' · ');
@@ -10693,28 +10761,28 @@
       st.id = STYLE_ID;
       st.textContent = `
         #nv-codex-overlay {
-          position: fixed;
-          inset: 0;
-          z-index: 44;
+          position: static;
+          inset: auto;
+          padding: 0;
+          background: none;
+          flex: 1 1 auto;
+          min-height: 0;
           display: none;
-          align-items: center;
-          justify-content: center;
-          padding: 12px;
-          background: rgba(24, 18, 12, 0.58);
+          flex-direction: column;
           pointer-events: auto !important;
         }
         #nv-codex-overlay.open { display: flex; }
         .nv-codex-card {
-          width: min(760px, 100%);
-          max-height: 88vh;
+          width: 100%;
+          max-height: min(60vh, 560px);
           display: flex;
           flex-direction: column;
           overflow: hidden;
-          background: #f5efe2;
+          background: transparent;
           color: #2b2319;
-          border: 1.5px solid #6b4e31;
-          border-radius: 10px;
-          box-shadow: 0 18px 46px rgba(0,0,0,0.44);
+          border: none;
+          border-radius: 0;
+          box-shadow: none;
           font-family: inherit;
         }
         .nv-codex-head {
@@ -10967,8 +11035,7 @@
           font-size: 13px;
         }
         @media (max-width: 520px) {
-          #nv-codex-overlay { padding: 8px; }
-          .nv-codex-card { max-height: calc(100dvh - 110px); }
+          .nv-codex-card { max-height: min(60dvh, 520px); }
           .nv-codex-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
           .nv-codex-tags { max-width: 38%; }
         }
@@ -11005,10 +11072,12 @@
       if (!wbTab) return;
       const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])'));
       const sampleInactive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'false' || b.getAttribute('aria-pressed') === 'false') || nativeBtns[0];
-      if (sampleInactive && btn.className !== sampleInactive.className) {
-        btn.className = sampleInactive.className;
+      if (!overlay.classList.contains('open')) {
+        if (sampleInactive && btn.className !== sampleInactive.className) {
+          btn.className = sampleInactive.className;
+        }
+        btn.setAttribute('aria-selected', 'false');
       }
-      btn.setAttribute('aria-selected', 'false');
       const existing = tabBar.querySelectorAll('#nv-codex-btn, button[data-nv-codex-tab]');
       for (let i = 0; i < existing.length; i++) {
         if (existing[i] !== btn) existing[i].remove();
@@ -11021,20 +11090,12 @@
 
     const overlay = document.createElement('div');
     overlay.id = 'nv-codex-overlay';
-    overlay.setAttribute('role', 'dialog');
-    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('role', 'region');
     overlay.setAttribute('aria-label', 'Bách Bảo Giám');
 
     const DD_ARROW_SVG = '<svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>';
     overlay.innerHTML = `
-      <div class="nv-codex-card hud-khung">
-        <div class="nv-codex-head">
-          <div>
-            <div class="nv-codex-title">Bách Bảo Giám</div>
-            <div class="nv-codex-sub">Tra cứu nhanh toàn bộ vật phẩm & nơi tìm</div>
-          </div>
-          <button type="button" class="nv-codex-close" aria-label="Đóng">×</button>
-        </div>
+      <div class="nv-codex-card">
         <div class="nv-codex-controls">
           <div class="nv-codex-search-row">
             <div class="nv-codex-search-wrap">
@@ -11071,8 +11132,6 @@
         </div>
       </div>
     `;
-    document.body.appendChild(overlay);
-
     const closeBtn = overlay.querySelector('.nv-codex-close');
     const searchInput = overlay.querySelector('.nv-codex-search');
     const clearQBtn = overlay.querySelector('.nv-codex-clear-q');
@@ -11218,11 +11277,10 @@
         { value: '5', label: '5 · Thiên phẩm' },
         { value: '6', label: '6 · Tiên phẩm' },
         { value: '7', label: '7 · Thần phẩm' },
-        { value: '8', label: '8 · Đạo phẩm' },
-        { value: '9', label: '9 · Thượng Tiên' },
+        { value: '8', label: '8 · Nghịch Thiên' },
         { value: '10', label: '10 · Hư phẩm' },
-        { value: '11', label: '11 · Đạo phẩm (cao)' },
-        { value: '12', label: '12 · Thượng Tiên (cao)' },
+        { value: '11', label: '11 · Đạo phẩm' },
+        { value: '12', label: '12 · Thượng Tiên phẩm' },
       ],
       '',
       () => applyFilters()
@@ -11259,7 +11317,7 @@
         { value: 'chua_chan_ton', label: 'Chữa chấn tổn' },
         { value: 'duong_pham', label: 'Dưỡng phẩm' },
         { value: 'tang_tu_vi', label: 'Tăng tu vi' },
-        { value: 'ban_menh', label: 'Bản mệnh' },
+        { value: 'bat_diet', label: 'Bất diệt' },
         { value: 'thuoc_bo', label: 'Thuộc bộ' },
       ],
       '',
@@ -11284,7 +11342,7 @@
       chua_chan_ton: NV_CODEX_FLAG.CHUA_CHAN_TON,
       duong_pham: NV_CODEX_FLAG.DUONG_PHAM,
       tang_tu_vi: NV_CODEX_FLAG.TANG_TU_VI,
-      ban_menh: NV_CODEX_FLAG.BAN_MENH,
+      bat_diet: NV_CODEX_FLAG.BAT_DIET,
       thuoc_bo: NV_CODEX_FLAG.THUOC_BO,
     };
 
@@ -11377,7 +11435,7 @@
         nm.textContent = it.name;
         const info = document.createElement('div');
         info.className = 'nv-codex-info';
-        const phamLbl = gradeShortOf(it.grade12) ? `${gradeShortOf(it.grade12)} phẩm` : `P${it.grade12}`;
+        const phamLbl = gradeLabelOf(it.grade12) || `P${it.grade12}`;
         const cgLbl = NV_CODEX_CG_NAMES[it.cg] || `CG ${it.cg}`;
         const priceLbl = it.gia > 0 ? ` · ${it.gia.toLocaleString('vi-VN')} LT` : '';
         info.textContent = `${phamLbl} · ${it.loaiLabel} · ${cgLbl}${priceLbl}`;
@@ -11450,17 +11508,19 @@
       overlay.classList.add('open');
       ensureIndex();
       applyFilters();
-      try { searchInput.focus(); } catch {}
     };
+    if (tt && typeof tt === 'object') {
+      tt.__nvCodexApi = {
+        overlay,
+        open: openCodex,
+        close: closeCodex,
+        isOpen: () => overlay.classList.contains('open'),
+      };
+    }
 
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      if (overlay.classList.contains('open')) closeCodex();
-      else openCodex();
-    });
-    closeBtn.addEventListener('click', closeCodex);
-    overlay.addEventListener('click', (e) => {
-      if (e.target === overlay) closeCodex();
+    if (closeBtn) closeBtn.addEventListener('click', () => {
+      closeCodex();
+      tt?.__nvCloseCodexTab?.();
     });
     searchInput.addEventListener('input', () => {
       clearQBtn.classList.toggle('show', searchInput.value.length > 0);
@@ -11512,6 +11572,7 @@
       if (!selectedEntry) return;
       if (tt?.__nvIsOwningItem?.(selectedEntry.id)) {
         closeCodex();
+        tt?.__nvCloseCodexTab?.();
         tt.__nvShareItemToChat?.(selectedEntry.id);
       }
     });
@@ -22653,6 +22714,7 @@ const installReadyCorePatches = (tt, mod) => {
       if (!it || typeof it !== 'object') return false;
       const pc = nvPhamCapNum(it.pham_cap);
       const cg = Number(it.canh_gioi ?? 0);
+      if (it.theo_kiep || pc === 8) return true;
       if (Number.isFinite(pc) && pc >= 6) return true;
       if (Number.isFinite(cg) && cg >= 6) return true;
       const tags = Array.isArray(it.tag) ? it.tag : [];
@@ -22676,7 +22738,7 @@ const installReadyCorePatches = (tt, mod) => {
       return dung.some((d) => d && typeof d === 'object' && ('pha_binh_canh' in d || 'duong_pham' in d || 'heal' in d || 'heal_breakthrough_scar' in d || 'heal_cell' in d));
     };
     if (tt && typeof tt === 'object') {
-      tt.__nvCodexHelpers = { NV_GRADE_NAME_MAP, nvPhamCapNum, isBlockedFromRegularShop, hasExtendedAuctionTag };
+      tt.__nvCodexHelpers = { NV_GRADE_NAME_MAP, nvPhamCapNum, isBlockedFromRegularShop, hasExtendedAuctionTag, NV_TOP_AUCTION_IDS, NV_TOP_AUCTION_RARE_ID };
     }
     patchCore('core/encounter/shop/market', 'shelfPool', (orig) => (...args) => {
       const res = orig(...args);
@@ -22712,8 +22774,7 @@ const installReadyCorePatches = (tt, mod) => {
       const extPool = [];
       for (const it of itemsMap.values()) {
         if (!it || !it.id || used.has(it.id) || isHkItemId(it.id)) continue;
-        const tags = Array.isArray(it.tag) ? it.tag : [];
-        if (tags.includes('bat_diet')) continue;
+        if (it.theo_kiep) continue;
         const pc = nvPhamCapNum(it.pham_cap);
         const cg = Number(it.canh_gioi ?? 0);
         const isNamed = NV_TOP_AUCTION_IDS.includes(it.id);
@@ -25196,7 +25257,7 @@ const installReadyCorePatches = (tt, mod) => {
           if (now - lastOverlayCheck < 1000) return cachedOverlayOpen;
           lastOverlayCheck = now;
           cachedOverlayOpen = document.querySelector(
-            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open, #nv-gh-item-tip.open, #nv-codex-overlay.open'
+            '[role="dialog"], #nv-gh-panel.open, #nv-bt-overlay.open, #nv-gh-trade.open, #nv-gh-inspect.open, #nv-item-tip-overlay.open, #nv-gh-item-tip.open'
           ) !== null;
           return cachedOverlayOpen;
         };
@@ -25752,20 +25813,29 @@ const installReadyCorePatches = (tt, mod) => {
 
     // --- Tab Boss Hoàng Kim trong mục Thế cục (kế bên Lễ hội) ---
     if (typeof document !== 'undefined') {
-      let bossTabActive = false;
+      let theCucTab = 'native'; // 'native' | 'boss' | 'codex'
       let isSyncingTheCuc = false;
       let lastTheCucSig = '';
+      if (tt && typeof tt === 'object') {
+        tt.__nvCloseCodexTab = () => {
+          if (theCucTab === 'codex') {
+            theCucTab = 'native';
+            syncTheCucBossTab();
+          }
+        };
+      }
       const syncTheCucBossTab = () => {
         if (isSyncingTheCuc) return;
         const panel = document.querySelector('.hud-the-cuc');
         if (!panel) {
-          bossTabActive = false;
+          theCucTab = 'native';
           lastTheCucSig = '';
+          try { tt?.__nvCodexApi?.close?.(); } catch {}
           return;
         }
         const st0 = safeState(tt);
         const bosses0 = getActiveBosses(st0?.run?.modData?.nam_viet?.worldBoss);
-        const sig = `${bossTabActive ? '1' : '0'}|${bosses0.map((b) => `${b.enemyId}@${b.slotId}`).join(',')}|${panel.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])').length}`;
+        const sig = `${theCucTab}|${bosses0.map((b) => `${b.enemyId}@${b.slotId}`).join(',')}|${panel.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])').length}`;
         if (sig === lastTheCucSig && panel.querySelector('button[data-nv-wb-tab]') && panel.querySelector('button[data-nv-codex-tab]')) return;
         isSyncingTheCuc = true;
         try {
@@ -25791,7 +25861,7 @@ const installReadyCorePatches = (tt, mod) => {
           if (!nb.dataset.nvWbBound) {
             nb.dataset.nvWbBound = '1';
             nb.addEventListener('click', () => {
-              bossTabActive = false;
+              theCucTab = 'native';
               setTimeout(syncTheCucBossTab, 0);
             });
           }
@@ -25805,34 +25875,75 @@ const installReadyCorePatches = (tt, mod) => {
           const sample = nativeBtns[nativeBtns.length - 1];
           if (sample) wbTab.className = sample.className;
           wbTab.addEventListener('click', () => {
-            bossTabActive = true;
+            theCucTab = 'boss';
             syncTheCucBossTab();
           });
           tabBar.appendChild(wbTab);
         }
         try { tt.__nvMountCodexBtn?.(); } catch {}
+        const codexTab = tabBar.querySelector('button[data-nv-codex-tab]');
+        if (codexTab && !codexTab.dataset.nvCodexBound) {
+          codexTab.dataset.nvCodexBound = '1';
+          codexTab.addEventListener('click', (e) => {
+            e.stopPropagation();
+            theCucTab = 'codex';
+            syncTheCucBossTab();
+          });
+        }
 
         const sampleInactive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'false' || b.getAttribute('aria-pressed') === 'false') || nativeBtns[0];
         const sampleActive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'true' || b.getAttribute('aria-pressed') === 'true');
         wbTab.textContent = `Boss Hoàng Kim · ${bosses.length}`;
 
-        let bossList = panel.querySelector(':scope > .nv-the-cuc-boss-cuon');
-        if (bossTabActive) {
-          if (sampleActive) {
-            wbTab.className = sampleActive.className;
-            for (const nb of nativeBtns) {
-              if (nb === sampleActive && sampleInactive) {
-                nb.dataset.nvPrevClass = nb.className;
-                nb.className = sampleInactive.className;
-                nb.setAttribute('aria-selected', 'false');
-              }
+        const setTabVisual = (tabEl, active) => {
+          if (!tabEl) return;
+          if (active) {
+            if (sampleActive) {
+              tabEl.className = sampleActive.className;
+              tabEl.style.fontWeight = '';
+              tabEl.style.color = '';
+            } else {
+              tabEl.style.fontWeight = '700';
+              tabEl.style.color = '#7a1f1a';
             }
+            tabEl.setAttribute('aria-selected', 'true');
           } else {
-            wbTab.style.fontWeight = '700';
-            wbTab.style.color = '#7a1f1a';
+            if (sampleInactive) tabEl.className = sampleInactive.className;
+            tabEl.style.fontWeight = '';
+            tabEl.style.color = '';
+            tabEl.setAttribute('aria-selected', 'false');
           }
-          wbTab.setAttribute('aria-selected', 'true');
+        };
+        const muteNativeTabs = () => {
+          if (!sampleActive || !sampleInactive) return;
+          for (const nb of nativeBtns) {
+            if (nb === sampleActive) {
+              nb.dataset.nvPrevClass = nb.className;
+              nb.className = sampleInactive.className;
+              nb.setAttribute('aria-selected', 'false');
+            }
+          }
+        };
+        const restoreNativeTabs = () => {
+          for (const nb of nativeBtns) {
+            if (nb.dataset.nvPrevClass) {
+              nb.className = nb.dataset.nvPrevClass;
+              delete nb.dataset.nvPrevClass;
+              nb.setAttribute('aria-selected', 'true');
+            }
+          }
+        };
+
+        let bossList = panel.querySelector(':scope > .nv-the-cuc-boss-cuon');
+        const codexApi = tt?.__nvCodexApi;
+        const codexOverlay = codexApi?.overlay || null;
+
+        if (theCucTab === 'boss') {
+          muteNativeTabs();
+          setTabVisual(wbTab, true);
+          setTabVisual(codexTab, false);
           cuon.style.display = 'none';
+          try { codexApi?.close?.(); } catch {}
           if (!bossList) {
             bossList = document.createElement('div');
             bossList.className = 'cuon nv-the-cuc-boss-cuon';
@@ -25843,45 +25954,47 @@ const installReadyCorePatches = (tt, mod) => {
           if (bossList.dataset.nvSig !== bossListSig) {
             bossList.dataset.nvSig = bossListSig;
             bossList.innerHTML = '';
-          if (!bosses.length) {
-            const empty = document.createElement('div');
-            empty.className = 'hud-phu';
-            empty.textContent = 'Hiện chưa có Boss Hoàng Kim nào xuất thế.';
-            bossList.appendChild(empty);
-          } else {
-            for (const b of bosses) {
-              const row = document.createElement('div');
-              row.className = 'hud-the-cuc-dong';
-              const ten = document.createElement('span');
-              ten.className = 'ten';
-              const strong = document.createElement('b');
-              strong.textContent = b.ten;
-              ten.appendChild(strong);
-              const loc = document.createElement('span');
-              loc.className = 'hud-phu';
-              loc.textContent = b.vungTen
-                ? `Xuất hiện tại ${b.diaDanhTen}, vùng ${b.vungTen}`
-                : `Xuất hiện tại ${b.diaDanhTen}`;
-              row.appendChild(ten);
-              row.appendChild(loc);
-              bossList.appendChild(row);
+            if (!bosses.length) {
+              const empty = document.createElement('div');
+              empty.className = 'hud-phu';
+              empty.textContent = 'Hiện chưa có Boss Hoàng Kim nào xuất thế.';
+              bossList.appendChild(empty);
+            } else {
+              for (const b of bosses) {
+                const row = document.createElement('div');
+                row.className = 'hud-the-cuc-dong';
+                const ten = document.createElement('span');
+                ten.className = 'ten';
+                const strong = document.createElement('b');
+                strong.textContent = b.ten;
+                ten.appendChild(strong);
+                const loc = document.createElement('span');
+                loc.className = 'hud-phu';
+                loc.textContent = b.vungTen
+                  ? `Xuất hiện tại ${b.diaDanhTen}, vùng ${b.vungTen}`
+                  : `Xuất hiện tại ${b.diaDanhTen}`;
+                row.appendChild(ten);
+                row.appendChild(loc);
+                bossList.appendChild(row);
+              }
             }
           }
-          }
+        } else if (theCucTab === 'codex' && codexOverlay) {
+          muteNativeTabs();
+          setTabVisual(wbTab, false);
+          setTabVisual(codexTab, true);
+          cuon.style.display = 'none';
+          if (bossList) bossList.style.display = 'none';
+          if (codexOverlay.parentNode !== panel) panel.appendChild(codexOverlay);
+          try { codexApi.open(); } catch {}
         } else {
-          if (sampleInactive) wbTab.className = sampleInactive.className;
-          wbTab.style.fontWeight = '';
-          wbTab.style.color = '';
-          wbTab.setAttribute('aria-selected', 'false');
-          for (const nb of nativeBtns) {
-            if (nb.dataset.nvPrevClass) {
-              nb.className = nb.dataset.nvPrevClass;
-              delete nb.dataset.nvPrevClass;
-              nb.setAttribute('aria-selected', 'true');
-            }
-          }
+          if (theCucTab === 'codex') theCucTab = 'native';
+          setTabVisual(wbTab, false);
+          setTabVisual(codexTab, false);
+          restoreNativeTabs();
           cuon.style.display = '';
           if (bossList) bossList.style.display = 'none';
+          try { codexApi?.close?.(); } catch {}
         }
         } finally {
           isSyncingTheCuc = false;
