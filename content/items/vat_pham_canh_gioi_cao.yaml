@@ -3519,7 +3519,7 @@
   loai: tran_van
   pham_cap: 12
   mang:
-    dac_tinh: dong_tam
+    dac_tinh: ket_tran
   gia: 391000
   mo_ta: Tiên văn đồng bộ hóa thần thức giữa chủ nhân và khôi lỗi đạt tới mức hoàn mỹ. [Vật phẩm Mod Nam Việt]
 - id: item.nam_viet_tv_hoang_sa_hai_trieu_van

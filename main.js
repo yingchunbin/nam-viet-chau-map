@@ -23,6 +23,16 @@
     return FALLBACK_REALM_NAMES[idx] ?? `Cảnh giới ${idx}`;
   };
 
+  const nvBaseId = (id, ttApi) => {
+    if (!id) return '';
+    const s = String(id);
+    const api = ttApi ?? globalThis.tuTien;
+    try {
+      if (typeof api?.itemBase === 'function') return String(api.itemBase(s) ?? s.split('~')[0]);
+    } catch {}
+    return s.split('~')[0];
+  };
+
   const GRADE_SHORT = {
     pham: 'Phàm', pham_pham: 'Phàm',
     hoang: 'Hoàng', hoang_pham: 'Hoàng',
@@ -331,7 +341,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.38', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.39', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -360,7 +370,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.38';
+    const ver = nvDiagState.version || '1.7.39';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -571,9 +581,22 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.38',
+      version: 'v1.7.39',
       date: '2026-12-25',
       open: true,
+      items: [
+        'Tương thích đầy đủ bản cập nhật game **0.3.5d** và chuyển bộ lọc kệ tiệm sang cơ chế mở rộng chính thức của game, giảm số điểm can thiệp lõi xuống tối thiểu để giữ trọn cơ chế gốc khi game cập nhật.',
+        'Sửa lỗi gợi ý vào Phòng trọ / động phủ khi chưa vào bên trong lúc bế quan.',
+        'Chuẩn hóa nhận diện vật phẩm gốc để không bị lệch khi vật phẩm bán ở tiệm có gắn hậu tố phẩm chất.',
+        'Khôi phục đầy đủ hiệu ứng giá thuốc và linh thảo của **Đại Hạn**, đồng thời khôi phục thông tin gia thế và phân nhánh nữ cho 10 xuất thân gốc.',
+        'Đổi phần bổ sung họ tông môn sang kế thừa an toàn từ bảng họ gốc của game.',
+        'Dọn phần giao diện cũ không còn sử dụng trong **Bách Bảo Giám**.'
+      ]
+    },
+    {
+      version: 'v1.7.38',
+      date: '2026-12-25',
+      open: false,
       items: [
         'Mở rộng chiều cao và tối ưu bố cục **Bách Bảo Giám** để hiển thị được nhiều vật phẩm hơn hẳn trên cả điện thoại lẫn máy tính; thu gọn khoảng cách thanh tìm kiếm và lưới 6 ô bộ lọc cho dễ nhìn và thao tác nhanh.',
         'Bỏ các số thứ tự phía trước tên bậc trong danh sách chọn **Phẩm** và **Cảnh giới**, giúp hiển thị gọn gàng, tự nhiên hơn.',
@@ -1172,7 +1195,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.38');
+      const MOD_VERSION = String(mod?.version || '1.7.39');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -1812,9 +1835,10 @@
         for (let pIdx = 0; pIdx < manhArr.length; pIdx++) {
           const piece = manhArr[pIdx];
           const itemId = String(piece?.item || '');
-          if (!itemId || seenManh.has(itemId)) continue;
-          seenManh.add(itemId);
-          const def = content?.items?.get?.(itemId);
+          const itemBase = nvBaseId(itemId, typeof tt !== 'undefined' ? tt : undefined);
+          if (!itemId || seenManh.has(itemBase)) continue;
+          seenManh.add(itemBase);
+          const def = content?.items?.get?.(itemId) || content?.items?.get?.(itemBase);
           const iName = String(def?.ten || '').trim();
           if (!iName) continue;
           const gShort = gradeShortOf(def?.pham_cap);
@@ -7533,6 +7557,7 @@
           const tuiDo = nv.tuiDo;
           if (tuiDo instanceof Map) {
             if ((Number(tuiDo.get(itemId)) || 0) > 0) return true;
+            if (targetBase && targetBase !== itemId && (Number(tuiDo.get(targetBase)) || 0) > 0) return true;
             for (const [k, qty] of tuiDo.entries()) {
               if ((Number(qty) || 0) > 0 && matchesId(k)) return true;
             }
@@ -10539,7 +10564,7 @@
           const mid = sdef.mon[m];
           if (typeof mid === 'string' && mid) {
             setItemIds.add(mid);
-            setItemIds.add(mid.split('~')[0]);
+            setItemIds.add(nvBaseId(mid));
           }
         }
       }
@@ -10554,7 +10579,7 @@
       if (!val) return;
       if (typeof val === 'string') {
         targetSet.add(val);
-        targetSet.add(val.split('~')[0]);
+        targetSet.add(nvBaseId(val));
       } else if (Array.isArray(val)) {
         for (let k = 0; k < val.length; k++) addRecipeId(targetSet, val[k]);
       } else if (typeof val === 'object') {
@@ -10717,7 +10742,7 @@
       if (!def || typeof def !== 'object') continue;
       const id = String(def.id || pair[0] || '').trim();
       if (!id) continue;
-      const baseId = id.split('~')[0];
+      const baseId = nvBaseId(id);
       const name = String(def.ten || def.name || id);
       const loai = String(def.loai || 'khac');
       const loaiLabel = TYPE_SHORT[loai] || loai;
@@ -11089,21 +11114,6 @@
           overflow: hidden;
           text-overflow: ellipsis;
         }
-        .nv-codex-detail {
-          display: none;
-          align-items: center;
-          justify-content: space-between;
-          gap: 8px;
-          padding: 7px 12px;
-          border-top: 1px solid #d4c3a3;
-          background: #ece0c8;
-          font-size: 11.5px;
-          color: #3d2b1a;
-          flex: 0 0 auto;
-        }
-        .nv-codex-detail.open { display: flex; }
-        .nv-codex-detail-text { flex: 1 1 auto; min-width: 0; line-height: 1.35; }
-        .nv-codex-detail-actions { flex: 0 0 auto; display: flex; gap: 5px; }
         .nv-codex-act-btn {
           padding: 4px 9px;
           border-radius: 6px;
@@ -18232,7 +18242,7 @@ const createTrackCSystems = (tt) => {
         if (Array.isArray(c0.effects)) {
           for (const ef of c0.effects) {
             if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -290 };
-            if (ef?.add_item === 'item.nam_viet_tan_do_pham_pham') ef.add_item = 'item.nam_viet_thien_co_lenh';
+            if (nvBaseId(ef?.add_item) === 'item.nam_viet_tan_do_pham_pham') ef.add_item = 'item.nam_viet_thien_co_lenh';
           }
         }
       }
@@ -18259,7 +18269,7 @@ const createTrackCSystems = (tt) => {
         if (Array.isArray(c0.effects)) {
           for (const ef of c0.effects) {
             if (ef?.linh_thach && typeof ef.linh_thach === 'object') ef.linh_thach = { so: -28000 };
-            if (ef?.add_item === 'item.nam_viet_thuong_co_bi_do') ef.add_item = 'item.nam_viet_huyen_thap_tinh_thach';
+            if (nvBaseId(ef?.add_item) === 'item.nam_viet_thuong_co_bi_do') ef.add_item = 'item.nam_viet_huyen_thap_tinh_thach';
           }
         }
       }
@@ -20841,7 +20851,7 @@ const createTrackCSystems = (tt) => {
           }
           const it = resolveItemData(itemId);
           if (it?.anh) return it.anh;
-          if (itemId === 'linh_thach' || itemId === 'item.linh_thach') return '/img/vat/khac/linh_thach.webp';
+          if (baseId === 'linh_thach' || baseId === 'item.linh_thach') return '/img/vat/khac/linh_thach.webp';
         } catch {}
         return '';
       };
@@ -22789,8 +22799,9 @@ const installReadyCorePatches = (tt, mod) => {
     };
     const isBlockedFromRegularShop = (it, itemId) => {
       const id = itemId ?? it?.id;
-      if (isHkItemId(id)) return true;
-      if (id === 'item.nam_viet_luyen_hu_pha_gioi_dan' || id === NV_TOP_AUCTION_RARE_ID) return true;
+      const baseId = nvBaseId(id, tt);
+      if (isHkItemId(baseId)) return true;
+      if (baseId === 'item.nam_viet_luyen_hu_pha_gioi_dan' || baseId === NV_TOP_AUCTION_RARE_ID) return true;
       if (!it || typeof it !== 'object') return false;
       const pc = nvPhamCapNum(it.pham_cap);
       const cg = Number(it.canh_gioi ?? 0);
@@ -22828,16 +22839,16 @@ const installReadyCorePatches = (tt, mod) => {
       const res = orig(...args);
       return Array.isArray(res) ? res.filter((it) => it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, it?.id)) : res;
     });
-    patchCore('core/encounter/shop/market', 'drawShelves', (orig) => (...args) => {
-      const res = orig(...args);
-      const itemsMap = args[0]?.content?.items;
-      return Array.isArray(res)
-        ? res.filter((x) => {
-            const it = itemsMap?.get?.(x?.itemId);
-            return it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, x?.itemId);
-          })
-        : res;
-    });
+    if (typeof mod?.modify === 'function') {
+      mod.modify('shopShelf', ({ value }) => {
+        if (!Array.isArray(value)) return value;
+        const itemsMap = tt?.content?.items ?? safeState(tt)?.content?.items;
+        return value.filter((itemId) => {
+          const it = itemsMap?.get?.(itemId) || itemsMap?.get?.(nvBaseId(itemId, tt));
+          return it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, itemId);
+        });
+      });
+    }
     patchCore('core/encounter/shop/order', 'orderCandidates', (orig) => (...args) => {
       const res = orig(...args);
       return Array.isArray(res) ? res.filter((it) => it?.loai !== 'trung_thu' && !isBlockedFromRegularShop(it, it?.id)) : res;
@@ -22858,7 +22869,7 @@ const installReadyCorePatches = (tt, mod) => {
         const pc = nvPhamCapNum(it.pham_cap);
         const cg = Number(it.canh_gioi ?? 0);
         const isNamed = NV_TOP_AUCTION_IDS.includes(it.id);
-        if (it.id === NV_TOP_AUCTION_RARE_ID) {
+        if (nvBaseId(it.id, tt) === NV_TOP_AUCTION_RARE_ID) {
           pearlId = it.id;
           continue;
         }
@@ -23273,7 +23284,7 @@ const installReadyCorePatches = (tt, mod) => {
 
     // --- Fix 6c: Gợi ý nhẹ nhàng cho tân thủ CG 0 (ngoài đường & Vô Linh Căn) ---
     const appendIndoorHint = (msg) => (
-      typeof msg === 'string' && msg.includes('Chưa vào bên trong') && !msg.includes('Phòng trọ')
+      typeof msg === 'string' && /chưa vào bên trong/i.test(msg) && !msg.includes('Phòng trọ')
         ? `${msg} (Gợi ý: hãy vào Phòng trọ hoặc động phủ rồi hãy tĩnh tâm tu luyện.)`
         : msg
     );
@@ -23316,7 +23327,12 @@ const installReadyCorePatches = (tt, mod) => {
       'Trịnh', 'Cao', 'Tạ', 'Mai', 'Lưu', 'Chu', 'Tô', 'Hà', 'Vương', 'Trương',
       'Lâm', 'Đoàn', 'Tăng', 'Kiều', 'Nghiêm', 'Quách', 'Lương', 'Thái',
     ];
-    patchCore('core/world/faction_gen', 'surnames', () => () => NAM_VIET_CLAN_SURNAMES);
+    patchCore('core/world/faction_gen', 'surnames', (orig) => (content, ...rest) => {
+      const base = orig(content, ...rest);
+      if (!Array.isArray(base) || base.length === 0) return NAM_VIET_CLAN_SURNAMES;
+      const extras = base.filter((s) => s && s !== 'Vô' && !NAM_VIET_CLAN_SURNAMES.includes(s));
+      return extras.length ? [...NAM_VIET_CLAN_SURNAMES, ...extras] : NAM_VIET_CLAN_SURNAMES;
+    });
 
     const giaTocByBurgCache = new WeakMap();
     patchCore('core/world/dac_trung', 'giaTocGoc', (orig) => (env, slotId) => {

@@ -1,3 +1,12 @@
+## v1.7.39 (2026-12-25)
+
+- Tương thích đầy đủ bản cập nhật game **0.3.5d** và chuyển bộ lọc kệ tiệm sang cơ chế mở rộng chính thức của game, giảm số điểm can thiệp lõi xuống tối thiểu để giữ trọn cơ chế gốc khi game cập nhật.
+- Sửa lỗi gợi ý vào Phòng trọ / động phủ khi chưa vào bên trong lúc bế quan.
+- Chuẩn hóa nhận diện vật phẩm gốc để không bị lệch khi vật phẩm bán ở tiệm có gắn hậu tố phẩm chất.
+- Khôi phục đầy đủ hiệu ứng giá thuốc và linh thảo của **Đại Hạn**, đồng thời khôi phục thông tin gia thế và phân nhánh nữ cho 10 xuất thân gốc.
+- Đổi phần bổ sung họ tông môn sang kế thừa an toàn từ bảng họ gốc của game.
+- Dọn phần giao diện cũ không còn sử dụng trong **Bách Bảo Giám**.
+
 ## v1.7.38 (2026-12-25)
 
 - Mở rộng chiều cao và tối ưu bố cục **Bách Bảo Giám** để hiển thị được nhiều vật phẩm hơn hẳn trên cả điện thoại lẫn máy tính; thu gọn khoảng cách thanh tìm kiếm và lưới 6 ô bộ lọc cho dễ nhìn và thao tác nhanh.

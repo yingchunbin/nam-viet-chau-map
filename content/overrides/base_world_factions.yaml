@@ -497,6 +497,9 @@
     quoc_gia:
     - nam_hai
   moi_tram_nam: 30
+  price_effect:
+    pill: 1.15
+    herb: 1.4
   keo_dai_nam:
   - 0.5
   - 1
@@ -621,3 +624,265 @@
   - lore.trung_chau_chim
   - lore.trung_chau_trieu_khu
   hang: ev.cho_hai_toc_cung
+- id: world.blood_rite_night
+  ten: Đêm rằm huyết tế
+  nhom: hiem_hoa
+  pham_vi:
+    noi:
+    - thanh_tri
+    dia_danh:
+    - thanh
+    quoc_gia:
+    - gia_dinh
+  requires:
+    the_gioi:
+      blood_rite: '>= 10'
+    event_place_here: world.blood_rite_target
+  kich_hoat: true
+  keo_dai_nam:
+  - 0.5
+  - 1
+  lan_truyen: 100000
+  danh_dau: true
+  tin_don: Đêm rằm, trời trên {dia_danh} đỏ như đáy chảo máu. Chuông trận vang tới sáng, tin truyền khắp năm nước.
+  khi_bat_dau:
+  - pick_one:
+    - weight: 60
+      effects:
+      - flag: blood_rite.outcome_a
+    - weight: 25
+      requires:
+        npc: npc.than_do_hoang
+      effects:
+      - flag: blood_rite.outcome_b
+    - weight: 25
+      requires:
+        npc:
+          id: npc.than_do_hoang
+          tuoi: '>= 2050'
+      effects:
+      - flag: blood_rite.outcome_b
+    - weight: 15
+      effects:
+      - flag: blood_rite.outcome_c
+    - weight: 30
+      requires:
+        the_gioi:
+          ma_khi: '>= 3'
+      effects:
+      - flag: blood_rite.outcome_c
+    if:
+      not_flag:
+      - blood_rite.outcome_a
+      - blood_rite.outcome_b
+      - blood_rite.outcome_c
+      - blood_rite.outcome_d
+  - log: Đêm rằm, huyết trận ở {dia_danh} sáng tới tận mây. Sáng ra cả thành không còn một tiếng gà gáy, chỉ còn tường thành loang máu.
+    if:
+      flag: blood_rite.outcome_a
+  - log: Lệ Vô Thương bước ra khỏi trận nhãn, áo không dính giọt máu nào. Khí tức của hắn đã là Hóa Thần.
+    if:
+      flag: blood_rite.outcome_a
+      npc: npc.le_vo_thuong
+  - npc_change:
+      npc: npc.le_vo_thuong
+      target_realm: 5
+    if:
+      flag: blood_rite.outcome_a
+  - the_gioi:
+      ma_khi: 3
+    if:
+      flag: blood_rite.outcome_a
+  - faction_prosperity:
+      faction_place: dd.cuu_long_tong
+      n: 2
+    if:
+      flag: blood_rite.outcome_a
+  - tru_ma_mark: 2
+    if:
+      flag:
+      - blood_rite.player_decided
+      - blood_rite.outcome_a
+      - blood_rite.master_side
+  - thanh_tuu: thanh_tuu.blood_rite_sacrificed
+    if:
+      flag:
+      - blood_rite.player_decided
+      - blood_rite.outcome_a
+  - world_event:
+      id: world.luong_marches
+      noi: gan
+    if:
+      flag: blood_rite.outcome_a
+  - log: Đêm rằm, huyết trận ở {dia_danh} vừa sáng thì máu cả thành chảy ngược ra cổng, theo một vệt đỏ về núi Huyết Sát. Ao máu của Lão tổ đầy tới miệng.
+    if:
+      flag: blood_rite.outcome_b
+  - npc_change:
+      npc: npc.than_do_hoang
+      extra_lifespan: 100
+    if:
+      flag: blood_rite.outcome_b
+  - pick_one:
+    - weight: 1
+      effects:
+      - npc_chet: npc.le_vo_thuong
+      - log: Thân Đồ Hoang trị tội tông chủ ngay trước sơn môn. Lệ Vô Thương chết chìm trong ao máu mà hắn gom cả đời.
+    - weight: 1
+      effects:
+      - log: Thân Đồ Hoang trị tội tông chủ. Lệ Vô Thương nát nửa người mà vẫn thoát khỏi núi, không ai biết trốn đi đâu.
+    if:
+      flag: blood_rite.outcome_b
+      npc: npc.le_vo_thuong
+  - faction_prosperity:
+      faction_place: dd.cuu_long_tong
+      n: -1
+    if:
+      flag: blood_rite.outcome_b
+  - tru_ma_mark: 2
+    if:
+      flag:
+      - blood_rite.player_decided
+      - blood_rite.outcome_b
+      - blood_rite.ancestor_side
+  - thanh_tuu: thanh_tuu.blood_rite_stolen
+    if:
+      flag:
+      - blood_rite.player_decided
+      - blood_rite.outcome_b
+  - world_event:
+      id: world.blood_sect_strife
+      noi: gan
+    if:
+      flag: blood_rite.outcome_b
+  - log: Đêm rằm, huyết trận ở {dia_danh} vỡ giữa chừng. Trận nhãn nổ tung, máu gom bao năm chảy tràn xuống cống, trong thành vẫn còn người thắp đèn.
+    if:
+      flag: blood_rite.outcome_c
+  - the_gioi:
+      ma_khi: -3
+    if:
+      flag: blood_rite.outcome_c
+  - faction_prosperity:
+      faction_place: dd.cuu_long_tong
+      n: -2
+    if:
+      flag: blood_rite.outcome_c
+  - npc_trong_thuong: npc.le_vo_thuong
+    if:
+      flag: blood_rite.outcome_c
+  - log: Lệ Vô Thương bị trận phản phệ, ôm thương nặng rút về núi. Kiếp này hắn khó mà chạm tới Hóa Thần.
+    if:
+      flag: blood_rite.outcome_c
+      npc: npc.le_vo_thuong
+  - ket_thuc_the_cuc: world.blood_rite_target
+    if:
+      flag: blood_rite.outcome_c
+  - world_event:
+      id: world.liet_duong_revival
+      noi: gan
+    if:
+      flag: blood_rite.outcome_c
+  - revive_sect:
+      sect_name: Liệt Dương Tông
+      chinh_ma: chinh
+    if:
+      flag:
+      - blood_rite.outcome_c
+      - blood_rite.red_lamp
+      - blood_rite.knows_city
+  - log: Dư đảng Liệt Dương thôi giấu mặt, dựng lại sơn môn gần {dia_danh}. Từ ngày thú triều tới giờ, lần đầu cờ đỏ Liệt Dương lại bay trên núi.
+    if:
+      flag:
+      - blood_rite.outcome_c
+      - blood_rite.red_lamp
+      - blood_rite.knows_city
+  - thanh_tuu: thanh_tuu.blood_rite_broken
+    if:
+      flag:
+      - blood_rite.player_decided
+      - blood_rite.outcome_c
+  - log: Đêm rằm, huyết trận ở {dia_danh} chạy hết một vòng mà thành đã trống người. Máu không đủ, trận tắt lúc canh năm, để lại một tòa thành bỏ hoang.
+    if:
+      flag: blood_rite.outcome_d
+  - ket_thuc_the_cuc: world.blood_rite_target
+    if:
+      flag: blood_rite.outcome_d
+  - dong_noi_chon:
+    - 20
+    - 40
+    if:
+      flag: blood_rite.outcome_d
+  - the_gioi:
+      blood_rite: -8
+    if:
+      flag: blood_rite.outcome_d
+      the_gioi:
+        blood_rite: '>= 12'
+  - the_gioi:
+      blood_rite: -4
+    if:
+      flag: blood_rite.outcome_d
+      the_gioi:
+        blood_rite: '>= 8'
+  - the_gioi:
+      blood_rite: -2
+    if:
+      flag: blood_rite.outcome_d
+      the_gioi:
+        blood_rite: '>= 6'
+  - the_gioi:
+      blood_rite: -1
+    if:
+      flag: blood_rite.outcome_d
+      the_gioi:
+        blood_rite: '>= 5'
+  - the_gioi:
+      blood_rite: -0.5
+    if:
+      flag: blood_rite.outcome_d
+      the_gioi:
+        blood_rite: '>= 4.5'
+  - thanh_tuu: thanh_tuu.blood_rite_emptied
+    if:
+      flag:
+      - blood_rite.player_decided
+      - blood_rite.outcome_d
+  - flag: blood_rite.ended
+    if:
+      any:
+      - flag: blood_rite.outcome_a
+      - flag: blood_rite.outcome_b
+      - flag: blood_rite.outcome_c
+  - diet_noi_chon: true
+    if:
+      any:
+      - flag: blood_rite.outcome_a
+      - flag: blood_rite.outcome_b
+- id: world.blood_rite_target
+  ten: Huyết văn chân tường
+  overlay:
+    look: map_air.ma_khi
+    radius: 50
+  nhom: hiem_hoa
+  blocks_retreat: false
+  pham_vi:
+    noi:
+    - thanh_tri
+    dia_danh:
+    - thanh
+    quoc_gia:
+    - gia_dinh
+  requires:
+    the_gioi:
+      blood_rite: '>= 7'
+    any:
+    - player_home_here: false
+    - flag: blood_rite.act_2
+  kich_hoat: true
+  keo_dai_nam:
+  - 400
+  - 400
+  lan_truyen: 300
+  danh_dau: true
+  tin_don:
+  - Chân tường {dia_danh} sáng ra có một vệt đỏ chạy quanh, rửa không trôi. Người già bảo đó là huyết văn, thành nào có nó thì sớm muộn cũng hết người.
+  - Lính gác {dia_danh} cạo mãi không sạch mấy đường vân đỏ dưới chân tường. Cạo hôm trước, hôm sau lại hiện, đậm hơn.

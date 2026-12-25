@@ -1,6 +1,6 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.7.38
+version: 1.7.39
 api_version: 1
 author: Nam Việt Modding
 description: |
@@ -532,6 +532,7 @@ overrides:
   - item.huyet_nguc_cot_dao
   - item.huyet_sat_phan_thien_cong
   - item.huyet_tran_phong_quan
+  - item.immortal_he_herb_staff
   - item.kim_cuong_bat_hoai_than
   - item.kim_cuong_hang_ma_chuong
   - item.kim_dao_doat_am
@@ -762,4 +763,6 @@ overrides:
   - world.le_te_quan
   - world.ruoc_than
   - world.trieu_khu
+  - world.blood_rite_night
+  - world.blood_rite_target
   - world.ung_vong_to

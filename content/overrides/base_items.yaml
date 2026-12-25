@@ -6688,3 +6688,40 @@
     duong_thuong: 0.5
   gia: 3900
   mo_ta: Trấn các chi bảo, hạch khôi khắc chi chít vành tai nhỏ, lửa trong hạch không bao giờ tắt. Ngậm nó trong tay thì khôi đỡ hao thần thức, gãy chân gãy tay cũng sửa nhanh.
+- id: item.immortal_he_herb_staff
+  ten: Hà Tiên Dược Trượng
+  loai: phap_khi
+  pham_cap: 6
+  canh_gioi: 4
+  he:
+  - moc
+  tag:
+  - dan
+  thuoc: dd.tien_truong_tien_phai
+  hinh:
+  - X.
+  - XX
+  - X.
+  - X.
+  chieu:
+    ten: Hóa Độc Vi Dược
+    phi: 18
+    hoi: 2
+    uy: 0.79
+    dang: cong
+    effects:
+    - kind: poison
+      turns: 3
+      ratio: 0.3
+      chance: 0.7
+  net:
+  - 'on': hit
+    own: true
+    when:
+      targetStatus: poison
+    do: heal
+    to: allies
+    base: dealt
+    ratio: 0.15
+  gia: 9800
+  mo_ta: Gậy hái thuốc của tổ sư Hà Tiên Cô, đẽo từ rễ một gốc linh thảo nghìn năm, đầu gậy vẫn còn đâm chồi. Rễ cắm vào đâu là rót độc vào đó; kẻ đã nhiễm độc thì sinh cơ bị rút ngược về, thành thuốc cho cả phe mình.
