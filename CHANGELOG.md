@@ -1,3 +1,8 @@
+## v1.7.43 (2026-12-26)
+
+- Sửa lỗi văng trận khi vào so tài với đối thủ có chiêu thức chưa chuẩn hệ nguyên tố.
+- Ẩn và chặn nút Thoát thân trong các trận đấu có luật (khi nút Nhận thua đang hiện); tự mở lại bình thường nếu đối thủ phá luật.
+
 ## v1.7.42 (2026-12-25)
 
 - Thêm 3 chế độ giao diện trong tùy chọn mod: Mặc định, Giấy Dó (sáng dịu, nét mực ấm) và Sơn Mài Đêm (tối, dễ nhìn ban đêm), dùng họa tiết viền Đông Sơn & sơn mài cổ phong nhẹ, không gây lag.

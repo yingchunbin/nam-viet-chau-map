@@ -162,7 +162,7 @@
     } catch {}
   };
 
-  const nvObsCallbacks = { giangHo: null, nhanGioi: null, theCuc: null };
+  const nvObsCallbacks = { giangHo: null, nhanGioi: null, theCuc: null, coLuat: null };
   let nvSharedMO = null;
   let nvTheCucTimer = 0;
   const ensureSharedObserver = () => {
@@ -225,6 +225,9 @@
           nvTheCucTimer = 0;
           try { nvObsCallbacks.theCuc(); } catch {}
         }, 250);
+      }
+      if (nvObsCallbacks.coLuat && (ghRelevant || hasHudKhung)) {
+        try { nvObsCallbacks.coLuat(); } catch {}
       }
     });
     nvSharedMO.observe(root, { childList: true, subtree: true });
@@ -581,9 +584,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.43',
+      date: '2026-12-26',
+      open: true,
+      items: [
+        'Sửa lỗi văng trận khi vào so tài với đối thủ có chiêu thức chưa chuẩn hệ nguyên tố.',
+        'Ẩn và chặn nút Thoát thân trong các trận đấu có luật (khi nút Nhận thua đang hiện); tự mở lại bình thường nếu đối thủ phá luật.'
+      ]
+    },
+    {
       version: 'v1.7.42',
       date: '2026-12-25',
-      open: true,
+      open: false,
       items: [
         'Thêm 3 chế độ giao diện trong tùy chọn mod: Mặc định, Giấy Dó (sáng dịu, nét mực ấm) và Sơn Mài Đêm (tối, dễ nhìn ban đêm), dùng họa tiết viền Đông Sơn & sơn mài cổ phong nhẹ, không gây lag.',
         'Nâng cấp 6 ấn triện bản đồ cũ lên nét sắc hơn (128×128), bổ sung thêm 8 ấn triện mới (phường thị, quan ải, gia tộc, di tích, khoáng mạch, ẩn sĩ, sào huyệt, khu tà) và 6 nhãn địa danh tiếng Việt còn thiếu.',
@@ -8910,12 +8922,17 @@
         const thanThuc = Number.isFinite(thanThucRaw) && thanThucRaw >= 0 ? Math.round(thanThucRaw) : 10;
 
         const he = (Array.isArray(baseFighter?.he) && baseFighter.he.length) ? [...baseFighter.he] : ['thuy'];
-        const chieu = (Array.isArray(baseFighter?.chieu) && baseFighter.chieu.length)
+        const rawChieu = (Array.isArray(baseFighter?.chieu) && baseFighter.chieu.length)
           ? (typeof structuredClone === 'function' ? structuredClone(baseFighter.chieu) : JSON.parse(JSON.stringify(baseFighter.chieu)))
           : [
-            { id: 'bt_truy_kich', ten: 'Truy Kích Thủy Tiễn', dang: 'cong', he: he[0], uy: 1.0, phi: 0, hoi: 0 },
-            { id: 'bt_tram_hai', ten: 'Trảm Hải Kích', dang: 'cong', he: he[0], uy: 1.28, phi: Math.max(6, Math.round(linhLucMoiLuot * 0.8)), hoi: 1 },
+            { id: 'bt_truy_kich', ten: 'Truy Kích Thủy Tiễn', dang: 'cong', he: [he[0]], uy: 1.0, phi: 0, hoi: 0 },
+            { id: 'bt_tram_hai', ten: 'Trảm Hải Kích', dang: 'cong', he: [he[0]], uy: 1.28, phi: Math.max(6, Math.round(linhLucMoiLuot * 0.8)), hoi: 1 },
           ];
+        const chieu = rawChieu.map((c) => {
+          if (!c || typeof c !== 'object') return c;
+          const cHe = Array.isArray(c.he) ? c.he : (c.he ? [c.he] : [he[0]]);
+          return { ...c, he: cHe };
+        });
 
         const base = baseFighter && typeof baseFighter === 'object' ? baseFighter : {};
         const snapSrc = (oppSnapshot && typeof oppSnapshot === 'object')
@@ -22734,6 +22751,9 @@ const installReadyCorePatches = (tt, mod) => {
       if (isWorldBossCombat(e)) {
         return 'Uy áp Boss Hoàng Kim khóa chặt thiên địa, không đường bỏ chạy!';
       }
+      if (e?.req?.coLuat && !e?.phaLuat) {
+        return 'Trận có luật: hãy dùng nút Nhận thua (không mất thọ nguyên hay đồ).';
+      }
       return orig(e);
     });
     patchCore('core/combat/actions', 'escapeRealmBlock', (orig) => (e) => {
@@ -26437,10 +26457,41 @@ try {
       syncRealmCaps(safeState(tt)?.run?.nhanVat?.canhGioi ?? 0);
     } catch {}
 
+    const ensureCoLuatStyle = () => {
+      if (typeof document === 'undefined' || !document.head) return;
+      if (document.getElementById('nv-co-luat-style')) return;
+      const st = document.createElement('style');
+      st.id = 'nv-co-luat-style';
+      st.textContent = '.tran-hanh-dong[data-co-luat="1"] .tran-nut-thoat { display: none !important; }';
+      document.head.appendChild(st);
+    };
+    const nvSyncCoLuatEscapeBtn = () => {
+      if (typeof document === 'undefined') return;
+      ensureCoLuatStyle();
+      const tran = safeState(tt)?.run?.tran;
+      const coLuatActive = Boolean(tran?.req?.coLuat && !tran?.phaLuat);
+      const bars = document.querySelectorAll('.tran-hanh-dong');
+      for (let i = 0; i < bars.length; i++) {
+        const bar = bars[i];
+        if (coLuatActive) {
+          bar.setAttribute('data-co-luat', '1');
+        } else {
+          bar.removeAttribute('data-co-luat');
+        }
+      }
+    };
+    try {
+      ensureCoLuatStyle();
+      nvObsCallbacks.coLuat = nvSyncCoLuatEscapeBtn;
+      ensureSharedObserver();
+      nvSyncCoLuatEscapeBtn();
+    } catch {}
+
     let lastDockCg = '__init__';
     let lastKmSeed = null;
     let lastKmLen = -1;
     tt.subscribe((s) => {
+      try { nvSyncCoLuatEscapeBtn(); } catch {}
       const run = s?.run;
       const nv = run?.nhanVat;
       if (!nv) {
