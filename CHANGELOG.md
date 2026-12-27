@@ -1,3 +1,10 @@
+## v1.7.46 (2026-12-27)
+
+- Cập nhật hướng dẫn đột phá cảnh giới lớn **Hóa Thần → Luyện Hư**: liệt kê đầy đủ các nguồn kiếm **Hư Không Linh Châu** (**Nam Hải Long Cung**, boss **Hư Không Tâm Ma**, **Phiên chợ Hoàng Sa**, **Đại hội đấu giá lớn**, chuỗi **Long Vương Định Hải Châu**, sự kiện cổ tích ở **Vô Nhai Uyên / Phế Tích**). Khi đột phá Luyện Hư thành công bằng bảo châu (chưa có Ý cảnh viên mãn), **tiêu hao 1 Hư Không Linh Châu**.
+- Cập nhật hướng dẫn đột phá **Luyện Hư → Hợp Thể** và **Hợp Thể → Đại Thừa**: nêu rõ cách khởi động **Vấn Đạo Tam Kiếp** (gặp sự kiện **Mây Đen Tụ Đỉnh** tại linh mạch / sơn thủy / động phủ khi đang ở **Hóa Thần**, **Luyện Hư** hoặc **Hợp Thể**).
+- Cân bằng lại **Hư Không Linh Châu** và **Vấn Đạo Tam Kiếp**: tiêu hao châu khi đột phá Luyện Hư hoặc dùng ở Kiếp 1, điều chỉnh giá mua bảo châu tránh lỗ hổng mua rẻ bán đắt, bỏ thưởng đan **250.000 linh thạch** ở nhánh nộp Lục Giai Yêu Đan Kiếp 2, và siết phạt khi thất bại Tam Kiếp.
+- Giữ nguyên toàn bộ hệ thống bậc nghề **Tôn / Đế / Tổ**, nghi thức **Kết thủ ấn** khảo hạch mọi bậc (0→7), **Kết ấn trợ luyện** cho 4 nghề và các bản sửa lỗi từ **v1.7.45**.
+
 ## v1.7.45 (2026-12-27)
 
 - Mở rộng tính năng **Kết ấn trợ luyện** cho cả 4 nghề chế tạo (**Luyện đan**, **Luyện bảo**, **Chế phù**, **Trận pháp**) ở 3 phẩm cấp cao của bản mở rộng Nam Việt (**Hư phẩm**: +3%, **Đạo phẩm**: +6%, **Thượng Tiên phẩm**: +10%).

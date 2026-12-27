@@ -1863,18 +1863,18 @@
 
     '
   choices:
-  - text: Chi 18000 linh thạch mua ngay Hư Không Linh Châu
+  - text: Chi 48000 linh thạch mua ngay Hư Không Linh Châu
     requires:
-      linh_thach: 18000
+      linh_thach: 48000
       not_flag: nam_viet_hoang_sa_mua_linh_chau_done
     effects:
     - linh_thach:
-        so: -18000
+        so: -48000
     - add_item: item.nam_viet_hu_khong_linh_chau
     - flag: nam_viet_hoang_sa_mua_linh_chau_done
     - log: Cầm viên Hư Không Linh Châu mát lạnh trong tay, ngươi cảm nhận rõ con đường
         bước vào Luyện Hư đang rộng mở!
-  - text: Đổi một viên Hóa Hư Đan lấy 650 linh thạch và ngọc trai biển sâu
+  - text: Đổi một viên Hóa Hư Đan lấy 650 linh thạch và tăng khí vận
     requires:
       co_item: item.nam_viet_hoa_hu_dan
       not_flag: nam_viet_hoang_sa_hai_tinh_phien_c1_done

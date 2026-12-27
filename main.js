@@ -347,7 +347,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.45', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.46', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -376,7 +376,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.45';
+    const ver = nvDiagState.version || '1.7.46';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.45',
+      version: 'v1.7.46',
       date: '2026-12-27',
       open: true,
+      items: [
+        'Cập nhật hướng dẫn đột phá Hóa Thần → Luyện Hư: liệt kê đủ nguồn kiếm Hư Không Linh Châu (Nam Hải Long Cung, boss Hư Không Tâm Ma, Phiên chợ Hoàng Sa, Đại hội đấu giá lớn, chuỗi Long Vương Định Hải Châu, sự kiện cổ tích ở Vô Nhai Uyên / Phế Tích) và tiêu hao 1 viên khi đột phá Luyện Hư (trừ trường hợp đã có Ý cảnh viên mãn).',
+        'Cập nhật hướng dẫn đột phá Luyện Hư → Hợp Thể và Hợp Thể → Đại Thừa: nêu rõ cách khởi động Vấn Đạo Tam Kiếp (sự kiện Mây Đen Tụ Đỉnh tại linh mạch / sơn thủy / động phủ khi đang ở Hóa Thần, Luyện Hư hoặc Hợp Thể).',
+        'Cân bằng lại Hư Không Linh Châu và Vấn Đạo Tam Kiếp: tiêu hao châu khi đột phá Luyện Hư hoặc dùng ở Kiếp 1, điều chỉnh giá mua bảo châu tránh lỗ hổng mua rẻ bán đắt, bỏ thưởng đan 250.000 linh thạch ở nhánh nộp Lục Giai Yêu Đan Kiếp 2 và siết phạt khi thất bại Tam Kiếp.'
+      ]
+    },
+    {
+      version: 'v1.7.45',
+      date: '2026-12-27',
+      open: false,
       items: [
         'Mở rộng Kết ấn trợ luyện cho cả 4 nghề chế tạo (Luyện đan, Luyện bảo, Chế phù, Trận pháp) ở bậc Hư phẩm (+3%), Đạo phẩm (+6%), Thượng Tiên phẩm (+10%); tương thích ngược dữ liệu lưu v1.7.44.',
         'Mở rộng 3 bậc nghề Tôn (Luyện Hư, +40đ), Đế (Hợp Thể, +48đ), Tổ (Đại Thừa, +56đ) cho cả 4 nghề tương ứng phẩm Hư phẩm, Đạo phẩm, Thượng Tiên phẩm.',
@@ -1261,7 +1271,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.45');
+      const MOD_VERSION = String(mod?.version || '1.7.46');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -23441,6 +23451,7 @@ const installReadyCorePatches = (tt, mod) => {
 
     const namVietBurgSlotCache = new WeakMap();
     patchCore('core/world/faction', 'sectInfo', (orig) => (env, key) => {
+      if (typeof key !== 'string' || !key) return undefined;
       const base = orig(env, key);
       if (base) return base;
       const world = env?.world;
@@ -24158,21 +24169,21 @@ try {
         const hasPearl = (nv.tuiDo?.['item.nam_viet_hu_khong_linh_chau'] ?? 0) > 0;
         return intentFull || hasPearl
           ? value
-          : 'Cần Ý cảnh viên mãn hoặc Hư Không Linh Châu (Nam Hải Long Cung, boss Hư Không Tâm Ma, Phiên chợ Hoàng Sa, Đại hội đấu giá lớn) để bước vào Luyện Hư';
+          : 'Cần Ý cảnh viên mãn hoặc Hư Không Linh Châu (tiêu hao 1 viên khi đột phá Luyện Hư — tìm tại Nam Hải Long Cung, boss Hư Không Tâm Ma, Phiên chợ Hoàng Sa, Đại hội đấu giá lớn, chuỗi Long Vương Định Hải Châu, hoặc sự kiện cổ tích ở Vô Nhai Uyên / Phế Tích) để bước vào Luyện Hư';
       }
 
       if (realmFrom === 6) {
         const passedHopThe = Boolean(runFlags.nv_da_qua_kiep_hop_the);
         return intentFull || passedHopThe
           ? value
-          : 'Cần Ý cảnh viên mãn hoặc vượt qua Kiếp Thứ Hai: Ngũ Hành Quy Nguyên (Vấn Đạo Tam Kiếp) để bước vào Hợp Thể';
+          : 'Cần Ý cảnh viên mãn hoặc vượt qua Kiếp Thứ Hai: Ngũ Hành Quy Nguyên (Vấn Đạo Tam Kiếp — khởi động khi gặp sự kiện Mây Đen Tụ Đỉnh tại linh mạch / sơn thủy / động phủ ở cảnh giới Hóa Thần, Luyện Hư hoặc Hợp Thể) để bước vào Hợp Thể';
       }
 
       if (realmFrom === 7) {
         const passedDaiThua = Boolean(runFlags.nv_da_qua_kiep_dai_thua);
         return intentFull || passedDaiThua
           ? value
-          : 'Cần Ý cảnh viên mãn hoặc vượt qua Kiếp Thứ Ba: Cửu Tiêu Lôi Đình (Vấn Đạo Tam Kiếp) để bước vào Đại Thừa';
+          : 'Cần Ý cảnh viên mãn hoặc vượt qua Kiếp Thứ Ba: Cửu Tiêu Lôi Đình (Vấn Đạo Tam Kiếp — khởi động khi gặp sự kiện Mây Đen Tụ Đỉnh tại linh mạch / sơn thủy / động phủ ở cảnh giới Hóa Thần, Luyện Hư hoặc Hợp Thể) để bước vào Đại Thừa';
       }
 
       return value;
@@ -25263,10 +25274,27 @@ try {
     }
 
     tt.on('breakthrough', (ev) => {
-      if (!ev?.success) return;
+      if (!ev?.success || ev?.npc) return;
       try {
         const st = tt.state();
         const nv = st.run?.nhanVat;
+        if (!nv) return;
+        const targetRealm = Number(ev.realm ?? nv.canhGioi ?? 0);
+        if (targetRealm === 6) {
+          const intent = tt.core?.['progress/intent']?.activeIntent?.(nv);
+          const intentFull = Boolean(intent && intent.tier >= 4);
+          if (!intentFull) {
+            const pearlKey = 'item.nam_viet_hu_khong_linh_chau';
+            const bag = nv.tuiDo;
+            const curQty = Number(bag?.[pearlKey] ?? 0);
+            if (curQty > 0) {
+              if (curQty <= 1) delete bag[pearlKey];
+              else bag[pearlKey] = curQty - 1;
+              try { console.info('[mod_nam_viet] Đã tiêu hao 1 Hư Không Linh Châu.'); } catch {}
+              try { showNvMiniToast('Đã tiêu hao 1 Hư Không Linh Châu.'); } catch {}
+            }
+          }
+        }
         const content = tt.content;
         if (!nv?.kinhMach || !content) return;
         const kmCore = tt.core?.['character/kinh_mach'];

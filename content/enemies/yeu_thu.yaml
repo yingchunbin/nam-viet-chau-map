@@ -470,6 +470,9 @@
   - add_item: item.nam_viet_dc_long_tu_than_but
     if:
       ngau_nhien: 0.1
+  - add_item: item.nam_viet_dp_hop_the_pha_gioi_than_dan
+    if:
+      ngau_nhien: 0.08
   ngu_linh:
     loai:
     - thu
@@ -769,7 +772,7 @@
   - chieu.thien_loi_giang
   - chieu.ngu_loi
   - chieu.liet_diem_trac
-  than_phap: 21
+  than_phap: 19
   dia_hinh:
   - nui_cao
   - bien_lon
@@ -791,11 +794,14 @@
   - add_item: item.nam_viet_dc_khai_thien_than_lo
     if:
       ngau_nhien: 0.08
+  - add_item: item.nam_viet_dp_thien_kiep_thanh_tien_dan
+    if:
+      ngau_nhien: 0.08
   ai: tinh_toan
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 1.21
-    sat_thuong: 1.07
+    khi_huyet: 0.98
+    sat_thuong: 0.90
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.loi_linh

@@ -17,8 +17,10 @@
     Một tia sáng thanh khiết từ long mạch rọi thẳng xuống đỉnh đầu, soi rõ những tì vết
     còn vương trong nền tảng Luyện Hư của ngươi. Nếu nương theo linh cơ này mà phá cũ
     kết mới, có thể rèn đúc lại căn cơ thuần khiết hơn xưa.
+    (Chi phí & Lợi ích: Reset tiểu cảnh giới và tu vi về Sơ kỳ để đúc lại nền tảng cao hơn,
+    giữ nguyên đại cảnh giới Luyện Hư & các cờ Tam Kiếp. Rủi ro: 15% tẩu hỏa nhập ma / 5% tử vong.)
   choices:
-    - text: Nương linh cơ phá cũ kết mới, trùng kết Luyện Hư
+    - text: Nương linh cơ phá cũ kết mới, trùng kết Luyện Hư (rủi ro 15% tẩu hỏa / 5% tử vong)
       effects:
         - trung_ket: true
     - text: Thu liễm tâm thần, tạm giữ căn cơ hiện tại
@@ -45,8 +47,10 @@
     Nguyên thần và nhục thân của ngươi đồng loạt cộng hưởng, phơi bày chỗ chưa viên mãn
     từ lần độ kiếp trước. Thời cơ hiếm có để tán rồi lại tụ, tôi luyện căn cơ Hợp Thể
     lên một tầm cao mới.
+    (Chi phí & Lợi ích: Reset tiểu cảnh giới và tu vi về Sơ kỳ để đúc lại nền tảng cao hơn,
+    giữ nguyên đại cảnh giới Hợp Thể & các cờ Tam Kiếp. Rủi ro: 15% tẩu hỏa nhập ma / 5% tử vong.)
   choices:
-    - text: Mượn đạo vận trời đất, trùng kết Hợp Thể
+    - text: Mượn đạo vận trời đất, trùng kết Hợp Thể (rủi ro 15% tẩu hỏa / 5% tử vong)
       effects:
         - trung_ket: true
     - text: Ghi nhớ cảm ngộ, chậm rãi rời đi
@@ -73,8 +77,10 @@
     xuống gian trần. Đại Thừa đạo quả trong đan điền khẽ rung động như muốn rũ bỏ lớp
     bụi cũ, tìm lại bản nguyên hoàn mỹ trước ngưỡng phi thăng. Một niệm phá đi kết lại,
     thành bại đều nằm ở bản lĩnh hôm nay.
+    (Chi phí & Lợi ích: Reset tiểu cảnh giới và tu vi về Sơ kỳ để đúc lại nền tảng cao hơn,
+    giữ nguyên đại cảnh giới Đại Thừa & các cờ Tam Kiếp. Rủi ro: 15% tẩu hỏa nhập ma / 5% tử vong.)
   choices:
-    - text: Nghênh đón chín đạo tiên quang, trùng kết Đại Thừa
+    - text: Nghênh đón chín đạo tiên quang, trùng kết Đại Thừa (rủi ro 15% tẩu hỏa / 5% tử vong)
       effects:
         - trung_ket: true
     - text: Củng cố đạo quả hiện tại, không mạo hiểm phá đi

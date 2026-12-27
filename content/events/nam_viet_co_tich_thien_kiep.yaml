@@ -191,7 +191,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_cuu_vi_ho_ho_tay
+    - combat: enemy.nam_viet_chien_binh_cham_co
     - linh_thach:
         so: 580
       if: won
@@ -233,7 +233,7 @@
       chi_so: ngo_tinh
       do_kho: 16
     success:
-    - tu_vi: 1.6
+    - tu_vi: 16
     - heal: 1
     - stat:
         tam_ma: -2
@@ -241,7 +241,7 @@
     - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
         phục.
     failure:
-    - tu_vi: 8
+    - tu_vi: 4
     - time: 0.04
     - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
         hoa.
@@ -404,7 +404,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_moc_tinh_ngan_nam_truong_son
+    - combat: enemy.nam_viet_phuong_hoang_lac_viet
     - linh_thach:
         so: 4515
       if: won
@@ -416,6 +416,9 @@
     - log: Sau một hồi giao phong kịch liệt, ngươi giành phần thắng và thu hoạch chiến
         lợi phẩm.
       if: won
+    - y_canh:
+        loai: ngu
+        diem: 10
   - text: Thu liễm khí tức, lặng lẽ vòng qua tránh phiền phức
     effects:
     - stat:
@@ -445,7 +448,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_hoa_xa_that_son
+    - combat: enemy.nam_viet_than_quy_ho_luc_thuy
     - linh_thach:
         so: 4515
       if: won
@@ -457,6 +460,9 @@
     - log: Sau một hồi giao phong kịch liệt, ngươi giành phần thắng và thu hoạch chiến
         lợi phẩm.
       if: won
+    - y_canh:
+        loai: the
+        diem: 10
   - text: Thu liễm khí tức, lặng lẽ vòng qua tránh phiền phức
     effects:
     - stat:
@@ -483,7 +489,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_thien_kiep_loi_linh
+    - combat: enemy.nam_viet_linh_vien_co_thu
     - linh_thach:
         so: 408
       if: won
@@ -642,7 +648,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_than_quy_ho_luc_thuy
+    - combat: enemy.nam_viet_thien_kiep_hu_anh
     - linh_thach:
         so: 4515
       if: won
@@ -681,7 +687,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_hai_long_vuong_truong_sa
+    - combat: enemy.nam_viet_thien_kiep_loi_linh
     - linh_thach:
         so: 12470
       if: won
@@ -693,6 +699,9 @@
     - log: Sau một hồi giao phong kịch liệt, ngươi giành phần thắng và thu hoạch chiến
         lợi phẩm.
       if: won
+    - y_canh:
+        loai: dao
+        diem: 10
   - text: Thu liễm khí tức, lặng lẽ vòng qua tránh phiền phức
     effects:
     - stat:
@@ -718,19 +727,22 @@
     cảnh tượng "Hư Không Linh Châu Lộ Diện" đầy huyền cơ, linh khí xung quanh khẽ
     rung động như đang chờ đợi một quyết định từ người hữu duyên.
   choices:
-  - text: Bỏ ra 25.000 linh thạch thu mua Hư Không Linh Châu
+  - text: Bỏ ra 49.500 linh thạch thu mua Hư Không Linh Châu (tiêu hao 1 viên khi
+      dùng ở Kiếp 1 hoặc đột phá Luyện Hư)
     requires:
       canh_gioi: '>= 5'
-      linh_thach: 25000
+      linh_thach: 49500
       not_flag: nv_co_tich_hu_khong_linh_chau_hien_done
     effects:
     - linh_thach:
-        so: -25000
+        so: -49500
     - add_item: item.nam_viet_hu_khong_linh_chau
     - stat:
         dao_tam: 1
     - flag: nv_co_tich_hu_khong_linh_chau_hien_done
-    - log: Ngươi cất kỹ Hư Không Linh Châu vào túi trữ vật, cảm thấy cơ duyên chuyến này thật không tệ.
+    - log: Ngươi cất kỹ Hư Không Linh Châu vào túi trữ vật — bảo châu này có thể dùng
+        để đột phá Hóa Thần lên Luyện Hư hoặc trấn áp tâm ma Kiếp 1 (tiêu hao 1 viên
+        khi sử dụng).
   - text: Quan sát kỹ lưỡng, ngẫm nghĩ đạo lý ẩn chứa bên trong
     check:
       chi_so: than_phap
@@ -810,7 +822,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_linh_gac_nam_quan
+    - combat: enemy.nam_viet_cuu_vi_ho_ho_tay
     - linh_thach:
         so: 408
       if: won
@@ -822,6 +834,9 @@
     - log: Sau một hồi giao phong kịch liệt, ngươi giành phần thắng và thu hoạch chiến
         lợi phẩm.
       if: won
+    - y_canh:
+        loai: am_khi
+        diem: 6
   - text: Thu liễm khí tức, lặng lẽ vòng qua tránh phiền phức
     effects:
     - stat:
@@ -847,7 +862,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_thien_kiep_loi_linh
+    - combat: enemy.nam_viet_giao_long_dai_tuong
     - linh_thach:
         so: 4515
       if: won
@@ -859,6 +874,9 @@
     - log: Sau một hồi giao phong kịch liệt, ngươi giành phần thắng và thu hoạch chiến
         lợi phẩm.
       if: won
+    - y_canh:
+        loai: trong
+        diem: 8
   - text: Thu liễm khí tức, lặng lẽ vòng qua tránh phiền phức
     effects:
     - stat:
@@ -888,7 +906,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+    - combat: enemy.nam_viet_voi_chin_nga_tay_nguyen
     - linh_thach:
         so: 408
       if: won
@@ -964,7 +982,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_voi_chin_nga_tay_nguyen
+    - combat: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
     - linh_thach:
         so: 1185
       if: won
@@ -1003,7 +1021,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_da_nhan_ngoc_linh
+    - combat: enemy.nam_viet_thuong_luong_song_hong
     - linh_thach:
         so: 1185
       if: won
@@ -1042,7 +1060,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_hai_long_vuong_truong_sa
+    - combat: enemy.nam_viet_hoa_long_chu_dang_ya
     - linh_thach:
         so: 4515
       if: won
@@ -1394,15 +1412,18 @@
       chi_so: ngo_tinh
       do_kho: 20
     success:
-    - tu_vi: 10
+    - tu_vi: 20
     - heal: 1
     - stat:
         tam_ma: -2
     - time: 0.05
     - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
         phục.
+    - y_canh:
+        loai: kiem
+        diem: 8
     failure:
-    - tu_vi: 14
+    - tu_vi: 6
     - time: 0.04
     - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
         hoa.
@@ -1782,7 +1803,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_ngua_chin_hong_mao_bach_ma
+    - combat: enemy.nam_viet_truong_sa_thai_co_long_vuong
     - linh_thach:
         so: 4515
       if: won
@@ -1942,7 +1963,7 @@
   choices:
   - text: Xuất thủ nghênh chiến, trừ họa cho phương này
     effects:
-    - combat: enemy.nam_viet_thuong_luong_song_hong
+    - combat: enemy.nam_viet_hai_long_vuong_truong_sa
     - linh_thach:
         so: 4515
       if: won
@@ -2033,15 +2054,18 @@
       chi_so: ngo_tinh
       do_kho: 36
     success:
-    - tu_vi: 20
+    - tu_vi: 45
     - heal: 1
     - stat:
         tam_ma: -2
     - time: 0.05
     - log: Linh khí thuần khiết rót vào đan điền, tâm ma lắng xuống, thương thế khôi
         phục.
+    - y_canh:
+        loai: vo_sac
+        diem: 12
     failure:
-    - tu_vi: 43
+    - tu_vi: 15
     - time: 0.04
     - log: Linh khí xung quanh hơi tán loạn, ngươi chỉ hấp thu được một phần tinh
         hoa.

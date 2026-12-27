@@ -319,10 +319,10 @@
       if: lost
     - log: Sóng thần từ tam xoa kích đánh bật ngươi lên mặt biển, cơ duyên tạm thời đứt đoạn.
       if: lost
-  - text: Thu binh khí rút khỏi hải môn
+  - text: Thu binh khí rút khỏi hải môn (Hủy chuỗi nhiệm vụ!)
     effects:
     - fail_chain: chain.nam_viet_long_vuong_dinh_hai_chau
-    - log: Ngươi không liều lĩnh giao đấu dưới đáy biển sâu, quay thuyền trở về.
+    - log: Ngươi không liều lĩnh giao đấu dưới đáy biển sâu, quay thuyền trở về — chuỗi nhiệm vụ Long Vương Đỉnh Hải Châu đã bị hủy.
   limits:
     moi_run: 1
 - id: ev.nam_viet_long_vuong_buoc_3
@@ -337,12 +337,12 @@
     - nam_hai
   requires:
     quoc_gia: nam_hai
-  text: 'Giữa đại điện ngọc lưu ly nơi đáy biển, chiếc đỉnh đồng ba chân khổng lồ tỏa ánh sáng xanh thẳm đang chứa đầy Long
-    Diên Hương cùng Hư Không Linh Châu kết tinh từ linh khí Biển Đông ngàn năm.
+  text: 'Giữa đại điện ngọc lưu ly nơi đáy biển, chiếc đỉnh đồng ba chân khổng lồ tỏa ánh sáng xanh thẳm đang chứa đầy Ngọc
+    Trai Hạ Long cùng Hư Không Linh Châu kết tinh từ linh khí Biển Đông ngàn năm.
 
     '
   choices:
-  - text: Thu nhận Hư Không Linh Châu và Long Diên Hương Trường Sa
+  - text: Thu nhận Hư Không Linh Châu và Ngọc Trai Hạ Long
     effects:
     - add_item: item.nam_viet_hu_khong_linh_chau
     - add_item: item.nam_viet_ds_ngoc_trai_ha_long_6

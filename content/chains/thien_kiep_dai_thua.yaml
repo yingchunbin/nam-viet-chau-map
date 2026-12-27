@@ -4,17 +4,17 @@
     '1':
       tre_nam:
       - 1
-      - 2
+      - 3
       encounter: ev.nam_viet_kiep_luyen_hu
     '2':
       tre_nam:
-      - 2
-      - 4
+      - 3
+      - 6
       encounter: ev.nam_viet_kiep_hop_the
     '3':
       tre_nam:
-      - 3
-      - 6
+      - 5
+      - 10
       encounter: ev.nam_viet_kiep_dai_thua
 - id: ev.nam_viet_thien_kiep_khai_mon
   kind: su_kien
@@ -26,13 +26,15 @@
     - dong_phu
     canh_gioi:
     - 5
-    - 5
+    - 7
   requires:
     not_flag: nam_viet_thien_kiep_khai_mon_done
   weight: 2
-  text: 'Khi tu vi chạm tới ngưỡng Hóa Thần đỉnh phong, trên chín tầng trời Nam Việt bỗng cuộn lên từng dải tử vân mang khí
-    tức hư không cổ xưa. Cổ thư có chép: kẻ muốn từ Hóa Thần bước lên Luyện Hư, Hợp Thể, rồi vấn đỉnh Đại Thừa tất phải vượt
-    qua Vấn Đạo Tam Kiếp — phá vọng hư không, ngũ hành quy nguyên và cửu tiêu lôi đình.
+  text: 'Khi tu vi chạm tới ngưỡng Hóa Thần đỉnh phong, trên chín tầng trời Nam Việt
+    bỗng cuộn lên từng dải tử vân mang khí tức hư không cổ xưa. Cổ thư có chép: kẻ
+    muốn từ Hóa Thần bước lên Luyện Hư, Hợp Thể, rồi vấn đỉnh Đại Thừa tất phải vượt
+    qua Vấn Đạo Tam Kiếp — phá vọng hư không, ngũ hành quy nguyên và cửu tiêu lôi
+    đình.
 
     '
   choices:
@@ -44,7 +46,8 @@
     - flag: nam_viet_thien_kiep_khai_mon_done
     - stat:
         dao_tam: 2
-    - log: Ngươi mở rộng thần thức đón lấy ấn ký Tam Kiếp, con đường hướng tới Đại Thừa đã mở ra.
+    - log: Ngươi mở rộng thần thức đón lấy ấn ký Tam Kiếp, con đường hướng tới Đại
+        Thừa đã mở ra.
   - text: Tạm thời thu liễm khí tức, chờ ngày khác
     effects:
     - time: 0.02
@@ -61,8 +64,9 @@
     - son_thuy
     - linh_mach
     - dong_phu
-  text: 'Không gian xung quanh bỗng nứt toác, từ trong khe hở hư không bước ra một bóng đen giống hệt ngươi — chính là Hư
-    Không Tâm Ma tích tụ từ chấp niệm nhiều kiếp! Nó cười lạnh: "Ngươi muốn luyện hư hợp đạo? Trước tiên hãy thắng được chính
+  text: 'Không gian xung quanh bỗng nứt toác, từ trong khe hở hư không bước ra một
+    bóng đen giống hệt ngươi — chính là Hư Không Tâm Ma tích tụ từ chấp niệm nhiều
+    kiếp! Nó cười lạnh: "Ngươi muốn luyện hư hợp đạo? Trước tiên hãy thắng được chính
     mình đi!"
 
     '
@@ -86,24 +90,28 @@
       if: won
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
       if: won
-    - log: Tâm ma tan biến vào hư không, để lại một viên Hư Không Linh Châu giúp ngươi cảm ngộ đại đạo Luyện Hư.
+    - log: Tâm ma tan biến vào hư không, để lại một viên Hư Không Linh Châu giúp ngươi
+        cảm ngộ đại đạo Luyện Hư.
       if: won
     - injury: 1
       if: lost
-    - tu_vi: 120
+    - tu_vi: 0
       if: lost
-    - log: Hư Không Tâm Ma quá hung hãn khiến đạo tâm chấn động, ngươi đành thu kiếm rút lui dưỡng thương chờ ngày tái chiến.
+    - log: Hư Không Tâm Ma quá hung hãn khiến đạo tâm chấn động, ngươi miễn cưỡng
+        rút lui dưỡng thương, không thu được tu vi.
       if: lost
-  - text: Dùng Hư Không Linh Châu trấn áp tâm ma từ bên trong
+  - text: Dùng Hư Không Linh Châu trấn áp tâm ma từ bên trong (tiêu hao 1 viên)
     requires:
       co_item: item.nam_viet_hu_khong_linh_chau
     effects:
+    - remove_item: item.nam_viet_hu_khong_linh_chau
     - tu_vi: 100
     - stat:
         tam_ma: -10
         dao_tam: 4
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
-    - log: Hư Không Linh Châu phát sáng rực rỡ, thu phục tâm ma và phản hồi đại lượng tinh khí Luyện Hư.
+    - log: Hư Không Linh Châu phát sáng rực rỡ rồi tan vào thức hải, tiêu hao 1 viên
+        để thu phục tâm ma và phản hồi đại lượng tinh khí Luyện Hư.
   limits:
     moi_run: 1
 - id: ev.nam_viet_kiep_hop_the
@@ -116,9 +124,10 @@
     - son_thuy
     - linh_mach
     - dong_phu
-  text: 'Bước vào Luyện Hư đỉnh phong, nguyên thần và nhục thân bỗng như hai nửa trời đất bài xích lẫn nhau dữ dội. Ngũ hành
-    linh khí từ chín phương gào thét cuốn thành cơn đại xoáy ép sát đan điền — chỉ một niệm sai lầm, thần hồn sẽ tan rã giữa
-    hư không, thân xác hóa thành tro bụi.
+  text: 'Bước vào Luyện Hư đỉnh phong, nguyên thần và nhục thân bỗng như hai nửa trời
+    đất bài xích lẫn nhau dữ dội. Ngũ hành linh khí từ chín phương gào thét cuốn thành
+    cơn đại xoáy ép sát đan điền — chỉ một niệm sai lầm, thần hồn sẽ tan rã giữa hư
+    không, thân xác hóa thành tro bụi.
 
     '
   choices:
@@ -127,7 +136,7 @@
       chi_so: dao_tam
       do_kho: 26
     success:
-    - tu_vi: 18
+    - tu_vi: 40
     - stat:
         can_cot: 3
         ngo_tinh: 3
@@ -136,29 +145,34 @@
     - add_item: item.nam_viet_thien_kiep_thanh_tien_dan
     - flag: nv_da_qua_kiep_hop_the
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
-    - log: Tiếng sấm trong thức hải lắng xuống, ngũ hành quy vị thành một vòng luân hồi rực rỡ. Thân xác và nguyên thần dung
-        hợp viên mãn, mở ra đại môn Hợp Thể!
+    - log: Tiếng sấm trong thức hải lắng xuống, ngũ hành quy vị thành một vòng luân
+        hồi rực rỡ. Thân xác và nguyên thần dung hợp viên mãn, mở ra đại môn Hợp Thể!
     failure:
     - injury: 2
-    - tu_vi: 40
+    - stat:
+        tam_ma: 6
+    - tu_vi: 0
     - flag: nv_da_qua_kiep_hop_the
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
-    - log: Ngũ hành tương khắc xé rách kinh mạch khiến máu tươi trào nơi khóe miệng, nhưng ngươi vẫn nghiến răng giữ chặt
-        một tia chân linh bất diệt, miễn cưỡng định hình căn cơ Hợp Thể.
+    - log: Ngũ hành tương khắc xé rách kinh mạch khiến máu tươi trào nơi khóe miệng,
+        tâm ma thừa cơ xâm nhập dữ dội (tâm ma +6). Ngươi nghiến răng giữ chặt một
+        tia chân linh bất diệt, mang thương tích miễn cưỡng qua kiếp Hợp Thể (vẫn
+        ghi nhận dấu ấn để không kẹt chuỗi).
   - text: Tế xuất Lục Giai Yêu Đan làm mắt trận, cưỡng ép Ngũ Hành quy nhất
     requires:
       co_item: item.nam_viet_yeu_dan_6
     effects:
     - remove_item: item.nam_viet_yeu_dan_6
-    - tu_vi: 15
+    - tu_vi: 45
     - stat:
         can_cot: 4
         dao_tam: 4
     - add_item: item.nam_viet_yt_ga_chin_cua_kim_cua
     - flag: nv_da_qua_kiep_hop_the
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
-    - log: Lục Giai Yêu Đan vỡ tan giữa linh trận, hóa thành dòng tinh khí thuần hậu nhất nối liền cốt nhục và nguyên thần.
-        Ngũ hành quy nguyên, khí thế Hợp Thể vút thẳng lên tận mây xanh!
+    - log: Lục Giai Yêu Đan vỡ tan giữa linh trận, hóa thành dòng tinh khí thuần hậu
+        nhất nối liền cốt nhục và nguyên thần. Ngũ hành quy nguyên, khí thế Hợp Thể
+        vút thẳng lên tận mây xanh!
   - text: Tạm thời thu liễm khí tức, chờ thời cơ chín muồi hãy độ kiếp
     effects:
     - time: 0.05
@@ -175,9 +189,11 @@
     - son_thuy
     - linh_mach
     - dong_phu
-  text: 'Chín tầng mây đen cuồn cuộn che khuất cả sơn hà Nam Việt, gió biển Nam Hải ngừng thổi, vạn thú bốn phương đều phủ
-    phục run rẩy. Giữa tầng tử lôi xé toạc vòm trời, một vị Thiên Kiếp Lôi Linh khoác giáp sấm, tay nắm trường kích thiên
-    phạt chậm rãi bước ra — đây là khảo nghiệm cuối cùng của thiên địa dành cho kẻ dám vấn đỉnh Đại Thừa!
+  text: 'Chín tầng mây đen cuồn cuộn che khuất cả sơn hà Nam Việt, gió biển Nam Hải
+    ngừng thổi, vạn thú bốn phương đều phủ phục run rẩy. Giữa tầng tử lôi xé toạc
+    vòm trời, một vị Thiên Kiếp Lôi Linh khoác giáp sấm, tay nắm trường kích thiên
+    phạt chậm rãi bước ra — đây là khảo nghiệm cuối cùng của thiên địa dành cho kẻ
+    dám vấn đỉnh Đại Thừa!
 
     '
   choices:
@@ -202,22 +218,25 @@
       if: won
     - advance_chain: chain.nam_viet_thien_kiep_dai_thua
       if: won
-    - log: Lôi kích gãy nát, Cửu Tiêu Lôi Đình tan vào ánh bình minh rực rỡ trên non sông. Vấn Đạo Tam Kiếp viên mãn — một
-        bước này, thiên địa chứng giám, đường lên Đại Thừa đã rộng mở thênh thang!
+    - log: Lôi kích gãy nát, Cửu Tiêu Lôi Đình tan vào ánh bình minh rực rỡ trên non
+        sông. Vấn Đạo Tam Kiếp viên mãn — một bước này, thiên địa chứng giám, đường
+        lên Đại Thừa đã rộng mở thênh thang!
       if: won
     - injury: 2
       if: lost
-    - tu_vi: 80
+    - tu_vi: 0
       if: lost
-    - log: Cửu Tiêu Lôi Đình đánh tan hộ thể linh quang, ngươi trọng thương rút lui khỏi lôi kiếp để điều tức chờ ngày tái
-        độ.
+    - log: Cửu Tiêu Lôi Đình đánh tan hộ thể linh quang, ngươi trọng thương rút lui
+        khỏi lôi kiếp, không thu được tu vi.
       if: lost
-  - text: Thu liễm nguyên thần, dẫn tàn lôi nhập thể rồi lui về dưỡng thương
+  - text: Thu liễm nguyên thần, dẫn tàn lôi nhập thể rồi lui về dưỡng thương (Hủy
+      vĩnh viễn chuỗi Tam Kiếp!)
     effects:
     - injury: 1
     - tu_vi: 64
     - fail_chain: chain.nam_viet_thien_kiep_dai_thua
-    - log: Thiên uy quá nặng khiến đạo bào rách nát, ngươi thu lấy một tia lôi nguyên rồi lùi vào vân hải điều tức, thề kiếp
-        sau sẽ lại vấn thiên kiếp.
+    - log: Thiên uy quá nặng khiến đạo bào rách nát, ngươi thu lấy một tia lôi nguyên
+        rồi lùi vào vân hải điều tức — chuỗi Vấn Đạo Tam Kiếp đã khép lại vĩnh viễn
+        trong kiếp này.
   limits:
     moi_run: 1
