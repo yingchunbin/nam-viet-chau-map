@@ -347,7 +347,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.44', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.45', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -376,7 +376,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.44';
+    const ver = nvDiagState.version || '1.7.45';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -395,7 +395,7 @@
         t = document.createElement('div');
         t.id = 'nv-mini-toast';
         const isNarrow = typeof window !== 'undefined' && (window.innerWidth || 9999) <= 600;
-        t.style.cssText = `position:fixed;bottom:${isNarrow ? 132 : 76}px;left:50%;transform:translateX(-50%);z-index:100020;background:rgba(48,30,18,0.94);color:#f9efe0;border:1px solid #c5a16a;border-radius:8px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,0.3);pointer-events:none;transition:opacity 0.2s;max-width:calc(100vw - 24px);text-align:center;`;
+        t.style.cssText = `position:fixed;top:${isNarrow ? 10 : 12}px;left:50%;transform:translateX(-50%);z-index:100020;background:rgba(48,30,18,0.94);color:#f9efe0;border:1px solid #c5a16a;border-radius:8px;padding:6px 12px;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,0.3);pointer-events:none;transition:opacity 0.2s;max-width:calc(100vw - 24px);text-align:center;`;
         document.body.appendChild(t);
       }
       t.textContent = String(msg || '');
@@ -587,9 +587,20 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.44',
+      version: 'v1.7.45',
       date: '2026-12-27',
       open: true,
+      items: [
+        'Mở rộng Kết ấn trợ luyện cho cả 4 nghề chế tạo (Luyện đan, Luyện bảo, Chế phù, Trận pháp) ở bậc Hư phẩm (+3%), Đạo phẩm (+6%), Thượng Tiên phẩm (+10%); tương thích ngược dữ liệu lưu v1.7.44.',
+        'Mở rộng 3 bậc nghề Tôn (Luyện Hư, +40đ), Đế (Hợp Thể, +48đ), Tổ (Đại Thừa, +56đ) cho cả 4 nghề tương ứng phẩm Hư phẩm, Đạo phẩm, Thượng Tiên phẩm.',
+        'Thêm nghi thức Kết thủ ấn khi thi khảo hạch nâng bậc ở mọi bậc (từ Đồ → Sư đến Đế → Tổ) cho cả 4 nghề, độ khó tăng dần từ dễ đến khó; hiển thị tiến độ kinh nghiệm ngay trong phòng Luyện chế.',
+        'Chuyển thông báo nổi lên sát mép trên màn hình để không che thanh chuyển nghề hay khung kết quả.'
+      ]
+    },
+    {
+      version: 'v1.7.44',
+      date: '2026-12-27',
+      open: false,
       items: [
         'Giảm thời gian luyện chế mỗi mẻ cho 3 phẩm cấp cao của Nam Việt (Hư phẩm: 2,2 năm, Đạo phẩm: 2,6 năm, Thượng Tiên phẩm: 3,0 năm); giữ nguyên toàn bộ các phẩm cấp gốc.',
         'Thêm nút phụ Kết ấn trợ luyện trong giao diện Luyện chế cho pháp bảo bậc 10–12 (Hư phẩm / Đạo phẩm / Thượng Tiên phẩm): thắng sẽ nhận ấn lực dùng một lần (+3% / +6% / +10% tỉ lệ thành phẩm), tự tiêu hao khi hoàn tất mẻ luyện.',
@@ -1250,7 +1261,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.44');
+      const MOD_VERSION = String(mod?.version || '1.7.45');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -12470,10 +12481,14 @@
     if (!runObj.modData.nam_viet || typeof runObj.modData.nam_viet !== 'object') runObj.modData.nam_viet = {};
     const nvData = runObj.modData.nam_viet;
     if (!nvData.ketAn || typeof nvData.ketAn !== 'object') {
-      nvData.ketAn = { locks: { ban_menh: 0, luyen_bao: 0 }, buffs: {}, stats: { total: 0, wins: 0, fails: 0 } };
+      nvData.ketAn = { locks: { ban_menh: 0, luyen_dan: 0, luyen_bao: 0, che_phu: 0, tran_phap: 0 }, buffs: {}, stats: { total: 0, wins: 0, fails: 0 } };
     }
-    if (!nvData.ketAn.locks || typeof nvData.ketAn.locks !== 'object') nvData.ketAn.locks = { ban_menh: 0, luyen_bao: 0 };
-    if (nvData.ketAn.locks.luyen_bao === undefined) nvData.ketAn.locks.luyen_bao = 0;
+    if (!nvData.ketAn.locks || typeof nvData.ketAn.locks !== 'object') {
+      nvData.ketAn.locks = { ban_menh: 0, luyen_dan: 0, luyen_bao: 0, che_phu: 0, tran_phap: 0 };
+    }
+    for (const k of ['luyen_dan', 'luyen_bao', 'che_phu', 'tran_phap']) {
+      if (nvData.ketAn.locks[k] === undefined) nvData.ketAn.locks[k] = 0;
+    }
     if (!nvData.ketAn.buffs || typeof nvData.ketAn.buffs !== 'object') nvData.ketAn.buffs = {};
     if (!nvData.ketAn.stats || typeof nvData.ketAn.stats !== 'object') nvData.ketAn.stats = { total: 0, wins: 0, fails: 0 };
     return nvData.ketAn;
@@ -25296,10 +25311,11 @@ try {
       return value;
     });
 
-    // ── v1.7.44 (PA B): Hook craftDistribution phải đăng ký trong boot() (không được trong ready()) ──
+    // ── v1.7.45: Hook craftDistribution đăng ký trong boot() cho cả 4 nghề chế tạo ──
+    const NV_CRAFT_KA_KEYS_BOOT = ['luyen_dan', 'luyen_bao', 'che_phu', 'tran_phap'];
     const NV_LB_GRADES_BOOT = [10, 11, 12];
     const NV_LB_DIST_KEYS_BOOT = ['hong_nang', 'hong', 'ha', 'trung', 'thuong', 'cuc'];
-    const applyLuyenBaoCraftBuffBoot = (dist, bonus) => {
+    const applyCraftKetAnBuffBoot = (dist, bonus) => {
       if (!dist || typeof dist !== 'object' || !(bonus > 0) || !Number.isFinite(bonus)) return dist;
       const out = {
         hong_nang: Math.max(0, Number(dist.hong_nang) || 0),
@@ -25340,14 +25356,13 @@ try {
       for (const k of NV_LB_DIST_KEYS_BOOT) out[k] = Math.max(0, out[k]) / sumOut;
       return out;
     };
-    const readActiveLuyenBaoBuffBoot = (runObj, grade) => {
+    const readActiveCraftBuffBoot = (runObj, profession, grade) => {
       try {
-        const buff = runObj?.modData?.nam_viet?.ketAn?.buffs?.luyen_bao;
+        if (!NV_CRAFT_KA_KEYS_BOOT.includes(profession)) return null;
+        const buff = runObj?.modData?.nam_viet?.ketAn?.buffs?.[profession];
         if (!buff || typeof buff !== 'object') return null;
         const bGrade = Number(buff.grade);
-        if (grade !== undefined && grade !== null && Number.isFinite(bGrade) && bGrade > 0 && bGrade !== Number(grade)) {
-          return null;
-        }
+        if (!Number.isFinite(bGrade) || bGrade !== Number(grade)) return null;
         const bonus = Number(buff.bonus);
         if (!Number.isFinite(bonus) || bonus <= 0) return null;
         return { ...buff, bonus };
@@ -25357,13 +25372,13 @@ try {
     };
     mod.modify('craftDistribution', ({ profession, grade, kind, value }) => {
       try {
-        if (profession !== 'luyen_bao' || kind !== 'batch') return value;
+        if (kind !== 'batch' || !NV_CRAFT_KA_KEYS_BOOT.includes(profession)) return value;
         const g = Number(grade);
         if (!NV_LB_GRADES_BOOT.includes(g)) return value;
         const runObj = safeState(tt)?.run;
-        const buff = readActiveLuyenBaoBuffBoot(runObj, g);
+        const buff = readActiveCraftBuffBoot(runObj, profession, g);
         if (!buff) return value;
-        return applyLuyenBaoCraftBuffBoot(value, buff.bonus);
+        return applyCraftKetAnBuffBoot(value, buff.bonus);
       } catch {
         return value;
       }
@@ -26575,115 +26590,152 @@ try {
       nvSyncCoLuatEscapeBtn();
     } catch {}
 
-    // ── v1.7.44 (PA B): Kết ấn trợ luyện cho Luyện Bảo bậc 10–12 ─────────────
-    const NV_LB_KET_AN_PROFILES = {
-      luyen_bao_10: {
-        id: 'luyen_bao_10',
-        label: 'Trợ Luyện · Hư Phẩm',
-        lockKey: 'luyen_bao',
-        nextGrades: [10],
+    // ── v1.7.45: Kết ấn trợ luyện tổng quát cho 4 nghề chế tạo bậc 10–12 ──────
+    const NV_CRAFT_KA_PROFESSIONS = {
+      luyen_dan: { id: 'luyen_dan', label: 'Luyện đan' },
+      luyen_bao: { id: 'luyen_bao', label: 'Luyện bảo' },
+      che_phu: { id: 'che_phu', label: 'Chế phù' },
+      tran_phap: { id: 'tran_phap', label: 'Trận pháp' },
+    };
+    const NV_CRAFT_KA_KEYS = Object.keys(NV_CRAFT_KA_PROFESSIONS);
+    const NV_LB_GRADES = [10, 11, 12];
+    const NV_LB_GRADE_LABELS = { 10: 'Hư phẩm', 11: 'Đạo phẩm', 12: 'Thượng Tiên phẩm' };
+    const NV_GRADE_NAME_TO_NUM = { hu_pham: 10, dao_pham: 11, tien_pham: 12 };
+
+    const NV_CRAFT_KA_TIERS = [
+      {
+        grade: 10,
+        tierLabel: 'Hư Phẩm',
         bonus: 0.03,
-        ordered: true,
-        hideNames: false,
         counts: [2, 3, 4],
         memBase: 2.2,
         memStep: 0.65,
         pickBase: 6.0,
         pickStep: 1.3,
         poolSize: 8,
-        penaltyScale: 1,
-        daoLo: 'luyen_bao',
         penalty: { feeLossPct: 0.02, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
       },
-      luyen_bao_11: {
-        id: 'luyen_bao_11',
-        label: 'Trợ Luyện · Đạo Phẩm',
-        lockKey: 'luyen_bao',
-        nextGrades: [11],
+      {
+        grade: 11,
+        tierLabel: 'Đạo Phẩm',
         bonus: 0.06,
-        ordered: true,
-        hideNames: false,
         counts: [3, 4, 5],
         memBase: 2.3,
         memStep: 0.6,
         pickBase: 5.8,
         pickStep: 1.2,
         poolSize: 10,
-        penaltyScale: 1,
-        daoLo: 'luyen_bao',
         penalty: { feeLossPct: 0.03, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
       },
-      luyen_bao_12: {
-        id: 'luyen_bao_12',
-        label: 'Trợ Luyện · Thượng Tiên Phẩm',
-        lockKey: 'luyen_bao',
-        nextGrades: [12],
+      {
+        grade: 12,
+        tierLabel: 'Thượng Tiên Phẩm',
         bonus: 0.10,
-        ordered: true,
-        hideNames: false,
         counts: [3, 4, 5, 6],
         memBase: 2.5,
         memStep: 0.55,
         pickBase: 6.0,
         pickStep: 1.1,
         poolSize: 12,
-        penaltyScale: 1,
-        daoLo: 'luyen_bao',
         penalty: { feeLossPct: 0.04, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 2 },
       },
-    };
-    const NV_LB_GRADES = [10, 11, 12];
-    const NV_LB_GRADE_LABELS = { 10: 'Hư phẩm', 11: 'Đạo phẩm', 12: 'Thượng Tiên phẩm' };
-    const NV_LB_DIST_KEYS = ['hong_nang', 'hong', 'ha', 'trung', 'thuong', 'cuc'];
+    ];
 
-    const applyLuyenBaoCraftBuff = (dist, bonus) => {
-      if (!dist || typeof dist !== 'object' || !(bonus > 0) || !Number.isFinite(bonus)) return dist;
-      const out = {
-        hong_nang: Math.max(0, Number(dist.hong_nang) || 0),
-        hong: Math.max(0, Number(dist.hong) || 0),
-        ha: Math.max(0, Number(dist.ha) || 0),
-        trung: Math.max(0, Number(dist.trung) || 0),
-        thuong: Math.max(0, Number(dist.thuong) || 0),
-        cuc: Math.max(0, Number(dist.cuc) || 0),
-      };
-      const sumIn = NV_LB_DIST_KEYS.reduce((s, k) => s + out[k], 0);
-      if (!(sumIn > 0)) return dist;
-      for (const k of NV_LB_DIST_KEYS) out[k] /= sumIn;
+    const NV_CRAFT_KA_PROFILES = {};
+    NV_CRAFT_KA_KEYS.forEach((profKey) => {
+      const profMeta = NV_CRAFT_KA_PROFESSIONS[profKey];
+      NV_CRAFT_KA_TIERS.forEach((tier) => {
+        const pid = `${profKey}_${tier.grade}`;
+        NV_CRAFT_KA_PROFILES[pid] = {
+          id: pid,
+          label: `Trợ Luyện ${profMeta.label} · ${tier.tierLabel}`,
+          lockKey: profKey,
+          profession: profKey,
+          nextGrades: [tier.grade],
+          bonus: tier.bonus,
+          ordered: true,
+          hideNames: false,
+          counts: tier.counts,
+          memBase: tier.memBase,
+          memStep: tier.memStep,
+          pickBase: tier.pickBase,
+          pickStep: tier.pickStep,
+          poolSize: tier.poolSize,
+          penaltyScale: 1,
+          daoLo: profKey,
+          penalty: { ...tier.penalty },
+        };
+      });
+    });
 
-      const takeHong = Math.min(bonus, out.hong);
-      out.hong -= takeHong;
-      let rem = bonus - takeHong;
-      let gained = takeHong;
-      if (rem > 0 && out.hong_nang > 0) {
-        const takeHeavy = Math.min(rem, out.hong_nang);
-        out.hong_nang -= takeHeavy;
-        gained += takeHeavy;
-      }
-      if (gained > 0) {
-        const succSum = out.ha + out.trung + out.thuong;
-        if (succSum > 0) {
-          out.ha += gained * (out.ha / succSum);
-          out.trung += gained * (out.trung / succSum);
-          out.thuong += gained * (out.thuong / succSum);
-        } else {
-          const third = gained / 3;
-          out.ha += third;
-          out.trung += third;
-          out.thuong += third;
-        }
-      }
-      const sumOut = NV_LB_DIST_KEYS.reduce((s, k) => s + Math.max(0, out[k]), 0);
-      if (!(sumOut > 0)) return dist;
-      for (const k of NV_LB_DIST_KEYS) out[k] = Math.max(0, out[k]) / sumOut;
-      return out;
+    const nvNormalizeCraftGrade = (raw) => {
+      if (typeof raw === 'number' && Number.isFinite(raw)) return raw;
+      const s = String(raw || '').trim().toLowerCase();
+      if (!s) return 0;
+      if (NV_GRADE_NAME_TO_NUM[s]) return NV_GRADE_NAME_TO_NUM[s];
+      const n = Number(s);
+      return Number.isFinite(n) ? n : 0;
     };
 
-    const readActiveLuyenBaoBuff = (runObj, grade) => {
+    const nvNormalizeTabText = (txt) => String(txt || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D')
+      .trim()
+      .toLowerCase();
+
+    const nvDetectActiveCraftProfession = (modal) => {
       try {
-        const buff = runObj?.modData?.nam_viet?.ketAn?.buffs?.luyen_bao;
+        const tabBtn = modal?.querySelector?.('.lc-tab button.dang-mo');
+        if (tabBtn) {
+          const norm = nvNormalizeTabText(tabBtn.textContent);
+          if (norm.includes('luyen dan')) return 'luyen_dan';
+          if (norm.includes('luyen bao') || norm.includes('luyen khi')) return 'luyen_bao';
+          if (norm.includes('che phu')) return 'che_phu';
+          if (norm.includes('tran phap')) return 'tran_phap';
+        }
+        if (modal?.querySelector?.('.lc-tab')) return 'luyen_dan';
+        return 'luyen_dan';
+      } catch {
+        return 'luyen_dan';
+      }
+    };
+
+    let nvCraftRecipeCache = null;
+    const nvGetCraftHighGradeCounts = () => {
+      try {
+        const content = tt?.content || (typeof window !== 'undefined' ? window.tuTien?.content : null);
+        const dps = content?.donPhuong;
+        const items = content?.items;
+        if (!dps || !items) return null;
+        const dpSize = typeof dps.size === 'number' ? dps.size : (Array.isArray(dps) ? dps.length : -1);
+        const itemSize = typeof items.size === 'number' ? items.size : (Array.isArray(items) ? items.length : -1);
+        if (nvCraftRecipeCache && nvCraftRecipeCache.dpSize === dpSize && nvCraftRecipeCache.itemSize === itemSize) {
+          return nvCraftRecipeCache.counts;
+        }
+        const counts = { luyen_dan: 0, luyen_bao: 0, che_phu: 0, tran_phap: 0 };
+        const iter = typeof dps.values === 'function' ? dps.values() : (Array.isArray(dps) ? dps : Object.values(dps));
+        for (const dp of iter) {
+          if (!dp || !NV_CRAFT_KA_PROFESSIONS[dp.nghe]) continue;
+          const outItem = typeof items.get === 'function' ? items.get(dp.ra) : items[dp.ra];
+          const g = nvNormalizeCraftGrade(outItem?.pham ?? outItem?.pham_cap ?? dp.pham ?? dp.pham_cap);
+          if (NV_LB_GRADES.includes(g)) counts[dp.nghe]++;
+        }
+        nvCraftRecipeCache = { dpSize, itemSize, counts };
+        return counts;
+      } catch {
+        return null;
+      }
+    };
+
+    const readActiveCraftBuff = (runObj, profession, grade) => {
+      try {
+        if (!NV_CRAFT_KA_PROFESSIONS[profession]) return null;
+        const buff = runObj?.modData?.nam_viet?.ketAn?.buffs?.[profession];
         if (!buff || typeof buff !== 'object') return null;
         const bGrade = Number(buff.grade);
-        if (grade !== undefined && grade !== null && Number.isFinite(bGrade) && bGrade > 0 && bGrade !== Number(grade)) {
+        if (grade !== undefined && grade !== null && (!Number.isFinite(bGrade) || bGrade !== Number(grade))) {
           return null;
         }
         const bonus = Number(buff.bonus);
@@ -26694,13 +26746,14 @@ try {
       }
     };
 
-    const consumeLuyenBaoBuff = (runObj, grade) => {
+    const consumeCraftBuff = (runObj, profession, grade) => {
       try {
+        if (!NV_CRAFT_KA_PROFESSIONS[profession]) return null;
         const buffs = runObj?.modData?.nam_viet?.ketAn?.buffs;
-        if (!buffs || !buffs.luyen_bao) return null;
-        const cur = readActiveLuyenBaoBuff(runObj, grade);
+        if (!buffs || !buffs[profession]) return null;
+        const cur = readActiveCraftBuff(runObj, profession, grade);
         if (!cur) return null;
-        delete buffs.luyen_bao;
+        delete buffs[profession];
         return cur;
       } catch {
         return null;
@@ -26710,7 +26763,7 @@ try {
     try {
       const ka = tt.__nvKetAn;
       if (ka && typeof ka.registerProfile === 'function') {
-        Object.values(NV_LB_KET_AN_PROFILES).forEach((prof) => {
+        Object.values(NV_CRAFT_KA_PROFILES).forEach((prof) => {
           ka.registerProfile(prof.id, prof);
         });
       }
@@ -26718,21 +26771,27 @@ try {
 
     // Lưu ý: mod.modify('craftDistribution', ...) đã được đăng ký đúng ở phase boot(tt, mod).
 
-    // Tiêu hao buff 1 lần đúng lúc hoàn tất mẻ luyện (completeCraftBatch), KHÔNG tiêu hao khi preview lO.
+    // Tiêu hao buff 1 lần đúng lúc hoàn tất mẻ luyện (completeCraftBatch) theo cặp (profession, grade).
     // Hỗ trợ cả định dạng tuple 3 phần tử [exportNamesCsv, getterFn, settersArray] của runtime game gốc lẫn object thường.
     try {
       const makeCompleteCraftBatchWrapper = (origFn) => function nvWrapCompleteCraftBatch(ctx, batchInfo) {
+        try {
+          if (ctx && (ctx.content || ctx.world)) globalThis.__nvLastGameCtx = ctx;
+        } catch {}
         const res = origFn.apply(this, arguments);
         try {
           const dpId = batchInfo?.choice?.dp;
           const dp = dpId ? ctx?.content?.donPhuong?.get?.(dpId) : null;
-          if (dp && dp.nghe === 'luyen_bao') {
+          const profKey = dp?.nghe;
+          if (dp && NV_CRAFT_KA_PROFESSIONS[profKey]) {
             const outItem = ctx?.content?.items?.get?.(dp.ra);
-            const rawGrade = Number(outItem?.pham ?? outItem?.pham_cap ?? 0);
+            const rawGrade = nvNormalizeCraftGrade(outItem?.pham ?? outItem?.pham_cap ?? dp.pham ?? dp.pham_cap);
             if (NV_LB_GRADES.includes(rawGrade)) {
-              const consumed = consumeLuyenBaoBuff(ctx?.run, rawGrade);
+              const consumed = consumeCraftBuff(ctx?.run, profKey, rawGrade);
               if (consumed && typeof showNvMiniToast === 'function') {
-                showNvMiniToast(`Đã dùng ấn lực trợ luyện (+${Math.round(consumed.bonus * 100)}%) cho mẻ ${NV_LB_GRADE_LABELS[rawGrade] || `bậc ${rawGrade}`}.`);
+                const profLabel = NV_CRAFT_KA_PROFESSIONS[profKey].label;
+                const gLabel = NV_LB_GRADE_LABELS[rawGrade] || `bậc ${rawGrade}`;
+                showNvMiniToast(`Đã dùng ấn lực trợ luyện ${profLabel} (+${Math.round(consumed.bonus * 100)}%) cho mẻ ${gLabel}.`);
               }
             }
           }
@@ -26755,9 +26814,722 @@ try {
           craftPatch.__nvLbBuffWrapped = true;
         }
       }
+      // ── v1.7.45: Hệ thống Bậc nghề 5/6/7 (Tôn / Đế / Tổ), Khảo hạch, Học bí phương & Kiểm tra phẩm cấp chuẩn hóa ──
+      // Không đụng bậc gốc 0–4 và phẩm 1–7; tránh bẫy Ml(bac)=bac+2 đụng 8 (Nghịch Thiên) / 9 (padding).
+      const NV_EXT_CRAFT_RANKS = {
+        5: {
+          canhGioi: 6, realmLabel: 'Luyện Hư', kinhNghiem: 1000, diem: 40, tranPham: 10, phamLabel: 'Hư phẩm',
+          examFeeLt: 25000, examFeeCh: 2500,
+          names: { luyen_dan: 'Đan Tôn', che_phu: 'Phù Tôn', luyen_bao: 'Khí Tôn', tran_phap: 'Trận Tôn' },
+        },
+        6: {
+          canhGioi: 7, realmLabel: 'Hợp Thể', kinhNghiem: 1600, diem: 48, tranPham: 11, phamLabel: 'Đạo phẩm',
+          examFeeLt: 80000, examFeeCh: 6000,
+          names: { luyen_dan: 'Đan Đế', che_phu: 'Phù Đế', luyen_bao: 'Khí Đế', tran_phap: 'Trận Đế' },
+        },
+        7: {
+          canhGioi: 8, realmLabel: 'Đại Thừa', kinhNghiem: 2400, diem: 56, tranPham: 12, phamLabel: 'Thượng Tiên phẩm',
+          examFeeLt: 200000, examFeeCh: 12000,
+          names: { luyen_dan: 'Đan Tổ', che_phu: 'Phù Tổ', luyen_bao: 'Khí Tổ', tran_phap: 'Trận Tổ' },
+        },
+      };
+      const NV_CRAFT_MAX_RANK = 7;
+      const NV_CRAFT_EXAM_COOLDOWN_YEARS = 3;
+      const NV_CRAFT_MAX_BATCH = 5;
+      const NV_GRADE_LABELS_ALL = {
+        1: 'Phàm phẩm', 2: 'Linh phẩm', 3: 'Huyền phẩm', 4: 'Địa phẩm', 5: 'Thiên phẩm', 6: 'Tiên phẩm', 7: 'Thần phẩm',
+        10: 'Hư phẩm', 11: 'Đạo phẩm', 12: 'Thượng Tiên phẩm',
+      };
+      const nvGradeRank = (rawGrade) => {
+        const g = nvNormalizeCraftGrade(rawGrade) ?? (Number(rawGrade) || 0);
+        if (g === 10) return 8;
+        if (g === 11) return 9;
+        if (g === 12) return 10;
+        if (g >= 1 && g <= 7) return g;
+        return g;
+      };
+      const nvReqRankForGradeRank = (gRank) => {
+        if (gRank <= 7) return Math.max(0, gRank - 3);
+        if (gRank === 8) return 5; // Hư phẩm -> cần bậc 5 (Tôn)
+        if (gRank === 9) return 5; // Đạo phẩm -> vượt 1 bậc từ Tôn (bac=5) hoặc tinh thông Đế (bac=6)
+        if (gRank >= 10) return 6; // Thượng Tiên phẩm -> vượt 1 bậc từ Đế (bac=6) hoặc tinh thông Tổ (bac=7)
+        return 0;
+      };
+      const nvTranPham = (bac) => {
+        const b = Math.max(0, Math.floor(Number(bac) || 0));
+        if (b <= 4) return b + 2;
+        if (b === 5) return 10;
+        if (b === 6) return 11;
+        return 12;
+      };
+      const nvTenBacNghe = (prof, bac, origFn) => {
+        const b = Math.max(0, Math.floor(Number(bac) || 0));
+        if (NV_EXT_CRAFT_RANKS[b]?.names?.[prof]) return NV_EXT_CRAFT_RANKS[b].names[prof];
+        if (typeof origFn === 'function') return origFn(prof, b);
+        const base = {
+          luyen_dan: ['Đan đồ', 'Đan sư', 'Đại đan sư', 'Đan tông', 'Đan thánh'],
+          che_phu: ['Phù đồ', 'Phù sư', 'Đại phù sư', 'Phù tông', 'Phù thánh'],
+          luyen_bao: ['Khí đồ', 'Khí sư', 'Đại khí sư', 'Khí tông', 'Khí thánh'],
+          tran_phap: ['Trận đồ', 'Trận sư', 'Đại trận sư', 'Trận tông', 'Trận thánh'],
+        };
+        return base[prof]?.[b] || base[prof]?.[0] || String(prof);
+      };
+      const nvTranKinhNghiem = (bac, origFn) => {
+        const b = Math.max(0, Math.floor(Number(bac) || 0));
+        if (b === 4) return NV_EXT_CRAFT_RANKS[5].kinhNghiem; // 1000
+        if (b === 5) return NV_EXT_CRAFT_RANKS[6].kinhNghiem; // 1600
+        if (b === 6) return NV_EXT_CRAFT_RANKS[7].kinhNghiem; // 2400
+        if (b >= 7) return undefined;
+        if (typeof origFn === 'function') return origFn(b);
+        return [40, 120, 300, 600][b];
+      };
+      const nvReadBacNghe = (nv, prof) => {
+        const raw = nv?.nghe?.[prof]?.bac;
+        if (raw === undefined || raw === null) return undefined;
+        return Math.max(0, Math.min(NV_CRAFT_MAX_RANK, Math.floor(Number(raw) || 0)));
+      };
+
+      const readCraftExport = (name) => {
+        if (!craftPatch) return null;
+        if (Array.isArray(craftPatch) && craftPatch.length >= 3 && typeof craftPatch[0] === 'string' && typeof craftPatch[1] === 'function') {
+          const idx = craftPatch[0].split(',').map((s) => s.trim()).indexOf(name);
+          return idx >= 0 ? { idx, fn: craftPatch[1]()?.[idx], setter: craftPatch[2]?.[idx] } : null;
+        }
+        if (typeof craftPatch[name] === 'function') {
+          return { idx: -1, fn: craftPatch[name], setter: (v) => { craftPatch[name] = v; } };
+        }
+        return null;
+      };
+      const wrapCraftExport = (name, makeWrapped) => {
+        const entry = readCraftExport(name);
+        if (!entry || typeof entry.setter !== 'function') return null;
+        const orig = entry.fn;
+        const wrapped = makeWrapped(orig);
+        entry.setter(wrapped);
+        return wrapped;
+      };
+
+      const NV_ALL_CRAFT_RANKS = {
+        1: { canhGioi: 1, realmLabel: 'Trúc Cơ', kinhNghiem: 40, diem: 8, tranPham: 3, phamLabel: 'Huyền phẩm', examFeeLt: 0, examFeeCh: 0 },
+        2: { canhGioi: 2, realmLabel: 'Kim Đan', kinhNghiem: 120, diem: 16, tranPham: 4, phamLabel: 'Địa phẩm', examFeeLt: 0, examFeeCh: 0 },
+        3: { canhGioi: 3, realmLabel: 'Nguyên Anh', kinhNghiem: 300, diem: 24, tranPham: 5, phamLabel: 'Thiên phẩm', examFeeLt: 0, examFeeCh: 0 },
+        4: { canhGioi: 4, realmLabel: 'Hóa Thần', kinhNghiem: 600, diem: 32, tranPham: 6, phamLabel: 'Tiên phẩm', examFeeLt: 0, examFeeCh: 0 },
+        5: NV_EXT_CRAFT_RANKS[5],
+        6: NV_EXT_CRAFT_RANKS[6],
+        7: NV_EXT_CRAFT_RANKS[7],
+      };
+      const NV_EXAM_KET_AN_TIERS = {
+        1: { nextBac: 1, rankShort: 'Sư', phamLabel: 'Huyền phẩm', counts: [2], memBase: 2.6, memStep: 0.7, pickBase: 7.5, pickStep: 1.5, poolSize: 5 },
+        2: { nextBac: 2, rankShort: 'Đại sư', phamLabel: 'Địa phẩm', counts: [2, 3], memBase: 2.4, memStep: 0.7, pickBase: 7.0, pickStep: 1.4, poolSize: 6 },
+        3: { nextBac: 3, rankShort: 'Tông', phamLabel: 'Thiên phẩm', counts: [2, 3, 4], memBase: 2.2, memStep: 0.68, pickBase: 6.5, pickStep: 1.35, poolSize: 8 },
+        4: { nextBac: 4, rankShort: 'Thánh', phamLabel: 'Tiên phẩm', counts: [3, 4, 5], memBase: 2.1, memStep: 0.65, pickBase: 6.0, pickStep: 1.25, poolSize: 9 },
+        5: { nextBac: 5, rankShort: 'Tôn', phamLabel: 'Hư phẩm', counts: [3, 4, 5, 6], memBase: 2.1, memStep: 0.62, pickBase: 5.8, pickStep: 1.2, poolSize: 10 },
+        6: { nextBac: 6, rankShort: 'Đế', phamLabel: 'Đạo phẩm', counts: [4, 5, 6, 7], memBase: 2.2, memStep: 0.58, pickBase: 5.6, pickStep: 1.15, poolSize: 12 },
+        7: { nextBac: 7, rankShort: 'Tổ', phamLabel: 'Thượng Tiên phẩm', counts: [4, 5, 6, 7, 8], memBase: 2.4, memStep: 0.55, pickBase: 5.5, pickStep: 1.05, poolSize: 14 },
+      };
+      const NV_EXAM_KET_AN_PROFILES = {};
+      NV_CRAFT_KA_KEYS.forEach((profKey) => {
+        const profMeta = NV_CRAFT_KA_PROFESSIONS[profKey];
+        for (let nb = 1; nb <= NV_CRAFT_MAX_RANK; nb++) {
+          const tier = NV_EXAM_KET_AN_TIERS[nb];
+          const pid = `khao_hach_${profKey}_${nb}`;
+          NV_EXAM_KET_AN_PROFILES[pid] = {
+            id: pid,
+            label: `Khảo hạch ${profMeta.label} · ${tier.rankShort} (${tier.phamLabel})`,
+            lockKey: profKey,
+            profession: profKey,
+            nextBac: nb,
+            ordered: true,
+            hideNames: false,
+            counts: tier.counts.slice(),
+            memBase: tier.memBase,
+            memStep: tier.memStep,
+            pickBase: tier.pickBase,
+            pickStep: tier.pickStep,
+            poolSize: tier.poolSize,
+            penaltyScale: 1,
+          };
+        }
+      });
+      if (tt.__nvKetAn && typeof tt.__nvKetAn.registerProfile === 'function') {
+        Object.values(NV_EXAM_KET_AN_PROFILES).forEach((prof) => {
+          tt.__nvKetAn.registerProfile(prof.id, prof);
+        });
+      }
+      const craftApi = {
+        EXT_RANKS: NV_EXT_CRAFT_RANKS,
+        ALL_RANK_META: NV_ALL_CRAFT_RANKS,
+        EXAM_TIERS: NV_EXAM_KET_AN_TIERS,
+        EXAM_PROFILES: NV_EXAM_KET_AN_PROFILES,
+        MAX_RANK: NV_CRAFT_MAX_RANK,
+        EXAM_COOLDOWN_YEARS: NV_CRAFT_EXAM_COOLDOWN_YEARS,
+        gradeRank: nvGradeRank,
+        tranPham: nvTranPham,
+        tenBacNghe: (prof, bac) => nvTenBacNghe(prof, bac),
+        tranKinhNghiem: (bac) => nvTranKinhNghiem(bac),
+        bacNghe: (nv, prof) => nvReadBacNghe(nv, prof),
+        khoaRot: (prof, viTri) => `khao_hach_rot.${prof}.${viTri}`,
+        lePhiKhaoHach: null,
+        thieuDeKhaoHach: null,
+        phanBoKhaoHach: null,
+        khaoHach: null,
+        createExamCallbacks: null,
+      };
+      tt.__nvCraftRanks = craftApi;
+
+      if (craftPatch && !craftPatch.__nvRankExtWrapped) {
+        const origTranPham = readCraftExport('tranPham')?.fn;
+        const origTenBac = readCraftExport('tenBacNghe')?.fn;
+        const origNguonDiemGoc = readCraftExport('nguonDiemGoc')?.fn;
+        const origNguonDiem = readCraftExport('nguonDiem')?.fn;
+        const origTiLeThanh = readCraftExport('tiLeThanh')?.fn;
+        const origPhanBo = readCraftExport('phanBo')?.fn;
+        const origModDist = readCraftExport('modDistribution')?.fn;
+        const origDoKhoPham = readCraftExport('doKhoPham')?.fn;
+        const origChuanHoa = readCraftExport('chuanHoaLuyen')?.fn;
+        const origCanMoiMe = readCraftExport('canMoiMe')?.fn;
+        const origTranKn = readCraftExport('tranKinhNghiem')?.fn;
+        const origQuayKetQua = readCraftExport('quayKetQua')?.fn;
+        const origKhoaRot = readCraftExport('khoaRot')?.fn;
+        const origAddInjury = readCraftExport('addHeavyFailInjury')?.fn;
+
+        const getKhoaRotKey = (prof, viTri) => (
+          typeof origKhoaRot === 'function' ? origKhoaRot(prof, viTri) : `khao_hach_rot.${prof}.${viTri}`
+        );
+        craftApi.khoaRot = getKhoaRotKey;
+
+        const nvCaptureGameCtx = (ctx) => {
+          try {
+            if (ctx && (ctx.content || ctx.world)) globalThis.__nvLastGameCtx = ctx;
+          } catch {}
+        };
+        const resolveGameContent = (ttApi, stateObj) => {
+          try {
+            return stateObj?.content
+              || ttApi?.content
+              || ttApi?.game?.content
+              || ttApi?.ctx?.content
+              || (typeof ttApi?.getContent === 'function' ? ttApi.getContent() : null)
+              || globalThis.__nvLastGameCtx?.content
+              || (typeof window !== 'undefined' ? window.tuTien?.content : null)
+              || null;
+          } catch { return null; }
+        };
+        const resolveGameWorld = (ttApi, stateObj) => {
+          try {
+            return stateObj?.world
+              || ttApi?.world
+              || ttApi?.game?.world
+              || ttApi?.ctx?.world
+              || (typeof ttApi?.getWorld === 'function' ? ttApi.getWorld() : null)
+              || globalThis.__nvLastGameCtx?.world
+              || (typeof window !== 'undefined' ? window.tuTien?.world : null)
+              || null;
+          } catch { return null; }
+        };
+        const buildCraftGameCtx = (ttApi, runObj, stateObj) => {
+          const last = globalThis.__nvLastGameCtx;
+          const content = resolveGameContent(ttApi, stateObj);
+          const world = resolveGameWorld(ttApi, stateObj);
+          const emit = (ev, data) => { try { ttApi?.emit?.(ev, data); } catch {} };
+          if (last && last.run === runObj && last.content && last.world) return last;
+          const base = (last && typeof last === 'object') ? { ...last } : {};
+          base.run = runObj;
+          if (content) base.content = content;
+          if (world) base.world = world;
+          if (typeof base.emit !== 'function') base.emit = emit;
+          return base;
+        };
+        const ensureCompleteGameCtx = (ctx) => {
+          nvCaptureGameCtx(ctx);
+          const st = safeState(tt);
+          const content = ctx?.content || resolveGameContent(tt, st);
+          const world = ctx?.world || resolveGameWorld(tt, st);
+          if (ctx && ctx.content && ctx.world) return ctx;
+          const last = globalThis.__nvLastGameCtx;
+          return {
+            ...(last && typeof last === 'object' ? last : {}),
+            ...(ctx && typeof ctx === 'object' ? ctx : {}),
+            run: ctx?.run || st?.run || last?.run,
+            ...(content ? { content } : {}),
+            ...(world ? { world } : {}),
+          };
+        };
+        craftApi.resolveGameContent = resolveGameContent;
+        craftApi.resolveGameWorld = resolveGameWorld;
+        craftApi.buildCraftGameCtx = buildCraftGameCtx;
+
+        const withClampedRank4 = (nv, prof, fn) => {
+          const ngheObj = nv?.nghe?.[prof];
+          if (!ngheObj) return fn();
+          const realBac = Math.max(0, Math.min(NV_CRAFT_MAX_RANK, Math.floor(Number(ngheObj.bac) || 0)));
+          if (realBac <= 4) return fn();
+          const origRaw = ngheObj.bac;
+          ngheObj.bac = 4;
+          try {
+            return fn();
+          } finally {
+            ngheObj.bac = origRaw;
+          }
+        };
+
+        const patchScoreRows = (rows, prof, realBac, itemGrade) => {
+          if (!Array.isArray(rows)) return rows;
+          const capGrade = nvTranPham(realBac);
+          const gNorm = nvNormalizeCraftGrade(itemGrade) ?? (Number(itemGrade) || 0);
+          const capLabel = NV_GRADE_LABELS_ALL[capGrade] || `Bậc ${capGrade}`;
+          const isOver = nvGradeRank(gNorm) > nvGradeRank(capGrade);
+          const baseRank4Name = nvTenBacNghe(prof, 4, origTenBac);
+          const extName = nvTenBacNghe(prof, realBac, origTenBac);
+          return rows.map((row) => {
+            if (!row) return row;
+            let out = row;
+            if (row.id === 'over_tier') {
+              out = {
+                ...out,
+                gt: isOver ? -20 : 0,
+                giai: `Món cao hơn ${capLabel} thì −20, không ra Cực.`,
+              };
+            } else if (realBac >= 5 && NV_EXT_CRAFT_RANKS[realBac]) {
+              const isRankRow = row.ten === baseRank4Name || row.ten === extName || row.gt === 32;
+              if (isRankRow) {
+                out = {
+                  ...out,
+                  ten: extName,
+                  gt: NV_EXT_CRAFT_RANKS[realBac].diem,
+                  giai: `${extName} +${NV_EXT_CRAFT_RANKS[realBac].diem} (tinh thông ${capLabel})`,
+                };
+              }
+            }
+            const nextTen = typeof out.ten === 'string' && out.ten.includes('Nghịch Thiên')
+              ? out.ten.replace(/Nghịch Thiên/g, capLabel)
+              : out.ten;
+            const nextGiai = typeof out.giai === 'string' && out.giai.includes('Nghịch Thiên')
+              ? out.giai.replace(/Nghịch Thiên/g, capLabel)
+              : out.giai;
+            if (nextTen !== out.ten || nextGiai !== out.giai) {
+              out = { ...out, ten: nextTen, giai: nextGiai };
+            }
+            return out;
+          });
+        };
+
+        // slot 1: tranPham
+        wrapCraftExport('tranPham', () => (bac) => {
+          const b = Math.max(0, Math.floor(Number(bac) || 0));
+          if (b <= 4 && typeof origTranPham === 'function') return origTranPham(b);
+          return nvTranPham(b);
+        });
+
+        // slot 3: bacNghe (bỏ kẹp cứng bb=4, mở tới 7)
+        wrapCraftExport('bacNghe', () => (nv, prof) => nvReadBacNghe(nv, prof));
+
+        // slot 6: tenBacNghe
+        wrapCraftExport('tenBacNghe', (orig) => (prof, bac) => nvTenBacNghe(prof, bac, orig));
+
+        // slot 23: nguonDiemGoc (KW — chữ ký gốc: (gameCtx, prof, grade, hoa, place, furnaceGrade, he))
+        const wrappedNguonDiemGoc = wrapCraftExport('nguonDiemGoc', (orig) => function (gameCtx, prof, grade, hoa, place, furnaceGrade, he) {
+          nvCaptureGameCtx(gameCtx);
+          const nv = gameCtx?.run?.nhanVat;
+          const realBac = nvReadBacNghe(nv, prof) ?? 0;
+          const rows = withClampedRank4(nv, prof, () => (
+            typeof orig === 'function' ? orig.call(this, gameCtx, prof, grade, hoa, place, furnaceGrade, he) : []
+          ));
+          try {
+            return patchScoreRows(rows, prof, realBac, grade);
+          } catch {}
+          return rows;
+        });
+
+        // slot 24: nguonDiem (_qe — chữ ký gốc: (gameCtx, choice, place))
+        wrapCraftExport('nguonDiem', (orig) => function (gameCtx, choice, place) {
+          nvCaptureGameCtx(gameCtx);
+          const nv = gameCtx?.run?.nhanVat;
+          const dp = gameCtx?.content?.donPhuong?.get?.(choice?.dp);
+          const prof = dp?.nghe;
+          const outItem = dp ? gameCtx?.content?.items?.get?.(dp.ra) : null;
+          const itemGrade = outItem?.pham ?? outItem?.pham_cap ?? dp?.pham ?? dp?.pham_cap;
+          const realBac = prof ? (nvReadBacNghe(nv, prof) ?? 0) : 0;
+          const rows = withClampedRank4(nv, prof, () => (
+            typeof orig === 'function' ? orig.call(this, gameCtx, choice, place) : []
+          ));
+          try {
+            return prof ? patchScoreRows(rows, prof, realBac, itemGrade) : rows;
+          } catch {}
+          return rows;
+        });
+
+        // slot 28: coCuc
+        wrapCraftExport('coCuc', () => (bac, grade) => nvGradeRank(grade) < nvGradeRank(nvTranPham(bac)));
+
+        // slot 31: lyDoKhongHoc (mở học bí phương 10/11/12 theo đúng bậc Tôn/Đế/Tổ)
+        wrapCraftExport('lyDoKhongHoc', (orig) => function (gameCtx, dp) {
+          nvCaptureGameCtx(gameCtx);
+          const nv = gameCtx?.run?.nhanVat;
+          if (!nv || !dp) return typeof orig === 'function' ? orig.call(this, gameCtx, dp) : undefined;
+          if (Array.isArray(nv.donPhuong) && nv.donPhuong.includes(dp.id)) return 'Đã thuộc bí phương này';
+          const outItem = gameCtx?.content?.items?.get?.(dp.ra);
+          const grade = nvNormalizeCraftGrade(outItem?.pham ?? outItem?.pham_cap ?? dp.pham ?? dp.pham_cap);
+          if (grade && grade >= 10 && grade <= 12) {
+            const bac = nvReadBacNghe(nv, dp.nghe) ?? 0;
+            const gRank = nvGradeRank(grade);
+            const capRank = nvGradeRank(nvTranPham(bac));
+            if (gRank > capRank + 1) {
+              const reqRank = nvReqRankForGradeRank(gRank);
+              const reqName = nvTenBacNghe(dp.nghe, reqRank, origTenBac);
+              return `Chữ thì đọc được, ý thì chưa thấu: bí phương này đòi tay nghề từ bậc ${reqName} trở lên.`;
+            }
+            return undefined;
+          }
+          return typeof orig === 'function' ? orig.call(this, gameCtx, dp) : undefined;
+        });
+
+        // slot 33: chuanBiLuyen (tạm kẹp bac=4 quanh lời gọi orig để KW nội bộ không crash undefined.diem)
+        wrapCraftExport('chuanBiLuyen', (orig) => function (gameCtx, choice, place) {
+          nvCaptureGameCtx(gameCtx);
+          const nv = gameCtx?.run?.nhanVat;
+          const dpLookup = gameCtx?.content?.donPhuong?.get?.(choice?.dp);
+          const profLookup = dpLookup?.nghe;
+          const realBacLookup = profLookup ? (nvReadBacNghe(nv, profLookup) ?? 0) : 0;
+          const res = withClampedRank4(nv, profLookup, () => (
+            typeof orig === 'function' ? orig.call(this, gameCtx, choice, place) : undefined
+          ));
+          try {
+            if (!res) return res;
+            const dp = res.dp || dpLookup;
+            if (!nv || !dp || !dp.nghe) return res;
+            const grade = nvNormalizeCraftGrade(res.pham ?? res.ra?.pham ?? dp.pham ?? dp.pham_cap);
+            const bac = nvReadBacNghe(nv, dp.nghe) ?? realBacLookup;
+
+            // Cập nhật lại bảng điểm & over_tier theo bậc thật (>= 5) nếu game trả về mảng nguon
+            let patchedNguon = res.nguon;
+            let patchedDiem = res.diem;
+            if (bac >= 5 && Array.isArray(res.nguon)) {
+              patchedNguon = patchScoreRows(res.nguon, dp.nghe, bac, grade);
+              patchedDiem = patchedNguon.reduce((acc, row) => acc + (Number(row?.gt) || 0), 0);
+            }
+            const nextResBase = (patchedNguon !== res.nguon) ? { ...res, nguon: patchedNguon, diem: patchedDiem } : res;
+
+            if (!grade || grade < 10 || grade > 12) return nextResBase;
+
+            const gRank = nvGradeRank(grade);
+            const capRank = nvGradeRank(nvTranPham(bac));
+            if (gRank > capRank + 1) {
+              const reqRank = nvReqRankForGradeRank(gRank);
+              const reqName = nvTenBacNghe(dp.nghe, reqRank, origTenBac);
+              return {
+                ...nextResBase,
+                chan: `Tay nghề còn kém quá xa (cần đạt bậc ${reqName})`,
+                soMeToiDa: 0,
+              };
+            }
+            if (nextResBase.chan !== 'Tay nghề còn kém quá xa') return nextResBase;
+
+            const normChoice = typeof origChuanHoa === 'function' ? origChuanHoa(gameCtx, choice) : choice;
+            const items = gameCtx?.content?.items;
+            const tuiDo = nv.tuiDo || {};
+            const chuList = Array.isArray(dp.chu) ? dp.chu : [];
+            const missingChu = chuList
+              .filter((c) => (tuiDo[c.id] ?? 0) < c.so)
+              .map((c) => `${items?.get?.(c.id)?.ten ?? c.id} ×${c.so}`);
+            const phuDef = Array.isArray(dp.phu) ? dp.phu : [];
+            const missingPhu = phuDef.some((_, idx) => !(normChoice?.phu?.[idx]));
+            const rent = Number(res.thue ?? 0);
+            const linhThachCost = Number(dp.linh_thach ?? 0) + rent;
+            const congHienCost = Number(res.congHien ?? 0);
+
+            let maxBatch = NV_CRAFT_MAX_BATCH;
+            const needMap = typeof origCanMoiMe === 'function' ? origCanMoiMe(dp, normChoice) : null;
+            if (needMap && typeof needMap[Symbol.iterator] === 'function') {
+              for (const [itemId, qty] of needMap) {
+                if (qty > 0) maxBatch = Math.min(maxBatch, Math.floor((tuiDo[itemId] ?? 0) / qty));
+              }
+            } else {
+              for (const c of chuList) {
+                if (c.so > 0) maxBatch = Math.min(maxBatch, Math.floor((tuiDo[c.id] ?? 0) / c.so));
+              }
+              for (const pId of (normChoice?.phu || [])) {
+                if (pId) maxBatch = Math.min(maxBatch, Math.floor(tuiDo[pId] ?? 0));
+              }
+              if (normChoice?.dan) {
+                maxBatch = Math.min(maxBatch, Math.floor(tuiDo[normChoice.dan] ?? 0));
+              }
+            }
+            if (linhThachCost > 0) maxBatch = Math.min(maxBatch, Math.floor((nv.linhThach ?? 0) / linhThachCost));
+            if (congHienCost > 0) maxBatch = Math.min(maxBatch, Math.floor((nv.congHien ?? 0) / congHienCost));
+
+            let nextChan;
+            if (missingChu.length) {
+              nextChan = `Thiếu chủ liệu: ${missingChu.join(', ')}`;
+            } else if (missingPhu) {
+              nextChan = 'Chưa đặt đủ phụ liệu';
+            } else if (linhThachCost > 0 && (nv.linhThach ?? 0) < linhThachCost) {
+              nextChan = rent > 0
+                ? `Cần ${linhThachCost} linh thạch mỗi mẻ (cả tiền thuê lò)`
+                : `Cần ${linhThachCost} linh thạch mỗi mẻ`;
+            } else if (congHienCost > 0 && (nv.congHien ?? 0) < congHienCost) {
+              nextChan = `Cần ${congHienCost} cống hiến mỗi mẻ`;
+            } else if (maxBatch < 1) {
+              nextChan = 'Không đủ liệu cho một mẻ';
+            }
+
+            return {
+              ...nextResBase,
+              chan: nextChan,
+              soMeToiDa: nextChan ? 0 : maxBatch,
+            };
+          } catch {}
+          return res;
+        });
+
+        // slot 36: tranKinhNghiem
+        wrapCraftExport('tranKinhNghiem', (orig) => (bac) => nvTranKinhNghiem(bac, orig));
+
+        // slot 39: themKinhNghiem (cho phép bac=4,5,6 tích KN tới 1000/1600/2400)
+        wrapCraftExport('themKinhNghiem', (orig) => (ngheState, gain) => {
+          if (!ngheState) return 0;
+          const b = Math.max(0, Math.floor(Number(ngheState.bac) || 0));
+          if (b < 4 && typeof orig === 'function') return orig(ngheState, gain);
+          const cap = nvTranKinhNghiem(b, origTranKn);
+          if (!Number.isFinite(ngheState.kinhNghiem)) ngheState.kinhNghiem = 0;
+          if (cap === undefined || !(gain > 0) || !Number.isFinite(gain)) return 0;
+          const prev = ngheState.kinhNghiem;
+          ngheState.kinhNghiem = Math.min(cap, prev + gain);
+          return ngheState.kinhNghiem - prev;
+        });
+
+        // slot 48: lePhiKhaoHach
+        craftApi.lePhiKhaoHach = wrapCraftExport('lePhiKhaoHach', (orig) => (gameCtx, prof, phiType) => {
+          const ctx = ensureCompleteGameCtx(gameCtx);
+          const bac = nvReadBacNghe(ctx?.run?.nhanVat, prof) ?? 0;
+          const nextMeta = NV_EXT_CRAFT_RANKS[bac + 1];
+          if (bac >= 4 && nextMeta) {
+            return phiType === 'cong_hien' ? nextMeta.examFeeCh : nextMeta.examFeeLt;
+          }
+          if (typeof orig === 'function' && ctx?.world && typeof ctx.world.info === 'function') {
+            try { return orig(ctx, prof, phiType); } catch {}
+          }
+          if (typeof orig === 'function' && ctx?.content && !ctx?.world) {
+            try { return orig(ctx, prof, phiType); } catch {}
+          }
+          const nextBac = bac + 1;
+          if (phiType === 'cong_hien') return 10 * (nextBac + 1);
+          const baseFeeFallback = [0, 100, 300, 1000, 5000];
+          return baseFeeFallback[nextBac] ?? 100;
+        });
+
+        // slot 49: thieuDeKhaoHach
+        craftApi.thieuDeKhaoHach = wrapCraftExport('thieuDeKhaoHach', (orig) => (gameCtx, prof, phiType) => {
+          const ctx = ensureCompleteGameCtx(gameCtx);
+          const nv = ctx?.run?.nhanVat;
+          const r = nv?.nghe?.[prof];
+          if (!r) return typeof orig === 'function' ? orig(ctx, prof, phiType) : ['chưa vào nghề'];
+          const bac = Math.max(0, Math.floor(Number(r.bac) || 0));
+          if (bac < 4 && typeof orig === 'function') {
+            try { return orig(ctx, prof, phiType); } catch {}
+          }
+          if (bac >= NV_CRAFT_MAX_RANK) return ['đã tới bậc cao nhất'];
+          const nextMeta = NV_ALL_CRAFT_RANKS[bac + 1] || NV_EXT_CRAFT_RANKS[bac + 1];
+          const missing = [];
+          if (!nextMeta) return missing;
+          const curKn = Math.floor(Number(r.kinhNghiem) || 0);
+          if (curKn < nextMeta.kinhNghiem) {
+            missing.push(`cần ${nextMeta.kinhNghiem} kinh nghiệm (có ${curKn})`);
+          }
+          if ((Number(nv.canhGioi) || 0) < nextMeta.canhGioi) {
+            missing.push(`cần cảnh giới ${nextMeta.realmLabel}`);
+          }
+          const flagKey = getKhoaRotKey(prof, ctx?.run?.viTri);
+          const lastFailYear = ctx?.run?.flags?.[flagKey];
+          if (typeof lastFailYear === 'number' && ((Number(ctx?.run?.nam) || 0) - lastFailYear) < NV_CRAFT_EXAM_COOLDOWN_YEARS) {
+            const waitLeft = Math.max(1, NV_CRAFT_EXAM_COOLDOWN_YEARS - ((Number(ctx?.run?.nam) || 0) - lastFailYear));
+            missing.push(`vừa rớt, ${waitLeft} năm sau mới thi lại`);
+          }
+          if (phiType) {
+            const fee = craftApi.lePhiKhaoHach(ctx, prof, phiType);
+            const cur = phiType === 'cong_hien' ? (Number(nv.congHien) || 0) : (Number(nv.linhThach) || 0);
+            if (cur < fee) {
+              missing.push(phiType === 'cong_hien' ? `lệ phí ${fee} cống hiến` : `lệ phí ${fee.toLocaleString('vi-VN')} linh thạch`);
+            }
+          }
+          return missing;
+        });
+
+        // slot 50: phanBoKhaoHach
+        craftApi.phanBoKhaoHach = wrapCraftExport('phanBoKhaoHach', (orig) => (gameCtx, prof, hoa = 'on') => {
+          const ctx = ensureCompleteGameCtx(gameCtx);
+          const bac = nvReadBacNghe(ctx?.run?.nhanVat, prof) ?? 0;
+          if (bac < 4 && typeof orig === 'function') {
+            try { return orig(ctx, prof, hoa); } catch {}
+          }
+          const nextRank = Math.min(NV_CRAFT_MAX_RANK, bac + 1);
+          const examGrade = nvTranPham(nextRank);
+          const scoreRows = typeof wrappedNguonDiemGoc === 'function'
+            ? wrappedNguonDiemGoc(ctx, prof, examGrade, hoa, { ten: 'Trường thi', diem: 0 }, examGrade)
+            : (typeof origNguonDiemGoc === 'function'
+              ? patchScoreRows(
+                withClampedRank4(ctx?.run?.nhanVat, prof, () => origNguonDiemGoc(ctx, prof, examGrade, hoa, { ten: 'Trường thi', diem: 0 }, examGrade)),
+                prof,
+                bac,
+                examGrade
+              )
+              : []);
+          const totalScore = Array.isArray(scoreRows)
+            ? scoreRows.filter((row) => row && row.id !== 'over_tier').reduce((acc, row) => acc + (Number(row.gt) || 0), 0)
+            : 0;
+          const diff = typeof origDoKhoPham === 'function' ? origDoKhoPham(examGrade) : (examGrade === 10 ? 90 : examGrade === 11 ? 115 : 140);
+          const rate = typeof origTiLeThanh === 'function' ? origTiLeThanh(totalScore, diff) : Math.max(0.05, Math.min(0.95, 0.5 + (totalScore - diff) * 0.01));
+          const rawDist = typeof origPhanBo === 'function'
+            ? origPhanBo(rate, hoa, false)
+            : { hong_nang: 0, hong: Math.max(0, 1 - rate), ha: rate * 0.25, trung: rate * 0.35, thuong: rate * 0.4, cuc: 0 };
+          const dist = typeof origModDist === 'function'
+            ? origModDist(rawDist, prof, examGrade, 'exam')
+            : rawDist;
+          return {
+            pham: examGrade,
+            phanBo: dist,
+            qua: Math.max(0, Math.min(1, (Number(dist?.thuong) || 0) + (Number(dist?.cuc) || 0))),
+          };
+        });
+
+        // slot 51: khaoHach
+        craftApi.khaoHach = wrapCraftExport('khaoHach', (orig) => (gameCtx, prof, hoa = 'on', phiType = 'linh_thach') => {
+          const ctx = ensureCompleteGameCtx(gameCtx);
+          const nv = ctx?.run?.nhanVat;
+          const r = nv?.nghe?.[prof];
+          if (!r) return typeof orig === 'function' ? orig(ctx, prof, hoa, phiType) : false;
+          const bac = Math.max(0, Math.floor(Number(r.bac) || 0));
+          if (bac < 4 && typeof orig === 'function') return orig(ctx, prof, hoa, phiType);
+          const missing = craftApi.thieuDeKhaoHach(ctx, prof, phiType);
+          if (missing.length) {
+            try { showNvMiniToast(`Chưa dự thi được: ${missing.join(', ')}.`); } catch {}
+            return false;
+          }
+          const fee = craftApi.lePhiKhaoHach(ctx, prof, phiType);
+          if (phiType === 'cong_hien') nv.congHien = Math.max(0, (Number(nv.congHien) || 0) - fee);
+          else nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - fee);
+
+          const examInfo = craftApi.phanBoKhaoHach(ctx, prof, hoa);
+          const roll = typeof origQuayKetQua === 'function'
+            ? origQuayKetQua(ctx, examInfo.phanBo, prof)
+            : (Math.random() < examInfo.qua ? 'thuong' : 'hong');
+          if (roll === 'hong_nang' && typeof origAddInjury === 'function') {
+            try { origAddInjury(nv, examInfo.pham); } catch {}
+          }
+          const passed = roll === 'thuong' || roll === 'cuc';
+          const flagKey = getKhoaRotKey(prof, ctx?.run?.viTri);
+          if (passed) {
+            r.bac = Math.min(NV_CRAFT_MAX_RANK, bac + 1);
+            r.kinhNghiem = 0;
+            if (ctx?.run?.flags) delete ctx.run.flags[flagKey];
+            const newTitle = nvTenBacNghe(prof, r.bac, origTenBac);
+            try { ctx?.emit?.('professionPromoted', { profession: prof, rank: r.bac }); } catch {}
+            try { tt?.emit?.('professionPromoted', { profession: prof, rank: r.bac }); } catch {}
+            try { showNvMiniToast(`Khảo hạch thành công! Tấn thăng ${newTitle}.`); } catch {}
+          } else {
+            if (!ctx.run.flags) ctx.run.flags = {};
+            ctx.run.flags[flagKey] = Number(ctx?.run?.nam) || 0;
+            try { showNvMiniToast(`Rớt khảo hạch. ${NV_CRAFT_EXAM_COOLDOWN_YEARS} năm sau mới được thi lại ở đây.`); } catch {}
+          }
+          try { ctx?.emit?.('craft', { result: roll, profession: prof, kind: 'exam' }); } catch {}
+          return passed;
+        });
+
+        craftApi.createExamCallbacks = (gameCtx, prof, phiType = 'linh_thach', onAfter) => {
+          const resolveFee = (ctx) => (
+            typeof craftApi.lePhiKhaoHach === 'function' ? Number(craftApi.lePhiKhaoHach(ctx, prof, phiType)) || 0 : 0
+          );
+          const deductFee = (nvObj, amount) => {
+            const amt = Math.max(0, Math.floor(Number(amount) || 0));
+            if (amt <= 0 || !nvObj) return 0;
+            if (phiType === 'cong_hien') {
+              const cur = Number(nvObj.congHien) || 0;
+              const paid = Math.min(cur, amt);
+              nvObj.congHien = Math.max(0, cur - paid);
+              return paid;
+            }
+            const cur = Number(nvObj.linhThach) || 0;
+            const paid = Math.min(cur, amt);
+            nvObj.linhThach = Math.max(0, cur - paid);
+            return paid;
+          };
+          const advanceExamTime = (runRef, years) => {
+            if (!runRef || !(years > 0)) return;
+            runRef.nam = Math.round(((Number(runRef.nam) || 0) + years) * 10) / 10;
+            if (runRef.nhanVat && Number.isFinite(Number(runRef.nhanVat.tuoi))) {
+              runRef.nhanVat.tuoi = Math.round((Number(runRef.nhanVat.tuoi) + years) * 10) / 10;
+            }
+          };
+          return {
+            onSuccess: () => {
+              const runRef = gameCtx?.run;
+              const nvObj = runRef?.nhanVat;
+              const ngheState = nvObj?.nghe?.[prof];
+              if (!runRef || !nvObj || !ngheState) return ['Không tìm thấy thông tin nghề để tấn thăng.'];
+              const missing = typeof craftApi.thieuDeKhaoHach === 'function'
+                ? craftApi.thieuDeKhaoHach(gameCtx, prof, phiType)
+                : [];
+              if (Array.isArray(missing) && missing.length > 0) {
+                const msg = `Chưa đủ điều kiện tấn thăng: ${missing.join(', ')}.`;
+                try { showNvMiniToast(msg); } catch {}
+                return [msg];
+              }
+              const fee = resolveFee(gameCtx);
+              const paid = deductFee(nvObj, fee);
+              const nextBac = Math.min(NV_CRAFT_MAX_RANK, Math.max(0, Math.floor(Number(ngheState.bac) || 0)) + 1);
+              ngheState.bac = nextBac;
+              ngheState.kinhNghiem = 0;
+              const flagKey = getKhoaRotKey(prof, runRef.viTri);
+              if (runRef.flags) delete runRef.flags[flagKey];
+              const yearsSpent = nextBac <= 4 ? 0.5 : 1;
+              advanceExamTime(runRef, yearsSpent);
+              const newTitle = nvTenBacNghe(prof, nextBac, origTenBac);
+              try { gameCtx?.emit?.('professionPromoted', { profession: prof, rank: nextBac }); } catch {}
+              try { tt?.emit?.('professionPromoted', { profession: prof, rank: nextBac }); } catch {}
+              try { gameCtx?.emit?.('craft', { result: 'thuong', profession: prof, kind: 'exam' }); } catch {}
+              try { tt?.emit?.('craft', { result: 'thuong', profession: prof, kind: 'exam' }); } catch {}
+              const toastMsg = `Kết ấn thành công! Tấn thăng ${newTitle}.`;
+              try { showNvMiniToast(toastMsg); } catch {}
+              try { if (typeof onAfter === 'function') onAfter(); } catch {}
+              const feeUnit = phiType === 'cong_hien' ? 'cống hiến' : 'linh thạch';
+              return [
+                toastMsg,
+                `Đã nộp lệ phí ${paid.toLocaleString('vi-VN')} ${feeUnit} · tiêu tốn ${yearsSpent} năm khảo hạch.`,
+              ];
+            },
+            onFail: (_reason, meta) => {
+              const runRef = gameCtx?.run;
+              const nvObj = runRef?.nhanVat;
+              const isQuit = !!meta?.isQuit;
+              const fullFee = resolveFee(gameCtx);
+              const feeCharge = isQuit ? Math.round(fullFee * 0.5) : fullFee;
+              const paid = deductFee(nvObj, feeCharge);
+              const cooldownYears = isQuit ? 1 : NV_CRAFT_EXAM_COOLDOWN_YEARS;
+              if (runRef) {
+                if (!runRef.flags) runRef.flags = {};
+                const flagKey = getKhoaRotKey(prof, runRef.viTri);
+                // Base & extended thieuDeKhaoHach check (run.nam - flag < 3)
+                runRef.flags[flagKey] = (Number(runRef.nam) || 0) - (NV_CRAFT_EXAM_COOLDOWN_YEARS - cooldownYears);
+              }
+              try { gameCtx?.emit?.('craft', { result: 'hong', profession: prof, kind: 'exam' }); } catch {}
+              try { tt?.emit?.('craft', { result: 'hong', profession: prof, kind: 'exam' }); } catch {}
+              const feeUnit = phiType === 'cong_hien' ? 'cống hiến' : 'linh thạch';
+              const toastMsg = isQuit
+                ? `Đã bỏ cuộc giữa chừng. Mất ${paid.toLocaleString('vi-VN')} ${feeUnit} (50% lệ phí), tạm nghỉ thi tại đây ${cooldownYears} năm.`
+                : `Rớt khảo hạch. Mất ${paid.toLocaleString('vi-VN')} ${feeUnit} (100% lệ phí), ${cooldownYears} năm sau mới được thi lại tại đây.`;
+              try { showNvMiniToast(toastMsg); } catch {}
+              try { if (typeof onAfter === 'function') onAfter(); } catch {}
+              return [toastMsg];
+            },
+          };
+        };
+
+        craftPatch.__nvRankExtWrapped = true;
+        craftPatch.__nvHighGradePrepWrapped = true;
+      }
     } catch {}
 
-    const ensureLuyenBaoBtnStyle = () => {
+    const ensureCraftKetAnBtnStyle = () => {
       try {
         if (typeof document === 'undefined' || !document.head) return;
         if (document.getElementById('nv-lb-ket-an-style')) return;
@@ -26790,14 +27562,27 @@ try {
             text-align: left; border: 1px solid rgba(244, 162, 97, 0.35); background: rgba(255, 255, 255, 0.06); color: inherit;
           }
           .nv-lb-ka-pick-item:hover { background: rgba(244, 162, 97, 0.2); }
+          .nv-craft-rank-bar {
+            display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+            margin: 6px 12px 2px; padding: 5px 10px; border-radius: 7px; font-size: 12px;
+            background: rgba(122, 31, 26, 0.08); border: 1px solid rgba(122, 31, 26, 0.28); color: inherit;
+          }
+          .nv-craft-exam-btn {
+            font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 6px; cursor: pointer;
+            background: #7a1f1a; color: #f9efe0; border: 1px solid #c5a16a; font-weight: 600;
+          }
+          .nv-craft-exam-btn:hover:not(:disabled) { background: #932822; }
+          .nv-craft-exam-btn:disabled { opacity: 0.55; cursor: not-allowed; }
         `;
         document.head.appendChild(st);
       } catch {}
     };
 
-    const openLuyenBaoKetAnPicker = () => {
+    const openCraftKetAnPicker = (profKey) => {
       try {
         if (typeof document === 'undefined' || !document.body) return;
+        const profMeta = NV_CRAFT_KA_PROFESSIONS[profKey];
+        if (!profMeta) return;
         const ka = tt.__nvKetAn;
         if (!ka || typeof ka.open !== 'function') return;
         const old = document.getElementById('nv-lb-ka-picker');
@@ -26806,9 +27591,9 @@ try {
         const st = safeState(tt);
         const runObj = st?.run;
         const ch = runObj?.nhanVat;
-        const lockRemain = getKetAnLockRemaining(runObj, ch, 'luyen_bao');
+        const lockRemain = getKetAnLockRemaining(runObj, ch, profKey);
         if (lockRemain > 0) {
-          showNvMiniToast(`Đang tĩnh dưỡng trợ luyện (${lockRemain} năm nữa).`);
+          showNvMiniToast(`Đang tĩnh dưỡng trợ luyện ${profMeta.label} (${lockRemain} năm nữa).`);
           return;
         }
 
@@ -26819,17 +27604,17 @@ try {
         card.className = 'nv-lb-ka-pick-card';
         const title = document.createElement('div');
         title.style.fontWeight = '600';
-        title.textContent = 'Kết ấn trợ luyện (Luyện Bảo bậc 10–12)';
+        title.textContent = `Kết ấn trợ luyện — ${profMeta.label} (bậc 10–12)`;
         const desc = document.createElement('div');
         desc.style.fontSize = '12px';
         desc.style.opacity = '0.85';
         desc.style.marginTop = '4px';
-        desc.textContent = 'Chọn phẩm cấp để khai ấn. Ấn lực có hiệu lực cho 1 mẻ luyện kế tiếp cùng phẩm.';
+        desc.textContent = 'Chọn phẩm cấp để khai ấn. Ấn lực có hiệu lực cho 1 mẻ luyện kế tiếp cùng nghề và cùng phẩm.';
         const list = document.createElement('div');
         list.className = 'nv-lb-ka-pick-list';
 
         NV_LB_GRADES.forEach((g) => {
-          const prof = NV_LB_KET_AN_PROFILES[`luyen_bao_${g}`];
+          const prof = NV_CRAFT_KA_PROFILES[`${profKey}_${g}`];
           if (!prof) return;
           const b = document.createElement('button');
           b.type = 'button';
@@ -26846,17 +27631,18 @@ try {
                   const r2 = s2?.run;
                   const kaData = ensureKetAnData(r2);
                   if (kaData) {
-                    kaData.buffs.luyen_bao = {
+                    kaData.buffs[profKey] = {
                       grade: g,
                       bonus: prof.bonus,
+                      label: NV_LB_GRADE_LABELS[g],
                       profileId: prof.id,
                     };
                     kaData.stats.total = (kaData.stats.total || 0) + 1;
                     kaData.stats.wins = (kaData.stats.wins || 0) + 1;
                   }
-                  nvSyncLuyenBaoKetAnBtn();
+                  nvSyncCraftKetAnBtn();
                 } catch {}
-                return [`Kết ấn thành công! Nhận ấn lực +${Math.round(prof.bonus * 100)}% cho 1 mẻ Luyện Bảo ${NV_LB_GRADE_LABELS[g]}.`];
+                return [`Kết ấn thành công! Nhận ấn lực +${Math.round(prof.bonus * 100)}% cho 1 mẻ ${profMeta.label} ${NV_LB_GRADE_LABELS[g]}.`];
               },
               onFail: (_reason, meta) => {
                 const pen = prof.penalty || {};
@@ -26867,15 +27653,15 @@ try {
                   const ch2 = r2?.nhanVat;
                   const kaData = ensureKetAnData(r2);
                   if (kaData) {
-                    kaData.locks.luyen_bao = Math.floor(ch2?.tuoi ?? 0) + lockYears;
+                    kaData.locks[profKey] = Math.floor(ch2?.tuoi ?? 0) + lockYears;
                     kaData.stats.total = (kaData.stats.total || 0) + 1;
                     kaData.stats.fails = (kaData.stats.fails || 0) + 1;
                   }
-                  nvSyncLuyenBaoKetAnBtn();
+                  nvSyncCraftKetAnBtn();
                 } catch {}
                 return [
                   meta?.isQuit ? 'Đã thu hồi linh lực sớm.' : 'Thủ ấn chưa thành, chỉ hơi hao sức.',
-                  `Tạm nghỉ kết ấn trợ luyện ${lockYears} năm (không ảnh hưởng bản mệnh).`,
+                  `Tạm nghỉ kết ấn trợ luyện ${profMeta.label} ${lockYears} năm (không ảnh hưởng bản mệnh hay nghề khác).`,
                 ];
               },
             });
@@ -26907,22 +27693,26 @@ try {
       } catch {}
     };
 
-    const nvSyncLuyenBaoKetAnBtn = () => {
+    const nvSyncCraftKetAnBtn = () => {
       try {
         if (typeof document === 'undefined') return;
         const modals = document.querySelectorAll('.hud-popup.luyen-che');
         if (!modals || !modals.length) return;
-        ensureLuyenBaoBtnStyle();
+        ensureCraftKetAnBtnStyle();
         const st = safeState(tt);
         const runObj = st?.run;
         const ch = runObj?.nhanVat;
-        const lockRemain = getKetAnLockRemaining(runObj, ch, 'luyen_bao');
-        const activeBuff = readActiveLuyenBaoBuff(runObj);
+        const recipeCounts = nvGetCraftHighGradeCounts();
 
         for (let i = 0; i < modals.length; i++) {
           const modal = modals[i];
           const head = modal.querySelector('.lc-dau') || modal.querySelector('.hud-popup-than');
           if (!head) continue;
+          const activeProf = nvDetectActiveCraftProfession(modal);
+          const hasHighRecipes = recipeCounts ? (recipeCounts[activeProf] > 0) : true;
+          const lockRemain = getKetAnLockRemaining(runObj, ch, activeProf);
+          const activeBuff = readActiveCraftBuff(runObj, activeProf);
+
           let wrap = modal.querySelector('.nv-lb-ka-wrap');
           if (!wrap) {
             wrap = document.createElement('span');
@@ -26933,7 +27723,8 @@ try {
             btn.textContent = 'Kết ấn trợ luyện';
             btn.addEventListener('click', (ev) => {
               ev.stopPropagation();
-              openLuyenBaoKetAnPicker();
+              const curProf = nvDetectActiveCraftProfession(modal);
+              openCraftKetAnPicker(curProf);
             });
             const badge = document.createElement('span');
             badge.className = 'nv-lb-ka-badge';
@@ -26958,6 +27749,8 @@ try {
               head.appendChild(wrap);
             }
           }
+          wrap.setAttribute('data-nv-prof', activeProf);
+          wrap.style.display = hasHighRecipes ? '' : 'none';
           const btn = wrap.querySelector('.nv-lb-ka-btn');
           const badge = wrap.querySelector('.nv-lb-ka-badge');
           if (btn) {
@@ -26965,23 +27758,166 @@ try {
             btn.textContent = lockRemain > 0 ? `Kết ấn trợ luyện (${lockRemain}n)` : 'Kết ấn trợ luyện';
           }
           if (badge) {
-            if (activeBuff) {
+            if (hasHighRecipes && activeBuff) {
               const pct = Math.round(activeBuff.bonus * 100);
-              const gLbl = NV_LB_GRADE_LABELS[Number(activeBuff.grade)] || '';
+              const gLbl = NV_LB_GRADE_LABELS[Number(activeBuff.grade)] || activeBuff.label || '';
               badge.textContent = gLbl ? `Ấn lực: +${pct}% (${gLbl})` : `Ấn lực: +${pct}%`;
               badge.style.display = '';
             } else {
               badge.style.display = 'none';
             }
           }
+
+          // ── v1.7.45: Dải tiến độ bậc nghề & nút Khảo hạch Kết thủ ấn (mọi bậc 0→1 đến 6→7) ──
+          try {
+            const rankApi = tt.__nvCraftRanks;
+            const ngheState = ch?.nghe?.[activeProf];
+            const curBac = ngheState ? Math.max(0, Math.floor(Number(ngheState.bac) || 0)) : -1;
+            const showRankBar = !!(rankApi && curBac >= 0 && curBac < rankApi.MAX_RANK);
+            let bar = modal.querySelector('.nv-craft-rank-bar');
+            if (!showRankBar) {
+              if (bar) bar.style.display = 'none';
+            } else {
+              if (!bar) {
+                bar = document.createElement('div');
+                bar.className = 'nv-craft-rank-bar';
+                const tabEl = modal.querySelector('.lc-tab');
+                if (tabEl && tabEl.parentNode && typeof tabEl.parentNode.insertBefore === 'function') {
+                  tabEl.parentNode.insertBefore(bar, tabEl.nextSibling || null);
+                } else {
+                  modal.appendChild(bar);
+                }
+              }
+              bar.style.display = '';
+              bar.setAttribute('data-nv-prof', activeProf);
+              const nextBac = curBac + 1;
+              const nextMeta = rankApi.ALL_RANK_META?.[nextBac] || rankApi.EXT_RANKS?.[nextBac];
+              const examTier = rankApi.EXAM_TIERS?.[nextBac];
+              const nextTitle = rankApi.tenBacNghe(activeProf, nextBac);
+              const curKn = Math.floor(Number(ngheState.kinhNghiem) || 0);
+              const gameCtx = typeof rankApi.buildCraftGameCtx === 'function'
+                ? rankApi.buildCraftGameCtx(tt, runObj, st)
+                : { run: runObj, content: st?.content || tt.content, world: st?.world || tt.world, emit: (ev, data) => { try { tt?.emit?.(ev, data); } catch {} } };
+              const missing = typeof rankApi.thieuDeKhaoHach === 'function'
+                ? rankApi.thieuDeKhaoHach(gameCtx, activeProf, 'linh_thach')
+                : [];
+              const canExam = Array.isArray(missing) && missing.length === 0;
+              bar.textContent = '';
+              const infoSpan = document.createElement('span');
+              infoSpan.textContent = nextMeta
+                ? `Lên ${nextTitle}: ${curKn}/${nextMeta.kinhNghiem} KN · ${nextMeta.realmLabel}`
+                : `Lên ${nextTitle}`;
+              bar.appendChild(infoSpan);
+              const examBtn = document.createElement('button');
+              examBtn.type = 'button';
+              examBtn.className = 'nv-craft-exam-btn';
+              examBtn.textContent = `Khảo hạch ${nextTitle}`;
+              examBtn.disabled = !canExam;
+              examBtn.title = canExam ? `Thi Kết thủ ấn lên bậc ${nextTitle}` : missing.join(', ');
+              examBtn.addEventListener('click', (ev) => {
+                ev.stopPropagation();
+                if (!canExam || typeof document === 'undefined' || !document.body) return;
+                const old = document.getElementById('nv-craft-exam-modal');
+                if (old && old.parentNode) old.parentNode.removeChild(old);
+                const fee = typeof rankApi.lePhiKhaoHach === 'function'
+                  ? rankApi.lePhiKhaoHach(gameCtx, activeProf, 'linh_thach')
+                  : (nextMeta?.examFeeLt || 0);
+                const roundCount = examTier ? examTier.counts.length : 1;
+                const sealSeqText = examTier ? examTier.counts.join('–') : '';
+                const phamLabel = examTier?.phamLabel || nextMeta?.phamLabel || '';
+                const overlay = document.createElement('div');
+                overlay.id = 'nv-craft-exam-modal';
+                overlay.className = 'nv-lb-ka-pick';
+                const card = document.createElement('div');
+                card.className = 'nv-lb-ka-pick-card';
+                const h = document.createElement('div');
+                h.style.fontWeight = '700';
+                h.textContent = `Khảo hạch ${nextTitle}`;
+                const desc = document.createElement('div');
+                desc.style.fontSize = '12px';
+                desc.style.marginTop = '6px';
+                desc.style.lineHeight = '1.45';
+                desc.style.opacity = '0.92';
+                desc.textContent = `Đề bài: ${phamLabel} · Lệ phí: ${Number(fee).toLocaleString('vi-VN')} linh thạch. Nghi thức Kết thủ ấn: ${roundCount} lượt (${sealSeqText} ấn/lượt). Rớt: mất 100% lệ phí, nghỉ thi 3 năm tại chỗ. Bỏ cuộc giữa chừng: mất 50% lệ phí, nghỉ thi 1 năm tại chỗ.`;
+                const btnRow = document.createElement('div');
+                btnRow.style.display = 'flex';
+                btnRow.style.gap = '8px';
+                btnRow.style.marginTop = '12px';
+                const goBtn = document.createElement('button');
+                goBtn.type = 'button';
+                goBtn.className = 'nv-craft-exam-btn';
+                goBtn.style.flex = '1';
+                goBtn.textContent = 'Thi ngay';
+                goBtn.addEventListener('click', () => {
+                  try { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); } catch {}
+                  const ka = tt.__nvKetAn;
+                  const profileId = `khao_hach_${activeProf}_${nextBac}`;
+                  if (ka && typeof ka.open === 'function' && typeof rankApi.createExamCallbacks === 'function') {
+                    const cbs = rankApi.createExamCallbacks(gameCtx, activeProf, 'linh_thach', () => {
+                      try { nvSyncCraftKetAnBtn(); } catch {}
+                    });
+                    ka.open({
+                      profileId,
+                      title: `Khảo hạch ${nextTitle} — ${phamLabel}`,
+                      onSuccess: cbs.onSuccess,
+                      onFail: cbs.onFail,
+                    });
+                  } else {
+                    try { rankApi.khaoHach?.(gameCtx, activeProf, 'on', 'linh_thach'); } catch {}
+                    try { nvSyncCraftKetAnBtn(); } catch {}
+                  }
+                });
+                const closeBtnModal = document.createElement('button');
+                closeBtnModal.type = 'button';
+                closeBtnModal.className = 'nv-lb-ka-pick-item';
+                closeBtnModal.textContent = 'Để sau';
+                closeBtnModal.addEventListener('click', () => {
+                  try { if (overlay.parentNode) overlay.parentNode.removeChild(overlay); } catch {}
+                });
+                btnRow.appendChild(goBtn);
+                btnRow.appendChild(closeBtnModal);
+                card.appendChild(h);
+                card.appendChild(desc);
+                card.appendChild(btnRow);
+                overlay.appendChild(card);
+                overlay.addEventListener('click', (e2) => {
+                  if (e2.target === overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay);
+                });
+                document.body.appendChild(overlay);
+              });
+              bar.appendChild(examBtn);
+            }
+          } catch {}
         }
       } catch {}
     };
 
     try {
-      nvObsCallbacks.luyenChe = nvSyncLuyenBaoKetAnBtn;
+      nvObsCallbacks.luyenChe = nvSyncCraftKetAnBtn;
       ensureSharedObserver();
-      nvSyncLuyenBaoKetAnBtn();
+      if (typeof document !== 'undefined' && typeof document.addEventListener === 'function' && !globalThis.__nvCraftTabClickBound) {
+        globalThis.__nvCraftTabClickBound = true;
+        const scheduleCraftKaSync = () => {
+          try {
+            if (typeof requestAnimationFrame === 'function') {
+              requestAnimationFrame(() => { try { nvSyncCraftKetAnBtn(); } catch {} });
+            }
+            if (typeof setTimeout === 'function') {
+              setTimeout(() => { try { nvSyncCraftKetAnBtn(); } catch {} }, 0);
+            }
+          } catch {}
+        };
+        document.addEventListener('click', (e) => {
+          try {
+            const target = e && e.target;
+            if (!target || typeof target.closest !== 'function') return;
+            if (target.closest('.lc-tab button')) {
+              scheduleCraftKaSync();
+            }
+          } catch {}
+        }, true);
+      }
+      nvSyncCraftKetAnBtn();
     } catch {}
 
     let lastDockCg = '__init__';
@@ -26989,7 +27925,7 @@ try {
     let lastKmLen = -1;
     tt.subscribe((s) => {
       try { nvSyncCoLuatEscapeBtn(); } catch {}
-      try { nvSyncLuyenBaoKetAnBtn(); } catch {}
+      try { nvSyncCraftKetAnBtn(); } catch {}
       const run = s?.run;
       const nv = run?.nhanVat;
       if (!nv) {

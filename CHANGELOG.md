@@ -1,3 +1,17 @@
+## v1.7.45 (2026-12-27)
+
+- Mở rộng tính năng **Kết ấn trợ luyện** cho cả 4 nghề chế tạo (**Luyện đan**, **Luyện bảo**, **Chế phù**, **Trận pháp**) ở 3 phẩm cấp cao của bản mở rộng Nam Việt (**Hư phẩm**: +3%, **Đạo phẩm**: +6%, **Thượng Tiên phẩm**: +10%).
+- Ấn lực dùng một lần và thời gian tĩnh dưỡng khi thất bại được tách riêng hoàn toàn giữa từng nghề và tách riêng với tế luyện bản mệnh — dùng ấn lực của nghề này không bao giờ ảnh hưởng hay mất ấn lực của nghề khác. Vẫn tương thích hoàn toàn với dữ liệu lưu cũ.
+- Nút **Kết ấn trợ luyện** trong giao diện Luyện chế (đặt gọn trước nút đóng) tự động nhận diện nghề đang mở, hiển thị huy hiệu **Ấn lực: +X% (phẩm)** của đúng nghề đó, và tự động ẩn khi nghề đang chọn chưa có công thức bậc cao (**Hư phẩm** / **Đạo phẩm** / **Thượng Tiên phẩm**).
+- Mở rộng 3 bậc nghề mới cho cả 4 nghề chế tạo (**Luyện đan**, **Chế phù**, **Luyện bảo**, **Trận pháp**), tương ứng đúng 3 đại cảnh giới và 3 phẩm đồ mở rộng của bản Nam Việt:
+  - Bậc **Tôn** (**Đan Tôn**, **Phù Tôn**, **Khí Tôn**, **Trận Tôn**): cảnh giới **Luyện Hư**, cần 1000 kinh nghiệm, thưởng +40 điểm tay nghề, tinh thông **Hư phẩm**.
+  - Bậc **Đế** (**Đan Đế**, **Phù Đế**, **Khí Đế**, **Trận Đế**): cảnh giới **Hợp Thể**, cần 1600 kinh nghiệm, thưởng +48 điểm tay nghề, tinh thông **Đạo phẩm**.
+  - Bậc **Tổ** (**Đan Tổ**, **Phù Tổ**, **Khí Tổ**, **Trận Tổ**): cảnh giới **Đại Thừa**, cần 2400 kinh nghiệm, thưởng +56 điểm tay nghề, tinh thông **Thượng Tiên phẩm**.
+- Bổ sung hệ thống **Khảo hạch nâng bậc** và hiển thị tiến độ kinh nghiệm ngay trong phòng Luyện chế — người chơi thường có thể tích lũy kinh nghiệm, dự thi khảo hạch (lệ phí 25.000 / 80.000 / 200.000 linh thạch cho 3 bậc cao, rớt nghỉ 3 năm tại chỗ, bỏ cuộc giữa chừng chịu 50% lệ phí và nghỉ 1 năm) và tự học bí phương bậc cao theo đúng bậc nghề.
+- Thêm nghi thức **Kết thủ ấn** khi thi khảo hạch nâng bậc ở mọi bậc (từ **Đồ → Sư** đến **Đế → Tổ**) cho cả 4 nghề, độ khó tăng dần từ dễ đến khó.
+- Giữ nguyên toàn bộ bậc nghề gốc từ sơ nhập tới bậc **Thánh**, các phẩm đồ gốc 1–7, tốc độ luyện, giá cả và các bản sửa lỗi chiến đấu trước đó.
+- Chuyển vị trí thông báo nổi lên sát mép trên màn hình để không che thanh chuyển nghề hay khung kết quả khi luyện chế.
+
 ## v1.7.44 (2026-12-27)
 
 - Giảm thời gian luyện chế mỗi mẻ cho 3 phẩm cấp cao của bản mở rộng Nam Việt (**Hư phẩm**: 2,2 năm, **Đạo phẩm**: 2,6 năm, **Thượng Tiên phẩm**: 3,0 năm); giữ nguyên toàn bộ tốc độ và giá cả các phẩm cấp gốc.
