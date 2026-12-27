@@ -1,3 +1,10 @@
+## v1.7.44 (2026-12-27)
+
+- Giảm thời gian luyện chế mỗi mẻ cho 3 phẩm cấp cao của bản mở rộng Nam Việt (**Hư phẩm**: 2,2 năm, **Đạo phẩm**: 2,6 năm, **Thượng Tiên phẩm**: 3,0 năm); giữ nguyên toàn bộ tốc độ và giá cả các phẩm cấp gốc.
+- Thêm nút phụ **Kết ấn trợ luyện** ngay trong giao diện Luyện chế để hỗ trợ luyện pháp bảo bậc cao (**Hư phẩm**, **Đạo phẩm**, **Thượng Tiên phẩm**). Kết ấn thành công sẽ nhận ấn lực dùng một lần cho mẻ luyện kế tiếp (tăng tỉ lệ thành phẩm **+3% / +6% / +10%** tương ứng, giảm tỉ lệ hỏng), tự động tiêu hao khi hoàn tất mẻ luyện.
+- Khóa tĩnh dưỡng sau khi kết ấn trợ luyện thất bại được tách riêng hoàn toàn với khóa tế luyện bản mệnh và chỉ áp dụng mức phạt nhẹ (không mất tâm huyết bản mệnh, không tụt cảnh giới, không giảm thọ nguyên).
+- Đồng bộ hiển thị số phiên bản `1.7.44` trong bảng chẩn đoán nội bộ.
+
 ## v1.7.43 (2026-12-26)
 
 - Sửa lỗi văng trận khi vào so tài với đối thủ có chiêu thức chưa chuẩn hệ nguyên tố.

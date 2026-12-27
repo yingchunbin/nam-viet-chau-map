@@ -1,6 +1,6 @@
 id: nam_viet
 name: Nam Việt Tu Tiên
-version: 1.7.43
+version: 1.7.44
 api_version: 1
 author: Nam Việt Modding
 description: |
@@ -75,7 +75,7 @@ grades:
     hoiPhanTram: 0.6
     gia: [25000, 90000]
     namLinhNgo: 30
-    batchYears: 3
+    batchYears: 2.2
     rarity: 2
   - id: dao_pham
     ten: Đạo phẩm
@@ -85,7 +85,7 @@ grades:
     hoiPhanTram: 0.7
     gia: [80000, 250000]
     namLinhNgo: 50
-    batchYears: 4
+    batchYears: 2.6
     rarity: 3
   - id: tien_pham
     ten: Thượng Tiên phẩm
@@ -95,7 +95,7 @@ grades:
     hoiPhanTram: 0.8
     gia: [220000, 700000]
     namLinhNgo: 80
-    batchYears: 5
+    batchYears: 3.0
     rarity: 4
 
 map:

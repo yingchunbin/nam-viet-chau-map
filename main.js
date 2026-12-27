@@ -162,7 +162,7 @@
     } catch {}
   };
 
-  const nvObsCallbacks = { giangHo: null, nhanGioi: null, theCuc: null, coLuat: null };
+  const nvObsCallbacks = { giangHo: null, nhanGioi: null, theCuc: null, coLuat: null, luyenChe: null };
   let nvSharedMO = null;
   let nvTheCucTimer = 0;
   const ensureSharedObserver = () => {
@@ -228,6 +228,9 @@
       }
       if (nvObsCallbacks.coLuat && (ghRelevant || hasHudKhung)) {
         try { nvObsCallbacks.coLuat(); } catch {}
+      }
+      if (nvObsCallbacks.luyenChe && (ghRelevant || hasHudKhung)) {
+        try { nvObsCallbacks.luyenChe(); } catch {}
       }
     });
     nvSharedMO.observe(root, { childList: true, subtree: true });
@@ -344,7 +347,7 @@
   // --- Bộ đệm báo lỗi gọn (tối đa 5 mục, không lưu token/URL/secret) ---
   const nvDiagErrors = [];
   const NV_DIAG_MAX = 5;
-  const nvDiagState = { version: '1.7.42', realm: '—', wsOpen: false, btPhase: '—' };
+  const nvDiagState = { version: '1.7.44', realm: '—', wsOpen: false, btPhase: '—' };
   const nvMaskSecrets = (s) => String(s || '')
     .replace(/https?:\/\/\S+/gi, '[url]')
     .replace(/wss?:\/\/\S+/gi, '[ws]')
@@ -373,7 +376,7 @@
   const buildNvDiagReport = () => {
     const w = typeof window !== 'undefined' ? (window.innerWidth || 0) : 0;
     const h = typeof window !== 'undefined' ? (window.innerHeight || 0) : 0;
-    const ver = nvDiagState.version || '1.7.42';
+    const ver = nvDiagState.version || '1.7.44';
     const realm = String(nvDiagState.realm || '—').slice(0, 24);
     const ch = nvDiagState.wsOpen ? 'Mở' : 'Đóng';
     const bt = String(nvDiagState.btPhase || '—').slice(0, 16);
@@ -584,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.44',
+      date: '2026-12-27',
+      open: true,
+      items: [
+        'Giảm thời gian luyện chế mỗi mẻ cho 3 phẩm cấp cao của Nam Việt (Hư phẩm: 2,2 năm, Đạo phẩm: 2,6 năm, Thượng Tiên phẩm: 3,0 năm); giữ nguyên toàn bộ các phẩm cấp gốc.',
+        'Thêm nút phụ Kết ấn trợ luyện trong giao diện Luyện chế cho pháp bảo bậc 10–12 (Hư phẩm / Đạo phẩm / Thượng Tiên phẩm): thắng sẽ nhận ấn lực dùng một lần (+3% / +6% / +10% tỉ lệ thành phẩm), tự tiêu hao khi hoàn tất mẻ luyện.',
+        'Khóa tĩnh dưỡng kết ấn trợ luyện tách riêng hoàn toàn với tế luyện bản mệnh, phạt nhẹ khi thất bại.'
+      ]
+    },
+    {
       version: 'v1.7.43',
       date: '2026-12-26',
-      open: true,
+      open: false,
       items: [
         'Sửa lỗi văng trận khi vào so tài với đối thủ có chiêu thức chưa chuẩn hệ nguyên tố.',
         'Ẩn và chặn nút Thoát thân trong các trận đấu có luật (khi nút Nhận thua đang hiện); tự mở lại bình thường nếu đối thủ phá luật.'
@@ -1237,7 +1250,7 @@
 
       const MOD_ID = 'nam_viet';
       const MAP_ID = 'nam_viet';
-      const MOD_VERSION = String(mod?.version || '1.7.42');
+      const MOD_VERSION = String(mod?.version || '1.7.44');
       nvDiagState.version = MOD_VERSION;
       const DEFAULT_WS_URL = 'wss://nam-viet-giang-ho.yingchun-bin-yb.workers.dev/ws';
       const MAX_MESSAGES = 30;
@@ -12457,9 +12470,11 @@
     if (!runObj.modData.nam_viet || typeof runObj.modData.nam_viet !== 'object') runObj.modData.nam_viet = {};
     const nvData = runObj.modData.nam_viet;
     if (!nvData.ketAn || typeof nvData.ketAn !== 'object') {
-      nvData.ketAn = { locks: { ban_menh: 0 }, stats: { total: 0, wins: 0, fails: 0 } };
+      nvData.ketAn = { locks: { ban_menh: 0, luyen_bao: 0 }, buffs: {}, stats: { total: 0, wins: 0, fails: 0 } };
     }
-    if (!nvData.ketAn.locks || typeof nvData.ketAn.locks !== 'object') nvData.ketAn.locks = { ban_menh: 0 };
+    if (!nvData.ketAn.locks || typeof nvData.ketAn.locks !== 'object') nvData.ketAn.locks = { ban_menh: 0, luyen_bao: 0 };
+    if (nvData.ketAn.locks.luyen_bao === undefined) nvData.ketAn.locks.luyen_bao = 0;
+    if (!nvData.ketAn.buffs || typeof nvData.ketAn.buffs !== 'object') nvData.ketAn.buffs = {};
     if (!nvData.ketAn.stats || typeof nvData.ketAn.stats !== 'object') nvData.ketAn.stats = { total: 0, wins: 0, fails: 0 };
     return nvData.ketAn;
   };
@@ -25281,6 +25296,79 @@ try {
       return value;
     });
 
+    // ── v1.7.44 (PA B): Hook craftDistribution phải đăng ký trong boot() (không được trong ready()) ──
+    const NV_LB_GRADES_BOOT = [10, 11, 12];
+    const NV_LB_DIST_KEYS_BOOT = ['hong_nang', 'hong', 'ha', 'trung', 'thuong', 'cuc'];
+    const applyLuyenBaoCraftBuffBoot = (dist, bonus) => {
+      if (!dist || typeof dist !== 'object' || !(bonus > 0) || !Number.isFinite(bonus)) return dist;
+      const out = {
+        hong_nang: Math.max(0, Number(dist.hong_nang) || 0),
+        hong: Math.max(0, Number(dist.hong) || 0),
+        ha: Math.max(0, Number(dist.ha) || 0),
+        trung: Math.max(0, Number(dist.trung) || 0),
+        thuong: Math.max(0, Number(dist.thuong) || 0),
+        cuc: Math.max(0, Number(dist.cuc) || 0),
+      };
+      const sumIn = NV_LB_DIST_KEYS_BOOT.reduce((s, k) => s + out[k], 0);
+      if (!(sumIn > 0)) return dist;
+      for (const k of NV_LB_DIST_KEYS_BOOT) out[k] /= sumIn;
+
+      const takeHong = Math.min(bonus, out.hong);
+      out.hong -= takeHong;
+      let rem = bonus - takeHong;
+      let gained = takeHong;
+      if (rem > 0 && out.hong_nang > 0) {
+        const takeHeavy = Math.min(rem, out.hong_nang);
+        out.hong_nang -= takeHeavy;
+        gained += takeHeavy;
+      }
+      if (gained > 0) {
+        const succSum = out.ha + out.trung + out.thuong;
+        if (succSum > 0) {
+          out.ha += gained * (out.ha / succSum);
+          out.trung += gained * (out.trung / succSum);
+          out.thuong += gained * (out.thuong / succSum);
+        } else {
+          const third = gained / 3;
+          out.ha += third;
+          out.trung += third;
+          out.thuong += third;
+        }
+      }
+      const sumOut = NV_LB_DIST_KEYS_BOOT.reduce((s, k) => s + Math.max(0, out[k]), 0);
+      if (!(sumOut > 0)) return dist;
+      for (const k of NV_LB_DIST_KEYS_BOOT) out[k] = Math.max(0, out[k]) / sumOut;
+      return out;
+    };
+    const readActiveLuyenBaoBuffBoot = (runObj, grade) => {
+      try {
+        const buff = runObj?.modData?.nam_viet?.ketAn?.buffs?.luyen_bao;
+        if (!buff || typeof buff !== 'object') return null;
+        const bGrade = Number(buff.grade);
+        if (grade !== undefined && grade !== null && Number.isFinite(bGrade) && bGrade > 0 && bGrade !== Number(grade)) {
+          return null;
+        }
+        const bonus = Number(buff.bonus);
+        if (!Number.isFinite(bonus) || bonus <= 0) return null;
+        return { ...buff, bonus };
+      } catch {
+        return null;
+      }
+    };
+    mod.modify('craftDistribution', ({ profession, grade, kind, value }) => {
+      try {
+        if (profession !== 'luyen_bao' || kind !== 'batch') return value;
+        const g = Number(grade);
+        if (!NV_LB_GRADES_BOOT.includes(g)) return value;
+        const runObj = safeState(tt)?.run;
+        const buff = readActiveLuyenBaoBuffBoot(runObj, g);
+        if (!buff) return value;
+        return applyLuyenBaoCraftBuffBoot(value, buff.bonus);
+      } catch {
+        return value;
+      }
+    });
+
     setupBanMenhMoRong(mod, tt);
     setupNghichThienDiBao(mod, tt);
     setupUyApMoRong(mod, tt);
@@ -26487,11 +26575,421 @@ try {
       nvSyncCoLuatEscapeBtn();
     } catch {}
 
+    // ── v1.7.44 (PA B): Kết ấn trợ luyện cho Luyện Bảo bậc 10–12 ─────────────
+    const NV_LB_KET_AN_PROFILES = {
+      luyen_bao_10: {
+        id: 'luyen_bao_10',
+        label: 'Trợ Luyện · Hư Phẩm',
+        lockKey: 'luyen_bao',
+        nextGrades: [10],
+        bonus: 0.03,
+        ordered: true,
+        hideNames: false,
+        counts: [2, 3, 4],
+        memBase: 2.2,
+        memStep: 0.65,
+        pickBase: 6.0,
+        pickStep: 1.3,
+        poolSize: 8,
+        penaltyScale: 1,
+        daoLo: 'luyen_bao',
+        penalty: { feeLossPct: 0.02, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
+      },
+      luyen_bao_11: {
+        id: 'luyen_bao_11',
+        label: 'Trợ Luyện · Đạo Phẩm',
+        lockKey: 'luyen_bao',
+        nextGrades: [11],
+        bonus: 0.06,
+        ordered: true,
+        hideNames: false,
+        counts: [3, 4, 5],
+        memBase: 2.3,
+        memStep: 0.6,
+        pickBase: 5.8,
+        pickStep: 1.2,
+        poolSize: 10,
+        penaltyScale: 1,
+        daoLo: 'luyen_bao',
+        penalty: { feeLossPct: 0.03, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
+      },
+      luyen_bao_12: {
+        id: 'luyen_bao_12',
+        label: 'Trợ Luyện · Thượng Tiên Phẩm',
+        lockKey: 'luyen_bao',
+        nextGrades: [12],
+        bonus: 0.10,
+        ordered: true,
+        hideNames: false,
+        counts: [3, 4, 5, 6],
+        memBase: 2.5,
+        memStep: 0.55,
+        pickBase: 6.0,
+        pickStep: 1.1,
+        poolSize: 12,
+        penaltyScale: 1,
+        daoLo: 'luyen_bao',
+        penalty: { feeLossPct: 0.04, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 2 },
+      },
+    };
+    const NV_LB_GRADES = [10, 11, 12];
+    const NV_LB_GRADE_LABELS = { 10: 'Hư phẩm', 11: 'Đạo phẩm', 12: 'Thượng Tiên phẩm' };
+    const NV_LB_DIST_KEYS = ['hong_nang', 'hong', 'ha', 'trung', 'thuong', 'cuc'];
+
+    const applyLuyenBaoCraftBuff = (dist, bonus) => {
+      if (!dist || typeof dist !== 'object' || !(bonus > 0) || !Number.isFinite(bonus)) return dist;
+      const out = {
+        hong_nang: Math.max(0, Number(dist.hong_nang) || 0),
+        hong: Math.max(0, Number(dist.hong) || 0),
+        ha: Math.max(0, Number(dist.ha) || 0),
+        trung: Math.max(0, Number(dist.trung) || 0),
+        thuong: Math.max(0, Number(dist.thuong) || 0),
+        cuc: Math.max(0, Number(dist.cuc) || 0),
+      };
+      const sumIn = NV_LB_DIST_KEYS.reduce((s, k) => s + out[k], 0);
+      if (!(sumIn > 0)) return dist;
+      for (const k of NV_LB_DIST_KEYS) out[k] /= sumIn;
+
+      const takeHong = Math.min(bonus, out.hong);
+      out.hong -= takeHong;
+      let rem = bonus - takeHong;
+      let gained = takeHong;
+      if (rem > 0 && out.hong_nang > 0) {
+        const takeHeavy = Math.min(rem, out.hong_nang);
+        out.hong_nang -= takeHeavy;
+        gained += takeHeavy;
+      }
+      if (gained > 0) {
+        const succSum = out.ha + out.trung + out.thuong;
+        if (succSum > 0) {
+          out.ha += gained * (out.ha / succSum);
+          out.trung += gained * (out.trung / succSum);
+          out.thuong += gained * (out.thuong / succSum);
+        } else {
+          const third = gained / 3;
+          out.ha += third;
+          out.trung += third;
+          out.thuong += third;
+        }
+      }
+      const sumOut = NV_LB_DIST_KEYS.reduce((s, k) => s + Math.max(0, out[k]), 0);
+      if (!(sumOut > 0)) return dist;
+      for (const k of NV_LB_DIST_KEYS) out[k] = Math.max(0, out[k]) / sumOut;
+      return out;
+    };
+
+    const readActiveLuyenBaoBuff = (runObj, grade) => {
+      try {
+        const buff = runObj?.modData?.nam_viet?.ketAn?.buffs?.luyen_bao;
+        if (!buff || typeof buff !== 'object') return null;
+        const bGrade = Number(buff.grade);
+        if (grade !== undefined && grade !== null && Number.isFinite(bGrade) && bGrade > 0 && bGrade !== Number(grade)) {
+          return null;
+        }
+        const bonus = Number(buff.bonus);
+        if (!Number.isFinite(bonus) || bonus <= 0) return null;
+        return { ...buff, bonus };
+      } catch {
+        return null;
+      }
+    };
+
+    const consumeLuyenBaoBuff = (runObj, grade) => {
+      try {
+        const buffs = runObj?.modData?.nam_viet?.ketAn?.buffs;
+        if (!buffs || !buffs.luyen_bao) return null;
+        const cur = readActiveLuyenBaoBuff(runObj, grade);
+        if (!cur) return null;
+        delete buffs.luyen_bao;
+        return cur;
+      } catch {
+        return null;
+      }
+    };
+
+    try {
+      const ka = tt.__nvKetAn;
+      if (ka && typeof ka.registerProfile === 'function') {
+        Object.values(NV_LB_KET_AN_PROFILES).forEach((prof) => {
+          ka.registerProfile(prof.id, prof);
+        });
+      }
+    } catch {}
+
+    // Lưu ý: mod.modify('craftDistribution', ...) đã được đăng ký đúng ở phase boot(tt, mod).
+
+    // Tiêu hao buff 1 lần đúng lúc hoàn tất mẻ luyện (completeCraftBatch), KHÔNG tiêu hao khi preview lO.
+    // Hỗ trợ cả định dạng tuple 3 phần tử [exportNamesCsv, getterFn, settersArray] của runtime game gốc lẫn object thường.
+    try {
+      const makeCompleteCraftBatchWrapper = (origFn) => function nvWrapCompleteCraftBatch(ctx, batchInfo) {
+        const res = origFn.apply(this, arguments);
+        try {
+          const dpId = batchInfo?.choice?.dp;
+          const dp = dpId ? ctx?.content?.donPhuong?.get?.(dpId) : null;
+          if (dp && dp.nghe === 'luyen_bao') {
+            const outItem = ctx?.content?.items?.get?.(dp.ra);
+            const rawGrade = Number(outItem?.pham ?? outItem?.pham_cap ?? 0);
+            if (NV_LB_GRADES.includes(rawGrade)) {
+              const consumed = consumeLuyenBaoBuff(ctx?.run, rawGrade);
+              if (consumed && typeof showNvMiniToast === 'function') {
+                showNvMiniToast(`Đã dùng ấn lực trợ luyện (+${Math.round(consumed.bonus * 100)}%) cho mẻ ${NV_LB_GRADE_LABELS[rawGrade] || `bậc ${rawGrade}`}.`);
+              }
+            }
+          }
+        } catch {}
+        return res;
+      };
+      const craftPatch = globalThis.__tuTienPatch?.['core/progress/luyen_che'];
+      if (craftPatch && !craftPatch.__nvLbBuffWrapped) {
+        if (Array.isArray(craftPatch) && craftPatch.length >= 3 && typeof craftPatch[0] === 'string' && typeof craftPatch[1] === 'function') {
+          const idx = craftPatch[0].split(',').map((s) => s.trim()).indexOf('completeCraftBatch');
+          const origComplete = idx >= 0 ? craftPatch[1]()?.[idx] : null;
+          const setter = idx >= 0 ? craftPatch[2]?.[idx] : null;
+          if (typeof origComplete === 'function' && typeof setter === 'function') {
+            setter(makeCompleteCraftBatchWrapper(origComplete));
+            craftPatch.__nvLbBuffWrapped = true;
+          }
+        } else if (typeof craftPatch.completeCraftBatch === 'function') {
+          const origComplete = craftPatch.completeCraftBatch;
+          craftPatch.completeCraftBatch = makeCompleteCraftBatchWrapper(origComplete);
+          craftPatch.__nvLbBuffWrapped = true;
+        }
+      }
+    } catch {}
+
+    const ensureLuyenBaoBtnStyle = () => {
+      try {
+        if (typeof document === 'undefined' || !document.head) return;
+        if (document.getElementById('nv-lb-ket-an-style')) return;
+        const st = document.createElement('style');
+        st.id = 'nv-lb-ket-an-style';
+        st.textContent = `
+          .nv-lb-ka-wrap { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; margin-right: 8px; flex-wrap: wrap; }
+          .nv-lb-ka-btn {
+            font: inherit; font-size: 12px; padding: 3px 9px; border-radius: 6px; cursor: pointer;
+            border: 1px solid rgba(155, 93, 229, 0.55); background: rgba(91, 143, 185, 0.14); color: inherit;
+          }
+          .nv-lb-ka-btn:hover:not(:disabled) { background: rgba(155, 93, 229, 0.24); }
+          .nv-lb-ka-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+          .nv-lb-ka-badge {
+            font-size: 11px; padding: 2px 6px; border-radius: 999px;
+            background: rgba(244, 162, 97, 0.22); border: 1px solid rgba(244, 162, 97, 0.55);
+          }
+          .nv-lb-ka-pick {
+            position: fixed; inset: 0; z-index: 99985; background: rgba(15, 12, 10, 0.58);
+            display: flex; align-items: center; justify-content: center; padding: 16px;
+          }
+          .nv-lb-ka-pick-card {
+            background: #1f1b17; color: #f5ebd8; border: 1px solid rgba(244, 162, 97, 0.45);
+            border-radius: 10px; padding: 14px 16px; max-width: 340px; width: 100%;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+          }
+          .nv-lb-ka-pick-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+          .nv-lb-ka-pick-item {
+            font: inherit; font-size: 13px; padding: 7px 10px; border-radius: 7px; cursor: pointer;
+            text-align: left; border: 1px solid rgba(244, 162, 97, 0.35); background: rgba(255, 255, 255, 0.06); color: inherit;
+          }
+          .nv-lb-ka-pick-item:hover { background: rgba(244, 162, 97, 0.2); }
+        `;
+        document.head.appendChild(st);
+      } catch {}
+    };
+
+    const openLuyenBaoKetAnPicker = () => {
+      try {
+        if (typeof document === 'undefined' || !document.body) return;
+        const ka = tt.__nvKetAn;
+        if (!ka || typeof ka.open !== 'function') return;
+        const old = document.getElementById('nv-lb-ka-picker');
+        if (old && old.parentNode) old.parentNode.removeChild(old);
+
+        const st = safeState(tt);
+        const runObj = st?.run;
+        const ch = runObj?.nhanVat;
+        const lockRemain = getKetAnLockRemaining(runObj, ch, 'luyen_bao');
+        if (lockRemain > 0) {
+          showNvMiniToast(`Đang tĩnh dưỡng trợ luyện (${lockRemain} năm nữa).`);
+          return;
+        }
+
+        const wrap = document.createElement('div');
+        wrap.id = 'nv-lb-ka-picker';
+        wrap.className = 'nv-lb-ka-pick';
+        const card = document.createElement('div');
+        card.className = 'nv-lb-ka-pick-card';
+        const title = document.createElement('div');
+        title.style.fontWeight = '600';
+        title.textContent = 'Kết ấn trợ luyện (Luyện Bảo bậc 10–12)';
+        const desc = document.createElement('div');
+        desc.style.fontSize = '12px';
+        desc.style.opacity = '0.85';
+        desc.style.marginTop = '4px';
+        desc.textContent = 'Chọn phẩm cấp để khai ấn. Ấn lực có hiệu lực cho 1 mẻ luyện kế tiếp cùng phẩm.';
+        const list = document.createElement('div');
+        list.className = 'nv-lb-ka-pick-list';
+
+        NV_LB_GRADES.forEach((g) => {
+          const prof = NV_LB_KET_AN_PROFILES[`luyen_bao_${g}`];
+          if (!prof) return;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'nv-lb-ka-pick-item';
+          b.textContent = `${NV_LB_GRADE_LABELS[g]} (+${Math.round(prof.bonus * 100)}% tỉ lệ thành phẩm)`;
+          b.addEventListener('click', () => {
+            try { if (wrap.parentNode) wrap.parentNode.removeChild(wrap); } catch {}
+            ka.open({
+              profileId: prof.id,
+              title: `Thủ Pháp Kết Ấn — ${prof.label}`,
+              onSuccess: () => {
+                try {
+                  const s2 = safeState(tt);
+                  const r2 = s2?.run;
+                  const kaData = ensureKetAnData(r2);
+                  if (kaData) {
+                    kaData.buffs.luyen_bao = {
+                      grade: g,
+                      bonus: prof.bonus,
+                      profileId: prof.id,
+                    };
+                    kaData.stats.total = (kaData.stats.total || 0) + 1;
+                    kaData.stats.wins = (kaData.stats.wins || 0) + 1;
+                  }
+                  nvSyncLuyenBaoKetAnBtn();
+                } catch {}
+                return [`Kết ấn thành công! Nhận ấn lực +${Math.round(prof.bonus * 100)}% cho 1 mẻ Luyện Bảo ${NV_LB_GRADE_LABELS[g]}.`];
+              },
+              onFail: (_reason, meta) => {
+                const pen = prof.penalty || {};
+                const lockYears = Math.max(1, Math.round(pen.cooldownYears || 1));
+                try {
+                  const s2 = safeState(tt);
+                  const r2 = s2?.run;
+                  const ch2 = r2?.nhanVat;
+                  const kaData = ensureKetAnData(r2);
+                  if (kaData) {
+                    kaData.locks.luyen_bao = Math.floor(ch2?.tuoi ?? 0) + lockYears;
+                    kaData.stats.total = (kaData.stats.total || 0) + 1;
+                    kaData.stats.fails = (kaData.stats.fails || 0) + 1;
+                  }
+                  nvSyncLuyenBaoKetAnBtn();
+                } catch {}
+                return [
+                  meta?.isQuit ? 'Đã thu hồi linh lực sớm.' : 'Thủ ấn chưa thành, chỉ hơi hao sức.',
+                  `Tạm nghỉ kết ấn trợ luyện ${lockYears} năm (không ảnh hưởng bản mệnh).`,
+                ];
+              },
+            });
+          });
+          list.appendChild(b);
+        });
+
+        const cancelBtn = document.createElement('button');
+        cancelBtn.type = 'button';
+        cancelBtn.className = 'nv-lb-ka-pick-item';
+        cancelBtn.style.textAlign = 'center';
+        cancelBtn.style.opacity = '0.8';
+        cancelBtn.textContent = 'Đóng';
+        cancelBtn.addEventListener('click', () => {
+          try { if (wrap.parentNode) wrap.parentNode.removeChild(wrap); } catch {}
+        });
+        list.appendChild(cancelBtn);
+
+        card.appendChild(title);
+        card.appendChild(desc);
+        card.appendChild(list);
+        wrap.appendChild(card);
+        wrap.addEventListener('click', (ev) => {
+          if (ev.target === wrap) {
+            try { if (wrap.parentNode) wrap.parentNode.removeChild(wrap); } catch {}
+          }
+        });
+        document.body.appendChild(wrap);
+      } catch {}
+    };
+
+    const nvSyncLuyenBaoKetAnBtn = () => {
+      try {
+        if (typeof document === 'undefined') return;
+        const modals = document.querySelectorAll('.hud-popup.luyen-che');
+        if (!modals || !modals.length) return;
+        ensureLuyenBaoBtnStyle();
+        const st = safeState(tt);
+        const runObj = st?.run;
+        const ch = runObj?.nhanVat;
+        const lockRemain = getKetAnLockRemaining(runObj, ch, 'luyen_bao');
+        const activeBuff = readActiveLuyenBaoBuff(runObj);
+
+        for (let i = 0; i < modals.length; i++) {
+          const modal = modals[i];
+          const head = modal.querySelector('.lc-dau') || modal.querySelector('.hud-popup-than');
+          if (!head) continue;
+          let wrap = modal.querySelector('.nv-lb-ka-wrap');
+          if (!wrap) {
+            wrap = document.createElement('span');
+            wrap.className = 'nv-lb-ka-wrap';
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'nv-lb-ka-btn';
+            btn.textContent = 'Kết ấn trợ luyện';
+            btn.addEventListener('click', (ev) => {
+              ev.stopPropagation();
+              openLuyenBaoKetAnPicker();
+            });
+            const badge = document.createElement('span');
+            badge.className = 'nv-lb-ka-badge';
+            badge.style.display = 'none';
+            wrap.appendChild(btn);
+            wrap.appendChild(badge);
+            let closeBtn = head.querySelector('button.lc-dong, button[aria-label="Đóng"]');
+            if (!closeBtn && head.querySelectorAll) {
+              const btns = head.querySelectorAll('button');
+              for (let j = btns.length - 1; j >= 0; j--) {
+                const txt = String(btns[j]?.textContent || '').trim();
+                if (txt === '×' || txt === '✕' || txt === 'X') {
+                  closeBtn = btns[j];
+                  break;
+                }
+              }
+              if (!closeBtn && btns.length > 0) closeBtn = btns[btns.length - 1];
+            }
+            if (closeBtn && closeBtn.parentNode === head && typeof head.insertBefore === 'function') {
+              head.insertBefore(wrap, closeBtn);
+            } else {
+              head.appendChild(wrap);
+            }
+          }
+          const btn = wrap.querySelector('.nv-lb-ka-btn');
+          const badge = wrap.querySelector('.nv-lb-ka-badge');
+          if (btn) {
+            btn.disabled = lockRemain > 0;
+            btn.textContent = lockRemain > 0 ? `Kết ấn trợ luyện (${lockRemain}n)` : 'Kết ấn trợ luyện';
+          }
+          if (badge) {
+            if (activeBuff) {
+              const pct = Math.round(activeBuff.bonus * 100);
+              const gLbl = NV_LB_GRADE_LABELS[Number(activeBuff.grade)] || '';
+              badge.textContent = gLbl ? `Ấn lực: +${pct}% (${gLbl})` : `Ấn lực: +${pct}%`;
+              badge.style.display = '';
+            } else {
+              badge.style.display = 'none';
+            }
+          }
+        }
+      } catch {}
+    };
+
+    try {
+      nvObsCallbacks.luyenChe = nvSyncLuyenBaoKetAnBtn;
+      ensureSharedObserver();
+      nvSyncLuyenBaoKetAnBtn();
+    } catch {}
+
     let lastDockCg = '__init__';
     let lastKmSeed = null;
     let lastKmLen = -1;
     tt.subscribe((s) => {
       try { nvSyncCoLuatEscapeBtn(); } catch {}
+      try { nvSyncLuyenBaoKetAnBtn(); } catch {}
       const run = s?.run;
       const nv = run?.nhanVat;
       if (!nv) {
