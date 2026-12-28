@@ -1,3 +1,15 @@
+## v1.7.49 — 2026-12-28
+
+### Tương thích `itemBase` của SDK 0.3.5m
+- **Thêm 2 helper dùng chung** `getItemBaseId(id, ttApi)` và `countBagByBase(tuiDo, id, ttApi)` (kế thừa `tuTien.itemBase`, fallback `split('~')[0]`).
+- **Nâng cấp `consumeBagItem(nv, itemId, qty)`**: atomic khi thiếu đồ (0 mutate), chỉ trừ exact key khi `itemId` chứa `~`; khi `itemId` là base ID thì ưu tiên trừ theo thứ tự `exact → ~low → hậu tố khác → ~top` để bảo vệ đồ cực phẩm.
+- **Sửa fallback `chuanBiLuyen` (bậc 10–12)**: chuyển toàn bộ các chỗ đếm nguyên liệu/chủ liệu/phụ liệu/đan sang `countBagByBase` để nhận diện đầy đủ biến thể phẩm chất `~low`/`~top`/`~l####`.
+- **Gắn thêm `{ expect }` hash chuẩn `2026-12-28`**:
+  - `core/character/natal.devourPoints`: `b19400de`
+  - `core/character/natal.runeUpgradeBlock`: `33af874b`
+- **Vá tên bậc Yêu thú `Vô → Bát giai` (`0.3.5m` CG 6–8)**: gắn patch + `{ expect }` hash cho 7 hàm (`core/familiar/familiar.gradeName` `ca787060`, `rankText` `b16abc6a`, `familiarRankLabel` `51a58748`; `core/combat/familiar.rankLabel` `0b1b24a0`, `enemyRankLabel` `ecb56d4e`, `defRankLabel` `e159bd6c`; `hud/screens/combat/unitView.enemyRealmText` `fcacc233`). Giữ nguyên `orig(...)` cho `realm <= 5` và địch không phải yêu thú (`thi`/`quy`/`puppet`/`khoi_loi`).
+- **Đồng bộ & sửa schema/cân bằng Enemies YAML (`content/enemies/`)**: giữ nguyên `yeu_thu.yaml` (có 2 drop đan đột phá mới), chép 6 file enemy còn lại vào build; sửa `tags:` → `tag:` (56 mục ở `enemies_dai_map.yaml`, `enemies_giang_ho_mo_rong.yaml`, `enemies_tan_thu_vung.yaml`); cân lại `he_so_suc` outlier ở `yeu_thu.yaml` (6 mục CG5), `ke_thu_di_bao.yaml` (2 boss), `ke_thu_ban_menh.yaml` (3 boss), `enemies_dai_map.yaml` (6 mục CG6–8), và scale nhẹ `boss_hoang_kim.yaml` (104 mục CG5–8, giữ nguyên `ho_the`).
+
 ## v1.7.48 — 2026-12-28
 
 ### Tương thích game 2026-12-28 / SDK 0.3.5m

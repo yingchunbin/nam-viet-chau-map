@@ -20,8 +20,8 @@
   an_tuc: 15
   ho_the: 0.08
   he_so_suc:
-    khi_huyet: 0.54
-    sat_thuong: 0.62
+    khi_huyet: 0.78
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -69,8 +69,8 @@
   an_tuc: 16
   ho_the: 0.11
   he_so_suc:
-    khi_huyet: 0.6
-    sat_thuong: 0.7
+    khi_huyet: 0.86
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -119,8 +119,8 @@
   an_tuc: 17
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.66
-    sat_thuong: 0.78
+    khi_huyet: 0.94
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -170,8 +170,8 @@
   an_tuc: 18
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.74
-    sat_thuong: 0.88
+    khi_huyet: 1.02
+    sat_thuong: 1.1
   actions: 2
   combo: 0.0
   boss_style: chain
@@ -219,8 +219,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -268,8 +268,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -318,8 +318,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -369,8 +369,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -418,8 +418,8 @@
   an_tuc: 15
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 0.58
-    sat_thuong: 0.52
+    khi_huyet: 0.82
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -467,8 +467,8 @@
   an_tuc: 16
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.65
-    sat_thuong: 0.58
+    khi_huyet: 0.9
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -517,8 +517,8 @@
   an_tuc: 17
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.72
-    sat_thuong: 0.65
+    khi_huyet: 0.98
+    sat_thuong: 0.95
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -568,8 +568,8 @@
   an_tuc: 18
   ho_the: 0.24
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.72
+    khi_huyet: 1.07
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -617,8 +617,8 @@
   an_tuc: 15
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -666,8 +666,8 @@
   an_tuc: 16
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -716,8 +716,8 @@
   an_tuc: 17
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -767,8 +767,8 @@
   an_tuc: 18
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -816,8 +816,8 @@
   an_tuc: 15
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -865,8 +865,8 @@
   an_tuc: 16
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -915,8 +915,8 @@
   an_tuc: 17
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -966,8 +966,8 @@
   an_tuc: 18
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -1015,8 +1015,8 @@
   an_tuc: 17
   ho_the: 0.08
   he_so_suc:
-    khi_huyet: 0.54
-    sat_thuong: 0.62
+    khi_huyet: 0.78
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1064,8 +1064,8 @@
   an_tuc: 18
   ho_the: 0.11
   he_so_suc:
-    khi_huyet: 0.6
-    sat_thuong: 0.7
+    khi_huyet: 0.86
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -1114,8 +1114,8 @@
   an_tuc: 19
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.66
-    sat_thuong: 0.78
+    khi_huyet: 0.94
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1165,8 +1165,8 @@
   an_tuc: 20
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.74
-    sat_thuong: 0.88
+    khi_huyet: 1.02
+    sat_thuong: 1.1
   actions: 2
   combo: 0.0
   boss_style: chain
@@ -1213,8 +1213,8 @@
   an_tuc: 15
   ho_the: 0.08
   he_so_suc:
-    khi_huyet: 0.54
-    sat_thuong: 0.62
+    khi_huyet: 0.78
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1261,8 +1261,8 @@
   an_tuc: 16
   ho_the: 0.11
   he_so_suc:
-    khi_huyet: 0.6
-    sat_thuong: 0.7
+    khi_huyet: 0.86
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -1310,8 +1310,8 @@
   an_tuc: 17
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.66
-    sat_thuong: 0.78
+    khi_huyet: 0.94
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1360,8 +1360,8 @@
   an_tuc: 18
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.74
-    sat_thuong: 0.88
+    khi_huyet: 1.02
+    sat_thuong: 1.1
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -1408,8 +1408,8 @@
   an_tuc: 15
   ho_the: 0.08
   he_so_suc:
-    khi_huyet: 0.54
-    sat_thuong: 0.62
+    khi_huyet: 0.78
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1456,8 +1456,8 @@
   an_tuc: 16
   ho_the: 0.11
   he_so_suc:
-    khi_huyet: 0.6
-    sat_thuong: 0.7
+    khi_huyet: 0.86
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: control
@@ -1505,8 +1505,8 @@
   an_tuc: 17
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.66
-    sat_thuong: 0.78
+    khi_huyet: 0.94
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1558,8 +1558,8 @@
   an_tuc: 18
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.74
-    sat_thuong: 0.88
+    khi_huyet: 1.02
+    sat_thuong: 1.1
   actions: 2
   combo: 0.0
   boss_style: chain
@@ -1609,8 +1609,8 @@
   an_tuc: 15
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -1657,8 +1657,8 @@
   an_tuc: 16
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -1706,8 +1706,8 @@
   an_tuc: 17
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -1756,8 +1756,8 @@
   an_tuc: 18
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -1804,8 +1804,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1852,8 +1852,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -1901,8 +1901,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -1951,8 +1951,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -1999,8 +1999,8 @@
   an_tuc: 15
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 0.58
-    sat_thuong: 0.52
+    khi_huyet: 0.82
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -2047,8 +2047,8 @@
   an_tuc: 16
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.65
-    sat_thuong: 0.58
+    khi_huyet: 0.9
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -2096,8 +2096,8 @@
   an_tuc: 17
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.72
-    sat_thuong: 0.65
+    khi_huyet: 0.98
+    sat_thuong: 0.95
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -2146,8 +2146,8 @@
   an_tuc: 18
   ho_the: 0.24
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.72
+    khi_huyet: 1.07
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: control
@@ -2194,8 +2194,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -2242,8 +2242,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: control
@@ -2291,8 +2291,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -2341,8 +2341,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -2389,8 +2389,8 @@
   an_tuc: 15
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.56
-    sat_thuong: 0.58
+    khi_huyet: 0.8
+    sat_thuong: 0.83
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -2437,8 +2437,8 @@
   an_tuc: 16
   ho_the: 0.13
   he_so_suc:
-    khi_huyet: 0.64
-    sat_thuong: 0.66
+    khi_huyet: 0.89
+    sat_thuong: 0.91
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -2486,8 +2486,8 @@
   an_tuc: 17
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.74
+    khi_huyet: 0.97
+    sat_thuong: 1.0
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -2536,8 +2536,8 @@
   an_tuc: 18
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.8
-    sat_thuong: 0.82
+    khi_huyet: 1.05
+    sat_thuong: 1.07
   actions: 1
   combo: 0.0
   boss_style: control
@@ -2584,8 +2584,8 @@
   an_tuc: 17
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -2632,8 +2632,8 @@
   an_tuc: 18
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -2681,8 +2681,8 @@
   an_tuc: 19
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -2731,8 +2731,8 @@
   an_tuc: 20
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -2780,8 +2780,8 @@
   an_tuc: 15
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 0.58
-    sat_thuong: 0.52
+    khi_huyet: 0.82
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -2829,8 +2829,8 @@
   an_tuc: 16
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.65
-    sat_thuong: 0.58
+    khi_huyet: 0.9
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -2879,8 +2879,8 @@
   an_tuc: 17
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.72
-    sat_thuong: 0.65
+    khi_huyet: 0.98
+    sat_thuong: 0.95
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -2933,8 +2933,8 @@
   an_tuc: 18
   ho_the: 0.24
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.72
+    khi_huyet: 1.07
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: control
@@ -2985,8 +2985,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -3034,8 +3034,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -3084,8 +3084,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -3135,8 +3135,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -3184,8 +3184,8 @@
   an_tuc: 15
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -3233,8 +3233,8 @@
   an_tuc: 16
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -3283,8 +3283,8 @@
   an_tuc: 17
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -3334,8 +3334,8 @@
   an_tuc: 18
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -3383,8 +3383,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -3432,8 +3432,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: control
@@ -3482,8 +3482,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -3533,8 +3533,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 2
   combo: 0.0
   boss_style: sustain
@@ -3582,8 +3582,8 @@
   an_tuc: 15
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.56
-    sat_thuong: 0.58
+    khi_huyet: 0.8
+    sat_thuong: 0.83
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -3631,8 +3631,8 @@
   an_tuc: 16
   ho_the: 0.13
   he_so_suc:
-    khi_huyet: 0.64
-    sat_thuong: 0.66
+    khi_huyet: 0.89
+    sat_thuong: 0.91
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -3681,8 +3681,8 @@
   an_tuc: 17
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.74
+    khi_huyet: 0.97
+    sat_thuong: 1.0
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -3732,8 +3732,8 @@
   an_tuc: 18
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.8
-    sat_thuong: 0.82
+    khi_huyet: 1.05
+    sat_thuong: 1.07
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -3781,8 +3781,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -3830,8 +3830,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -3880,8 +3880,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -3931,8 +3931,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -3980,8 +3980,8 @@
   an_tuc: 15
   ho_the: 0.08
   he_so_suc:
-    khi_huyet: 0.54
-    sat_thuong: 0.62
+    khi_huyet: 0.78
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -4029,8 +4029,8 @@
   an_tuc: 16
   ho_the: 0.11
   he_so_suc:
-    khi_huyet: 0.6
-    sat_thuong: 0.7
+    khi_huyet: 0.86
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -4079,8 +4079,8 @@
   an_tuc: 17
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.66
-    sat_thuong: 0.78
+    khi_huyet: 0.94
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -4130,8 +4130,8 @@
   an_tuc: 18
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.74
-    sat_thuong: 0.88
+    khi_huyet: 1.02
+    sat_thuong: 1.1
   actions: 2
   combo: 0.0
   boss_style: chain
@@ -4179,8 +4179,8 @@
   an_tuc: 15
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.52
+    khi_huyet: 0.86
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -4228,8 +4228,8 @@
   an_tuc: 16
   ho_the: 0.21
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.58
+    khi_huyet: 0.94
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -4278,8 +4278,8 @@
   an_tuc: 17
   ho_the: 0.26
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.64
+    khi_huyet: 1.02
+    sat_thuong: 0.94
   actions: 1
   combo: 0.0
   boss_style: bulwark
@@ -4329,8 +4329,8 @@
   an_tuc: 18
   ho_the: 0.32
   he_so_suc:
-    khi_huyet: 0.88
-    sat_thuong: 0.72
+    khi_huyet: 1.1
+    sat_thuong: 1.02
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -4377,8 +4377,8 @@
   an_tuc: 17
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -4425,8 +4425,8 @@
   an_tuc: 18
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -4474,8 +4474,8 @@
   an_tuc: 19
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -4524,8 +4524,8 @@
   an_tuc: 20
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -4573,8 +4573,8 @@
   an_tuc: 15
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 0.58
-    sat_thuong: 0.54
+    khi_huyet: 0.82
+    sat_thuong: 0.8
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -4622,8 +4622,8 @@
   an_tuc: 16
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.64
-    sat_thuong: 0.62
+    khi_huyet: 0.89
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: control
@@ -4672,8 +4672,8 @@
   an_tuc: 17
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.72
-    sat_thuong: 0.68
+    khi_huyet: 0.98
+    sat_thuong: 0.96
   actions: 1
   combo: 0.0
   boss_style: blight
@@ -4723,8 +4723,8 @@
   an_tuc: 18
   ho_the: 0.24
   he_so_suc:
-    khi_huyet: 0.8
-    sat_thuong: 0.76
+    khi_huyet: 1.05
+    sat_thuong: 1.04
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -4772,8 +4772,8 @@
   an_tuc: 17
   ho_the: 0.1
   he_so_suc:
-    khi_huyet: 0.55
-    sat_thuong: 0.56
+    khi_huyet: 0.79
+    sat_thuong: 0.81
   actions: 1
   combo: 0.0
   boss_style: control
@@ -4821,8 +4821,8 @@
   an_tuc: 18
   ho_the: 0.14
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.62
+    khi_huyet: 0.88
+    sat_thuong: 0.89
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -4871,8 +4871,8 @@
   an_tuc: 19
   ho_the: 0.18
   he_so_suc:
-    khi_huyet: 0.7
-    sat_thuong: 0.7
+    khi_huyet: 0.97
+    sat_thuong: 0.97
   actions: 1
   combo: 0.0
   boss_style: control
@@ -4922,8 +4922,8 @@
   an_tuc: 20
   ho_the: 0.22
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.04
+    sat_thuong: 1.05
   actions: 1
   combo: 0.0
   boss_style: chain
@@ -4971,8 +4971,8 @@
   an_tuc: 15
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 0.58
-    sat_thuong: 0.52
+    khi_huyet: 0.82
+    sat_thuong: 0.78
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -5020,8 +5020,8 @@
   an_tuc: 16
   ho_the: 0.16
   he_so_suc:
-    khi_huyet: 0.65
-    sat_thuong: 0.58
+    khi_huyet: 0.9
+    sat_thuong: 0.86
   actions: 1
   combo: 0.0
   boss_style: burst
@@ -5070,8 +5070,8 @@
   an_tuc: 17
   ho_the: 0.2
   he_so_suc:
-    khi_huyet: 0.72
-    sat_thuong: 0.65
+    khi_huyet: 0.98
+    sat_thuong: 0.95
   actions: 1
   combo: 0.0
   boss_style: sustain
@@ -5121,8 +5121,8 @@
   an_tuc: 18
   ho_the: 0.24
   he_so_suc:
-    khi_huyet: 0.82
-    sat_thuong: 0.72
+    khi_huyet: 1.07
+    sat_thuong: 1.02
   actions: 2
   combo: 0.0
   boss_style: blight

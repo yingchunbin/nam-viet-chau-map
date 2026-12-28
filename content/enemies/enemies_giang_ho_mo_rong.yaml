@@ -10,7 +10,7 @@
   than_phap: 8
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Bọn cướp núi ẩn nấp sau vách đá dựng đứng Ải Chi Lăng, chuyên chặn đường
@@ -35,7 +35,7 @@
   dia_hinh:
   - ho_nuoc
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Đám lục lâm dùng thuyền độc mộc lướt nhanh trên thác ghềnh Sông Đà, chuyên
@@ -61,7 +61,7 @@
   dia_hinh:
   - son_mach
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Tán tu sa ngã lập trại trong sương mù Tam Đảo, thân pháp quỷ quyệt, chuyên
@@ -87,7 +87,7 @@
   than_phap: 18
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Chúa sơn lâm lông trắng vằn bạc canh giữ mạch linh thảo trên đỉnh Hoàng Liên
@@ -116,7 +116,7 @@
   dia_hinh:
   - ho_nuoc
   - dam_lay
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Giặc sông ẩn mình trong rặng dừa nước dọc sông Vàm Cỏ, chuyên dùng móc sắt
@@ -140,7 +140,7 @@
   than_phap: 13
   dia_hinh:
   - dam_lay
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Quái trùng khổng lồ sống dưới lớp bùn sâu Đồng Tháp Mười, chuyên trồi lên
@@ -167,7 +167,7 @@
   dia_hinh:
   - rung_ram
   - dam_lay
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Rắn vảy đỏ rực như than hồng ẩn trong hốc tràm U Minh, nọc độc bốc cháy ngay
@@ -198,7 +198,7 @@
   than_phap: 15
   dia_hinh:
   - ho_nuoc
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Đầu nậu thủy phỉ hoành hành khắp các ngã ba sông Cửu Long, cậy tu vi Nguyên
@@ -222,7 +222,7 @@
   than_phap: 14
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - nam_hai
   mo_ta: Bọn cướp biển ẩn trong các hang đá vôi vịnh Cát Bà, thường chèo thuyền mành
@@ -246,7 +246,7 @@
   than_phap: 14
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - nam_hai
   mo_ta: Thủy thú vảy xanh mọc gai nhọn sống quanh rạn đá Thổ Chu, chuyên quật đuôi
@@ -276,7 +276,7 @@
   than_phap: 16
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - nam_hai
   mo_ta: Chiến binh giao nhân cầm đinh ba san hô tuần tra các bãi cạn Hoàng Sa, ngăn
@@ -304,7 +304,7 @@
   dia_hinh:
   - bo_bien
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - nam_hai
   mo_ta: Kiếm tu lưu lạc ngoài hải đảo Côn Lôn, kiếm pháp mang theo hơi mặn và uy
@@ -328,7 +328,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Cây thông cổ hút sương núi hóa tinh, cành lá cứng như kim châm phóng ra trói
@@ -353,17 +353,15 @@
   dia_hinh:
   - son_mach
   - hang_dong
-  tags:
-    quoc_gia:
-    - tay_nguyen
+  tag:
+  - tay_nguyen
+  - khoi_loi
   mo_ta: Khôi lỗi đất nung cổ xưa bảo vệ mộ tiền nhân vùng Ea Súp, thân thể nặng nề
     nhưng đánh một quyền nứt đá tảng.
   roi:
   - linh_thach: 250
   - tu_vi: 2.9
   ho_quai: ho_quai.moc_khoi
-  tag:
-  - khoi_loi
   he_so_suc:
     khi_huyet: 0.88
     sat_thuong: 0.86
@@ -382,7 +380,7 @@
   than_phap: 19
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Thần điểu lông đỏ làm tổ trong miệng núi lửa tắt Chư Đăng Ya, mỗi cú lao
@@ -411,7 +409,7 @@
   than_phap: 8
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Lính đào ngũ tụ tập dưới chân Đèo Ngang, chuyên rình người đi đường mệt mỏi
@@ -435,7 +433,7 @@
   than_phap: 14
   dia_hinh:
   - hoang_da
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Tàn hồn cổ chiến sĩ vương vấn quanh phế tích thành Trà Kiệu, nửa đêm thường
@@ -463,17 +461,15 @@
   than_phap: 13
   dia_hinh:
   - son_mach
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - khoi_loi
   mo_ta: Tượng sư tử đá cổ tại thung lũng Mỹ Sơn sống dậy nhờ linh khí ngàn năm, canh
     giữ lối vào cổ khố tiền nhân.
   roi:
   - linh_thach: 660
   - tu_vi: 5.5
   ho_quai: ho_quai.dong_khoi
-  tag:
-  - khoi_loi
   he_so_suc:
     khi_huyet: 0.95
     sat_thuong: 0.92

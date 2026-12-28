@@ -31,8 +31,8 @@
   - linh_khi
   - co_vat
   he_so_suc:
-    khi_huyet: 0.64
-    sat_thuong: 0.62
+    khi_huyet: 0.98
+    sat_thuong: 0.95
 - id: enemy.nam_viet_db_tan_vien_ho_phap_linh
   ten: Tản Viên Hộ Pháp Linh
   loai: yeu_thu
@@ -112,8 +112,8 @@
   tag:
   - than_thu
   he_so_suc:
-    khi_huyet: 0.5
-    sat_thuong: 0.52
+    khi_huyet: 1.12
+    sat_thuong: 1.08
   ho_the: 0.12
   actions: 1
   combo: 0.05

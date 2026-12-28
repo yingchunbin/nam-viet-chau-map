@@ -10,7 +10,7 @@
   than_phap: 8
   dia_hinh:
   - ho_nuoc
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Thủy quái vảy xám sống dưới đáy hồ Ba Bể, hay kéo chân người chèo thuyền
@@ -42,7 +42,7 @@
   dia_hinh:
   - thao_nguyen
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Dã thú mắt đỏ săn mồi theo đàn trên các trảng cỏ cháy nắng Tây Nguyên, hàm
@@ -73,7 +73,7 @@
   than_phap: 14
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - nam_hai
   mo_ta: Bọn cướp biển liều mạng lập sào huyệt trên các mỏm đá đen đảo Phú Quý, chuyên
@@ -103,7 +103,7 @@
   than_phap: 14
   dia_hinh:
   - dam_lay
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Rắn nước khổng lồ đen tuyền ẩn trong rừng mắm ngập mặn Bạc Liêu, phun ra
@@ -134,7 +134,7 @@
   than_phap: 12
   dia_hinh:
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Cổ thụ nghiến ngàn năm hóa tinh, vươn rễ đá cứng như sắt thép quật ngã mọi
@@ -167,7 +167,7 @@
   dia_hinh:
   - son_mach
   - hang_dong
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Tu sĩ ma đạo ẩn tu trong hang đá sâu núi Bà Đen, chuyên bắt cóc người hành
@@ -197,9 +197,9 @@
   than_phap: 11
   dia_hinh:
   - son_mach
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - khoi_loi
   mo_ta: Khối đá hoa cương hấp thụ tinh hoa nhật nguyệt trên đỉnh đèo Hải Vân mà sinh
     linh trí, canh giữ cổ đạo qua núi.
   roi:
@@ -212,8 +212,6 @@
     if:
       ngau_nhien: 0.15
   ho_quai: ho_quai.moc_khoi
-  tag:
-  - khoi_loi
   he_so_suc:
     khi_huyet: 0.88
     sat_thuong: 0.86
@@ -233,9 +231,9 @@
   dia_hinh:
   - bo_bien
   - son_mach
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - linh_thu
   mo_ta: Yêu hồ lông đỏ rực ẩn trong hang yến đảo Cù Lao Chàm, tiếng kêu mê hoặc thủy
     thủ lạc vào bãi đá ngầm.
   roi:
@@ -255,8 +253,6 @@
     - thu
     do_kho: 0.9
   ho_quai: ho_quai.ho_chu_thu
-  tag:
-  - linh_thu
   he_so_suc:
     khi_huyet: 0.92
     sat_thuong: 0.89
@@ -274,7 +270,7 @@
   than_phap: 18
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Chim ưng khổng lồ sải cánh giữa bão tuyết đỉnh Mẫu Sơn, mỗi cú lao xuống
@@ -307,7 +303,7 @@
   than_phap: 16
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Ma tu Nguyên Anh chiếm cứ đảo Hòn Khoai cực Nam, chuyên cướp tàu chở linh
@@ -342,7 +338,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Thần tượng cổ đại có lớp da cứng như vàng ròng canh giữ vườn sâm ngàn năm
@@ -375,7 +371,7 @@
   than_phap: 17
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Thống lĩnh tinh nhuệ của Huyết Sát Ma Tông đặc phái tới Trường Lũy, sát khí
@@ -410,9 +406,9 @@
   than_phap: 17
   dia_hinh:
   - bo_bien
-  tags:
-    quoc_gia:
-    - nam_hai
+  tag:
+  - nam_hai
+  - than_thu
   mo_ta: Giao long Hóa Thần cuộn mình quanh xoáy nước Bạch Long Vĩ, mỗi lần quẫy đuôi
     dâng sóng cao mười trượng.
   roi:
@@ -425,8 +421,6 @@
     if:
       ngau_nhien: 0.35
   ho_quai: ho_quai.long_due
-  tag:
-  - than_thu
   he_so_suc:
     khi_huyet: 1.03
     sat_thuong: 1.0
@@ -444,7 +438,7 @@
   than_phap: 15
   dia_hinh:
   - hoang_da
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Chiến hồn võ tướng tiền triều còn lưu luyến bên vách đá vôi Hoa Lư, giáp
@@ -478,9 +472,9 @@
   than_phap: 16
   dia_hinh:
   - son_mach
-  tags:
-    quoc_gia:
-    - tay_nguyen
+  tag:
+  - tay_nguyen
+  - khoi_loi
   mo_ta: Khôi lỗi đá khổng lồ cao bằng ngọn núi nhỏ trấn giữ linh mạch Chư Yang Sin,
     lực đạo một quyền đủ phá nát hư không.
   roi:
@@ -496,11 +490,9 @@
     if:
       ngau_nhien: 0.12
   ho_quai: ho_quai.dong_khoi
-  tag:
-  - khoi_loi
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 0.92
+    sat_thuong: 0.9
 - id: enemy.nam_viet_hoang_sa_thuy_de
   ten: Hoàng Sa Thủy Đế
   loai: yeu_thu
@@ -516,7 +508,7 @@
   than_phap: 19
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - nam_hai
   mo_ta: Yêu vương Luyện Hư thống lĩnh các rạn san hô Hoàng Sa, hơi thở đóng băng
@@ -532,8 +524,8 @@
       ngau_nhien: 0.4
   ho_quai: ho_quai.thuy_thu
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 0.92
+    sat_thuong: 0.9
 - id: enemy.nam_viet_u_minh_co_vuong
   ten: U Minh Độc Cổ Vương
   loai: tu_si
@@ -550,7 +542,7 @@
   dia_hinh:
   - dam_lay
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - gia_dinh
   mo_ta: Lão quái Luyện Hư ẩn sâu trong Đầm Độc U Minh, nuôi vạn con kỳ cổ trong thân
@@ -565,8 +557,8 @@
     if:
       ngau_nhien: 0.4
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 0.92
+    sat_thuong: 0.9
 - id: enemy.nam_viet_hong_hoang_hoa_phuong
   ten: Hồng Hoang Hỏa Phượng Trường Sơn
   loai: yeu_thu
@@ -582,9 +574,9 @@
   than_phap: 22
   dia_hinh:
   - son_mach
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - than_thu
   mo_ta: Hậu duệ Phượng Hoàng thời thượng cổ ẩn mình trên đỉnh Trường Sơn, mỗi lần
     giương cánh liền đốt rực cả bầu trời miền Trung.
   roi:
@@ -600,11 +592,9 @@
     if:
       ngau_nhien: 0.18
   ho_quai: ho_quai.phuong_due
-  tag:
-  - than_thu
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.0
+    sat_thuong: 0.96
 - id: enemy.nam_viet_bac_cuong_ma_ton
   ten: Hắc Sơn Ma Tôn
   loai: tu_si
@@ -620,7 +610,7 @@
   than_phap: 18
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - dai_viet
   mo_ta: Đại năng Hợp Thể của ma đạo ẩn cư nơi biên giới cực Bắc, quanh năm mưu đồ
@@ -635,8 +625,8 @@
     if:
       ngau_nhien: 0.5
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.0
+    sat_thuong: 0.96
 - id: enemy.nam_viet_truong_sa_thai_co_long_vuong
   ten: Trường Sa Thái Cổ Long Vương
   loai: yeu_thu
@@ -652,9 +642,9 @@
   than_phap: 20
   dia_hinh:
   - bo_bien
-  tags:
-    quoc_gia:
-    - nam_hai
+  tag:
+  - nam_hai
+  - than_thu
   mo_ta: Chân long cảnh giới Đại Thừa ngủ yên dưới đáy Hải Nhãn Trường Sa suốt vạn
     năm, chỉ kẻ nắm giữ Thái Cổ Chí Bảo mới dám đối đầu.
   roi:
@@ -673,8 +663,6 @@
     if:
       ngau_nhien: 0.25
   ho_quai: ho_quai.long_due
-  tag:
-  - than_thu
   he_so_suc:
-    khi_huyet: 0.78
-    sat_thuong: 0.78
+    khi_huyet: 1.08
+    sat_thuong: 1.04

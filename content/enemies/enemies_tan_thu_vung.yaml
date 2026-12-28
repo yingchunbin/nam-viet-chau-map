@@ -12,7 +12,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Giống sói đỏ chân cao săn mồi theo bầy dưới tán rừng khộp Tây Nguyên, tiếng
@@ -42,7 +42,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Rết đá dài bằng sải tay ẩn dưới lớp lá mục vùng chân núi Ngọc Linh, nọc độc
@@ -67,7 +67,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Dã thú da dày như thiết giáp, cặp nanh cong vút húc bật cả gốc cây cổ thụ
@@ -98,9 +98,9 @@
   dia_hinh:
   - son_mach
   - rung_ram
-  tags:
-    quoc_gia:
-    - tay_nguyen
+  tag:
+  - tay_nguyen
+  - linh_thu
   mo_ta: Linh viên lông bạc truyền đời hút sương núi Chư Yang Sin, thân pháp nhanh
     nhẹn, thường ném đá tảng từ trên cành cao.
   roi:
@@ -111,8 +111,6 @@
     - thu
     do_kho: 0.9
   ho_quai: ho_quai.ho_chu_thu
-  tag:
-  - linh_thu
   he_so_suc:
     khi_huyet: 1.05
     sat_thuong: 0.95
@@ -131,7 +129,7 @@
   than_phap: 16
   dia_hinh:
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Mãnh thú ẩn mình trên chạc cây rừng già, vồ mồi trong chớp mắt không một
@@ -161,7 +159,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Tán tu sa ngã lén lút nuôi cổ trùng bằng oán khí nơi rừng sâu Tà Đùng, chuyên
@@ -188,7 +186,7 @@
   dia_hinh:
   - rung_ram
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Thần tượng cổ xưa sống bên sông Sêrêpốk, lớp da hóa thạch cứng như đồng đen,
@@ -218,7 +216,7 @@
   than_phap: 15
   dia_hinh:
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Xà yêu mang mào đỏ rực ẩn trong màn sương lạnh Măng Đen, nọc độc ăn mòn cả
@@ -249,7 +247,7 @@
   than_phap: 18
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - tay_nguyen
   mo_ta: Hung cầm sải cánh hai trượng làm tổ trên vách đá thác Yaly, mỗi lần vỗ cánh
@@ -279,7 +277,7 @@
   dia_hinh:
   - ho_nuoc
   - dam_lay
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Sấu đầm nước lợ ẩn dưới lớp bèo tây vùng phá Tam Giang, chuyên phục kích
@@ -307,7 +305,7 @@
   than_phap: 8
   dia_hinh:
   - bo_bien
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Đám giặc biển lén tụ tập nơi ghềnh đá Cửa Tùng, cướp hàng thuyền buôn và
@@ -332,9 +330,9 @@
   dia_hinh:
   - son_mach
   - rung_ram
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - linh_thu
   mo_ta: Vượn trắng hút linh khí đỉnh Bạch Mã, biết nhặt nhánh cây khô múa thành côn
     pháp đẩy lùi kẻ xâm phạm.
   roi:
@@ -345,8 +343,6 @@
     - thu
     do_kho: 1.0
   ho_quai: ho_quai.ho_chu_thu
-  tag:
-  - linh_thu
   he_so_suc:
     khi_huyet: 0.82
     sat_thuong: 0.82
@@ -364,7 +360,7 @@
   than_phap: 14
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Oán linh tích tụ từ xương khô lữ khách tử nạn trên đèo Hải Vân mây mù, tiếng
@@ -392,7 +388,7 @@
   than_phap: 14
   dia_hinh:
   - son_mach
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Đệ tử bị trục xuất khỏi Hồng Lĩnh Kiếm Các vì trộm tàn quyển kiếm phổ, ẩn
@@ -417,17 +413,15 @@
   dia_hinh:
   - son_mach
   - hang_dong
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - khoi_loi
   mo_ta: Khôi lỗi đá cổ còn sót lại trong hang động Ngũ Hành Sơn, tự động thức tỉnh
     khi cảm nhận linh khí người lạ bước vào trận.
   roi:
   - linh_thach: 68
   - tu_vi: 1.7
   ho_quai: ho_quai.moc_khoi
-  tag:
-  - khoi_loi
   he_so_suc:
     khi_huyet: 0.82
     sat_thuong: 0.82
@@ -446,7 +440,7 @@
   dia_hinh:
   - son_mach
   - rung_ram
-  tags:
+  tag:
     quoc_gia:
     - hoan_thuan
   mo_ta: Sát thủ áo đen của Huyết Sát Ma Tông chuyên phục kích các đoàn hộ tiêu và
@@ -471,9 +465,9 @@
   dia_hinh:
   - bo_bien
   - son_mach
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - linh_thu
   mo_ta: Yêu hồ sinh ra từ miệng núi lửa tắt trên đảo Lý Sơn, đuôi bùng cháy ngọn
     lửa xanh lam đốt rụi cả thuyền gỗ từ xa.
   roi:
@@ -484,8 +478,6 @@
     - thu
     do_kho: 0.95
   ho_quai: ho_quai.ho_chu_thu
-  tag:
-  - linh_thu
   he_so_suc:
     khi_huyet: 0.88
     sat_thuong: 0.86
@@ -505,9 +497,9 @@
   dia_hinh:
   - son_mach
   - ho_nuoc
-  tags:
-    quoc_gia:
-    - hoan_thuan
+  tag:
+  - hoan_thuan
+  - than_thu
   mo_ta: Giao long ẩn mình dưới vực sâu Trường Sơn Đông, quanh năm hấp thụ thiên lôi
     tại Thung Lũng Đá Nhảy mà hóa thành lôi mạch.
   roi:
@@ -518,8 +510,6 @@
     - thu
     do_kho: 1.0
   ho_quai: ho_quai.long_due
-  tag:
-  - than_thu
   he_so_suc:
     khi_huyet: 0.95
     sat_thuong: 0.92

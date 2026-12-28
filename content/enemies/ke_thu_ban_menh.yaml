@@ -149,8 +149,8 @@
   actions: 1
   ho_the: 0.08
   he_so_suc:
-    khi_huyet: 0.62
-    sat_thuong: 0.56
+    khi_huyet: 0.94
+    sat_thuong: 0.9
 - id: enemy.nam_viet_hu_khong_kiem_ma_chu
   ten: Hư Không Kiếm Ma Chủ
   loai: tu_si
@@ -212,8 +212,8 @@
   tag:
   - kiem_tu
   he_so_suc:
-    khi_huyet: 0.58
-    sat_thuong: 0.54
+    khi_huyet: 1.05
+    sat_thuong: 1.0
   ho_the: 0.08
   actions: 1
   combo: 0.05
@@ -253,8 +253,8 @@
   - linh_khi
   - co_vat
   he_so_suc:
-    khi_huyet: 0.6
-    sat_thuong: 0.56
+    khi_huyet: 1.08
+    sat_thuong: 1.02
   ho_the: 0.08
   actions: 1
   combo: 0.1

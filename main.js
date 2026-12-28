@@ -13751,7 +13751,7 @@
       const rankLow = gRank(foodGrade) <= gRank(feedGrade) - gap;
       if (rawLow === rankLow) return base;
       return rankLow ? base * lowRatio : base / lowRatio;
-    });
+    }, { expect: 'b19400de' });
 
     safePatch('core/character/natal', 'applyDevourLearn', (orig) => (ch, runeId, foodGrade) => {
       const bal = tt.core?.['balance/natal'] ?? {};
@@ -13784,7 +13784,7 @@
         return 'Món quá yếu để bồi văn cấp cao.';
       }
       return null;
-    });
+    }, { expect: '33af874b' });
 
     // 7. Patch core/progress/natal_act
     safePatch('core/progress/natal_act', 'devourItemError', (orig) => (ctx, itemId) => {
@@ -18155,6 +18155,36 @@ const generateTowerFloor = (rawFloor) => {
   };
 };
 
+const getItemBaseId = (id, ttApi) => {
+  const s = String(id || '');
+  if (!s) return '';
+  const fn = (typeof ttApi?.itemBase === 'function' && ttApi.itemBase)
+    || (typeof globalThis?.tuTien?.itemBase === 'function' && globalThis.tuTien.itemBase);
+  if (fn) {
+    try {
+      const r = fn(s);
+      if (typeof r === 'string' && r) return r;
+    } catch {}
+  }
+  return s.split('~')[0];
+};
+
+const countBagByBase = (tuiDo, id, ttApi) => {
+  if (!tuiDo || typeof tuiDo !== 'object' || !id) return 0;
+  const key = String(id);
+  if (key.includes('~')) {
+    return Math.max(0, Math.floor(Number(tuiDo[key] ?? 0)) || 0);
+  }
+  const baseId = getItemBaseId(key, ttApi);
+  let total = 0;
+  for (const k of Object.keys(tuiDo)) {
+    if (getItemBaseId(k, ttApi) === baseId) {
+      total += Math.max(0, Math.floor(Number(tuiDo[k] ?? 0)) || 0);
+    }
+  }
+  return total;
+};
+
 const createTrackCSystems = (tt) => {
   const stripNullsDeep = (obj) => {
     if (!obj || typeof obj !== 'object') return;
@@ -18254,22 +18284,60 @@ const createTrackCSystems = (tt) => {
   const consumeBagItem = (nv, itemId, qty = 1) => {
     const need = Math.max(1, Math.floor(Number(qty)) || 1);
     if (!nv?.tuiDo || typeof nv.tuiDo !== 'object' || !itemId) return false;
-    const have = Math.max(0, Math.floor(Number(nv.tuiDo[itemId] ?? 0)) || 0);
-    if (have < need) return false;
-    const next = have - need;
-    if (next <= 0) delete nv.tuiDo[itemId];
-    else nv.tuiDo[itemId] = next;
-    try {
-      if (next <= 0 && Array.isArray(nv.xepTui)) {
-        nv.xepTui = nv.xepTui.filter((x) => x !== itemId);
+    const targetId = String(itemId);
+    const cleanupKey = (k, take, nextVal) => {
+      try {
+        if (nextVal <= 0 && Array.isArray(nv.xepTui)) {
+          nv.xepTui = nv.xepTui.filter((x) => x !== k);
+        }
+        if (nextVal <= 0 && nv.fire && typeof nv.fire === 'object' && nv.fire.id === k) {
+          delete nv.fire;
+        }
+        if (typeof nv.fire === 'function') {
+          nv.fire('itemLost', { id: k, count: take });
+        }
+      } catch {}
+    };
+    if (targetId.includes('~')) {
+      const have = Math.max(0, Math.floor(Number(nv.tuiDo[targetId] ?? 0)) || 0);
+      if (have < need) return false;
+      const next = have - need;
+      if (next <= 0) delete nv.tuiDo[targetId];
+      else nv.tuiDo[targetId] = next;
+      cleanupKey(targetId, need, next);
+      return true;
+    }
+    const baseId = getItemBaseId(targetId, tt);
+    const rankKey = (k) => {
+      if (k === baseId) return 0;
+      const idx = k.indexOf('~');
+      const suffix = idx >= 0 ? k.slice(idx + 1) : '';
+      if (suffix === 'low') return 1;
+      if (suffix === 'top') return 3;
+      return 2;
+    };
+    const candidates = [];
+    let total = 0;
+    for (const k of Object.keys(nv.tuiDo)) {
+      if (getItemBaseId(k, tt) !== baseId) continue;
+      const have = Math.max(0, Math.floor(Number(nv.tuiDo[k] ?? 0)) || 0);
+      if (have > 0) {
+        candidates.push({ k, have, rank: rankKey(k) });
+        total += have;
       }
-      if (next <= 0 && nv.fire && typeof nv.fire === 'object' && nv.fire.id === itemId) {
-        delete nv.fire;
-      }
-      if (typeof nv.fire === 'function') {
-        nv.fire('itemLost', { id: itemId, count: need });
-      }
-    } catch {}
+    }
+    if (total < need) return false;
+    candidates.sort((a, b) => a.rank - b.rank || a.k.localeCompare(b.k));
+    let remain = need;
+    for (const c of candidates) {
+      if (remain <= 0) break;
+      const take = Math.min(c.have, remain);
+      const next = c.have - take;
+      if (next <= 0) delete nv.tuiDo[c.k];
+      else nv.tuiDo[c.k] = next;
+      cleanupKey(c.k, take, next);
+      remain -= take;
+    }
     return true;
   };
 
@@ -22927,7 +22995,7 @@ const installReadyCorePatches = (tt, mod) => {
       try {
         const res = orig(e, n, t, i, r, o, a);
         if (res && boss) {
-          const it = e?.content?.items?.get?.(res.id);
+          const it = e?.content?.items?.get?.(res.id) ?? e?.content?.items?.get?.(nvBaseId(res.id, tt));
           if (it && typeof it.canh_gioi === 'number' && it.canh_gioi > boss.canhGioi) {
             return undefined;
           }
@@ -23063,7 +23131,7 @@ const installReadyCorePatches = (tt, mod) => {
         if (it.theo_kiep) continue;
         const pc = nvPhamCapNum(it.pham_cap);
         const cg = Number(it.canh_gioi ?? 0);
-        const isNamed = NV_TOP_AUCTION_IDS.includes(it.id);
+        const isNamed = NV_TOP_AUCTION_IDS.includes(nvBaseId(it.id, tt));
         if (nvBaseId(it.id, tt) === NV_TOP_AUCTION_RARE_ID) {
           pearlId = it.id;
           continue;
@@ -23641,6 +23709,92 @@ const installReadyCorePatches = (tt, mod) => {
       const val = Number(raw);
       return Number.isFinite(val) ? Math.max(5, val) : 5;
     });
+
+    // 3. v1.7.49: Vá tên bậc Yêu thú Vô → Bát giai (tương thích 0.3.5m CG 6–8)
+    const NV_BEAST_GRADES = ['Vô', 'Nhất', 'Nhị', 'Tam', 'Tứ', 'Ngũ', 'Lục', 'Thất', 'Bát'];
+    const NV_BEAST_STAGES = ['sơ kỳ', 'trung kỳ', 'hậu kỳ', 'đại viên mãn'];
+    const nvBeastGradeName = (n) => {
+      const idx = Math.max(0, Math.min(Math.floor(Number(n) || 0), NV_BEAST_GRADES.length - 1));
+      return NV_BEAST_GRADES[idx];
+    };
+    const nvBeastGradeLabel = (realm, stage) => {
+      const base = `${nvBeastGradeName(realm)} giai`;
+      if (stage === undefined || stage === null || stage === '') return base;
+      const stIdx = Math.floor(Number(stage));
+      const st = Number.isFinite(stIdx) ? (NV_BEAST_STAGES[stIdx] || '') : '';
+      return st ? `${base} ${st}` : base;
+    };
+    const nvHasNonBeastTag = (obj) => {
+      const raw = obj?.tag ?? obj?.tags;
+      const list = Array.isArray(raw) ? raw : (typeof raw === 'string' ? [raw] : []);
+      return list.some((t) => t === 'thi' || t === 'quy' || t === 'puppet' || t === 'khoi_loi');
+    };
+    const nvIsBeastUnit = (u) => {
+      if (!u || typeof u !== 'object') return false;
+      const loai = u.loai;
+      if (loai !== 'yeu_thu') return false;
+      if (u.laThi || u.laQuy || u.isPuppet || nvHasNonBeastTag(u)) return false;
+      return true;
+    };
+
+    patchCore('core/familiar/familiar', 'gradeName', (orig) => (realm) => {
+      const r = Math.floor(Number(realm));
+      if (!Number.isFinite(r) || r <= 5) return orig(realm);
+      return `${nvBeastGradeName(r)} giai`;
+    }, { expect: 'ca787060' });
+
+    patchCore('core/familiar/familiar', 'rankText', (orig) => (style, realm, stage, name = '') => {
+      const r = Math.floor(Number(realm));
+      if (style === 'grade' && Number.isFinite(r) && r >= 6) {
+        return nvBeastGradeLabel(r, stage);
+      }
+      return orig(style, realm, stage, name);
+    }, { expect: 'b16abc6a' });
+
+    patchCore('core/familiar/familiar', 'familiarRankLabel', (orig) => (content, f) => {
+      const r = Math.floor(Number(f?.realm));
+      if (f && Number.isFinite(r) && r >= 6) {
+        return nvBeastGradeLabel(r, f.stage);
+      }
+      return orig(content, f);
+    }, { expect: '51a58748' });
+
+    patchCore('core/combat/familiar', 'rankLabel', (orig) => (u) => {
+      const r = Math.floor(Number(u?.canhGioi));
+      if (nvIsBeastUnit(u) && Number.isFinite(r) && r >= 6) {
+        return nvBeastGradeLabel(r, u?.tieuCanhGioi ?? u?.stage);
+      }
+      return orig(u);
+    }, { expect: '0b1b24a0' });
+
+    patchCore('core/combat/familiar', 'enemyRankLabel', (orig) => (u) => {
+      const r = Math.floor(Number(u?.canhGioi));
+      if (nvIsBeastUnit(u) && Number.isFinite(r) && r >= 6) {
+        return nvBeastGradeLabel(r, u?.tieuCanhGioi ?? u?.stage);
+      }
+      return orig(u);
+    }, { expect: 'ecb56d4e' });
+
+    patchCore('core/combat/familiar', 'defRankLabel', (orig) => (content, def) => {
+      const r = Math.floor(Number(def?.canh_gioi));
+      if (nvIsBeastUnit(def) && Number.isFinite(r) && r >= 6) {
+        return nvBeastGradeLabel(r, def?.tieu_canh_gioi ?? def?.stage);
+      }
+      return orig(content, def);
+    }, { expect: 'e159bd6c' });
+
+    patchCore('hud/screens/combat/unitView', 'enemyRealmText', (orig) => (content, d, v) => {
+      const raw = orig(content, d, v);
+      const r = Math.floor(Number(d?.canhGioi ?? d?.canh_gioi ?? v?.canhGioi ?? v?.canh_gioi));
+      if (!Number.isFinite(r) || r <= 5) return raw;
+      if (typeof raw === 'string' && raw.includes('Ngũ giai')) {
+        return raw.replace('Ngũ giai', `${nvBeastGradeName(r)} giai`);
+      }
+      if (nvIsBeastUnit(d) || nvIsBeastUnit(v)) {
+        return nvBeastGradeLabel(r, d?.tieuCanhGioi ?? d?.tieu_canh_gioi ?? v?.tieuCanhGioi ?? v?.tieu_canh_gioi);
+      }
+      return raw;
+    }, { expect: 'fcacc233' });
 };
 
 // ── v1.7.41: Đồng bộ tự động ảnh vật phẩm img/vat/ (full + slim build) ──────
@@ -27363,7 +27517,7 @@ try {
             const tuiDo = nv.tuiDo || {};
             const chuList = Array.isArray(dp.chu) ? dp.chu : [];
             const missingChu = chuList
-              .filter((c) => (tuiDo[c.id] ?? 0) < c.so)
+              .filter((c) => countBagByBase(tuiDo, c.id) < c.so)
               .map((c) => `${items?.get?.(c.id)?.ten ?? c.id} ×${c.so}`);
             const phuDef = Array.isArray(dp.phu) ? dp.phu : [];
             const missingPhu = phuDef.some((_, idx) => !(normChoice?.phu?.[idx]));
@@ -27375,17 +27529,17 @@ try {
             const needMap = typeof origCanMoiMe === 'function' ? origCanMoiMe(dp, normChoice) : null;
             if (needMap && typeof needMap[Symbol.iterator] === 'function') {
               for (const [itemId, qty] of needMap) {
-                if (qty > 0) maxBatch = Math.min(maxBatch, Math.floor((tuiDo[itemId] ?? 0) / qty));
+                if (qty > 0) maxBatch = Math.min(maxBatch, Math.floor(countBagByBase(tuiDo, itemId) / qty));
               }
             } else {
               for (const c of chuList) {
-                if (c.so > 0) maxBatch = Math.min(maxBatch, Math.floor((tuiDo[c.id] ?? 0) / c.so));
+                if (c.so > 0) maxBatch = Math.min(maxBatch, Math.floor(countBagByBase(tuiDo, c.id) / c.so));
               }
               for (const pId of (normChoice?.phu || [])) {
-                if (pId) maxBatch = Math.min(maxBatch, Math.floor(tuiDo[pId] ?? 0));
+                if (pId) maxBatch = Math.min(maxBatch, countBagByBase(tuiDo, pId));
               }
               if (normChoice?.dan) {
-                maxBatch = Math.min(maxBatch, Math.floor(tuiDo[normChoice.dan] ?? 0));
+                maxBatch = Math.min(maxBatch, countBagByBase(tuiDo, normChoice.dan));
               }
             }
             if (linhThachCost > 0) maxBatch = Math.min(maxBatch, Math.floor((nv.linhThach ?? 0) / linhThachCost));
@@ -27473,7 +27627,7 @@ try {
             missing.push(`cần cảnh giới ${nextMeta.realmLabel}`);
           }
           const flagKey = getKhoaRotKey(prof, ctx?.run?.viTri);
-          const lastFailYear = ctx?.run?.flags?.[flagKey];
+          const lastFailYear = typeof r.examFailedYear === 'number' ? r.examFailedYear : ctx?.run?.flags?.[flagKey];
           if (typeof lastFailYear === 'number' && ((Number(ctx?.run?.nam) || 0) - lastFailYear) < NV_CRAFT_EXAM_COOLDOWN_YEARS) {
             const waitLeft = Math.max(1, NV_CRAFT_EXAM_COOLDOWN_YEARS - ((Number(ctx?.run?.nam) || 0) - lastFailYear));
             missing.push(`vừa rớt, ${waitLeft} năm sau mới thi lại`);
@@ -27521,7 +27675,7 @@ try {
           return {
             pham: examGrade,
             phanBo: dist,
-            qua: Math.max(0, Math.min(1, (Number(dist?.thuong) || 0) + (Number(dist?.cuc) || 0))),
+            qua: Math.min(1, Math.max(0, (Number(dist?.trung) || 0) + (Number(dist?.thuong) || 0) + (Number(dist?.cuc) || 0))),
           };
         });
 
@@ -27549,19 +27703,22 @@ try {
           if (roll === 'hong_nang' && typeof origAddInjury === 'function') {
             try { origAddInjury(nv, examInfo.pham); } catch {}
           }
-          const passed = roll === 'thuong' || roll === 'cuc';
+          const passed = roll === 'trung' || roll === 'thuong' || roll === 'cuc';
           const flagKey = getKhoaRotKey(prof, ctx?.run?.viTri);
           if (passed) {
             r.bac = Math.min(NV_CRAFT_MAX_RANK, bac + 1);
             r.kinhNghiem = 0;
+            delete r.examFailedYear;
             if (ctx?.run?.flags) delete ctx.run.flags[flagKey];
             const newTitle = nvTenBacNghe(prof, r.bac, origTenBac);
             try { ctx?.emit?.('professionPromoted', { profession: prof, rank: r.bac }); } catch {}
             try { tt?.emit?.('professionPromoted', { profession: prof, rank: r.bac }); } catch {}
             try { showNvMiniToast(`Khảo hạch thành công! Tấn thăng ${newTitle}.`); } catch {}
           } else {
+            const failYear = Number(ctx?.run?.nam) || 0;
+            r.examFailedYear = failYear;
             if (!ctx.run.flags) ctx.run.flags = {};
-            ctx.run.flags[flagKey] = Number(ctx?.run?.nam) || 0;
+            ctx.run.flags[flagKey] = failYear;
             try { showNvMiniToast(`Rớt khảo hạch. ${NV_CRAFT_EXAM_COOLDOWN_YEARS} năm sau mới được thi lại ở đây.`); } catch {}
           }
           try { ctx?.emit?.('craft', { result: roll, profession: prof, kind: 'exam' }); } catch {}
