@@ -1,3 +1,16 @@
+## v1.7.48 — 2026-12-28
+
+### Tương thích game 2026-12-28 / SDK 0.3.5m
+- **Harden `devourItemError` (`core/progress/natal_act`)**: thay wrapper `{ get }` đơn thuần bằng `new Proxy(origItems, ...)` để giữ nguyên toàn bộ thuộc tính/phương thức gốc (`.has`, `.values`, `.size`, iterator) với `.bind(target)` khi là hàm; giữ fallback an toàn khi `origItems` null/undefined.
+- **Hỗ trợ `{ expect }` theo chuẩn SDK `0.3.5m`**: bổ sung tham số tùy chọn `opts` vào `safePatch` và `patchCore`, truyền thẳng sang `mod.patch(path, name, fn, opts)` khi có `opts`.
+- **Gắn `expect` hash cho 6 hàm patch đối chiếu `patchable.json` (`2026-12-28`)**:
+  - `core/content/validate/index.validateContent`: `e3cdbb31`
+  - `core/realm_trip/view.realmTripView`: `09916500`
+  - `core/realm_trip/trip.realmAct`: `e8ca03d8`
+  - `core/character/tui_do.vutVatPham`: `aea93947`
+  - `core/world/faction.sectInfo`: `c7b6a1cf`
+  - `core/progress/natal_act.devourItemError`: `89e2e4eb`
+
 ## v1.7.47 — 2026-12-28
 - **Sửa lỗi Mục Dã Lão Nhân (Thiên Cơ Lệnh):** Đồng nhất công thức số lượng trừ đồ (`q.required ?? q.qty ?? 1`) ở cả `thien_co_complete` và `doChoice` (`idx === 101`); gia cố `consumeBagItem` ép kiểu an toàn, xóa key khi về `<= 0`, dọn `xepTui`/`fire` phòng thủ và phát sự kiện `itemLost` nếu hỗ trợ.
 - **Gia cố sibling (`Sơn Hà Tàng Bảo Đồ`):** Pre-check đủ mảnh và kiểm tra kết quả `consumeBagItem` (có rollback nếu lỗi) ở `tang_bao_do_assemble` và vòng lặp ghép mảnh.

@@ -13211,12 +13211,12 @@
       }
     };
 
-    const safePatch = (modulePath, fnName, wrapperFactory) => {
+    const safePatch = (modulePath, fnName, wrapperFactory, opts) => {
       try {
         if (typeof mod.patch !== 'function') return false;
         const modSrc = getSrc(modulePath);
         if (!modSrc || !(fnName in modSrc)) return false;
-        mod.patch(modulePath, fnName, (orig) => {
+        const patchFn = (orig) => {
           const wrapped = wrapperFactory(orig);
           return function (...args) {
             try {
@@ -13226,7 +13226,9 @@
               return orig.apply(this, args);
             }
           };
-        });
+        };
+        if (opts) mod.patch(modulePath, fnName, patchFn, opts);
+        else mod.patch(modulePath, fnName, patchFn);
         return true;
       } catch (err) {
         console.warn(`[mod_nam_viet] Bỏ qua patch ${modulePath}.${fnName}:`, err);
@@ -13793,12 +13795,24 @@
         if (g > 7 && gRank(g) <= gRank(12)) {
           // Chạy lại kiểm tra túi/kinh mạch/khóa bằng cách gọi orig với item giả phẩm 7 nếu cần
           if (!(nv?.tuiDo?.[itemId] ?? 0)) return 'Món này không còn trong túi.';
-          const res = orig({ ...ctx, content: { ...ctx.content, items: { get: (id) => (id === itemId ? { ...item, pham_cap: 7, grade: 7 } : ctx.content.items.get(id)) } } }, itemId);
+          const origItems = ctx?.content?.items;
+          const itemsProxy = origItems
+            ? new Proxy(origItems, {
+                get(target, prop, receiver) {
+                  if (prop === 'get') {
+                    return (id) => (id === itemId ? { ...item, pham_cap: 7, grade: 7 } : target.get(id));
+                  }
+                  const val = Reflect.get(target, prop, target);
+                  return typeof val === 'function' ? val.bind(target) : val;
+                },
+              })
+            : { get: (id) => (id === itemId ? { ...item, pham_cap: 7, grade: 7 } : undefined) };
+          const res = orig({ ...ctx, content: { ...ctx.content, items: itemsProxy } }, itemId);
           return res;
         }
       }
       return orig(ctx, itemId);
-    });
+    }, { expect: '89e2e4eb' });
 
     safePatch('core/progress/natal_act', 'ascendNatalAct', (orig) => (ctx) => {
       const nv = ctx?.run?.nhanVat;
@@ -14463,7 +14477,7 @@ const installQuocGiaValidatePatch = (mod) => {
       };
       wrapped.__nvQuocGiaPatched = true;
       return wrapped;
-    });
+    }, { expect: 'e3cdbb31' });
     return true;
   } catch (err) {
     console.warn('[mod_nam_viet] Bỏ qua patch core/content/validate/index.validateContent:', err);
@@ -22651,13 +22665,13 @@ const installReadyCorePatches = (tt, mod) => {
     // Đội 1 Fixes: Bí cảnh, tenCanhGioi, Tông môn/Hoàng thành, Luận đạo/TalkTo,
     // SeaRoutes (ltCost + minRealm), và Tân thủ UX.
     // =========================================================================
-    const patchCore = (modulePath, fnName, wrapperFactory) => {
+    const patchCore = (modulePath, fnName, wrapperFactory, opts) => {
       try {
         if (typeof mod?.patch !== 'function') {
           console.warn(`[mod_nam_viet] Bỏ qua patch ${modulePath}.${fnName}: không có mod.patch`);
           return false;
         }
-        mod.patch(modulePath, fnName, (orig) => {
+        const patchFn = (orig) => {
           const wrapped = wrapperFactory(orig);
           if (typeof wrapped !== 'function') return orig;
           let warned = false;
@@ -22672,7 +22686,9 @@ const installReadyCorePatches = (tt, mod) => {
               return orig.apply(this, args);
             }
           };
-        });
+        };
+        if (opts) mod.patch(modulePath, fnName, patchFn, opts);
+        else mod.patch(modulePath, fnName, patchFn);
         return true;
       } catch (err) {
         console.warn(`[mod_nam_viet] Bỏ qua patch ${modulePath}.${fnName}:`, err);
@@ -22820,7 +22836,7 @@ const installReadyCorePatches = (tt, mod) => {
         }
       }
       return out;
-    });
+    }, { expect: '09916500' });
 
     patchCore('core/realm_trip/trip', 'moveInRealm', (orig) => (env, targetId) => {
       const rtPre = env?.run?.realmTrip;
@@ -22858,7 +22874,7 @@ const installReadyCorePatches = (tt, mod) => {
         }
       }
       return orig(env, action);
-    });
+    }, { expect: 'e8ca03d8' });
 
     // Bảo đảm sau khi thắng trận trong bí cảnh & theo dõi Boss Hoàng Kim
     const isWorldBossCombat = (envOrCombat) => {
@@ -22896,7 +22912,7 @@ const installReadyCorePatches = (tt, mod) => {
         return 'Đang tử chiến Boss Hoàng Kim, không thể vứt bỏ vật phẩm!';
       }
       return orig(env, ...rest);
-    });
+    }, { expect: 'aea93947' });
 
     // --- No-overlevel Loot Cap cho Boss Hoàng Kim ---
     patchCore('core/combat/loot', 'drawJackpot', (orig) => (e, n, t, i, r, o, a) => {
@@ -23571,7 +23587,7 @@ const installReadyCorePatches = (tt, mod) => {
         clan: true,
         home,
       };
-    });
+    }, { expect: 'c7b6a1cf' });
 
     const nvGetSrc = (modulePath) => {
       try {
