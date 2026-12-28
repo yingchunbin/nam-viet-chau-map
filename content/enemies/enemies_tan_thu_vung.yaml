@@ -13,8 +13,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Giống sói đỏ chân cao săn mồi theo bầy dưới tán rừng khộp Tây Nguyên, tiếng
     hú lanh lảnh báo hiệu cho cả đàn vây ráp.
   roi:
@@ -43,8 +42,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Rết đá dài bằng sải tay ẩn dưới lớp lá mục vùng chân núi Ngọc Linh, nọc độc
     khiến người mới nhập đạo tê liệt nửa thân.
   roi:
@@ -68,8 +66,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Dã thú da dày như thiết giáp, cặp nanh cong vút húc bật cả gốc cây cổ thụ
     mỗi khi nổi giận.
   roi:
@@ -130,8 +127,7 @@
   dia_hinh:
   - rung_ram
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Mãnh thú ẩn mình trên chạc cây rừng già, vồ mồi trong chớp mắt không một
     tiếng động, móng vuốt sắc lẹm tựa lưỡi dao.
   roi:
@@ -160,8 +156,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Tán tu sa ngã lén lút nuôi cổ trùng bằng oán khí nơi rừng sâu Tà Đùng, chuyên
     rình rập cướp dược liệu của người đi săn.
   roi:
@@ -187,8 +182,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Thần tượng cổ xưa sống bên sông Sêrêpốk, lớp da hóa thạch cứng như đồng đen,
     mỗi bước chân làm rung chuyển cả thung lũng.
   roi:
@@ -217,8 +211,7 @@
   dia_hinh:
   - rung_ram
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Xà yêu mang mào đỏ rực ẩn trong màn sương lạnh Măng Đen, nọc độc ăn mòn cả
     hộ thể linh khí của tu sĩ Kết Đan.
   roi:
@@ -248,8 +241,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Hung cầm sải cánh hai trượng làm tổ trên vách đá thác Yaly, mỗi lần vỗ cánh
     lại kéo theo sấm sét và cuồng phong.
   roi:
@@ -278,8 +270,7 @@
   - ho_nuoc
   - dam_lay
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Sấu đầm nước lợ ẩn dưới lớp bèo tây vùng phá Tam Giang, chuyên phục kích
     thuyền nan đi ngang lúc chạng vạng.
   roi:
@@ -306,8 +297,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Đám giặc biển lén tụ tập nơi ghềnh đá Cửa Tùng, cướp hàng thuyền buôn và
     hành khách qua đường.
   roi:
@@ -361,8 +351,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Oán linh tích tụ từ xương khô lữ khách tử nạn trên đèo Hải Vân mây mù, tiếng
     hú lạnh lẽo khiến ngựa chiến kinh hãi.
   roi:
@@ -389,8 +378,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Đệ tử bị trục xuất khỏi Hồng Lĩnh Kiếm Các vì trộm tàn quyển kiếm phổ, ẩn
     nấp ven đường núi cướp bóc tu sĩ qua lại.
   roi:
@@ -441,8 +429,7 @@
   - son_mach
   - rung_ram
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Sát thủ áo đen của Huyết Sát Ma Tông chuyên phục kích các đoàn hộ tiêu và
     đệ tử chính phái dọc đường Trường Lũy.
   roi:

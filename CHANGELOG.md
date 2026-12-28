@@ -1,3 +1,9 @@
+## v1.7.51 (2026-12-28)
+
+- **Sửa lỗi văng game khi lọc hoặc tra cứu kẻ địch**.
+- **Khắc phục lỗi không mở được hồ sơ Đạo hữu trực tuyến**.
+- **Bổ sung lịch sử cập nhật trong game**: hiển thị đầy đủ các bản cập nhật từ **v1.7.47** đến **v1.7.51** ngay trong mục **Nhân Giới → Nam Việt**.
+
 ## v1.7.50 (2026-12-28)
 
 - **Sửa lỗi xem hồ sơ Đạo hữu trực tuyến**: thêm thông báo khi đang tải và tự động báo lại nếu đối phương chưa phản hồi, tránh tình trạng bấm xem mà không hiện gì.

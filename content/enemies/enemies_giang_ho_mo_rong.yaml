@@ -11,8 +11,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Bọn cướp núi ẩn nấp sau vách đá dựng đứng Ải Chi Lăng, chuyên chặn đường
     thu tiền mãi lộ của thương nhân.
   roi:
@@ -36,8 +35,7 @@
   - ho_nuoc
   - rung_ram
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Đám lục lâm dùng thuyền độc mộc lướt nhanh trên thác ghềnh Sông Đà, chuyên
     cướp bóc dược liệu từ núi cao chuyển về.
   roi:
@@ -62,8 +60,7 @@
   - son_mach
   - rung_ram
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Tán tu sa ngã lập trại trong sương mù Tam Đảo, thân pháp quỷ quyệt, chuyên
     cướp mật thư và bảo vật của đệ tử tông môn.
   roi:
@@ -88,8 +85,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Chúa sơn lâm lông trắng vằn bạc canh giữ mạch linh thảo trên đỉnh Hoàng Liên
     Sơn, tiếng gầm rung chuyển mây mù.
   roi:
@@ -117,8 +113,7 @@
   - ho_nuoc
   - dam_lay
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Giặc sông ẩn mình trong rặng dừa nước dọc sông Vàm Cỏ, chuyên dùng móc sắt
     kéo thuyền buôn vào lạch hẹp.
   roi:
@@ -141,8 +136,7 @@
   dia_hinh:
   - dam_lay
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Quái trùng khổng lồ sống dưới lớp bùn sâu Đồng Tháp Mười, chuyên trồi lên
     nuốt chửng kẻ hái sen cổ.
   roi:
@@ -168,8 +162,7 @@
   - rung_ram
   - dam_lay
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Rắn vảy đỏ rực như than hồng ẩn trong hốc tràm U Minh, nọc độc bốc cháy ngay
     khi chạm vào linh khí.
   roi:
@@ -199,8 +192,7 @@
   dia_hinh:
   - ho_nuoc
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Đầu nậu thủy phỉ hoành hành khắp các ngã ba sông Cửu Long, cậy tu vi Nguyên
     Anh ép thương thuyền nộp thuế bảo kê.
   roi:
@@ -223,8 +215,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - nam_hai
+  - nam_hai
   mo_ta: Bọn cướp biển ẩn trong các hang đá vôi vịnh Cát Bà, thường chèo thuyền mành
     tấn công thuyền chở đặc sản.
   roi:
@@ -247,8 +238,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - nam_hai
+  - nam_hai
   mo_ta: Thủy thú vảy xanh mọc gai nhọn sống quanh rạn đá Thổ Chu, chuyên quật đuôi
     đánh đắm thuyền nhỏ.
   roi:
@@ -277,8 +267,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - nam_hai
+  - nam_hai
   mo_ta: Chiến binh giao nhân cầm đinh ba san hô tuần tra các bãi cạn Hoàng Sa, ngăn
     người lạ tiếp cận rạn ngọc cổ.
   roi:
@@ -305,8 +294,7 @@
   - bo_bien
   - son_mach
   tag:
-    quoc_gia:
-    - nam_hai
+  - nam_hai
   mo_ta: Kiếm tu lưu lạc ngoài hải đảo Côn Lôn, kiếm pháp mang theo hơi mặn và uy
     thế của sóng dữ Biển Đông.
   roi:
@@ -329,8 +317,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Cây thông cổ hút sương núi hóa tinh, cành lá cứng như kim châm phóng ra trói
     chặt kẻ đi rừng mất cảnh giác.
   roi:
@@ -381,8 +368,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Thần điểu lông đỏ làm tổ trong miệng núi lửa tắt Chư Đăng Ya, mỗi cú lao
     xuống như ngọn đuốc xé toạc bầu trời.
   roi:
@@ -410,8 +396,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Lính đào ngũ tụ tập dưới chân Đèo Ngang, chuyên rình người đi đường mệt mỏi
     để cướp lương thảo và lộ phí.
   roi:
@@ -434,8 +419,7 @@
   dia_hinh:
   - hoang_da
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Tàn hồn cổ chiến sĩ vương vấn quanh phế tích thành Trà Kiệu, nửa đêm thường
     hiện thân thử thách gan dạ kẻ tầm bảo.
   roi:

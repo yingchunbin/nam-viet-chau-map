@@ -11,8 +11,7 @@
   dia_hinh:
   - ho_nuoc
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Thủy quái vảy xám sống dưới đáy hồ Ba Bể, hay kéo chân người chèo thuyền
     độc mộc lúc sương mù dày đặc.
   roi:
@@ -43,8 +42,7 @@
   - thao_nguyen
   - rung_ram
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Dã thú mắt đỏ săn mồi theo đàn trên các trảng cỏ cháy nắng Tây Nguyên, hàm
     răng sắc bén cắn nát cả khiên gỗ.
   roi:
@@ -74,8 +72,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - nam_hai
+  - nam_hai
   mo_ta: Bọn cướp biển liều mạng lập sào huyệt trên các mỏm đá đen đảo Phú Quý, chuyên
     đánh úp thuyền buôn giữa đêm.
   roi:
@@ -104,8 +101,7 @@
   dia_hinh:
   - dam_lay
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Rắn nước khổng lồ đen tuyền ẩn trong rừng mắm ngập mặn Bạc Liêu, phun ra
     sương đen làm mờ mắt lữ khách.
   roi:
@@ -135,8 +131,7 @@
   dia_hinh:
   - rung_ram
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Cổ thụ nghiến ngàn năm hóa tinh, vươn rễ đá cứng như sắt thép quật ngã mọi
     tiều phu bén mảng.
   roi:
@@ -168,8 +163,7 @@
   - son_mach
   - hang_dong
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Tu sĩ ma đạo ẩn tu trong hang đá sâu núi Bà Đen, chuyên bắt cóc người hành
     hương để luyện hồn phách.
   roi:
@@ -271,8 +265,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Chim ưng khổng lồ sải cánh giữa bão tuyết đỉnh Mẫu Sơn, mỗi cú lao xuống
     kéo theo gió rét thấu xương.
   roi:
@@ -304,8 +297,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Ma tu Nguyên Anh chiếm cứ đảo Hòn Khoai cực Nam, chuyên cướp tàu chở linh
     dược từ Biển Đông về Gia Định.
   roi:
@@ -339,8 +331,7 @@
   - rung_ram
   - son_mach
   tag:
-    quoc_gia:
-    - tay_nguyen
+  - tay_nguyen
   mo_ta: Thần tượng cổ đại có lớp da cứng như vàng ròng canh giữ vườn sâm ngàn năm
     trên đỉnh Ngọc Linh.
   roi:
@@ -372,8 +363,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - hoan_thuan
+  - hoan_thuan
   mo_ta: Thống lĩnh tinh nhuệ của Huyết Sát Ma Tông đặc phái tới Trường Lũy, sát khí
     ngút trời, dưới đao chưa từng có kẻ sống sót.
   roi:
@@ -439,8 +429,7 @@
   dia_hinh:
   - hoang_da
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Chiến hồn võ tướng tiền triều còn lưu luyến bên vách đá vôi Hoa Lư, giáp
     sắt rỉ máu vẫn cầm thương bảo vệ sơn hà.
   roi:
@@ -509,8 +498,7 @@
   dia_hinh:
   - bo_bien
   tag:
-    quoc_gia:
-    - nam_hai
+  - nam_hai
   mo_ta: Yêu vương Luyện Hư thống lĩnh các rạn san hô Hoàng Sa, hơi thở đóng băng
     cả một vùng mặt biển Biển Đông.
   roi:
@@ -543,8 +531,7 @@
   - dam_lay
   - rung_ram
   tag:
-    quoc_gia:
-    - gia_dinh
+  - gia_dinh
   mo_ta: Lão quái Luyện Hư ẩn sâu trong Đầm Độc U Minh, nuôi vạn con kỳ cổ trong thân
     thể, bước tới đâu cỏ cây héo úa tới đó.
   roi:
@@ -611,8 +598,7 @@
   dia_hinh:
   - son_mach
   tag:
-    quoc_gia:
-    - dai_viet
+  - dai_viet
   mo_ta: Đại năng Hợp Thể của ma đạo ẩn cư nơi biên giới cực Bắc, quanh năm mưu đồ
     phá hoại hộ quốc đại trận Đại Việt.
   roi:

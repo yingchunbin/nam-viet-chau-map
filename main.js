@@ -587,9 +587,51 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.51',
+      date: '2026-12-28',
+      open: true,
+      items: [
+        'Sửa lỗi văng game khi lọc hoặc tra cứu kẻ địch.',
+        'Khắc phục lỗi không mở được hồ sơ Đạo hữu trực tuyến.',
+        'Bổ sung đầy đủ lịch sử cập nhật từ v1.7.47 đến v1.7.51 ngay trong mục Nhân Giới → Nam Việt.'
+      ]
+    },
+    {
+      version: 'v1.7.50',
+      date: '2026-12-28',
+      open: false,
+      items: [
+        'Sửa lỗi xem hồ sơ Đạo hữu trực tuyến (thêm thông báo đang tải & tự báo lại sau 6,5 giây nếu chưa phản hồi), khắc phục nhầm tên/cảnh giới khi phản hồi đến trễ, và tự đồng bộ lại tên & cảnh giới ngay khi đột phá hoặc luân hồi (kể cả trùng tên).'
+      ]
+    },
+    {
+      version: 'v1.7.49',
+      date: '2026-12-28',
+      open: false,
+      items: [
+        'Bổ sung hiển thị bậc Yêu thú Lục giai, Thất giai, Bát giai cho cảnh giới cao; cân bằng lại sức mạnh kẻ địch & 104 Boss Hoàng Kim và khôi phục 56 kẻ địch tại các vùng đất mới; khảo hạch nghề tính đậu từ Trung phẩm trở lên; tự nhận diện đủ phẩm chất vật phẩm khi giao nộp, luyện chế bậc 10–12 và đấu giá (ưu tiên giữ đồ phẩm chất cao).'
+      ]
+    },
+    {
+      version: 'v1.7.48',
+      date: '2026-12-28',
+      open: false,
+      items: [
+        'Tương thích bản cập nhật mới của game (0.3.5m), sửa lỗi kiểm tra vật phẩm khi luyện hóa Bản Mệnh Pháp Bảo và đồng bộ bản mod ổn định.'
+      ]
+    },
+    {
+      version: 'v1.7.47',
+      date: '2026-12-28',
+      open: false,
+      items: [
+        'Sửa lỗi trừ sai số lượng vật phẩm ở nhiệm vụ Mục Dã Lão Nhân (Thiên Cơ Lệnh), gia cố bước ghép mảnh Sơn Hà Tàng Bảo Đồ, và làm chậm nhịp Kết thủ ấn khoảng 1,35 lần để dễ thao tác hơn.'
+      ]
+    },
+    {
       version: 'v1.7.46',
       date: '2026-12-27',
-      open: true,
+      open: false,
       items: [
         'Cập nhật hướng dẫn đột phá Hóa Thần → Luyện Hư: liệt kê đủ nguồn kiếm Hư Không Linh Châu (Nam Hải Long Cung, boss Hư Không Tâm Ma, Phiên chợ Hoàng Sa, Đại hội đấu giá lớn, chuỗi Long Vương Định Hải Châu, sự kiện cổ tích ở Vô Nhai Uyên / Phế Tích) và tiêu hao 1 viên khi đột phá Luyện Hư (trừ trường hợp đã có Ý cảnh viên mãn).',
         'Cập nhật hướng dẫn đột phá Luyện Hư → Hợp Thể và Hợp Thể → Đại Thừa: nêu rõ cách khởi động Vấn Đạo Tam Kiếp (sự kiện Mây Đen Tụ Đỉnh tại linh mạch / sơn thủy / động phủ khi đang ở Hóa Thần, Luyện Hư hoặc Hợp Thể).',
@@ -4885,6 +4927,7 @@
       let lastJoinedKey = '';
       let pendingInspect = null;
       let inspectSeq = 0;
+      let lastInspectAt = 0;
       const INSPECT_TIMEOUT_MS = 6500;
       const clearPendingInspect = () => {
         if (pendingInspect?.timer) {
@@ -7067,14 +7110,17 @@
           const reqId = `insp_${Date.now()}_${++inspectSeq}`;
           clearPendingInspect();
           const targetId = String(tgt.fromId || '');
+          const targetCharId = String(tgt.id || '');
           const targetName = String(tgt.name || '');
+          const nowTs = Date.now();
+          lastInspectAt = nowTs;
           const timer = setTimeout(() => {
             if (pendingInspect && pendingInspect.reqId === reqId) {
               pendingInspect = null;
               showNote('Chưa nhận được phản hồi từ đạo hữu này (có thể đang bận hoặc mất kết nối).');
             }
           }, INSPECT_TIMEOUT_MS);
-          pendingInspect = { reqId, targetId, targetName, timer };
+          pendingInspect = { reqId, targetId, targetCharId, targetName, createdAt: nowTs, timer };
           showNote('Đang xem hồ sơ...');
           if (!sendJson({ type: 'inspect_req', reqId, targetId: tgt.fromId })) {
             clearPendingInspect();
@@ -8069,15 +8115,24 @@
                 profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv || null, stats: snap.stats, mods },
               });
             } else if (data.type === 'inspect_res' && data.profile) {
-              if (!pendingInspect) return;
               const resReqId = data.reqId ? String(data.reqId) : '';
-              const resTargetId = String(data.profile?.id || data.fromId || '');
-              const matched = resReqId
-                ? resReqId === pendingInspect.reqId
-                : (Boolean(pendingInspect.targetId) && resTargetId === pendingInspect.targetId);
+              const resFromId = data.fromId ? String(data.fromId) : '';
+              const resCharId = data.profile?.id ? String(data.profile.id) : '';
+              let matched = false;
+              if (resReqId) {
+                matched = Boolean(pendingInspect && resReqId === pendingInspect.reqId);
+              } else if (pendingInspect) {
+                if (resFromId) {
+                  matched = !pendingInspect.targetId || resFromId === pendingInspect.targetId;
+                } else {
+                  matched = !pendingInspect.targetCharId || resCharId === pendingInspect.targetCharId;
+                }
+              } else if (Date.now() - lastInspectAt < 10000) {
+                matched = true;
+              }
               if (!matched) return;
               clearPendingInspect();
-              const pKey = String(data.profile?.id || data.fromId || '');
+              const pKey = resFromId || resCharId;
               if (pKey && onlinePeers.has(pKey)) {
                 const prev = onlinePeers.get(pKey);
                 onlinePeers.set(pKey, {
