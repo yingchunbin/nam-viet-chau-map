@@ -1,3 +1,7 @@
+## v1.7.52 (2026-12-28)
+
+- **Tương thích bản mới nhất cho tính năng bồi đột biến đạo văn bản mệnh**.
+
 ## v1.7.51 (2026-12-28)
 
 - **Sửa lỗi văng game khi lọc hoặc tra cứu kẻ địch**.

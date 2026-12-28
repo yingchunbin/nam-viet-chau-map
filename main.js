@@ -587,9 +587,17 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.51',
+      version: 'v1.7.52',
       date: '2026-12-28',
       open: true,
+      items: [
+        'Tương thích bản mới nhất cho tính năng bồi đột biến đạo văn bản mệnh.'
+      ]
+    },
+    {
+      version: 'v1.7.51',
+      date: '2026-12-28',
+      open: false,
       items: [
         'Sửa lỗi văng game khi lọc hoặc tra cứu kẻ địch.',
         'Khắc phục lỗi không mở được hồ sơ Đạo hữu trực tuyến.',
@@ -13885,28 +13893,29 @@
       return orig(ch, runeId, foodGrade);
     });
 
-    safePatch('core/character/natal', 'runeUpgradeBlock', (orig) => (natal, level, foodGrade, canhGioi) => {
+    safePatch('core/character/natal', 'runeUpgradeBlock', (orig) => (natal, level, foodGrade, canhGioi, finished) => {
       const nv = safeState(tt)?.run?.nhanVat;
       const cg = canhGioi !== undefined ? canhGioi : (nv?.natal === natal ? nv.canhGioi : null);
       if ((cg == null || cg <= 5) && level < 4 && (natal?.grade ?? 0) < 10 && (foodGrade ?? 0) < 10) {
-        return orig(natal, level, foodGrade, canhGioi);
+        return orig(natal, level, foodGrade, canhGioi, finished);
       }
       const bal = tt.core?.['balance/natal'] ?? {};
       const maxLv = bal.NATAL_RUNE_MAX_LEVEL ?? RUNE_MAX_LEVEL;
       const realmMaxLv = Math.min(maxLv, getMaxRuneLevelForRealm(cg));
-      if (level >= maxLv) return 'Văn này đã đầy cấp.';
-      if (level >= realmMaxLv) return 'Văn này đã đạt trần cảnh giới hiện tại.';
+      const isFinished = finished !== undefined ? Boolean(finished) : level >= maxLv;
+      if (isFinished) return 'Văn này đã đầy cấp.';
+      if (finished !== false && level >= realmMaxLv) return 'Văn này đã đạt trần cảnh giới hiện tại.';
       const ptsLen = (bal.NATAL_RUNE_LEVEL_POINTS ?? [10, 30]).length;
       const highGap = bal.NATAL_RUNE_HIGH_GAP ?? 0;
       const natalSrc = getSrc('core/character/natal');
       const feedGrade = typeof natalSrc?.runeFeedGrade === 'function'
         ? natalSrc.runeFeedGrade(natal, cg)
         : natal.grade;
-      if (level >= ptsLen && gRank(foodGrade) < gRank(feedGrade) - highGap) {
+      if ((level >= ptsLen || level >= maxLv) && gRank(foodGrade) < gRank(feedGrade) - highGap) {
         return 'Món quá yếu để bồi văn cấp cao.';
       }
       return null;
-    }, { expect: '33af874b' });
+    }, { expect: '018ea7ca' });
 
     // 7. Patch core/progress/natal_act
     safePatch('core/progress/natal_act', 'devourItemError', (orig) => (ctx, itemId) => {
