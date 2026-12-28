@@ -1,3 +1,8 @@
+## v1.7.47 — 2026-12-28
+- **Sửa lỗi Mục Dã Lão Nhân (Thiên Cơ Lệnh):** Đồng nhất công thức số lượng trừ đồ (`q.required ?? q.qty ?? 1`) ở cả `thien_co_complete` và `doChoice` (`idx === 101`); gia cố `consumeBagItem` ép kiểu an toàn, xóa key khi về `<= 0`, dọn `xepTui`/`fire` phòng thủ và phát sự kiện `itemLost` nếu hỗ trợ.
+- **Gia cố sibling (`Sơn Hà Tàng Bảo Đồ`):** Pre-check đủ mảnh và kiểm tra kết quả `consumeBagItem` (có rollback nếu lỗi) ở `tang_bao_do_assemble` và vòng lặp ghép mảnh.
+- **Cân bằng Kết thủ ấn:** Làm chậm nhịp ghi nhớ/chọn ấn khoảng `1.35×` cho toàn bộ `KET_AN_PROFILES`, `NV_CRAFT_KA_TIERS`, `NV_EXAM_KET_AN_TIERS`, fallback `createKetAnEngine`, và tăng độ trễ chuyển lượt `onRoundPass` từ `650ms` lên `900ms`.
+
 ## v1.7.46 (2026-12-27)
 
 - Cập nhật hướng dẫn đột phá cảnh giới lớn **Hóa Thần → Luyện Hư**: liệt kê đầy đủ các nguồn kiếm **Hư Không Linh Châu** (**Nam Hải Long Cung**, boss **Hư Không Tâm Ma**, **Phiên chợ Hoàng Sa**, **Đại hội đấu giá lớn**, chuỗi **Long Vương Định Hải Châu**, sự kiện cổ tích ở **Vô Nhai Uyên / Phế Tích**). Khi đột phá Luyện Hư thành công bằng bảo châu (chưa có Ý cảnh viên mãn), **tiêu hao 1 Hư Không Linh Châu**.

@@ -12371,10 +12371,10 @@
       ordered: true,
       hideNames: false,
       counts: [2, 3],
-      memBase: 2.2,
-      memStep: 0.7,
-      pickBase: 6.5,
-      pickStep: 1.5,
+      memBase: 3.0,
+      memStep: 0.95,
+      pickBase: 8.8,
+      pickStep: 2.0,
       poolSize: 6,
       penaltyScale: 1,
       daoLo: 'chung',
@@ -12388,10 +12388,10 @@
       ordered: true,
       hideNames: false,
       counts: [2, 3, 4],
-      memBase: 2.1,
-      memStep: 0.7,
-      pickBase: 6.0,
-      pickStep: 1.3,
+      memBase: 2.9,
+      memStep: 0.95,
+      pickBase: 8.0,
+      pickStep: 1.75,
       poolSize: 8,
       penaltyScale: 1,
       daoLo: 'chung',
@@ -12405,10 +12405,10 @@
       ordered: true,
       hideNames: false,
       counts: [2, 3, 4, 5],
-      memBase: 2.0,
-      memStep: 0.68,
-      pickBase: 5.5,
-      pickStep: 1.25,
+      memBase: 2.7,
+      memStep: 0.90,
+      pickBase: 7.5,
+      pickStep: 1.65,
       poolSize: 9,
       penaltyScale: 1,
       daoLo: 'chung',
@@ -12422,10 +12422,10 @@
       ordered: true,
       hideNames: false,
       counts: [2, 3, 4, 5, 6, 7],
-      memBase: 2.0,
-      memStep: 0.7,
-      pickBase: 5.0,
-      pickStep: 1.2,
+      memBase: 2.7,
+      memStep: 0.95,
+      pickBase: 6.8,
+      pickStep: 1.60,
       poolSize: 10,
       penaltyScale: 1,
       daoLo: 'chung',
@@ -12439,10 +12439,10 @@
       ordered: true,
       hideNames: false,
       counts: [3, 4, 5, 6, 7, 8, 9],
-      memBase: 2.5,
-      memStep: 0.65,
-      pickBase: 5.5,
-      pickStep: 1.1,
+      memBase: 3.4,
+      memStep: 0.85,
+      pickBase: 7.5,
+      pickStep: 1.50,
       poolSize: 12,
       penaltyScale: 1,
       daoLo: 'chung',
@@ -12456,10 +12456,10 @@
       ordered: true,
       hideNames: false,
       counts: [4, 5, 6, 7, 8, 9, 10, 11],
-      memBase: 3.0,
-      memStep: 0.6,
-      pickBase: 6.0,
-      pickStep: 1.0,
+      memBase: 4.0,
+      memStep: 0.80,
+      pickBase: 8.0,
+      pickStep: 1.35,
       poolSize: 14,
       poolSizeLate: 16,
       poolLateFromRound: 4,
@@ -12777,10 +12777,10 @@
       const counts = Array.isArray(opts.counts) ? opts.counts : profile.counts;
       const ordered = typeof opts.ordered === 'boolean' ? opts.ordered : (profile.ordered !== false);
       const hideNames = typeof opts.hideNames === 'boolean' ? opts.hideNames : !!profile.hideNames;
-      const memBase = opts.memBase ?? profile.memBase ?? 2.0;
-      const memStep = opts.memStep ?? profile.memStep ?? 0.7;
-      const pickBase = opts.pickBase ?? profile.pickBase ?? 5.5;
-      const pickStep = opts.pickStep ?? profile.pickStep ?? 1.2;
+      const memBase = opts.memBase ?? profile.memBase ?? 2.7;
+      const memStep = opts.memStep ?? profile.memStep ?? 0.95;
+      const pickBase = opts.pickBase ?? profile.pickBase ?? 7.5;
+      const pickStep = opts.pickStep ?? profile.pickStep ?? 1.6;
       const maxWarnings = opts.maxFocusWarnings ?? KET_AN_MAX_FOCUS_WARNINGS;
       const strictFocus = opts.strictFocus !== false;
 
@@ -13061,7 +13061,7 @@
           } else {
             renderMemorize();
           }
-        }, 650);
+        }, 900);
       };
 
       const tick = (now) => {
@@ -18238,13 +18238,24 @@ const createTrackCSystems = (tt) => {
   };
 
   const consumeBagItem = (nv, itemId, qty = 1) => {
-    const q = Math.floor(Number(qty));
-    if (!nv?.tuiDo || !itemId || !Number.isFinite(q) || q <= 0) return false;
-    const cur = Math.max(0, Math.floor(Number(nv.tuiDo[itemId] ?? 0)) || 0);
-    if (cur < q) return false;
-    const next = cur - q;
+    const need = Math.max(1, Math.floor(Number(qty)) || 1);
+    if (!nv?.tuiDo || typeof nv.tuiDo !== 'object' || !itemId) return false;
+    const have = Math.max(0, Math.floor(Number(nv.tuiDo[itemId] ?? 0)) || 0);
+    if (have < need) return false;
+    const next = have - need;
     if (next <= 0) delete nv.tuiDo[itemId];
     else nv.tuiDo[itemId] = next;
+    try {
+      if (next <= 0 && Array.isArray(nv.xepTui)) {
+        nv.xepTui = nv.xepTui.filter((x) => x !== itemId);
+      }
+      if (next <= 0 && nv.fire && typeof nv.fire === 'object' && nv.fire.id === itemId) {
+        delete nv.fire;
+      }
+      if (typeof nv.fire === 'function') {
+        nv.fire('itemLost', { id: itemId, count: need });
+      }
+    } catch {}
     return true;
   };
 
@@ -19734,8 +19745,9 @@ const createTrackCSystems = (tt) => {
         return 'khong_tick';
       }
       if ((q.type === 'collect_specialty' || q.type === 'deliver_consumable') && q.itemId) {
-        if (!consumeBagItem(nv, q.itemId, q.qty ?? 1)) {
-          addJournal(run, `[Thiên Cơ Lệnh] Không đủ ${q.qty} ${q.itemName || q.itemId} trong túi.`);
+        const needQty = Math.max(1, Math.floor(Number(q.required ?? q.qty ?? 1)) || 1);
+        if (!consumeBagItem(nv, q.itemId, needQty)) {
+          addJournal(run, `[Thiên Cơ Lệnh] Không đủ ${needQty} ${q.itemName || q.itemId} trong túi.`);
           return 'khong_tick';
         }
       }
@@ -19900,7 +19912,21 @@ const createTrackCSystems = (tt) => {
           addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
           return { ok: false, message: msg };
         }
-        for (const id of frags) consumeBagItem(nv, id, 1);
+        if (!frags.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1)) {
+          const msg = 'Không đủ 4 mảnh chính trong túi để ghép bản đồ.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        const consumedMain = [];
+        for (const id of frags) {
+          if (!consumeBagItem(nv, id, 1)) {
+            for (const prev of consumedMain) addBagItem(nv, prev, 1);
+            const msg = 'Không thể tiêu hao đủ 4 mảnh chính.';
+            addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+            return { ok: false, message: msg };
+          }
+          consumedMain.push(id);
+        }
         outMapId = 'item.nam_viet_son_ha_bao_do_so';
         outLabel = 'Sơn Hà Tàng Bảo Đồ (Sơ)';
       } else if (mode === 'regional') {
@@ -19909,7 +19935,21 @@ const createTrackCSystems = (tt) => {
           addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
           return { ok: false, message: msg };
         }
-        for (const id of regFrags) consumeBagItem(nv, id, 1);
+        if (!regFrags.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1)) {
+          const msg = 'Không đủ 3 mảnh vùng trong túi để ghép bản đồ.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        const consumedReg = [];
+        for (const id of regFrags) {
+          if (!consumeBagItem(nv, id, 1)) {
+            for (const prev of consumedReg) addBagItem(nv, prev, 1);
+            const msg = 'Không thể tiêu hao đủ 3 mảnh vùng.';
+            addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+            return { ok: false, message: msg };
+          }
+          consumedReg.push(id);
+        }
         outMapId = TRACK_C_CONFIG.treasureMap.fullMapItemId;
         outLabel = 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       } else if (mode === 'upgrade_cao' || (!hasMain && !hasReg && trungCount >= 5)) {
@@ -19923,13 +19963,24 @@ const createTrackCSystems = (tt) => {
           addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
           return { ok: false, message: msg };
         }
-        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 5000);
         let need = 5;
+        const takenCao = [];
         for (const id of ['item.nam_viet_son_ha_bao_do_hoan_chinh', 'item.nam_viet_son_ha_bao_do_trung']) {
-          const have = nv.tuiDo?.[id] ?? 0;
+          const have = Math.max(0, Math.floor(Number(nv.tuiDo?.[id] ?? 0)) || 0);
           const take = Math.min(need, have);
-          if (take > 0) { consumeBagItem(nv, id, take); need -= take; }
+          if (take > 0) {
+            if (!consumeBagItem(nv, id, take)) break;
+            takenCao.push([id, take]);
+            need -= take;
+          }
         }
+        if (need > 0) {
+          for (const [id, take] of takenCao) addBagItem(nv, id, take);
+          const msg = 'Không thể tiêu hao đủ 5 bản đồ bậc Trung.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 5000);
         outMapId = 'item.nam_viet_thuong_co_bi_do';
         outLabel = 'Thượng Cổ Bí Đồ (Cao)';
       } else if (mode === 'so_to_trung' || (!hasMain && !hasReg && soCount >= 3)) {
@@ -19943,17 +19994,43 @@ const createTrackCSystems = (tt) => {
           addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
           return { ok: false, message: msg };
         }
-        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 200);
         let need = 3;
+        const takenTrung = [];
         for (const id of ['item.nam_viet_lac_hong_tang_bao_do', 'item.nam_viet_son_ha_bao_do_so']) {
-          const have = nv.tuiDo?.[id] ?? 0;
+          const have = Math.max(0, Math.floor(Number(nv.tuiDo?.[id] ?? 0)) || 0);
           const take = Math.min(need, have);
-          if (take > 0) { consumeBagItem(nv, id, take); need -= take; }
+          if (take > 0) {
+            if (!consumeBagItem(nv, id, take)) break;
+            takenTrung.push([id, take]);
+            need -= take;
+          }
         }
+        if (need > 0) {
+          for (const [id, take] of takenTrung) addBagItem(nv, id, take);
+          const msg = 'Không thể tiêu hao đủ 3 bản đồ bậc Sơ.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        nv.linhThach = Math.max(0, (Number(nv.linhThach) || 0) - 200);
         outMapId = 'item.nam_viet_son_ha_bao_do_hoan_chinh';
         outLabel = 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       } else if (hasMain || hasReg) {
-        for (const id of (hasMain ? frags : regFrags)) consumeBagItem(nv, id, 1);
+        const useSet = hasMain ? frags : regFrags;
+        if (!useSet.every((id) => (nv.tuiDo?.[id] ?? 0) >= 1)) {
+          const msg = 'Không đủ mảnh bản đồ để ghép.';
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+          return { ok: false, message: msg };
+        }
+        const consumedAuto = [];
+        for (const id of useSet) {
+          if (!consumeBagItem(nv, id, 1)) {
+            for (const prev of consumedAuto) addBagItem(nv, prev, 1);
+            const msg = 'Không thể tiêu hao đủ mảnh bản đồ để ghép.';
+            addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${msg}`);
+            return { ok: false, message: msg };
+          }
+          consumedAuto.push(id);
+        }
         outMapId = hasMain ? 'item.nam_viet_son_ha_bao_do_so' : TRACK_C_CONFIG.treasureMap.fullMapItemId;
         outLabel = hasMain ? 'Sơn Hà Tàng Bảo Đồ (Sơ)' : 'Sơn Hà Tàng Bảo Đồ Hoàn Chỉnh (Trung)';
       } else {
@@ -20235,7 +20312,19 @@ const createTrackCSystems = (tt) => {
           addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Chưa đủ bộ để ghép (còn thiếu: ${missTok}). Đã hoàn lại ${fmtTbTok(id)}.`);
           return 'khong_tick';
         }
-        for (const fid of set) consumeBagItem(nv, fid, 1);
+        if (!set.every((fid) => (nv.tuiDo?.[fid] ?? 0) >= 1)) {
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Chưa đủ bộ để ghép.`);
+          return 'khong_tick';
+        }
+        const consumedSet = [];
+        for (const fid of set) {
+          if (!consumeBagItem(nv, fid, 1)) {
+            for (const prev of consumedSet) addBagItem(nv, prev, 1);
+            addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Không thể tiêu hao đủ mảnh để ghép.`);
+            return 'khong_tick';
+          }
+          consumedSet.push(fid);
+        }
         const outMapId = isMain ? 'item.nam_viet_son_ha_bao_do_so' : tm.fullMapItemId;
         addBagItem(nv, outMapId, 1);
         const tb = ensureTreasureState(run);
@@ -21343,7 +21432,7 @@ const createTrackCSystems = (tt) => {
       if (idx === 101 && q && ready) {
         pushTranscript(active, 'choice', 'Nộp lệnh & nhận thưởng');
         if ((q.type === 'collect_specialty' || q.type === 'deliver_consumable') && q.itemId) {
-          const needQty = q.qty ?? q.required ?? 1;
+          const needQty = Math.max(1, Math.floor(Number(q.required ?? q.qty ?? 1)) || 1);
           if (!consumeBagItem(nv, q.itemId, needQty)) {
             pushTranscript(active, 'result', `Không đủ ${needQty} ${formatNativeItemToken(env, q.itemId)} trong túi.`);
             return;
@@ -26636,10 +26725,10 @@ try {
         tierLabel: 'Hư Phẩm',
         bonus: 0.03,
         counts: [2, 3, 4],
-        memBase: 2.2,
-        memStep: 0.65,
-        pickBase: 6.0,
-        pickStep: 1.3,
+        memBase: 3.0,
+        memStep: 0.90,
+        pickBase: 8.1,
+        pickStep: 1.75,
         poolSize: 8,
         penalty: { feeLossPct: 0.02, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
       },
@@ -26648,10 +26737,10 @@ try {
         tierLabel: 'Đạo Phẩm',
         bonus: 0.06,
         counts: [3, 4, 5],
-        memBase: 2.3,
-        memStep: 0.6,
-        pickBase: 5.8,
-        pickStep: 1.2,
+        memBase: 3.1,
+        memStep: 0.80,
+        pickBase: 7.8,
+        pickStep: 1.60,
         poolSize: 10,
         penalty: { feeLossPct: 0.03, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 1 },
       },
@@ -26660,10 +26749,10 @@ try {
         tierLabel: 'Thượng Tiên Phẩm',
         bonus: 0.10,
         counts: [3, 4, 5, 6],
-        memBase: 2.5,
-        memStep: 0.55,
-        pickBase: 6.0,
-        pickStep: 1.1,
+        memBase: 3.4,
+        memStep: 0.75,
+        pickBase: 8.1,
+        pickStep: 1.50,
         poolSize: 12,
         penalty: { feeLossPct: 0.04, lifePenalty: 0, expLossPct: 0, injury: false, cooldownYears: 2 },
       },
@@ -26947,13 +27036,13 @@ try {
         7: NV_EXT_CRAFT_RANKS[7],
       };
       const NV_EXAM_KET_AN_TIERS = {
-        1: { nextBac: 1, rankShort: 'Sư', phamLabel: 'Huyền phẩm', counts: [2], memBase: 2.6, memStep: 0.7, pickBase: 7.5, pickStep: 1.5, poolSize: 5 },
-        2: { nextBac: 2, rankShort: 'Đại sư', phamLabel: 'Địa phẩm', counts: [2, 3], memBase: 2.4, memStep: 0.7, pickBase: 7.0, pickStep: 1.4, poolSize: 6 },
-        3: { nextBac: 3, rankShort: 'Tông', phamLabel: 'Thiên phẩm', counts: [2, 3, 4], memBase: 2.2, memStep: 0.68, pickBase: 6.5, pickStep: 1.35, poolSize: 8 },
-        4: { nextBac: 4, rankShort: 'Thánh', phamLabel: 'Tiên phẩm', counts: [3, 4, 5], memBase: 2.1, memStep: 0.65, pickBase: 6.0, pickStep: 1.25, poolSize: 9 },
-        5: { nextBac: 5, rankShort: 'Tôn', phamLabel: 'Hư phẩm', counts: [3, 4, 5, 6], memBase: 2.1, memStep: 0.62, pickBase: 5.8, pickStep: 1.2, poolSize: 10 },
-        6: { nextBac: 6, rankShort: 'Đế', phamLabel: 'Đạo phẩm', counts: [4, 5, 6, 7], memBase: 2.2, memStep: 0.58, pickBase: 5.6, pickStep: 1.15, poolSize: 12 },
-        7: { nextBac: 7, rankShort: 'Tổ', phamLabel: 'Thượng Tiên phẩm', counts: [4, 5, 6, 7, 8], memBase: 2.4, memStep: 0.55, pickBase: 5.5, pickStep: 1.05, poolSize: 14 },
+        1: { nextBac: 1, rankShort: 'Sư', phamLabel: 'Huyền phẩm', counts: [2], memBase: 3.5, memStep: 0.95, pickBase: 10.1, pickStep: 2.00, poolSize: 5 },
+        2: { nextBac: 2, rankShort: 'Đại sư', phamLabel: 'Địa phẩm', counts: [2, 3], memBase: 3.25, memStep: 0.95, pickBase: 9.45, pickStep: 1.90, poolSize: 6 },
+        3: { nextBac: 3, rankShort: 'Tông', phamLabel: 'Thiên phẩm', counts: [2, 3, 4], memBase: 3.0, memStep: 0.90, pickBase: 8.8, pickStep: 1.80, poolSize: 8 },
+        4: { nextBac: 4, rankShort: 'Thánh', phamLabel: 'Tiên phẩm', counts: [3, 4, 5], memBase: 2.85, memStep: 0.90, pickBase: 8.1, pickStep: 1.70, poolSize: 9 },
+        5: { nextBac: 5, rankShort: 'Tôn', phamLabel: 'Hư phẩm', counts: [3, 4, 5, 6], memBase: 2.85, memStep: 0.85, pickBase: 7.8, pickStep: 1.60, poolSize: 10 },
+        6: { nextBac: 6, rankShort: 'Đế', phamLabel: 'Đạo phẩm', counts: [4, 5, 6, 7], memBase: 3.0, memStep: 0.80, pickBase: 7.55, pickStep: 1.55, poolSize: 12 },
+        7: { nextBac: 7, rankShort: 'Tổ', phamLabel: 'Thượng Tiên phẩm', counts: [4, 5, 6, 7, 8], memBase: 3.25, memStep: 0.75, pickBase: 7.4, pickStep: 1.40, poolSize: 14 },
       };
       const NV_EXAM_KET_AN_PROFILES = {};
       NV_CRAFT_KA_KEYS.forEach((profKey) => {
