@@ -1,32 +1,26 @@
-## v1.7.49 — 2026-12-28
+## v1.7.50 (2026-12-28)
 
-### Tương thích `itemBase` của SDK 0.3.5m
-- **Thêm 2 helper dùng chung** `getItemBaseId(id, ttApi)` và `countBagByBase(tuiDo, id, ttApi)` (kế thừa `tuTien.itemBase`, fallback `split('~')[0]`).
-- **Nâng cấp `consumeBagItem(nv, itemId, qty)`**: atomic khi thiếu đồ (0 mutate), chỉ trừ exact key khi `itemId` chứa `~`; khi `itemId` là base ID thì ưu tiên trừ theo thứ tự `exact → ~low → hậu tố khác → ~top` để bảo vệ đồ cực phẩm.
-- **Sửa fallback `chuanBiLuyen` (bậc 10–12)**: chuyển toàn bộ các chỗ đếm nguyên liệu/chủ liệu/phụ liệu/đan sang `countBagByBase` để nhận diện đầy đủ biến thể phẩm chất `~low`/`~top`/`~l####`.
-- **Gắn thêm `{ expect }` hash chuẩn `2026-12-28`**:
-  - `core/character/natal.devourPoints`: `b19400de`
-  - `core/character/natal.runeUpgradeBlock`: `33af874b`
-- **Vá tên bậc Yêu thú `Vô → Bát giai` (`0.3.5m` CG 6–8)**: gắn patch + `{ expect }` hash cho 7 hàm (`core/familiar/familiar.gradeName` `ca787060`, `rankText` `b16abc6a`, `familiarRankLabel` `51a58748`; `core/combat/familiar.rankLabel` `0b1b24a0`, `enemyRankLabel` `ecb56d4e`, `defRankLabel` `e159bd6c`; `hud/screens/combat/unitView.enemyRealmText` `fcacc233`). Giữ nguyên `orig(...)` cho `realm <= 5` và địch không phải yêu thú (`thi`/`quy`/`puppet`/`khoi_loi`).
-- **Đồng bộ & sửa schema/cân bằng Enemies YAML (`content/enemies/`)**: giữ nguyên `yeu_thu.yaml` (có 2 drop đan đột phá mới), chép 6 file enemy còn lại vào build; sửa `tags:` → `tag:` (56 mục ở `enemies_dai_map.yaml`, `enemies_giang_ho_mo_rong.yaml`, `enemies_tan_thu_vung.yaml`); cân lại `he_so_suc` outlier ở `yeu_thu.yaml` (6 mục CG5), `ke_thu_di_bao.yaml` (2 boss), `ke_thu_ban_menh.yaml` (3 boss), `enemies_dai_map.yaml` (6 mục CG6–8), và scale nhẹ `boss_hoang_kim.yaml` (104 mục CG5–8, giữ nguyên `ho_the`).
+- **Sửa lỗi xem hồ sơ Đạo hữu trực tuyến**: thêm thông báo khi đang tải và tự động báo lại nếu đối phương chưa phản hồi, tránh tình trạng bấm xem mà không hiện gì.
+- **Khắc phục nhầm tên & cảnh giới khi xem hồ sơ**: đảm bảo mở đúng hồ sơ của đạo hữu vừa chọn (không bị phản hồi cũ đến trễ ghi đè).
+- **Đồng bộ kiếp mới & cảnh giới tức thì**: khi người chơi đột phá, chết hoặc luân hồi (kể cả giữ nguyên tên cũ), danh sách Đạo hữu trực tuyến tự động cập nhật lại tên và cảnh giới mới ngay lập tức.
+- *(Lưu ý: mục **Mod đang dùng** chỉ hiển thị **Chưa cập nhật bản mới** khi đối phương còn dùng bản mod cũ chưa gửi danh sách mod.)*
 
-## v1.7.48 — 2026-12-28
+## v1.7.49 (2026-12-28)
 
-### Tương thích game 2026-12-28 / SDK 0.3.5m
-- **Harden `devourItemError` (`core/progress/natal_act`)**: thay wrapper `{ get }` đơn thuần bằng `new Proxy(origItems, ...)` để giữ nguyên toàn bộ thuộc tính/phương thức gốc (`.has`, `.values`, `.size`, iterator) với `.bind(target)` khi là hàm; giữ fallback an toàn khi `origItems` null/undefined.
-- **Hỗ trợ `{ expect }` theo chuẩn SDK `0.3.5m`**: bổ sung tham số tùy chọn `opts` vào `safePatch` và `patchCore`, truyền thẳng sang `mod.patch(path, name, fn, opts)` khi có `opts`.
-- **Gắn `expect` hash cho 6 hàm patch đối chiếu `patchable.json` (`2026-12-28`)**:
-  - `core/content/validate/index.validateContent`: `e3cdbb31`
-  - `core/realm_trip/view.realmTripView`: `09916500`
-  - `core/realm_trip/trip.realmAct`: `e8ca03d8`
-  - `core/character/tui_do.vutVatPham`: `aea93947`
-  - `core/world/faction.sectInfo`: `c7b6a1cf`
-  - `core/progress/natal_act.devourItemError`: `89e2e4eb`
+- **Bổ sung bậc Yêu thú Lục giai, Thất giai, Bát giai**: yêu thú cảnh giới cao (Luyện Hư, Hợp Thể, Đại Thừa) trong chiến đấu, túi linh thú và thông tin kẻ địch nay hiển thị đúng bậc **Lục giai**, **Thất giai**, **Bát giai** thay vì bị kẹt ở **Ngũ giai**.
+- **Cân bằng lại sức mạnh kẻ địch & thủ lĩnh**: điều chỉnh chỉ số cho nhóm yêu thú, tinh anh cảnh giới cao, **Cổ Loa Thủ Bảo Tượng**, **Nam Hải Long Thần Vương**, **Cổ Vu Chủ Đại Ngàn**, **Lôi Đình Thiên Tôn Cổ Loa**, **Hỗn Độn Khí Linh Vương** và **104 Boss Hoàng Kim** cho tương xứng với cảnh giới; khôi phục đầy đủ danh sách **56 kẻ địch** tại các vùng đất mới.
+- **Cập nhật khảo hạch nghề & đồng bộ phẩm chất vật phẩm**: thi nâng bậc nghề nay tính **đậu từ Trung phẩm trở lên** và đồng bộ thời gian chờ khi thi trượt theo luật mới của game. Khi giao nộp hoặc dùng vật phẩm theo loại gốc, hệ thống tự động nhận diện đủ mọi bậc phẩm chất và ưu tiên giữ lại đồ phẩm chất cao nhất cho người chơi.
+- **Luyện chế bậc 10–12**: nhận diện chính xác nguyên liệu và đan dược đủ mọi bậc phẩm chất trong túi đồ, tránh báo thiếu oan khi chuẩn bị lò.
+- **Tối ưu đấu giá & phần thưởng**: nhận diện đúng các bảo vật đấu giá và phần thưởng đặc biệt dù có kèm phẩm chất khác nhau.
 
-## v1.7.47 — 2026-12-28
-- **Sửa lỗi Mục Dã Lão Nhân (Thiên Cơ Lệnh):** Đồng nhất công thức số lượng trừ đồ (`q.required ?? q.qty ?? 1`) ở cả `thien_co_complete` và `doChoice` (`idx === 101`); gia cố `consumeBagItem` ép kiểu an toàn, xóa key khi về `<= 0`, dọn `xepTui`/`fire` phòng thủ và phát sự kiện `itemLost` nếu hỗ trợ.
-- **Gia cố sibling (`Sơn Hà Tàng Bảo Đồ`):** Pre-check đủ mảnh và kiểm tra kết quả `consumeBagItem` (có rollback nếu lỗi) ở `tang_bao_do_assemble` và vòng lặp ghép mảnh.
-- **Cân bằng Kết thủ ấn:** Làm chậm nhịp ghi nhớ/chọn ấn khoảng `1.35×` cho toàn bộ `KET_AN_PROFILES`, `NV_CRAFT_KA_TIERS`, `NV_EXAM_KET_AN_TIERS`, fallback `createKetAnEngine`, và tăng độ trễ chuyển lượt `onRoundPass` từ `650ms` lên `900ms`.
+## v1.7.48 (2026-12-28)
+
+- **Tương thích bản cập nhật mới của game (0.3.5m)**: sửa lỗi kiểm tra vật phẩm khi luyện hóa **Bản Mệnh Pháp Bảo** và đồng bộ toàn bộ hệ thống bản mod để chạy ổn định, không còn cảnh báo lệch phiên bản.
+
+## v1.7.47 (2026-12-28)
+
+- **Sửa lỗi nhiệm vụ Mục Dã Lão Nhân (Thiên Cơ Lệnh)**: trừ đúng số lượng vật phẩm yêu cầu khi trả nhiệm vụ; đồng thời gia cố bước ghép mảnh **Sơn Hà Tàng Bảo Đồ** để tránh mất mảnh nếu gặp trục trặc.
+- **Cân bằng nhịp Kết thủ ấn**: làm chậm nhịp ghi nhớ và chọn ấn (khoảng **1,35 lần**) cùng thời gian nghỉ giữa các lượt để người chơi dễ theo dõi và thao tác hơn.
 
 ## v1.7.46 (2026-12-27)
 

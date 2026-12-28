@@ -4882,6 +4882,22 @@
       let blockedByServer = false;
       let myServerId = '';
       let lastJoinedName = '';
+      let lastJoinedKey = '';
+      let pendingInspect = null;
+      let inspectSeq = 0;
+      const INSPECT_TIMEOUT_MS = 6500;
+      const clearPendingInspect = () => {
+        if (pendingInspect?.timer) {
+          try { clearTimeout(pendingInspect.timer); } catch {}
+        }
+        pendingInspect = null;
+      };
+      const buildIdentityKey = (snap, modsList) => {
+        if (!snap) return '';
+        const mods = Array.isArray(modsList) ? modsList : [];
+        const modsKey = snap.modsKey || mods.map((m) => (typeof m === 'string' ? m : `${m?.id || m?.name || ''}:${m?.version || ''}`)).sort().join(',');
+        return `${snap.id || ''}|${snap.name || ''}|${snap.realm || ''}|${snap.fullRealm || ''}|${modsKey}`;
+      };
       let whisperTarget = null;
       let currentOnlineCount = 0;
       let hasServerRoster = false;
@@ -6609,9 +6625,11 @@
           try {
             const refreshed = readPlayerSnapshot();
             if (refreshed?.name) {
+              const mods = collectEnabledMods();
               lastJoinedName = refreshed.name;
+              lastJoinedKey = buildIdentityKey(refreshed, mods);
               if (typeof connected !== 'undefined' && connected && typeof sendJson === 'function') {
-                sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: refreshed.id, name: refreshed.name, realm: refreshed.realm, stats: refreshed.stats, mods: collectEnabledMods() });
+                sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: refreshed.id, name: refreshed.name, realm: refreshed.realm, stats: refreshed.stats, mods });
               }
             }
           } catch {}
@@ -7046,7 +7064,20 @@
             openInspect(readPlayerSnapshot());
             return;
           }
-          if (!sendJson({ type: 'inspect_req', targetId: tgt.fromId })) {
+          const reqId = `insp_${Date.now()}_${++inspectSeq}`;
+          clearPendingInspect();
+          const targetId = String(tgt.fromId || '');
+          const targetName = String(tgt.name || '');
+          const timer = setTimeout(() => {
+            if (pendingInspect && pendingInspect.reqId === reqId) {
+              pendingInspect = null;
+              showNote('Chưa nhận được phản hồi từ đạo hữu này (có thể đang bận hoặc mất kết nối).');
+            }
+          }, INSPECT_TIMEOUT_MS);
+          pendingInspect = { reqId, targetId, targetName, timer };
+          showNote('Đang xem hồ sơ...');
+          if (!sendJson({ type: 'inspect_req', reqId, targetId: tgt.fromId })) {
+            clearPendingInspect();
             showNote('Tạm thời chưa thông truyền âm.');
           }
         });
@@ -7926,6 +7957,8 @@
         }
         myServerId = '';
         lastJoinedName = '';
+        lastJoinedKey = '';
+        clearPendingInspect();
         hasServerRoster = false;
         setStatus(false, 'Tạm chưa thông truyền âm');
       };
@@ -7955,9 +7988,13 @@
           sock.onopen = () => {
             if (ws !== sock) return;
             const snap = readPlayerSnapshot();
+            const mods = collectEnabledMods();
             setStatus(true, 'Đã kết nối Kênh Thế Giới');
-            if (snap.rawName) lastJoinedName = snap.name;
-            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
+            if (snap?.rawName) {
+              lastJoinedName = snap.name;
+              lastJoinedKey = buildIdentityKey(snap, mods);
+            }
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap?.id, name: snap?.name, realm: snap?.realm, stats: snap?.stats, mods });
             startPing();
             renderMessages();
           };
@@ -8023,13 +8060,34 @@
               }
             } else if (data.type === 'inspect_req') {
               const snap = readPlayerSnapshot();
+              if (!snap) return;
+              const mods = collectEnabledMods();
               sendJson({
                 type: 'inspect_res',
                 reqId: data.reqId,
                 toId: data.fromId,
-                profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv, stats: snap.stats, mods: collectEnabledMods() },
+                profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv || null, stats: snap.stats, mods },
               });
             } else if (data.type === 'inspect_res' && data.profile) {
+              if (!pendingInspect) return;
+              const resReqId = data.reqId ? String(data.reqId) : '';
+              const resTargetId = String(data.profile?.id || data.fromId || '');
+              const matched = resReqId
+                ? resReqId === pendingInspect.reqId
+                : (Boolean(pendingInspect.targetId) && resTargetId === pendingInspect.targetId);
+              if (!matched) return;
+              clearPendingInspect();
+              const pKey = String(data.profile?.id || data.fromId || '');
+              if (pKey && onlinePeers.has(pKey)) {
+                const prev = onlinePeers.get(pKey);
+                onlinePeers.set(pKey, {
+                  ...prev,
+                  name: data.profile.name || prev.name,
+                  realm: data.profile.realm || prev.realm,
+                  mods: Array.isArray(data.profile.mods) ? data.profile.mods : prev.mods,
+                  lastTs: Date.now(),
+                });
+              }
               openInspect(data.profile);
             } else if (data.type === 'duel_invite' && data.snapshot?.combat) {
               if (myServerId && data.fromId === myServerId) return;
@@ -10083,9 +10141,14 @@
           return;
         }
         const snap = readPlayerSnapshot();
-        if (snap.rawName && snap.name !== lastJoinedName) {
-          lastJoinedName = snap.name;
-          sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
+        if (snap?.rawName) {
+          const mods = collectEnabledMods();
+          const identityKey = buildIdentityKey(snap, mods);
+          if (identityKey !== lastJoinedKey) {
+            lastJoinedKey = identityKey;
+            lastJoinedName = snap.name;
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods });
+          }
         }
         let sent = false;
         if (whisperTarget && whisperTarget.toId) {
@@ -10454,9 +10517,13 @@
         const syncIdentityIfReady = () => {
           if (!connected) return;
           const snap = readPlayerSnapshot();
-          if (snap.rawName && snap.name !== lastJoinedName) {
+          if (!snap?.rawName) return;
+          const mods = collectEnabledMods();
+          const identityKey = buildIdentityKey(snap, mods);
+          if (identityKey !== lastJoinedKey) {
+            lastJoinedKey = identityKey;
             lastJoinedName = snap.name;
-            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods: collectEnabledMods() });
+            sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap.id, name: snap.name, realm: snap.realm, stats: snap.stats, mods });
           }
         };
         let ghObsTimer = 0;
@@ -10523,7 +10590,7 @@
           if (stNow?.run?.tran && !stNow.run.tran._nvPartyInjected) {
             injectPartyIntoSoloCombat(stNow.run.tran);
           }
-          if (!lastJoinedName) {
+          if (!lastJoinedKey) {
             syncIdentityIfReady();
           }
         };
