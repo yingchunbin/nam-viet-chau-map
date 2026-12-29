@@ -13890,7 +13890,7 @@
       const rankLow = gRank(foodGrade) <= gRank(feedGrade) - gap;
       if (rawLow === rankLow) return base;
       return rankLow ? base * lowRatio : base / lowRatio;
-    }, { expect: 'b19400de' });
+    }, { expect: 'd78a0b8c' });
 
     safePatch('core/character/natal', 'applyDevourLearn', (orig) => (ch, runeId, foodGrade) => {
       const bal = tt.core?.['balance/natal'] ?? {};
@@ -13960,7 +13960,7 @@
         }
       }
       return orig(ctx, itemId);
-    }, { expect: '89e2e4eb' });
+    }, { expect: 'ca3b7ee1' });
 
     safePatch('core/progress/natal_act', 'ascendNatalAct', (orig) => (ctx) => {
       const nv = ctx?.run?.nhanVat;
@@ -14625,7 +14625,7 @@ const installQuocGiaValidatePatch = (mod) => {
       };
       wrapped.__nvQuocGiaPatched = true;
       return wrapped;
-    }, { expect: 'e3cdbb31' });
+    }, { expect: '28379c58' });
     return true;
   } catch (err) {
     console.warn('[mod_nam_viet] Bỏ qua patch core/content/validate/index.validateContent:', err);
@@ -22940,8 +22940,8 @@ const installReadyCorePatches = (tt, mod) => {
       });
     }
 
-    patchCore('core/encounter/encounter', 'viewEncounter', (orig) => (env) => {
-      const view = orig(env);
+    patchCore('core/encounter/encounter', 'viewEncounter', (orig) => (env, ...rest) => {
+      const view = orig(env, ...rest);
       if (view?.id === 'ev.nam_viet_muc_da_lao_nhan' && env?.run?.active && tt?.__nvMucDaNative) {
         try {
           return tt.__nvMucDaNative.buildView(env, env.run.active, view);
@@ -23052,7 +23052,7 @@ const installReadyCorePatches = (tt, mod) => {
         }
       }
       return out;
-    }, { expect: '09916500' });
+    }, { expect: '483abdd7' });
 
     patchCore('core/realm_trip/trip', 'moveInRealm', (orig) => (env, targetId) => {
       const rtPre = env?.run?.realmTrip;
@@ -23128,7 +23128,7 @@ const installReadyCorePatches = (tt, mod) => {
         return 'Đang tử chiến Boss Hoàng Kim, không thể vứt bỏ vật phẩm!';
       }
       return orig(env, ...rest);
-    }, { expect: 'aea93947' });
+    }, { expect: '016a426b' });
 
     // --- No-overlevel Loot Cap cho Boss Hoàng Kim ---
     patchCore('core/combat/loot', 'drawJackpot', (orig) => (e, n, t, i, r, o, a) => {
@@ -23803,7 +23803,7 @@ const installReadyCorePatches = (tt, mod) => {
         clan: true,
         home,
       };
-    }, { expect: 'c7b6a1cf' });
+    }, { expect: '1ebe1b66' });
 
     const nvGetSrc = (modulePath) => {
       try {
@@ -23889,7 +23889,7 @@ const installReadyCorePatches = (tt, mod) => {
       const r = Math.floor(Number(realm));
       if (!Number.isFinite(r) || r <= 5) return orig(realm);
       return nvBeastGradeName(r);
-    }, { expect: 'ca787060' });
+    }, { expect: '2fa423a5' });
 
     patchCore('core/familiar/familiar', 'rankText', (orig) => (style, realm, stage, name = '') => {
       const r = Math.floor(Number(realm));
@@ -23897,7 +23897,7 @@ const installReadyCorePatches = (tt, mod) => {
         return nvBeastGradeLabel(r, stage);
       }
       return orig(style, realm, stage, name);
-    }, { expect: 'b16abc6a' });
+    }, { expect: '7bcec7a8' });
 
     patchCore('core/familiar/familiar', 'familiarRankLabel', (orig) => (content, f) => {
       const r = Math.floor(Number(f?.realm));
@@ -23913,7 +23913,7 @@ const installReadyCorePatches = (tt, mod) => {
         return nvBeastGradeLabel(r, u?.tieuCanhGioi ?? u?.stage);
       }
       return orig(u);
-    }, { expect: '0b1b24a0' });
+    }, { expect: '469cf403' });
 
     patchCore('core/combat/familiar', 'enemyRankLabel', (orig) => (u) => {
       const r = Math.floor(Number(u?.canhGioi));
@@ -23921,7 +23921,7 @@ const installReadyCorePatches = (tt, mod) => {
         return nvBeastGradeLabel(r, u?.tieuCanhGioi ?? u?.stage);
       }
       return orig(u);
-    }, { expect: 'ecb56d4e' });
+    }, { expect: '2f151b5e' });
 
     patchCore('core/combat/familiar', 'defRankLabel', (orig) => (content, def) => {
       const r = Math.floor(Number(def?.canh_gioi));
@@ -23929,7 +23929,7 @@ const installReadyCorePatches = (tt, mod) => {
         return nvBeastGradeLabel(r, def?.tieu_canh_gioi ?? def?.stage);
       }
       return orig(content, def);
-    }, { expect: 'e159bd6c' });
+    }, { expect: '7f14b58c' });
 
     patchCore('hud/screens/combat/unitView', 'enemyRealmText', (orig) => (content, d, v) => {
       const raw = orig(content, d, v);
@@ -23942,7 +23942,7 @@ const installReadyCorePatches = (tt, mod) => {
         return nvBeastGradeLabel(r, d?.tieuCanhGioi ?? d?.tieu_canh_gioi ?? v?.tieuCanhGioi ?? v?.tieu_canh_gioi);
       }
       return raw;
-    }, { expect: 'fcacc233' });
+    }, { expect: 'aea14eec' });
 };
 
 // ── v1.7.41: Đồng bộ tự động ảnh vật phẩm img/vat/ (full + slim build) ──────
