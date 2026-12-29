@@ -587,9 +587,29 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.53',
+      version: 'v1.7.55',
       date: '2026-12-29',
       open: true,
+      items: [
+        'Đồng bộ trọn vẹn nội dung Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới của bản 0.3.6a sang đất Nam Việt.',
+        'Sửa lỗi một số nhiệm vụ và sự kiện thế giới vẫn gọi tên nước hoặc tông môn cũ.',
+        'Loại bỏ các tệp giao diện thử nghiệm thừa giúp gói mod gọn sạch hơn.',
+        'Tăng độ ổn định và khả năng tự thích ứng khi trò chơi gốc có bản cập nhật về sau.'
+      ]
+    },
+    {
+      version: 'v1.7.54',
+      date: '2026-12-29',
+      open: false,
+      items: [
+        'Cập nhật tương thích đầy đủ với bản game 0.3.6a, sửa sạch lỗi khi cài mới.',
+        'Giữ nguyên các hiệu ứng và chỉ số sự kiện mới của bản 0.3.6a.'
+      ]
+    },
+    {
+      version: 'v1.7.53',
+      date: '2026-12-29',
+      open: false,
       items: [
         'Sửa hiển thị lặp chữ giai ở bậc Lục, Thất, Bát của linh thú.',
         'Siết lại điều kiện phẩm cấp vật phẩm khi bồi dưỡng đạo văn bản mệnh cấp cao.'
@@ -13876,12 +13896,12 @@
       return res;
     });
 
-    safePatch('core/character/natal', 'devourPoints', (orig) => (natal, foodGrade, canhGioi) => {
+    safePatch('core/character/natal', 'devourPoints', (orig) => (natal, foodGrade, canhGioi, ...rest) => {
       const bal = tt.core?.['balance/natal'] ?? {};
       const gap = bal.NATAL_DEVOUR_LOW_GAP ?? 3;
       const lowRatio = bal.NATAL_DEVOUR_LOW_RATIO ?? 0.5;
       const natalSrc = getSrc('core/character/natal');
-      const base = orig(natal, foodGrade, canhGioi);
+      const base = orig(natal, foodGrade, canhGioi, ...rest);
       const feedGrade = typeof natalSrc?.runeFeedGrade === 'function'
         ? natalSrc.runeFeedGrade(natal, canhGioi)
         : natal.grade;
@@ -13902,11 +13922,11 @@
       return orig(ch, runeId, foodGrade);
     });
 
-    safePatch('core/character/natal', 'runeUpgradeBlock', (orig) => (natal, level, foodGrade, canhGioi, finished) => {
+    safePatch('core/character/natal', 'runeUpgradeBlock', (orig) => (natal, level, foodGrade, canhGioi, finished, ...rest) => {
       const nv = safeState(tt)?.run?.nhanVat;
       const cg = canhGioi !== undefined ? canhGioi : (nv?.natal === natal ? nv.canhGioi : null);
       if ((cg == null || cg <= 5) && level < 4 && (natal?.grade ?? 0) < 10 && (foodGrade ?? 0) < 10) {
-        return orig(natal, level, foodGrade, canhGioi, finished);
+        return orig(natal, level, foodGrade, canhGioi, finished, ...rest);
       }
       const bal = tt.core?.['balance/natal'] ?? {};
       const maxLv = bal.NATAL_RUNE_MAX_LEVEL ?? RUNE_MAX_LEVEL;
@@ -13935,7 +13955,7 @@
     }, { expect: '018ea7ca' });
 
     // 7. Patch core/progress/natal_act
-    safePatch('core/progress/natal_act', 'devourItemError', (orig) => (ctx, itemId) => {
+    safePatch('core/progress/natal_act', 'devourItemError', (orig) => (ctx, itemId, ...rest) => {
       const nv = ctx?.run?.nhanVat;
       const item = ctx?.content?.items?.get?.(itemId);
       if (item && item.loai === 'phap_khi' && !item.thuoc) {
@@ -13955,11 +13975,11 @@
                 },
               })
             : { get: (id) => (id === itemId ? { ...item, pham_cap: 7, grade: 7 } : undefined) };
-          const res = orig({ ...ctx, content: { ...ctx.content, items: itemsProxy } }, itemId);
+          const res = orig({ ...ctx, content: { ...ctx.content, items: itemsProxy } }, itemId, ...rest);
           return res;
         }
       }
-      return orig(ctx, itemId);
+      return orig(ctx, itemId, ...rest);
     }, { expect: 'ca3b7ee1' });
 
     safePatch('core/progress/natal_act', 'ascendNatalAct', (orig) => (ctx) => {
@@ -14576,6 +14596,228 @@ const NAM_VIET_QUOC_MAP = [
   },
 ];
 
+const _nvRemappedContents = new WeakSet();
+const NV_DISPLAY_TEXT_KEYS = new Set([
+  'ten', 'news', 'clue', 'text', 'about', 'moTa', 'desc', 'title', 'label', 'note', 'line',
+]);
+const NV_COUNTRY_REF_KEYS = new Set([
+  'quoc', 'quoc_gia', 'xuat_xu', 'xuat_phat_theo', 'home_country', 'nuoc', 'country',
+  'start_war', 'countries', 'war', 'treaty', 'quocGia',
+]);
+const NV_DISPLAY_TEXT_PAIRS = [
+  ['Thù Ung – Thịnh', 'Thù Đại Việt – Gia Định'],
+  ['Thù Ung - Thịnh', 'Thù Đại Việt - Gia Định'],
+  ['Hồn lạc ở Viêm', 'Hồn lạc ở Hoàn Thuận'],
+  ['Vĩnh Triều Hải', 'Biển Đông Nam Việt'],
+  ['Đại Ung', 'Đại Việt'],
+  ['Thịnh Quốc', 'Gia Định'],
+  ['Viêm Quốc', 'Hoàn Thuận'],
+  ['Bắc Minh', 'Nam Hải'],
+  ['Lương Quốc', 'Tây Nguyên'],
+];
+// Verified real faction IDs from output/nam_viet_tu_tien.zip -> map/data/dia-danh.json
+const NV_REAL_FACTION_FALLBACK = Object.freeze({
+  dai_viet: { dtm: ['dd.yen_tu', 'dd.tuyen_quang_linh_cac', 'dd.ba_be_thuy_tong'], tm: ['dd.huyet_sat_bac_cuong', 'dd.song_da_ngu_phong_phai', 'dd.luc_dau_thuy_cac'] },
+  gia_dinh: { dtm: ['dd.tien_truong_tien_phai', 'dd.nui_cam_tien_mon', 'dd.minh_dam_hai_cac'], tm: ['dd.that_son_ma_phai', 'dd.cuu_long_thuy_tong', 'dd.tay_ninh_thanh_tong'] },
+  hoan_thuan: { dtm: ['dd.hong_linh_tien_tong', 'dd.thien_mu_tong', 'dd.dai_ngan_tong'], tm: ['dd.hoanh_son_kiem_phai', 'dd.thien_an_co_tong', 'dd.thap_ba_huyen_tong'] },
+  tay_nguyen: { dtm: ['dd.loi_nam_thien_tong', 'dd.chu_yang_sin_co_dao_vien', 'dd.thac_voi_huyen_dao_vien'], tm: ['dd.ngoc_linh_tien_tong', 'dd.chu_yang_sin_kiem_tong', 'dd.huyet_vu_coc'] },
+  nam_hai: { dtm: ['dd.truong_sa_ba_binh', 'dd.cuu_hai_long_tong', 'dd.sinh_ton_u_kiem_tong'], tm: ['dd.hoang_sa_san_ho_cac', 'dd.truong_sa_ngoc_thanh_tong', 'dd.truong_sa_long_mon_cac'] },
+});
+const NV_REAL_YEU_BANG_LAIR = 'yeu:linh_ninh_binh_hoa';
+
+const nvAutoRemapContent = (content, opts) => {
+  if (!content || typeof content !== 'object') return content;
+  if (_nvRemappedContents.has(content)) return content;
+  if (!Array.isArray(opts?.quocGia) || !opts.quocGia.includes('dai_viet')) return content;
+
+  const countryMap = Object.create(null);
+  for (const spec of NAM_VIET_QUOC_MAP) {
+    const oldCode = spec.oldId.replace(/^quoc\./, '');
+    const newCode = spec.newId.replace(/^quoc\./, '');
+    countryMap[oldCode] = newCode;
+  }
+
+  const validTheLucSet = new Set();
+  if (Array.isArray(opts?.theLuc)) {
+    for (const id of opts.theLuc) {
+      if (typeof id === 'string') validTheLucSet.add(id);
+    }
+  }
+  const hasTheLucList = validTheLucSet.size > 0;
+  const pickExisting = (candidates) => {
+    if (!Array.isArray(candidates) || candidates.length === 0) return null;
+    if (!hasTheLucList) return candidates[0];
+    for (const id of candidates) {
+      if (validTheLucSet.has(id)) return id;
+    }
+    return null;
+  };
+
+  const resolveProceduralTongMon = (str) => {
+    const m = /^tong_mon:([a-z_]+):([a-z_]+):(\d+)$/.exec(str);
+    if (!m) return str;
+    const rawCountry = m[1];
+    const tier = m[2];
+    const idx = Math.max(1, parseInt(m[3], 10) || 1) - 1;
+    const nvCountry = countryMap[rawCountry] || rawCountry;
+    if (hasTheLucList && validTheLucSet.has(`tong_mon:${nvCountry}:${tier}:${m[3]}`)) {
+      return `tong_mon:${nvCountry}:${tier}:${m[3]}`;
+    }
+    const spec = NV_REAL_FACTION_FALLBACK[nvCountry];
+    if (spec) {
+      const bucket = tier === 'dai_tong_mon' ? spec.dtm : spec.tm;
+      const ordered = bucket.length > idx
+        ? [bucket[idx], ...bucket.filter((_, i) => i !== idx)]
+        : bucket;
+      const picked = pickExisting(ordered) || pickExisting(spec.dtm) || pickExisting(spec.tm);
+      if (picked) return picked;
+    }
+    return `tong_mon:${nvCountry}:${tier}:${m[3]}`;
+  };
+
+  const findDynamicYeu6Court = () => {
+    const ordered = [NV_REAL_YEU_BANG_LAIR];
+    const scanKey = (k) => {
+      if (typeof k === 'string' && /^yeu:/.test(k) && k !== 'yeu:6:sao:863' && k !== 'yeu:6:dai_viet' && !ordered.includes(k)) {
+        ordered.push(k);
+      }
+    };
+    if (hasTheLucList) {
+      if (validTheLucSet.has(NV_REAL_YEU_BANG_LAIR)) return NV_REAL_YEU_BANG_LAIR;
+      for (const k of validTheLucSet) scanKey(k);
+    }
+    if (content.theLuc instanceof Map) {
+      for (const k of content.theLuc.keys()) scanKey(k);
+    } else if (content.theLuc && typeof content.theLuc === 'object') {
+      for (const k of Object.keys(content.theLuc)) scanKey(k);
+    }
+    if (opts?.diaDanh instanceof Map) {
+      for (const k of opts.diaDanh.keys()) scanKey(k);
+    } else if (Array.isArray(opts?.diaDanh)) {
+      for (const k of opts.diaDanh) scanKey(k);
+    }
+    return pickExisting(ordered) || NV_REAL_YEU_BANG_LAIR;
+  };
+  const yeu6Target = findDynamicYeu6Court();
+
+  const remapDisplayText = (str) => {
+    if (typeof str !== 'string' || !str) return str;
+    let out = str;
+    for (const [fromTxt, toTxt] of NV_DISPLAY_TEXT_PAIRS) {
+      if (out.includes(fromTxt)) out = out.split(fromTxt).join(toTxt);
+    }
+    return out;
+  };
+
+  const remapString = (str, keyName) => {
+    if (typeof str !== 'string') return str;
+    if (str.startsWith('tong_mon:')) {
+      return resolveProceduralTongMon(str);
+    }
+    if (str === 'yeu:6:sao:863' || str === 'yeu:6:dai_viet') {
+      return yeu6Target;
+    }
+    if (keyName && NV_COUNTRY_REF_KEYS.has(keyName) && countryMap[str]) {
+      return countryMap[str];
+    }
+    if (keyName && NV_DISPLAY_TEXT_KEYS.has(keyName)) {
+      return remapDisplayText(str);
+    }
+    return str;
+  };
+
+  const seen = new WeakSet();
+  const walk = (node, keyName) => {
+    if (!node || typeof node !== 'object') return;
+    if (seen.has(node)) return;
+    seen.add(node);
+
+    if (Array.isArray(node)) {
+      for (let i = 0; i < node.length; i++) {
+        const v = node[i];
+        if (typeof v === 'string') {
+          const next = remapString(v, keyName);
+          if (next !== v) node[i] = next;
+        } else if (v && typeof v === 'object') {
+          walk(v, keyName);
+        }
+      }
+      return;
+    }
+
+    if (node instanceof Map) {
+      for (const v of node.values()) {
+        if (v && typeof v === 'object') walk(v, null);
+      }
+      return;
+    }
+
+    if (node instanceof Set) {
+      const updates = [];
+      for (const v of node) {
+        if (typeof v === 'string') {
+          const next = remapString(v, keyName);
+          if (next !== v) updates.push([v, next]);
+        } else if (v && typeof v === 'object') {
+          walk(v, keyName);
+        }
+      }
+      for (const [oldV, newV] of updates) {
+        node.delete(oldV);
+        node.add(newV);
+      }
+      return;
+    }
+
+    for (const k of Object.keys(node)) {
+      const v = node[k];
+      if (typeof v === 'string') {
+        const next = remapString(v, k);
+        if (next !== v) node[k] = next;
+      } else if (v && typeof v === 'object') {
+        walk(v, k);
+      }
+    }
+  };
+
+  // Remap content.quocGia Map keys (giữ tương thích 1.7.54)
+  if (content.quocGia instanceof Map) {
+    const qg = content.quocGia;
+    for (const spec of NAM_VIET_QUOC_MAP) {
+      const baseEntry = qg.get(spec.oldId);
+      const existing = qg.get(spec.newId);
+      const srcEntry = baseEntry ?? existing;
+      const nextEntry = { id: spec.newId };
+      const giaMua = srcEntry?.gia_mua ?? spec.defaults.gia_mua;
+      if (giaMua && typeof giaMua === 'object') nextEntry.gia_mua = { ...giaMua };
+      const giaBan = srcEntry?.gia_ban ?? spec.defaults.gia_ban;
+      if (giaBan && typeof giaBan === 'object') nextEntry.gia_ban = { ...giaBan };
+      const phiPhuongThi = srcEntry?.phi_phuong_thi ?? spec.defaults.phi_phuong_thi;
+      if (typeof phiPhuongThi === 'number') nextEntry.phi_phuong_thi = phiPhuongThi;
+      nextEntry.vao_dat = Array.isArray(existing?.vao_dat) && existing.vao_dat.length > 0
+        ? [...existing.vao_dat]
+        : [...spec.vao_dat];
+      qg.delete(spec.oldId);
+      qg.set(spec.newId, nextEntry);
+    }
+  }
+
+  // Remap các bảng logic & bảng mới 0.3.6a (theCuc=world.*, gateLocks, epilogues, endings) giữ nguyên map key gốc
+  const tableNames = [
+    'chains', 'items', 'events', 'theCuc', 'world', 'worlds',
+    'biens', 'gateLocks', 'epilogues', 'endings',
+    'origins', 'encounters', 'npc', 'npcs', 'enemies', 'noiChon', 'dacTrung',
+  ];
+  for (const name of tableNames) {
+    if (content[name] && typeof content[name] === 'object') {
+      walk(content[name], null);
+    }
+  }
+
+  _nvRemappedContents.add(content);
+  return content;
+};
+
 const installQuocGiaValidatePatch = (mod) => {
   try {
     if (typeof mod?.patch !== 'function') {
@@ -14585,43 +14827,16 @@ const installQuocGiaValidatePatch = (mod) => {
     mod.patch('core/content/validate/index', 'validateContent', (orig) => {
       if (typeof orig !== 'function' || orig.__nvQuocGiaPatched) return orig;
       let warned = false;
-      const wrapped = function (content, opts) {
+      const wrapped = function (content, ...rest) {
         try {
-          if (Array.isArray(opts?.quocGia) && opts.quocGia.includes('dai_viet') && content?.quocGia instanceof Map) {
-            const qg = content.quocGia;
-            for (const spec of NAM_VIET_QUOC_MAP) {
-              const baseEntry = qg.get(spec.oldId);
-              const existing = qg.get(spec.newId);
-              const srcEntry = baseEntry ?? existing;
-              const nextEntry = { id: spec.newId };
-
-              const giaMua = srcEntry?.gia_mua ?? spec.defaults.gia_mua;
-              if (giaMua && typeof giaMua === 'object') {
-                nextEntry.gia_mua = { ...giaMua };
-              }
-              const giaBan = srcEntry?.gia_ban ?? spec.defaults.gia_ban;
-              if (giaBan && typeof giaBan === 'object') {
-                nextEntry.gia_ban = { ...giaBan };
-              }
-              const phiPhuongThi = srcEntry?.phi_phuong_thi ?? spec.defaults.phi_phuong_thi;
-              if (typeof phiPhuongThi === 'number') {
-                nextEntry.phi_phuong_thi = phiPhuongThi;
-              }
-              nextEntry.vao_dat = Array.isArray(existing?.vao_dat) && existing.vao_dat.length > 0
-                ? [...existing.vao_dat]
-                : [...spec.vao_dat];
-
-              qg.delete(spec.oldId);
-              qg.set(spec.newId, nextEntry);
-            }
-          }
+          nvAutoRemapContent(content, rest[0]);
         } catch (err) {
           if (!warned) {
             warned = true;
             console.warn('[mod_nam_viet] Fallback core/content/validate/index.validateContent:', err);
           }
         }
-        return orig.call(this, content, opts);
+        return orig.call(this, content, ...rest);
       };
       wrapped.__nvQuocGiaPatched = true;
       return wrapped;
@@ -23000,7 +23215,7 @@ const installReadyCorePatches = (tt, mod) => {
       return orig(env, index, ...rest);
     });
 
-    patchCore('core/kernel/realms', 'tenCanhGioi', (orig) => (r, t) => {
+    patchCore('core/kernel/realms', 'tenCanhGioi', (orig) => (r, t, ...rest) => {
       const sub = (t === undefined || t === null || Number.isNaN(Number(t)))
         ? 0
         : Math.max(0, Math.min(3, Math.floor(Number(t))));
@@ -23008,12 +23223,12 @@ const installReadyCorePatches = (tt, mod) => {
     });
 
     // --- Fix 2a & 2b: Bí cảnh realmTripView().moves, moveInRealm, và chống lặp combat ---
-    patchCore('core/realm_trip/view', 'realmTripView', (orig) => (env) => {
+    patchCore('core/realm_trip/view', 'realmTripView', (orig) => (env, ...rest) => {
       const rt = env?.run?.realmTrip;
       if (!rt) return null;
       let view = null;
       try {
-        view = orig(env);
+        view = orig(env, ...rest);
       } catch {
         return null;
       }
@@ -23054,7 +23269,7 @@ const installReadyCorePatches = (tt, mod) => {
       return out;
     }, { expect: '483abdd7' });
 
-    patchCore('core/realm_trip/trip', 'moveInRealm', (orig) => (env, targetId) => {
+    patchCore('core/realm_trip/trip', 'moveInRealm', (orig) => (env, targetId, ...rest) => {
       const rtPre = env?.run?.realmTrip;
       if (rtPre) {
         if (!Array.isArray(rtPre.paths)) rtPre.paths = [];
@@ -23063,7 +23278,7 @@ const installReadyCorePatches = (tt, mod) => {
         if (rtPre.land && !Array.isArray(rtPre.land.revealed)) rtPre.land.revealed = [];
       }
       try {
-        return orig(env, targetId);
+        return orig(env, targetId, ...rest);
       } catch (err) {
         const rt = env?.run?.realmTrip;
         if (!rt || rt.land || !(err instanceof TypeError) || rt.task || env?.run?.active || rt.scene || !targetId || targetId === rt.at) {
@@ -23081,7 +23296,7 @@ const installReadyCorePatches = (tt, mod) => {
       }
     });
 
-    patchCore('core/realm_trip/trip', 'realmAct', (orig) => (env, action) => {
+    patchCore('core/realm_trip/trip', 'realmAct', (orig) => (env, action, ...rest) => {
       if (action === 'main') {
         const rt = env?.run?.realmTrip;
         const curZone = rt && Array.isArray(rt.zones) ? rt.zones.find((z) => z.id === rt.at) : null;
@@ -23089,7 +23304,7 @@ const installReadyCorePatches = (tt, mod) => {
           throw new Error('Đã xong.');
         }
       }
-      return orig(env, action);
+      return orig(env, action, ...rest);
     }, { expect: 'e8ca03d8' });
 
     // Bảo đảm sau khi thắng trận trong bí cảnh & theo dõi Boss Hoàng Kim
@@ -23108,22 +23323,22 @@ const installReadyCorePatches = (tt, mod) => {
     };
 
     // --- Tử Chiến Locks: Chặn bỏ chạy (ném đồ, huyết độn, phù độn thổ) & vứt vật phẩm ---
-    patchCore('core/combat/actions', 'escapeBlock', (orig) => (e) => {
+    patchCore('core/combat/actions', 'escapeBlock', (orig) => (e, ...rest) => {
       if (isWorldBossCombat(e)) {
         return 'Uy áp Boss Hoàng Kim khóa chặt thiên địa, không đường bỏ chạy!';
       }
       if (e?.req?.coLuat && !e?.phaLuat) {
         return 'Trận có luật: hãy dùng nút Nhận thua (không mất thọ nguyên hay đồ).';
       }
-      return orig(e);
+      return orig(e, ...rest);
     });
-    patchCore('core/combat/actions', 'escapeRealmBlock', (orig) => (e) => {
+    patchCore('core/combat/actions', 'escapeRealmBlock', (orig) => (e, ...rest) => {
       if (isWorldBossCombat(e)) {
         return 'Uy áp Boss Hoàng Kim khóa chặt địa mạch, không thể độn thổ!';
       }
-      return orig(e);
+      return orig(e, ...rest);
     });
-    patchCore('core/character/tui_do', 'vutVatPham', (orig) => (env, ...rest) => {
+    patchCore('core/character/bag', 'discardItem', (orig) => (env, ...rest) => {
       if (isWorldBossCombat(env)) {
         return 'Đang tử chiến Boss Hoàng Kim, không thể vứt bỏ vật phẩm!';
       }
@@ -23131,17 +23346,17 @@ const installReadyCorePatches = (tt, mod) => {
     }, { expect: '016a426b' });
 
     // --- No-overlevel Loot Cap cho Boss Hoàng Kim ---
-    patchCore('core/combat/loot', 'drawJackpot', (orig) => (e, n, t, i, r, o, a) => {
+    patchCore('core/combat/loot', 'drawJackpot', (orig) => (e, n, t, i, r, o, a, ...rest) => {
       const bosses = getActiveBosses(e?.run?.modData?.nam_viet?.worldBoss);
       const boss = bosses.find((b) => b.inCombat || e?.run?.active?.id === b.encounterId) || bosses[0];
       const inBossFight = isWorldBossCombat(e) || Boolean(boss && e?.run?.active?.id === boss.encounterId);
-      if (!inBossFight) return orig(e, n, t, i, r, o, a);
+      if (!inBossFight) return orig(e, n, t, i, r, o, a, ...rest);
       const lootBalance = getCoreModule('core/balance/loot');
       const prevUp = lootBalance?.LOOT_JACKPOT_UP_CHANCE;
       const setUp = lootBalance?.lootBalanceSetters?.LOOT_JACKPOT_UP_CHANCE;
       if (typeof setUp === 'function') setUp(0);
       try {
-        const res = orig(e, n, t, i, r, o, a);
+        const res = orig(e, n, t, i, r, o, a, ...rest);
         if (res && boss) {
           const it = e?.content?.items?.get?.(res.id) ?? e?.content?.items?.get?.(nvBaseId(res.id, tt));
           if (it && typeof it.canh_gioi === 'number' && it.canh_gioi > boss.canhGioi) {
@@ -23336,7 +23551,7 @@ const installReadyCorePatches = (tt, mod) => {
       return orig(env, npc, ...rest);
     });
 
-    patchCore('core/world/faction', 'seatFixedNpc', (orig) => (env, npcId) => {
+    patchCore('core/world/faction', 'seatFixedNpc', (orig) => (env, npcId, ...rest) => {
       const npc = env?.run?.npc?.[npcId];
       const def = npc ? env?.content?.npc?.get?.(npc.goc) : null;
       if (def?.loai === 'su_mon' && npc?.theLuc && !npc.seat) {
@@ -23364,7 +23579,7 @@ const installReadyCorePatches = (tt, mod) => {
           }
         } catch {}
       }
-      return orig(env, npcId);
+      return orig(env, npcId, ...rest);
     });
 
     // --- Fix 4b: ancestor.0 & leader.0 tại dai_tong_mon (cap_nen >= 6 hoặc có su_mon) đạt CG 6-8 ---
@@ -23385,8 +23600,8 @@ const installReadyCorePatches = (tt, mod) => {
       return maxCg;
     };
 
-    patchCore('core/world/faction', 'realmRange', (orig) => (info, rank) => {
-      const base = orig(info, rank);
+    patchCore('core/world/faction', 'realmRange', (orig) => (info, rank, ...rest) => {
+      const base = orig(info, rank, ...rest);
       if (!info?.place) return base;
       const capNen = Number(info.place.cap_nen ?? info.cap_nen ?? 0);
       const isDai = info.tier === 'dai_tong_mon';
@@ -23441,7 +23656,7 @@ const installReadyCorePatches = (tt, mod) => {
       return false;
     };
 
-    patchCore('core/world/royal', 'protectorCandidates', (orig) => (env, royalId, exclude = [], limit = 3) => {
+    patchCore('core/world/royal', 'protectorCandidates', (orig) => (env, royalId, exclude = [], limit = 3, ...rest) => {
       const base = orig(env, royalId, exclude, Math.max(limit, 12));
       if (!Array.isArray(base) || base.length <= 1) return base;
       const overlay = env?.run?.factionOverlay?.[royalId];
@@ -23478,8 +23693,8 @@ const installReadyCorePatches = (tt, mod) => {
     });
 
     // --- Fix 5a: Scale exp Luận đạo (debateWith) theo cảnh giới ---
-    patchCore('core/character/place_social', 'debateWith', (orig) => (env, target, opts = {}) => {
-      const res = orig(env, target, opts);
+    patchCore('core/character/place_social', 'debateWith', (orig) => (env, target, opts = {}, ...rest) => {
+      const res = orig(env, target, opts, ...rest);
       if (!res?.ok || !Array.isArray(res.effects)) return res;
       const expEff = res.effects.find((e) => e && e.type === 'exp' && typeof e.value === 'number' && e.value > 0);
       if (!expEff) return res;
@@ -23500,8 +23715,8 @@ const installReadyCorePatches = (tt, mod) => {
     });
 
     // --- Fix 5b: Hook loi_gap / bi_mat của 65 NPC Nam Việt vào talkTo ---
-    patchCore('core/character/place_social', 'talkTo', (orig) => (env, target) => {
-      const res = orig(env, target);
+    patchCore('core/character/place_social', 'talkTo', (orig) => (env, target, ...rest) => {
+      const res = orig(env, target, ...rest);
       if (!res?.ok || !res.npcId) return res;
       try {
         const npcState = env?.run?.npc?.[res.npcId];
@@ -23533,8 +23748,8 @@ const installReadyCorePatches = (tt, mod) => {
       return res;
     });
 
-    patchCore('core/world/bien', 'chanVuotBien', (orig) => (env, run, fromSlot, toSlot) => {
-      const base = orig(env, run, fromSlot, toSlot);
+    patchCore('core/world/bien', 'chanVuotBien', (orig) => (env, run, fromSlot, toSlot, ...rest) => {
+      const base = orig(env, run, fromSlot, toSlot, ...rest);
       if (base) return base;
       const route = matchSeaRouteWith(tt, env, fromSlot, toSlot);
       if (!route) return base;
@@ -23663,15 +23878,15 @@ const installReadyCorePatches = (tt, mod) => {
       return pool;
     };
 
-    patchCore('core/kernel/run', 'startCandidates', (orig) => (env, originId, meta) => {
-      const base = orig(env, originId, meta);
+    patchCore('core/kernel/run', 'startCandidates', (orig) => (env, originId, meta, ...rest) => {
+      const base = orig(env, originId, meta, ...rest);
       if (!Array.isArray(base) || base.length === 0) return base;
       const clean = base.filter((sl) => !isIsolatedSeaStart(env, sl) && !isForbiddenStartKind(env, sl));
       return clean.length > 0 ? clean : base;
     });
 
     // Giữ nguyên byStartRisk của game gốc để mọi bản cập nhật Đạo lộ sau đều tự kế thừa.
-    patchCore('core/kernel/run', 'pickStart', (orig) => (env, meta, rng, originId, country, difficulty) => {
+    patchCore('core/kernel/run', 'pickStart', (orig) => (env, meta, rng, originId, country, difficulty, ...rest) => {
       const safeCountry = country === 'nam_hai' ? undefined : country;
       const pickedId = orig(env, meta, rng, originId, safeCountry, difficulty);
       try {
@@ -23718,10 +23933,10 @@ const installReadyCorePatches = (tt, mod) => {
     });
 
     // --- Fix 7: Gia tộc trong thành trấn (burgOf + giaTocGoc, đã gộp patch mục 9) ---
-    patchCore('core/world/faction_gen', 'burgOf', (orig) => (dd) => {
+    patchCore('core/world/faction_gen', 'burgOf', (orig) => (dd, ...rest) => {
       if (!dd) return undefined;
       if (typeof dd.burg === 'number') return dd.burg;
-      const base = orig(dd);
+      const base = orig(dd, ...rest);
       if (base !== undefined) return base;
       if (!dd.id || typeof dd.id !== 'string' || !dd.id.startsWith('dd.')) return undefined;
       let h = 2166136261;
@@ -23746,8 +23961,8 @@ const installReadyCorePatches = (tt, mod) => {
     });
 
     const giaTocByBurgCache = new WeakMap();
-    patchCore('core/world/dac_trung', 'giaTocGoc', (orig) => (env, slotId) => {
-      const base = orig(env, slotId);
+    patchCore('core/world/dac_trung', 'giaTocGoc', (orig) => (env, slotId, ...rest) => {
+      const base = orig(env, slotId, ...rest);
       try {
         const dd = env?.world?.info?.(slotId)?.diaDanh;
         if (!dd || typeof dd.burg !== 'number') return base;
@@ -23771,9 +23986,9 @@ const installReadyCorePatches = (tt, mod) => {
     });
 
     const namVietBurgSlotCache = new WeakMap();
-    patchCore('core/world/faction', 'sectInfo', (orig) => (env, key) => {
+    patchCore('core/world/faction', 'sectInfo', (orig) => (env, key, ...rest) => {
       if (typeof key !== 'string' || !key) return undefined;
-      const base = orig(env, key);
+      const base = orig(env, key, ...rest);
       if (base) return base;
       const world = env?.world;
       if (!world || typeof world.diaDanh !== 'function') return base;
@@ -23885,54 +24100,54 @@ const installReadyCorePatches = (tt, mod) => {
       return true;
     };
 
-    patchCore('core/familiar/familiar', 'gradeName', (orig) => (realm) => {
+    patchCore('core/familiar/familiar', 'gradeName', (orig) => (realm, ...rest) => {
       const r = Math.floor(Number(realm));
-      if (!Number.isFinite(r) || r <= 5) return orig(realm);
+      if (!Number.isFinite(r) || r <= 5) return orig(realm, ...rest);
       return nvBeastGradeName(r);
     }, { expect: '2fa423a5' });
 
-    patchCore('core/familiar/familiar', 'rankText', (orig) => (style, realm, stage, name = '') => {
+    patchCore('core/familiar/familiar', 'rankText', (orig) => (style, realm, stage, name = '', ...rest) => {
       const r = Math.floor(Number(realm));
       if (style === 'grade' && Number.isFinite(r) && r >= 6) {
         return nvBeastGradeLabel(r, stage);
       }
-      return orig(style, realm, stage, name);
+      return orig(style, realm, stage, name, ...rest);
     }, { expect: '7bcec7a8' });
 
-    patchCore('core/familiar/familiar', 'familiarRankLabel', (orig) => (content, f) => {
+    patchCore('core/familiar/familiar', 'familiarRankLabel', (orig) => (content, f, ...rest) => {
       const r = Math.floor(Number(f?.realm));
       if (f && Number.isFinite(r) && r >= 6) {
         return nvBeastGradeLabel(r, f.stage);
       }
-      return orig(content, f);
+      return orig(content, f, ...rest);
     }, { expect: '51a58748' });
 
-    patchCore('core/combat/familiar', 'rankLabel', (orig) => (u) => {
+    patchCore('core/combat/familiar', 'rankLabel', (orig) => (u, ...rest) => {
       const r = Math.floor(Number(u?.canhGioi));
       if (nvIsBeastUnit(u) && Number.isFinite(r) && r >= 6) {
         return nvBeastGradeLabel(r, u?.tieuCanhGioi ?? u?.stage);
       }
-      return orig(u);
+      return orig(u, ...rest);
     }, { expect: '469cf403' });
 
-    patchCore('core/combat/familiar', 'enemyRankLabel', (orig) => (u) => {
+    patchCore('core/combat/familiar', 'enemyRankLabel', (orig) => (u, ...rest) => {
       const r = Math.floor(Number(u?.canhGioi));
       if (nvIsBeastUnit(u) && Number.isFinite(r) && r >= 6) {
         return nvBeastGradeLabel(r, u?.tieuCanhGioi ?? u?.stage);
       }
-      return orig(u);
+      return orig(u, ...rest);
     }, { expect: '2f151b5e' });
 
-    patchCore('core/combat/familiar', 'defRankLabel', (orig) => (content, def) => {
+    patchCore('core/combat/familiar', 'defRankLabel', (orig) => (content, def, ...rest) => {
       const r = Math.floor(Number(def?.canh_gioi));
       if (nvIsBeastUnit(def) && Number.isFinite(r) && r >= 6) {
         return nvBeastGradeLabel(r, def?.tieu_canh_gioi ?? def?.stage);
       }
-      return orig(content, def);
+      return orig(content, def, ...rest);
     }, { expect: '7f14b58c' });
 
-    patchCore('hud/screens/combat/unitView', 'enemyRealmText', (orig) => (content, d, v) => {
-      const raw = orig(content, d, v);
+    patchCore('hud/screens/combat/unitView', 'enemyRealmText', (orig) => (content, d, v, ...rest) => {
+      const raw = orig(content, d, v, ...rest);
       const r = Math.floor(Number(d?.canhGioi ?? d?.canh_gioi ?? v?.canhGioi ?? v?.canh_gioi));
       if (!Number.isFinite(r) || r <= 5) return raw;
       if (typeof raw === 'string' && raw.includes('Ngũ giai')) {
@@ -25654,25 +25869,25 @@ try {
 
     if (typeof mod.patch === 'function') {
       let khuonCuaCg = null;
-      mod.patch('core/character/kinh_mach', 'khuonCua', (orig) => (content, nv) => {
+      mod.patch('core/character/kinh_mach', 'khuonCua', (orig) => (content, nv, ...rest) => {
         const prev = khuonCuaCg;
         khuonCuaCg = nv?.canhGioi ?? null;
         try {
-          return orig(content, nv);
+          return orig(content, nv, ...rest);
         } finally {
           khuonCuaCg = prev;
         }
       });
 
-      mod.patch('core/character/kinh_mach', 'docKhuon', (orig) => (tc) => {
-        const base = orig(tc);
+      mod.patch('core/character/kinh_mach', 'docKhuon', (orig) => (tc, ...rest) => {
+        const base = orig(tc, ...rest);
         const cg = khuonCuaCg ?? safeState(tt)?.run?.nhanVat?.canhGioi ?? 0;
         if (cg < 6) return base;
         return expandKhuon(base, tc);
       });
 
-      mod.patch('core/character/kinh_mach', 'vungMoToiDa', (orig) => (nv) => {
-        const origVal = orig(nv);
+      mod.patch('core/character/kinh_mach', 'vungMoToiDa', (orig) => (nv, ...rest) => {
+        const origVal = orig(nv, ...rest);
         if (origVal < 0) return origVal;
         const cg = nv?.canhGioi ?? 0;
         if (cg >= 6) return Math.max(origVal, cg);

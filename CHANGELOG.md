@@ -1,3 +1,15 @@
+## v1.7.55 (2026-12-29)
+
+- **Đồng bộ trọn vẹn nội dung mới của bản game `0.3.6a` sang đất Nam Việt**: Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới hoạt động liền mạch với bản đồ, quốc gia và tông môn Nam Việt.
+- **Sửa lỗi gọi tên nước cũ**: khắc phục triệt để tình trạng một số nhiệm vụ, sự kiện thế giới và giao tranh vẫn gọi tên các nước hoặc tông môn cũ.
+- **Làm sạch gói mod**: loại bỏ các tệp giao diện thử nghiệm không còn sử dụng.
+- **Tăng độ ổn định lâu dài**: giúp bản mod tự thích ứng an toàn hơn khi trò chơi gốc có thêm bản cập nhật về sau.
+
+## v1.7.54 (2026-12-29)
+
+- **Tương thích đầy đủ bản game `0.3.6a`**: khắc phục lỗi khi cài mới và đồng bộ lại toàn bộ liên kết cần thiết với trò chơi gốc.
+- **Giữ trọn trải nghiệm kỳ ngộ mới**: đảm bảo các sự kiện và hiệu ứng mới của bản `0.3.6a` hiển thị và vận hành đầy đủ.
+
 ## v1.7.53 (2026-12-29)
 
 - **Sửa hiển thị lặp chữ giai ở bậc Lục, Thất, Bát của linh thú**.

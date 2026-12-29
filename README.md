@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.46-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.55-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -40,7 +40,7 @@ Sau khi cài bằng đường dẫn này, mỗi khi có phiên bản mới bạn
 
 ## Kế thừa trò chơi & bản cập nhật gốc
 
-Bản mở rộng giữ nguyên và tương thích đầy đủ với các tính năng sẵn có của trò chơi. Khi trò chơi có cập nhật nội dung hay tính năng mới, bạn vẫn tiếp tục tận hưởng trọn vẹn song song với toàn bộ thế giới **Nam Việt Châu**.
+Bản **`v1.7.55`** tương thích đầy đủ với trò chơi gốc **`0.3.6a`**, đồng bộ trọn vẹn các nội dung Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới sang đất Nam Việt. Khi trò chơi có cập nhật nội dung hay tính năng mới, bạn vẫn tiếp tục tận hưởng trọn vẹn song song với toàn bộ thế giới **Nam Việt Châu**.
 
 ---
 
@@ -86,7 +86,7 @@ Bản mở rộng mở rộng con đường tu tiên với 3 đại cảnh giớ
 ### Kho tàng vật phẩm, tu luyện & mỹ thuật
 - **4.285 vật phẩm mới do mod thêm**: 1.851 công pháp, 1.646 pháp khí, 101 đan phương, 94 đan dược, 42 linh dược, 72 phù lục, 62 đặc sản vùng miền, 67 nguyên liệu, 39 yêu tài, 36 trận bàn, 30 trứng thú / ngự linh, 25 trận văn, 16 phương tiện di chuyển, 15 dị hỏa, 6 linh kiện khôi lỗi bậc cao, cùng nhiều lệnh bài, đồ trữ vật và dụng cụ.
 - **117 bộ kinh mạch**, **70 chiêu thức mới**, **18 công thức lĩnh ngộ Mật Tịch**, **12 công thức phù/trận**, **89 đạo pháp & đan phương mở rộng**.
-- **847 hình minh họa vật phẩm**, **1.485 hình *Pháp khí* riêng biệt** (từ `v1.7.5`, tối ưu gọn nhẹ & chỉ nạp khi cần hiển thị), **6 ấn ký** và chân dung NPC vẽ riêng.
+- **847 hình minh họa vật phẩm**, **1.485 hình *Pháp khí* riêng biệt** (từ `v1.7.5`, tối ưu gọn nhẹ & chỉ nạp khi cần hiển thị), **14 ấn triện bản đồ** (6 ấn nâng cấp + 8 ấn mới từ `v1.7.42`) và chân dung NPC vẽ riêng.
 
 ---
 
@@ -153,7 +153,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.31`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.55`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -192,6 +192,10 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.29`** | Sửa lỗi thiếu dữ liệu khi tính phạt thất bại, đốt thọ nguyên và nguy cơ vẫn lạc lúc đột phá ở *Luyện Hư, Hợp Thể, Đại Thừa*; cân lại giá trị và hiệu quả *Luyện Hư Phá Giới Đan* tương xứng bậc *Hợp Thể*. |
 | **`v1.7.30`** | Bổ sung `12` đan dược mới (*3* đan phá bình cảnh, *3* đan chữa vết rạn đột phá, *6* đan dưỡng phẩm từ *Kết Đan* đến *Đại Thừa*); thêm `3` kỳ ngộ trùng kết cho *Luyện Hư, Hợp Thể, Đại Thừa*; mở rộng đấu giá hội bậc cao cho đan dưỡng phẩm thượng hạng và ghi rõ nguy cơ tẩu hỏa khi trùng kết bậc cao. |
 | **`v1.7.31`** | Tăng độ ổn định khi trò chơi gốc có bản cập nhật mới: các điều chỉnh mở rộng tự động bỏ qua an toàn nếu có thay đổi từ trò chơi gốc và đồng bộ cách nạp kiểm tra quốc gia khi khởi động. |
+| **`v1.7.32 – v1.7.46`** | Tách nhẹ kho hình ảnh (~`4,0 MiB`, tự đồng bộ nền từ `v1.7.41`), tối ưu mượt bản đồ, thêm `14` ấn triện bản đồ, mở rộng 3 bậc nghề **Tôn / Đế / Tổ**, nghi thức **Kết thủ ấn**, **Kết ấn trợ luyện** và **Vấn Đạo Tam Kiếp**. |
+| **`v1.7.47 – v1.7.53`** | Cân bằng yêu thú bậc Lục–Thất–Bát, khảo hạch nghề và `104` Boss Hoàng Kim; bổ sung lịch sử cập nhật ngay trong game; sửa lỗi hồ sơ Đạo hữu trực tuyến và hiển thị đạo văn bản mệnh. |
+| **`v1.7.54`** | Tương thích đầy đủ bản game **`0.3.6a`**, sửa lỗi khi cài mới và giữ trọn hiệu ứng sự kiện mới của trò chơi gốc. |
+| **`v1.7.55`** | Đồng bộ trọn vẹn nội dung Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và kết cục mới của **`0.3.6a`** sang đất Nam Việt; sửa lỗi gọi tên nước/tông môn cũ; dọn tệp giao diện thử nghiệm thừa và tăng độ ổn định lâu dài. |
 
 ---
 
