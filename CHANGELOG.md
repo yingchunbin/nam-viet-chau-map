@@ -1,3 +1,8 @@
+## v1.7.53 (2026-12-29)
+
+- **Sửa hiển thị lặp chữ giai ở bậc Lục, Thất, Bát của linh thú**.
+- **Siết lại điều kiện phẩm cấp vật phẩm khi bồi dưỡng đạo văn bản mệnh cấp cao**.
+
 ## v1.7.52 (2026-12-28)
 
 - **Tương thích bản mới nhất cho tính năng bồi đột biến đạo văn bản mệnh**.

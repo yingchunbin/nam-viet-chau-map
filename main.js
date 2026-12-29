@@ -587,9 +587,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.53',
+      date: '2026-12-29',
+      open: true,
+      items: [
+        'Sửa hiển thị lặp chữ giai ở bậc Lục, Thất, Bát của linh thú.',
+        'Siết lại điều kiện phẩm cấp vật phẩm khi bồi dưỡng đạo văn bản mệnh cấp cao.'
+      ]
+    },
+    {
       version: 'v1.7.52',
       date: '2026-12-28',
-      open: true,
+      open: false,
       items: [
         'Tương thích bản mới nhất cho tính năng bồi đột biến đạo văn bản mệnh.'
       ]
@@ -13906,13 +13915,21 @@
       if (isFinished) return 'Văn này đã đầy cấp.';
       if (finished !== false && level >= realmMaxLv) return 'Văn này đã đạt trần cảnh giới hiện tại.';
       const ptsLen = (bal.NATAL_RUNE_LEVEL_POINTS ?? [10, 30]).length;
-      const highGap = bal.NATAL_RUNE_HIGH_GAP ?? 0;
+      const rawHighGap = Number(bal.NATAL_RUNE_HIGH_GAP);
+      const highGap = Number.isFinite(rawHighGap) ? Math.max(0, rawHighGap) : 0;
       const natalSrc = getSrc('core/character/natal');
       const feedGrade = typeof natalSrc?.runeFeedGrade === 'function'
         ? natalSrc.runeFeedGrade(natal, cg)
         : natal.grade;
-      if ((level >= ptsLen || level >= maxLv) && gRank(foodGrade) < gRank(feedGrade) - highGap) {
-        return 'Món quá yếu để bồi văn cấp cao.';
+      const safeRank = (g) => {
+        const n = Number(g);
+        if (!Number.isFinite(n)) return 0;
+        const r = gRank(n);
+        if (Number.isFinite(r) && r !== n) return r;
+        return n >= 10 ? n - 2 : n;
+      };
+      if ((level >= ptsLen || level >= maxLv) && safeRank(foodGrade) < safeRank(feedGrade) - highGap) {
+        return 'Vật phẩm này quá yếu, không bồi được văn cấp cao.';
       }
       return null;
     }, { expect: '018ea7ca' });
@@ -23871,7 +23888,7 @@ const installReadyCorePatches = (tt, mod) => {
     patchCore('core/familiar/familiar', 'gradeName', (orig) => (realm) => {
       const r = Math.floor(Number(realm));
       if (!Number.isFinite(r) || r <= 5) return orig(realm);
-      return `${nvBeastGradeName(r)} giai`;
+      return nvBeastGradeName(r);
     }, { expect: 'ca787060' });
 
     patchCore('core/familiar/familiar', 'rankText', (orig) => (style, realm, stage, name = '') => {
