@@ -1,3 +1,9 @@
+## v1.7.60 (2026-12-30)
+
+- **Nâng cấp toàn diện tab `Địa Danh`**: đọc trực tiếp loại địa danh gốc (`diaDanh.loai`) thay cho so khớp chuỗi mờ, chia rõ **11 nhóm chuẩn xác** (`Tất cả`, `Thành trì`, `Thôn trấn`, `Phường thị`, `Tông môn`, `Linh khoáng`, `Bí cảnh`, `Sơn lâm`, `Hang động`, `Sông biển`, `Hiểm địa`), loại bỏ hoàn toàn nhóm *Địa danh khác* mơ hồ.
+- **Hiển thị loại chi tiết & thông tin Tông môn giàu dữ liệu**: mỗi dòng hiện đúng loại phụ (`Kinh đô`, `Quan ải`, `Linh mạch`, `Hang động`, `Đầm/Hồ`, `Biển`, `Đảo`...); riêng `Tông môn` có thêm bộ lọc đạo phái (`Chính đạo`, `Trung lập`, `Ma đạo`, `Tà đạo`), huy hiệu cấp bậc (`Đại tông môn`, `Tông môn`, `Môn phái`), phái tu, hệ nguyên tố, tính cách và nhãn `Đã diệt` / `Thư mời`, tất cả đều tìm kiếm được bằng chữ không dấu.
+- **Quãng đường, thời gian di chuyển & tự động sắp xếp gần nhất**: tính theo đúng công thức `0.3.6f` (cảnh giới, phương tiện, thân pháp, phụ phí đò ngang/biển) kèm bộ nhớ đệm siêu nhanh cho 2.777 địa điểm; tự động xếp gần nhất lên đầu (nút `Đang ở đây` ghim đầu) và cho phép chuyển nhanh sang `A → Z`.
+
 ## v1.7.59 (2026-12-30)
 
 - **Tương thích đầy đủ bản game `0.3.6f`**: đồng bộ lại phiên bản và kiểm chứng sạch toàn bộ kết nối với trò chơi gốc, loại bỏ hoàn toàn cảnh báo sau khi cập nhật game.

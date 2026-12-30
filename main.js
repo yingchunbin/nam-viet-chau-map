@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.59',
+      version: 'v1.7.60',
       date: '2026-12-30',
       open: true,
+      items: [
+        'Nâng cấp toàn diện mục Địa Danh: chia rõ 11 nhóm chuẩn xác (Thành trì, Thôn trấn, Phường thị, Tông môn, Linh khoáng, Bí cảnh, Sơn lâm, Hang động, Sông biển, Hiểm địa), bỏ hoàn toàn nhóm "Địa danh khác" mơ hồ.',
+        'Mỗi địa danh hiển thị đúng loại chi tiết (Kinh đô, Quan ải, Linh mạch, Hang động, Đầm/Hồ, Biển, Đảo...) kèm quãng đường (dặm) và thời gian di chuyển ước tính theo cảnh giới, phương tiện và thân pháp, tự động sắp xếp gần nhất lên đầu.',
+        'Mục Tông môn hiển thị đầy đủ đạo phái (Chính đạo, Trung lập, Ma đạo, Tà đạo), cấp bậc (Đại tông môn, Tông môn, Môn phái), phái tu, hệ nguyên tố, tính cách và tình trạng đã diệt hoặc đang có thư mời — kèm bộ lọc nhanh và tìm kiếm không dấu.'
+      ]
+    },
+    {
+      version: 'v1.7.59',
+      date: '2026-12-30',
+      open: false,
       items: [
         'Tương thích đầy đủ với bản cập nhật mới nhất của trò chơi (0.3.6f), hết sạch cảnh báo sau khi cập nhật.',
         'Giữ nguyên đầy đủ hiển thị thời gian của các lựa chọn sự kiện và cảnh báo nguy cơ khi đột phá.'
@@ -11948,7 +11958,7 @@
     mountCodexBtn();
   };
 
-  // --- v1.7.57: Tra Địa Điểm (#nv-place-btn + #nv-place-overlay) ---
+  // --- v1.7.60: Tra Địa Điểm nâng cấp (#nv-place-btn + #nv-place-overlay) ---
   const setupPlaceFinder = (tt, mod) => {
     if (typeof document === 'undefined' || tt?.__nvPlaceFinderBound) return;
     if (tt) tt.__nvPlaceFinderBound = true;
@@ -11956,14 +11966,172 @@
     const PAGE_STEP = 60;
     const DEBOUNCE_MS = 130;
     const NAVIGATE_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>';
+
+    // 11 chip chuẩn theo dữ liệu dia-danh.json / slot.json (tổng hiển thị 2.777, ẩn an_si)
     const CHIPS = [
       { id: 'all', label: 'Tất cả' },
-      { id: 'thanh', label: 'Thành thị' },
-      { id: 'thon', label: 'Thôn trấn' },
+      { id: 'thanh_tri', label: 'Thành trì' },
+      { id: 'thon_tran', label: 'Thôn trấn' },
+      { id: 'phuong_thi', label: 'Phường thị' },
       { id: 'tong_mon', label: 'Tông môn' },
+      { id: 'linh_khoang', label: 'Linh khoáng' },
       { id: 'bi_canh', label: 'Bí cảnh' },
-      { id: 'khac', label: 'Địa danh khác' },
+      { id: 'son_lam', label: 'Sơn lâm' },
+      { id: 'hang_dong', label: 'Hang động' },
+      { id: 'song_bien', label: 'Sông biển' },
+      { id: 'hiem_dia', label: 'Hiểm địa' },
     ];
+
+    const SUB_CHIPS_TONG = [
+      { id: 'all', label: 'Tất cả' },
+      { id: 'chinh', label: 'Chính đạo' },
+      { id: 'trung_lap', label: 'Trung lập' },
+      { id: 'ma', label: 'Ma đạo' },
+      { id: 'ta', label: 'Tà đạo' },
+    ];
+
+    const LOAI_TO_CHIP = {
+      kinh_do: 'thanh_tri',
+      thanh: 'thanh_tri',
+      quan_ai: 'thanh_tri',
+      thon: 'thon_tran',
+      tran: 'thon_tran',
+      phuong_thi: 'phuong_thi',
+      tong_mon: 'tong_mon',
+      linh_mach: 'linh_khoang',
+      khoang_mach: 'linh_khoang',
+      bi_canh: 'bi_canh',
+      di_tich: 'bi_canh',
+      nui: 'son_lam',
+      rung: 'son_lam',
+      dong: 'hang_dong',
+      song: 'song_bien',
+      dam: 'song_bien',
+      bien: 'song_bien',
+      dao: 'song_bien',
+      sao_huyet: 'hiem_dia',
+      khu_ta: 'hiem_dia',
+    };
+
+    const LOAI_LABELS = {
+      kinh_do: 'Kinh đô',
+      thanh: 'Thành',
+      quan_ai: 'Quan ải',
+      thon: 'Thôn',
+      tran: 'Trấn',
+      phuong_thi: 'Phường thị',
+      tong_mon: 'Tông môn',
+      linh_mach: 'Linh mạch',
+      khoang_mach: 'Khoáng mạch',
+      bi_canh: 'Bí cảnh',
+      di_tich: 'Di tích',
+      nui: 'Núi',
+      rung: 'Rừng',
+      dong: 'Hang động',
+      song: 'Sông',
+      dam: 'Đầm/Hồ',
+      bien: 'Biển',
+      dao: 'Đảo',
+      sao_huyet: 'Sào huyệt',
+      khu_ta: 'Khu tà',
+      an_si: 'Ẩn sĩ',
+      gia_toc: 'Gia tộc',
+    };
+
+    const CHIP_LABELS = {
+      thanh_tri: 'Thành trì',
+      thon_tran: 'Thôn trấn',
+      phuong_thi: 'Phường thị',
+      tong_mon: 'Tông môn',
+      linh_khoang: 'Linh khoáng',
+      bi_canh: 'Bí cảnh',
+      son_lam: 'Sơn lâm',
+      hang_dong: 'Hang động',
+      song_bien: 'Sông biển',
+      hiem_dia: 'Hiểm địa',
+      khac: 'Khác',
+    };
+
+    const ALIGN_LABELS = {
+      chinh: 'Chính đạo',
+      trung_lap: 'Trung lập',
+      ma: 'Ma đạo',
+      ta: 'Tà đạo',
+    };
+
+    const TIER_LABELS = {
+      dai_tong_mon: 'Đại tông môn',
+      tong_mon: 'Tông môn',
+      mon_phai: 'Môn phái',
+    };
+
+    const PHAI_LABELS = {
+      dan: 'Đan đạo',
+      kiem: 'Kiếm đạo',
+      bang_phap: 'Băng pháp',
+      hoa_phap: 'Hỏa pháp',
+      loi_phap: 'Lôi pháp',
+      ngu_thu: 'Ngự thú',
+      the: 'Thể tu',
+      khi: 'Khí tu',
+      hop_hoan: 'Hợp hoan',
+      phu: 'Phù đạo',
+      khoi_loi: 'Khôi lỗi',
+      am_sat: 'Ám sát',
+      doc: 'Độc cổ',
+      am: 'Âm nhạc',
+      quy: 'Quỷ đạo',
+      phat: 'Phật đạo',
+      ma: 'Ma đạo',
+      tran: 'Trận đạo',
+      thi: 'Thi đạo',
+      nho: 'Nho đạo',
+      phong_phap: 'Phong pháp',
+      tho_phap: 'Thổ pháp',
+      kim_phap: 'Kim pháp',
+      am_phap: 'Ám pháp',
+      moc_phap: 'Mộc pháp',
+      ma_huyet: 'Ma huyết',
+    };
+
+    const HE_LABELS = {
+      kim: 'Kim',
+      moc: 'Mộc',
+      thuy: 'Thủy',
+      hoa: 'Hỏa',
+      tho: 'Thổ',
+      loi: 'Lôi',
+      bang: 'Băng',
+      phong: 'Phong',
+      am: 'Ám',
+    };
+
+    const TINH_CACH_LABELS = {
+      be_quan_toa_mon: 'Bế quan tọa môn',
+      hieu_chien: 'Hiếu chiến',
+      nghiem_khac: 'Nghiêm khắc',
+      khoan_dung: 'Khoan dung',
+      tham_lam: 'Tham lam',
+    };
+
+    const QUOC_GIA_FALLBACK = {
+      dai_viet: 'Đại Việt Cổ Quốc',
+      hoan_thuan: 'Hoan Châu Thuận Hóa',
+      tay_nguyen: 'Đại Ngàn Tây Nguyên',
+      gia_dinh: 'Gia Định Cửu Long',
+      nam_hai: 'Nam Hải Hải Đảo',
+    };
+
+    const REALM_TRAVEL_SPEED = [1, 1, 1.6, 2.5, 10, 24];
+    const REALM_METHOD_NAMES = ['Bộ hành', 'Khinh thân', 'Ngự kiếm', 'Ngự phong', 'Độn quang', 'Súc địa thành thốn'];
+    const REALM_NAMES_VI = ['Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa'];
+    const TRAVEL_YEARS_PER_UNIT = 1 / 80;
+    const TRAVEL_MIN_YEARS = 0.02;
+    const TRAVEL_LI_PER_UNIT = 10;
+    const BOAT_REALM = 2;
+    const SEA_FLIGHT_REALM = 3;
+    const FERRY_YEARS = 0.3;
+    const SEA_SLOW_MULT = 1.5;
 
     const stripVi = (s) => {
       try {
@@ -11973,10 +12141,35 @@
       }
     };
 
+    const fmtLi = (li) => {
+      const n = Math.max(0, Math.round(Number(li) || 0));
+      try { return n.toLocaleString('vi-VN'); } catch { return String(n); }
+    };
+
+    const fmtEta = (years) => {
+      const y = Number(years);
+      if (!Number.isFinite(y) || y <= 0) return 'Đang ở đây';
+      let days = Math.max(1, Math.round(y * 360));
+      if (days >= 360) days = Math.round(days / 30) * 30;
+      const nam = Math.floor(days / 360);
+      const thang = Math.floor((days % 360) / 30);
+      const ngay = days % 30;
+      const parts = [];
+      if (nam > 0) parts.push(`${nam} năm`);
+      if (thang > 0) parts.push(`${thang} tháng`);
+      if (ngay > 0 && nam === 0) parts.push(`${ngay} ngày`);
+      return parts.length ? parts.join(' ') : '1 ngày';
+    };
+
     const ensureStyle = () => {
-      if (document.getElementById('nv-place-finder-style')) return;
-      const st = document.createElement('style');
-      st.id = 'nv-place-finder-style';
+      let st = document.getElementById('nv-place-finder-style');
+      if (st && st.dataset.ver === '1.7.60') return;
+      if (!st) {
+        st = document.createElement('style');
+        st.id = 'nv-place-finder-style';
+        document.head.appendChild(st);
+      }
+      st.dataset.ver = '1.7.60';
       st.textContent = `
         .hud-the-cuc.nv-the-cuc-place-open {
           display: flex !important;
@@ -12016,7 +12209,7 @@
           min-height: 0;
           width: 100%;
           padding: 8px 10px 10px;
-          gap: 7px;
+          gap: 6px;
           box-sizing: border-box;
           overflow: hidden;
         }
@@ -12081,22 +12274,31 @@
           align-items: center;
           justify-content: center;
         }
-        #nv-place-overlay .nv-pf-chips {
+        #nv-place-overlay .nv-pf-chips,
+        #nv-place-overlay .nv-pf-subchips {
           display: flex;
           flex-wrap: wrap;
-          gap: 5px 6px;
+          gap: 4px 5px;
           overflow-x: visible;
-          padding-bottom: 2px;
+          padding-bottom: 1px;
           flex: 0 0 auto;
+        }
+        #nv-place-overlay .nv-pf-subchips {
+          display: none;
+          padding: 2px 0 3px;
+          border-top: 1px dashed rgba(90, 70, 40, 0.22);
+        }
+        #nv-place-overlay .nv-pf-subchips.show {
+          display: flex;
         }
         #nv-place-overlay .nv-pf-chip {
           flex: 0 0 auto;
-          padding: 4px 8px;
+          padding: 3px 7px;
           border: 1px solid var(--vien-trong, rgba(90, 70, 40, 0.32));
           border-radius: 999px;
           background: var(--giay, #f5efe0);
           color: var(--muc, #2b2118);
-          font-size: calc(11.5px * var(--co-chu, 1));
+          font-size: calc(11px * var(--co-chu, 1));
           line-height: 1.25;
           white-space: nowrap;
           cursor: pointer;
@@ -12107,14 +12309,81 @@
           color: #fff;
           font-weight: 600;
         }
+        #nv-place-overlay .nv-pf-subchip {
+          flex: 0 0 auto;
+          padding: 2px 7px;
+          border: 1px solid var(--vien-trong, rgba(90, 70, 40, 0.28));
+          border-radius: 999px;
+          background: transparent;
+          color: var(--muc-nhat, #5c4e3e);
+          font-size: calc(10.5px * var(--co-chu, 1));
+          line-height: 1.25;
+          white-space: nowrap;
+          cursor: pointer;
+        }
+        #nv-place-overlay .nv-pf-subchip.is-active {
+          font-weight: 600;
+          color: #fff;
+          border-color: var(--chu-do, #7a1f1a);
+          background: var(--chu-do, #7a1f1a);
+        }
+        #nv-place-overlay .nv-pf-subchip[data-align="chinh"].is-active {
+          background: #17524f;
+          border-color: #17524f;
+        }
+        #nv-place-overlay .nv-pf-subchip[data-align="trung_lap"].is-active {
+          background: #6b5e4c;
+          border-color: #6b5e4c;
+        }
+        #nv-place-overlay .nv-pf-subchip[data-align="ma"].is-active,
+        #nv-place-overlay .nv-pf-subchip[data-align="ta"].is-active {
+          background: #8e1b2e;
+          border-color: #8e1b2e;
+        }
         #nv-place-overlay .nv-pf-meta {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          gap: 8px;
-          font-size: calc(11.5px * var(--co-chu, 1));
+          flex-wrap: wrap;
+          gap: 4px 8px;
+          font-size: calc(11px * var(--co-chu, 1));
           color: var(--muc-nhat, #6b5e4c);
           flex: 0 0 auto;
+        }
+        #nv-place-overlay .nv-pf-meta-left {
+          display: flex;
+          align-items: center;
+          gap: 6px;
+          min-width: 0;
+          flex-wrap: wrap;
+        }
+        #nv-place-overlay .nv-pf-travel-info {
+          font-size: calc(10.5px * var(--co-chu, 1));
+          opacity: 0.85;
+          white-space: nowrap;
+        }
+        #nv-place-overlay .nv-pf-sort-group {
+          display: inline-flex;
+          align-items: center;
+          gap: 3px;
+          flex: 0 0 auto;
+        }
+        #nv-place-overlay .nv-pf-sort-btn {
+          padding: 2px 6px;
+          border: 1px solid var(--vien-trong, rgba(90, 70, 40, 0.3));
+          border-radius: 4px;
+          background: transparent;
+          color: var(--muc-nhat, #6b5e4c);
+          font-size: calc(10.5px * var(--co-chu, 1));
+          line-height: 1.25;
+          white-space: nowrap;
+          cursor: pointer;
+        }
+        #nv-place-overlay .nv-pf-sort-btn.is-active {
+          border-color: var(--chu-do, #7a1f1a);
+          background: rgba(122, 31, 26, 0.12);
+          color: var(--chu-do, #7a1f1a);
+          font-weight: 600;
         }
         #nv-place-overlay .nv-pf-list {
           flex: 1 1 auto;
@@ -12129,10 +12398,13 @@
           display: flex;
           align-items: center;
           justify-content: space-between;
-          gap: 8px;
+          gap: 6px;
           padding: 6px 8px;
           border-bottom: 1px dashed rgba(90, 70, 40, 0.2);
           box-sizing: border-box;
+        }
+        #nv-place-overlay .nv-pf-row.is-here {
+          background: rgba(23, 82, 79, 0.08);
         }
         #nv-place-overlay .nv-pf-row:last-child {
           border-bottom: 0;
@@ -12143,7 +12415,7 @@
           display: flex;
           flex-direction: column;
           align-items: flex-start;
-          gap: 1px;
+          gap: 2px;
           border: 0;
           padding: 0;
           background: transparent;
@@ -12151,8 +12423,16 @@
           text-align: left;
           cursor: pointer;
         }
+        #nv-place-overlay .nv-pf-title-line {
+          display: flex;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 4px;
+          max-width: 100%;
+          min-width: 0;
+        }
         #nv-place-overlay .nv-pf-name {
-          font-size: calc(13px * var(--co-chu, 1));
+          font-size: calc(12.5px * var(--co-chu, 1));
           font-weight: 600;
           line-height: 1.3;
           color: var(--muc, #2b2118);
@@ -12164,13 +12444,86 @@
         #nv-place-overlay .nv-pf-name-btn:hover .nv-pf-name {
           color: var(--chu-do, #7a1f1a);
         }
+        #nv-place-overlay .nv-pf-badge {
+          display: inline-block;
+          padding: 0px 5px;
+          border-radius: 3px;
+          font-size: calc(9.5px * var(--co-chu, 1));
+          font-weight: 600;
+          line-height: 1.45;
+          white-space: nowrap;
+          border: 1px solid rgba(90, 70, 40, 0.25);
+          background: rgba(90, 70, 40, 0.08);
+          color: var(--muc, #3b2f24);
+        }
+        #nv-place-overlay .nv-pf-badge.align-chinh {
+          color: #17524f;
+          border-color: rgba(23, 82, 79, 0.38);
+          background: rgba(23, 82, 79, 0.1);
+        }
+        #nv-place-overlay .nv-pf-badge.align-trung_lap {
+          color: #6b5e4c;
+          border-color: rgba(107, 94, 76, 0.38);
+          background: rgba(107, 94, 76, 0.1);
+        }
+        #nv-place-overlay .nv-pf-badge.align-ma,
+        #nv-place-overlay .nv-pf-badge.align-ta {
+          color: #8e1b2e;
+          border-color: rgba(142, 27, 46, 0.38);
+          background: rgba(142, 27, 46, 0.1);
+        }
+        #nv-place-overlay .nv-pf-badge.is-destroyed {
+          color: #6e665c;
+          border-color: rgba(110, 102, 92, 0.35);
+          background: rgba(110, 102, 92, 0.12);
+          text-decoration: line-through;
+        }
+        #nv-place-overlay .nv-pf-badge.is-invite {
+          color: #7a4b00;
+          border-color: rgba(176, 118, 12, 0.42);
+          background: rgba(235, 179, 48, 0.18);
+        }
         #nv-place-overlay .nv-pf-sub {
-          font-size: calc(11px * var(--co-chu, 1));
+          font-size: calc(10.8px * var(--co-chu, 1));
+          line-height: 1.3;
           color: var(--muc-nhat, #6b5e4c);
           overflow: hidden;
           text-overflow: ellipsis;
           white-space: nowrap;
           max-width: 100%;
+        }
+        #nv-place-overlay .nv-pf-dist {
+          flex: 0 0 auto;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-end;
+          justify-content: center;
+          gap: 1px;
+          min-width: 58px;
+          max-width: 102px;
+          text-align: right;
+          font-variant-numeric: tabular-nums;
+          line-height: 1.25;
+        }
+        #nv-place-overlay .nv-pf-li {
+          font-size: calc(11px * var(--co-chu, 1));
+          font-weight: 600;
+          color: var(--muc, #2b2118);
+          white-space: nowrap;
+        }
+        #nv-place-overlay .nv-pf-eta {
+          font-size: calc(10px * var(--co-chu, 1));
+          color: var(--muc-nhat, #6b5e4c);
+          white-space: nowrap;
+        }
+        #nv-place-overlay .nv-pf-eta.is-here {
+          color: #17524f;
+          font-weight: 600;
+        }
+        #nv-place-overlay .nv-pf-sea-tag {
+          font-size: calc(9.5px * var(--co-chu, 1));
+          color: #1f5c7a;
+          font-weight: 600;
         }
         .nv-the-cuc-boss-cuon .nv-boss-row {
           display: flex;
@@ -12212,8 +12565,8 @@
         .nv-the-cuc-boss-cuon .ui-map-note-guide,
         #nv-place-overlay .ui-map-note-guide {
           flex: 0 0 auto;
-          width: 30px;
-          height: 30px;
+          width: 28px;
+          height: 28px;
           display: inline-flex;
           align-items: center;
           justify-content: center;
@@ -12248,7 +12601,6 @@
           font-size: calc(12.5px * var(--co-chu, 1));
         }
       `;
-      document.head.appendChild(st);
     };
     ensureStyle();
 
@@ -12267,14 +12619,22 @@
       <div class="nv-pf-card">
         <div class="nv-pf-head">
           <div class="nv-pf-search-wrap">
-            <input type="search" class="nv-pf-search" placeholder="Tìm địa danh (có dấu hoặc không dấu)..." autocomplete="off">
+            <input type="search" class="nv-pf-search" placeholder="Tìm tên, phái, hệ, chính/ma đạo..." autocomplete="off">
             <button type="button" class="nv-pf-clear-q" aria-label="Xóa tìm kiếm">×</button>
           </div>
           <button type="button" class="nv-pf-clear-guide" title="Tắt chỉ đường hiện tại">Tắt chỉ đường</button>
         </div>
         <div class="nv-pf-chips" role="tablist" aria-label="Lọc loại địa điểm"></div>
+        <div class="nv-pf-subchips" role="tablist" aria-label="Lọc đạo phái tông môn"></div>
         <div class="nv-pf-meta">
-          <span class="nv-pf-count">Đang chuẩn bị...</span>
+          <div class="nv-pf-meta-left">
+            <span class="nv-pf-count">Đang chuẩn bị...</span>
+            <span class="nv-pf-travel-info"></span>
+          </div>
+          <div class="nv-pf-sort-group" role="group" aria-label="Sắp xếp">
+            <button type="button" class="nv-pf-sort-btn is-active" data-sort="dist">Gần nhất</button>
+            <button type="button" class="nv-pf-sort-btn" data-sort="name">A → Z</button>
+          </div>
         </div>
         <div class="nv-pf-list"></div>
       </div>
@@ -12284,13 +12644,22 @@
     const clearQBtn = overlay.querySelector('.nv-pf-clear-q');
     const clearGuideBtn = overlay.querySelector('.nv-pf-clear-guide');
     const chipsWrap = overlay.querySelector('.nv-pf-chips');
+    const subChipsWrap = overlay.querySelector('.nv-pf-subchips');
     const countEl = overlay.querySelector('.nv-pf-count');
+    const travelInfoEl = overlay.querySelector('.nv-pf-travel-info');
+    const sortBtns = Array.from(overlay.querySelectorAll('.nv-pf-sort-btn'));
     const listEl = overlay.querySelector('.nv-pf-list');
 
     let cacheKey = '';
+    let distCacheKey = '';
+    let hasTravelOrigin = false;
     let allPlaces = [];
-    let catCounts = { all: 0, thanh: 0, thon: 0, tong_mon: 0, bi_canh: 0, khac: 0 };
+    let placeById = new Map();
+    let catCounts = {};
+    let tongAlignCounts = { all: 0, chinh: 0, trung_lap: 0, ma: 0, ta: 0 };
     let activeCat = 'all';
+    let activeAlign = 'all';
+    let sortMode = 'dist';
     let filteredPlaces = [];
     let visibleLimit = PAGE_STEP;
     let searchTimer = 0;
@@ -12453,23 +12822,78 @@
       }
     };
 
-    const CAT_LABELS = {
-      thanh: 'Thành thị',
-      thon: 'Thôn trấn',
-      tong_mon: 'Tông môn',
-      bi_canh: 'Bí cảnh',
-      khac: 'Địa danh khác',
+    const readTravelProfile = (runObj, api) => {
+      const nv = runObj?.nhanVat || null;
+      const canhGioi = Math.max(0, Number(nv?.canhGioi ?? 0) | 0);
+      let baseSpeed = REALM_TRAVEL_SPEED[canhGioi];
+      let method = REALM_METHOD_NAMES[canhGioi] || '';
+      let realmName = REALM_NAMES_VI[canhGioi] || '';
+      try {
+        const contentRealms = api?.content?.realms || tt?.content?.realms || mod?.realms || null;
+        if (Array.isArray(contentRealms) && contentRealms[canhGioi]) {
+          const rObj = contentRealms[canhGioi];
+          if (Number(rObj.tocDoDiLai) > 0) baseSpeed = Number(rObj.tocDoDiLai);
+          if (!method && rObj.cachDi) method = String(rObj.cachDi);
+          if (!realmName && rObj.ten) realmName = String(rObj.ten);
+        }
+      } catch {}
+      if (!(baseSpeed > 0)) baseSpeed = REALM_TRAVEL_SPEED[REALM_TRAVEL_SPEED.length - 1] || 24;
+      if (!method) method = 'Ngự phong';
+
+      let vehicleId = '';
+      let vehicleSpeed = 0;
+      let vehicleBay = false;
+      try {
+        const eq = nv?.trangBi || nv?.phuongTien || null;
+        const vehSlot = eq?.phuong_tien ?? eq?.di_lai ?? eq?.toa_ky ?? (typeof nv?.phuongTien === 'string' ? nv.phuongTien : null);
+        if (vehSlot) {
+          vehicleId = typeof vehSlot === 'object' ? String(vehSlot.id || vehSlot.itemId || '') : String(vehSlot);
+          const itemDef = (typeof vehSlot === 'object' && vehSlot.di_lai != null)
+            ? vehSlot
+            : (api?.content?.items?.get?.(vehicleId) || tt?.content?.items?.get?.(vehicleId) || null);
+          if (itemDef) {
+            if (Number(itemDef.di_lai) > 0) vehicleSpeed = Number(itemDef.di_lai);
+            if (itemDef.bay) vehicleBay = true;
+            if (vehicleSpeed > baseSpeed && itemDef.ten) method = String(itemDef.ten);
+          }
+        }
+      } catch {}
+
+      const speed = Math.max(baseSpeed, vehicleSpeed);
+      let agility = 0;
+      try {
+        const st = nv?.chiSo || nv?.thuocTinh || null;
+        if (st && Number.isFinite(Number(st.than_phap))) agility = Number(st.than_phap);
+      } catch {}
+      const vh = (n) => (n <= 0 ? n : 100 * Math.log(1 + n / 100));
+      const timeFactor = 1 / (1 + 0.003 * vh(agility));
+      const yearsPerUnit = (TRAVEL_YEARS_PER_UNIT / speed) * timeFactor;
+
+      return {
+        canhGioi,
+        realmName,
+        method,
+        vehicleId,
+        vehicleBay,
+        agility,
+        yearsPerUnit,
+      };
     };
 
-    const classifyPlace = (kindRaw, nameRaw, slotId) => {
-      const k = stripVi(kindRaw);
-      const n = stripVi(nameRaw);
-      const s = stripVi(slotId);
-      if (k.includes('bi_canh') || k.includes('bi canh') || k.includes('dong_phu') || k.includes('di_tich') || n.includes('bi canh') || n.includes('co mo') || n.includes('di tich') || s.includes('bi_canh')) return 'bi_canh';
-      if (k.includes('tong') || k.includes('son_mon') || k.includes('giao') || k.includes('mon_phai') || k.includes('the_luc') || k.includes('gia_toc') || n.includes('tong') || n.includes('mon') || n.includes('phai') || n.includes('vien') || n.includes('coc') || n.includes('cac') || n.includes('dien') || n.includes('cung') || n.includes('gia')) return 'tong_mon';
-      if (k.includes('thanh') || k.includes('kinh') || k.includes('phu') || k.includes('cang') || k.includes('quan') || n.includes('thanh') || n.includes('kinh') || n.includes('do')) return 'thanh';
-      if (k.includes('thon') || k.includes('tran') || k.includes('lang') || k.includes('phuong_thi') || k.includes('cho') || n.includes('thon') || n.includes('tran') || n.includes('lang') || n.includes('cho')) return 'thon';
-      return 'khac';
+    const resolveLoaiExact = (infoObj, sObj, kindRaw) => {
+      const ddLoai = infoObj?.diaDanh?.loai ? String(infoObj.diaDanh.loai).trim() : '';
+      if (ddLoai) return ddLoai;
+      const sLoai = sObj?.diaDanh?.loai ? String(sObj.diaDanh.loai).trim() : '';
+      if (sLoai) return sLoai;
+      const raw = String(kindRaw || '').trim();
+      if (raw) {
+        const cleaned = raw.startsWith('noi.') ? raw.slice(4) : raw;
+        if (LOAI_TO_CHIP[cleaned]) return cleaned;
+        if (cleaned === 'son_thuy') return 'nui';
+      }
+      const fallback = String(sObj?.loai || infoObj?.loai || '').trim();
+      if (fallback && LOAI_TO_CHIP[fallback]) return fallback;
+      return '';
     };
 
     const collectPlaces = () => {
@@ -12491,7 +12915,7 @@
         rawSlots.push({ sid, fallbackObj: fallbackObj || null });
       };
 
-      // 1) Read real runtime map slots from captured env.world.slots (0.3.6d)
+      // 1) Read real runtime map slots from captured env.world.slots (0.3.6f)
       try {
         const slotList = typeof worldObj?.slots === 'function' ? worldObj.slots() : worldObj?.slots;
         if (Array.isArray(slotList)) {
@@ -12527,9 +12951,24 @@
       const nextKey = `${seed}:${mapId}:${rawSlots.length}`;
       if (nextKey === cacheKey && allPlaces.length > 0) return;
       cacheKey = nextKey;
+      distCacheKey = '';
+
+      const nationNames = { ...QUOC_GIA_FALLBACK };
+      try {
+        const qgList = worldObj?.quocGias || worldObj?.nations || null;
+        if (Array.isArray(qgList)) {
+          for (let i = 0; i < qgList.length; i++) {
+            const q = qgList[i];
+            if (q && q.id && (q.ten || q.name)) nationNames[String(q.id)] = String(q.ten || q.name);
+          }
+        }
+      } catch {}
 
       const built = [];
-      const counts = { all: 0, thanh: 0, thon: 0, tong_mon: 0, bi_canh: 0, khac: 0 };
+      const byId = new Map();
+      const counts = { all: 0 };
+      const alignCounts = { all: 0, chinh: 0, trung_lap: 0, ma: 0, ta: 0 };
+
       for (let i = 0; i < rawSlots.length; i++) {
         const { sid, fallbackObj } = rawSlots[i];
         try {
@@ -12539,13 +12978,19 @@
         try {
           if (worldObj && typeof worldObj.info === 'function') infoObj = worldObj.info(sid);
         } catch {}
-        const sObj = fallbackObj || {};
+        let slotObj = null;
+        try {
+          if (worldObj && typeof worldObj.slot === 'function') slotObj = worldObj.slot(sid);
+        } catch {}
+        const sObj = slotObj || fallbackObj || {};
+        if (sObj.an === true) continue;
+
         let label = '';
         try {
           if (typeof api?.placeName === 'function') label = api.placeName(sid) || '';
           else if (typeof tt?.placeName === 'function') label = tt.placeName(sid) || '';
         } catch {}
-        if (!label) label = String(infoObj?.ten || sObj?.name || sObj?.ten || sid);
+        if (!label) label = String(infoObj?.diaDanh?.ten || infoObj?.ten || sObj?.name || sObj?.ten || sid);
         label = String(label).trim();
         if (!label) continue;
 
@@ -12554,31 +12999,233 @@
           if (typeof api?.placeKind === 'function') kindRaw = api.placeKind(sid) || '';
           else if (typeof tt?.placeKind === 'function') kindRaw = tt.placeKind(sid) || '';
         } catch {}
-        if (!kindRaw) kindRaw = String(sObj?.kind || sObj?.loai || infoObj?.loai || '');
 
-        const cat = classifyPlace(kindRaw, label, sid);
-        const catVi = CAT_LABELS[cat] || 'Địa danh khác';
-        const regionName = String(infoObj?.vungTen || infoObj?.nuocTen || infoObj?.theLucTen || sObj?.vungTen || sObj?.nuocTen || '').trim();
-        const regionLabel = regionName ? `${catVi} · ${regionName}` : catVi;
-        built.push({
+        const dd = infoObj?.diaDanh || null;
+        const loai = resolveLoaiExact(infoObj, sObj, kindRaw);
+        const cat = LOAI_TO_CHIP[loai] || 'khac';
+        const subTypeVi = LOAI_LABELS[loai] || CHIP_LABELS[cat] || 'Địa danh';
+
+        const theLucId = String(dd?.the_luc || infoObj?.quocGia?.id || infoObj?.nuoc || sObj?.nuoc || '').trim();
+        const nationVi = String(
+          infoObj?.nuocTen || infoObj?.quocGia?.ten || infoObj?.theLucTen || infoObj?.vungTen ||
+          nationNames[theLucId] || sObj?.nuocTen || sObj?.vungTen || ''
+        ).trim();
+
+        const x = Number.isFinite(Number(sObj.x)) ? Number(sObj.x) : (Number.isFinite(Number(infoObj?.slot?.x)) ? Number(infoObj.slot.x) : NaN);
+        const y = Number.isFinite(Number(sObj.y)) ? Number(sObj.y) : (Number.isFinite(Number(infoObj?.slot?.y)) ? Number(infoObj.slot.y) : NaN);
+        const tho = String(sObj.tho || dd?.tho || infoObj?.slot?.tho || '').trim();
+        const dat = sObj.dat ?? infoObj?.slot?.dat ?? null;
+        let isSeaPoint = false;
+        try {
+          if (worldObj && typeof worldObj.seaPoint === 'function') isSeaPoint = Boolean(worldObj.seaPoint(sid));
+        } catch {}
+
+        const item = {
           slot: sid,
+          ddId: dd?.id ? String(dd.id) : '',
           label,
           cat,
-          region: regionLabel,
-          searchText: stripVi(`${label} ${catVi} ${regionName} ${sid}`),
-        });
+          loai,
+          subTypeVi,
+          nationVi,
+          tho,
+          dat,
+          x,
+          y,
+          isSeaPoint,
+          dist: Infinity,
+          li: 0,
+          years: Infinity,
+          isHere: false,
+          hasFerry: false,
+          crossSea: false,
+          // Tong mon metadata
+          isTong: cat === 'tong_mon',
+          align: '',
+          alignVi: '',
+          tierStatic: '',
+          tierVi: '',
+          phaiVi: '',
+          heVi: '',
+          tinhCachVi: '',
+          tenHan: dd?.ten_han ? String(dd.ten_han) : '',
+          subLine: '',
+          searchText: '',
+        };
+
+        const searchParts = [label, subTypeVi, CHIP_LABELS[cat] || '', nationVi, sid];
+        if (item.tenHan) searchParts.push(item.tenHan);
+
+        if (item.isTong && dd) {
+          item.align = String(dd.chinh_ma || 'trung_lap').trim();
+          item.alignVi = ALIGN_LABELS[item.align] || '';
+          item.tierStatic = String(dd.tang || '').trim();
+          item.tierVi = TIER_LABELS[item.tierStatic] || '';
+          const phaiRaw = String(dd.phai || '').trim();
+          item.phaiVi = PHAI_LABELS[phaiRaw] || (phaiRaw ? phaiRaw.replace(/_/g, ' ') : '');
+          const heArr = Array.isArray(dd.he) ? dd.he : [];
+          item.heVi = heArr.map((h) => HE_LABELS[h] || String(h)).filter(Boolean).join(', ');
+          const tcRaw = String(dd.tinh_cach || '').trim();
+          item.tinhCachVi = TINH_CACH_LABELS[tcRaw] || '';
+
+          const parts = [];
+          if (item.phaiVi) parts.push(item.phaiVi);
+          if (item.heVi) parts.push(`hệ ${item.heVi}`);
+          if (item.tinhCachVi) parts.push(item.tinhCachVi);
+          if (nationVi) parts.push(nationVi);
+          item.subLine = parts.join(' · ') || subTypeVi;
+
+          if (item.alignVi) searchParts.push(item.alignVi);
+          if (item.tierVi) searchParts.push(item.tierVi);
+          if (item.phaiVi) searchParts.push(item.phaiVi);
+          if (item.heVi) searchParts.push(item.heVi);
+          if (item.tinhCachVi) searchParts.push(item.tinhCachVi);
+
+          alignCounts.all++;
+          if (alignCounts[item.align] != null) alignCounts[item.align]++;
+        } else {
+          const parts = [subTypeVi];
+          if (nationVi) parts.push(nationVi);
+          item.subLine = parts.join(' · ');
+        }
+
+        item.searchText = stripVi(searchParts.join(' '));
+        built.push(item);
+        byId.set(sid, item);
         counts.all++;
         counts[cat] = (counts[cat] || 0) + 1;
       }
+
       built.sort((a, b) => a.label.localeCompare(b.label, 'vi'));
       allPlaces = built;
+      placeById = byId;
       catCounts = counts;
+      tongAlignCounts = alignCounts;
+    };
+
+    const updateDistances = () => {
+      const api = getApi();
+      const st = safeState(tt);
+      const runObj = st?.run || null;
+      const worldObj = tt?.__nvLastWorld || api?.world || tt?.world || st?.world || null;
+      const viTri = runObj?.viTri != null ? String(runObj.viTri) : '';
+      const prof = readTravelProfile(runObj, api);
+
+      if (travelInfoEl) {
+        const parts = [];
+        if (prof.method) parts.push(prof.method);
+        if (prof.realmName) parts.push(prof.realmName);
+        travelInfoEl.textContent = viTri ? parts.join(' · ') : '';
+      }
+
+      const nextDistKey = `${viTri}|${prof.canhGioi}|${prof.vehicleId}|${Math.round(prof.agility)}|${allPlaces.length}`;
+      if (nextDistKey === distCacheKey) return;
+      distCacheKey = nextDistKey;
+
+      let originSlot = null;
+      if (viTri) {
+        originSlot = placeById.get(viTri) || null;
+        if (!originSlot || !Number.isFinite(originSlot.x) || !Number.isFinite(originSlot.y)) {
+          try {
+            const rawO = worldObj?.slot?.(viTri);
+            if (rawO && Number.isFinite(Number(rawO.x)) && Number.isFinite(Number(rawO.y))) {
+              originSlot = {
+                slot: viTri,
+                x: Number(rawO.x),
+                y: Number(rawO.y),
+                tho: String(rawO.tho || ''),
+                dat: rawO.dat ?? null,
+                isSeaPoint: Boolean(worldObj?.seaPoint?.(viTri)),
+              };
+            }
+          } catch {}
+        }
+      }
+
+      hasTravelOrigin = Boolean(originSlot && Number.isFinite(originSlot.x) && Number.isFinite(originSlot.y));
+      if (!hasTravelOrigin) {
+        for (let i = 0; i < allPlaces.length; i++) {
+          const p = allPlaces[i];
+          p.dist = Infinity;
+          p.li = 0;
+          p.years = Infinity;
+          p.isHere = false;
+          p.hasFerry = false;
+          p.crossSea = false;
+        }
+        return;
+      }
+
+      const ox = originSlot.x;
+      const oy = originSlot.y;
+      const oTho = originSlot.tho || '';
+      const oDat = originSlot.dat;
+      const oSea = Boolean(originSlot.isSeaPoint);
+      const canSkipFerry = prof.canhGioi >= BOAT_REALM || prof.vehicleBay;
+      const canFlySea = prof.canhGioi >= SEA_FLIGHT_REALM;
+
+      const hasNativeDistLi = typeof api?.game?.distanceLi === 'function';
+      let nativeYearsAll = null;
+      if (typeof api?.game?.travelYearsMany === 'function') {
+        try {
+          nativeYearsAll = api.game.travelYearsMany(allPlaces.map((it) => it.slot));
+        } catch {}
+      }
+
+      for (let i = 0; i < allPlaces.length; i++) {
+        const p = allPlaces[i];
+        if (p.slot === viTri) {
+          p.dist = 0;
+          p.li = 0;
+          p.years = 0;
+          p.isHere = true;
+          p.hasFerry = false;
+          p.crossSea = false;
+          continue;
+        }
+        if (!Number.isFinite(p.x) || !Number.isFinite(p.y)) {
+          p.dist = Infinity;
+          p.li = 0;
+          p.years = Infinity;
+          p.isHere = false;
+          p.hasFerry = false;
+          p.crossSea = false;
+          continue;
+        }
+        const d = Math.hypot(p.x - ox, p.y - oy);
+        let li = d * TRAVEL_LI_PER_UNIT;
+        li = li < 100 ? Math.round(li / 10) * 10 : Math.round(li / 50) * 50;
+        if (hasNativeDistLi) {
+          try {
+            const nl = Number(api.game.distanceLi(p.slot));
+            if (Number.isFinite(nl) && nl >= 0) li = nl;
+          } catch {}
+        }
+        const crossSea = Boolean(oTho && p.tho && oTho !== p.tho);
+        const hasFerry = Boolean(!canSkipFerry && oTho && p.tho && oTho === p.tho && oDat != null && p.dat != null && oDat !== p.dat);
+        const ferryYears = hasFerry ? FERRY_YEARS : 0;
+        const seaFactor = ((oSea || p.isSeaPoint) && !canFlySea) ? SEA_SLOW_MULT : 1;
+        let years = Math.max(TRAVEL_MIN_YEARS, d * prof.yearsPerUnit * seaFactor) + ferryYears;
+        if (nativeYearsAll && nativeYearsAll.has(p.slot)) {
+          const ny = Number(nativeYearsAll.get(p.slot));
+          if (Number.isFinite(ny) && ny >= 0) years = ny;
+        }
+
+        p.dist = d;
+        p.li = li;
+        p.years = years;
+        p.isHere = false;
+        p.hasFerry = hasFerry;
+        p.crossSea = crossSea;
+      }
     };
 
     const renderChips = () => {
       chipsWrap.innerHTML = '';
-      for (let i = 0; i < CHIPS.length; i++) {
-        const c = CHIPS[i];
+      const activeList = CHIPS.slice();
+      if ((catCounts.khac || 0) > 0) activeList.push({ id: 'khac', label: 'Khác' });
+      for (let i = 0; i < activeList.length; i++) {
+        const c = activeList[i];
         const b = document.createElement('button');
         b.type = 'button';
         b.className = 'nv-pf-chip' + (activeCat === c.id ? ' is-active' : '');
@@ -12588,18 +13235,55 @@
         b.textContent = `${c.label} (${catCounts[c.id] || 0})`;
         b.addEventListener('click', () => {
           activeCat = c.id;
+          if (activeCat !== 'tong_mon') activeAlign = 'all';
           visibleLimit = PAGE_STEP;
           applyFilter();
         });
         chipsWrap.appendChild(b);
       }
+
+      if (activeCat === 'tong_mon') {
+        subChipsWrap.classList.add('show');
+        subChipsWrap.innerHTML = '';
+        for (let i = 0; i < SUB_CHIPS_TONG.length; i++) {
+          const sc = SUB_CHIPS_TONG[i];
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'nv-pf-subchip' + (activeAlign === sc.id ? ' is-active' : '');
+          b.dataset.align = sc.id;
+          b.setAttribute('role', 'tab');
+          b.setAttribute('aria-selected', activeAlign === sc.id ? 'true' : 'false');
+          b.textContent = `${sc.label} (${tongAlignCounts[sc.id] || 0})`;
+          b.addEventListener('click', () => {
+            activeAlign = sc.id;
+            visibleLimit = PAGE_STEP;
+            applyFilter();
+          });
+          subChipsWrap.appendChild(b);
+        }
+      } else {
+        subChipsWrap.classList.remove('show');
+        subChipsWrap.innerHTML = '';
+      }
+    };
+
+    const syncSortButtons = () => {
+      for (let i = 0; i < sortBtns.length; i++) {
+        const sb = sortBtns[i];
+        const m = sb.dataset.sort;
+        sb.classList.toggle('is-active', sortMode === m);
+        sb.style.display = (m === 'dist' && !hasTravelOrigin) ? 'none' : '';
+      }
     };
 
     const renderList = () => {
+      const api = getApi();
+      const runObj = safeState(tt)?.run || null;
       const curGuide = readActiveGuideSlot();
       listEl.innerHTML = '';
       countEl.textContent = `Hiển thị ${Math.min(visibleLimit, filteredPlaces.length)} / ${filteredPlaces.length} địa điểm`;
       if (clearGuideBtn) clearGuideBtn.classList.toggle('show', Boolean(curGuide));
+      syncSortButtons();
 
       if (!filteredPlaces.length) {
         const empty = document.createElement('div');
@@ -12610,34 +13294,105 @@
       }
 
       const slice = filteredPlaces.slice(0, visibleLimit);
+
       const frag = document.createDocumentFragment();
       for (let i = 0; i < slice.length; i++) {
         const item = slice[i];
         const row = document.createElement('div');
-        row.className = 'nv-pf-row';
+        row.className = 'nv-pf-row' + (item.isHere ? ' is-here' : '');
 
         const nameBtn = document.createElement('button');
         nameBtn.type = 'button';
         nameBtn.className = 'nv-pf-name-btn';
+
+        const titleLine = document.createElement('span');
+        titleLine.className = 'nv-pf-title-line';
+
         const nm = document.createElement('span');
         nm.className = 'nv-pf-name';
         nm.textContent = item.label;
-        nameBtn.appendChild(nm);
-        if (item.region) {
+        titleLine.appendChild(nm);
+
+        if (item.isTong) {
+          const liveKey = item.ddId || item.slot;
+          const liveTier = runObj?.factionLive?.[liveKey]?.tier || runObj?.factionLive?.[item.slot]?.tier || item.tierStatic;
+          const tierText = TIER_LABELS[liveTier] || item.tierVi;
+          if (tierText) {
+            const tb = document.createElement('span');
+            tb.className = 'nv-pf-badge';
+            tb.textContent = tierText;
+            titleLine.appendChild(tb);
+          }
+          if (item.alignVi) {
+            const ab = document.createElement('span');
+            ab.className = `nv-pf-badge align-${item.align}`;
+            ab.textContent = item.alignVi;
+            titleLine.appendChild(ab);
+          }
+          if (runObj?.noiChon?.[item.slot]?.biDiet) {
+            const db = document.createElement('span');
+            db.className = 'nv-pf-badge is-destroyed';
+            db.textContent = 'Đã diệt';
+            titleLine.appendChild(db);
+          } else if (runObj?.flags?.[`moi_phai.${item.slot}`]) {
+            const ib = document.createElement('span');
+            ib.className = 'nv-pf-badge is-invite';
+            ib.textContent = 'Thư mời';
+            titleLine.appendChild(ib);
+          }
+        }
+
+        nameBtn.appendChild(titleLine);
+
+        if (item.subLine) {
           const sub = document.createElement('span');
           sub.className = 'nv-pf-sub';
-          sub.textContent = item.region;
+          sub.textContent = item.subLine;
           nameBtn.appendChild(sub);
         }
+
         nameBtn.addEventListener('click', () => {
-          const api = getApi();
+          const apiClick = getApi();
           try {
-            if (typeof api?.ui?.showOnMap === 'function') api.ui.showOnMap(item.slot, { label: item.label, guide: false });
+            if (typeof apiClick?.ui?.showOnMap === 'function') apiClick.ui.showOnMap(item.slot, { label: item.label, guide: false });
             else if (typeof tt?.ui?.showOnMap === 'function') tt.ui.showOnMap(item.slot, { label: item.label, guide: false });
           } catch {}
           closePlace();
           try { tt?.__nvClosePlaceTab?.(); } catch {}
         });
+
+        row.appendChild(nameBtn);
+
+        if (hasTravelOrigin) {
+          const distBox = document.createElement('div');
+          distBox.className = 'nv-pf-dist';
+
+          const liEl = document.createElement('span');
+          liEl.className = 'nv-pf-li';
+          const etaEl = document.createElement('span');
+          etaEl.className = 'nv-pf-eta' + (item.isHere ? ' is-here' : '');
+
+          if (item.isHere) {
+            liEl.textContent = '0 dặm';
+            etaEl.textContent = 'Đang ở đây';
+          } else if (Number.isFinite(item.years)) {
+            liEl.textContent = `${fmtLi(item.li)} dặm`;
+            etaEl.textContent = fmtEta(item.years);
+          } else {
+            liEl.textContent = '—';
+            etaEl.textContent = '';
+          }
+
+          distBox.appendChild(liEl);
+          distBox.appendChild(etaEl);
+          if (!item.isHere && (item.crossSea || item.hasFerry)) {
+            const stTag = document.createElement('span');
+            stTag.className = 'nv-pf-sea-tag';
+            stTag.textContent = item.crossSea ? 'Qua biển' : 'Đò ngang';
+            distBox.appendChild(stTag);
+          }
+          row.appendChild(distBox);
+        }
 
         const isOn = Boolean(curGuide && curGuide === item.slot);
         const guideBtn = document.createElement('button');
@@ -12654,7 +13409,6 @@
           toggleGuideFor(item.slot, item.label);
         });
 
-        row.appendChild(nameBtn);
         row.appendChild(guideBtn);
         frag.appendChild(row);
       }
@@ -12677,13 +13431,33 @@
 
     const applyFilter = () => {
       const q = stripVi(searchInput.value);
+      const runObj = safeState(tt)?.run || null;
       const out = [];
       for (let i = 0; i < allPlaces.length; i++) {
         const p = allPlaces[i];
         if (activeCat !== 'all' && p.cat !== activeCat) continue;
-        if (q && !p.searchText.includes(q)) continue;
+        if (activeCat === 'tong_mon' && activeAlign !== 'all' && p.align !== activeAlign) continue;
+        if (q) {
+          const deadMatch = p.isTong && runObj?.noiChon?.[p.slot]?.biDiet && 'da diet'.includes(q);
+          if (!deadMatch && !p.searchText.includes(q)) continue;
+        }
         out.push(p);
       }
+
+      if (sortMode === 'dist' && hasTravelOrigin) {
+        out.sort((a, b) => {
+          if (a.isHere !== b.isHere) return a.isHere ? -1 : 1;
+          const aLi = Number.isFinite(a.dist) ? a.li : Infinity;
+          const bLi = Number.isFinite(b.dist) ? b.li : Infinity;
+          if (aLi !== bLi) return aLi - bLi;
+          if (a.years !== b.years) return a.years - b.years;
+          if (a.dist !== b.dist) return a.dist - b.dist;
+          return a.label.localeCompare(b.label, 'vi');
+        });
+      } else {
+        out.sort((a, b) => a.label.localeCompare(b.label, 'vi'));
+      }
+
       filteredPlaces = out;
       renderChips();
       renderList();
@@ -12723,6 +13497,8 @@
       overlay.classList.add('open');
       visibleLimit = PAGE_STEP;
       collectPlaces();
+      updateDistances();
+      sortMode = hasTravelOrigin ? 'dist' : 'name';
       applyFilter();
     };
     if (tt && typeof tt === 'object') {
@@ -12732,6 +13508,16 @@
         close: closePlace,
         isOpen: () => overlay.classList.contains('open'),
       };
+    }
+
+    for (let i = 0; i < sortBtns.length; i++) {
+      sortBtns[i].addEventListener('click', () => {
+        const m = sortBtns[i].dataset.sort;
+        if (m === 'dist' && !hasTravelOrigin) return;
+        sortMode = m;
+        visibleLimit = PAGE_STEP;
+        applyFilter();
+      });
     }
 
     searchInput.addEventListener('input', () => {

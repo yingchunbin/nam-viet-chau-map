@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.59-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.60-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -40,7 +40,7 @@ Sau khi cài bằng đường dẫn này, mỗi khi có phiên bản mới bạn
 
 ## Kế thừa trò chơi & bản cập nhật gốc
 
-Bản **`v1.7.59`** tương thích đầy đủ với trò chơi gốc **`0.3.6f`**, bổ sung tab **Địa Danh** để tra cứu nhanh địa điểm và cắm/tắt chỉ đường ngay trên bản đồ, đồng thời đồng bộ trọn vẹn các nội dung Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới sang đất Nam Việt.
+Bản **`v1.7.60`** tương thích đầy đủ với trò chơi gốc **`0.3.6f`**, bổ sung tab **Địa Danh** để tra cứu nhanh địa điểm và cắm/tắt chỉ đường ngay trên bản đồ, đồng thời đồng bộ trọn vẹn các nội dung Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới sang đất Nam Việt.
 
 ---
 
@@ -153,7 +153,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 - **7 chiến trường đồng thời, đội hình `25 vs 25` & Xếp hạng:** Từ `v1.7.9`, chia **7 chiến trường đồng thời theo đúng đại cảnh giới** (*Trúc Cơ, Kết Đan, Nguyên Anh, Hóa Thần, Luyện Hư, Hợp Thể, Đại Thừa* — không tính tiểu cảnh giới), tự xếp người chơi và đối thủ vào đúng bậc. Mỗi chiến trường đủ **25 đấu 25** (ưu tiên người chơi cùng đại cảnh giới và **NPC bản đồ** thật, thiếu chỗ tự bổ sung **Tu sĩ dự bị (Bot)** cùng đại cảnh giới). **Bảng xếp hạng tách riêng theo từng đại cảnh giới** (tối đa **20 vị trí** kèm huy hiệu *Thưởng Đầu*), có thanh chuyển nhanh **7 cảnh giới** và mặc định mở đúng cảnh giới của nhân vật.
 - **Thưởng & Quân Nhu Doanh:** Phát **Điểm Chiến Trường** theo hạng (`300 / 220 / 170 / 110 / 50`) cùng **`30` điểm thưởng** cho phe thắng trận. Dùng điểm đổi **49 bảo vật độc quyền** từ **Trúc Cơ đến Đại Thừa** ngay tại **Quân Nhu Doanh** (không bày bán, không rơi và không đấu giá ở bên ngoài).
 
-### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.59`)
+### 10. Tóm tắt nhanh theo từng giai đoạn phiên bản (`v1.0.x` → `v1.7.60`)
 
 | Giai đoạn | Điểm nhấn chính cho người chơi |
 | :--- | :--- |
@@ -200,6 +200,7 @@ Tóm gọn các hoạt động chính tại **Nam Việt Châu** theo từng ch�
 | **`v1.7.58`** | Đồng bộ chỉ đường của **Mục Dã Lão Nhân**, **Sơn Hà Tàng Bảo Đồ**, thanh theo dõi nổi và tab **Địa Danh** với chỉ đường gốc của game `0.3.6d` — tắt ở đâu cũng gỡ sạch một lượt, bỏ lớp đường nét đứt vẽ riêng. |
 | **`v1.7.57`** | Thêm tab **Địa Danh** ngay cạnh Bách Bảo Giám: tra cứu địa điểm có dấu/không dấu, lọc 6 nhóm, bấm tên xem bản đồ, bật/tắt chỉ đường và nút *Tắt chỉ đường* nhanh; bổ sung 3 dòng tiểu sử nhân vật. |
 | **`v1.7.59`** | Tương thích đầy đủ bản game **`0.3.6f`**, hết cảnh báo sau khi cập nhật game; giữ nguyên đầy đủ hiển thị thời gian của lựa chọn sự kiện và cảnh báo nguy cơ khi đột phá. |
+| **`v1.7.60`** | Nâng cấp tab **Địa Danh**: 11 nhóm phân loại chuẩn xác (bỏ *Địa danh khác*), hiển thị chi tiết **Tông môn** (đạo phái, cấp bậc, phái tu, hệ, tính cách) có lọc con & tìm không dấu, kèm quãng đường (dặm), thời gian di chuyển và tự động xếp gần nhất lên đầu. |
 
 ---
 
