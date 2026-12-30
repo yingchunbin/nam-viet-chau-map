@@ -1,3 +1,9 @@
+## v1.7.58 (2026-12-30)
+
+- **Đồng bộ 100% tính năng chỉ đường với game gốc `0.3.6d`**: hợp nhất chỉ đường của **Mục Dã Lão Nhân (Thiên Cơ Lệnh)**, **Sơn Hà Tàng Bảo Đồ**, **thanh theo dõi nổi**, **Boss Hoàng Kim** và tab **Địa Danh** về chung một nguồn duy nhất với mũi tên & thẻ **Tình trạng** gốc của game — tắt ở bất kỳ đâu cũng gỡ sạch một lượt.
+- **Loại bỏ đường nét đứt vẽ riêng**: tắt lớp vẽ `nam_viet_nav_route_layer` trùng lặp để bản đồ nhẹ mượt hơn và không bị lệch tuyến chỉ đường.
+- **Tương thích lưu cũ**: không xóa dữ liệu `thienCoLenh`/`tangBaoDo`, chỉ dọn `navRoute` cũ khi bật hoặc tắt chỉ đường.
+
 ## v1.7.57 (2026-12-30)
 
 - **Thêm tính năng Tra Địa Điểm (tab `Địa Danh`)**: đặt ngay cạnh **Bách Bảo Giám**, cho phép tìm kiếm nhanh mọi địa danh (có dấu hoặc không dấu), lọc theo 6 nhóm (`Tất cả`, `Thành thị`, `Thôn trấn`, `Tông môn`, `Bí cảnh`, `Địa danh khác`), xem vị trí trên bản đồ, bật/tắt chỉ đường từng địa điểm và tắt chỉ đường nhanh ngay trên đầu bảng.

@@ -587,9 +587,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.57',
+      version: 'v1.7.58',
       date: '2026-12-30',
       open: true,
+      items: [
+        'Đồng bộ chỉ đường của Mục Dã Lão Nhân, Sơn Hà Tàng Bảo Đồ, thanh theo dõi nổi và Boss Hoàng Kim với chỉ đường gốc của game, tắt ở đâu cũng gỡ sạch một lượt.',
+        'Dùng chung mũi tên và thẻ Tình trạng gốc của game 0.3.6d, loại bỏ đường nét đứt vẽ riêng để bản đồ gọn nhẹ và không còn lệch trạng thái.'
+      ]
+    },
+    {
+      version: 'v1.7.57',
+      date: '2026-12-30',
+      open: false,
       items: [
         'Thêm mục Địa Danh ngay cạnh Bách Bảo Giám: tra cứu nhanh mọi thành thị, thôn trấn, tông môn và bí cảnh trên đất Nam Việt (hỗ trợ gõ không dấu).',
         'Hỗ trợ bấm tên địa điểm để xem ngay trên bản đồ, kèm nút chỉ đường và nút tắt chỉ đường nhanh ngay trên đầu bảng.',
@@ -12154,6 +12163,44 @@
           white-space: nowrap;
           max-width: 100%;
         }
+        .nv-the-cuc-boss-cuon .nv-boss-row {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+        }
+        .nv-the-cuc-boss-cuon .nv-boss-info {
+          display: flex;
+          flex-direction: column;
+          min-width: 0;
+          flex: 1;
+          background: transparent;
+          border: 0;
+          padding: 0;
+          color: inherit;
+          text-align: left;
+          font: inherit;
+          cursor: pointer;
+        }
+        .nv-the-cuc-boss-cuon .nv-boss-info:hover .ten b {
+          text-decoration: underline;
+        }
+        .nv-the-cuc-boss-cuon .nv-boss-guide-bar {
+          display: flex;
+          justify-content: flex-end;
+          margin-bottom: 6px;
+        }
+        .nv-the-cuc-boss-cuon .nv-boss-clear-guide {
+          font: inherit;
+          font-size: 12px;
+          padding: 4px 10px;
+          border-radius: 6px;
+          border: 1px solid rgba(163, 29, 29, 0.45);
+          background: rgba(163, 29, 29, 0.08);
+          color: #8f2424;
+          cursor: pointer;
+        }
+        .nv-the-cuc-boss-cuon .ui-map-note-guide,
         #nv-place-overlay .ui-map-note-guide {
           flex: 0 0 auto;
           width: 30px;
@@ -12167,6 +12214,7 @@
           color: var(--muc-nhat, #6b5e4c);
           cursor: pointer;
         }
+        .nv-the-cuc-boss-cuon .ui-map-note-guide.is-on,
         #nv-place-overlay .ui-map-note-guide.is-on {
           border-color: var(--chu-do, #7a1f1a);
           background: var(--chu-do, #7a1f1a);
@@ -12237,69 +12285,149 @@
     let filteredPlaces = [];
     let visibleLimit = PAGE_STEP;
     let searchTimer = 0;
-    let activeGuideSlot = null;
-
     const getApi = () => (typeof globalThis !== 'undefined' && globalThis.tuTien) ? globalThis.tuTien : tt;
 
-    const getUiStore = () => {
-      try {
-        const api = getApi();
-        return api?.uiStore || tt?.uiStore || (typeof globalThis !== 'undefined' ? globalThis.uiStore : null) || null;
-      } catch {
-        return null;
-      }
-    };
+    const ensureNvGuide = () => {
+      if (tt && tt.__nvGuide) return tt.__nvGuide;
+      const listeners = new Set();
+      let nvActiveGuideSlot = null;
+      let nvActiveGuideLabel = '';
 
-    const readActiveGuideSlot = () => {
-      try {
-        const store = getUiStore();
-        const stGuide = store?.getState?.()?.guide?.slot;
-        if (stGuide != null && stGuide !== '') return String(stGuide);
-        const api = getApi();
-        const uiGuide = api?.ui?.guide?.slot ?? tt?.ui?.guide?.slot ?? safeState(tt)?.ui?.guide?.slot ?? null;
-        if (uiGuide != null && uiGuide !== '') return String(uiGuide);
-      } catch {}
-      return activeGuideSlot ? String(activeGuideSlot) : null;
-    };
-
-    const clearGuideState = () => {
-      const cur = readActiveGuideSlot();
-      activeGuideSlot = null;
-      const store = getUiStore();
-      const api = getApi();
-      let cleared = false;
-      try {
-        if (typeof store?.setState === 'function') {
-          store.setState({ guide: null });
-          cleared = true;
-        }
-      } catch {}
-      if (!cleared) {
+      const nvGetUiStore = () => {
         try {
-          if (typeof api?.ui?.clearGuide === 'function') api.ui.clearGuide();
-          else if (typeof api?.ui?.toggleGuide === 'function' && cur) api.ui.toggleGuide(cur);
+          const api = getApi();
+          return api?.uiStore || tt?.uiStore || (typeof globalThis !== 'undefined' ? globalThis.uiStore : null) || null;
+        } catch {
+          return null;
+        }
+      };
+
+      const nvNotify = () => {
+        for (const fn of listeners) {
+          try { fn(); } catch {}
+        }
+      };
+
+      const nvClearLegacyNav = (runArg) => {
+        try {
+          const run = runArg || safeState(getApi())?.run || safeState(tt)?.run;
+          const nvMod = run?.modData?.nam_viet;
+          if (nvMod?.thienCoLenh) nvMod.thienCoLenh.navRoute = null;
+          if (nvMod?.tangBaoDo) nvMod.tangBaoDo.navRoute = null;
         } catch {}
-      }
-      syncGuideVisuals();
+        try { tt?.__nvClearNavRouteGraphics?.(); } catch {}
+        try { (getApi()?.map ?? tt?.map)?.requestRender?.(); } catch {}
+      };
+
+      const nvGetGuideSlot = () => {
+        try {
+          const store = nvGetUiStore();
+          const stGuide = store?.getState?.()?.guide?.slot;
+          if (stGuide != null && stGuide !== '') return String(stGuide);
+          const api = getApi();
+          const uiGuide = api?.ui?.guide?.slot ?? tt?.ui?.guide?.slot ?? safeState(api)?.ui?.guide?.slot ?? null;
+          if (uiGuide != null && uiGuide !== '') return String(uiGuide);
+        } catch {}
+        return nvActiveGuideSlot ? String(nvActiveGuideSlot) : null;
+      };
+
+      const nvGetGuideLabel = () => {
+        try {
+          const store = nvGetUiStore();
+          const stLabel = store?.getState?.()?.guide?.label;
+          if (stLabel) return String(stLabel);
+        } catch {}
+        return nvActiveGuideLabel || '';
+      };
+
+      const nvClearGuide = (runArg) => {
+        const cur = nvGetGuideSlot();
+        nvActiveGuideSlot = null;
+        nvActiveGuideLabel = '';
+        const store = nvGetUiStore();
+        const api = getApi();
+        let cleared = false;
+        try {
+          if (typeof store?.setState === 'function') {
+            store.setState({ guide: null });
+            cleared = true;
+          }
+        } catch {}
+        if (!cleared) {
+          try {
+            if (typeof api?.ui?.clearGuide === 'function') api.ui.clearGuide();
+            else if (typeof api?.ui?.toggleGuide === 'function' && cur) api.ui.toggleGuide(cur);
+          } catch {}
+        }
+        nvClearLegacyNav(runArg);
+        nvNotify();
+        return false;
+      };
+
+      const nvSetGuide = (slot, label, runArg) => {
+        if (!slot && slot !== 0) return false;
+        const sid = String(slot);
+        const text = String(label || sid);
+        nvClearLegacyNav(runArg);
+        nvActiveGuideSlot = sid;
+        nvActiveGuideLabel = text;
+        const api = getApi();
+        let ok = false;
+        try {
+          if (typeof api?.ui?.showOnMap === 'function') {
+            api.ui.showOnMap(sid, { label: text, guide: true });
+            ok = true;
+          } else if (typeof tt?.ui?.showOnMap === 'function') {
+            tt.ui.showOnMap(sid, { label: text, guide: true });
+            ok = true;
+          }
+        } catch {}
+        nvNotify();
+        return ok;
+      };
+
+      const nvToggleGuide = (slot, label, runArg) => {
+        if (!slot && slot !== 0) return false;
+        const cur = nvGetGuideSlot();
+        if (cur && cur === String(slot)) return nvClearGuide(runArg);
+        return nvSetGuide(slot, label, runArg);
+      };
+
+      const nvSubscribe = (fn) => {
+        if (typeof fn !== 'function') return () => {};
+        listeners.add(fn);
+        return () => listeners.delete(fn);
+      };
+
+      const helper = {
+        getUiStore: nvGetUiStore,
+        getGuideSlot: nvGetGuideSlot,
+        getGuideLabel: nvGetGuideLabel,
+        setGuide: nvSetGuide,
+        clearGuide: nvClearGuide,
+        toggleGuide: nvToggleGuide,
+        subscribe: nvSubscribe,
+        notify: nvNotify,
+        navigateSvg: NAVIGATE_SVG,
+      };
+      if (tt && typeof tt === 'object') tt.__nvGuide = helper;
+      if (typeof globalThis !== 'undefined') globalThis.__nvGuide = helper;
+      return helper;
     };
 
-    const toggleGuideFor = (slot, label) => {
-      const cur = readActiveGuideSlot();
-      if (cur && cur === String(slot)) {
-        clearGuideState();
-        return;
-      }
-      activeGuideSlot = String(slot);
-      const api = getApi();
-      try {
-        if (typeof api?.ui?.showOnMap === 'function') {
-          api.ui.showOnMap(slot, { label, guide: true });
-        } else if (typeof tt?.ui?.showOnMap === 'function') {
-          tt.ui.showOnMap(slot, { label, guide: true });
-        }
-      } catch {}
+    const nvGuide = ensureNvGuide();
+    const readActiveGuideSlot = () => nvGuide.getGuideSlot();
+    const clearGuideState = () => {
+      nvGuide.clearGuide();
       syncGuideVisuals();
     };
+    const toggleGuideFor = (slot, label) => {
+      nvGuide.toggleGuide(slot, label);
+      syncGuideVisuals();
+    };
+    nvGuide.subscribe(() => {
+      try { syncGuideVisuals(); } catch {}
+    });
 
     const syncGuideVisuals = () => {
       const cur = readActiveGuideSlot();
@@ -20716,12 +20844,13 @@ const createTrackCSystems = (tt) => {
       const targetSlotId = args?.targetSlotId ?? q?.targetSlotId;
       if (!targetSlotId) return 'khong_tick';
       const destPlaceName = args?.targetPlaceName || (targetSlotId === q?.targetSlotId ? (q?.targetPlaceName ?? '') : '');
-      const route = computeSafeNavRoute(tt, run, targetSlotId, destPlaceName);
-      if (route) {
-        tc.navRoute = route;
-        addJournal(run, `[Thiên Cơ Lệnh] Đã chỉ đường an toàn tới ${route.targetPlaceName} (${route.path.length} chặng).`);
+      const label = destPlaceName || targetSlotId;
+      const g = tt?.__nvGuide;
+      const ok = g ? g.setGuide(targetSlotId, label, run) : false;
+      if (ok) {
+        addJournal(run, `[Thiên Cơ Lệnh] Đã chỉ đường tới ${label}.`);
       } else {
-        addJournal(run, `[Thiên Cơ Lệnh] Chưa thể chỉ đường tới ${destPlaceName || targetSlotId} (bị chặn bởi tuyến biển hoặc cấm địa).`);
+        addJournal(run, `[Thiên Cơ Lệnh] Chưa thể chỉ đường tới ${label}.`);
       }
       return 'khong_tick';
     });
@@ -20729,8 +20858,11 @@ const createTrackCSystems = (tt) => {
     mod.addAction('thien_co_clear_nav', (ctx) => {
       const run = ctx?.run;
       if (!run) return 'khong_tick';
-      const tc = ensureThienCoState(run);
-      if (tc) delete tc.navRoute;
+      if (tt?.__nvGuide) tt.__nvGuide.clearGuide(run);
+      else {
+        const tc = ensureThienCoState(run);
+        if (tc) tc.navRoute = null;
+      }
       return 'khong_tick';
     });
 
@@ -21505,12 +21637,12 @@ const createTrackCSystems = (tt) => {
           tb.activeTarget.mapItemId = id;
           tb.activeTarget.tier = tier;
         }
-        const route = computeSafeNavRoute(tt, run, tb.activeTarget.slotId, tb.activeTarget.placeName ?? '');
-        if (route) {
-          tb.navRoute = route;
-          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${fmtTbTok(id)}: đã dẫn đường tới ${route.targetPlaceName} (${route.path.length} chặng). Tới nơi dùng lại để khai quật.`);
+        const tbLabel = tb.activeTarget.placeName || tb.activeTarget.slotId;
+        const ok = tt?.__nvGuide ? tt.__nvGuide.setGuide(tb.activeTarget.slotId, tbLabel, run) : false;
+        if (ok) {
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${fmtTbTok(id)}: đã chỉ đường tới ${tbLabel}. Tới nơi dùng lại để khai quật.`);
         } else {
-          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${fmtTbTok(id)}: tọa độ kho báu tại ${tb.activeTarget.placeName}. Di chuyển tới đó rồi dùng lại để khai quật.`);
+          addJournal(run, `[Sơn Hà Tàng Bảo Đồ] ${fmtTbTok(id)}: tọa độ kho báu tại ${tbLabel}. Di chuyển tới đó rồi dùng lại để khai quật.`);
         }
         try { tt.__nvMucDaNative?.syncMapTracker?.(run); } catch {}
         return 'khong_tick';
@@ -21523,12 +21655,12 @@ const createTrackCSystems = (tt) => {
       if (!run) return 'khong_tick';
       const tb = ensureTreasureState(run);
       if (!tb?.activeTarget?.slotId) return 'khong_tick';
-      const route = computeSafeNavRoute(tt, run, tb.activeTarget.slotId, tb.activeTarget.placeName ?? '');
-      if (route) {
-        tb.navRoute = route;
-        addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Đã chỉ đường tới ${route.targetPlaceName} (${route.path.length} chặng).`);
+      const tbLabel = tb.activeTarget.placeName || tb.activeTarget.slotId;
+      const ok = tt?.__nvGuide ? tt.__nvGuide.setGuide(tb.activeTarget.slotId, tbLabel, run) : false;
+      if (ok) {
+        addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Đã chỉ đường tới ${tbLabel}.`);
       } else {
-        addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Chưa thể chỉ đường tới ${tb.activeTarget.placeName || tb.activeTarget.slotId}.`);
+        addJournal(run, `[Sơn Hà Tàng Bảo Đồ] Chưa thể chỉ đường tới ${tbLabel}.`);
       }
       return 'khong_tick';
     });
@@ -21536,8 +21668,11 @@ const createTrackCSystems = (tt) => {
     mod.addAction('tang_bao_do_clear_nav', (ctx) => {
       const run = ctx?.run;
       if (!run) return 'khong_tick';
-      const tb = ensureTreasureState(run);
-      if (tb) delete tb.navRoute;
+      if (tt?.__nvGuide) tt.__nvGuide.clearGuide(run);
+      else {
+        const tb = ensureTreasureState(run);
+        if (tb) tb.navRoute = null;
+      }
       return 'khong_tick';
     });
 
@@ -21823,7 +21958,9 @@ const createTrackCSystems = (tt) => {
             const mapIds = TRACK_C_CONFIG.treasureMap.validMapItemIds ?? [TRACK_C_CONFIG.treasureMap.fullMapItemId];
             const hasFull = mapIds.some((id) => (nv.tuiDo?.[id] ?? 0) > 0);
             const atTarget = Boolean(tb?.activeTarget && run.viTri === tb.activeTarget.slotId);
-            const isVisible = Boolean(hasFull && (atTarget || tb?.navRoute?.targetSlotId));
+            const activeGuide = (ttApi ?? tt)?.__nvGuide?.getGuideSlot?.() ?? tt?.__nvGuide?.getGuideSlot?.() ?? null;
+            const isNavigating = Boolean(tb?.activeTarget?.slotId && ((activeGuide && String(activeGuide) === String(tb.activeTarget.slotId)) || (tb?.navRoute?.targetSlotId && tb.navRoute.targetSlotId === tb.activeTarget.slotId)));
+            const isVisible = Boolean(hasFull && (atTarget || isNavigating || tb?.activeTarget?.slotId));
             if (!isVisible) {
               if (lastPlaceKey !== 'hidden') {
                 lastPlaceKey = 'hidden';
@@ -21833,7 +21970,6 @@ const createTrackCSystems = (tt) => {
               return;
             }
             syncPlaceDetailsVisibility(el, true, atTarget);
-            const isNavigating = Boolean(tb?.navRoute?.targetSlotId && tb.navRoute.targetSlotId === tb?.activeTarget?.slotId);
             const pityCount = Math.max(0, Math.floor(Number(tb?.pityCount ?? 0)) || 0);
             const nextKey = `${hasFull}:${atTarget}:${tb?.activeTarget?.slotId ?? ''}:${run.viTri ?? ''}:${isNavigating}:${pityCount}`;
             if (nextKey === lastPlaceKey && el.childElementCount > 0) return;
@@ -21903,7 +22039,24 @@ const createTrackCSystems = (tt) => {
           let cachedTcNav = null;
           let cachedTbNav = null;
 
+          const mapApiClear = ttApi?.map ?? tt?.map;
+          const clearLayerGraphics = () => {
+            if (disposed || g.destroyed || layer.destroyed) return;
+            try {
+              g.clear();
+              mapApiClear?.requestRender?.();
+            } catch {}
+          };
+          if (tt && typeof tt === 'object') tt.__nvClearNavRouteGraphics = clearLayerGraphics;
+          clearLayerGraphics();
+
           const drawRoute = () => {
+            // 1.7.58: Đã đồng bộ sang mũi tên & thẻ Tình trạng gốc của game 0.3.6d (uiStore.guide)
+            if (lastDrawKey !== 'disabled') {
+              lastDrawKey = 'disabled';
+              clearLayerGraphics();
+            }
+            return;
             if (disposed || g.destroyed || layer.destroyed) return;
             const st = safeState(ttApi ?? tt);
             const run = st?.run;
@@ -22490,7 +22643,8 @@ const createTrackCSystems = (tt) => {
       const tokenId = TRACK_C_CONFIG.thienCoLenh.tokenItemId;
       const tokens = nv.tuiDo?.[tokenId] ?? 0;
       const ready = isQuestLiveReady(run, nv, q);
-      const isNav = Boolean(tc?.navRoute?.targetSlotId && q?.targetSlotId && tc.navRoute.targetSlotId === q.targetSlotId);
+      const activeGuide = tt?.__nvGuide?.getGuideSlot?.() ?? null;
+      const isNav = Boolean(q?.targetSlotId && ((activeGuide && String(activeGuide) === String(q.targetSlotId)) || (tc?.navRoute?.targetSlotId && tc.navRoute.targetSlotId === q.targetSlotId)));
       return { tc, q, tokens, tokenId, ready, isNav };
     };
     const doChoice = (env, active, idx) => {
@@ -22684,13 +22838,14 @@ const createTrackCSystems = (tt) => {
       }
       if (idx === 103 && q && q.targetSlotId) {
         if (isNav) {
-          delete tc.navRoute;
+          if (tt?.__nvGuide) tt.__nvGuide.clearGuide(run);
+          else tc.navRoute = null;
           syncMapTracker(run);
           return;
         }
-        const route = computeSafeNavRoute(tt, run, q.targetSlotId, q.targetPlaceName ?? '');
-        if (route) {
-          tc.navRoute = route;
+        const targetLabel = q.targetPlaceName || q.targetSlotId;
+        const ok = tt?.__nvGuide ? tt.__nvGuide.setGuide(q.targetSlotId, targetLabel, run) : false;
+        if (ok) {
           active.__nvClosed = true;
           active.done = true;
           delete run.active;
@@ -22699,9 +22854,8 @@ const createTrackCSystems = (tt) => {
           delete run.subPlace;
           syncPortraitDom(false);
           syncMapTracker(run);
-          try { tt.map?.requestRender?.(); } catch {}
         } else {
-          pushTranscript(active, 'result', `Chưa thể vẽ đường tới ${q.targetPlaceName || q.targetSlotId} (vướng biển hoặc cấm địa).`);
+          pushTranscript(active, 'result', `Chưa thể chỉ đường tới ${targetLabel}.`);
         }
         return;
       }
@@ -22709,7 +22863,8 @@ const createTrackCSystems = (tt) => {
         pushTranscript(active, 'choice', 'Hủy lệnh này');
         const oldTitle = q.title;
         delete tc.activeQuest;
-        delete tc.navRoute;
+        if (tt?.__nvGuide) tt.__nvGuide.clearGuide(run);
+        else tc.navRoute = null;
         tc.streak = 0;
         tc.rerollsUsed = 0;
         pushTranscript(active, 'result', `Đã hủy lệnh "${oldTitle}". Chuỗi nhiệm vụ đặt lại về 0.`);
@@ -23115,7 +23270,8 @@ const createTrackCSystems = (tt) => {
       const tc = run?.modData?.nam_viet?.thienCoLenh;
       const tb = run?.modData?.nam_viet?.tangBaoDo;
       const q = tc?.activeQuest || null;
-      const hasNav = Boolean(tc?.navRoute?.targetSlotId || tb?.navRoute?.targetSlotId);
+      const activeGuide = tt?.__nvGuide?.getGuideSlot?.() ?? null;
+      const hasNav = Boolean(activeGuide || tc?.navRoute?.targetSlotId || tb?.navRoute?.targetSlotId);
       if (!q && !hasNav) {
         if (el) el.hidden = true;
         return;
@@ -23171,12 +23327,19 @@ const createTrackCSystems = (tt) => {
         btn.addEventListener('click', (e) => {
           e.stopPropagation();
           const curRun = safeState(tt)?.run;
-          const curTc = curRun?.modData?.nam_viet?.thienCoLenh;
-          const curTb = curRun?.modData?.nam_viet?.tangBaoDo;
-          if (curTc) delete curTc.navRoute;
-          if (curTb) delete curTb.navRoute;
+          const g = tt?.__nvGuide;
+          const curGuide = g?.getGuideSlot?.() ?? null;
+          if (curGuide) {
+            g.clearGuide(curRun);
+          } else {
+            const curQ = curRun?.modData?.nam_viet?.thienCoLenh?.activeQuest;
+            if (curQ?.targetSlotId && g) {
+              g.toggleGuide(curQ.targetSlotId, curQ.targetPlaceName || curQ.title || curQ.targetSlotId, curRun);
+            } else if (g) {
+              g.clearGuide(curRun);
+            }
+          }
           syncMapTrackerNow(curRun);
-          try { tt.map?.requestRender?.(); } catch {}
         });
         el.appendChild(row);
         el.appendChild(btn);
@@ -23206,11 +23369,15 @@ const createTrackCSystems = (tt) => {
         if (tEl) tEl.textContent = String(q.title || 'Thiên Cơ Lệnh');
         if (pEl) pEl.textContent = ready ? '✓ Sẵn sàng nộp' : prog;
       } else {
-        const navName = tc?.navRoute?.targetPlaceName || tb?.navRoute?.targetPlaceName || 'Chỉ đường';
+        const navName = tt?.__nvGuide?.getGuideLabel?.() || tc?.navRoute?.targetPlaceName || tb?.navRoute?.targetPlaceName || 'Chỉ đường';
         if (tEl) tEl.textContent = `Chỉ đường: ${navName}`;
         if (pEl) pEl.textContent = '';
       }
-      if (btn) btn.style.display = hasNav ? '' : 'none';
+      if (btn) {
+        const canStartGuide = Boolean(q?.targetSlotId);
+        btn.style.display = (hasNav || canStartGuide) ? '' : 'none';
+        btn.textContent = hasNav ? 'Tắt chỉ đường' : 'Chỉ đường';
+      }
       el.hidden = false;
       if (typeof requestAnimationFrame === 'function') {
         requestAnimationFrame(positionMapTracker);
@@ -27694,6 +27861,7 @@ try {
             panel.appendChild(bossList);
           }
           bossList.style.display = '';
+          const curBossGuide = tt?.__nvGuide?.getGuideSlot?.() ?? null;
           const bossListSig = bosses.map((b) => `${b.enemyId}@${b.slotId}`).join(',');
           if (bossList.dataset.nvSig !== bossListSig) {
             bossList.dataset.nvSig = bossListSig;
@@ -27704,9 +27872,31 @@ try {
               empty.textContent = 'Hiện chưa có Boss Hoàng Kim nào xuất thế.';
               bossList.appendChild(empty);
             } else {
+              const guideBar = document.createElement('div');
+              guideBar.className = 'nv-boss-guide-bar';
+              guideBar.style.display = curBossGuide ? 'flex' : 'none';
+              const clearBtn = document.createElement('button');
+              clearBtn.type = 'button';
+              clearBtn.className = 'nv-boss-clear-guide';
+              clearBtn.textContent = 'Tắt chỉ đường';
+              clearBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                try { tt?.__nvGuide?.clearGuide?.(); } catch {}
+              });
+              guideBar.appendChild(clearBtn);
+              bossList.appendChild(guideBar);
+
+              const navSvg = tt?.__nvGuide?.navigateSvg
+                || '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>';
               for (const b of bosses) {
                 const row = document.createElement('div');
-                row.className = 'hud-the-cuc-dong';
+                row.className = 'hud-the-cuc-dong nv-boss-row';
+                const bossSlot = b.slotId != null && b.slotId !== '' ? String(b.slotId) : '';
+                const bossLabel = b.diaDanhTen ? `${b.ten} (${b.diaDanhTen})` : b.ten;
+
+                const infoBtn = document.createElement('button');
+                infoBtn.type = 'button';
+                infoBtn.className = 'nv-boss-info';
                 const ten = document.createElement('span');
                 ten.className = 'ten';
                 const strong = document.createElement('b');
@@ -27717,11 +27907,52 @@ try {
                 loc.textContent = b.vungTen
                   ? `Xuất hiện tại ${b.diaDanhTen}, vùng ${b.vungTen}`
                   : `Xuất hiện tại ${b.diaDanhTen}`;
-                row.appendChild(ten);
-                row.appendChild(loc);
+                infoBtn.appendChild(ten);
+                infoBtn.appendChild(loc);
+                if (bossSlot) {
+                  infoBtn.title = 'Xem vị trí Boss trên bản đồ';
+                  infoBtn.addEventListener('click', () => {
+                    const api = (typeof globalThis !== 'undefined' && globalThis.tuTien) ? globalThis.tuTien : tt;
+                    try {
+                      if (typeof api?.ui?.showOnMap === 'function') api.ui.showOnMap(bossSlot, { label: bossLabel, guide: false });
+                      else if (typeof tt?.ui?.showOnMap === 'function') tt.ui.showOnMap(bossSlot, { label: bossLabel, guide: false });
+                    } catch {}
+                  });
+                }
+                row.appendChild(infoBtn);
+
+                if (bossSlot) {
+                  const isOn = Boolean(curBossGuide && curBossGuide === bossSlot);
+                  const guideBtn = document.createElement('button');
+                  guideBtn.type = 'button';
+                  guideBtn.className = 'ui-map-note-guide' + (isOn ? ' is-on' : '');
+                  guideBtn.dataset.slot = bossSlot;
+                  guideBtn.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+                  const tip = isOn ? 'Bỏ chỉ đường' : 'Chỉ đường tới Boss';
+                  guideBtn.title = tip;
+                  guideBtn.setAttribute('aria-label', tip);
+                  guideBtn.innerHTML = navSvg;
+                  guideBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    try { tt?.__nvGuide?.toggleGuide?.(bossSlot, bossLabel); } catch {}
+                  });
+                  row.appendChild(guideBtn);
+                }
                 bossList.appendChild(row);
               }
             }
+          }
+          const bossGuideBar = bossList.querySelector('.nv-boss-guide-bar');
+          if (bossGuideBar) bossGuideBar.style.display = curBossGuide ? 'flex' : 'none';
+          const bossGuideBtns = bossList.querySelectorAll('.ui-map-note-guide');
+          for (let i = 0; i < bossGuideBtns.length; i++) {
+            const gb = bossGuideBtns[i];
+            const isOn = Boolean(curBossGuide && gb.dataset.slot === curBossGuide);
+            gb.classList.toggle('is-on', isOn);
+            gb.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+            const tip = isOn ? 'Bỏ chỉ đường' : 'Chỉ đường tới Boss';
+            gb.title = tip;
+            gb.setAttribute('aria-label', tip);
           }
         } else if (theCucTab === 'codex' && codexOverlay) {
           panel.classList.add('nv-the-cuc-codex-open');
@@ -27777,6 +28008,7 @@ try {
         nvObsCallbacks.theCuc = syncTheCucBossTab;
         ensureSharedObserver();
         tt.subscribe?.(scheduleTheCucSync);
+        try { tt?.__nvGuide?.subscribe?.(scheduleTheCucSync); } catch {}
         syncTheCucBossTab();
       };
       if (document.readyState === 'loading') {
