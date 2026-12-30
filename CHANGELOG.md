@@ -1,3 +1,9 @@
+## v1.7.57 (2026-12-30)
+
+- **Thêm tính năng Tra Địa Điểm (tab `Địa Danh`)**: đặt ngay cạnh **Bách Bảo Giám**, cho phép tìm kiếm nhanh mọi địa danh (có dấu hoặc không dấu), lọc theo 6 nhóm (`Tất cả`, `Thành thị`, `Thôn trấn`, `Tông môn`, `Bí cảnh`, `Địa danh khác`), xem vị trí trên bản đồ, bật/tắt chỉ đường từng địa điểm và tắt chỉ đường nhanh ngay trên đầu bảng.
+- **Tối ưu mượt trên điện thoại**: chỉ tải tối đa 60 dòng mỗi lượt kèm nút *Xem thêm*, lọc mượt không giật lag.
+- **Bổ sung tiểu sử nhân vật**: thêm 3 dòng ghi chép còn thiếu cho **Cố Tẫn**, **Mộ Dung Triệt** và **Phụ Sơn Lão Nhân** để tương thích sạch với bản game `0.3.6d`.
+
 ## v1.7.56 (2026-12-30)
 
 - **Tương thích đầy đủ bản game `0.3.6d`**: kiểm chứng và đồng bộ an toàn toàn bộ phần mở rộng Nam Việt với bản cập nhật `0.3.6d` của trò chơi gốc.
