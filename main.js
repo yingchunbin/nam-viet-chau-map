@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.56',
+      date: '2026-12-30',
+      open: true,
+      items: [
+        'Cập nhật tương thích đầy đủ với bản game mới nhất 0.3.6d.',
+        'Đảm bảo mọi tính năng mở rộng trên đất Nam Việt vận hành ổn định, mượt mà cùng các cập nhật mới của trò chơi gốc.',
+        'Gia cố thêm lớp bảo vệ an toàn giúp hạn chế lỗi vặt khi trò chơi tiếp tục nâng cấp về sau.'
+      ]
+    },
+    {
       version: 'v1.7.55',
       date: '2026-12-29',
-      open: true,
+      open: false,
       items: [
         'Đồng bộ trọn vẹn nội dung Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới của bản 0.3.6a sang đất Nam Việt.',
         'Sửa lỗi một số nhiệm vụ và sự kiện thế giới vẫn gọi tên nước hoặc tông môn cũ.',
@@ -12433,8 +12443,8 @@
 
     if (typeof mod.patch === 'function') {
       try {
-        mod.patch('core/balance/combat', 'uyApSteps', (orig) => () => {
-          const base = typeof orig === 'function' ? orig() : null;
+        mod.patch('core/balance/combat', 'uyApSteps', (orig) => (...rest) => {
+          const base = typeof orig === 'function' ? orig(...rest) : null;
           if (!Array.isArray(base) || base.length === 0) return [...UY_AP_STEPS];
           const out = [...base];
           if (out.length === 24) out[23] = UY_AP_STEPS[23];
@@ -12445,17 +12455,17 @@
         });
       } catch {}
       try {
-        mod.patch('core/combat/tables', 'uyAp', (orig) => (e, n) => {
+        mod.patch('core/combat/tables', 'uyAp', (orig) => (e, n, ...rest) => {
           const a = Math.max(0, Math.floor(e ?? 0));
           const b = Math.max(0, Math.floor(n ?? 0));
           if (a <= 23 && b <= 23 && typeof orig === 'function') {
-            return orig(e, n);
+            return orig(e, n, ...rest);
           }
           const lo = Math.min(a, b);
           const hi = Math.max(a, b);
           let t = 1;
           if (lo < 23 && typeof orig === 'function') {
-            const basePart = orig(23, lo);
+            const basePart = orig(23, lo, ...rest);
             t *= basePart * basePart;
           }
           for (let i = Math.max(23, lo); i < hi; i++) {
@@ -23072,10 +23082,10 @@ const installReadyCorePatches = (tt, mod) => {
 
       (() => {
         const mult = { 6: 2.5, 7: 5.5, 8: 12 };
-        const wrapLtg = (orig) => (realm) => {
+        const wrapLtg = (orig) => (realm, ...rest) => {
           const r = Math.floor(realm ?? 0);
-          if (r < 6) return orig(realm);
-          return Math.round(orig(5) * (mult[r] ?? 12));
+          if (r < 6) return orig(realm, ...rest);
+          return Math.round(orig(5, ...rest) * (mult[r] ?? 12));
         };
         try {
           if (typeof mod?.patch === 'function') {
@@ -25869,30 +25879,36 @@ try {
 
     if (typeof mod.patch === 'function') {
       let khuonCuaCg = null;
-      mod.patch('core/character/kinh_mach', 'khuonCua', (orig) => (content, nv, ...rest) => {
-        const prev = khuonCuaCg;
-        khuonCuaCg = nv?.canhGioi ?? null;
-        try {
-          return orig(content, nv, ...rest);
-        } finally {
-          khuonCuaCg = prev;
-        }
-      });
+      try {
+        mod.patch('core/character/kinh_mach', 'khuonCua', (orig) => (content, nv, ...rest) => {
+          const prev = khuonCuaCg;
+          khuonCuaCg = nv?.canhGioi ?? null;
+          try {
+            return orig(content, nv, ...rest);
+          } finally {
+            khuonCuaCg = prev;
+          }
+        });
+      } catch {}
 
-      mod.patch('core/character/kinh_mach', 'docKhuon', (orig) => (tc, ...rest) => {
-        const base = orig(tc, ...rest);
-        const cg = khuonCuaCg ?? safeState(tt)?.run?.nhanVat?.canhGioi ?? 0;
-        if (cg < 6) return base;
-        return expandKhuon(base, tc);
-      });
+      try {
+        mod.patch('core/character/kinh_mach', 'docKhuon', (orig) => (tc, ...rest) => {
+          const base = orig(tc, ...rest);
+          const cg = khuonCuaCg ?? safeState(tt)?.run?.nhanVat?.canhGioi ?? 0;
+          if (cg < 6) return base;
+          return expandKhuon(base, tc);
+        });
+      } catch {}
 
-      mod.patch('core/character/kinh_mach', 'vungMoToiDa', (orig) => (nv, ...rest) => {
-        const origVal = orig(nv, ...rest);
-        if (origVal < 0) return origVal;
-        const cg = nv?.canhGioi ?? 0;
-        if (cg >= 6) return Math.max(origVal, cg);
-        return origVal;
-      });
+      try {
+        mod.patch('core/character/kinh_mach', 'vungMoToiDa', (orig) => (nv, ...rest) => {
+          const origVal = orig(nv, ...rest);
+          if (origVal < 0) return origVal;
+          const cg = nv?.canhGioi ?? 0;
+          if (cg >= 6) return Math.max(origVal, cg);
+          return origVal;
+        });
+      } catch {}
     }
 
     tt.on('breakthrough', (ev) => {

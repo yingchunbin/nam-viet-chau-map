@@ -1,3 +1,8 @@
+## v1.7.56 (2026-12-30)
+
+- **Tương thích đầy đủ bản game `0.3.6d`**: kiểm chứng và đồng bộ an toàn toàn bộ phần mở rộng Nam Việt với bản cập nhật `0.3.6d` của trò chơi gốc.
+- **Gia cố độ ổn định**: bảo vệ thêm các điểm kết nối cũ với trò chơi gốc và chuyển tiếp đầy đủ tham số để hạn chế lỗi phát sinh khi game tiếp tục nâng cấp.
+
 ## v1.7.55 (2026-12-29)
 
 - **Đồng bộ trọn vẹn nội dung mới của bản game `0.3.6a` sang đất Nam Việt**: Thiên Môn, hiệp ước, thú triều, miếu thần, rùa thần và các kết cục mới hoạt động liền mạch với bản đồ, quốc gia và tông môn Nam Việt.
