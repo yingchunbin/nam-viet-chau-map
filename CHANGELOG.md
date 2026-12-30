@@ -1,3 +1,8 @@
+## v1.7.59 (2026-12-30)
+
+- **Tương thích đầy đủ bản game `0.3.6f`**: đồng bộ lại phiên bản và kiểm chứng sạch toàn bộ kết nối với trò chơi gốc, loại bỏ hoàn toàn cảnh báo sau khi cập nhật game.
+- **Giữ trọn thông tin mới của bản `0.3.6f`**: bảo toàn đầy đủ hiển thị thời gian của từng lựa chọn sự kiện và cảnh báo nguy cơ khi đột phá.
+
 ## v1.7.58 (2026-12-30)
 
 - **Đồng bộ 100% tính năng chỉ đường với game gốc `0.3.6d`**: hợp nhất chỉ đường của **Mục Dã Lão Nhân (Thiên Cơ Lệnh)**, **Sơn Hà Tàng Bảo Đồ**, **thanh theo dõi nổi**, **Boss Hoàng Kim** và tab **Địa Danh** về chung một nguồn duy nhất với mũi tên & thẻ **Tình trạng** gốc của game — tắt ở bất kỳ đâu cũng gỡ sạch một lượt.

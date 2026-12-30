@@ -587,9 +587,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.58',
+      version: 'v1.7.59',
       date: '2026-12-30',
       open: true,
+      items: [
+        'Tương thích đầy đủ với bản cập nhật mới nhất của trò chơi (0.3.6f), hết sạch cảnh báo sau khi cập nhật.',
+        'Giữ nguyên đầy đủ hiển thị thời gian của các lựa chọn sự kiện và cảnh báo nguy cơ khi đột phá.'
+      ]
+    },
+    {
+      version: 'v1.7.58',
+      date: '2026-12-30',
+      open: false,
       items: [
         'Đồng bộ chỉ đường của Mục Dã Lão Nhân, Sơn Hà Tàng Bảo Đồ, thanh theo dõi nổi và Boss Hoàng Kim với chỉ đường gốc của game, tắt ở đâu cũng gỡ sạch một lượt.',
         'Dùng chung mũi tên và thẻ Tình trạng gốc của game 0.3.6d, loại bỏ đường nét đứt vẽ riêng để bản đồ gọn nhẹ và không còn lệch trạng thái.'
