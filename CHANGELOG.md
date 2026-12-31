@@ -1,3 +1,9 @@
+## v1.7.61 (2026-12-31)
+
+- **Tối ưu vùng xuất phát an toàn cho cả chơi mới lẫn luân hồi chuyển thế (toàn bộ 24 xuất thân)**: hạ trần xuất phát từ `2.5` xuống `1.5` (ưu tiên `<= 1.0`) và ưu tiên các thôn trấn có `0` tử địa trong vòng `350 dặm` (phương án dự phòng chọn nơi ít tử địa nhất trong `500 dặm`).
+- **Tạo vòng đệm an toàn quanh 45 trấn khởi đầu đất liền** (mỗi quốc gia đất liền `dai_viet`, `gia_dinh`, `hoan_thuan`, `tay_nguyen` chọn tối đa 12 trấn sạch nhất): hạ nhẹ `capNen` của các ô kề cận (trong `350 dặm` nếu `orig < 5.5` về `<= 0.9 / 1.4`; trong `350–500 dặm` nếu `orig <= 3.5` về `<= 1.4`) để tránh tình trạng vừa sinh ra đã bị bao vây bởi chấm tử địa.
+- **Giữ nguyên 100% thử thách giữa/cuối game & chế độ Khó**: toàn bộ `493/493` mốc `cap >= 6.0`, `Bí cảnh`, `sao_huyet`, `khu_ta`, `dao`, `bien`, `Boss Hoàng Kim`, `Thiên Kiếp`, vùng hải đảo `nam_hai`, cùng quy tắc 50% khởi đầu hiểm địa của chế độ `hardcore`/`oneLife` đều giữ nguyên 100%.
+
 ## v1.7.60 (2026-12-30)
 
 - **Nâng cấp toàn diện tab `Địa Danh`**: đọc trực tiếp loại địa danh gốc (`diaDanh.loai`) thay cho so khớp chuỗi mờ, chia rõ **11 nhóm chuẩn xác** (`Tất cả`, `Thành trì`, `Thôn trấn`, `Phường thị`, `Tông môn`, `Linh khoáng`, `Bí cảnh`, `Sơn lâm`, `Hang động`, `Sông biển`, `Hiểm địa`), loại bỏ hoàn toàn nhóm *Địa danh khác* mơ hồ.

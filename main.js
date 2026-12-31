@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
+      version: 'v1.7.61',
+      date: '2026-12-31',
+      open: true,
+      items: [
+        'Tối ưu vùng xuất phát an toàn cho cả mạng chơi mới lẫn luân hồi chuyển thế (áp dụng cho toàn bộ 24 xuất thân): ưu tiên đưa người chơi về các thôn trấn có vùng quanh an toàn và ít tử địa hơn hẳn.',
+        'Hạ bớt độ nguy hiểm ở vòng lân cận quanh các trấn khởi đầu lớn trên đất liền để tân thủ và người chơi vừa luân hồi dễ dàng bước ra khám phá, tránh tình trạng vừa mở mắt đã bị bao vây bởi các chấm tử địa.',
+        'Giữ nguyên 100% độ thử thách của Bí cảnh, hang ổ, khu tà, hải đảo Nam Hải và toàn bộ vùng cảnh giới cao về giữa/cuối game; chế độ Khó/Một mạng vẫn giữ nguyên trải nghiệm gốc.'
+      ]
+    },
+    {
       version: 'v1.7.60',
       date: '2026-12-30',
-      open: true,
+      open: false,
       items: [
         'Nâng cấp toàn diện mục Địa Danh: chia rõ 11 nhóm chuẩn xác (Thành trì, Thôn trấn, Phường thị, Tông môn, Linh khoáng, Bí cảnh, Sơn lâm, Hang động, Sông biển, Hiểm địa), bỏ hoàn toàn nhóm "Địa danh khác" mơ hồ.',
         'Mỗi địa danh hiển thị đúng loại chi tiết (Kinh đô, Quan ải, Linh mạch, Hang động, Đầm/Hồ, Biển, Đảo...) kèm quãng đường (dặm) và thời gian di chuyển ước tính theo cảnh giới, phương tiện và thân pháp, tự động sắp xếp gần nhất lên đầu.',
@@ -25438,10 +25448,24 @@ const installReadyCorePatches = (tt, mod) => {
       return undefined;
     });
 
-    // --- Fix 6b: Kế thừa cơ chế Đạo lộ gốc, chỉ chặn ngoại lệ quá trần của Nam Việt (nam_hai / hải đảo / tử địa > 2.5) ---
+    // --- Fix 6b (v1.7.61): Hybrid Safe Starter Ring Clamp (45 hubs) & tightened spawn hooks ---
     const START_SETTLEMENT_KINDS = new Set(['thon', 'tran', 'thanh', 'kinh_do']);
     const START_FORBIDDEN_KINDS = new Set(['sao_huyet', 'khu_ta', 'bi_canh', 'dao', 'bien']);
-    const NV_START_CAP_CEILING = 2.5;
+    const NV_SAFE_RING_MAINLAND = ['dai_viet', 'gia_dinh', 'hoan_thuan', 'tay_nguyen'];
+    const NV_SAFE_RING_HUBS_PER_COUNTRY = 12;
+    const NV_SAFE_RING_INNER_R = 35; // 350 dặm
+    const NV_SAFE_RING_CORE_R = 25;  // 250 dặm
+    const NV_SAFE_RING_OUTER_R = 50; // 500 dặm
+    const NV_SAFE_RING_HARD_CAP = 5.5;
+    const NV_SAFE_RING_OUTER_MAX_ORIG = 3.5;
+    const NV_SAFE_RING_CORE_TARGET = 0.9;
+    const NV_SAFE_RING_MID_TARGET = 1.4;
+    const NV_START_CAP_CEILING = 1.5;
+    const NV_START_CAP_PREFERRED = 1.0;
+    const NV_SAFE_RINGS_APPLIED = new WeakSet();
+    const NV_SAFE_HUB_IDS_BY_WORLD = new WeakMap();
+
+    const isHardcoreStartMode = (difficulty) => difficulty === 'hardcore' || difficulty === 'oneLife';
 
     const startRngPick = (rng, arr) => {
       if (!arr || arr.length === 0) return null;
@@ -25498,6 +25522,131 @@ const installReadyCorePatches = (tt, mod) => {
       return false;
     };
 
+    const ensureSafeStarterRings = (env) => {
+      const world = env?.world;
+      if (!world || typeof world !== 'object') return null;
+      if (NV_SAFE_RINGS_APPLIED.has(world)) return NV_SAFE_HUB_IDS_BY_WORLD.get(world) || null;
+      const slots = world.slots;
+      if (!Array.isArray(slots) || slots.length === 0) return null;
+      NV_SAFE_RINGS_APPLIED.add(world);
+      const hubIds = new Set();
+      try {
+        const vis = slots.filter((s) => s && !s.an && typeof s.x === 'number' && typeof s.y === 'number');
+        const records = vis.map((s) => {
+          const info = typeof world.info === 'function' ? world.info(s.id) : null;
+          const dd = info?.diaDanh || null;
+          const loai = dd?.loai ?? s.loai ?? '';
+          const qg = dd?.the_luc ?? info?.quocGia ?? info?.theLuc ?? s.quocGia ?? s.the_luc ?? '';
+          const cap = Number(s.cap_nen ?? info?.capNen ?? dd?.cap_nen ?? 0);
+          const origCap = Number.isFinite(cap) ? cap : 0;
+          const sea = isIsolatedSeaStart(env, s);
+          const prot = qg === 'nam_hai' || dd?.the_luc === 'nam_hai' || START_FORBIDDEN_KINDS.has(loai);
+          return { s, dd, loai, qg, origCap, sea, prot };
+        });
+
+        const tuDia50 = new Map();
+        for (let i = 0; i < records.length; i++) {
+          const a = records[i];
+          if (a.sea || !START_SETTLEMENT_KINDS.has(a.loai) || a.origCap > NV_START_CAP_PREFERRED) continue;
+          let count = 0;
+          for (let j = 0; j < records.length; j++) {
+            if (i === j) continue;
+            const b = records[j];
+            if (b.origCap <= NV_START_CAP_CEILING) continue;
+            const dx = a.s.x - b.s.x;
+            const dy = a.s.y - b.s.y;
+            if (dx * dx + dy * dy <= NV_SAFE_RING_OUTER_R * NV_SAFE_RING_OUTER_R) count++;
+          }
+          tuDia50.set(a.s.id, count);
+        }
+
+        const hubs = [];
+        for (const qg of NV_SAFE_RING_MAINLAND) {
+          const cands = records.filter((r) => r.qg === qg && !r.sea && START_SETTLEMENT_KINDS.has(r.loai) && r.origCap <= NV_START_CAP_PREFERRED);
+          cands.sort((a, b) => (tuDia50.get(a.s.id) - tuDia50.get(b.s.id))
+            || (a.origCap - b.origCap)
+            || String(a.s.id).localeCompare(String(b.s.id)));
+          const picked = cands.slice(0, NV_SAFE_RING_HUBS_PER_COUNTRY);
+          for (const p of picked) {
+            hubs.push(p);
+            hubIds.add(p.s.id);
+          }
+        }
+
+        const clampTargets = new Map();
+        for (const h of hubs) {
+          for (const b of records) {
+            if (b.prot || b.origCap >= NV_SAFE_RING_HARD_CAP) continue;
+            const d = Math.hypot(h.s.x - b.s.x, h.s.y - b.s.y);
+            let target = null;
+            if (d <= NV_SAFE_RING_INNER_R) {
+              target = (d <= NV_SAFE_RING_CORE_R || START_SETTLEMENT_KINDS.has(b.loai))
+                ? NV_SAFE_RING_CORE_TARGET
+                : NV_SAFE_RING_MID_TARGET;
+            } else if (d <= NV_SAFE_RING_OUTER_R && b.origCap <= NV_SAFE_RING_OUTER_MAX_ORIG) {
+              target = NV_SAFE_RING_MID_TARGET;
+            }
+            if (target !== null && b.origCap > target) {
+              const prev = clampTargets.has(b.s.id) ? clampTargets.get(b.s.id) : b.origCap;
+              if (target < prev) clampTargets.set(b.s.id, target);
+            }
+          }
+        }
+
+        if (clampTargets.size > 0) {
+          const infoCache = world.infoCache && typeof world.infoCache.delete === 'function' ? world.infoCache : null;
+          for (const r of records) {
+            const target = clampTargets.get(r.s.id);
+            if (target === undefined || target >= r.origCap) continue;
+            r.s.cap_nen = target;
+            if (infoCache) infoCache.delete(r.s.id);
+          }
+        }
+      } catch (err) {
+        console.warn('[NV-spawn] ensureSafeStarterRings error:', err);
+      }
+      NV_SAFE_HUB_IDS_BY_WORLD.set(world, hubIds);
+      return hubIds;
+    };
+
+    const countTuDiaNeighbors = (env, slot, radius, threshold = NV_START_CAP_CEILING) => {
+      const world = env?.world;
+      const slots = world?.slots;
+      if (!slot || !Array.isArray(slots) || typeof slot.x !== 'number' || typeof slot.y !== 'number') return 0;
+      const r2 = radius * radius;
+      let count = 0;
+      for (let i = 0; i < slots.length; i++) {
+        const other = slots[i];
+        if (!other || other.an || other.id === slot.id) continue;
+        if (typeof other.x !== 'number' || typeof other.y !== 'number') continue;
+        const dx = slot.x - other.x;
+        const dy = slot.y - other.y;
+        if (dx * dx + dy * dy > r2) continue;
+        if (getStartSlotCap(env, other) > threshold) count++;
+      }
+      return count;
+    };
+
+    const selectSafestNeighborhood = (env, pool) => {
+      if (!Array.isArray(pool) || pool.length <= 1) return pool || [];
+      const scored = pool.map((sl) => ({
+        sl,
+        c35: countTuDiaNeighbors(env, sl, NV_SAFE_RING_INNER_R, NV_START_CAP_CEILING),
+        c50: countTuDiaNeighbors(env, sl, NV_SAFE_RING_OUTER_R, NV_START_CAP_CEILING),
+        cap: getStartSlotCap(env, sl)
+      }));
+      const zero35 = scored.filter((x) => x.c35 === 0);
+      if (zero35.length > 0) {
+        const min50 = Math.min(...zero35.map((x) => x.c50));
+        const best50 = zero35.filter((x) => x.c50 === min50);
+        return (best50.length > 0 ? best50 : zero35).map((x) => x.sl);
+      }
+      const min35 = Math.min(...scored.map((x) => x.c35));
+      const tied35 = scored.filter((x) => x.c35 === min35);
+      const min50 = Math.min(...tied35.map((x) => x.c50));
+      return tied35.filter((x) => x.c50 === min50).map((x) => x.sl);
+    };
+
     const isSectStartOrigin = (env, originId) => {
       if (!originId) return false;
       const oid = String(originId);
@@ -25511,7 +25660,8 @@ const installReadyCorePatches = (tt, mod) => {
       return false;
     };
 
-    const pickOutlierFallbackPool = (env, allSlots, targetCountry, originId) => {
+    const pickOutlierFallbackPool = (env, allSlots, targetCountry, originId, recentIds) => {
+      const hubIds = ensureSafeStarterRings(env) || new Set();
       const sectOrigin = isSectStartOrigin(env, originId);
       const isMainlandClean = (s) => s && !s.an && s.dia_danh
         && !isIsolatedSeaStart(env, s)
@@ -25521,6 +25671,11 @@ const installReadyCorePatches = (tt, mod) => {
         return START_SETTLEMENT_KINDS.has(loai) || (sectOrigin && loai === 'tong_mon');
       };
       const hasOriginTag = (s) => originId && Array.isArray(s.xuat_phat) && s.xuat_phat.includes(originId);
+      const filterNotRecent = (arr) => {
+        if (!recentIds || recentIds.length === 0 || arr.length <= 1) return arr;
+        const fresh = arr.filter((s) => !recentIds.includes(s.id));
+        return fresh.length > 0 ? fresh : arr;
+      };
 
       const scoped = (targetCountry && targetCountry !== 'nam_hai')
         ? allSlots.filter((s) => isMainlandClean(s) && getStartSlotCountry(env, s) === targetCountry)
@@ -25529,49 +25684,78 @@ const installReadyCorePatches = (tt, mod) => {
 
       const tryTiers = (base) => {
         if (!base || base.length === 0) return [];
-        const p1 = base.filter((s) => hasOriginTag(s) && isAllowedLoai(s) && getStartSlotCap(env, s) <= 1.5);
-        if (p1.length > 0) return p1;
-        const p2 = base.filter((s) => isAllowedLoai(s) && getStartSlotCap(env, s) <= 1.5);
-        if (p2.length > 0) return p2;
-        const p3 = base.filter((s) => isAllowedLoai(s) && getStartSlotCap(env, s) <= NV_START_CAP_CEILING);
-        if (p3.length > 0) return p3;
-        const p4 = base.filter((s) => START_SETTLEMENT_KINDS.has(getStartSlotLoai(env, s)) && getStartSlotCap(env, s) <= NV_START_CAP_CEILING);
-        if (p4.length > 0) return p4;
+        const pHub = base.filter((s) => hubIds.has(s.id) && getStartSlotCap(env, s) <= NV_START_CAP_PREFERRED);
+        if (pHub.length > 0) return filterNotRecent(selectSafestNeighborhood(env, pHub));
+        const p0 = base.filter((s) => hasOriginTag(s) && isAllowedLoai(s) && getStartSlotCap(env, s) <= NV_START_CAP_PREFERRED);
+        if (p0.length > 0) return filterNotRecent(selectSafestNeighborhood(env, p0));
+        const p1 = base.filter((s) => isAllowedLoai(s) && getStartSlotCap(env, s) <= NV_START_CAP_PREFERRED);
+        if (p1.length > 0) return filterNotRecent(selectSafestNeighborhood(env, p1));
+        const p2 = base.filter((s) => isAllowedLoai(s) && getStartSlotCap(env, s) <= NV_START_CAP_CEILING);
+        if (p2.length > 0) return filterNotRecent(selectSafestNeighborhood(env, p2));
+        const p3 = base.filter((s) => START_SETTLEMENT_KINDS.has(getStartSlotLoai(env, s)) && getStartSlotCap(env, s) <= NV_START_CAP_CEILING);
+        if (p3.length > 0) return filterNotRecent(selectSafestNeighborhood(env, p3));
         return [];
       };
 
       let pool = tryTiers(scoped);
       if (pool.length === 0) pool = tryTiers(global);
       if (pool.length === 0) {
-        pool = global
+        pool = filterNotRecent(global
           .filter((s) => getStartSlotCap(env, s) <= NV_START_CAP_CEILING)
           .sort((a, b) => getStartSlotCap(env, a) - getStartSlotCap(env, b))
-          .slice(0, 12);
+          .slice(0, 12));
       }
       return pool;
     };
 
+    patchCore('core/encounter/danger_level', 'gapOf', (orig) => (env, ...rest) => {
+      ensureSafeStarterRings(env);
+      return orig(env, ...rest);
+    });
+    patchCore('core/encounter/danger_level', 'shownBaseLevel', (orig) => (env, ...rest) => {
+      ensureSafeStarterRings(env);
+      return orig(env, ...rest);
+    });
+
     patchCore('core/kernel/run', 'startCandidates', (orig) => (env, originId, meta, ...rest) => {
+      ensureSafeStarterRings(env);
       const base = orig(env, originId, meta, ...rest);
       if (!Array.isArray(base) || base.length === 0) return base;
       const clean = base.filter((sl) => !isIsolatedSeaStart(env, sl) && !isForbiddenStartKind(env, sl));
-      return clean.length > 0 ? clean : base;
+      const pool = clean.length > 0 ? clean : base;
+      const capped = pool.filter((sl) => getStartSlotCap(env, sl) <= NV_START_CAP_CEILING);
+      return capped.length > 0 ? capped : pool;
     });
 
-    // Giữ nguyên byStartRisk của game gốc để mọi bản cập nhật Đạo lộ sau đều tự kế thừa.
+    // Giữ nguyên hợp đồng hardcore/oneLife (50% deadly start); non-hardcore (chơi mới & luân hồi/chuyen_the) ưu tiên vòng an toàn.
     patchCore('core/kernel/run', 'pickStart', (orig) => (env, meta, rng, originId, country, difficulty, ...rest) => {
+      const hubIds = ensureSafeStarterRings(env) || new Set();
       const safeCountry = country === 'nam_hai' ? undefined : country;
       const pickedId = orig(env, meta, rng, originId, safeCountry, difficulty);
       try {
         const slots = env?.world?.slots || [];
         const pickedSlot = slots.find((s) => s.id === pickedId) || { id: pickedId };
         const pickedCap = getStartSlotCap(env, pickedSlot);
-        const isOutlier = isIsolatedSeaStart(env, pickedSlot)
-          || isForbiddenStartKind(env, pickedSlot)
-          || pickedCap > NV_START_CAP_CEILING;
-        if (isOutlier) {
+        const hardcore = isHardcoreStartMode(difficulty);
+        const recentIds = Array.isArray(meta?.xuatPhatGanDay) ? meta.xuatPhatGanDay : [];
+        const badPlace = isIsolatedSeaStart(env, pickedSlot) || isForbiddenStartKind(env, pickedSlot);
+        if (hardcore) {
+          if (badPlace) {
+            const targetCountry = safeCountry || getStartSlotCountry(env, pickedSlot);
+            const pool = pickOutlierFallbackPool(env, slots, targetCountry, originId, recentIds);
+            const chosen = startRngPick(rng, pool);
+            if (chosen && chosen.id) return chosen.id;
+          }
+          return pickedId;
+        }
+        const tuDia35 = countTuDiaNeighbors(env, pickedSlot, NV_SAFE_RING_INNER_R, NV_START_CAP_CEILING);
+        const needsSafePick = badPlace
+          || pickedCap > NV_START_CAP_CEILING
+          || tuDia35 > 0
+          || (pickedCap > NV_START_CAP_PREFERRED && hubIds.size > 0);
+        if (needsSafePick) {
           const targetCountry = safeCountry || getStartSlotCountry(env, pickedSlot);
-          const pool = pickOutlierFallbackPool(env, slots, targetCountry, originId);
+          const pool = pickOutlierFallbackPool(env, slots, targetCountry, originId, recentIds);
           const chosen = startRngPick(rng, pool);
           if (chosen && chosen.id) return chosen.id;
         }
