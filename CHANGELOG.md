@@ -1,3 +1,9 @@
+## v1.7.62 (2026-12-31)
+
+- **Khôi phục khảo hạch & Kết thủ ấn cho cả 4 nghề trên game `0.3.6f`**: tương thích đầy đủ cấu trúc mới của Luyện đan, Chế phù, Luyện bảo và Trận pháp (lệ phí, điều kiện mở thi, nghi thức Kết thủ ấn, cộng bậc và tính thời gian nghỉ thi).
+- **Đồng bộ thời gian nghỉ thi & chống mở nhầm nút khảo hạch**: khóa nút khi chưa đủ điều kiện hoặc khi dữ liệu chưa sẵn sàng; giảm nhấp nháy giao diện khi chuyển tab nghề.
+- **Đồng bộ giao diện giấy cổ**: chuyển hộp thoại xác nhận khảo hạch và hộp chọn ấn lực từ nền nâu tối sang đúng tông giấy cổ mực tàu và nút đỏ son của bảng Luyện chế gốc.
+
 ## v1.7.61 (2026-12-31)
 
 - **Tối ưu vùng xuất phát an toàn cho cả chơi mới lẫn luân hồi chuyển thế (toàn bộ 24 xuất thân)**: hạ trần xuất phát từ `2.5` xuống `1.5` (ưu tiên `<= 1.0`) và ưu tiên các thôn trấn có `0` tử địa trong vòng `350 dặm` (phương án dự phòng chọn nơi ít tử địa nhất trong `500 dặm`).
