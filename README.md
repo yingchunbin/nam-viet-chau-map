@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.64-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.65-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -40,7 +40,7 @@ Sau khi cài bằng đường dẫn này, mỗi khi có phiên bản mới bạn
 
 ## Kế thừa trò chơi & bản cập nhật gốc
 
-Bản **`v1.7.64`** tương thích đầy đủ với trò chơi gốc **`0.3.7d`**, sửa triệt để lỗi lặp sự kiện nhận thưởng trong Bí cảnh Nam Việt, cân bằng lại chuỗi **Vấn Đạo Tam Kiếp** (mốc cảnh giới chuẩn, giãn nhịp 8 năm khi thua và điều chỉnh sức mạnh 2 boss), đồng thời giữ trọn toàn bộ nội dung **Địa Danh**, khảo hạch 4 nghề và vùng xuất phát an toàn.
+Bản **`v1.7.65`** tương thích đầy đủ với trò chơi gốc **`0.3.7d`**, bổ sung hệ thống **Nam Việt Anti Cheat** bảo vệ công bằng trên Kênh Thế Giới & Giang Hồ, kế thừa bản **`v1.7.64`** (sửa lặp sự kiện Bí cảnh, cân bằng chuỗi **Vấn Đạo Tam Kiếp**), **Địa Danh**, khảo hạch 4 nghề và vùng xuất phát an toàn.
 
 ---
 

@@ -1,3 +1,9 @@
+## v1.7.65 (2027-01-02)
+
+- **Bổ sung hệ thống Nam Việt Anti Cheat trên Kênh Thế Giới & Giang Hồ**: tự động rà soát tính công bằng khi tham gia kênh trực tuyến, tỉ thí giao hữu, giao dịch và Bạch Đằng để bảo vệ sân chơi lành mạnh cho mọi đạo hữu.
+- **Xử lý minh bạch các trường hợp vi phạm**: nếu phát hiện dấu hiệu chỉnh sửa gian lận bất thường hoặc vượt trần trò chơi, hệ thống sẽ gửi cảnh báo nhẹ hoặc hiển thị bảng cảnh cáo bắt buộc **Nam Việt Anti Cheat — Cảnh cáo vi phạm** kèm lý do rõ ràng và nút xác nhận luân hồi kiếp mới để bắt đầu lại công bằng.
+- **Hoàn toàn an toàn cho người chơi chân chính**: toàn bộ nội dung, vật phẩm và tính năng chính chủ của Nam Việt Tu Tiên trên phiên bản trò chơi 0.3.7d đều được bảo toàn tuyệt đối.
+
 ## v1.7.64 (2027-01-02)
 
 - **Sửa lỗi lặp lại sự kiện trong Bí cảnh**: sau khi đã hái dược, tĩnh tọa điều tức hoặc lĩnh ngộ phù văn nhận thưởng tại các bí cảnh Nam Việt, lượt khám phá sẽ hoàn thành đúng và tiêu hao 1 ngày bí cảnh như thiết kế, không còn bị lặp đi lặp lại vô hạn (các lựa chọn thuần rút lui hoặc không nhận thưởng vẫn giữ nguyên).

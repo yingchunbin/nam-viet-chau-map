@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.64',
+      version: 'v1.7.65',
       date: '2027-01-02',
       open: true,
+      items: [
+        'Bổ sung hệ thống Nam Việt Anti Cheat trên Kênh Thế Giới & Giang Hồ: tự động rà soát tính công bằng khi kết nối, tỉ thí giao hữu, giao dịch và tham gia Bạch Đằng.',
+        'Khi phát hiện dấu hiệu chỉnh sửa gian lận hoặc vượt trần trò chơi, hệ thống sẽ gửi nhắc nhở nhẹ hoặc hiện bảng Nam Việt Anti Cheat — Cảnh cáo vi phạm kèm lý do rõ ràng và nút xác nhận luân hồi kiếp mới.',
+        'Hoàn toàn an toàn cho người chơi chân chính trên phiên bản trò chơi 0.3.7d; mọi vật phẩm và tính năng chính chủ của Nam Việt đều được bảo toàn.'
+      ]
+    },
+    {
+      version: 'v1.7.64',
+      date: '2027-01-02',
+      open: false,
       items: [
         'Sửa lỗi lặp lại sự kiện trong Bí cảnh: sau khi đã hái dược, tĩnh tọa điều tức hoặc lĩnh ngộ phù văn nhận thưởng tại các bí cảnh Nam Việt, lượt khám phá sẽ hoàn thành đúng và tiêu hao 1 ngày bí cảnh (các lựa chọn thuần rút lui vẫn giữ nguyên).',
         'Cân bằng lại chuỗi Vấn Đạo Tam Kiếp: thêm mốc cảnh giới chuẩn cho từng kiếp (Hóa Thần, Luyện Hư, Hợp Thể). Nếu thất bại khi khiêu chiến Hư Không Tâm Ma hoặc Thiên Kiếp Lôi Linh, thiên kiếp sẽ tạm lùi 8 năm để người chơi kịp dưỡng thương thay vì bám đuổi liên tục.',
@@ -5415,6 +5425,7 @@
         pendingInvite = null;
         inviteBar.classList.remove('show');
         const mySnap = readPlayerSnapshot(true);
+        try { window.__nvAntiCheatTest?.sendReport?.('duel_accept'); } catch {}
         sendJson({ type: 'duel_accept', duelId: inv.duelId, toId: inv.fromId, snapshot: mySnap });
         startDuel(inv.duelId, inv.fromId, mySnap, inv.snapshot, false);
       });
@@ -7270,6 +7281,7 @@
           }
           const mySnap = readPlayerSnapshot(true);
           const duelId = 'dl_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+          try { window.__nvAntiCheatTest?.sendReport?.('duel_invite'); } catch {}
           if (sendJson({ type: 'duel_invite', duelId, toId: tgt.fromId, fromName: mySnap.name, snapshot: mySnap })) {
             showNote(`Đã gửi lời mời tỉ thí tới ${tgt.name}.`);
           } else {
@@ -7313,6 +7325,7 @@
           }
           const mySnap = readPlayerSnapshot();
           const tid = 'tr_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+          try { window.__nvAntiCheatTest?.sendReport?.('trade_invite'); } catch {}
           if (sendRelay(`trade:${tid}`, tgt.fromId, { kind: 'trade_invite', tradeId: tid, fromName: mySnap.name, fromDev: hasDevBadgeMarker(mySnap.name) })) {
             showNote(`Đã gửi lời mời trao đổi tới ${tgt.name}.`);
           } else {
@@ -8076,6 +8089,361 @@
         if (activeTab === 'world') renderMessages();
       };
 
+      // --- Nam Việt Anti Cheat (client audit + verdict handler) ---
+      const NV_AC_TRAN = [
+        ['balance/combat', 'BODY_GUARD_MAX', 'HO_THE_MAX'],
+        ['balance/combat', 'HO_THE_MAX', null],
+        ['balance/combat', 'GUARD_CAPACITY', null],
+        ['balance/combat', 'GUARD_CAPACITY_BODY', null],
+        ['balance/combat', 'HP_CAPACITY', null],
+        ['balance/combat', 'HP_CAPACITY_BODY', null],
+        ['balance/combat', 'HP_CAPACITY_SOFT', null],
+        ['balance/combat', 'SPELL_POWER_CAPACITY', null],
+        ['balance/combat', 'WEAPON_POWER_CAPACITY', null],
+        ['balance/combat', 'EFFECT_CHANCE_MAX', null],
+        ['balance/combat', 'SHIELD_CAP_RATIO', null],
+        ['balance/combat', 'PIERCE_MAX', null],
+        ['balance/combat', 'ELEMENT_FACTOR_MAX', null],
+        ['balance/combat', 'ELEMENT_MULT_MAX', null],
+        ['balance/combat', 'BLADE_RAGE_MAX', null],
+        ['balance/combat', 'CHILL_CAP', null],
+        ['balance/breakthrough', 'DEMON_RESIST_MAX', null],
+        ['balance/breakthrough', 'DEMON_RESIST_CAPACITY', null],
+        ['balance/breakthrough', 'TECHNIQUE_CAP', 'CONG_PHAP_CAP'],
+        ['balance/breakthrough', 'CONG_PHAP_CAP', null],
+        ['balance/breakthrough', 'GRADE_CAP_BONUS_MAX', null],
+        ['balance/breakthrough', 'BREAKTHROUGH_PILLS_MAX', null],
+        ['balance/cultivation', 'SPEED_SOFT_CAP', null],
+        ['balance/cultivation', 'PILL_RESISTANCE_MAX', null],
+        ['balance/crafting', 'CRAFT_SUCCESS_MAX', null],
+      ];
+      const NV_AC_TOGGLES = [
+        ['__vkd_vuot_tran', (v) => v === '1'],
+        ['__vkd_hoi_free', (v) => v === '1'],
+        ['__vkd_tran_tuy', (v) => {
+          try {
+            const o = JSON.parse(v || '{}');
+            return !!o && Object.values(o).some((x) => x !== null && x !== '' && Number.isFinite(Number(x)));
+          } catch { return false; }
+        }],
+      ];
+      const NV_AC_DN_ID = 'hon_don_dao_thai';
+      const NV_AC_DN_KEYS = [
+        '__vkd_new_content', '__vkMod_theChat', '__vkMod_patch', '__vkd_chieu_sua',
+        '__vkd_item_extra', '__vkd_body_traits', '__vkMod_itemSets', '__vkd_intent_boost',
+        '__vkd_item_one_cell', '__vkd_combat_balance', '__vkd_huyet', '__vk_set_meridian',
+      ];
+      const acHasValue = (v) => v !== null && v !== undefined && v !== false && v !== '' && v !== 0
+        && !(Array.isArray(v) && !v.some(acHasValue))
+        && !(typeof v === 'object' && !Array.isArray(v) && !Object.values(v).some(acHasValue));
+      const acCoreMap = () => {
+        const c = (tt && tt.core) || {};
+        const out = {};
+        for (const k of Object.keys(c)) {
+          out[k.replace(/^(\.\.\/)*core\//, '').replace(/\.ts$/, '')] = c[k];
+        }
+        return out;
+      };
+      const acRunKey = (run) => run ? `${run.seed}|${run.kiep}|${run.nhanVat && run.nhanVat.ten || ''}` : '';
+      let lastAcSentAt = 0;
+      let acModalEl = null;
+      let acKeyBlocker = null;
+
+      const collectSoiTranAudit = () => {
+        const run = tt?.game?.state?.run;
+        const meta = tt?.game?.state?.meta || {};
+        const C = tt?.content || {};
+        const CM = acCoreMap();
+        const caps = {};
+        for (const [md, key, oldKey] of NV_AC_TRAN) {
+          try {
+            const M = CM[md];
+            if (!M) continue;
+            if (key in M) {
+              const n = Number(M[key]);
+              if (Number.isFinite(n)) caps[`${md}.${key}`] = n;
+            } else if (oldKey && oldKey in M) {
+              const n = Number(M[oldKey]);
+              if (Number.isFinite(n)) caps[`${md}.${oldKey}`] = n;
+            }
+          } catch {}
+        }
+        const toggles = [];
+        try {
+          for (const [k, test] of NV_AC_TOGGLES) {
+            const v = localStorage.getItem(k);
+            if (v !== null && test(v)) toggles.push(k);
+          }
+        } catch {}
+
+        let guard = null;
+        let capHo = null;
+        try {
+          const S = CM['combat/sheet'];
+          const B = CM['balance/combat'];
+          if (B) {
+            const rawCap = 'BODY_GUARD_MAX' in B ? Number(B.BODY_GUARD_MAX) : ('HO_THE_MAX' in B ? Number(B.HO_THE_MAX) : NaN);
+            if (Number.isFinite(rawCap)) capHo = rawCap;
+          }
+          if (S && typeof S.playerSheet === 'function' && run?.nhanVat) {
+            const sh = S.playerSheet(run.nhanVat, C);
+            if (Number.isFinite(Number(sh?.guard))) guard = Number(sh.guard);
+          }
+        } catch {}
+
+        const mods = [];
+        const modHistory = [];
+        const modDataKeys = [];
+        const metaModDataKeys = [];
+        let devUsed = false;
+        const modFaults = [];
+        const missingItems = [];
+        const modOwnedItems = [];
+        const dnKeys = [];
+        try {
+          const rawMods = Array.isArray(run?.mods) ? run.mods : [];
+          for (const m of rawMods) {
+            if (m && m.id) mods.push({ id: String(m.id), version: m.version ? String(m.version) : '' });
+          }
+          const rawHist = Array.isArray(run?.modHistory) ? run.modHistory : [];
+          for (const h of rawHist) {
+            if (h) modHistory.push(String(h));
+          }
+          const histIds = modHistory.map((h) => h.split('@')[0]).filter(Boolean);
+          for (const [k, v] of Object.entries(run?.modData || {})) {
+            if (acHasValue(v)) modDataKeys.push(String(k));
+          }
+          for (const [k, v] of Object.entries(meta?.modData || {})) {
+            if (acHasValue(v)) metaModDataKeys.push(String(k));
+          }
+          devUsed = run?.devUsed === true;
+          if (Array.isArray(run?.modFaults)) {
+            for (const f of run.modFaults.slice(0, 8)) {
+              if (f && f.mod) modFaults.push({ mod: String(f.mod), action: f.action ? String(f.action) : '', year: Number.isFinite(Number(f.year)) ? Math.floor(Number(f.year)) : undefined });
+            }
+          }
+          // Check used items/traits/roots for missing or mod-owned entries
+          const nv = run?.nhanVat || {};
+          const seenIds = new Set();
+          const allIds = new Set([...mods.map((m) => m.id), ...histIds, ...modDataKeys, ...metaModDataKeys]);
+          try { for (const m of tt?.mods || []) if (m?.id) allIds.add(String(m.id)); } catch {}
+          const ownerOf = (id) => {
+            const body = String(id).replace(/^[a-z_]+\./, '');
+            let best = '';
+            for (const mid of allIds) {
+              if ((body === mid || body.startsWith(mid + '_')) && mid.length > best.length) best = mid;
+            }
+            if (best) return best;
+            if (/^the_chat\.vk_(?!the_chat_)/.test(id) || /(^|\.)vkd_/.test(id)) return NV_AC_DN_ID;
+            return '';
+          };
+          const checkUsed = (rawId) => {
+            if (!rawId || typeof rawId !== 'string') return;
+            let baseId = rawId;
+            if (rawId.startsWith('item.') && typeof tt?.itemBase === 'function') {
+              try { baseId = tt.itemBase(rawId) || rawId; } catch {}
+            }
+            if (seenIds.has(baseId)) return;
+            seenIds.add(baseId);
+            const col = baseId.startsWith('item.') ? 'items' : baseId.startsWith('the_chat.') ? 'theChat' : baseId.startsWith('linh_can.') ? 'linhCan' : '';
+            const exists = col && C[col] && typeof C[col].get === 'function' ? Boolean(C[col].get(baseId)) : true;
+            const owner = ownerOf(baseId);
+            if (!exists) missingItems.push(owner ? `${baseId} (${owner})` : baseId);
+            else if (owner) modOwnedItems.push(`${baseId} (${owner})`);
+          };
+          checkUsed(nv.theChat);
+          if (nv.linhCan?.pham) checkUsed('linh_can.' + nv.linhCan.pham);
+          for (const p of nv.kinhMach?.manh || []) checkUsed(p?.item);
+          if (nv.natal?.item) checkUsed(nv.natal.item);
+          for (const v of Object.values(nv.trangBi || {})) checkUsed(typeof v === 'string' ? v : v?.item);
+          for (const [id, n] of Object.entries(nv.tuiDo || {})) if (n > 0) checkUsed(id);
+
+          if (mods.some((m) => m.id === NV_AC_DN_ID) || histIds.includes(NV_AC_DN_ID)) {
+            for (const k of NV_AC_DN_KEYS) {
+              try {
+                const raw = localStorage.getItem(k);
+                if (raw === null) continue;
+                let parsed;
+                try { parsed = JSON.parse(raw); } catch { parsed = raw; }
+                if (acHasValue(parsed)) dnKeys.push(k);
+              } catch {}
+            }
+          }
+        } catch {}
+
+        return {
+          caps,
+          toggles,
+          dnKeys,
+          guard,
+          capHo,
+          saveTrace: { mods, modHistory, modDataKeys, metaModDataKeys, devUsed, modFaults, missingItems, modOwnedItems },
+        };
+      };
+
+      const sendIntegrityReport = (reason) => {
+        try {
+          if (!ws || ws.readyState !== 1) return false;
+          const now = Date.now();
+          const minGap = reason === 'periodic' ? 60000 : 5000;
+          if (now - lastAcSentAt < minGap) return false;
+          const run = tt?.game?.state?.run;
+          if (!run || !run.nhanVat) return false;
+          lastAcSentAt = now;
+          return sendJson({
+            type: 'integrity_report',
+            runKey: acRunKey(run),
+            gameVersion: String(tt?.gameVersion || '0.3.7d'),
+            modVersion: '1.7.65',
+            reason: String(reason || 'sync'),
+            audit: collectSoiTranAudit(),
+          });
+        } catch {
+          return false;
+        }
+      };
+
+      const closeAcModal = () => {
+        if (acKeyBlocker && typeof document !== 'undefined') {
+          try { document.removeEventListener('keydown', acKeyBlocker, true); } catch {}
+          acKeyBlocker = null;
+        }
+        if (acModalEl && acModalEl.parentNode) {
+          try { acModalEl.parentNode.removeChild(acModalEl); } catch {}
+        }
+        acModalEl = null;
+      };
+
+      const showForceReincarnateModal = (reasons) => {
+        if (typeof document === 'undefined' || acModalEl) return;
+        const safeReasons = Array.isArray(reasons) && reasons.length > 0
+          ? reasons.map((r) => String(r || '').trim()).filter(Boolean)
+          : ['Phát hiện dấu hiệu chỉnh sửa hoặc vượt giới hạn trò chơi ở kiếp hiện tại.'];
+
+        const overlay = document.createElement('div');
+        overlay.id = 'nv-anticheat-modal';
+        overlay.setAttribute('role', 'alertdialog');
+        overlay.setAttribute('aria-modal', 'true');
+        overlay.style.cssText = [
+          'position:fixed', 'inset:0', 'z-index:2147483647',
+          'display:flex', 'align-items:center', 'justify-content:center',
+          'padding:16px', 'background:rgba(28,22,19,0.78)',
+          'backdrop-filter:blur(3px)', 'font-family:system-ui,-apple-system,serif',
+        ].join(';');
+
+        const card = document.createElement('div');
+        card.style.cssText = [
+          'width:min(460px,100%)', 'background:#f5efe0', 'color:#2c221b',
+          'border:2px solid #7a1f1a', 'border-radius:10px',
+          'box-shadow:0 18px 48px rgba(0,0,0,0.45)',
+          'padding:20px 22px', 'box-sizing:border-box',
+        ].join(';');
+
+        const title = document.createElement('div');
+        title.textContent = 'Nam Việt Anti Cheat — Cảnh cáo vi phạm';
+        title.style.cssText = 'font-size:17px;font-weight:700;color:#7a1f1a;margin-bottom:10px;border-bottom:1px solid #c9b48a;padding-bottom:8px;';
+
+        const desc = document.createElement('div');
+        desc.textContent = 'Để đảm bảo công bằng cho cộng đồng đạo hữu, kiếp hiện tại cần khép lại và luân hồi sang kiếp mới do các lý do sau:';
+        desc.style.cssText = 'font-size:14px;line-height:1.5;margin-bottom:10px;';
+
+        const list = document.createElement('ul');
+        list.style.cssText = 'margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.5;color:#4a231d;';
+        for (const r of safeReasons) {
+          const li = document.createElement('li');
+          li.textContent = r;
+          li.style.marginBottom = '4px';
+          list.appendChild(li);
+        }
+
+        const btnWrap = document.createElement('div');
+        btnWrap.style.cssText = 'display:flex;justify-content:center;';
+        const confirmBtn = document.createElement('button');
+        confirmBtn.type = 'button';
+        confirmBtn.textContent = 'Xác nhận luân hồi kiếp mới';
+        confirmBtn.style.cssText = [
+          'min-height:40px', 'padding:8px 20px', 'border-radius:8px',
+          'border:1px solid #5e1511', 'background:#7a1f1a', 'color:#fdf8ee',
+          'font-size:14px', 'font-weight:600', 'cursor:pointer',
+        ].join(';');
+
+        confirmBtn.addEventListener('click', () => {
+          confirmBtn.disabled = true;
+          confirmBtn.textContent = 'Đang luân hồi…';
+          try {
+            const curRun = tt?.game?.state?.run;
+            const opts = {
+              difficulty: curRun?.difficulty,
+              gioiTinh: curRun?.nhanVat?.gioiTinh,
+            };
+            if (typeof tt?.game?.giveUp === 'function') {
+              try { tt.game.giveUp(); } catch {}
+            }
+            lastJoinedKey = '';
+            lastAcSentAt = 0;
+            closeAcModal();
+            if (typeof tt?.game?.newRun === 'function') {
+              try { tt.game.newRun(opts); } catch {}
+            }
+          } catch {
+            closeAcModal();
+          }
+        });
+
+        btnWrap.appendChild(confirmBtn);
+        card.appendChild(title);
+        card.appendChild(desc);
+        card.appendChild(list);
+        card.appendChild(btnWrap);
+        overlay.appendChild(card);
+
+        // Chặn tuyệt đối click nền và phím Esc
+        overlay.addEventListener('click', (e) => {
+          if (e.target === overlay) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        });
+        acKeyBlocker = (e) => {
+          if (e.key === 'Escape' || e.key === 'Esc') {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        };
+        document.addEventListener('keydown', acKeyBlocker, true);
+
+        document.body.appendChild(overlay);
+        acModalEl = overlay;
+      };
+
+      const handleIntegrityVerdict = (verdict) => {
+        if (!verdict || typeof verdict !== 'object') return;
+        const action = String(verdict.action || 'allow');
+        if (action === 'force_reincarnate') {
+          showForceReincarnateModal(verdict.reasons);
+        } else if (action === 'warn') {
+          const msg = Array.isArray(verdict.reasons) && verdict.reasons.length
+            ? verdict.reasons.join(' · ')
+            : 'Phát hiện dấu hiệu bất thường nhẹ trong dữ liệu kiếp hiện tại.';
+          const fullMsg = `Nam Việt Anti Cheat: ${msg}`;
+          try {
+            if (typeof mod?.ui?.toast === 'function') mod.ui.toast(fullMsg);
+            else console.warn('[Nam Việt Anti Cheat]', msg);
+          } catch {}
+        }
+      };
+
+      try {
+        if (typeof window !== 'undefined') {
+          window.__nvAntiCheatTest = {
+            collect: collectSoiTranAudit,
+            sendReport: sendIntegrityReport,
+            handleVerdict: handleIntegrityVerdict,
+          };
+        }
+      } catch {}
+      // --- hết Nam Việt Anti Cheat ---
+
       const stopPing = () => {
         if (pingTimer) {
           clearInterval(pingTimer);
@@ -8083,7 +8451,10 @@
         }
       };
       const sendPingNow = () => {
-        if (ws && ws.readyState === 1) sendJson({ type: 'ping' });
+        if (ws && ws.readyState === 1) {
+          sendJson({ type: 'ping' });
+          sendIntegrityReport('periodic');
+        }
       };
       const startPing = () => {
         stopPing();
@@ -8157,6 +8528,7 @@
               lastJoinedKey = buildIdentityKey(snap, mods);
             }
             sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap?.id, name: snap?.name, realm: snap?.realm, stats: snap?.stats, mods });
+            sendIntegrityReport('join');
             startPing();
             renderMessages();
           };
@@ -8166,6 +8538,7 @@
             try { data = JSON.parse(String(ev?.data || '')); } catch { return; }
             if (!data || typeof data !== 'object') return;
             if (data.type === 'pong') return;
+            if (data.type === 'integrity_verdict') { handleIntegrityVerdict(data); return; }
             if (data.type === 'history' && Array.isArray(data.messages)) {
               if (typeof data.id === 'string' && data.id) myServerId = data.id;
               messages = data.messages.slice(-MAX_MESSAGES).map((m) => ({
@@ -9898,6 +10271,7 @@
             if (!gate.ok) { setBtNotice(gate.message); return; }
             const snap = readPlayerSnapshot(true);
             const btSnap = (snap && typeof snap === 'object') ? { ...snap, realm: gate.cg } : { realm: gate.cg };
+            try { window.__nvAntiCheatTest?.sendReport?.('bt_signup'); } catch {}
             sendBtReq({ type: 'bt_signup', playerId: getBtPlayerId(), playerToken: getBtPlayerToken(), name: snap.name, realm: gate.cg, snapshot: btSnap });
           });
 
