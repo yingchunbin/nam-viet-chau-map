@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.68',
+      version: 'v1.7.69',
       date: '2027-01-02',
       open: true,
+      items: [
+        'Cân bằng toàn bộ đan dược và linh dược tu luyện Nam Việt theo cảnh giới: yêu cầu đạt đúng cảnh giới mới dùng được đan tăng chỉ số, tu vi, đột phá, thông mạch (chữa thương do đột phá), ôn dưỡng tái sinh, trấn áp tâm ma và tăng thọ nguyên; riêng đan hồi thương đơn thuần vẫn dùng linh hoạt khi giao chiến.',
+        'Giới hạn lượt dùng theo từng cảnh giới: đan tăng chỉ số cơ bản tối đa 3 viên (Phàm Nhân–Hóa Thần) hoặc 2 viên (Luyện Hư–Đại Thừa); đan thọ nguyên tối đa 2 viên (từ Luyện Hư trở lên) hoặc 3 viên (bậc thấp hơn); đan thông mạch/ôn dưỡng tái sinh tối đa 3 viên. Đột phá cảnh giới mới sẽ mở thêm lượt dùng; đan đột phá và đan gốc của trò chơi giữ nguyên cơ chế cũ.',
+        'Hiển thị rõ ngay trên mô tả từng viên đan: ghi thêm dòng Yêu cầu cảnh giới và Lượt dùng cảnh giới này còn lại (ví dụ: còn 2/3 hoặc đã hết 0/2), kèm lời nhắc tiếng Việt dễ hiểu khi chưa đủ cảnh giới hoặc đã hết lượt.'
+      ]
+    },
+    {
+      version: 'v1.7.68',
+      date: '2027-01-02',
+      open: false,
       items: [
         'Đồng bộ trọn vẹn sức mạnh khi Tỉ thí và vào Bạch Đằng: mang đầy đủ trang bị trên kinh mạch, bản mệnh, linh thú, linh trùng, khôi lỗi, liên kết bộ tộc và toàn bộ hiệu ứng chiêu thức sát với thực lực khi tu luyện.',
         'Nâng cấp thử thách chiến trường Bạch Đằng: tu sĩ và quân địch mạnh hơn theo từng bậc Thường, Tinh Anh và Mạnh, mở rộng giới hạn phòng thủ theo cảnh giới và dùng bộ 4 chiêu thức đa dạng hơn.',
@@ -8407,7 +8417,7 @@
             type: 'integrity_report',
             runKey: acRunKey(run),
             gameVersion: String(tt?.gameVersion || '0.3.7e'),
-            modVersion: '1.7.68',
+            modVersion: '1.7.69',
             realm,
             year: audit.year,
             baseStats: audit.baseStats,
@@ -17110,6 +17120,181 @@ const installQuocGiaValidatePatch = (mod) => {
     console.warn('[mod_nam_viet] Bỏ qua patch core/content/validate/index.validateContent:', err);
     return false;
   }
+};
+
+const NV_PILL_BASE_STATS = ['can_cot', 'dao_tam', 'than_thuc', 'ngo_tinh', 'khi_van', 'than_phap'];
+const NV_PILL_REALM_FALLBACK = ['Phàm Nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa'];
+
+const classifyNvPill = (item) => {
+  if (!item || typeof item.id !== 'string' || !item.id.startsWith('item.nam_viet_')) return null;
+  const dung = Array.isArray(item.dung) ? item.dung : [];
+  let hasBaseStat = false;
+  let hasTuVi = !!item.tu_luyen;
+  let hasThoNguyen = false;
+  let hasBreakthroughScar = false;
+  let hasHealCell = false;
+  let hasTamMa = false;
+  let onlyHeal = dung.length > 0;
+  for (const eff of dung) {
+    if (!eff || typeof eff !== 'object') { onlyHeal = false; continue; }
+    const keys = Object.keys(eff);
+    if (!(keys.length === 1 && keys[0] === 'heal')) onlyHeal = false;
+    if (eff.stat && typeof eff.stat === 'object') {
+      for (const sk of Object.keys(eff.stat)) {
+        if (NV_PILL_BASE_STATS.includes(sk)) hasBaseStat = true;
+        if (sk === 'tam_ma' || sk === 'linh_man') hasTamMa = true;
+      }
+    }
+    if (Number(eff.tu_vi) > 0 || eff.tu_luyen) hasTuVi = true;
+    if (Number(eff.tho_nguyen) > 0) hasThoNguyen = true;
+    if (Number(eff.heal_breakthrough_scar) > 0) hasBreakthroughScar = true;
+    if (Number(eff.heal_cell) > 0) hasHealCell = true;
+  }
+  const hasDotPha = !!item.dot_pha;
+  const isCultivationPill = hasDotPha || hasBaseStat || hasTuVi || hasThoNguyen || hasBreakthroughScar || hasHealCell || hasTamMa;
+  if (!isCultivationPill || onlyHeal) return null;
+  const rawCg = Number(item.canh_gioi);
+  const reqCg = Number.isFinite(rawCg) ? Math.max(0, Math.trunc(rawCg)) : 0;
+  let realmCap = 0;
+  const applyCap = (c) => { if (c > 0 && (realmCap === 0 || c < realmCap)) realmCap = c; };
+  if (hasBaseStat) applyCap(reqCg <= 5 ? 3 : 2);
+  if (hasThoNguyen) applyCap(reqCg >= 6 ? 2 : 3);
+  if (hasBreakthroughScar || hasHealCell) applyCap(3);
+  // Đan đột phá (dot_pha) và tu_vi/tu_luyen/tam_ma thuần không áp trần drugCapUses riêng:
+  // giữ nguyên SO_DAN_TOI_DA / kháng đan gốc của 0.3.7e, chỉ khóa cảnh giới tối thiểu.
+  return {
+    reqCg,
+    realmCap,
+    hasDotPha,
+    hasBaseStat,
+    hasTuVi,
+    hasThoNguyen,
+    hasBreakthroughScar,
+    hasHealCell,
+    hasTamMa,
+  };
+};
+
+const nvPillBaseId = (tt, itemId) => {
+  try {
+    if (typeof tt?.itemBase === 'function') {
+      const b = tt.itemBase(itemId);
+      if (b) return b;
+    }
+  } catch {}
+  return String(itemId || '').replace(/_[0-9]+$/, '') || String(itemId || '');
+};
+
+const nvPillCapKey = (tt, nv, itemId) => {
+  const curCg = Math.max(0, Math.trunc(Number(nv?.canhGioi ?? 0)));
+  return `${nvPillBaseId(tt, itemId)}@cg${curCg}`;
+};
+
+const nvPillRealmName = (tt, cg) => {
+  try {
+    if (typeof getRealmName === 'function') {
+      const n = getRealmName(tt, cg);
+      if (n) return n;
+    }
+  } catch {}
+  return NV_PILL_REALM_FALLBACK[cg] || `Cảnh giới ${cg}`;
+};
+
+const installNvPillBalanceHooks = (mod, tt) => {
+  try {
+    if (typeof mod?.patch !== 'function') {
+      console.warn('[mod_nam_viet] Bỏ qua patch core/kernel/effects: không có mod.patch');
+      return false;
+    }
+    mod.patch('core/kernel/effects', 'itemUseBlockReason', (orig) => {
+      if (typeof orig !== 'function' || orig.__nvPillBalPatched) return orig;
+      const wrapped = function (nv, item, flags = {}, content) {
+        try {
+          const info = classifyNvPill(item);
+          if (info && nv) {
+            const curCg = Math.max(0, Math.trunc(Number(nv.canhGioi ?? 0)));
+            if (info.reqCg > 0 && curCg < info.reqCg) {
+              return `Cảnh giới chưa đủ để sử dụng đan dược này (cần ${nvPillRealmName(tt, info.reqCg)}).`;
+            }
+            if (info.realmCap > 0) {
+              const key = nvPillCapKey(tt, nv, item.id);
+              const used = Number(nv.drugCapUses?.[key]?.n ?? 0);
+              if (used >= info.realmCap) {
+                return `Đã dùng tối đa loại đan này ở cảnh giới hiện tại (${used}/${info.realmCap}).`;
+              }
+            }
+          }
+        } catch {}
+        return orig.call(this, nv, item, flags, content);
+      };
+      wrapped.__nvPillBalPatched = true;
+      return wrapped;
+    }, { expect: '87f9fa14' });
+
+    mod.patch('core/kernel/effects', 'useItem', (orig) => {
+      if (typeof orig !== 'function' || orig.__nvPillBalPatched) return orig;
+      const wrapped = function (state, itemId) {
+        const res = orig.call(this, state, itemId);
+        try {
+          const item = state?.content?.items?.get?.(itemId);
+          const nv = state?.run?.nhanVat;
+          const info = classifyNvPill(item);
+          if (info && info.realmCap > 0 && nv) {
+            if (!nv.drugCapUses || typeof nv.drugCapUses !== 'object') nv.drugCapUses = {};
+            const key = nvPillCapKey(tt, nv, itemId);
+            const used = Number(nv.drugCapUses[key]?.n ?? 0);
+            nv.drugCapUses[key] = { from: info.reqCg, n: used + 1 };
+          }
+        } catch {}
+        return res;
+      };
+      wrapped.__nvPillBalPatched = true;
+      return wrapped;
+    }, { expect: '9e9b3e92' });
+
+    mod.patch('core/character/describe', 'itemDrugResistanceLines', (orig) => {
+      if (typeof orig !== 'function' || orig.__nvPillDescPatched) return orig;
+      const wrapped = function (nv, content, item) {
+        const base = orig.call(this, nv, content, item);
+        const baseArr = Array.isArray(base) ? base : [];
+        try {
+          const extra = buildNvPillDescLines(tt, nv, item);
+          if (extra.length) {
+            return [...extra, ...baseArr.filter((line) => !extra.includes(line))];
+          }
+        } catch {}
+        return baseArr;
+      };
+      wrapped.__nvPillDescPatched = true;
+      return wrapped;
+    }, { expect: 'ffb44366' });
+    return true;
+  } catch (err) {
+    console.warn('[mod_nam_viet] Bỏ qua patch core/kernel/effects:', err);
+    return false;
+  }
+};
+
+const buildNvPillDescLines = (tt, nv, item) => {
+  const info = classifyNvPill(item);
+  if (!info) return [];
+  const lines = [];
+  const curCg = Math.max(0, Math.trunc(Number(nv?.canhGioi ?? 0)));
+  if (info.reqCg > 0) {
+    const reqName = nvPillRealmName(tt, info.reqCg);
+    lines.push(curCg < info.reqCg
+      ? `Yêu cầu cảnh giới: ${reqName} (chưa đủ)`
+      : `Yêu cầu cảnh giới: ${reqName}`);
+  }
+  if (info.realmCap > 0) {
+    const key = nvPillCapKey(tt, nv, item.id);
+    const used = Math.max(0, Number(nv?.drugCapUses?.[key]?.n ?? 0));
+    const left = Math.max(0, info.realmCap - used);
+    lines.push(left > 0
+      ? `Lượt dùng cảnh giới này: còn ${left}/${info.realmCap}`
+      : `Lượt dùng cảnh giới này: đã hết (0/${info.realmCap})`);
+  }
+  return lines;
 };
 
 const getActiveBosses = (wb) => {
@@ -26915,6 +27100,7 @@ try {
     tt.__nvDonateQrUrl = typeof mod.assetUrl === 'function' ? mod.assetUrl('img/donate_qr.webp') : '';
     setTimeout(() => { try { tt.__nvMucDaNative?.syncMapTracker?.(safeState(tt)?.run); } catch {} }, 400);
     installQuocGiaValidatePatch(mod);
+    installNvPillBalanceHooks(mod, tt);
     patchLegacyCountryRefs(mod);
     installReadyCorePatches(tt, mod);
 

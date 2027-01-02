@@ -1,3 +1,9 @@
+## v1.7.69 (2027-01-02)
+
+- **Cân bằng toàn bộ đan dược và linh dược tu luyện Nam Việt theo cảnh giới**: yêu cầu đạt đúng cảnh giới mới có thể luyện hóa đan tăng chỉ số, tu vi, đột phá, thông mạch (chữa thương do đột phá), ôn dưỡng tái sinh, trấn áp tâm ma và tăng thọ nguyên của Nam Việt; riêng đan hồi thương đơn thuần vẫn dùng linh hoạt khi giao chiến.
+- **Giới hạn lượt dùng hợp lý theo từng cảnh giới**: đan tăng chỉ số cơ bản (tối đa **3 viên** mỗi cảnh giới từ Phàm Nhân đến Hóa Thần, **2 viên** từ Luyện Hư đến Đại Thừa), đan thọ nguyên (**2 viên** mỗi cảnh giới ở bậc Luyện Hư trở lên, **3 viên** ở bậc thấp hơn), và đan thông mạch/ôn dưỡng tái sinh (**3 viên** mỗi cảnh giới). Đột phá lên cảnh giới mới sẽ mở thêm lượt dùng mới; đan đột phá và đan dược gốc của trò chơi vẫn giữ nguyên giới hạn sẵn có.
+- **Hiển thị rõ ngay trên mô tả từng viên đan**: mỗi viên đan hoặc linh dược thuộc diện giới hạn sẽ ghi thêm dòng **Yêu cầu cảnh giới** và **Lượt dùng cảnh giới này còn lại** (ví dụ: còn 2/3 hoặc đã hết 0/2), đồng thời hiện lời nhắc tiếng Việt rõ ràng nếu bấm dùng khi chưa đủ cảnh giới hoặc đã hết lượt.
+
 ## v1.7.68 (2027-01-02)
 
 - **Đồng bộ trọn vẹn sức mạnh khi Tỉ thí và vào Bạch Đằng**: nay khi giao hữu hoặc tham chiến Bạch Đằng, nhân vật mang đầy đủ trang bị trên kinh mạch, bản mệnh, linh thú, linh trùng, khôi lỗi, liên kết bộ tộc và toàn bộ hiệu ứng chiêu thức sát với thực lực khi tu luyện.
