@@ -587,9 +587,18 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.66',
+      version: 'v1.7.67',
       date: '2027-01-02',
       open: true,
+      items: [
+        'Sắp xếp lại 3 nút Boss Hoàng Kim, Bách Bảo Giám và Địa Danh trong mục Thế cục thành một hàng ngang gọn đẹp ngay dưới thanh tiêu đề, không còn bị ép dòng trên màn hình điện thoại.',
+        'Tăng cường Nam Việt Anti Cheat: bổ sung rà soát chỉ số gốc và phát hiện bất thường theo thời gian tu luyện để xử lý công bằng các trường hợp chỉnh sửa chỉ số trực tiếp.'
+      ]
+    },
+    {
+      version: 'v1.7.66',
+      date: '2027-01-02',
+      open: false,
       items: [
         'Cải thiện bảng cảnh cáo Nam Việt Anti Cheat trên điện thoại: cố định phần tiêu đề và nút xác nhận luân hồi kiếp mới luôn hiển thị rõ trên màn hình nhỏ, cho phép cuộn mượt danh sách lý do khi có nhiều mục vi phạm.',
         'Đồng bộ cảnh giới khi kiểm tra công bằng: bổ sung thông tin cảnh giới hiện tại của nhân vật khi gửi kiểm tra lên máy chủ để đối chiếu chính xác hơn theo cấp độ tu luyện.',
@@ -8281,12 +8290,43 @@
           }
         } catch {}
 
+        const baseStats = {};
+        let year = null;
+        try {
+          const stRef = tt?.game?.state || (typeof tt?.getState === 'function' ? tt.getState() : null);
+          const runRef = run || stRef?.run;
+          const cs = runRef?.nhanVat?.chiSo;
+          if (cs && typeof cs === 'object') {
+            const statPairs = [
+              ['can_cot', 'canCot'],
+              ['dao_tam', 'daoTam'],
+              ['than_thuc', 'thanThuc'],
+              ['ngo_tinh', 'ngoTinh'],
+              ['khi_van', 'khiVan'],
+              ['than_phap', 'thanPhap'],
+            ];
+            for (const [snake, camel] of statPairs) {
+              const rawVal = snake in cs ? cs[snake] : (camel in cs ? cs[camel] : undefined);
+              if (rawVal === undefined || rawVal === null) continue;
+              const numVal = Number(rawVal);
+              if (Number.isFinite(numVal)) baseStats[snake] = numVal;
+            }
+          }
+          const rawYear = runRef?.nam;
+          if (rawYear !== undefined && rawYear !== null) {
+            const numYear = Number(rawYear);
+            if (Number.isFinite(numYear)) year = Math.floor(numYear);
+          }
+        } catch {}
+
         return {
           caps,
           toggles,
           dnKeys,
           guard,
           capHo,
+          baseStats,
+          year,
           saveTrace: { mods, modHistory, modDataKeys, metaModDataKeys, devUsed, modFaults, missingItems, modOwnedItems },
         };
       };
@@ -8303,15 +8343,18 @@
           if (!run || !run.nhanVat) return false;
           const rawRealm = Number(run.nhanVat?.canhGioi ?? 0);
           const realm = Number.isFinite(rawRealm) ? Math.max(0, Math.min(8, Math.trunc(rawRealm))) : 0;
+          const audit = collectSoiTranAudit();
           lastAcSentAt = now;
           return sendJson({
             type: 'integrity_report',
             runKey: acRunKey(run),
             gameVersion: String(tt?.gameVersion || '0.3.7e'),
-            modVersion: '1.7.66',
+            modVersion: '1.7.67',
             realm,
+            year: audit.year,
+            baseStats: audit.baseStats,
             reason: String(reason || 'sync'),
-            audit: collectSoiTranAudit(),
+            audit,
           });
         } catch {
           return false;
@@ -11910,11 +11953,11 @@
       for (let i = 0; i < staleInHud.length; i++) staleInHud[i].remove();
       const panel = document.querySelector('.hud-the-cuc');
       if (!panel) return;
-      const tabBar = panel.querySelector(':scope > .nv-the-cuc-fallback-tabs') || panel.firstElementChild;
+      const tabBar = panel.querySelector(':scope > .nv-the-cuc-action-bar') || panel.querySelector(':scope > .nv-the-cuc-fallback-tabs');
       if (!tabBar || tabBar === panel.querySelector(':scope > .cuon')) return;
       const wbTab = tabBar.querySelector('button[data-nv-wb-tab]');
       if (!wbTab) return;
-      const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab])'));
+      const nativeBtns = Array.from(panel.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab]):not([data-nv-place-tab])'));
       const sampleInactive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'false' || b.getAttribute('aria-pressed') === 'false') || nativeBtns[0];
       if (!overlay.classList.contains('open')) {
         if (sampleInactive && btn.className !== sampleInactive.className) {
@@ -11922,7 +11965,17 @@
         }
         btn.setAttribute('aria-selected', 'false');
       }
-      const existing = tabBar.querySelectorAll('#nv-codex-btn, button[data-nv-codex-tab]');
+      btn.style.setProperty('flex', '0 0 auto', 'important');
+      btn.style.setProperty('width', 'auto', 'important');
+      btn.style.setProperty('min-width', 'max-content', 'important');
+      btn.style.setProperty('max-width', 'none', 'important');
+      btn.style.setProperty('white-space', 'nowrap', 'important');
+      btn.style.setProperty('text-align', 'center', 'important');
+      btn.style.setProperty('box-sizing', 'border-box', 'important');
+      btn.style.setProperty('padding', '5px 10px', 'important');
+      btn.style.setProperty('font-size', '11.5px', 'important');
+      btn.style.setProperty('line-height', '1.25', 'important');
+      const existing = panel.querySelectorAll('#nv-codex-btn, button[data-nv-codex-tab]');
       for (let i = 0; i < existing.length; i++) {
         if (existing[i] !== btn) existing[i].remove();
       }
@@ -13900,13 +13953,13 @@
     const mountPlaceBtn = () => {
       const panel = document.querySelector('.hud-the-cuc');
       if (!panel) return;
-      const tabBar = panel.querySelector(':scope > .nv-the-cuc-fallback-tabs') || panel.firstElementChild;
+      const tabBar = panel.querySelector(':scope > .nv-the-cuc-action-bar') || panel.querySelector(':scope > .nv-the-cuc-fallback-tabs');
       if (!tabBar || tabBar === panel.querySelector(':scope > .cuon')) return;
       const codexTab = tabBar.querySelector('button[data-nv-codex-tab]');
       const wbTab = tabBar.querySelector('button[data-nv-wb-tab]');
       const anchor = codexTab || wbTab;
       if (!anchor) return;
-      const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab]):not([data-nv-place-tab])'));
+      const nativeBtns = Array.from(panel.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab]):not([data-nv-place-tab])'));
       const sampleInactive = nativeBtns.find((b) => b.getAttribute('aria-selected') === 'false' || b.getAttribute('aria-pressed') === 'false') || nativeBtns[0];
       if (!overlay.classList.contains('open')) {
         if (sampleInactive && btn.className !== sampleInactive.className) {
@@ -13914,7 +13967,17 @@
         }
         btn.setAttribute('aria-selected', 'false');
       }
-      const existing = tabBar.querySelectorAll('#nv-place-btn, button[data-nv-place-tab]');
+      btn.style.setProperty('flex', '0 0 auto', 'important');
+      btn.style.setProperty('width', 'auto', 'important');
+      btn.style.setProperty('min-width', 'max-content', 'important');
+      btn.style.setProperty('max-width', 'none', 'important');
+      btn.style.setProperty('white-space', 'nowrap', 'important');
+      btn.style.setProperty('text-align', 'center', 'important');
+      btn.style.setProperty('box-sizing', 'border-box', 'important');
+      btn.style.setProperty('padding', '5px 10px', 'important');
+      btn.style.setProperty('font-size', '11.5px', 'important');
+      btn.style.setProperty('line-height', '1.25', 'important');
+      const existing = panel.querySelectorAll('#nv-place-btn, button[data-nv-place-tab]');
       for (let i = 0; i < existing.length; i++) {
         if (existing[i] !== btn) existing[i].remove();
       }
@@ -29160,19 +29223,34 @@ try {
         const bosses = getActiveBosses(st?.run?.modData?.nam_viet?.worldBoss);
         const cuon = panel.querySelector(':scope > .cuon');
         if (!cuon) return;
-        let tabBar = panel.firstElementChild;
-        if (!tabBar || tabBar === cuon) {
-          tabBar = panel.querySelector(':scope > .nv-the-cuc-fallback-tabs');
-          if (!tabBar) {
-            tabBar = document.createElement('div');
-            tabBar.className = 'nv-the-cuc-fallback-tabs';
-            tabBar.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;padding:6px 10px;border-bottom:1px solid rgba(120,85,45,0.2);';
+        const headerEl = panel.firstElementChild;
+        let tabBar = panel.querySelector(':scope > .nv-the-cuc-action-bar');
+        if (!tabBar) {
+          tabBar = document.createElement('div');
+          tabBar.className = 'nv-the-cuc-action-bar';
+          tabBar.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;padding:6px 8px 4px;align-items:stretch;justify-content:center;box-sizing:border-box;width:100%;border-bottom:1px solid rgba(120,85,45,0.16);';
+          if (headerEl && headerEl !== cuon) {
+            panel.insertBefore(tabBar, headerEl.nextSibling);
+          } else {
             panel.insertBefore(tabBar, cuon);
           }
+        } else {
+          tabBar.style.cssText = 'display:flex;flex-wrap:wrap;gap:6px;padding:6px 8px 4px;align-items:stretch;justify-content:center;box-sizing:border-box;width:100%;border-bottom:1px solid rgba(120,85,45,0.16);';
+          if (headerEl && headerEl !== cuon && tabBar.previousElementSibling !== headerEl) {
+            panel.insertBefore(tabBar, headerEl.nextSibling);
+          }
         }
-        try { tabBar.style.flexWrap = 'wrap'; } catch {}
+        // Dọn nếu có nút mod cũ từng nằm lọt trong thanh tiêu đề gốc
+        if (headerEl && headerEl !== tabBar) {
+          const staleInHeader = headerEl.querySelectorAll('button[data-nv-wb-tab], button[data-nv-codex-tab], button[data-nv-place-tab]');
+          for (const sb of staleInHeader) {
+            try { tabBar.appendChild(sb); } catch {}
+          }
+        }
 
-        const nativeBtns = Array.from(tabBar.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab]):not([data-nv-place-tab])'));
+        const nativeBtns = Array.from(panel.querySelectorAll('button:not([data-nv-wb-tab]):not([data-nv-codex-tab]):not([data-nv-place-tab])')).filter(
+          (b) => b.getAttribute('role') === 'tab' || b.getAttribute('aria-selected') !== null || b.getAttribute('aria-pressed') !== null
+        );
         for (const nb of nativeBtns) {
           if (!nb.dataset.nvWbBound) {
             nb.dataset.nvWbBound = '1';
@@ -29196,6 +29274,16 @@ try {
           });
           tabBar.appendChild(wbTab);
         }
+        wbTab.style.setProperty('flex', '0 0 auto', 'important');
+        wbTab.style.setProperty('width', 'auto', 'important');
+        wbTab.style.setProperty('min-width', 'max-content', 'important');
+        wbTab.style.setProperty('max-width', 'none', 'important');
+        wbTab.style.setProperty('white-space', 'nowrap', 'important');
+        wbTab.style.setProperty('text-align', 'center', 'important');
+        wbTab.style.setProperty('box-sizing', 'border-box', 'important');
+        wbTab.style.setProperty('padding', '5px 10px', 'important');
+        wbTab.style.setProperty('font-size', '11.5px', 'important');
+        wbTab.style.setProperty('line-height', '1.25', 'important');
         try { tt.__nvMountCodexBtn?.(); } catch {}
         const codexTab = tabBar.querySelector('button[data-nv-codex-tab]');
         if (codexTab && !codexTab.dataset.nvCodexBound) {

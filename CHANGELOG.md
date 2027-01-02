@@ -1,3 +1,8 @@
+## v1.7.67 (2027-01-02)
+
+- **Sắp xếp lại 3 nút trong mục Thế cục trên điện thoại**: tách **Boss Hoàng Kim**, **Bách Bảo Giám** và **Địa Danh** thành một hàng ngang gọn đẹp ngay dưới thanh tiêu đề, giúp chữ hiển thị trọn vẹn và dễ bấm hơn trên cả điện thoại lẫn máy tính.
+- **Tăng cường Nam Việt Anti Cheat**: bổ sung rà soát chỉ số gốc và thời gian tu luyện để phát hiện công bằng các trường hợp chỉnh sửa chỉ số trực tiếp bất thường.
+
 ## v1.7.66 (2027-01-02)
 
 - **Cải thiện bảng cảnh cáo Nam Việt Anti Cheat trên điện thoại**: cố định phần tiêu đề và nút **Xác nhận luân hồi kiếp mới** luôn hiển thị rõ trên màn hình nhỏ, đồng thời cho phép cuộn mượt danh sách lý do khi có nhiều mục vi phạm để người chơi luôn đọc đầy đủ và thao tác dễ dàng.
