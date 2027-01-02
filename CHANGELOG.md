@@ -1,3 +1,9 @@
+## v1.7.68 (2027-01-02)
+
+- **Đồng bộ trọn vẹn sức mạnh khi Tỉ thí và vào Bạch Đằng**: nay khi giao hữu hoặc tham chiến Bạch Đằng, nhân vật mang đầy đủ trang bị trên kinh mạch, bản mệnh, linh thú, linh trùng, khôi lỗi, liên kết bộ tộc và toàn bộ hiệu ứng chiêu thức sát với thực lực khi tu luyện.
+- **Nâng cấp thử thách chiến trường Bạch Đằng**: tu sĩ và quân địch mạnh hơn rõ rệt theo từng bậc Thường, Tinh Anh và Mạnh, được mở rộng giới hạn phòng thủ theo đúng cảnh giới và sử dụng bộ 4 chiêu thức đa dạng (tấn công chính, thiêu đốt, hộ thuẫn, bộc phát).
+- **Cập nhật Nam Việt Anti Cheat**: đồng bộ phiên bản mới 1.7.68 cho hệ thống kiểm tra công bằng trực tuyến.
+
 ## v1.7.67 (2027-01-02)
 
 - **Sắp xếp lại 3 nút trong mục Thế cục trên điện thoại**: tách **Boss Hoàng Kim**, **Bách Bảo Giám** và **Địa Danh** thành một hàng ngang gọn đẹp ngay dưới thanh tiêu đề, giúp chữ hiển thị trọn vẹn và dễ bấm hơn trên cả điện thoại lẫn máy tính.

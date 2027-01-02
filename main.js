@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.67',
+      version: 'v1.7.68',
       date: '2027-01-02',
       open: true,
+      items: [
+        'Đồng bộ trọn vẹn sức mạnh khi Tỉ thí và vào Bạch Đằng: mang đầy đủ trang bị trên kinh mạch, bản mệnh, linh thú, linh trùng, khôi lỗi, liên kết bộ tộc và toàn bộ hiệu ứng chiêu thức sát với thực lực khi tu luyện.',
+        'Nâng cấp thử thách chiến trường Bạch Đằng: tu sĩ và quân địch mạnh hơn theo từng bậc Thường, Tinh Anh và Mạnh, mở rộng giới hạn phòng thủ theo cảnh giới và dùng bộ 4 chiêu thức đa dạng hơn.',
+        'Cập nhật Nam Việt Anti Cheat đồng bộ phiên bản mới 1.7.68.'
+      ]
+    },
+    {
+      version: 'v1.7.67',
+      date: '2027-01-02',
+      open: false,
       items: [
         'Sắp xếp lại 3 nút Boss Hoàng Kim, Bách Bảo Giám và Địa Danh trong mục Thế cục thành một hàng ngang gọn đẹp ngay dưới thanh tiêu đề, không còn bị ép dòng trên màn hình điện thoại.',
         'Tăng cường Nam Việt Anti Cheat: bổ sung rà soát chỉ số gốc và phát hiện bất thường theo thời gian tu luyện để xử lý công bằng các trường hợp chỉnh sửa chỉ số trực tiếp.'
@@ -2364,33 +2374,85 @@
         };
 
         if (includeCombat) {
+          let pvpFighter = null;
+          let pvpPets = null;
+          try {
+            const patchEntry = globalThis.__tuTienPatch?.['core/pvp/fighter'];
+            if (patchEntry && typeof patchEntry[1] === 'function' && content) {
+              const pNames = String(patchEntry[0] || '').split(',').map((x) => x.trim());
+              const pVals = patchEntry[1]();
+              const fIdx = pNames.indexOf('fighterOf');
+              const pIdx = pNames.indexOf('petsOf');
+              const fighterOfFn = fIdx >= 0 ? pVals[fIdx] : null;
+              const petsOfFn = pIdx >= 0 ? pVals[pIdx] : null;
+              if (typeof fighterOfFn === 'function') {
+                pvpFighter = fighterOfFn(nv, content);
+              }
+              if (typeof petsOfFn === 'function') {
+                pvpPets = petsOfFn(nv, content);
+              }
+            }
+          } catch {
+            pvpFighter = null;
+            pvpPets = null;
+          }
+
+          const srcSkills = Array.isArray(pvpFighter?.chieu) && pvpFighter.chieu.length
+            ? pvpFighter.chieu
+            : skillsArr;
           const combatSkills = [];
-          for (const sk of skillsArr.slice(0, 8)) {
+          const fullChieu = [];
+          for (const sk of srcSkills.slice(0, 12)) {
+            if (!sk || typeof sk !== 'object') continue;
             const sName = String(sk?.ten || sk?.name || '').trim();
             if (!sName) continue;
             const rawDmg = Number(sk?.uy ?? sk?.uyLuc ?? numSpell);
             const rawCost = Number(sk?.phi ?? 10);
             const rawCd = Number(sk?.hoi ?? 0);
-            const rawHe = Array.isArray(sk?.he) ? sk.he : (sk?.he ? [sk.he] : []);
+            const rawHeArr = Array.isArray(sk?.he) ? sk.he : (sk?.he ? [sk.he] : []);
+            const clonedSkill = typeof structuredClone === 'function'
+              ? structuredClone(sk)
+              : JSON.parse(JSON.stringify(sk));
+            fullChieu.push(clonedSkill);
             combatSkills.push({
-              name: sName.slice(0, 28),
+              ...clonedSkill,
+              name: sName.slice(0, 32),
               dmg: Math.max(1, Math.round(Number.isFinite(rawDmg) ? rawDmg : numSpell)),
               cost: Math.max(0, Math.round(Number.isFinite(rawCost) ? rawCost : 10)),
               cd: Math.max(0, Math.round(Number.isFinite(rawCd) ? rawCd : 0)),
-              he: rawHe.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join('/').slice(0, 14),
+              he: rawHeArr.map((h) => ELEM_SHORT[String(h)] || String(h)).filter(Boolean).join('/').slice(0, 14),
             });
           }
           if (!combatSkills.length) {
-            combatSkills.push({ name: 'Quyền Cước', dmg: Math.max(10, Math.round(numSpell * 0.8)), cost: 0 });
+            const fallbackSkill = { id: 'basic', ten: 'Quyền Cước', dang: 'cong', uy: Math.max(10, Math.round(numSpell * 0.8)), phi: 0, hoi: 0, he: ['vo'] };
+            fullChieu.push(fallbackSkill);
+            combatSkills.push({ ...fallbackSkill, name: 'Quyền Cước', dmg: fallbackSkill.uy, cost: 0, cd: 0, he: 'Vô' });
           }
+
+          const pf = pvpFighter && typeof pvpFighter === 'object' ? pvpFighter : {};
+          const effGuardCap = cg >= 8 ? 0.78 : cg === 7 ? 0.72 : cg === 6 ? 0.66 : 0.60;
+          const pfGuard = Number.isFinite(Number(pf.hoThe)) ? Math.max(0, Math.min(effGuardCap, Number(pf.hoThe))) : Math.min(effGuardCap, numGuard);
           result.combat = {
-            maxHp: numMaxHp,
+            maxHp: Number.isFinite(Number(pf.khiHuyetToiDa)) ? Math.max(1, Math.round(Number(pf.khiHuyetToiDa))) : numMaxHp,
             hp: numCurHp,
-            spellPower: numSpell,
-            speed: numSpeed,
-            guard: numGuard,
-            spiritPerTurn: numSpTurn,
-            spiritMax: numSpMax,
+            spellPower: Number.isFinite(Number(pf.spellPower)) ? Math.max(1, Math.round(Number(pf.spellPower))) : numSpell,
+            speed: Number.isFinite(Number(pf.toc)) ? Math.max(1, Math.round(Number(pf.toc))) : numSpeed,
+            guard: pfGuard,
+            spiritPerTurn: Number.isFinite(Number(pf.linhLucMoiLuot)) ? Math.max(0, Math.round(Number(pf.linhLucMoiLuot))) : numSpTurn,
+            spiritMax: Number.isFinite(Number(pf.linhLucToiDa)) ? Math.max(10, Math.round(Number(pf.linhLucToiDa))) : numSpMax,
+            tieuCanhGioi: Number.isFinite(Number(pf.tieuCanhGioi)) ? Number(pf.tieuCanhGioi) : tieu,
+            bac: Number.isFinite(Number(pf.bac)) ? Number(pf.bac) : (cg * 4 + tieu),
+            he: Array.isArray(pf.he) && pf.he.length ? [...pf.he] : (Array.isArray(sheet?.he) ? [...sheet.he] : []),
+            chung: pf.chung || sheet?.chung || 'nhan',
+            thanThuc: Number.isFinite(Number(pf.thanThuc)) ? Number(pf.thanThuc) : Number(nv?.chiSo?.than_thuc ?? 0),
+            ...(pf.bodyPower !== undefined ? { bodyPower: pf.bodyPower } : {}),
+            ...(pf.healFactor !== undefined ? { healFactor: pf.healFactor } : {}),
+            ...(pf.drugRetention !== undefined ? { drugRetention: pf.drugRetention } : {}),
+            ...(pf.pillBoost !== undefined ? { pillBoost: pf.pillBoost } : {}),
+            ...(pf.effectResist !== undefined ? { effectResist: pf.effectResist } : {}),
+            ...(pf.kindResist && typeof pf.kindResist === 'object' ? { kindResist: { ...pf.kindResist } } : {}),
+            ...(pf.poisonBoost !== undefined ? { poisonBoost: pf.poisonBoost } : {}),
+            chieu: fullChieu,
             skills: combatSkills,
           };
 
@@ -2404,7 +2466,7 @@
             }
           };
           const cleanShadowVal = (v, stripText = false, depth = 0) => {
-            if (depth > 5) return undefined;
+            if (depth > 6) return undefined;
             if (v === null || v === undefined) return v;
             if (typeof v === 'string') {
               if (v.startsWith('data:') && v.length > 128) return undefined;
@@ -2413,7 +2475,7 @@
             if (typeof v === 'number' || typeof v === 'boolean') return v;
             if (Array.isArray(v)) {
               const arr = [];
-              for (const it of v.slice(0, 32)) {
+              for (const it of v.slice(0, 48)) {
                 const cv = cleanShadowVal(it, stripText, depth + 1);
                 if (cv !== undefined) arr.push(cv);
               }
@@ -2431,33 +2493,27 @@
             return undefined;
           };
 
-          let pvpFighter = null;
-          try {
-            const patchEntry = globalThis.__tuTienPatch?.['core/pvp/fighter'];
-            if (patchEntry && typeof patchEntry[1] === 'function' && content) {
-              const pNames = String(patchEntry[0] || '').split(',').map((x) => x.trim());
-              const pVals = patchEntry[1]();
-              const fIdx = pNames.indexOf('fighterOf');
-              const fighterOfFn = fIdx >= 0 ? pVals[fIdx] : null;
-              if (typeof fighterOfFn === 'function') {
-                pvpFighter = fighterOfFn(nv, content);
-              }
-            }
-          } catch {
-            pvpFighter = null;
-          }
-
-          const rawGear = Array.isArray(pvpFighter?.gear)
-            ? pvpFighter.gear
-            : (Array.isArray(nv?.kinhMach?.manh) ? nv.kinhMach.manh.map((m) => m?.item).filter(Boolean) : []);
-          const rawDoDung = Array.isArray(pvpFighter?.doDung) ? pvpFighter.doDung : [];
-          let rawPets = Array.isArray(pvpFighter?.pets) ? pvpFighter.pets : [];
+          const rawGear = Array.isArray(pf.gear) && pf.gear.length
+            ? pf.gear
+            : (Array.isArray(nv?.kinhMach?.manh)
+              ? nv.kinhMach.manh.filter((m) => m && m.item).map((m) => ({ ...m }))
+              : []);
+          const rawDoDung = Array.isArray(pf.doDung) ? pf.doDung : [];
+          let rawPets = Array.isArray(pvpPets?.pets) && pvpPets.pets.length
+            ? pvpPets.pets
+            : (Array.isArray(pf.pets) ? pf.pets : []);
           if (!rawPets.length) {
             const petSrc = Array.isArray(nv?.nguLinh?.pets)
               ? nv.nguLinh.pets
               : (Array.isArray(st?.run?.nguLinh?.pets) ? st.run.nguLinh.pets : (Array.isArray(st?.run?.nguLinh) ? st.run.nguLinh : []));
             rawPets = petSrc.filter((pt) => pt && (pt.state === 'field' || pt.trangThai === 'field'));
           }
+          const rawLinkKinds = Array.isArray(pvpPets?.linkKinds) && pvpPets.linkKinds.length
+            ? pvpPets.linkKinds
+            : (Array.isArray(pf.linkKinds) ? pf.linkKinds : []);
+          const rawTribeOrders = Array.isArray(pvpPets?.tribeOrders) && pvpPets.tribeOrders.length
+            ? pvpPets.tribeOrders
+            : (Array.isArray(pf.tribeOrders) ? pf.tribeOrders : []);
 
           const rawBagSrc = (nv?.tuiDo && typeof nv.tuiDo === 'object' && !Array.isArray(nv.tuiDo)) ? nv.tuiDo : {};
           const bagOut = {};
@@ -2473,7 +2529,7 @@
           ];
           let bagCount = 0;
           for (const bk of orderedBagKeys) {
-            if (bagCount >= 24) break;
+            if (bagCount >= 32) break;
             const qty = Math.floor(Number(rawBagSrc[bk]));
             if (!Number.isFinite(qty) || qty <= 0) continue;
             bagOut[String(bk).slice(0, 64)] = Math.min(999, qty);
@@ -2483,9 +2539,11 @@
           result.gear = cleanShadowVal(rawGear, false) || [];
           result.doDung = cleanShadowVal(rawDoDung, false) || [];
           result.pets = cleanShadowVal(rawPets, false) || [];
+          if (rawLinkKinds.length) result.linkKinds = cleanShadowVal(rawLinkKinds, false) || [];
+          if (rawTribeOrders.length) result.tribeOrders = cleanShadowVal(rawTribeOrders, false) || [];
           result.bag = bagOut;
 
-          if (jsonByteLen(result) > 18000) {
+          if (jsonByteLen(result) > 96000) {
             result.gear = cleanShadowVal(rawGear, true) || [];
             result.doDung = cleanShadowVal(rawDoDung, true) || [];
             result.pets = cleanShadowVal(rawPets, true) || [];
@@ -2497,11 +2555,11 @@
               });
             }
           }
-          if (jsonByteLen(result) > 26000) {
+          if (jsonByteLen(result) > 120000) {
             const bKeys = Object.keys(result.bag || {});
-            for (const bk of bKeys.slice(12)) delete result.bag[bk];
-            if (Array.isArray(result.stats?.kinhMachItemDetails) && result.stats.kinhMachItemDetails.length > 8) {
-              result.stats.kinhMachItemDetails = result.stats.kinhMachItemDetails.slice(0, 8);
+            for (const bk of bKeys.slice(16)) delete result.bag[bk];
+            if (Array.isArray(result.stats?.kinhMachItemDetails) && result.stats.kinhMachItemDetails.length > 10) {
+              result.stats.kinhMachItemDetails = result.stats.kinhMachItemDetails.slice(0, 10);
             }
           }
         }
@@ -8349,7 +8407,7 @@
             type: 'integrity_report',
             runKey: acRunKey(run),
             gameVersion: String(tt?.gameVersion || '0.3.7e'),
-            modVersion: '1.7.67',
+            modVersion: '1.7.68',
             realm,
             year: audit.year,
             baseStats: audit.baseStats,
@@ -9042,24 +9100,72 @@
           try { return tt?.content?.enemies?.get?.(enemyId) || null; } catch { return null; }
         })();
         const realm = Math.max(2, Math.round(Number(defender?.realm || enemyDef?.canh_gioi || 2)));
-        const hpMult = tier === 'manh' ? 1.12 : tier === 'tinh_anh' ? 0.96 : 0.78;
-        const atkMult = tier === 'manh' ? 1.08 : tier === 'tinh_anh' ? 0.96 : 0.78;
-        const baseHp = Math.round((85 + realm * 55 + realm * realm * 14) * hpMult);
-        const basePow = Math.round((12 + realm * 9 + realm * realm * 1.8) * atkMult);
+        const tierMult = tier === 'manh' ? 1.35 : tier === 'tinh_anh' ? 1.15 : 0.95;
+        const baseHp = Math.round((120 + realm * 75 + realm * realm * 22) * tierMult);
+        const basePow = Math.round((18 + realm * 14 + realm * realm * 3.0) * tierMult);
         const pMaxHp = Number(playerCombatSnap?.maxHp ?? defender?.playerMaxHp ?? 0);
+        const pSpell = Number(playerCombatSnap?.spellPower ?? 0);
+        const pSpeed = Number(playerCombatSnap?.speed ?? 0);
         const hasPlayerHp = Number.isFinite(pMaxHp) && pMaxHp > 0;
-        const tierHpRatio = tier === 'manh' ? 1.05 : tier === 'tinh_anh' ? 0.85 : 0.65;
         const finalHp = hasPlayerHp
-          ? Math.max(baseHp, Math.round(pMaxHp * tierHpRatio))
+          ? Math.max(baseHp, Math.round(pMaxHp * tierMult))
           : baseHp;
-        const targetDmgRatio = tier === 'manh' ? 0.145 : tier === 'tinh_anh' ? 0.115 : 0.09;
-        const rawScaledPow = hasPlayerHp ? Math.round(pMaxHp * targetDmgRatio) : 0;
-        // Giữ sát thương chiêu mạnh (1.28x) không vượt 35% máu người chơi để tránh one-shot
-        const maxSafePow = hasPlayerHp ? Math.max(basePow, Math.round((pMaxHp * 0.35) / 1.28)) : Infinity;
-        const finalPow = Math.min(maxSafePow, Math.max(basePow, rawScaledPow));
-        const spdMult = tier === 'manh' ? 1.08 : tier === 'tinh_anh' ? 0.96 : 0.85;
-        const speed = Math.round((8 + realm * 2) * spdMult);
-        const guard = tier === 'manh' ? 0.19 : tier === 'tinh_anh' ? 0.16 : 0.11;
+        const scaledFromSpell = Number.isFinite(pSpell) && pSpell > 0 ? Math.round(pSpell * tierMult) : 0;
+        const scaledFromHp = hasPlayerHp ? Math.round(pMaxHp * (0.16 * tierMult)) : 0;
+        const finalPow = Math.max(basePow, scaledFromSpell, scaledFromHp);
+        const baseSpeed = Math.round((10 + realm * 2.5) * (tier === 'manh' ? 1.18 : tier === 'tinh_anh' ? 1.08 : 0.98));
+        const speed = Number.isFinite(pSpeed) && pSpeed > 0
+          ? Math.max(baseSpeed, Math.round(pSpeed * (tier === 'manh' ? 1.08 : tier === 'tinh_anh' ? 1.0 : 0.92)))
+          : baseSpeed;
+        const guardCap = realm >= 8 ? 0.78 : realm === 7 ? 0.72 : realm === 6 ? 0.66 : 0.60;
+        const rawGuard = tier === 'manh' ? 0.38 : tier === 'tinh_anh' ? 0.30 : 0.22;
+        const guard = Math.min(guardCap, rawGuard);
+        const elemMain = facKey === 'dai_viet' ? 'thuy' : 'hoa';
+        const elemSub = facKey === 'dai_viet' ? 'kim' : 'doc';
+        const llTurn = Math.max(16, Math.round(16 + realm * 3 * tierMult));
+        const llMax = Math.max(80, Math.round(80 + realm * 14 * tierMult));
+        const chieu = [
+          {
+            id: `bt_${facKey}_primary`,
+            ten: tier === 'manh' ? 'Kình Lãng Phá Trận' : 'Thủy Tiễn Xung Kích',
+            dang: 'cong',
+            he: [elemMain],
+            uy: 1.0,
+            phi: 0,
+            hoi: 0,
+          },
+          {
+            id: `bt_${facKey}_dot`,
+            ten: facKey === 'dai_viet' ? 'Hàn Triều Thực Cốt' : 'Hỏa Độc Phần Chu',
+            dang: 'cong',
+            he: [elemSub],
+            uy: 1.08,
+            phi: Math.round(llTurn * 0.6),
+            hoi: 1,
+            effects: [{ kind: 'burn', turns: 2, ratio: 0.16, chance: 0.75 }],
+          },
+          {
+            id: `bt_${facKey}_shield`,
+            ten: facKey === 'dai_viet' ? 'Hộ Hải Kết Giới' : 'Xích Giáp Hộ Thân',
+            dang: 'ho',
+            he: [elemMain],
+            uy: 0.45,
+            phi: Math.round(llTurn * 0.7),
+            hoi: 2,
+            scope: 'self',
+            effects: [{ kind: 'shield', turns: 2, ratio: 0.25, chance: 1 }],
+          },
+          {
+            id: `bt_${facKey}_burst`,
+            ten: tier === 'manh' ? 'Nộ Hải Trảm Long' : 'Trấn Hải Nhất Kích',
+            dang: 'cong',
+            he: [elemMain, elemSub],
+            uy: 1.48,
+            phi: Math.round(llTurn * 1.15),
+            hoi: 2,
+            effects: [{ kind: 'charge', turns: 1, ratio: 0.2, chance: 1 }],
+          },
+        ];
         const tierLabel = tier === 'manh' ? 'Thống Lĩnh' : tier === 'tinh_anh' ? 'Tinh Nhuệ' : 'Tiên Phong';
         return {
           name: enemyDef?.ten || defender?.name || `Thủy Binh ${tierLabel}`,
@@ -9068,14 +9174,19 @@
           combat: {
             maxHp: finalHp,
             spellPower: finalPow,
-            spiritMax: 60 + realm * 10,
-            spiritPerTurn: 14 + realm * 2,
+            spiritMax: llMax,
+            spiritPerTurn: llTurn,
             speed,
             guard,
-            skills: [
-              { name: tier === 'manh' ? 'Kình Lãng Phá Trận' : 'Thủy Tiễn Xung Kích', dmg: finalPow, cost: 16, cd: 1 },
-              { name: 'Trấn Hải Nhất Kích', dmg: Math.round(finalPow * 1.28), cost: 28, cd: 2 },
-            ],
+            he: [elemMain, elemSub],
+            chieu,
+            skills: chieu.map((c) => ({
+              ...c,
+              name: c.ten,
+              dmg: Math.round(finalPow * c.uy),
+              cost: c.phi,
+              cd: c.hoi,
+            })),
           },
         };
       };
@@ -9612,7 +9723,8 @@
         const maxHp = Number.isFinite(maxHpRaw) && maxHpRaw > 0 ? Math.max(120, Math.round(maxHpRaw)) : 260;
 
         const guardRaw = Number(oppCombatSnap?.guard ?? baseFighter?.hoThe ?? 0.14);
-        const hoThe = Number.isFinite(guardRaw) ? Math.max(0, Math.min(0.45, guardRaw)) : 0.14;
+        const hoTheCap = cg >= 8 ? 0.78 : cg === 7 ? 0.72 : cg === 6 ? 0.66 : 0.60;
+        const hoThe = Number.isFinite(guardRaw) ? Math.max(0, Math.min(hoTheCap, guardRaw)) : 0.14;
 
         const spdRaw = Number(oppCombatSnap?.speed ?? baseFighter?.toc ?? (8 + 2 * cg));
         const toc = Number.isFinite(spdRaw) && spdRaw > 0 ? Math.max(5, Math.round(spdRaw)) : (8 + 2 * cg);
@@ -9626,16 +9738,20 @@
         const llTurnRaw = Number(oppCombatSnap?.spiritPerTurn ?? baseFighter?.linhLucMoiLuot ?? (8 + 3 * cg));
         const linhLucMoiLuot = Number.isFinite(llTurnRaw) && llTurnRaw > 0 ? Math.max(6, Math.round(llTurnRaw)) : 12;
 
-        const thanThucRaw = Number(baseFighter?.thanThuc ?? (8 + cg * 2));
+        const thanThucRaw = Number(oppCombatSnap?.thanThuc ?? baseFighter?.thanThuc ?? (8 + cg * 2));
         const thanThuc = Number.isFinite(thanThucRaw) && thanThucRaw >= 0 ? Math.round(thanThucRaw) : 10;
 
-        const he = (Array.isArray(baseFighter?.he) && baseFighter.he.length) ? [...baseFighter.he] : ['thuy'];
-        const rawChieu = (Array.isArray(baseFighter?.chieu) && baseFighter.chieu.length)
-          ? (typeof structuredClone === 'function' ? structuredClone(baseFighter.chieu) : JSON.parse(JSON.stringify(baseFighter.chieu)))
-          : [
-            { id: 'bt_truy_kich', ten: 'Truy Kích Thủy Tiễn', dang: 'cong', he: [he[0]], uy: 1.0, phi: 0, hoi: 0 },
-            { id: 'bt_tram_hai', ten: 'Trảm Hải Kích', dang: 'cong', he: [he[0]], uy: 1.28, phi: Math.max(6, Math.round(linhLucMoiLuot * 0.8)), hoi: 1 },
-          ];
+        const he = (Array.isArray(oppCombatSnap?.he) && oppCombatSnap.he.length)
+          ? [...oppCombatSnap.he]
+          : ((Array.isArray(baseFighter?.he) && baseFighter.he.length) ? [...baseFighter.he] : ['thuy']);
+        const rawChieu = (Array.isArray(oppCombatSnap?.chieu) && oppCombatSnap.chieu.length)
+          ? (typeof structuredClone === 'function' ? structuredClone(oppCombatSnap.chieu) : JSON.parse(JSON.stringify(oppCombatSnap.chieu)))
+          : ((Array.isArray(baseFighter?.chieu) && baseFighter.chieu.length)
+            ? (typeof structuredClone === 'function' ? structuredClone(baseFighter.chieu) : JSON.parse(JSON.stringify(baseFighter.chieu)))
+            : [
+              { id: 'bt_truy_kich', ten: 'Truy Kích Thủy Tiễn', dang: 'cong', he: [he[0]], uy: 1.0, phi: 0, hoi: 0 },
+              { id: 'bt_tram_hai', ten: 'Trảm Hải Kích', dang: 'cong', he: [he[0]], uy: 1.28, phi: Math.max(6, Math.round(linhLucMoiLuot * 0.8)), hoi: 1 },
+            ]);
         const chieu = rawChieu.map((c) => {
           if (!c || typeof c !== 'object') return c;
           const cHe = Array.isArray(c.he) ? c.he : (c.he ? [c.he] : [he[0]]);
@@ -9655,6 +9771,12 @@
         const petsSrc = Array.isArray(snapSrc?.pets)
           ? snapSrc.pets
           : (Array.isArray(oppCombatSnap?.pets) ? oppCombatSnap.pets : null);
+        const linkKindsSrc = Array.isArray(snapSrc?.linkKinds)
+          ? snapSrc.linkKinds
+          : (Array.isArray(oppCombatSnap?.linkKinds) ? oppCombatSnap.linkKinds : null);
+        const tribeOrdersSrc = Array.isArray(snapSrc?.tribeOrders)
+          ? snapSrc.tribeOrders
+          : (Array.isArray(oppCombatSnap?.tribeOrders) ? oppCombatSnap.tribeOrders : null);
         const bagSrc = (snapSrc?.bag && typeof snapSrc.bag === 'object' && !Array.isArray(snapSrc.bag))
           ? snapSrc.bag
           : ((oppCombatSnap?.bag && typeof oppCombatSnap.bag === 'object' && !Array.isArray(oppCombatSnap.bag))
@@ -9668,7 +9790,7 @@
           tieuCanhGioi: tieuCg,
           bac: cg * 4 + tieuCg,
           he,
-          chung: base.chung || 'nhan',
+          chung: oppCombatSnap?.chung || base.chung || 'nhan',
           khiHuyetToiDa: maxHp,
           hoThe,
           toc,
@@ -9682,8 +9804,20 @@
             ? doDungSrc.map((x) => (x && typeof x === 'object' ? { ...x } : x))
             : (Array.isArray(baseFighter?.doDung) ? [...baseFighter.doDung] : []),
         };
+        for (const secKey of ['bodyPower', 'healFactor', 'drugRetention', 'pillBoost', 'effectResist', 'poisonBoost']) {
+          if (oppCombatSnap?.[secKey] !== undefined) spec[secKey] = oppCombatSnap[secKey];
+        }
+        if (oppCombatSnap?.kindResist && typeof oppCombatSnap.kindResist === 'object') {
+          spec.kindResist = { ...oppCombatSnap.kindResist };
+        }
         if (petsSrc) {
           spec.pets = [...petsSrc];
+        }
+        if (linkKindsSrc) {
+          spec.linkKinds = [...linkKindsSrc];
+        }
+        if (tribeOrdersSrc) {
+          spec.tribeOrders = [...tribeOrdersSrc];
         }
         if (bagSrc) {
           spec.bag = { ...bagSrc };
