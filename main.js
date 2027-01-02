@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.65',
+      version: 'v1.7.66',
       date: '2027-01-02',
       open: true,
+      items: [
+        'Cải thiện bảng cảnh cáo Nam Việt Anti Cheat trên điện thoại: cố định phần tiêu đề và nút xác nhận luân hồi kiếp mới luôn hiển thị rõ trên màn hình nhỏ, cho phép cuộn mượt danh sách lý do khi có nhiều mục vi phạm.',
+        'Đồng bộ cảnh giới khi kiểm tra công bằng: bổ sung thông tin cảnh giới hiện tại của nhân vật khi gửi kiểm tra lên máy chủ để đối chiếu chính xác hơn theo cấp độ tu luyện.',
+        'Tương thích mượt với phiên bản trò chơi 0.3.7e; toàn bộ tính năng mới và nội dung chính chủ của trò chơi cùng Nam Việt Tu Tiên đều hoạt động ổn định.'
+      ]
+    },
+    {
+      version: 'v1.7.65',
+      date: '2027-01-02',
+      open: false,
       items: [
         'Bổ sung hệ thống Nam Việt Anti Cheat trên Kênh Thế Giới & Giang Hồ: tự động rà soát tính công bằng khi kết nối, tỉ thí giao hữu, giao dịch và tham gia Bạch Đằng.',
         'Khi phát hiện dấu hiệu chỉnh sửa gian lận hoặc vượt trần trò chơi, hệ thống sẽ gửi nhắc nhở nhẹ hoặc hiện bảng Nam Việt Anti Cheat — Cảnh cáo vi phạm kèm lý do rõ ràng và nút xác nhận luân hồi kiếp mới.',
@@ -8287,14 +8297,19 @@
           const now = Date.now();
           const minGap = reason === 'periodic' ? 60000 : 5000;
           if (now - lastAcSentAt < minGap) return false;
-          const run = tt?.game?.state?.run;
+          let st = null;
+          try { st = tt?.game?.state || (typeof tt?.getState === 'function' ? tt.getState() : null); } catch {}
+          const run = st?.run;
           if (!run || !run.nhanVat) return false;
+          const rawRealm = Number(run.nhanVat?.canhGioi ?? 0);
+          const realm = Number.isFinite(rawRealm) ? Math.max(0, Math.min(8, Math.trunc(rawRealm))) : 0;
           lastAcSentAt = now;
           return sendJson({
             type: 'integrity_report',
             runKey: acRunKey(run),
-            gameVersion: String(tt?.gameVersion || '0.3.7d'),
-            modVersion: '1.7.65',
+            gameVersion: String(tt?.gameVersion || '0.3.7e'),
+            modVersion: '1.7.66',
+            realm,
             reason: String(reason || 'sync'),
             audit: collectSoiTranAudit(),
           });
@@ -8327,42 +8342,57 @@
         overlay.style.cssText = [
           'position:fixed', 'inset:0', 'z-index:2147483647',
           'display:flex', 'align-items:center', 'justify-content:center',
-          'padding:16px', 'background:rgba(28,22,19,0.78)',
+          'padding:12px', 'box-sizing:border-box', 'overflow:hidden',
+          'background:rgba(28,22,19,0.78)',
           'backdrop-filter:blur(3px)', 'font-family:system-ui,-apple-system,serif',
         ].join(';');
 
         const card = document.createElement('div');
         card.style.cssText = [
-          'width:min(460px,100%)', 'background:#f5efe0', 'color:#2c221b',
+          'display:flex', 'flex-direction:column',
+          'width:min(520px,100%)', 'max-height:90vh', 'max-height:calc(100dvh - 24px)',
+          'background:#f5efe0', 'color:#2c221b',
           'border:2px solid #7a1f1a', 'border-radius:10px',
           'box-shadow:0 18px 48px rgba(0,0,0,0.45)',
-          'padding:20px 22px', 'box-sizing:border-box',
+          'padding:18px 20px', 'box-sizing:border-box', 'overflow:hidden',
         ].join(';');
+
+        const header = document.createElement('div');
+        header.style.cssText = 'flex:0 0 auto;';
 
         const title = document.createElement('div');
         title.textContent = 'Nam Việt Anti Cheat — Cảnh cáo vi phạm';
-        title.style.cssText = 'font-size:17px;font-weight:700;color:#7a1f1a;margin-bottom:10px;border-bottom:1px solid #c9b48a;padding-bottom:8px;';
+        title.style.cssText = 'font-size:17px;font-weight:700;color:#7a1f1a;margin-bottom:8px;border-bottom:1px solid #c9b48a;padding-bottom:8px;word-break:break-word;overflow-wrap:anywhere;';
 
         const desc = document.createElement('div');
         desc.textContent = 'Để đảm bảo công bằng cho cộng đồng đạo hữu, kiếp hiện tại cần khép lại và luân hồi sang kiếp mới do các lý do sau:';
-        desc.style.cssText = 'font-size:14px;line-height:1.5;margin-bottom:10px;';
+        desc.style.cssText = 'font-size:13.5px;line-height:1.45;margin-bottom:10px;word-break:break-word;overflow-wrap:anywhere;';
+
+        header.appendChild(title);
+        header.appendChild(desc);
 
         const list = document.createElement('ul');
-        list.style.cssText = 'margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.5;color:#4a231d;';
+        list.style.cssText = [
+          'flex:1 1 auto', 'min-height:0',
+          'overflow-y:auto', '-webkit-overflow-scrolling:touch', 'overscroll-behavior:contain',
+          'margin:0 0 12px', 'padding:0 4px 0 20px',
+          'font-size:13px', 'line-height:1.48', 'color:#4a231d',
+          'word-break:break-word', 'overflow-wrap:anywhere',
+        ].join(';');
         for (const r of safeReasons) {
           const li = document.createElement('li');
           li.textContent = r;
-          li.style.marginBottom = '4px';
+          li.style.cssText = 'margin-bottom:6px;word-break:break-word;overflow-wrap:anywhere;';
           list.appendChild(li);
         }
 
         const btnWrap = document.createElement('div');
-        btnWrap.style.cssText = 'display:flex;justify-content:center;';
+        btnWrap.style.cssText = 'flex:0 0 auto;padding-top:12px;border-top:1px solid rgba(114,47,35,0.18);display:flex;justify-content:center;';
         const confirmBtn = document.createElement('button');
         confirmBtn.type = 'button';
         confirmBtn.textContent = 'Xác nhận luân hồi kiếp mới';
         confirmBtn.style.cssText = [
-          'min-height:40px', 'padding:8px 20px', 'border-radius:8px',
+          'min-height:42px', 'width:100%', 'max-width:320px', 'padding:10px 20px', 'border-radius:8px',
           'border:1px solid #5e1511', 'background:#7a1f1a', 'color:#fdf8ee',
           'font-size:14px', 'font-weight:600', 'cursor:pointer',
         ].join(';');
@@ -8391,8 +8421,7 @@
         });
 
         btnWrap.appendChild(confirmBtn);
-        card.appendChild(title);
-        card.appendChild(desc);
+        card.appendChild(header);
         card.appendChild(list);
         card.appendChild(btnWrap);
         overlay.appendChild(card);

@@ -1,3 +1,9 @@
+## v1.7.66 (2027-01-02)
+
+- **Cải thiện bảng cảnh cáo Nam Việt Anti Cheat trên điện thoại**: cố định phần tiêu đề và nút **Xác nhận luân hồi kiếp mới** luôn hiển thị rõ trên màn hình nhỏ, đồng thời cho phép cuộn mượt danh sách lý do khi có nhiều mục vi phạm để người chơi luôn đọc đầy đủ và thao tác dễ dàng.
+- **Đồng bộ cảnh giới khi kiểm tra công bằng**: bổ sung thông tin cảnh giới hiện tại của nhân vật khi gửi kiểm tra lên máy chủ để đối chiếu chính xác hơn theo đúng cấp độ tu luyện.
+- **Tương thích mượt với phiên bản trò chơi 0.3.7e**: toàn bộ tính năng mới và nội dung chính chủ của trò chơi cùng mod Nam Việt Tu Tiên hoạt động ổn định.
+
 ## v1.7.65 (2027-01-02)
 
 - **Bổ sung hệ thống Nam Việt Anti Cheat trên Kênh Thế Giới & Giang Hồ**: tự động rà soát tính công bằng khi tham gia kênh trực tuyến, tỉ thí giao hữu, giao dịch và Bạch Đằng để bảo vệ sân chơi lành mạnh cho mọi đạo hữu.
