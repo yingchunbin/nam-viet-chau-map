@@ -1,6 +1,6 @@
 # Nam Việt Tu Tiên — Bản đồ Nam Việt Châu
 
-[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.62-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
+[![Phiên bản](https://img.shields.io/badge/phiên%20bản-1.7.63-7a1f1a?style=flat-square)](https://github.com/yingchunbin/nam-viet-chau-map/releases)
 [![CI](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/ci.yml)
 [![Release](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml/badge.svg)](https://github.com/yingchunbin/nam-viet-chau-map/actions/workflows/release.yml)
 [![API](https://img.shields.io/badge/mod%20api-v1-5b8fb9?style=flat-square)](mod.yaml)
@@ -40,7 +40,7 @@ Sau khi cài bằng đường dẫn này, mỗi khi có phiên bản mới bạn
 
 ## Kế thừa trò chơi & bản cập nhật gốc
 
-Bản **`v1.7.62`** tương thích đầy đủ với trò chơi gốc **`0.3.6f`**, khôi phục đầy đủ khảo hạch thăng bậc & Kết thủ ấn cho cả 4 nghề (Luyện đan, Chế phù, Luyện bảo, Trận pháp), đồng bộ hộp thoại khảo hạch theo phong cách giấy cổ mực tàu của bảng Luyện chế, đồng thời giữ nguyên vòng đệm an toàn quanh các trấn khởi đầu và tab **Địa Danh**.
+Bản **`v1.7.63`** tương thích đầy đủ với trò chơi gốc **`0.3.7d`** (khôi phục patch `validateContent` remap Nam Việt với hash `a59ff12d`, truyền `scope` vào `isRuneIdle` trong `NatalModal · BodyTab`, và đồng bộ 8 hook cảnh báo), kế thừa đầy đủ bản **`v1.7.62`** (khảo hạch thăng bậc & Kết thủ ấn cho cả 4 nghề: Luyện đan, Chế phù, Luyện bảo, Trận pháp, vòng đệm an toàn quanh các trấn khởi đầu và tab **Địa Danh**).
 
 ---
 

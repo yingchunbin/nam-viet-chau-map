@@ -587,8 +587,8 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.62',
-      date: '2026-12-31',
+      version: 'v1.7.63',
+      date: '2027-01-02',
       open: true,
       items: [
         'Khôi phục đầy đủ hệ thống khảo hạch thăng bậc cho cả 4 nghề (Luyện đan, Chế phù, Luyện bảo, Trận pháp) trên phiên bản trò chơi mới 0.3.6f: kiểm tra đúng kinh nghiệm, cảnh giới, lệ phí và thời gian nghỉ thi khi trượt hoặc bỏ cuộc.',
@@ -15818,7 +15818,7 @@
       const st = safeState(tt);
       const nv = st?.run?.nhanVat;
       const natal = nv?.natal;
-      if (!R || !nv || !natal) return orig(props);
+      if (!R || !nv || !natal || !item) return orig(props);
 
       const tier = statsSrc?.natalTier?.(natal.exp ?? 0) ?? 0;
       const h = R.createElement;
@@ -16052,7 +16052,7 @@
                 level: r.level,
                 mutant: r.mutant,
                 tag: idx === 0 ? 'bẩm sinh' : undefined,
-                idle: natalRunesSrc?.isRuneIdle?.(r.id, item?.chieu?.dang),
+                idle: natalRunesSrc?.isRuneIdle?.(r.id, item?.chieu?.dang, item?.chieu?.scope ?? st?.content?.items?.get?.(natal.item)?.chieu?.scope),
               })
             ),
             Array.from({ length: Math.max(0, slotCount - natal.runes.length) }, (_, idx) =>
@@ -16457,7 +16457,7 @@ const nvAutoRemapContent = (content, opts) => {
 
   // Remap các bảng logic & bảng mới 0.3.6a (theCuc=world.*, gateLocks, epilogues, endings) giữ nguyên map key gốc
   const tableNames = [
-    'chains', 'items', 'events', 'theCuc', 'world', 'worlds',
+    'chains', 'items', 'events', 'theCuc', 'theLuc', 'world', 'worlds',
     'biens', 'gateLocks', 'epilogues', 'endings',
     'origins', 'encounters', 'npc', 'npcs', 'enemies', 'noiChon', 'dacTrung',
   ];
@@ -16493,7 +16493,7 @@ const installQuocGiaValidatePatch = (mod) => {
       };
       wrapped.__nvQuocGiaPatched = true;
       return wrapped;
-    }, { expect: '28379c58' });
+    }, { expect: 'a59ff12d' });
     return true;
   } catch (err) {
     console.warn('[mod_nam_viet] Bỏ qua patch core/content/validate/index.validateContent:', err);

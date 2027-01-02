@@ -1,3 +1,10 @@
+## v1.7.63 (2027-01-02)
+
+### Tương thích Game `0.3.7d`
+- **Khôi phục patch `core/content/validate/index · validateContent`**: Cập nhật `expect` hash từ `'28379c58'` → `'a59ff12d'` khớp `mod/patchable.json` của `0.3.7d`. Nhờ đó `nvAutoRemapContent` chạy đúng trước validator, khắc phục toàn bộ lỗi drop `14 item.*` (`xuat_xu`), `7 origin.*` (`xuat_phat_theo.quoc_gia`), `origin.con_tin_huyet_sat` (`birth.house.home_country`) và giảm cảnh báo vanilla trong `world.*`, `chain.*`, `ev.tortoise_*`, `ev.treaty_*` (vẫn giữ nguyên map key `gate_lock.{luong,minh,ung,thinh,viem}`, `gate_settle`, `gate_lock.lock` và `toc: ung`).
+- **Cập nhật `hud/screens/character/NatalModal · BodyTab`**: Truyền thêm `scope` (`item?.chieu?.scope ?? st?.content?.items?.get?.(natal.item)?.chieu?.scope`) vào `isRuneIdle(id, dang, scope)` để hiển thị đúng trạng thái nhàn rỗi của `van.van_anh` theo `0.3.7d`, và thêm guard `!item` để nhường `orig(props)` hiển thị `MissingItemFooter` khi thiếu item.
+- **Kiểm chứng đồng bộ 8 hook cảnh báo & 15 `expect` hash**: Xác nhận `viewEncounter` không mutate object `origView` đã cache (`{ ...origView, ... }`), `buildAuction` giữ nguyên `gateHerbLot`, `chanVuotBien` kế thừa gợi ý đò ngang `ferryLanding`, `pickStart` kế thừa lọc `deadlyIsland`, `chuanBiBeQuan` không chặn nhánh `longTaskSeat`, `chuanBiDotPha` giữ nguyên `chanceOverflow`, `collectRuneMods` kế thừa fix `van.van_anh && c !== "all"`. Toàn bộ 15/15 `expect` hash trong `main.js` khớp `0.3.7d`.
+
 ## v1.7.62 (2026-12-31)
 
 - **Khôi phục khảo hạch & Kết thủ ấn cho cả 4 nghề trên game `0.3.6f`**: tương thích đầy đủ cấu trúc mới của Luyện đan, Chế phù, Luyện bảo và Trận pháp (lệ phí, điều kiện mở thi, nghi thức Kết thủ ấn, cộng bậc và tính thời gian nghỉ thi).
