@@ -587,13 +587,24 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.63',
+      version: 'v1.7.64',
       date: '2027-01-02',
       open: true,
       items: [
-        'Khôi phục đầy đủ hệ thống khảo hạch thăng bậc cho cả 4 nghề (Luyện đan, Chế phù, Luyện bảo, Trận pháp) trên phiên bản trò chơi mới 0.3.6f: kiểm tra đúng kinh nghiệm, cảnh giới, lệ phí và thời gian nghỉ thi khi trượt hoặc bỏ cuộc.',
-        'Sửa lỗi bấm "Thi ngay" không mở được nghi thức Kết thủ ấn, tránh tình trạng nút khảo hạch mở sớm khi chưa đủ điều kiện hoặc bị giật khi chuyển qua lại giữa các nghề.',
-        'Đồng bộ lại màu sắc hộp thoại khảo hạch và hộp chọn ấn lực theo đúng phong cách giấy cổ mực tàu của bảng Luyện chế.'
+        'Sửa lỗi lặp lại sự kiện trong Bí cảnh: sau khi đã hái dược, tĩnh tọa điều tức hoặc lĩnh ngộ phù văn nhận thưởng tại các bí cảnh Nam Việt, lượt khám phá sẽ hoàn thành đúng và tiêu hao 1 ngày bí cảnh (các lựa chọn thuần rút lui vẫn giữ nguyên).',
+        'Cân bằng lại chuỗi Vấn Đạo Tam Kiếp: thêm mốc cảnh giới chuẩn cho từng kiếp (Hóa Thần, Luyện Hư, Hợp Thể). Nếu thất bại khi khiêu chiến Hư Không Tâm Ma hoặc Thiên Kiếp Lôi Linh, thiên kiếp sẽ tạm lùi 8 năm để người chơi kịp dưỡng thương thay vì bám đuổi liên tục.',
+        'Hạ nhẹ sinh lực và sát thương của Hư Không Tâm Ma và Thiên Kiếp Lôi Linh để trận chiến thử thách vừa sức hơn ở đúng cảnh giới.',
+        'Làm sạch nhật ký cập nhật theo ngôn ngữ người chơi dễ đọc, dễ theo dõi.'
+      ]
+    },
+    {
+      version: 'v1.7.63',
+      date: '2027-01-02',
+      open: false,
+      items: [
+        'Tương thích hoàn chỉnh với trò chơi gốc 0.3.7d: khôi phục đầy đủ vật phẩm đặc sản, xuất thân và tên gọi địa danh, thế lực trên bản đồ Nam Việt.',
+        'Đồng bộ pháp bảo bản mệnh cùng các tính năng mới của 0.3.7d: hiển thị đúng trạng thái văn bản mệnh, giữ nguyên gợi ý đò ngang khi mắc kẹt trên đảo nhỏ, bảo toàn linh dược phá cảnh ở phiên đấu giá lớn, hỗ trợ bế quan dài hạn và các cải tiến đột phá mới.',
+        'Sửa hiển thị thế lực thú tộc: đồng bộ các mối quan hệ thú tộc và sào huyệt về đúng địa danh thật trên bản đồ Nam Việt.'
       ]
     },
     {
@@ -24904,7 +24915,25 @@ const installReadyCorePatches = (tt, mod) => {
           }
         }
       }
-      return orig(env, index, ...rest);
+      const isTamKiepFight = active?.id === 'ev.nam_viet_kiep_luyen_hu' || active?.id === 'ev.nam_viet_kiep_dai_thua';
+      const tamKiepId = 'chain.nam_viet_thien_kiep_dai_thua';
+      const prevChain = isTamKiepFight ? env?.run?.chains?.[tamKiepId] : null;
+      const prevBuoc = prevChain?.buoc;
+      const res = orig(env, index, ...rest);
+      if (isTamKiepFight && prevChain && index === 0) {
+        try {
+          const curChain = env?.run?.chains?.[tamKiepId];
+          const inCombat = Boolean(env?.run?.tran);
+          if (curChain && !inCombat && curChain.buoc === prevBuoc && curChain.buoc !== 'xong') {
+            const curYear = Number(env?.run?.nam ?? 0) || 0;
+            curChain.namMo = Math.max(Number(curChain.namMo ?? 0) || 0, curYear + 8);
+            curChain.daSinh = false;
+          }
+        } catch (err) {
+          console.warn('[nam_viet] tam_kiep cooldown guard error:', err);
+        }
+      }
+      return res;
     });
 
     patchCore('core/kernel/realms', 'tenCanhGioi', (orig) => (r, t, ...rest) => {

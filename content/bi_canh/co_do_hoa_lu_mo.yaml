@@ -129,9 +129,7 @@
     effects:
     - stat:
         dao_tam: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_hoa_lu_co_mo_thu
   kind: su_kien
   weight: 0
@@ -224,9 +222,7 @@
   - text: Tham ngộ phù văn khắc trên cột đá cổ
     effects:
     - tu_vi: 1.8
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_hoa_lu_co_mo_loi
   kind: su_kien
   weight: 0

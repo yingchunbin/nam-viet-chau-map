@@ -131,9 +131,7 @@
     effects:
     - stat:
         dao_tam: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_hoang_sa_co_tran_thu
   kind: su_kien
   weight: 0
@@ -226,16 +224,12 @@
         nhân.
     failure:
     - tu_vi: 3.0
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
     - log: Phù văn quá thâm sâu, ngươi chỉ kịp cảm ngộ ít đạo vận rồi rời điện.
   - text: Tham ngộ phù văn khắc trên cột đá cổ
     effects:
     - tu_vi: 6.0
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_hoang_sa_co_tran_loi
   kind: su_kien
   weight: 0

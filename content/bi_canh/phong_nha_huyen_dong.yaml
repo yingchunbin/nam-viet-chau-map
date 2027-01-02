@@ -177,9 +177,7 @@
     - stat:
         dao_tam: 1
         khi_van: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
     - log: Giữ lại căn cơ cho linh thảo, đạo tâm ngươi thêm phần thanh tĩnh.
 - id: ev.nam_viet_phong_nha_thu
   kind: su_kien

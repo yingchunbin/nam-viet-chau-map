@@ -129,9 +129,7 @@
     effects:
     - stat:
         dao_tam: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
     - log: Đạo tâm thanh tĩnh, bước chân tiến vào tầng sâu thêm vững vàng.
 - id: ev.nam_viet_huyet_dam_thu
   kind: su_kien
@@ -223,9 +221,7 @@
   - text: Tĩnh tọa tham ngộ phù văn khắc trên cột đá
     effects:
     - tu_vi: 1.3
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_huyet_dam_loi
   kind: su_kien
   weight: 0

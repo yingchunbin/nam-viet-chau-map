@@ -178,9 +178,7 @@
     - stat:
         dao_tam: 1
         khi_van: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
     - log: Giữ lại mạch sống cho linh thảo khiến thiên địa cảm ứng, khí vận tăng nhẹ.
 - id: ev.nam_viet_tan_vien_thu
   kind: su_kien

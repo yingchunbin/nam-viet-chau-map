@@ -1,9 +1,15 @@
+## v1.7.64 (2027-01-02)
+
+- **Sửa lỗi lặp lại sự kiện trong Bí cảnh**: sau khi đã hái dược, tĩnh tọa điều tức hoặc lĩnh ngộ phù văn nhận thưởng tại các bí cảnh Nam Việt, lượt khám phá sẽ hoàn thành đúng và tiêu hao 1 ngày bí cảnh như thiết kế, không còn bị lặp đi lặp lại vô hạn (các lựa chọn thuần rút lui hoặc không nhận thưởng vẫn giữ nguyên).
+- **Cân bằng lại chuỗi Vấn Đạo Tam Kiếp**: bổ sung mốc cảnh giới chuẩn cho từng kiếp (Kiếp 1 từ Hóa Thần, Kiếp 2 từ Luyện Hư, Kiếp 3 từ Hợp Thể) để tránh xuất hiện quá sớm. Nếu thất bại khi khiêu chiến Hư Không Tâm Ma hoặc Thiên Kiếp Lôi Linh, thiên kiếp sẽ tạm lùi 8 năm cho người chơi kịp dưỡng thương thay vì bám đuổi liên tục.
+- **Điều chỉnh độ khó 2 boss Tam Kiếp**: hạ nhẹ sinh lực và sát thương của Hư Không Tâm Ma và Thiên Kiếp Lôi Linh để trận chiến thử thách vừa sức hơn ở đúng cảnh giới.
+- **Làm sạch nhật ký cập nhật**: viết lại nội dung phiên bản 1.7.63 và 1.7.64 theo ngôn ngữ người chơi dễ đọc, dễ theo dõi.
+
 ## v1.7.63 (2027-01-02)
 
-### Tương thích Game `0.3.7d`
-- **Khôi phục patch `core/content/validate/index · validateContent`**: Cập nhật `expect` hash từ `'28379c58'` → `'a59ff12d'` khớp `mod/patchable.json` của `0.3.7d`. Nhờ đó `nvAutoRemapContent` chạy đúng trước validator, khắc phục toàn bộ lỗi drop `14 item.*` (`xuat_xu`), `7 origin.*` (`xuat_phat_theo.quoc_gia`), `origin.con_tin_huyet_sat` (`birth.house.home_country`) và giảm cảnh báo vanilla trong `world.*`, `chain.*`, `ev.tortoise_*`, `ev.treaty_*` (vẫn giữ nguyên map key `gate_lock.{luong,minh,ung,thinh,viem}`, `gate_settle`, `gate_lock.lock` và `toc: ung`).
-- **Cập nhật `hud/screens/character/NatalModal · BodyTab`**: Truyền thêm `scope` (`item?.chieu?.scope ?? st?.content?.items?.get?.(natal.item)?.chieu?.scope`) vào `isRuneIdle(id, dang, scope)` để hiển thị đúng trạng thái nhàn rỗi của `van.van_anh` theo `0.3.7d`, và thêm guard `!item` để nhường `orig(props)` hiển thị `MissingItemFooter` khi thiếu item.
-- **Kiểm chứng đồng bộ 8 hook cảnh báo & 15 `expect` hash**: Xác nhận `viewEncounter` không mutate object `origView` đã cache (`{ ...origView, ... }`), `buildAuction` giữ nguyên `gateHerbLot`, `chanVuotBien` kế thừa gợi ý đò ngang `ferryLanding`, `pickStart` kế thừa lọc `deadlyIsland`, `chuanBiBeQuan` không chặn nhánh `longTaskSeat`, `chuanBiDotPha` giữ nguyên `chanceOverflow`, `collectRuneMods` kế thừa fix `van.van_anh && c !== "all"`. Toàn bộ 15/15 `expect` hash trong `main.js` khớp `0.3.7d`.
+- **Tương thích hoàn chỉnh với trò chơi gốc 0.3.7d**: khôi phục đầy đủ vật phẩm đặc sản, xuất thân và tên gọi địa danh/thế lực trên bản đồ Nam Việt, không còn bị thiếu vật phẩm hay sai nguồn gốc khi bắt đầu hành trình.
+- **Đồng bộ pháp bảo bản mệnh & các tính năng mới của 0.3.7d**: hiển thị đúng trạng thái các văn bản mệnh, giữ nguyên gợi ý đò ngang khi mắc kẹt trên đảo nhỏ, bảo toàn cơ chế linh dược phá cảnh ở phiên đấu giá lớn, hỗ trợ đầy đủ bế quan dài hạn và các cải tiến đột phá mới.
+- **Sửa hiển thị thế lực thú tộc**: đồng bộ các mối quan hệ thú tộc và sào huyệt về đúng địa danh thật trên bản đồ Nam Việt.
 
 ## v1.7.62 (2026-12-31)
 

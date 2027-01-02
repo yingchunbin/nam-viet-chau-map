@@ -5,16 +5,22 @@
       tre_nam:
       - 1
       - 3
+      wait_until:
+        canh_gioi: '>= 5'
       encounter: ev.nam_viet_kiep_luyen_hu
     '2':
       tre_nam:
       - 3
       - 6
+      wait_until:
+        canh_gioi: '>= 6'
       encounter: ev.nam_viet_kiep_hop_the
     '3':
       tre_nam:
       - 5
       - 10
+      wait_until:
+        canh_gioi: '>= 7'
       encounter: ev.nam_viet_kiep_dai_thua
 - id: ev.nam_viet_thien_kiep_khai_mon
   kind: su_kien

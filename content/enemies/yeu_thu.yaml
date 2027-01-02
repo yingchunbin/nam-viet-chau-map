@@ -758,8 +758,8 @@
   chung: ma
   ho_quai: ho_quai.oan_linh
   he_so_suc:
-    khi_huyet: 1.0
-    sat_thuong: 0.96
+    khi_huyet: 0.80
+    sat_thuong: 0.78
 - id: enemy.nam_viet_thien_kiep_loi_linh
   ten: Thiên Kiếp Lôi Linh
   loai: yeu_thu
@@ -800,8 +800,8 @@
   ai: tinh_toan
   ho_the: 0.12
   he_so_suc:
-    khi_huyet: 0.98
-    sat_thuong: 0.90
+    khi_huyet: 0.82
+    sat_thuong: 0.75
   actions: 1
   combo: 0.1
   ho_quai: ho_quai.loi_linh

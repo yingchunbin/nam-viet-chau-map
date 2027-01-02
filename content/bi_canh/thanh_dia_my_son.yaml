@@ -133,9 +133,7 @@
     effects:
     - stat:
         dao_tam: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_my_son_thu
   kind: su_kien
   weight: 0
@@ -230,9 +228,7 @@
   - text: Chiêm ngưỡng phù điêu cổ để lĩnh ngộ đạo ý
     effects:
     - tu_vi: 1.6
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_my_son_loi
   kind: su_kien
   weight: 0

@@ -134,9 +134,7 @@
     effects:
     - stat:
         dao_tam: 1
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_tien_vuc_kim_dia_thu
   kind: su_kien
   weight: 0
@@ -229,9 +227,7 @@
   - text: Khoanh chân tham ngộ đạo vận khắc trên vách điện
     effects:
     - tu_vi: 1.6
-    - ngay_bi_canh:
-        ngay: 0
-        xong: false
+    - ngay_bi_canh: 1
 - id: ev.nam_viet_tien_vuc_kim_dia_loi
   kind: su_kien
   weight: 0
@@ -253,7 +249,8 @@
       if: won
     - tu_vi: 3.8
       if: won
-    - log: Hạ gục cổ tượng thủ hộ, ngươi thu nhận Huyền Tháp Tinh Thạch cùng linh thạch!
+    - log: Hạ gục cổ tượng thủ hộ, ngươi thu nhận Huyền Tháp Tinh Thạch cùng linh
+        thạch!
       if: won
   - text: Cung kính hành lễ rồi rút lui khỏi lõi bí cảnh
     effects:
