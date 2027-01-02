@@ -1,3 +1,9 @@
+## v1.7.70 (2027-01-02)
+
+- **Tương thích mượt với phiên bản trò chơi 0.3.7f**: giữ trọn vẹn toàn bộ nội dung, vật phẩm và cơ chế cân bằng đan dược của Nam Việt Tu Tiên trên bản cập nhật mới.
+- **Xem thông tin đạo hữu ổn định hơn trên Kênh Thế Giới**: máy chủ lưu sẵn hồ sơ gần nhất để bạn vẫn xem được thông tin đạo hữu ngay cả khi đối phương đang bận hoặc tạm mất nhịp mạng (kèm nhãn **Bản lưu gần nhất**). Khi đạo hữu chưa vào kiếp tu luyện hoặc hồ sơ quá lớn, hệ thống sẽ báo rõ ràng hoặc tự rút gọn thay vì chờ mãi không phản hồi.
+- **Khai mở Tỉ thí Thủ Ấn 3 hiệp trên Kênh Thế Giới**: bấm **Thủ Ấn** cạnh tên đạo hữu đang trực tuyến để mời đấu trí nhớ thủ ấn 1 đối 1. Hai bên dùng chung chuỗi thủ ấn ở mỗi hiệp, hiển thị rõ hiệp đấu, tỉ số, đồng hồ đếm ngược, kết quả từng hiệp và bảng tổng kết thắng thua gọn đẹp trên cả điện thoại lẫn máy tính.
+
 ## v1.7.69 (2027-01-02)
 
 - **Cân bằng toàn bộ đan dược và linh dược tu luyện Nam Việt theo cảnh giới**: yêu cầu đạt đúng cảnh giới mới có thể luyện hóa đan tăng chỉ số, tu vi, đột phá, thông mạch (chữa thương do đột phá), ôn dưỡng tái sinh, trấn áp tâm ma và tăng thọ nguyên của Nam Việt; riêng đan hồi thương đơn thuần vẫn dùng linh hoạt khi giao chiến.

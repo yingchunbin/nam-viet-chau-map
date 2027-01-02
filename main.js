@@ -587,9 +587,19 @@
   // Chỉ cần thêm 1 phần tử vào đầu mảng NV_MAP_CHANGELOG mỗi khi có bản cập nhật mới.
   const NV_MAP_CHANGELOG = [
     {
-      version: 'v1.7.69',
+      version: 'v1.7.70',
       date: '2027-01-02',
       open: true,
+      items: [
+        'Tương thích mượt với phiên bản trò chơi 0.3.7f, giữ trọn vẹn toàn bộ nội dung và cơ chế cân bằng đan dược của Nam Việt Tu Tiên.',
+        'Xem thông tin đạo hữu ổn định hơn trên Kênh Thế Giới: lưu sẵn bản hồ sơ gần nhất kèm nhãn Bản lưu gần nhất khi đối phương bận, tự báo rõ khi chưa vào kiếp tu luyện và tự rút gọn hồ sơ quá lớn để không bị đứng chờ.',
+        'Khai mở Tỉ thí Thủ Ấn 3 hiệp trên Kênh Thế Giới: bấm nút Thủ Ấn ở danh sách đạo hữu trực tuyến để mời đấu trí nhớ thủ ấn, dùng chung chuỗi ấn mỗi hiệp, hiện rõ tỉ số, đồng hồ đếm ngược, kết quả từng hiệp và tổng kết đẹp trên cả điện thoại lẫn máy tính.'
+      ]
+    },
+    {
+      version: 'v1.7.69',
+      date: '2027-01-02',
+      open: false,
       items: [
         'Cân bằng toàn bộ đan dược và linh dược tu luyện Nam Việt theo cảnh giới: yêu cầu đạt đúng cảnh giới mới dùng được đan tăng chỉ số, tu vi, đột phá, thông mạch (chữa thương do đột phá), ôn dưỡng tái sinh, trấn áp tâm ma và tăng thọ nguyên; riêng đan hồi thương đơn thuần vẫn dùng linh hoạt khi giao chiến.',
         'Giới hạn lượt dùng theo từng cảnh giới: đan tăng chỉ số cơ bản tối đa 3 viên (Phàm Nhân–Hóa Thần) hoặc 2 viên (Luyện Hư–Đại Thừa); đan thọ nguyên tối đa 2 viên (từ Luyện Hư trở lên) hoặc 3 viên (bậc thấp hơn); đan thông mạch/ôn dưỡng tái sinh tối đa 3 viên. Đột phá cảnh giới mới sẽ mở thêm lượt dùng; đan đột phá và đan gốc của trò chơi giữ nguyên cơ chế cũ.',
@@ -5969,6 +5979,12 @@
         const name = String(profile?.name || 'Đạo Hữu');
         inspectTitle.textContent = 'Hồ Sơ · ';
         appendTaggedName(inspectTitle, name);
+        if (profile?.cached) {
+          const cachedBadge = document.createElement('span');
+          cachedBadge.textContent = 'Bản lưu gần nhất';
+          cachedBadge.style.cssText = 'margin-left:6px;padding:1px 6px;border-radius:4px;font-size:10px;font-weight:600;background:rgba(168,120,40,0.16);color:#8a5a10;border:1px solid rgba(168,120,40,0.38);vertical-align:middle;';
+          inspectTitle.appendChild(cachedBadge);
+        }
         const s = profile?.stats || {};
         const rNv = profile?.remoteNv || null;
         const detailsArr = Array.isArray(rNv?.kmPieces) && rNv.kmPieces.length
@@ -7375,6 +7391,25 @@
             showNote('Tạm thời chưa thông truyền âm.');
           }
         }, 'Ngoại tuyến');
+        mkItem('Thủ Ấn', isOffline, (tgt) => {
+          if (!tgt || !tgt.fromId) {
+            showNote('Không thể mời tỉ thí Thủ Ấn đạo hữu này.');
+            return;
+          }
+          if (myServerId && tgt.fromId === myServerId) {
+            showNote('Không thể tự tỉ thí Thủ Ấn với chính mình.');
+            return;
+          }
+          if (hsState.active && !hsState.ended) {
+            showNote('Bạn đang trong trận Tỉ thí Thủ Ấn.');
+            return;
+          }
+          if (sendJson({ type: 'hs_invite', toId: tgt.fromId })) {
+            showNote(`Đã gửi lời mời Tỉ thí Thủ Ấn tới ${tgt.name}.`);
+          } else {
+            showNote('Tạm thời chưa thông truyền âm.');
+          }
+        }, 'Ngoại tuyến');
         mkItem('Mời đội', isOffline, (tgt) => {
           if (!tgt || !tgt.fromId) {
             showNote('Không thể mời đội đạo hữu này.');
@@ -8416,8 +8451,8 @@
           return sendJson({
             type: 'integrity_report',
             runKey: acRunKey(run),
-            gameVersion: String(tt?.gameVersion || '0.3.7e'),
-            modVersion: '1.7.69',
+            gameVersion: String(tt?.gameVersion || '0.3.7f'),
+            modVersion: '1.7.70',
             realm,
             year: audit.year,
             baseStats: audit.baseStats,
@@ -8584,6 +8619,378 @@
       } catch {}
       // --- hết Nam Việt Anti Cheat ---
 
+      // --- Hồ sơ cache (profile_update & fallback >110KB) ---
+      const NV_PROFILE_MAX_BYTES = 110000;
+      const NV_PROFILE_UPDATE_MIN_MS = 10000;
+      let lastProfileUpdateAt = 0;
+
+      const buildCompactProfilePayload = (snap, mods) => {
+        const s = snap?.stats || {};
+        const baseStats = s.baseStats || {
+          canCot: Number(s.canCot ?? s.can_cot ?? 0) || 0,
+          daoTam: Number(s.daoTam ?? s.dao_tam ?? 0) || 0,
+          thanThuc: Number(s.thanThuc ?? s.than_thuc ?? 0) || 0,
+          ngoTinh: Number(s.ngoTinh ?? s.ngo_tinh ?? 0) || 0,
+          khiVan: Number(s.khiVan ?? s.khi_van ?? 0) || 0,
+          thanPhap: Number(s.thanPhap ?? s.than_phap ?? 0) || 0,
+        };
+        return {
+          id: snap?.id || '',
+          name: snap?.name || 'Đạo Hữu',
+          realm: snap?.realm || '',
+          fullRealm: snap?.fullRealm || snap?.realm || '',
+          baseStats,
+          stats: { ...baseStats },
+          mods: Array.isArray(mods) ? mods : [],
+          compact: true,
+        };
+      };
+
+      const safeProfilePayload = (snap, mods) => {
+        const full = {
+          id: snap?.id || '',
+          name: snap?.name || 'Đạo Hữu',
+          realm: snap?.realm || '',
+          fullRealm: snap?.fullRealm || snap?.realm || '',
+          remoteNv: snap?.remoteNv || null,
+          stats: snap?.stats || {},
+          mods: Array.isArray(mods) ? mods : [],
+        };
+        try {
+          if (JSON.stringify(full).length <= NV_PROFILE_MAX_BYTES) return full;
+        } catch {}
+        return buildCompactProfilePayload(snap, mods);
+      };
+
+      const sendProfileUpdate = (force = false) => {
+        try {
+          if (!ws || ws.readyState !== 1) return false;
+          const now = Date.now();
+          if (!force && now - lastProfileUpdateAt < NV_PROFILE_UPDATE_MIN_MS) return false;
+          const snap = readPlayerSnapshot();
+          if (!snap) return false;
+          const mods = collectEnabledMods();
+          const profile = safeProfilePayload(snap, mods);
+          lastProfileUpdateAt = now;
+          return sendJson({ type: 'profile_update', profile });
+        } catch {
+          return false;
+        }
+      };
+
+      // --- Tỉ thí Kết Thủ Ấn 1v1 BO3 (tái dùng NV_THU_AN_SEALS, KHÔNG dùng mod.setBattle) ---
+      const hsState = {
+        active: false,
+        ended: false,
+        duelId: '',
+        round: 0,
+        maxRounds: 3,
+        seq: [],
+        picked: [],
+        submitted: false,
+        phase: 'idle', // idle | memorize | pick | wait | result | end
+        scoreA: 0,
+        scoreB: 0,
+        players: null,
+        oppName: 'Đạo Hữu',
+        timeoutMs: 12000,
+        roundStartAt: 0,
+        deadlineAt: 0,
+        timer: null,
+        memTimer: null,
+        pendingInvite: null,
+      };
+      let hsOverlay = null;
+      let hsInviteBanner = null;
+
+      const clearHsTimers = () => {
+        if (hsState.timer) { clearInterval(hsState.timer); hsState.timer = null; }
+        if (hsState.memTimer) { clearTimeout(hsState.memTimer); hsState.memTimer = null; }
+      };
+
+      const closeHsModal = () => {
+        clearHsTimers();
+        if (hsOverlay && hsOverlay.parentNode) hsOverlay.parentNode.removeChild(hsOverlay);
+        hsOverlay = null;
+        hsState.active = false;
+        hsState.ended = false;
+        hsState.phase = 'idle';
+      };
+
+      const closeHsInviteBanner = () => {
+        if (hsInviteBanner && hsInviteBanner.parentNode) hsInviteBanner.parentNode.removeChild(hsInviteBanner);
+        hsInviteBanner = null;
+        hsState.pendingInvite = null;
+      };
+
+      const getHsSealDef = (id) => {
+        const list = (typeof NV_THU_AN_SEALS !== 'undefined' && Array.isArray(NV_THU_AN_SEALS)) ? NV_THU_AN_SEALS : [];
+        return list.find((s) => s.id === id) || { id: String(id), name: String(id) };
+      };
+
+      const getHsSealUrl = (id) => {
+        try { return typeof mod?.assetUrl === 'function' ? mod.assetUrl(`img/thu_an/${id}.webp`) : ''; } catch { return ''; }
+      };
+
+      const submitHsSeq = (seqArr, correctFlag) => {
+        if (!hsState.active || hsState.submitted || !hsState.duelId) return false;
+        hsState.submitted = true;
+        hsState.phase = 'wait';
+        clearHsTimers();
+        return sendJson({
+          type: 'hs_submit',
+          duelId: hsState.duelId,
+          round: hsState.round,
+          seq: Array.isArray(seqArr) ? seqArr : [],
+          correct: Boolean(correctFlag),
+        });
+      };
+
+      const renderHsModal = (extraMsg = '') => {
+        if (typeof document === 'undefined') return;
+        if (!hsOverlay) {
+          hsOverlay = document.createElement('div');
+          hsOverlay.style.cssText = 'position:fixed;inset:0;z-index:2147483640;display:flex;align-items:center;justify-content:center;padding:10px;background:rgba(20,12,8,0.68);box-sizing:border-box;';
+          document.body.appendChild(hsOverlay);
+        }
+        const card = document.createElement('div');
+        card.style.cssText = 'width:100%;max-width:420px;max-height:92vh;overflow-y:auto;background:#f7efe1;border:2px solid #8c5a2b;border-radius:10px;padding:12px;color:#2b1a0e;font-family:inherit;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;';
+
+        const head = document.createElement('div');
+        head.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid rgba(140,90,43,0.28);padding-bottom:6px;';
+        const title = document.createElement('div');
+        title.style.cssText = 'font-weight:700;font-size:15px;';
+        title.textContent = `Tỉ Thí Thủ Ấn · Hiệp ${hsState.round}/${hsState.maxRounds}`;
+        const closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.textContent = hsState.phase === 'end' ? 'Đóng' : 'Rời';
+        closeBtn.style.cssText = 'padding:3px 9px;border:1px solid #8c5a2b;border-radius:6px;background:#efe2cb;color:#3d2511;cursor:pointer;font-size:12px;';
+        closeBtn.onclick = () => closeHsModal();
+        head.appendChild(title);
+        head.appendChild(closeBtn);
+        card.appendChild(head);
+
+        const scoreBar = document.createElement('div');
+        scoreBar.style.cssText = 'display:flex;align-items:center;justify-content:space-between;font-size:13px;background:#efe2cb;padding:6px 10px;border-radius:6px;';
+        const oppSpan = document.createElement('span');
+        oppSpan.textContent = `Đối thủ: ${hsState.oppName}`;
+        const scSpan = document.createElement('b');
+        scSpan.textContent = `${hsState.scoreA} - ${hsState.scoreB}`;
+        scoreBar.appendChild(oppSpan);
+        scoreBar.appendChild(scSpan);
+        card.appendChild(scoreBar);
+
+        const timerEl = document.createElement('div');
+        timerEl.style.cssText = 'text-align:center;font-size:12px;color:#7a4718;font-weight:600;';
+        const updateTimerText = () => {
+          if (hsState.deadlineAt > 0 && (hsState.phase === 'memorize' || hsState.phase === 'pick')) {
+            const left = Math.max(0, (hsState.deadlineAt - Date.now()) / 1000);
+            timerEl.textContent = `Thời gian còn lại: ${left.toFixed(1)}s`;
+          } else if (hsState.phase === 'wait') {
+            timerEl.textContent = 'Đã nộp thủ ấn — đang chờ đối thủ...';
+          } else {
+            timerEl.textContent = '';
+          }
+        };
+        updateTimerText();
+        card.appendChild(timerEl);
+
+        if (hsState.phase === 'memorize') {
+          const hint = document.createElement('div');
+          hint.style.cssText = 'text-align:center;font-size:13px;font-weight:600;color:#6e2418;';
+          hint.textContent = 'Ghi nhớ thứ tự thủ ấn từ trái sang phải';
+          card.appendChild(hint);
+          const row = document.createElement('div');
+          row.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:8px 0;';
+          hsState.seq.forEach((sid, idx) => {
+            const sDef = getHsSealDef(sid);
+            const tile = document.createElement('div');
+            tile.style.cssText = 'width:82px;padding:6px;border:1.5px solid #9a6530;border-radius:8px;background:#fff8eb;text-align:center;font-size:11px;';
+            const url = getHsSealUrl(sid);
+            if (url) {
+              const img = document.createElement('img');
+              img.src = url;
+              img.alt = sDef.name;
+              img.style.cssText = 'width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 4px;';
+              tile.appendChild(img);
+            }
+            const lb = document.createElement('div');
+            lb.textContent = `${idx + 1}. ${sDef.name}`;
+            tile.appendChild(lb);
+            row.appendChild(tile);
+          });
+          card.appendChild(row);
+        } else if (hsState.phase === 'pick') {
+          const pickedInfo = document.createElement('div');
+          pickedInfo.style.cssText = 'text-align:center;font-size:12px;color:#4a2f15;';
+          pickedInfo.textContent = `Đã chọn ${hsState.picked.length}/${hsState.seq.length} thủ ấn`;
+          card.appendChild(pickedInfo);
+          const allList = (typeof NV_THU_AN_SEALS !== 'undefined' && Array.isArray(NV_THU_AN_SEALS)) ? NV_THU_AN_SEALS : [];
+          const poolIds = Array.from(new Set([...hsState.seq, ...allList.slice(0, 12).map((x) => x.id)])).slice(0, Math.max(6, hsState.seq.length + 4));
+          const grid = document.createElement('div');
+          grid.style.cssText = 'display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;';
+          poolIds.forEach((sid) => {
+            const sDef = getHsSealDef(sid);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.style.cssText = 'padding:6px 4px;border:1px solid #9a6530;border-radius:7px;background:#fff8eb;color:#2b1a0e;cursor:pointer;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px;';
+            const url = getHsSealUrl(sid);
+            if (url) {
+              const img = document.createElement('img');
+              img.src = url;
+              img.alt = sDef.name;
+              img.style.cssText = 'width:46px;height:46px;object-fit:contain;';
+              btn.appendChild(img);
+            }
+            const lb = document.createElement('span');
+            lb.textContent = sDef.name;
+            btn.appendChild(lb);
+            btn.onclick = () => {
+              if (hsState.submitted || hsState.phase !== 'pick') return;
+              hsState.picked.push(sid);
+              pickedInfo.textContent = `Đã chọn ${hsState.picked.length}/${hsState.seq.length} thủ ấn`;
+              const idx = hsState.picked.length - 1;
+              if (hsState.seq[idx] !== sid) {
+                submitHsSeq(hsState.picked, false);
+                renderHsModal('Sai thủ ấn! Đang chờ kết quả hiệp...');
+                return;
+              }
+              if (hsState.picked.length >= hsState.seq.length) {
+                submitHsSeq(hsState.picked, true);
+                renderHsModal('Hoàn tất chuỗi thủ ấn! Đang chờ đối thủ...');
+              }
+            };
+            grid.appendChild(btn);
+          });
+          card.appendChild(grid);
+        } else if (extraMsg) {
+          const msgBox = document.createElement('div');
+          msgBox.style.cssText = 'text-align:center;font-size:13px;padding:12px 8px;background:#fff8eb;border:1px solid rgba(140,90,43,0.3);border-radius:8px;white-space:pre-line;';
+          msgBox.textContent = extraMsg;
+          card.appendChild(msgBox);
+        }
+
+        if (hsState.phase === 'result' && !hsState.ended) {
+          const nextBtn = document.createElement('button');
+          nextBtn.type = 'button';
+          nextBtn.textContent = 'Sẵn sàng hiệp kế';
+          nextBtn.style.cssText = 'padding:8px 12px;border:none;border-radius:7px;background:#7c2b1c;color:#fff8eb;font-weight:700;cursor:pointer;font-size:13px;';
+          nextBtn.onclick = () => {
+            nextBtn.disabled = true;
+            sendJson({ type: 'hs_next', duelId: hsState.duelId });
+          };
+          card.appendChild(nextBtn);
+        }
+
+        hsOverlay.textContent = '';
+        hsOverlay.appendChild(card);
+
+        if (hsState.timer) { clearInterval(hsState.timer); hsState.timer = null; }
+        if (hsState.phase === 'memorize' || hsState.phase === 'pick') {
+          hsState.timer = setInterval(() => {
+            updateTimerText();
+            if (Date.now() >= hsState.deadlineAt && !hsState.submitted) {
+              submitHsSeq(hsState.picked, false);
+              renderHsModal('Hết thời gian hiệp đấu! Đang chờ kết quả...');
+            }
+          }, 150);
+        }
+      };
+
+      const handleHsMessage = (data) => {
+        const t = data?.type;
+        if (t === 'hs_invite') {
+          if (myServerId && data.fromId === myServerId) return;
+          closeHsInviteBanner();
+          hsState.pendingInvite = { duelId: String(data.duelId || ''), fromId: String(data.fromId || ''), fromName: String(data.fromName || 'Đạo Hữu') };
+          if (typeof document !== 'undefined') {
+            hsInviteBanner = document.createElement('div');
+            hsInviteBanner.style.cssText = 'position:fixed;left:50%;bottom:74px;transform:translateX(-50%);z-index:2147483641;width:min(340px,calc(100vw - 20px));background:#f7efe1;border:2px solid #8c5a2b;border-radius:9px;padding:10px;display:flex;flex-direction:column;gap:8px;box-shadow:0 8px 24px rgba(0,0,0,0.32);color:#2b1a0e;font-size:13px;';
+            const txt = document.createElement('div');
+            txt.textContent = `${hsState.pendingInvite.fromName} mời bạn Tỉ thí Thủ Ấn (BO3).`;
+            const act = document.createElement('div');
+            act.style.cssText = 'display:flex;gap:8px;justify-content:flex-end;';
+            const dec = document.createElement('button');
+            dec.type = 'button';
+            dec.textContent = 'Từ chối';
+            dec.style.cssText = 'padding:5px 10px;border:1px solid #8c5a2b;border-radius:6px;background:#efe2cb;cursor:pointer;';
+            dec.onclick = () => {
+              sendJson({ type: 'hs_decline', duelId: hsState.pendingInvite?.duelId });
+              closeHsInviteBanner();
+            };
+            const acc = document.createElement('button');
+            acc.type = 'button';
+            acc.textContent = 'Chấp nhận';
+            acc.style.cssText = 'padding:5px 12px;border:none;border-radius:6px;background:#7c2b1c;color:#fff8eb;font-weight:700;cursor:pointer;';
+            acc.onclick = () => {
+              sendJson({ type: 'hs_accept', duelId: hsState.pendingInvite?.duelId });
+              closeHsInviteBanner();
+            };
+            act.appendChild(dec);
+            act.appendChild(acc);
+            hsInviteBanner.appendChild(txt);
+            hsInviteBanner.appendChild(act);
+            document.body.appendChild(hsInviteBanner);
+          }
+          return true;
+        }
+        if (t === 'hs_round_start') {
+          clearHsTimers();
+          closeHsInviteBanner();
+          hsState.active = true;
+          hsState.ended = false;
+          hsState.duelId = String(data.duelId || '');
+          hsState.round = Number(data.round || 1);
+          hsState.maxRounds = Number(data.maxRounds || 3);
+          hsState.seq = Array.isArray(data.seq) ? data.seq.slice() : [];
+          hsState.picked = [];
+          hsState.submitted = false;
+          hsState.scoreA = Number(data.scoreA ?? 0);
+          hsState.scoreB = Number(data.scoreB ?? 0);
+          hsState.players = data.players || null;
+          if (Array.isArray(data.players)) {
+            const opp = data.players.find((p) => p && (!myServerId || String(p.id) !== String(myServerId)));
+            if (opp?.name) hsState.oppName = String(opp.name);
+          }
+          hsState.timeoutMs = Math.max(4000, Number(data.timeoutMs || 12000));
+          hsState.roundStartAt = Date.now();
+          hsState.deadlineAt = hsState.roundStartAt + hsState.timeoutMs;
+          hsState.phase = 'memorize';
+          renderHsModal();
+          const memMs = Math.min(3500, Math.max(1800, hsState.seq.length * 650));
+          hsState.memTimer = setTimeout(() => {
+            if (!hsState.active || hsState.submitted || hsState.phase !== 'memorize') return;
+            hsState.phase = 'pick';
+            renderHsModal();
+          }, memMs);
+          return true;
+        }
+        if (t === 'hs_round_result') {
+          clearHsTimers();
+          hsState.scoreA = Number(data.scoreA ?? hsState.scoreA);
+          hsState.scoreB = Number(data.scoreB ?? hsState.scoreB);
+          hsState.phase = 'result';
+          const wName = data.winnerName ? String(data.winnerName) : (data.winnerId ? (String(data.winnerId) === String(myServerId) ? 'Bạn' : hsState.oppName) : 'Hòa');
+          const tA = Number.isFinite(Number(data.timeA)) ? `${(Number(data.timeA) / 1000).toFixed(2)}s` : '—';
+          const tB = Number.isFinite(Number(data.timeB)) ? `${(Number(data.timeB) / 1000).toFixed(2)}s` : '—';
+          renderHsModal(`Kết quả Hiệp ${hsState.round}: ${wName === 'Hòa' ? 'Hòa nhau' : `${wName} thắng`}\nTỉ số: ${hsState.scoreA} - ${hsState.scoreB}\nThời gian: ${tA} / ${tB}`);
+          return true;
+        }
+        if (t === 'hs_end') {
+          clearHsTimers();
+          hsState.ended = true;
+          hsState.scoreA = Number(data.scoreA ?? hsState.scoreA);
+          hsState.scoreB = Number(data.scoreB ?? hsState.scoreB);
+          hsState.phase = 'end';
+          const wName = data.winnerName ? String(data.winnerName) : (data.winnerId ? (String(data.winnerId) === String(myServerId) ? 'Bạn' : hsState.oppName) : 'Hòa');
+          const reasonTxt = data.reason ? `\n(${String(data.reason)})` : '';
+          renderHsModal(`Tổng kết Tỉ Thí Thủ Ấn\n${wName === 'Hòa' ? 'Kết quả: Hòa!' : `Chiến thắng: ${wName}`}\nTỉ số chung cuộc: ${hsState.scoreA} - ${hsState.scoreB}${reasonTxt}`);
+          return true;
+        }
+        return false;
+      };
+      // --- hết Tỉ thí Kết Thủ Ấn ---
+
       const stopPing = () => {
         if (pingTimer) {
           clearInterval(pingTimer);
@@ -8593,6 +9000,7 @@
       const sendPingNow = () => {
         if (ws && ws.readyState === 1) {
           sendJson({ type: 'ping' });
+          sendProfileUpdate(false);
           sendIntegrityReport('periodic');
         }
       };
@@ -8669,6 +9077,7 @@
             }
             sendJson({ type: 'join', modId: MOD_ID, mapId: MAP_ID, modVersion: MOD_VERSION, id: snap?.id, name: snap?.name, realm: snap?.realm, stats: snap?.stats, mods });
             sendIntegrityReport('join');
+            sendProfileUpdate(true);
             startPing();
             renderMessages();
           };
@@ -8735,14 +9144,28 @@
               }
             } else if (data.type === 'inspect_req') {
               const snap = readPlayerSnapshot();
-              if (!snap) return;
+              if (!snap) {
+                sendJson({
+                  type: 'inspect_err',
+                  reqId: data.reqId,
+                  toId: data.fromId,
+                  reason: 'no_run',
+                  message: 'Đạo hữu này hiện chưa vào kiếp tu luyện.',
+                });
+                return;
+              }
               const mods = collectEnabledMods();
               sendJson({
                 type: 'inspect_res',
                 reqId: data.reqId,
                 toId: data.fromId,
-                profile: { id: snap.id, name: snap.name, realm: snap.realm, fullRealm: snap.fullRealm, remoteNv: snap.remoteNv || null, stats: snap.stats, mods },
+                profile: safeProfilePayload(snap, mods),
               });
+            } else if (data.type === 'inspect_err') {
+              const errReqId = data.reqId ? String(data.reqId) : '';
+              if (errReqId && pendingInspect && errReqId !== pendingInspect.reqId) return;
+              clearPendingInspect();
+              showNote(String(data.message || 'Không thể xem thông tin đạo hữu này lúc này.').slice(0, 140));
             } else if (data.type === 'inspect_res' && data.profile) {
               const resReqId = data.reqId ? String(data.reqId) : '';
               const resFromId = data.fromId ? String(data.fromId) : '';
@@ -8772,7 +9195,7 @@
                   lastTs: Date.now(),
                 });
               }
-              openInspect(data.profile);
+              openInspect(data.cached ? { ...data.profile, cached: true } : data.profile);
             } else if (data.type === 'duel_invite' && data.snapshot?.combat) {
               if (myServerId && data.fromId === myServerId) return;
               if (activeDuel && !activeDuel.ended) {
@@ -8817,6 +9240,8 @@
               if (myServerId && data.fromId === myServerId) return;
               if (typeof pvpCloseHandler === 'function') { try { pvpCloseHandler(); } catch {} }
               finishDuel(true, String(data.reason || 'Đối phương đã rời lôi đài.'), false);
+            } else if (typeof data.type === 'string' && data.type.startsWith('hs_')) {
+              handleHsMessage(data);
             } else if (typeof data.type === 'string' && data.type.startsWith('bt_')) {
               handleBtWsMessage(data);
             } else if (data.type === 'error') {
